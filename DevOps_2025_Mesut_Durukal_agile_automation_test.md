@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fyx3x6MX7SU
 
 In today's Agile development environment, the role of test automation has become indispensable for ensuring continuous delivery and integration. This talk by Mesut Erkal, a seasoned software quality assurance engineer, dives deep into the critical aspects of test automation. It begins with an overview of the importance of automation in a world where new features and updates are deployed almost daily. Mesut discusses the frequent challenges faced, such as maintaining test reliability, dealing with frequent updates, ensuring robust testability, and integrating AI and hardware components. He also shares insights on how to overcome these hurdles through collaborative efforts with development teams, setting up effective test environments, and striking a balance between automated and manual testing. Attendees will walk away with practical solutions to improve their test automation frameworks and ensure a higher quality product delivery. Join us to learn how to tackle the complexities of test automation and deliver the best product to your customers.
 
+## Key takeaways
+
+- Automated tests are not write-once assets: frequent agile changes and A/B or canary deployments returning different results demand continuous maintenance and more robust assertions.
+- When a feature depends on a subsystem you cannot control, ask developers for test-only APIs or interfaces to trigger the condition, or use mocks and simulators for hardware and integrations.
+- Automation is the baseline but never yields bug-free software; a team bug bash still found many functional and usability issues the automated suite had missed.
+- Long-running suites block merge requests, so cut duration with parallel runs, profiling slow steps and removing redundant ones, and move repeated steps into shared helper classes.
+- An email relay that forwarded messages matching an address pattern to one managed inbox removed the need to create unique accounts and credentials for every notification test.
+
 ## How to cite this talk
 
 Mesut Durukal, "Isn't Test Automation a Silver Bullet? The most common pitfalls", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Mesut_Durukal_agile_automation_test

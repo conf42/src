@@ -12,6 +12,14 @@ The tech industry went from the IT to DevOps, and now we are in the era of Platf
 It requires a special abstraction level on top of Cloud provider (AWS, Azure etc.) and tooling (K8S, Terraform..), including specific app types (Express, Spring Boot, Flask etc.) and CI/CD pipelines (GitLab, Github) + observability and security enablement, to move the cognitive load from the product delivery teams.
 Picking the right tooling, foster the culture, solution and approaches is complex, but there is a common set of patterns and tools, so this talk is to describe both the reasons why Platform Engineering is a must, and which tooling and approaches will help you to start.
 
+## Key takeaways
+
+- DevOps is the methodology and platform engineering is one way to implement it: a company-specific platform that takes cognitive load off product delivery teams.
+- Treat the platform as a product whose customers are internal developers, measure adoption and net promoter score, and win a pilot team that pulls the platform rather than having it pushed.
+- Consider a platform team once engineering reaches roughly 50 people, after CI/CD tooling, cloud provider and target tech stack are already decided.
+- A platform matures from a simple Docusaurus portal to Backstage with application templates, for example JHipster-generated services, wired to GitHub Actions, Terraform and AWS deployment.
+- Upgradability is the costly part, from about 20,000 dollars a year for a small platform to over half a million for large ones; JHipster upgrade branches, codemods and Renovate keep it down.
+
 ## How to cite this talk
 
 Serg Hospodarets, "Platform Engineering: Why and How to start", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Serg_Hospodarets_platform_engineering

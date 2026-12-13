@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jJjdKJHqKkI
 
 Rust is taking the software engineering world by storm, but how does it affect serverless? In AWS it's not even a supported runtime, so how can we even use it... and should we even try to do that? Spoiler: yes we should and it's actually quite easy to get started with it!
 
+## Key takeaways
+
+- AWS Lambda bills allocated memory multiplied by execution time, and CPU scales with memory, so Rust's speed and low memory use translate directly into lower cost.
+- Rust has no managed Lambda runtime; the AWS Lambda Rust runtime library compiles the runtime and your handler into one binary, so you own recompiling for security patches.
+- Cargo Lambda adds new, watch, invoke, build and deploy subcommands and cross-compiles for Linux on ARM, which is usually cheaper and can be faster than x86.
+- AWS SAM with experimental features enabled can build Rust functions through Cargo Lambda while managing the rest of the infrastructure as CloudFormation.
+- AWS Lambda Power Tuning runs a function at several memory sizes and charts time against cost, which helps find the sweet spot, often around 1024 MB.
+
 ## How to cite this talk
 
 Luciano Mammino, "Your Lambdas, In Rust!", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Luciano_Mammino_lambdas_rust

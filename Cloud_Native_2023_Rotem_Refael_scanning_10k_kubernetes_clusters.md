@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=qkyoMCV9PwU
 
 Kubernetes security is still hard, and it is possible to get a better understanding of your security and risk posture, and take measures to improve it with open source tooling.
 
+## Key takeaways
+
+- In data from more than 10,000 clusters scanned with the open-source Kubescape, DevOps engineers, not security teams, were the main people responsible for Kubernetes security.
+- Every scanned cluster had at least one misconfiguration and 65% had at least one high-severity one; top issues were privileged containers, cluster-admin bindings and missing resource limits.
+- 63% of clusters exposed workloads outside the cluster without ingress or egress restrictions, and 63% ran workloads with no resource limits.
+- 37% of clusters had applications with credentials in configuration files, such as passwords, JWTs or private keys, which simple checks can catch.
+- 63% of containers had at least one vulnerability and 46% at least one critical one, so check images and manifests early in CI/CD, before they reach the cluster.
+
 ## How to cite this talk
 
 Rotem Refael, "What We've Learned from Scanning 10K+ Kubernetes Clusters", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Rotem_Refael_scanning_10k_kubernetes_clusters

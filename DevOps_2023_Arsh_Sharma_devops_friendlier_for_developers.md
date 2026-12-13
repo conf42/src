@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=kpSifbUkPiI
 DevOps is all about integrating development and operations for speed, agility, and quality. Organizations often end up doing this integration of developers with ops people in a way that overcomplicates things. This talk will explore common pitfalls people fall into when implementing DevOps in orgs.
 Everyone in the industry seems to be talking about DevOps these days and how it makes teams more self-sufficient and agile. But in a rushed attempt to implement DevOps practices in their organizations, people often end up making things harder for both developers and ops people. Striking a balance and keeping both sides happy is crucial to the success of businesses. This talk will go over the common things people get wrong when implementing DevOps and show how they can be detrimental to the productivity of teams. After analyzing these problems, we will look at ways to rethink the implementation of DevOps by doing things in a way that makes both developers and ops people happy and self-sufficient. The aim of the talk is to encourage people not to simply take things at face value and evaluate better the choice they make when implementing DevOps practices.
 
+## Key takeaways
+
+- CI/CD pipelines and staging environments shortened the outer feedback loop but left the inner loop of writing code on a laptop far from production.
+- Local clusters such as minikube or kind never fully match production, so reproducing production bugs keeps pulling ops engineers into per-developer setups.
+- Cloud dev environments move development into the same Kubernetes clusters where production, staging and CI already run.
+- With the open source Okteto CLI, ops write one manifest describing how to build and deploy every microservice, and developers start the whole stack with a single okteto up command.
+- Okteto swaps a running container for a dev container with two-way file sync, so code saved locally shows up instantly in a production-like environment.
+
 ## How to cite this talk
 
 Arsh Sharma, "Making DevOps Friendlier for Developers", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Arsh_Sharma_devops_friendlier_for_developers

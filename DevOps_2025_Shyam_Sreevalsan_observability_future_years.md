@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8G1DBRCPces
 
 In the next decade, observability will transform through AI, real-time processing, and predictive analytics. This talk explores proactive monitoring, rapid troubleshooting, and deep system insights. Learn about AI-driven anomaly detection, open standards, and tackling distributed system complexities
 
+## Key takeaways
+
+- Observability problems fall into three overlapping traps: too little visibility, stacks that grow too complex to maintain, and platforms too expensive for smaller teams.
+- A new observability equation replaces metrics, logs and traces with data, context and intelligence, where rich metadata like anomaly flags and deployment events tells the story.
+- High fidelity data means collecting every metric at one-second resolution without artificial limits on samples or retention, catching micro spikes that 60-second sampling misses.
+- Centralized observability creates a single point of failure plus egress and storage costs, while a distributed architecture can cut data transfer costs by up to 90 percent.
+- Specialized AI agents for reasoning, memory, planning and RAG-based runbooks will drive a new KPI: the share of routine incidents resolved without human intervention.
+
 ## How to cite this talk
 
 Shyam Sreevalsan, "The future of Observability - the next 10 years", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Shyam_Sreevalsan_observability_future_years

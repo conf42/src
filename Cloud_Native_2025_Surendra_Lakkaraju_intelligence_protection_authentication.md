@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=d4Nkmlfv9OQ
 
 Discover how cloud-native AI, real-time ML, and Bayesian networks slash fraud losses, boost accuracy to 95.2%, and cut false positives by 47%! Join us to explore scalable, AI-driven fraud prevention that keeps transactions fast & secure
 
+## Key takeaways
+
+- Static risk scoring cannot keep up with fraud such as the large rise in account takeover attacks; scoring should combine rule-based checks with machine learning in layered validation gates.
+- Device fingerprinting and network analysis can flag VPN use and bot activity within milliseconds, adding behavioral signals to transaction and merchant risk data.
+- Bayesian networks model probabilistic relationships between risk indicators, and reinforcement learning tunes thresholds with a reward balancing false positives, detection and customer satisfaction.
+- Because only a fraction of a percent of transactions are fraudulent, Borderline-SMOTE with adaptive synthetic sampling rebalances training data and improves minority-class detection.
+- Watch for model drift over sliding windows from one hour to 90 days, and roll out new detection models through parallel A/B evaluation groups.
+
 ## How to cite this talk
 
 Surendra Lakkaraju, "Cloud-Native AI for Fraud Prevention: Real-Time Risk Scoring with Machine Learning and Bayesian Networks", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Surendra_Lakkaraju_intelligence_protection_authentication

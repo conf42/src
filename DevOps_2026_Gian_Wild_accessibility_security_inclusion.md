@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7YMbQhtXQeU
 
 Many a security expert has been told that security may be compromised due to accessibility needs. Many an accessibility expert has been told accessibility must be reduced to allow for security. Gian Wild is here to tell you that they are wrong.
 
+## Key takeaways
+
+- PDFs are not a secure format: they are easy to doctor, while an HTML page in a CMS can prove its content never changed, as a 2018 City of Sydney dispute showed.
+- Every CAPTCHA, including Google reCAPTCHA, is inaccessible to some users; screen readers often look like bots and audio CAPTCHAs are distorted and play only once.
+- WCAG 2.2 criterion 3.3.8 Accessible Authentication bans cognitive function tests like remembering a password or solving puzzles unless an alternative or assistance exists.
+- Better bot protection includes multifactor authentication, simple human questions, honeypot fields hidden from everyone, server-side spam filters and form timestamps.
+- Accessible forms let users extend or turn off time limits, describe errors in text with correction suggestions, and confirm legal or financial submissions before finalizing.
+
 ## How to cite this talk
 
 Gian Wild, "Security and Accessibility can be friends!", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Gian_Wild_accessibility_security_inclusion

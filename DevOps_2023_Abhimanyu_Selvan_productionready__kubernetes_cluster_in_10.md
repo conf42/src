@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=PZbznVnPKqY
 
 In this demo, we shall see how to set up a Production-Ready Kubernetes Cluster using an extendable framework built around Argo CD. With many cloud-native solutions popping up daily, it can be pretty daunting for engineers to select the right technology stack. So shall we make it easy for them?
 
+## Key takeaways
+
+- A production-ready Kubernetes cluster needs more than Kubernetes: infrastructure, security, authentication, observability, and release tooling that must be chosen and integrated.
+- Kubernetes Bootstrapper uses Terraform to create a DigitalOcean cluster and container registry and installs Argo CD automatically as part of the same apply.
+- Argo CD's app of apps pattern, packaged as a Helm chart, lets one parent bootstrap app install child apps like cert-manager, Traefik, metrics server and the Trivy operator.
+- Apps are switched on or off with flags in the values file, and changes take effect only after being pushed to Git, which keeps Git the auditable source of truth.
+- Robusta adds the observability layer with a bundled Prometheus stack, Grafana dashboards and Slack notifications when something goes wrong in the cluster.
+
 ## How to cite this talk
 
 Abhimanyu Selvan, "Set Up a “Production-Ready” Kubernetes Cluster in 10 Minutes", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Abhimanyu_Selvan_productionready__kubernetes_cluster_in_10

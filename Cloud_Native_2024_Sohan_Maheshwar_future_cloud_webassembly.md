@@ -11,6 +11,14 @@ This talk illustrates the hype behind WebAssembly and why it may be the future o
 * What Wasm is, how it works and why its suited for Serverless - How one can get started with Wasm using open source frameworks
 * Live Demo
 
+## Key takeaways
+
+- Containers are provisioned for peak load while average use is far lower, so they sit idle and waste money, and serverless functions add cold starts of roughly 250 to 500 ms.
+- WebAssembly is a portable bytecode that runs in any compatible runtime such as Wasmtime, and WASI adds files, clocks and networking for server-side use while keeping a sandbox by default.
+- With the open source Spin CLI, spin new, spin build and spin up create and test a serverless Wasm app locally, and spin deploy pushes it to the cloud.
+- Wasm modules are tiny, about 2 MB for a Rust HTTP API, and start in about a millisecond, enabling far denser multi-tenant workloads than microVMs like Firecracker.
+- SpinKube runs Spin apps on Kubernetes through a containerd shim, a runtime class manager and a Spin operator, and the enterprise version ran 5,000 apps on one node.
+
 ## How to cite this talk
 
 Sohan Maheshwar, "The Future of the Cloud is WebAssembly", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Sohan_Maheshwar_future_cloud_webassembly

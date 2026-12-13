@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=VBNL7-Za-SM
 
 In this presentation, we will explore how to unlock agile efficiency by leveraging the power of DevOps and Git. Discover how integrating Git into your SDLC can streamline collaboration, enable effective version control, and facilitate continuous delivery
 
+## Key takeaways
+
+- DevOps only works on top of an agile culture of small requirements, small teams, fast customer feedback and quick releases; it rests on culture, automation, lean, measurement and sharing.
+- A version control system is not just for developers: once infrastructure, automation and security live as code in Git, every team can collaborate through the same workflow.
+- Continuous integration ends when code pulled from version control is compiled, tested and packaged as an artifact; continuous delivery then deploys that artifact to Kubernetes, Docker or VMs.
+- GitHub organizations can be managed as code with OpenTofu, Terraform or Pulumi via the GitHub API, creating template repositories, teams, access and branch protection rules in minutes.
+- Pin tool versions per repository with an asdf .tool-versions file and generate module documentation automatically with terraform-docs.
+
 ## How to cite this talk
 
 Jhonnatan Gil Chaves, "Unlocking Agile Efficiency: DevOps Speedup with GIT", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Jhonnatan_Gil_Chaves_agile_efficiency_git

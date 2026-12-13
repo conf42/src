@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3v0pNOqp3Bg
 
 Step into the future of cybersecurity with the talk on "Innovative Approaches to Security: Micro-Segmentation's Impact on Cloud Environments"! Discover how micro-segmentation revolutionizes cloud security. Don't miss out on unlocking the secrets to safeguarding the cloud infrastructure!
 
+## Key takeaways
+
+- Perimeter firewalls alone leave flat internal networks open to lateral movement; micro-segmentation isolates individual workloads so a compromised web server cannot reach the database tier.
+- Micro-segmentation policies should use identity and context, such as application type, workload tags and user roles, instead of IP addresses, so rules follow workloads as they move and scale.
+- Cloud-native controls like AWS security groups, Azure network security groups and Kubernetes network policies implement software-defined segmentation directly in the platform.
+- Roll out in phases: map application dependencies and flows, define policies from real traffic, run them in monitoring mode, then enforce on non-critical workloads first.
+- Over-segmentation breaks applications, so involve cross-functional teams, prefer dynamic over static rules, and review policies regularly to keep them aligned with the environment.
+
 ## How to cite this talk
 
 Venkata Nedunoori, "Innovative Approaches to Security: Micro-Segmentation's Impact on Cloud Environments", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Venkata_Nedunoori_security_segmentation_optimization

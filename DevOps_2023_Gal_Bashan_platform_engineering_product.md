@@ -14,6 +14,14 @@ In this session you will learn:
 - Who is the PPM? why is he important? How do I convince my head of product we need one?
 - Practices you can use to build a successful platform, and pitfalls to avoid.
 
+## Key takeaways
+
+- Only around 3 percent of organizations reached the DevOps ideal; most rebuilt the dev and ops silo under new names, first DevOps and then SRE, and platform teams risk doing the same.
+- Measure an internal developer platform on security, cost and developer experience, using cycle time, MTTR and above all developer attrition as signals.
+- Solve problems developers actually have: a tool for streaming Kinesis traces to laptops went unused because nobody needed it.
+- Interview developers, sit in retros and review recent root causes, then ship an MVP and iterate; a generic shared library built for six months was dropped by other teams within two weeks.
+- Treat the platform as a product led by a platform product manager, and make it useful enough that developers choose it instead of mandating it.
+
 ## How to cite this talk
 
 Gal Bashan, "Platform Engineering is all about product", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Gal_Bashan_platform_engineering_product

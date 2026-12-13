@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=tFC_xKIyB7g
 Hackers Know What You Have Running In Production. Do You?
 Over 80% of code used in enterprise applications comes from open source dependencies, but how much attention goes towards the provenance and security of those packages?
 
+## Key takeaways
+
+- Secure code is not enough: one component in a small project pulled 114 direct and indirect Maven dependencies seven layers deep, and SolarWinds showed builds can be tampered with after compilation.
+- Prevent dependency confusion attacks by configuring your artifact manager so internal package names resolve only from internal repositories, since public higher versions win by default.
+- Store every build artifact in a local artifact management system instead of relying solely on public registries; the left-pad removal broke React builds through transitive dependencies.
+- In Dockerfiles, pin base images and packages to exact versions or SHA digests, copy external install scripts in house, and avoid running as root, which 83% of observed containers still did.
+- Enforce least privilege, since about 90% of granted permissions go unused, scan libraries regularly, and keep a tested plan to patch and redeploy quickly when a vulnerability hits production.
+
 ## How to cite this talk
 
 Melissa McKay, "Addressing Security Concerns in Every Stage of the Software Supply Chain", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Melissa_McKay_addressing_security_concerns

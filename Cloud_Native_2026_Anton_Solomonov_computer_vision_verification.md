@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=SGM_iIqXock
 
 I will present a case study of designing and deploying a computer vision verification system for warehouse receiving in an industrial supply chain. The session focuses not only on detecting visually similar spare parts, but also on how the solution was embedded into an existing operational workflow under real production constraints. It covers the end-to-end design of an AI-assisted receiving process, including image-based verification, the use of catalog and technical reference data, and integration with warehouse operations. Special attention is given to confidence thresholds, exception handling, human-in-the-loop validation, service reliability, and the trade-offs between accuracy and throughput in a time-sensitive environment. Attendees will also see how the system was operated in practice, how user interaction was designed for warehouse personnel, and how the deployed solution improved receiving quality and operational consistency while reducing spare-parts mismatches by 99%.
 
+## Key takeaways
+
+- Frame an industrial AI project around the process, not the technology: the goal was to cut the chance of error exactly where receiving mismatches happen, not to implement AI.
+- Images alone could not tell apart near-identical spare parts that differ by a thread type or a millimeter, so verification combined photos with the expected SKU, catalog attributes, specifications and past error records.
+- Instead of a yes or no answer, the matcher returned a confidence level, the most likely part number, close alternatives and the features the operator should check.
+- Human-in-the-loop thresholds confirmed high-confidence matches, asked for extra checks at medium confidence and sent low-confidence cases to an exception flow, which also produced new training examples.
+- Keeping reference data, matching logic, workflow, exception handling and quality monitoring as separate components let the system scale with the catalog, and it cut receiving mismatches by 99 percent.
+
 ## How to cite this talk
 
 Anton Solomonov, "Building a Production Computer Vision Verification System for Warehouse Receiving", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Anton_Solomonov_computer_vision_verification

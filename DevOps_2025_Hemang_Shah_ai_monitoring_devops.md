@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=MWa-cUytkgQ
 
 Discover how human-AI collaboration is revolutionizing real-time IP monitoring! Learn to harness active learning and semi-automated workflows to reduce false positives, boost recall, and slash review times by 40%. This talk equips you with actionable strategies to protect IP
 
+## Key takeaways
+
+- Embedding-based search with models such as CLIP finds semantically similar images and text far better than keyword search for spotting IP infringement.
+- BERT and RoBERTa disambiguate trademarks in text, YOLO and vision transformers detect unauthorized logos in images, but models fail on brands they were never trained on and LLMs can hallucinate.
+- In active learning, domain experts review model outputs before action and their labels become a golden dataset to fine-tune the next model version, improving precision about 20% and recall about 25%.
+- Scale the human side by automating decisions in categories where the model is already accurate and routing only low-confidence categories to prioritized human review, offloading 40% of work at about 95% precision.
+- Run the ML side on auto-scaling cloud compute and store audit data in a cloud NoSQL database wired straight into the retraining pipeline.
+
 ## How to cite this talk
 
 Hemang Shah, "Optimizing Real-Time IP Monitoring with Human-Assisted AI: Transforming DevOps for Precision and Scalability", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Hemang_Shah_ai_monitoring_devops

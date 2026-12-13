@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=BG81dl4WGFA
 
 What do you do with all of the data coming out of your systems? Are you spending time diagnosing issues in your distributed systems without a good understanding of how your microservices are built? As system complexity increases, the ability to understand the sum of the outputs becomes more and more difficult and the volume of data about your services becomes overwhelming. Luckily, having an observability mindset when instrumenting your outputs and leveraging the right tool for your team can help you cut through the noise and identify key offenders in your system and resolve them quickly and efficiently. In this talk, we will discuss the differences between traditional performance monitoring and observability and how to understand how they can independently and together ensure the health of your team and keep your end users (and your developers!) happy and focused on the right things.
 
+## Key takeaways
+
+- Monitoring answers known questions such as average response time, while observability lets you ask new ones, like why only one customer is having a problem, using high-cardinality data.
+- Observability comes from 1960s control theory: how well a system's internal state can be inferred from its external outputs; monitoring is one part of it.
+- Collecting data alone does not make a system observable; logging everything builds an expensive dumpster of data that is hard to navigate.
+- Metrics suit alerting but lose the detail needed for diagnosis, distributed traces follow one request across services as spans, and logs are most useful when correlated with traces.
+- OpenTelemetry, the second most active CNCF project after Kubernetes, gives a vendor-agnostic standard; its collector can filter data and send it to several backends without swapping agents.
+
 ## How to cite this talk
 
 Sarah Morgan, "Observability vs. Performance Monitoring: What's the difference and why should I care?", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Sarah_Morgan_observability_vs_performance_monitoring

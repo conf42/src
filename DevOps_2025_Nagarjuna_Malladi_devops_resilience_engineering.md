@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=HWMwXMdrs50
 
 Discover how advanced Site Reliability Engineering (SRE) principles, combined with cutting-edge DevOps practices, can revolutionize system resilience and scalability. Learn real-world strategies in chaos engineering, AI-driven automation,
 
+## Key takeaways
+
+- In most large organizations engineers own both DevOps and SRE work: building CI/CD pipelines, deploying, then monitoring CPU, memory and disk of what they shipped.
+- Kubernetes keeps applications available during deployments by rolling pods one by one, while Terraform, Ansible or CloudFormation remove error-prone manual server changes.
+- Prometheus exporters can monitor URLs, certificate expiry, services and system performance, with Grafana visualizing the data and sending alerts to Slack, Webex, email or ticketing tools.
+- Capacity planning based on historical data doubles as cost management, answering why CPU or storage is scaling and where resources can be reused.
+- Automated remediation, such as restarting a full database while saving its error logs for later debugging, keeps services running until engineers fix the root cause.
+
 ## How to cite this talk
 
 Nagarjuna Malladi, "Shaping the Future of System Resilience: A DevOps Journey into Advanced Site Reliability Engineering", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Nagarjuna_Malladi_devops_resilience_engineering

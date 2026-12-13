@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=bi8kpDUQlUc
 
 DataOps principles go well in tandem with Data Lakehouse architectures, and both help in aligning stakeholders, managing change, and driving trust in data. Backing up our considerations with real-world examples, let's voice some actionable points for overcoming the common implementation challenges.
 
+## Key takeaways
+
+- Keeping all data in a single lake removes the hard copies between workflow steps and makes centralized metadata, orchestration, monitoring and access control possible.
+- Open table formats such as Iceberg or Delta Lake avoid vendor lock-in, perform well thanks to their binary layout and support ACID reads and writes.
+- Refining raw data through small, well-defined staging, intermediate and curated stages makes failures easy to locate, with dbt orchestrating the dependencies between models.
+- Instead of separate dev, test and prod copies, treat every table as production and roll out changes as versioned models (V2), communicating deprecations to downstream consumers.
+- Wide tables in the warehouse are intuitive for analysts and can query faster than joins, but need catalog, glossary and lineage metadata so duplicated metrics stay understandable.
+
 ## How to cite this talk
 
 Jorge Loaiciga-Rodriguez, "Bring your DataOps to the Data Lakehouse: What are the benefits and how to navigate the common challenges", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Jorge_LoaicigaRodriguez_dataops_lakehouse_challenges

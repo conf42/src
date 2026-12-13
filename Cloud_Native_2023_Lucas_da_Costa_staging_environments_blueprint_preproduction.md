@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=mcsXn-mWvjk
 In this action-packed talk, I'll show why today's "staging" is less than ideal and teach you simple yet effective strategies for smooth rollouts.
 From setting up stable pre-production environments to nailing testing, managing state, and collaborating with PMs and QA, I've got you covered!
 
+## Key takeaways
+
+- A single shared staging environment becomes a bottleneck: when it is down nobody can work, QA tests against dirty state, and designers see changes only after merge.
+- Let developers spin up pre-production environments on demand, backed by simple infrastructure abstractions and an embedded infrastructure expert or platform team.
+- Cap costs with a per-team resource pool and budgets, and match each environment's profile to its use: functional equivalence for development, scaled-down copies for validation.
+- Seed every new environment with a fake dataset generated from the production schema with a library like Faker, which removes PII and lets you test migrations safely.
+- Put preview environment links on each pull request, add alerting such as Prometheus and Alertmanager to Slack, and run synthetic and end-to-end tests against them continuously.
+
 ## How to cite this talk
 
 Lucas da Costa, "Designing Staging Environments: A Blueprint for Pre-production", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Lucas_da_Costa_staging_environments_blueprint_preproduction

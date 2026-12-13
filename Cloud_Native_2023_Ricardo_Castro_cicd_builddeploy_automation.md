@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=L5fnmRG9zdw
 
 Many organizations set up an automation server, build a few pipelines and advertise they’re doing CI/CD, failing to capitalize on its real value.
 
+## Key takeaways
+
+- Having a build server and pipelines is build and deploy automation, not CI/CD; CI/CD is the practice of integrating every developer's changes and delivering them to users at least daily.
+- Useful time targets: CI under 5 minutes, the whole CI/CD loop under 15 minutes, and DORA elite performers going from commit to production in under an hour.
+- Long-lived feature branches with pull request reviews make daily integration impractical, because each change waits on a reviewer and constant reviews interrupt the team.
+- Trunk-based development with short-lived branches predicts higher throughput, better stability and less burnout, and pair programming provides review while code is written.
+- Fluid pull requests are a middle ground: policies set up front decide which low-risk changes merge automatically and which critical ones need a named reviewer, even after merge.
+
 ## How to cite this talk
 
 Ricardo Castro, "CI/CD > Build/Deploy Automation", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Ricardo_Castro_cicd_builddeploy_automation

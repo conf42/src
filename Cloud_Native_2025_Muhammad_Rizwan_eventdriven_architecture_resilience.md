@@ -10,6 +10,14 @@ A deep dive into designing, deploying, and managing microservices in cloud-nativ
 
 This session will cover the journey from monolithic to microservices, best practices in cloud-native deployments, key architectural principles, and real-world case studies—offering a fresh and highly relevant perspective for the conference audience.
 
+## Key takeaways
+
+- Move from a monolith to microservices when the codebase becomes hard to manage, components need independent scaling, or continuous deployment is a priority.
+- Design services around single responsibility, loose coupling with high cohesion, an API-first approach and domain-driven boundaries.
+- Core building blocks are REST or gRPC for synchronous calls, Kafka-style queues for asynchronous events, service discovery, an API gateway and a database per service.
+- Start small by extracting one service at a time, automate CI/CD and testing, and design for failure with retries, circuit breakers and fallbacks.
+- Netflix and Uber moved to microservices to handle scale and agility, relying on Prometheus, Grafana and OpenTelemetry for observability.
+
 ## How to cite this talk
 
 Muhammad Rizwan, "The Evolution of Microservices Architecture in Cloud-Native Systems", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Muhammad_Rizwan_eventdriven_architecture_resilience

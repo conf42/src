@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=taqYbT7szhI
 
 SSH certificates are the most secure way of granting SSH access. However, they're not widely used. In this talk, you'll learn of the shortcomings of SSH keys, what SSH certificates are, how SSH certificates combat the shortcomings of SSH keys, and how you can start using SSH certificates right away!
 
+## Key takeaways
+
+- SSH keys never expire and cannot be revoked centrally, so keys of people who left the company keep working until someone removes them from every server's authorized_keys file.
+- Clicking yes on the unknown host fingerprint prompt is the trust on first use anti-pattern; host certificates signed by an SSH CA let clients verify servers instead.
+- An SSH certificate is a public key plus CA-signed metadata: type (user or host), key ID for logs, validity window, principals and extensions such as agent or port forwarding.
+- SSH certificates need their own SSH certificate authority, because OpenSSH uses a simpler format than X.509 and a TLS CA cannot issue them.
+- Issuing short-lived certificates, for example 16 hours for a workday, after an OIDC single sign-on login means removing a user from the identity provider ends their SSH access.
+
 ## How to cite this talk
 
 Linda Ikechukwu, "A better way to SSH: Introducing SSH certificates", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Linda_Ikechukwu_introducing_ssh_certificates

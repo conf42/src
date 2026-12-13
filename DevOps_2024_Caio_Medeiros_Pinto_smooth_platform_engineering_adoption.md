@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=pjwmSKQpV5g
 
 Enhance your chances of success by implementing three proven practices that address the current challenges associated with building and adopting a Platform team
 
+## Key takeaways
+
+- Platform teams, first described in Team Topologies, run the toolchain as an internal self-service product so stream-aligned teams can focus on their own product.
+- Without a platform team, teams in one company pick different tools for the same job, such as Jenkins versus Travis CI, and lose the chance to share fixes and lessons.
+- Customer-centric leadership means a platform lead with a design thinking mindset who maps internal users with empathy maps or personas and sets priorities from their real needs.
+- Practice what you preach: the platform team should use its own platform, track usage metrics, run usability tests and hold demo days and tech talks.
+- Form champions instead of hiring expensive experts: build T-shaped generalists with a deep owner per tool, backed by career paths, certifications, game days and chaos engineering sessions.
+
 ## How to cite this talk
 
 Caio Medeiros Pinto, "3 Practices to Ensure a Smooth Platform Engineering Adoption", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Caio_Medeiros_Pinto_smooth_platform_engineering_adoption

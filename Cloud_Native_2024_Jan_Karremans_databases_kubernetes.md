@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CnlvlA5jnh0
 
 You are not really crazy, are you? Running your beloved database in Kubernetes? This infrastructure is built to break, and my database should not break! What actually is this Cloud Native nonsense? The latest and greatest marketing gig, let’s get out our buzzword-bingo cards!
 
+## Key takeaways
+
+- Postgres is a multi-model data platform speaking relational and JSON document approaches, and its open source rise mirrors how Linux replaced proprietary Unix systems.
+- In cloud native delivery, continuous integration is harder than continuous delivery because the application must always be in a deployable state.
+- Agile development, microservices, DevOps with idempotent automation and CI/CD have matured past buzzwords, and DORA metrics measure deployment frequency and time to restore.
+- Modernise a monolith piece by piece, carving out specific functions such as a truck driver app for finding a loading bay, rather than switching to cloud native overnight.
+- The CloudNativePG operator, now a CNCF project, runs Postgres the Kubernetes way, handling high availability, switchover and day-two operations like a DBA in a box.
+
 ## How to cite this talk
 
 Jan Karremans, "Just don’t do it – Databases in Kubernetes", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Jan_Karremans_databases_kubernetes

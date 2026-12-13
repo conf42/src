@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ZbfvIL-IiQc
 
 LLMs like ChatGPT are revolutionizing DevOps by automating code reviews, enhancing CI/CD pipelines, and streamlining incident management. This session explores how LLMs boost efficiency, reduce errors, and transform workflows, while addressing challenges like data security and ethical considerations
 
+## Key takeaways
+
+- LLMs fit every DevOps phase: analysing historical data during planning, generating and reviewing code while coding, and automating test runs and deployments.
+- LLMs can generate infrastructure as code templates for Terraform and Ansible across AWS, Azure and GCP, making provisioning consistent and repeatable across environments.
+- Beyond writing code, LLMs can translate code between languages, produce boilerplate, and generate unit and integration tests to reduce bugs reaching production.
+- Analysing logs and metrics with LLMs enables predictive maintenance, flagging likely issues before they cause downtime.
+- An LLM-backed chatbot or knowledge base answers questions about code, systems and processes and keeps documentation current, which speeds onboarding and bridges dev and ops teams.
+
 ## How to cite this talk
 
 Ajay Krishnan Prabhakaran, "Leveraging LLMs in DevOps", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Ajay_Krishnan_Prabhakaran_llms_devops_strategies

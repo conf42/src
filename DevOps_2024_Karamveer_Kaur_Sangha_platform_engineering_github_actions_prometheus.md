@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=Nyj383NOXN0
 
 Dive into Platform Engineering with GitHub as we explore the inner workings of Bitovi's open-source "Deploy Prometheus" GitHub Action. Witness simplicity in action as we deploy Prometheus to a cloud provider using nothing but Bitovi's seamless GitHub Action. Then, we'll navigate the implementation details of the action repository itself to understand the behind-the-scenes magic which involves a brief overview on Bitovi's Commons framework, a catalog for IaC. In this talk, we'll show you how complex IaC deployments can be abstracted with GitHub Actions to provide a pleasing developer experience.
 
+## Key takeaways
+
+- Bitovi's open source Deploy Prometheus GitHub Action deploys Prometheus and Grafana to an AWS EC2 instance from a workflow that only passes AWS credentials, region, instance type and config paths.
+- Keeping Prometheus scrape targets and Grafana data sources in an observability folder of the deployment repository lets a simple commit to main trigger the whole deployment.
+- Bitovi's Commons framework, a wrapper around BitOps with Terraform and Ansible baked in as containers, merges the deployment and action repositories so users never install IaC tools themselves.
+- Wrapping complex infrastructure as code behind a GitHub Action with exposed inputs is a practical platform engineering pattern for a pleasant developer experience.
+
 ## How to cite this talk
 
 Karamveer Kaur Sangha, "Platform Engineering with GitHub Actions: A Prometheus Deployment Example", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Karamveer_Kaur_Sangha_platform_engineering_github_actions_prometheus

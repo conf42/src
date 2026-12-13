@@ -10,6 +10,14 @@ Do you remember the last time you faced a data anomaly in your data and could no
 In this session, I will talk about the problems of anomaly detection and how you can mitigate this problem by implementing Apache Pinot with the ThirdEye add-on. Thirdeye monitors your data in near real-time, detects anomalies, and gives insights and interactive root-cause analysis into why they are happening. I will explain the technology and what makes it unique and show a quick demo at the end of the lecture using live data.
 I wish to show other professionals in the data engineering field how you can leverage this Open Source technology to your advantage in order to achieve a high standard of data integrity and validation.
 
+## Key takeaways
+
+- A string-versus-long data type mismatch at 1 million events per second went unnoticed for 12 hours and lost about $10,000 of billing data, which real-time anomaly detection would have caught.
+- Apache Pinot is a real-time distributed OLAP store built at LinkedIn, serving about 200,000 queries per second with sub-second latency through pluggable indexes.
+- ThirdEye builds alerts from templates such as threshold, mean variance, percentage and absolute change rules, and lets you plug in your own detector algorithms.
+- ThirdEye's root cause analysis compares the anomaly window with a baseline in a heat map, and events for releases or holidays keep baselines from misleading you.
+- Anomalies can be routed to email, Slack or webhooks through subscription groups, and user feedback marking false anomalies refines the results.
+
 ## How to cite this talk
 
 Yoav Nordmann, "Anomaly Detection with Apache Pinot & ThirdEye", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Yoav_Nordmann_anomaly_detection_apache_pinot_thirdeye

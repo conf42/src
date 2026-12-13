@@ -16,6 +16,14 @@ The session will also highlight the role of engineers and technical advisors who
 
 Attendees will gain insight into how AI assisted operations can support DevOps and database teams by improving troubleshooting workflows, strengthening observability, and enabling more responsive cloud governance in Azure environments.
 
+## Key takeaways
+
+- Copilot in Azure combines large language models with control plane data, ARM configuration and real-time telemetry, so answers are grounded in your actual resources rather than generic documentation.
+- Ask questions such as which SQL databases run above 80% DTU utilization or why an App Service returns 503 errors, and get a synthesized diagnosis instead of searching across portal blades.
+- For database teams, Copilot can analyze slow queries and missing indexes without parsing Query Store or DMV output, and audit firewall rules, encryption, backup retention and geo-redundancy.
+- Engineers keep the recommendations trustworthy by validating telemetry mappings, reviewing outputs, authoring troubleshooting runbooks and feeding real-world results back into grounding.
+- Copilot shows the telemetry behind each conclusion and never runs destructive or irreversible actions on its own, leaving the final decision with the engineer.
+
 ## How to cite this talk
 
 Sampath Rao Madarapu, "AI Assisted Azure Ops with Copilot for Diagnostics and Resource Control", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Sampath_Rao_Madarapu_azure_cloud_monitoring

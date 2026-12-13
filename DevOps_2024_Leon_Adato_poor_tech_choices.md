@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=pP9yZZrHqUI
 
 Watching your technology choice go down the drain—because of broken promises, vendor implosion, or obsolescence—can feel like a career-ending experience. But in my experience, there's usually a lot of good that comes out of those seemingly bad tech choices
 
+## Key takeaways
+
+- Some choices really are bad: having no backups, treating replicas, mirrors or RAID as backups, and moving fast and breaking things in production instead of a test environment.
+- Skills from seemingly dead-end technology carry forward: learning vi opened a Unix job, and WordPerfect reveal codes made HTML easy to pick up later.
+- Struggling with a poorly integrated monitoring stack teaches lasting lessons about integration, data types, transforms and how a tool's underlying architecture limits what it can do.
+- When a change breaks production, own it immediately and stay to help; trying to hide a mistake fails because there is always a log file.
+- Technical fear of missing out causes hesitation, but working with the technology available now offers more opportunity than waiting for the next thing.
+
 ## How to cite this talk
 
 Leon Adato, "Looking Back at a Lifetime of Poor Tech Choices", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Leon_Adato_poor_tech_choices

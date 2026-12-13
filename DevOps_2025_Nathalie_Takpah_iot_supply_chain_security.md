@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wKWFDJtOzpk
 
 The growing adoption of the Internet of Things (IoT) in supply chain operations through smart devices, sensors, and connected logistics systems has transformed efficiency and transparency. What are the the risk involve and how are these mitigated? This is the focus of my talk.
 
+## Key takeaways
+
+- IoT transforms supply chains through RFID and GPS shipment tracking, sensor-equipped warehouse shelves for automated inventory, temperature logging for pharmaceuticals and predictive machine maintenance.
+- Companies surveyed reported IoT improving operational efficiency by about 45%, productivity by over 30% and cutting downtime by 27%.
+- Billions of non-standardized connected devices widen the attack surface, as shown by the SolarWinds backdoor in 2020 and the 2016 Mirai botnet attack on cameras and routers.
+- Protect IoT supply chains with a zero trust approach: assume every device may be compromised, enforce strict access control, encrypt endpoints and keep devices updated.
+- Security has to be funded alongside innovation, with vendors collaborating on secure design, AI-based anomaly detection and shared threat intelligence across the industry.
+
 ## How to cite this talk
 
 Nathalie Takpah, "The Impact of Internet of Things on Supply Chain Cyber security", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Nathalie_Takpah_iot_supply_chain_security

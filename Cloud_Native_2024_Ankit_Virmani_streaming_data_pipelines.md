@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-OeCrQNpaYI
 
 The talk will focus on the considerations while designing a scalable and reliable streaming data platform and how it is different from batch data platforms. Unbounded datasets present very different challenges from bounded data processing, and this session would focus on addressing those.
 
+## Key takeaways
+
+- Streaming data arrives late and out of order, so event time differs from processing time and you must trade correctness against completeness, unlike bounded batch data.
+- Watermarks mark completeness, triggers decide when a window's results are emitted, and accumulation mode decides whether panes add up or only the final result counts.
+- Apache Beam expresses what is computed, which event-time window applies (fixed, sliding or session), and how late data is allowed through triggers.
+- Streaming infrastructure should support in-flight horizontal and vertical autoscaling and dynamic work rebalancing, since the stream cannot be stopped to resize.
+- Prefer CombineByKey over GroupByKey to cut shuffle, cap retries and send failures to a dead letter queue, and size files between 100 MB and 1 GB.
+
 ## How to cite this talk
 
 Ankit Virmani, "Designing streaming data pipelines: Best Practices and Considerations", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Ankit_Virmani_streaming_data_pipelines

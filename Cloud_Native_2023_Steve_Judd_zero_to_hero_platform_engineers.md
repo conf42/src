@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=z_CuM68jIHM
 
 Zero trust is hard but important; part of the answer is shifting security left into the application lifecycle. Sounds good in theory but devs have their own challenges. All is not lost though, as I will explain in this talk about Zero Trust, Kubernetes, automation and the rise of the Platform Team.
 
+## Key takeaways
+
+- Zero Trust means default deny: never trust, always verify every request using identity, least privilege and contextual signals such as the request's location.
+- Every machine, pod and workload needs its own X.509 certificate identity, and at cloud native scale issuing, renewing and revoking them must be automated.
+- Kubernetes already offers granular RBAC, network policies through a capable CNI, and Pod Security admission to block pods that lack the required constraints.
+- cert-manager, service meshes like Istio and Linkerd for mutual TLS, and policy admission controllers like Kyverno and Gatekeeper extend Zero Trust in clusters.
+- Security teams should define the policies while platform engineers, who already own the Kubernetes tooling and automation, implement and enforce them.
+
 ## How to cite this talk
 
 Steve Judd, "From zero to hero: how platform engineers are Zero Trust rainmakers", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Steve_Judd_zero_to_hero_platform_engineers

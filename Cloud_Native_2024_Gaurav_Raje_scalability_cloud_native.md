@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Bd9M3CkJbVU
 
 I'll show you how to maximize scalability on AWS through well-designed systems. I will discuss the right questions to ask before designing systems. You'll learn to match the right AWS service to the right job and accept trade-offs, thus building a reliable, efficient, and flexible data system.
 
+## Key takeaways
+
+- Of efficiency, scalability, availability, security, cost and simplicity, a system can realistically optimize only three or four, so an architect must choose the trade-offs.
+- Efficiency gets more out of the same resources, while scalability adds resources, and scaling out usually costs simplicity and money.
+- Vertical scaling needs no code change and suits early stages but hits instance limits, while horizontal scaling requires an application redesigned to benefit from extra servers.
+- Auto Scaling triggers on metrics like 90% CPU reduce over- and under-provisioning, but they add logic and still scale in steps.
+- Pick Aurora's mode by demand shape: fixed capacity for flat load, scheduled auto scaling for predictable peaks like lunchtime, and serverless for unpredictable bursts.
+
 ## How to cite this talk
 
 Gaurav Raje, "Scalability and Cloud Native Architecture on AWS", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Gaurav_Raje_scalability_cloud_native

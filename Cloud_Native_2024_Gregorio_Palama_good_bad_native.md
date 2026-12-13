@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=HMME5H4VH2Y
 
 Come discover my personal journey in the native compilation of a JVM-based application. We will see the good things, as well as the pains, the struggles, and some of the ways I've found to be effective to solve difficult moments.
 
+## Key takeaways
+
+- A simple Spring Boot app started in about 6.6 seconds on the JVM but in about 0.8 seconds once compiled with GraalVM Native Image, using less memory too.
+- The HotSpot JVM warms up through tiered compilation from the interpreter to the C1 and C2 JIT compilers, while Native Image compiles everything ahead of time.
+- Native Image builds take much longer and more resources, because points-to analysis, initialization and heap snapshotting loop until nothing new is found.
+- Reflection and dynamic proxies break the closed-world assumption, so run the GraalVM tracing agent during end-to-end tests to generate reachability metadata.
+- Missing metadata compiles fine but fails at runtime, so always test the native executable, avoid shaded libraries and exclude duplicate logging implementations.
+
 ## How to cite this talk
 
 Gregorio Palama, "The good, the bad, the native", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Gregorio_Palama_good_bad_native

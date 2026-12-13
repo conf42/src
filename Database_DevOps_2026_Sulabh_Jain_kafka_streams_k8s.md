@@ -16,6 +16,14 @@ The session also addresses operational challenges including distributed data con
 
 Attendees will gain a research-backed roadmap for modernizing legacy insurance platforms into scalable, resilient, DevOps-driven cloud-native systems.
 
+## Key takeaways
+
+- Give each insurance domain, such as policy, claims and billing, its own service and database, so claims can scale during a catastrophe and a billing outage never blocks policy issuance.
+- On Kubernetes, horizontal pod autoscaling absorbs claim spikes, pod disruption budgets enable zero-downtime maintenance, and StatefulSets with persistent volume claims run databases safely.
+- Replace synchronous calls with events: claims intake publishes to Kafka and fraud scoring consumes at its own pace, backed by dead letter queues, sagas and circuit breakers.
+- Keep infrastructure in Terraform, Pulumi or CloudFormation next to application code, with policy-as-code checks from OPA or Checkov, so regulators get a full change history from Git.
+- Modernize incrementally with the strangler fig pattern: build CI/CD, IaC and observability first, then extract high-pain domains, add a service mesh, and finally tune autoscaling and SLOs.
+
 ## How to cite this talk
 
 Sulabh Jain, "Cloud-Native Core Systems: Database & DevOps for Insurance", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Sulabh_Jain_kafka_streams_k8s

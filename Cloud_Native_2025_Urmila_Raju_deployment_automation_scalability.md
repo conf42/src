@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7OejCRpNfI0
 
 When applications grow big and distributed, having control over the app-code and infrastructure is challenging; especially with tightly coupled app code in Cloud native services (Example: AWS Lambda). In this session, learn to optimize deploying and running Cloud native applications, using AWS SAM.
 
+## Key takeaways
+
+- AWS SAM is built on CloudFormation, so new AWS features reach it immediately, while platform-agnostic tools like Terraform or the Serverless Framework can lag behind.
+- A few lines of SAM template with built-in policy templates create a Lambda function, API Gateway, DynamoDB table and a least-privilege IAM role, instead of writing every CloudFormation resource by hand.
+- sam local generate-event and sam local invoke run Lambda in a local Docker container with simulated API Gateway events, so code is tested before any deployment.
+- Export an existing REST API from the API Gateway console as OpenAPI YAML with extensions and reference it in the SAM template, parameterizing credentials and the Lambda URI instead of hard-coding them.
+- sam sync pushes code and Step Functions changes to a dev environment without a full deployment, while sam pipeline bootstrap sets up roles, buckets and a GitHub Actions workflow for staging and production.
+
 ## How to cite this talk
 
 Urmila Raju, "Streamline your Cloud Native Application Deployment using AWS SAM", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Urmila_Raju_deployment_automation_scalability

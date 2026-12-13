@@ -25,6 +25,14 @@ Production impact:
 
 The session also covers trade-offs such as hot-key amplification, load imbalance, and fallback strategies when deterministic routing is not ideal.
 
+## Key takeaways
+
+- When P99 latency jumped from 12 ms to 47 ms at peak, adding nodes made it slightly worse, because most of the time went to metadata lookups, cross-node coordination and locks, not execution.
+- Route each transaction by hashing the same partition key the database uses, with consistent hashing and virtual nodes so adding or removing a node remaps only a small part of the keyspace.
+- Pair deterministic routing with thread-to-node affinity and a dedicated connection pool per worker; a shared pool performed worse than the single-threaded baseline under load.
+- Production latency ran about 15 ms above staging because of CPU throttling in burstable QoS; setting CPU requests equal to limits for guaranteed QoS stabilized tail latency.
+- The changes cut P50 from 18 to 8 ms, P95 from 34 to 14 ms and P99 from 47 to 19 ms on the same hardware, but hot partitions and leaseholder moves still need fallback routing.
+
 ## How to cite this talk
 
 Ritvik Pandya, "Database DevOps at Scale: Deterministic Routing, Data Locality, and Performance Gains", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Ritvik_Pandya_monitoring_telemetry_reliability

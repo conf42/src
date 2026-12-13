@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Hm1Ygav56zw
 
 Load test as code is a type of performance test checking the upper limits of your system by subjecting it to extreme load conditions. Using automated pipelines, a load test can be further improved to simulate real-world scenarios, as traffic can be forced upon multiple servers (with different IPs)
 
+## Key takeaways
+
+- JMeter, Locust and Gatling offer similar features, so the choice can rest on team preference and familiar languages; this team chose Gatling.
+- A Gatling project sets simulation and resource directories in its config file, feeds test data such as credentials from resource files, and defines scenarios with HTTP calls, headers, expected results and open or closed user injection.
+- Running the load test as parallel GitHub Actions jobs spins up multiple runners with different IP addresses, simulating distributed real-world traffic better than one heavy client.
+- Workflow inputs and simple sed edits select the simulation and target environment automatically, and the Gatling HTML report is uploaded as a workflow artifact.
+- Design load tests to approach the system's breaking point or mirror production data, and consider scheduled runs with heavier traffic at peak hours.
+
 ## How to cite this talk
 
 Kaye Alvarado, "Load Testing from Multiple Clients with a Pipeline", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Kaye_Alvarado_loadtesting_pipeline

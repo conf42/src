@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EtYzkNFOBqI
 
 This talk explores how agentic AI can be applied to build enterprise-ready CI/CD pipelines that are faster, safer, and easier to operate at scale. Chinmay will walk through how autonomous agents can make decisions across build, test, and deployment workflows, reducing manual intervention while improving reliability and governance. Attendees will gain a practical view of how AI-driven automation fits into modern CI/CD platforms and what it takes to move from experimental pipelines to production-grade delivery systems.
 
+## Key takeaways
+
+- About 80 percent of SDLC failures happen after code is written, and AI-generated code makes the delivery pipeline the bottleneck for testing, security and deployment.
+- An enterprise-ready pipeline is scalable, secure and compliant: SAST and DAST at every stage, artifact provenance, rotated secrets, audit trails and mapping to HIPAA or SOC 2.
+- Context engineering beats prompt engineering: AI with access to enterprise policies, templates and infrastructure builds compliant pipelines by design, not by user skill.
+- For DevOps, a hybrid knowledge graph works best: extract services, users and incidents, enrich with owners and versions, link dependencies, and feed in unstructured docs via RAG.
+- Treat AI as an extension of the user for RBAC, so it can never deploy where the user cannot, and tag everything it generates so audits can tell AI work apart.
+
 ## How to cite this talk
 
 Chinmay Gaikwad, "Building Enterprise-ready CI/CD Pipelines using Agentic AI", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Chinmay_Gaikwad_cicd_agentic_ai

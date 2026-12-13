@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=PENXyuvfKVA
 
 Microservices are redefining scalability, agility, and innovation—are you keeping up? Learn how industry leaders deploy 23x faster, cut MTTR by 92%, and push updates every 11.7 seconds. This talk reveals the secrets to mastering microservices at scale. Future-proof your architecture now!
 
+## Key takeaways
+
+- Teams moving to microservices report 23 times more frequent deployments, 65% fewer production failures and a 92% improvement in mean time to recovery.
+- Netflix runs over 900 microservices to deliver about 167 million streaming hours a day, showing how independent services scale.
+- Migrate in three steps: audit the architecture for bottlenecks and dependencies, define service boundaries and API contracts, then transform low-risk, high-impact services first.
+- Back each migrated service with monitoring, automated testing and CI/CD pipelines so changes ship continuously without maintenance windows.
+- One e-commerce platform cut deployments from 48 hours to 15 minutes and grew from 1,000 to over 50,000 concurrent users with 200 ms page loads after migrating.
+
 ## How to cite this talk
 
 Abdul Hameed Mohammed, "Microservices at Scale: Unlocking Agility, Resilience, and Continuous Innovation", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Abdul_Hameed_Mohammed_microservices_scalability_innovation

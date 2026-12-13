@@ -17,6 +17,14 @@ Flexible to hook to any Business intelligence tool (based on customer needs)
 Moreover, Existing tools prevailing in the market are SURVEY/QUESTIONAIRE based on the annual entries.
 Juan and Sandeep will explain the challenges, opportunities, and benefits identified when introducing this DevSecOps assessment practice implemented at the enterprise level around the globe and the set of KPIs calculated automatically by the tool.
 
+## Key takeaways
+
+- Survey-based DevSecOps maturity assessments rely on manual effort across many data sources; DATA HOOK instead calculates metrics automatically through the APIs of tools teams already use, such as JIRA.
+- The tool was built cloud based, technology and industry agnostic, and configurable to any DevOps, code quality or security testing tool with standard APIs.
+- Benchmarks compare business units and teams while keeping each group's data anonymized, and error reports explain why an application's data is missing from the dashboard.
+- At Zurich more than 200 applications from twelve business units were onboarded, with onboarding automated through Azure Pipelines and no manual intervention.
+- Lead time to market KPIs decreased by 9 percent over nine months after continuous, automated measurement replaced manual metric collection.
+
 ## How to cite this talk
 
 Sandeep Panghal and Juan Antonio Conde, "Automated DevSecOps maturity Assessment using Next-gen Technologies", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Sandeep_Panghal_Juan_Antonio_Conde_automated_devsecops_maturity_assessment_nextgen

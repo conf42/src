@@ -21,6 +21,14 @@ You’ll learn how to:
 
 Whether you're replatforming to the cloud, rebuilding APIs, or evolving a monolith into microservices, this session will give you a practical roadmap to reduce risk while accelerating delivery.
 
+## Key takeaways
+
+- Migrations fail through big-bang cutovers that bundle UI, pipeline and service changes, forward-only paths with no rollback, and no control over the blast radius.
+- Ramp a migration in stages from internal users to test accounts to a small slice such as 1% or one region, measuring at every step and scaling back a stage rather than killing the release.
+- Measure from the point of change instead of monitoring the whole system: a 2% error rate lost in production noise can show up as 40% for the newly migrated traffic.
+- Split used a routing flag to move ingestion from a sequential batch job to a streaming pipeline, cutting cost about 80% and processing time from 10 hours to 15 minutes with zero customer impact.
+- Treat each flag as code: test every state including the default fallback, keep staging, production and DR flag definitions in sync, give each flag a clear owner, and remove stale flags.
+
 ## How to cite this talk
 
 Ryan Vila, "Beyond the Toggle: Feature Flags as Your Cloud-Native Migration Safety Net", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Ryan_Vila_feature_flags_migration

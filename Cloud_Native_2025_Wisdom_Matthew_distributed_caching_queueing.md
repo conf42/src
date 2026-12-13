@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=9Bzj3ItW1qw
 
 Learn how to supercharge your backend with distributed caching and queueing! Handle traffic spikes, slash latency, and scale gracefully in the cloud. Perfect for any developer seeking practical performance boosts—no microservices required.
 
+## Key takeaways
+
+- In the cache-aside pattern the server checks the cache first and, on a miss, reads the database and writes the result back, so frequent reads are served from memory instead of disk.
+- Sharding splits cache keys across nodes, for example by key range, so adding nodes adds memory: three 5 GB nodes give 15 GB of cache.
+- Replication with a primary node for writes and geo-distributed secondaries for reads gives fault tolerance and lower latency by routing users to the nearest cache node.
+- Prefer the sharding and replication built into the caching system, such as Redis Cluster, or managed services like Amazon ElastiCache and Google Cloud Memorystore, over building it in application code.
+- Message queues decouple slow work like PDF receipts and emails from the user request, and partitioned brokers such as Apache Kafka scale by adding partitions as load grows.
+
 ## How to cite this talk
 
 Wisdom Matthew, "Distributed Caching & Queueing in the Cloud", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Wisdom_Matthew_distributed_caching_queueing

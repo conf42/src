@@ -18,6 +18,14 @@ By the end of the session, participants will gain a clear understanding of when 
 
 Aleksander’s expertise in designing scalable, high-performance systems makes him uniquely qualified to discuss this topic. His ability to translate complex technical ideas into actionable insights ensures that the audience will leave with valuable takeaways applicable to their work in DevOps.
 
+## Key takeaways
+
+- A single std::mutex around a shared container serialises all operations, so under heavy load threads in the pool spend more and more time waiting for the lock.
+- A readers-writer lock using std::shared_mutex with std::shared_lock lets reads run concurrently, which works well for read-heavy workloads but brings no benefit when writes dominate.
+- For write-heavy caches keyed by user ID, split the container into a fixed number of shards, each with its own mutex, and route keys with a modulo function to spread active users evenly.
+- The shard array itself needs no extra synchronization because the shard maps always stay at the same addresses; only each shard needs its own lock.
+- Benchmarks showed sharding nearly eliminated lock waiting at about 2,000 writes per second, gains plateaued around the machine's concurrency, and at low load a simple mutex was enough, so avoid premature optimization.
+
 ## How to cite this talk
 
 Aleksander Iskhakov, "Unlocking Efficiency: Sharded Synchronization in High-Frequency Write-Heavy Systems", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Aleksander_Iskhakov_sharded_synchronization

@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=OdioqPcklag
 Unlock the full potential of Apache Airflow with 4 game-changing tricks. From CSV-based DAGs to event-driven workflows, Aliaksandr reveals the keys to supercharge your data engineering experience.
 Don't miss out!
 
+## Key takeaways
+
+- A DAG factory reading a CSV file can generate one Airflow DAG per entity with its own IDs and start date, so adding a pipeline is one config line and data validation picks it up automatically.
+- When near-identical pipelines start needing many special cases, a DAG factory turns into a spaghetti of if conditions and separate DAGs become clearer.
+- Letting non-engineers define pipelines in a shared Google Sheet removes deployments, but validate the sheet data into a local file first, keep API calls fast, and alert on errors so bad input cannot crash the scheduler.
+- DAGs can be generated from Airflow connections with a common prefix by querying the metadata database with SQLAlchemy, keeping credentials out of config files; back up that database.
+- For low-volume events, Pub/Sub can trigger a Cloud Function that starts an unscheduled DAG through the Airflow API, avoiding once-a-minute polling runs that bloat the metadata database.
+
 ## How to cite this talk
 
 Aliaksandr Sheliutsin, "4 Tricks That Help You Leverage Your Airflow Pipelines", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Aliaksandr_Sheliutsin_leverage_airflow_pipelines

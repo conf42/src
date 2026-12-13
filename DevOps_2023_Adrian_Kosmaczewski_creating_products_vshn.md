@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=k62u_Adl0jE
 
 Since 2014, our slogan at VSHN has been _The DevOps Company_. Following that ethos, VSHN applies all of its DevOps, Agile, and Sociocracy practice to creating our services and products. How to take into account diverging opinions during product development? How to match ethical business practices with market needs? How can a company be respectful of its employees and profitable simultaneously? Is there a working alternative to hierarchies? In this session, you will discover how DevOps shaped all our decisions, from idea to market. In particular, we will describe the challenges, processes, and decisions we took while creating our latest product, "APPUiO Cloud."
 
+## Key takeaways
+
+- VSHN built APPUiO Cloud on OpenShift 4 in about six months, from spring 2021 to a public launch that autumn, and retired the older APPUiO Public within a year.
+- Start a new product with written documentation agreed by everyone, from product owners to the engineers who will run it, so asynchronous teams share one source of truth.
+- Structure the team first and let the architecture mirror it: embrace Conway's law instead of fighting it.
+- Keep everything as code in git, including Kyverno security policies, infrastructure and docs built with Antora, and use Project Syn GitOps to push changes to many clusters at once.
+- A CPU request pricing flaw found after launch was fixed openly, with clear communication and updated docs, and no customer was lost.
+
 ## How to cite this talk
 
 Adrian Kosmaczewski, "Creating Products through DevOps: The Story of VSHN", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Adrian_Kosmaczewski_creating_products_vshn

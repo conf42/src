@@ -28,6 +28,14 @@ Attendees will learn:
 - The operational trade-offs of running databases in Kubernetes
 - Practical lessons from a month-long real-world experiment
 
+## Key takeaways
+
+- When the primary pod was deleted, the CloudNativePG operator promoted the most up-to-date replica and restored a healthy three-instance cluster in about 11 seconds with no human help.
+- Draining a node failed over cleanly, but the evicted replica sat pending for 26 minutes because its PVC was bound to local storage on the cordoned node; plan storage topology before draining.
+- The operator stayed silent as disk use climbed from 64% to 90%, so set your own disk alerts at 70, 80 and 90 percent and keep a runbook for disk-full recovery.
+- A replica that fell about 102 MB behind went unnoticed because the operator watches pod health, not PostgreSQL replication lag, which you must monitor separately.
+- Enable WAL archiving at cluster creation: a base backup to S3 with Barman finished in 8 seconds, but point-in-time recovery failed because WAL segments were never archived.
+
 ## How to cite this talk
 
 Amarachi Iheanacho, "Can a Kubernetes Operator Replace a DBA? A 30-Day Experiment", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Amarachi_Iheanacho_postgres_k8s_tuning

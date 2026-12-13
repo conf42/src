@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=k6p-V-2asDQ
 
 So you decided to use PowerShell and other tools to automate tasks in your cloud platform? Are you sure this automation is secured properly and not causing any more attack surfaces for malicious actors? In this talk I will cover different ways of automating your cloud platform and risks involved with these techniques. I will go over topics like authentication, secrets, auditability and more. I’ll also show situation I encountered in the field and how these were fixed to provide more confidentiality, integrity and availability. So if you want to learn to automate your cloud platform with a zero trust policy, then join this talk! Afterward you will know common mistakes and how to avoid them while also being capable of setting up proper automation in the cloud!
 
+## Key takeaways
+
+- Use managed identities for scripts running on VMs, Azure Automation runbooks and Azure Functions so automations authenticate without stored credentials.
+- Store the last successful run timestamp in Azure Key Vault and query from that checkpoint, so a failed run does not silently skip an hour of data and scripts stay stateless.
+- Send traces from PowerShell scripts to Application Insights with the Telemetry Helper module to get alerts, dashboards and run durations almost for free.
+- Webhook URLs and Azure Function keys are secrets: keep them in Key Vault rather than in code, issue separate function keys per consumer, and rotate any that leak.
+- Put Azure API Management in front of a Function App with a validate-JWT policy to require user or service principal authentication instead of a shared API key.
+
 ## How to cite this talk
 
 Leo Visser, "Secure your cloud automation", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Leo_Visser_cloudarchitecture_infra_design

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=R41O6K9sVgk
 
 This presentation is explicitly crafted for developers aiming to unlock the full potential of AI in their long-term software development endeavors. It lays a comprehensive roadmap for integrating cutting-edge AI technologies into your development processes
 
+## Key takeaways
+
+- Effective prompting needs clear instructions, specific criteria, the desired format such as JSON, and often a persona like an experienced software architect to shape the answer.
+- ChatGPT keeps conversation context, so follow-ups like make it shorter or a presentation outline for the first principle build on earlier answers without restating them.
+- GitHub Copilot reads surrounding code and comments to suggest completions, explain selected code, write unit tests and generate sample data, but gives generic output in projects with little context.
+- Integrate AI tools gradually: try them on small projects first, check they fit the team's expertise and existing systems, and apply quality control to every output.
+- Use AI to enhance rather than replace developer skills, while addressing data privacy, bias, security risks and the environmental cost of scaling AI infrastructure.
+
 ## How to cite this talk
 
 Mihaela-Roxana Ghidersa, "AI Integration for Developers: Leveraging ChatGPT and Copilot in Your Long-Term Projects", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_MihaelaRoxana_Ghidersa_integration_leveraging_chatgpt

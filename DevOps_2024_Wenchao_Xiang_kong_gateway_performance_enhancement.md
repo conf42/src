@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=K8RtsZE6A0A
 
 Kong Gateway is a robust and flexible open-source API gateway that empowers organizations to efficiently manage, secure, and optimize their APIs. Join us as we uncover the key aspects of Kong in this presentation, exploring the core platform’s capabilities, performance improvements and extended features that can revolutionize your organization. Navigate through our latest enhancements in core functionalities and components to witness how Kong significantly improves scalability and boosts overall efficiency. Engage in this enlightening session that goes beyond the basics, we offer in-depth insights into Kong’s continuous evolutions. Whether you’re new to Kong or looking to maximize its potential, this talk delivers actionable insights for leveraging Kong’s capabilities and achieving transformative results.
 
+## Key takeaways
+
+- The Prometheus plugin in Kong 3.4 cut P99 latency with large route counts by pooling temporary tables, yielding the CPU in hot paths and replacing functions LuaJIT cannot compile.
+- The rate limiting plugin buffers counters in an in-memory batch queue and flushes them to external storage asynchronously at a configurable sync rate instead of on every request.
+- The expression-based ATC router written in Rust, with smarter conditional rebuilds, reduced P99 latency from 1.5 seconds to 0.1 seconds in a test with 10,000 routes.
+- Moving configuration from shared memory to LMDB lowered memory use and added transactional storage, and a pure Lua publish-subscribe event library removed shared memory lock overhead between workers.
+- Daily benchmarks on dedicated bare metal compare results statistically to catch regressions, then flame graphs pinpoint the cause; for large payloads, raise the request and response buffer sizes to avoid disk buffering.
+
 ## How to cite this talk
 
 Wenchao Xiang, "Elevating Excellence of Kong Gateway: Performance Enhancement and Best Practices", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Wenchao_Xiang_kong_gateway_performance_enhancement

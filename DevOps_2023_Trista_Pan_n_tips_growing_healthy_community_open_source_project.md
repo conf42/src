@@ -14,6 +14,14 @@ Takeaways:
 3. Career development advice for women in tech.
 4. Tips for starting an open source oriented company, from bootstrapping to raising capital.
 
+## Key takeaways
+
+- A healthy open source community can be judged by code quality, license and copyright, documentation and articles, a place for feedback and issues, and above all the number of people involved.
+- Apache ShardingSphere grew from zero GitHub stars to more than 17,000, with over 400 contributors and 15 releases, under the commercially friendly Apache license.
+- A project grows when it solves real production problems for many people and keeps evolving with trends such as moving to Kubernetes and the cloud; abandoned Apache projects end up in the Attic.
+- Besides user documentation, write community documentation on how to get involved and raise a first pull request, plus a code of conduct and contribution rules that keep the code base consistent.
+- Keep communication open and give contributors a visible growth path from user to contributor, committer and PMC member, recognized through votes and swag.
+
 ## How to cite this talk
 
 Trista Pan, "N tips for growing a healthy and active community around your open source project", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Trista_Pan_n_tips_growing_healthy_community_open_source_project

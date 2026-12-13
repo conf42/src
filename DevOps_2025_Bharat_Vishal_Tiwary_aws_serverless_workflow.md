@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=0hCOhzauffo
 
 The talk will cover micro-service orchestration, focusing on designing systems for performance and scalability. We’ll discuss best practices for developing complex workflows with tools like AWS Step Functions and Lambda. Join me in unlocking the potential of serverless workflow orchestration.
 
+## Key takeaways
+
+- Orchestration uses a central service to coordinate microservices with explicit control and centralized error handling, while choreography relies on an event broker and needs distributed error handling.
+- AWS Step Functions Standard workflows run up to a year with exactly-once execution for long, non-idempotent flows like human approvals; Express workflows run up to five minutes at high volume for idempotent tasks.
+- Combine both workflow types: a Standard parent can call Express children synchronously, but an Express workflow cannot start a Standard one.
+- Amazon States Language sets no default timeout, so add TimeoutSeconds, use HeartbeatSeconds for task-token callbacks, and split errors into retriable and non-retriable categories.
+- Pass large payloads as S3 ARNs instead of inline data, keep Lambda tasks idempotent, and watch CloudWatch metrics such as throttled transitions, execution duration and task failures.
+
 ## How to cite this talk
 
 Bharat Vishal Tiwary, "Serverless Workflow Orchestration on AWS", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Bharat_Vishal_Tiwary_aws_serverless_workflow

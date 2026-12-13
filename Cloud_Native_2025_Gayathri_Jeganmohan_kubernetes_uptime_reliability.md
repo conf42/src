@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3a7ztQ4timU
 
 Legacy monolithic industrial systems face scalability and flexibility challenges. Migrating to Kubernetes-powered microservices enables 40% faster deployments, 99.9% uptime, 30% cost reduction and 3x better fault isolation. This talk presents case studies & insights to modernize the IIoT ecosystems.
 
+## Key takeaways
+
+- Monolithic industrial IoT systems couple the device, ingestion, logic and UI layers, so one failure takes down everything and every change needs downtime.
+- Kubernetes suits industrial IoT through autoscaling, self-healing, multi-node failover, RBAC with network policies, and built-in Prometheus and Grafana observability.
+- Lightweight distributions such as K3s and MicroK8s run on low-power industrial gateways, letting one model span edge, on-prem and multiple clouds.
+- Moving from a monolith to Kubernetes microservices brings about 40% faster deployments, 30% lower cost and 3x better fault isolation through namespace and pod isolation.
+- Azure IoT Operations, enabled by Azure Arc, pairs Kubernetes with an edge MQTT broker and data flows that feed cloud pipelines, with GitOps for rolling updates.
+
 ## How to cite this talk
 
 Gayathri Jeganmohan, "10x Scalability & 99.99% Uptime: Kubernetes for Industrial Ecosystems", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Gayathri_Jeganmohan_kubernetes_uptime_reliability

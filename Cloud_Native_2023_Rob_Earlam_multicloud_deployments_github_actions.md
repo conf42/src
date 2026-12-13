@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=f4xCMCPI8yg
 
 We recently completed a project - migrating and rebuilding several sites to all run from a single repository and deployment process. All the sites are headless, though built with a variety of technologies – however all leverage the same Headless CMS backend to allow for content and asset sharing.
 
+## Key takeaways
+
+- Moving to a SaaS headless CMS let the team merge two monolith codebases into one open-source monorepo and host each site head on the best cloud: ASP.NET 6 on Azure, Next.js on Vercel.
+- One big GitHub Actions pipeline deploying every site on each commit was too heavy; splitting pipelines per target system gives faster, targeted deployments.
+- Use path filters in the on: push and pull_request section so a pipeline runs only when its source folders or its own workflow files change, plus workflow_dispatch for manual runs.
+- Reusable workflows named build_ and deploy_ are composed by cicd_ pipelines, which avoids duplicating build and deploy steps across the three Next.js sites.
+- Every commit deploys to staging, while an if condition on the main branch gates the production job, so pull requests stop at a testable staging deployment.
+
 ## How to cite this talk
 
 Rob Earlam, "Multi-Cloud Deployments with GitHub Actions", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Rob_Earlam_multicloud_deployments_github_actions

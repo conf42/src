@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3FzZGpZyZCc
 
 Spark is known for its in-memory computation. But in-memory computation, particularly inner-join on large datasets, causes issues with backtracing on how data got filtered out in each stage. This talk highlights lessons learned from production and how we pivoted towards one over the other.
 
+## Key takeaways
+
+- Filtering data with Spark inner joins at each pipeline stage silently drops non-matching rows in memory, making it hard to trace why a record was excluded.
+- Adding counts at every Spark stage is costly at millions or billions of rows and still only tells how many records dropped, not why.
+- The enriching approach uses left outer joins so the row count never changes and each stage adds columns such as account status or transaction category.
+- Capturing eligibility flags as columns at each stage gives a regulated business a full audit trail of why each transaction did or did not earn rewards.
+- Capital One moved its Spark-based credit card rewards platform from filtering to enriching soon after going live, and it processes millions of transactions daily.
+
 ## How to cite this talk
 
 Gokul Prabagaren, "Enriching the data vs Filtering in Spark", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Gokul_Prabagaren_enriching_datasets_apache

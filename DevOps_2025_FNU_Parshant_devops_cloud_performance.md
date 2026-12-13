@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=kxPHi4YBRSU
 
 Discover how cutting-edge HPC architecture secrets can supercharge your DevOps infrastructure! Learn to leverage 400 Gb/s interconnects and integrated CPU-GPU solutions to slash power costs by 75% while maximizing performance.
 
+## Key takeaways
+
+- HPC interconnects have moved from about 100 Gbps with millisecond-scale latency to 400 Gbps with sub-microsecond latency, a fourfold bandwidth gain that cuts large AI model training from weeks to days.
+- Low-power SoC designs can save up to 75% power versus traditional architectures, as with AWS Graviton processors, while integrating CPUs, GPUs and FPGAs on one chip.
+- Advanced packaging such as 3D stacking, used in HBM memory on NVIDIA GPUs, and chiplet designs like AMD Ryzen give about 40% improvement over conventional 2D designs.
+- Next-generation HPC targets exascale performance within a power envelope under 30 megawatts, exemplified by Frontier and the Arm-based Fugaku.
+- Key open challenges are thermal management, where liquid immersion cooling cuts power use by up to 30%, interconnects beyond 1 Tbps via silicon photonics, and software such as CUDA and ROCm for heterogeneous hardware.
+
 ## How to cite this talk
 
 FNU Parshant, "Scaling DevOps Infrastructure: Lessons from HPC Architecture for Cloud-Native Performance and Efficiency", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_FNU_Parshant_devops_cloud_performance

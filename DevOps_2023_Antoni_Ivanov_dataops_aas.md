@@ -14,6 +14,14 @@ In this talk, Antoni will go over how to adopt the best DevOps practices in the 
 Those are challenging questions, and the data engineering space does not have a good answer yet.
 Antoni will demonstrate how a new open-source project [Versatile Data Kit](https://github.com/vmware/versatile-data-kit), answers those questions and helps introduce DevOps practices in data engineering.
 
+## Key takeaways
+
+- Industry surveys put the share of data and AI projects that never reach production at roughly 60 to 80 percent, the gap DataOps aims to close.
+- Data practitioners optimize for agility while infrastructure and operations teams optimize for reliability, the same conflict that existed before DevOps.
+- Treat data as a product with clear ownership, not as a side effect flowing from source to report.
+- Versatile Data Kit plugins let infrastructure teams intercept every SQL query a data job sends, for example to collect lineage or enforce limits, across all jobs at once.
+- The Versatile Data Kit control service gives data engineers one-command deploys while ops teams extend the job builder Docker image to add central tests or strip execution privileges.
+
 ## How to cite this talk
 
 Antoni Ivanov, "DataOps as a Service", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Antoni_Ivanov_dataops_aas

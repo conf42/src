@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8DrgMFgzJlY
 
 Security in your pipeline is the first line of defense against vulnerabilities, breaches and compliance issues, like Captain America's impenetrable shield. This talk explains how security can easily be integrated into your pipeline so that your team can safely build, deploy and grow at every stage.
 
+## Key takeaways
+
+- Teams deploying their own way to EKS, ECS or homegrown setups left no unified place to set rules or fix vulnerabilities, so the organization moved everyone to one Kubernetes-based DevSecOps deployment flow.
+- Supply chain threats include source, dependency and build compromises, malicious code hidden in public ML models, and hallucinated package names that attackers publish for developers to install.
+- Shift security left with IDE plugins such as JFrog Xray that flag vulnerable dependencies while coding, plus SAST, DAST and artifact scans in CI.
+- In the unified pipeline, Jenkins builds to Artifactory, Xray scans and produces an SBOM, an orchestrator asks an Open Policy Agent compliance service with Rego rules, then commits manifests to a GitOps repo applied by Argo CD or Flux CD.
+- Governance needs auditability through immutable logs such as versioned S3, RBAC and IAM ownership, policy enforcement via OPA and Kubernetes admission controllers, centralized logging and continuous review.
+
 ## How to cite this talk
 
 Hariharan Ragothaman, "Securely Unifying Deployments in an Organization for Increased Governance", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Hariharan_Ragothaman_deployments_governance_securely

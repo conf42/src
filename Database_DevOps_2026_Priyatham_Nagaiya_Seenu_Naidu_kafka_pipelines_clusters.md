@@ -16,6 +16,14 @@ From a DevOps perspective, we cover observability, zero-trust security, and AI-d
 
 Finally, we address key challenges in database DevOps for payments: achieving ultra-low latency, maintaining strong consistency in distributed systems, and scaling reliably under unpredictable demand—offering practical insights into building resilient, data-intensive financial platforms.
 
+## Key takeaways
+
+- Real-time rails such as FedNow, UPI, PIX and SEPA Instant run 24/7/365 with sub-second settlement, so there is no maintenance window and planned downtime is no longer accepted.
+- Kafka partitions scale payment processing horizontally while preserving per-account ordering, so a debit is never processed before the credit it depends on.
+- Choose consistency deliberately: strong consistency for ledger updates, eventual consistency for analytics and notifications, and idempotency keys so retried payments are processed exactly once.
+- Active-active multi-region databases with Raft or Paxos consensus keep payments flowing when a whole region fails, without losing data when a minority of nodes goes down.
+- Trace each payment across microservices with OpenTelemetry and tag every log with a correlation ID so the full transaction lifecycle can be reconstructed in seconds.
+
 ## How to cite this talk
 
 Priyatham Nagaiya Seenu Naidu, "Real-Time Payments for Database DevOps: Scalable, Secure Systems", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Priyatham_Nagaiya_Seenu_Naidu_kafka_pipelines_clusters

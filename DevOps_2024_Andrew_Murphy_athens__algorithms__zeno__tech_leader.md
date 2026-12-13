@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zI4_WOGbbok
 
 Leadership calls for more than just technical prowess. It requires a mastery of self. So, where might we find this kind of wisdom? Would you believe it if we told you that the secret lies in the ancient philosophy of Stoicism, born in the heart of Athens over two thousand years ago?
 
+## Key takeaways
+
+- Stoicism, founded by Zeno of Citium, rests on three tenets: the dichotomy of control, taking responsibility for your judgments, and living with arete, which together lead toward eudaimonia.
+- Leaders control how they manage and develop their team, but not inherited team dynamics, market conditions or client decisions, so energy belongs where it can make a difference.
+- Instead of resenting client decisions, build teams, systems and software that respond well to change.
+- Events and the emotions they trigger are hard to control, but the actions and reactions that follow are yours, which is the core of emotional resilience.
+- Openly working on your own improvement sets an example and shows the team that admitting flaws and growing is expected.
+
 ## How to cite this talk
 
 Andrew Murphy, "Athens to Algorithms: Zeno as a Tech Leader", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Andrew_Murphy_athens__algorithms__zeno__tech_leader

@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=4PBB6X_f3X8
 Modern apps crave millisecond responses, demanding high speed. Implementing in-memory cache poses challenges; balancing speed with expenses is tricky.
 Solution: Amazon ElastiCache Serverless. Simplify operations, ensure high availability, and optimize costs with a seamless serverless approach
 
+## Key takeaways
+
+- Speed ties directly to revenue: Walmart found every 1 second of page load improvement raised conversions by 2%.
+- Server-based caches with Memcached or Redis force a capacity plan that ends in either over-provisioning, which wastes money, or under-provisioning, which hurts customers at every traffic spike.
+- ElastiCache Serverless creates a Redis or Memcached cache in about a minute with no capacity management, a single endpoint, up to 5 TB of data, 99.99% availability and about 700 microseconds p50 latency.
+- Pricing combines data stored, around 0.125 US dollars per GB-hour in us-east-1, with ElastiCache Processing Units, where each read or write consumes one ECPU per kilobyte.
+- Avoid caching just because it is easy, handle cache misses, secure the cached data, and use patterns like cache-aside or write-behind with efficient serialization, clear key names and hit-rate monitoring.
+
 ## How to cite this talk
 
 Indika Wimalasuriya, "Maximizing Speed, Costs and UX with AWS ElastiCache Serverless", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Indika_Wimalasuriya_aws_elastic_cache_serverless

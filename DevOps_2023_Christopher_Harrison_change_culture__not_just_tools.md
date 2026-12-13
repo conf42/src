@@ -10,6 +10,14 @@ Just as people buy treadmills thinking it'll make them runners, organizations bu
 Having talked with many customers about their struggles to integrate and update their DevOps approach, one word stood out in every conversation: culture. Teams invested in new tools, put forth new processes, only to see them collect dust within weeks. The chief problem is may people weren't buying in. As it turns out, new tools doesn't mean new culture.
 The goal of this session is to talk through strategies for driving changes in culture. We'll explore the keys to success for driving new culture, between identifying the right questions, finding the right persons, and driving the right behavior.
 
+## Key takeaways
+
+- Buying a new CI/CD or project management tool no more changes a team than buying a treadmill makes someone a runner; team culture was the most common blocker leaders reported.
+- Start with why you want to change, such as being more responsive to customer feedback on a mobile app, and only then pick the tools that remove the barriers.
+- Win over leaders and also opinionated developers, because skeptics who are convinced become the strongest champions for change.
+- Define measurable success, form new cross-pollinated teams, and pilot on a Goldilocks project such as a widely shared internal library.
+- Add behaviors before changing them: introduce code reviews, linting and unit tests first, and teams will drift toward smaller pull requests on their own.
+
 ## How to cite this talk
 
 Christopher Harrison, "How to change culture, not just tools", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Christopher_Harrison_change_culture__not_just_tools

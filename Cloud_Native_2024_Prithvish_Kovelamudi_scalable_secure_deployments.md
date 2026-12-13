@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=f3zDC0JSm3Y
 
 Maximize efficiency and security with Cloud-Native AWS CodePipeline solution. Streamline deployments with scalable architecture, ensuring fast, reliable, and secure software delivery in the AWS ecosystem. Embrace the future of cloud deployment beyond the traditional world of Jenkins.
 
+## Key takeaways
+
+- AWS CodePipeline is a fully managed CI/CD service with native integration to Lambda, EC2, S3 and CloudFormation, where Jenkins needs third-party plugins.
+- CodePipeline scales automatically and AWS handles updates and patches, while Jenkins needs agent nodes added and manual backups and patching.
+- Security comes from native IAM service roles and Secrets Manager, and pay-as-you-go pricing can beat the hidden upkeep cost of self-hosted Jenkins.
+- A pipeline has a source stage, an optional build stage such as CodeBuild, and a deploy stage such as CodeDeploy or an ECS blue-green deployment.
+- CodeDeploy deployment groups select target EC2 instances by tags such as Env set to prod, and the pipeline deploys the S3 source artifact to them.
+
 ## How to cite this talk
 
 Prithvish Kovelamudi, "Scalable and Secure Deployments with Cloud-Native AWS CodePipeline", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Prithvish_Kovelamudi_scalable_secure_deployments

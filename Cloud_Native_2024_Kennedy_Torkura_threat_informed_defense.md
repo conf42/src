@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fkGbOjc6pW0
 
 Cloud Detection and Response (CDR) is an evolving approach to proactively defending cloud-native infrastructure against cyber-attacks. However, CDRs suffer from many challenges, mainly resulting in alert fatigue. Cloud Attack Emulation provides approaches to overcoming these challenges.
 
+## Key takeaways
+
+- Threat-informed defense rests on three pillars that form a feedback loop: defensive measures, cyber threat intelligence, and testing and evaluation.
+- MITRE ATT&CK Enterprise v14 has 14 tactics and 234 techniques, so use threat intelligence and the ATT&CK Navigator to narrow coverage to the actors that target your sector.
+- Adversary emulation mimics real threat actor behaviour safely and repeatably, revealing whether you collect the right logs and run the right detection queries.
+- Emulating AWS Secrets Manager theft showed a detection catching single GetSecretValue calls but missing the newer BatchGetSecretValue API until the rule was updated.
+- Detection engineering follows a lifecycle like software development, with rules such as a Sigma rule that alerts when CloudTrail logging is stopped, updated or deleted.
+
 ## How to cite this talk
 
 Kennedy Torkura, "Synergizing Threat-Informed Defense: When Cloud Attack Emulation Meets Detection Engineering", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Kennedy_Torkura_threat_informed_defense

@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=Iv4QJCGDCRA
 CI/CD seems to be simple. But let's take a step back, and look at it from a helicopter view.
 Let's think about the design CI/CD processes for the project, team, even the whole company. Let's go through "architecture of CI/CD". What areas should we cover? How to talk with Stakeholders about CI/CD when we design the backbone of DevOps driven Organization?
 
+## Key takeaways
+
+- Design CI/CD from the organization down, not from code plus tool plus environments: Conway's law means the pipeline mirrors how teams communicate, which Team Topologies helps shape.
+- A CI/CD architecture covers branching, delivery strategy, artifact management, SDLC, quality gates, capabilities, constraints, responsibilities, releases, rollbacks, KPIs, monitoring, value streams, tools and security.
+- Any manual test, manual quality gate or change committee rules out continuous deployment, and long quality gates cannot fit a project that must deliver every few minutes.
+- Agree rollback and deployment strategies across teams, including RTO, RPO, roll back versus roll forward and database handling, since mixing canary and recreate on tightly coupled services breaks things.
+- Separate technical monitoring from operational measurement with DORA metrics, consolidate duplicate tool licenses, and build SBOM generation and dependency scanning into pipelines.
+
 ## How to cite this talk
 
 Pawel Piwosz, "Plan CI/CD on the Enterprise level!", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Pawel_Piwosz_cicd_enterprise_level

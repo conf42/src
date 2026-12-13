@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=KqVoKeOPATQ
 
 Resilience expert guiding you to fault-tolerant systems. Boost your stability and success!
 
+## Key takeaways
+
+- Rank system features against each other, for example checkout above search suggestions in an online shop, to decide which parts are worth making redundant with limited resources.
+- Test your tools as well as your system: confirm monitoring actually alerts and recovery scripts actually work, and keep runbooks so an incident never waits on recalling a command.
+- After drafting a design, ask what happens if each component fails, including external APIs; any answer other than the system keeps working points to a single point of failure.
+- Graceful degradation keeps the system usable with a reduced experience, such as simplified responses under memory pressure or hiding a broken find similar button.
+- Diversity adds resilience: a backup chat channel for when internal tools go down, or a second cloud provider, protects against rare events like lightning strikes on a data center.
+
 ## How to cite this talk
 
 Maria Rogova, "Architecting for Resilience: Strategies for Fault-Tolerant Systems", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Maria_Rogova_faulttolerant_systems

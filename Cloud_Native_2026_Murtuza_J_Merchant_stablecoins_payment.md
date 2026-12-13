@@ -17,6 +17,14 @@ I'll cover:
 
 The talk bridges Web3 realities with cloud-native thinking: what breaks at scale, how to monitor programmable money, and why traditional payment processors can't compete on latency/cost. Attendees leave with concrete patterns for building/maintaining stablecoin infrastructure in hybrid cloud environments.
 
+## Key takeaways
+
+- A cross-border payment through correspondent banking takes two to five days and costs $20 to $40, while a USDC transfer on Polygon settles in under five seconds for a fraction of a cent.
+- Polygon's move from Tendermint to CometBFT in Heimdall v2 cut finality to about five seconds, and the Rio upgrade added stateless validation with no reorgs, which payment rails require.
+- El Salvador's Chivo Wallet failed for lack of load testing, a single identity dependency, no Lightning Network observability, volatility exposure and no offline fallback.
+- Monitor reserves like SRE metrics: combine Chainlink Proof of Reserve feeds with The Graph subgraphs and page when verified reserves drop below 99.5% of circulating supply.
+- Subscribe to settlement finality events over node WebSocket APIs instead of polling, and route low-value payments through MPC hot wallets and high-value ones through multisig cold storage.
+
 ## How to cite this talk
 
 Murtuza J Merchant, "Stablecoins as Cloud-Native Payment Infrastructure", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Murtuza_J_Merchant_stablecoins_payment

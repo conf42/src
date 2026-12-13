@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=AbnD9lsHStU
 
 Explore OpenTelemetry Collector's practical implementation for enhanced observability. Learn about TheyDo's journey in managing budget constraints by tail sampling data effectively. Gain insights into choosing it over other alternatives for cost-effective observability
 
+## Key takeaways
+
+- Default OpenTelemetry auto instrumentation sends spans you rarely need: the AWS SDK adds HTTP, DNS, TLS and TCP child spans to every S3 call, and Koa creates a span per middleware.
+- Tail-based sampling in the OpenTelemetry Collector decides after a trace completes, so you can keep every trace with an error, latency over 100 ms, or a key attribute such as a specific GraphQL operation.
+- Synthetic monitor traffic can be sampled at 1% when successful, with an inverted-match failover policy so non-synthetic traces are not silently discarded.
+- The AWS Distro for OpenTelemetry lacked the transform processor and log support at the time, so TheyDo moved to the upstream contrib collector; a custom build keeps the image slim and more secure.
+- Span-level filters drop individual spans rather than whole traces, so only drop childless spans, like trivial GraphQL field resolvers, to avoid orphaned spans.
+
 ## How to cite this talk
 
 Bruno Ferreira, "Optimizing Observability with OpenTelemetry Collector for Budget-Friendly Insights", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Bruno_Ferreira_observability_opentelemetry_collector

@@ -11,6 +11,14 @@ My last try took 6 months to launch and then got just 3 free users
 This time I did it differently - I focused on getting users and payments as quickly as possible.
 I show how I used Serverless to minimise the time to launch and got revenue after 21 days
 
+## Key takeaways
+
+- A 30-day limit forces focus: if an idea cannot win a paying user within a month, move on; this one reached 300 free users, six paying users and 140 dollars of revenue.
+- Validate both sides before building: technical feasibility, and real customer pain, such as creators saying they want to comment on LinkedIn but lack the time.
+- Talking directly to potential customers, plus landing page waitlists, presales or surveys, would have given stronger validation than reading social media comments.
+- Serverless on AWS let one developer ship a Chrome extension and APIs in about three days while paying nothing for idle servers if nobody signs up.
+- Buy a website template and use Stripe instead of building from scratch; posting a demo video early built a waitlist of 69 people before the full launch.
+
 ## How to cite this talk
 
 Sam Williams, "How I built a serverless first SaaS startup in 30 days", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Sam_Williams_serverless_first_saas_startup_in_30_days

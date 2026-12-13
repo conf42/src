@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=dM2uAnvnAoI
 
 Unlock the Future of Healthcare with APIs!  Struggling with data silos, slow integrations, and rising costs? Discover how MuleSoft’s API-led connectivity slashes integration time by 65%, boosts diagnostic accuracy by 42%, and drives $4.2M in annual savings per facility.
 
+## Key takeaways
+
+- Healthcare integration is held back by fragmented records across many EHR systems, legacy platforms that are 8 to 15 years old, and compliance requirements that delay projects by months.
+- MuleSoft API-led connectivity uses three layers: system APIs that unlock legacy data, process APIs that orchestrate clinical workflows, and experience APIs that serve clinicians and patient portals.
+- API integration connects existing hospital systems instead of replacing them, which lets organizations modernize without a full rip-and-replace.
+- In one large US healthcare network, API-led integration cut new system deployment from about 210 days to 58 days and paid back its cost within the first year.
+- Healthcare APIs need end-to-end encryption, fine-grained role-based access, real-time threat monitoring and automated HIPAA compliance checks at every access point.
+
 ## How to cite this talk
 
 Venugopal Reddy Depa, "API-Led Healthcare Transformation: Enhancing Interoperability, Diagnostics & Personalized Medicine with MuleSoft", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Venugopal_Reddy_Depa_api_healthcare_interoperability

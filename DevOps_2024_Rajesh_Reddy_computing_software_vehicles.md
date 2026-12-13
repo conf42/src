@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=dmuKqOI_nw8
 
 Uncover the fundamentals of Advanced Driver Assistance Systems (ADAS), the different functions of ADAS and Autonomous Driving, Dive Deep into their revolutionary impact on road safety and transportation. Key takeaways include understanding the core components of ADAS, the evolution towards autonomous vehicles, and the advances of this transformative technology.
 
+## Key takeaways
+
+- ADAS combines long and short range radars, cameras, infrared cameras, ultrasonic sensors and lidar, each covering a different range, from distant objects to blind spots and parking.
+- ADAS functions are grouped into safety, comfort and parking packages, such as automatic emergency braking, lane keeping assist, adaptive cruise control and cross traffic alert.
+- Compute needs span three dimensions, CPU, GPU and machine learning inference, with machine learning acceleration the most demanding and several SoCs combined for higher autonomy levels.
+- Automotive chips specialize: NVIDIA Orin and Thor for parallel neural networks, Texas Instruments TDA4 for sensor fusion, and Mobileye EyeQ for vision-based functions.
+- The software stack covers fusion, perception, planning and middleware such as QNX and AUTOSAR, all built to functional safety standards like ISO 26262 across autonomy levels L0 to L5.
+
 ## How to cite this talk
 
 Rajesh Reddy, "Introduction to ADAS and Autonomous Driving", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Rajesh_Reddy_computing_software_vehicles

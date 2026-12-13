@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=C3431IagV_g
 
 Cloud-native systems now span containers, Kubernetes clusters, data pipelines, microservices, and multi-cloud infrastructure. With organizations running an average of 2,341 containers and Kubernetes in production for 80% of enterprises, avoiding vendor lock-in and operational fragmentation is no longer optional: it is architectural strategy. This session presents a five-plane interoperability framework purpose-built for cloud-native environments: Workflow Definition; Execution & State; Integration; Observability & Lineage; and Packaging & Deployment. The model is grounded in open standards central to the CNCF ecosystem, including CloudEvents, OpenTelemetry, OpenLineage, the OCI Image Specification, and Kubernetes CustomResourceDefinitions. We will review benchmark data demonstrating event-driven systems exceeding 200,000 events per second with median latencies as low as 32 ms in scale-out configurations. OpenTelemetry Collectors have been benchmarked at 15,000 events per second with under 12 ms query latency using 256 MB memory and 15 CPU. Beyond performance, we connect interoperability to measurable reliability outcomes: faster MTTR with mature observability practices, SLO-aware autoscaling that reduces violation duration and cost, and elite DevOps metrics including sub-5% change failure rates and recovery under 60 minutes. Attendees will leave with a contract-first architectural blueprint for decomposing monolithic workflow engines into portable, pluggable components enabling high throughput, low latency, standardized governance, and sustainable reliability at cloud-native scale.
 
+## Key takeaways
+
+- Treat interoperability as an architectural property, not a late integration task, so engineering time goes to features instead of custom adapters and glue code.
+- A five-plane framework gives each layer a clear contract: workflow definition, execution and state, integration, observability and lineage, and packaging and deployment.
+- Declare workflows portably with the CNCF Serverless Workflow Specification, OpenAPI and JSON Schema, and keep definitions versioned in source control with deliberate schema evolution.
+- Standardize integration and observability with CloudEvents, AsyncAPI, OpenTelemetry, W3C Trace Context and OpenLineage, and package with OCI images, Helm, Kustomize and GitOps.
+- For existing systems, audit against the standards, replace bespoke adapters, and migrate one plane at a time, adding observability early to measure progress and catch regressions.
+
 ## How to cite this talk
 
 Devinder Tokas, "Interoperability by Design for Cloud-Native Workflows", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Devinder_Tokas_cloudarchitecture_backend_systems

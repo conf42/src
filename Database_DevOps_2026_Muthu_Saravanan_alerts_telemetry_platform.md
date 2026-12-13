@@ -12,6 +12,14 @@ HAX (Human & AI Experience), conceptualized by Muthu and developed by Esperia, o
 
 The framework operates through a six-stage delivery methodology spanning Discovery, Design, and Development, clarifying where human oversight is critical and where AI can safely accelerate tasks such as query optimization, migration workflows, and observability insights. HAX supports both lightweight adoption within existing DevOps pipelines and scaled implementation through reusable knowledge artifacts that standardize AI interactions across tools like ChatGPT and Gemini.
 
+## Key takeaways
+
+- AI speeds up schema design, query generation and migrations, so the bottleneck shifts from whether a team can build something to whether it should be built that way.
+- Experience debt builds up invisibly through inconsistent prompts across engineers, AI-generated SQL with hidden index or locking problems, and eroding trust in AI output.
+- HAX splits work into HX, where humans keep authority over architecture, data modeling, governance and incident reasoning, and AX, where AI detects, predicts, scales, synthesizes and executes.
+- Define accountability before adopting AI tools: humans lead discovery, humans and AI collaborate on design with human approval, and AI leads development under human override.
+- Standardize knowledge artifacts such as shared prompt libraries, runbooks and validation checklists so every engineer uses AI in the same governed way.
+
 ## How to cite this talk
 
 Muthu Saravanan, "Intentional Delivery in AI-Driven Database DevOps", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Muthu_Saravanan_alerts_telemetry_platform

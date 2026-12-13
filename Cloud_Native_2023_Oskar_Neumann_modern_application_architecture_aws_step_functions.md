@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=foZn6hY2zCY
 
 In today’s world of complex distributed systems, managing the flow of application logic can be challenging. AWS Step Functions is a serverless workflow service that enables you to build resilient, scalable, and event-driven applications quickly. In this talk, we will highlight the implementation of common architectural patterns in cloud-native, distributed applications using decoupling and orchestration with AWS Step Functions. We’ll dive into real-world examples, demonstrating how Step Functions can simplify the development and operation of your applications. Whether you’re a developer or an architect, you’ll come away with a better understanding of how to build modern applications that are one step ahead of the competition.
 
+## Key takeaways
+
+- Coordinating serverless functions by direct calls, chaining, databases or queues forces you to hand-build retries, timeouts and error handling; a central workflow orchestrator removes that bookkeeping.
+- AWS Step Functions workflows are state machines written in Amazon States Language and can be built in Workflow Studio, raw JSON, the CDK or AWS SAM.
+- SDK integrations call over 200 AWS services directly from a workflow without a Lambda function, with request-response, run-a-job and wait-for-callback task token patterns.
+- InputPath, Parameters, ResultSelector, ResultPath and OutputPath use JSONPath to filter and reshape data between states.
+- Use standard workflows for long-running jobs like order processing and express workflows for high-volume event handling, set timeouts, and pass large payloads as S3 references.
+
 ## How to cite this talk
 
 Oskar Neumann, "One Step Ahead: Modern Application Architecture with AWS Step Functions", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Oskar_Neumann_modern_application_architecture_aws_step_functions

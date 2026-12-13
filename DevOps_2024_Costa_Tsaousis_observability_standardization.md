@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=LpW4uhFGPEI
 
 Observability standardization: Everyone is talking about open standards and protocol compatibility, but the elephant is still in the room. Are we really that different to require a custom-made monitoring solution to monitor our infrastructure?
 
+## Key takeaways
+
+- Standards like OpenTelemetry and CNCF projects cover data exchange, but the real complexity of monitoring, such as query languages, cardinality, dashboards and alert design, remains unstandardized.
+- Because infrastructures share the same building blocks, monitoring can be opinionated: Netdata collects every metric per second and ships automatic dashboards and 344 dynamic alerts out of the box.
+- In a test with 500 servers, 40,000 containers and 2.7 million metrics per second, Netdata used about 35% less CPU, half the memory and 98% less disk I/O than Prometheus.
+- Netdata trains 18 unsupervised models per metric at the edge on about 57 hours of data, and flags a sample as anomalous only when all 18 agree, which cuts false positives.
+- Highlighting a spike in the host anomaly rate chart ranks every metric by anomaly rate for that window, so the root cause should appear within the top 10 to 20 results.
+
 ## How to cite this talk
 
 Costa Tsaousis, "Observability Standardization: the elephant is still in the room!", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Costa_Tsaousis_observability_standardization

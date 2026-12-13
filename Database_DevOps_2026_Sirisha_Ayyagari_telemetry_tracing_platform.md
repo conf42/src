@@ -16,6 +16,14 @@ We discuss how to design real time pricing pipelines using enterprise data sourc
 
 Based on real enterprise deployments, this approach significantly reduced manual interventions and enabled responsive, market aware pricing decisions. This session provides a practical blueprint for turning static ERP logic into intelligent, continuously evolving decision systems.
 
+## Key takeaways
+
+- SAP condition records suffer from version lag, since price table changes need change requests, testing and transports that can take days or weeks, and they cannot use live market signals.
+- Keep SAP as the transactional system of record that validates and commits final prices, and run an external AI engine as the optimization layer that only recommends.
+- Stay clean core by injecting AI pricing through approved BAdIs, such as the pricing prepare and pricing complete extension points, instead of modifying standard SAP code.
+- Feed the AI engine continuously by streaming SAP order history and inventory via CDC or SAP Integration Suite plus competitor feeds through Apache Kafka or IBM Event Streams.
+- Log every AI price recommendation with model version, input features, confidence score and context, and automatically revert to the last stable model on drift or latency breaches.
+
 ## How to cite this talk
 
 Sirisha Ayyagari, "AI Meets SAP: Building Real Time Pricing Optimization Pipelines Beyond Rule Based Systems", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Sirisha_Ayyagari_telemetry_tracing_platform

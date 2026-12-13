@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=j9m2l3cDNE0
 
 Once hailed as the solution for modern applications, microservices are now criticized for complexity and operational bottlenecks. Here we will address critiques with practical solutions and showcase actual implementations. Discover why microservices still matter and how to adopt them effectively.
 
+## Key takeaways
+
+- Microservices went through hype from about 2014 to 2018, rising skepticism, and a loss of faith, and are now entering intelligent maturity where they are used only where they fit.
+- Modular monoliths sit between monoliths and microservices: strict module boundaries in one deployable unit, with modules that can later be extracted into services.
+- Cut operational overhead with managed platforms such as Azure Container Apps, AWS Fargate, Google Cloud Run or serverless functions instead of running Kubernetes yourself.
+- Handle distributed data by embracing eventual consistency with the saga pattern, event sourcing and CQRS, communicating asynchronously over Kafka, Service Bus or Event Hubs.
+- Test at every level, from unit and integration to contract tests with Pact and end-to-end tests with Playwright or Selenium, and define service boundaries with domain-driven design.
+
 ## How to cite this talk
 
 Chad Green, "In Defense of Microservices", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Chad_Green_microservices_architecture_defense

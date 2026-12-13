@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Sss_IEr8PWA
 
 Want to run a backend on AWS without breaking the bank? Learn how to build a scalable, production-ready architecture using mechanisms like AWS Lambda + Lambda Powertools, a self-hosted PostgreSQL on a cheap EC2 instance, React on S3 + CloudFront, or DynamoDB—keeping performance high and costs low.
 
+## Key takeaways
+
+- Host the React front end in S3 behind CloudFront for free HTTPS and global caching, with Cognito handling sign-in and sessions.
+- Deploy everything with GitHub Actions and AWS CDK instead of all-in-one services like Amplify, keeping the stack modular and avoiding lock-in to a single service.
+- Run the backend as one Lambda behind an API Gateway proxy and use AWS Lambda Powertools for routing, logging, tracing and validation instead of if-else chains or Flask wrappers.
+- Prefer pay-per-request DynamoDB when the data fits, and self-host PostgreSQL on a small EC2 instance for a few dollars a month instead of an always-on RDS instance.
+- The resulting MVP architecture ran for about three dollars a month, trading lower cost for owning database maintenance and backups.
+
 ## How to cite this talk
 
 Maksymilian Kalek, "Ultra-Budget AWS: Running Scalable Apps for Pennies", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Maksymilian_Kalek_aws_cost_efficiency

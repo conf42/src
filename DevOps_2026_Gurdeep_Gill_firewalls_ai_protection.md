@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=yOMiadE7LtQ
 
 Tired of security slowing down your AI deployments? Learn how teams use NGFWs to protect ML workloads without blocking releases. Real production stories, automation strategies, and solutions for quantum encryption challenges. No theory, just what actually works in DevOps pipelines.
 
+## Key takeaways
+
+- AI shifts the attack surface from static code to runtime behavior: unstructured inputs hide prompt injection, outputs are non-deterministic and the model itself is valuable IP.
+- Next generation firewalls add layer 7 API awareness, payload inspection, selective TLS decryption, anomaly detection and workload identity on top of IP and port rules.
+- Anchor firewall policy on service identity from mTLS, OAuth tokens or cloud IAM roles, and manage it as code in Git with CI checks for conflicts, broad egress and drift.
+- Counter model extraction with graduated enforcement, detect, throttle, challenge, then block, and keep LLM services from reaching secret stores or metadata endpoints.
+- Roll out in phases: four to eight weeks of out-of-band monitoring to build baselines, then policy as code with selective inline enforcement, then AI-specific detections and PQC pilots.
+
 ## How to cite this talk
 
 Gurdeep Gill, "Building Security Into Your DevOps Pipeline: How NGFWs Protect AI Workloads Without Slowing You Down", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Gurdeep_Gill_firewalls_ai_protection

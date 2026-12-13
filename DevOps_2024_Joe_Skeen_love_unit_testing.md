@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=Yx1iL8NBpJM
 Most developers I have worked with throughout my career have two things in common.
 First, they agree that unit testing is important. Second, they HATE unit testing or even fear it. What is it really for? How can we make it a pleasure, not a pain? It's a lot easier than you think!
 
+## Key takeaways
+
+- Unit tests should be the base of the testing pyramid because isolating components and mocking dependencies covers every use case with far less code than end-to-end tests.
+- Unit testing is aligning requirements with reality: write plain sentences of the form subject, when condition, should outcome, and the outline doubles as a spec you can review with non-technical stakeholders.
+- Writing requirements precisely enough for an AI is already about 90% of the unit testing work, so keep the requirement sentences human-owned and only let AI help with the code.
+- In Pester, nest Describe and Context blocks with a BeforeEach in each one for arrange steps, define the action as a script block, and keep each It to a one-line assertion run with detailed verbosity.
+- Avoid over-testing by covering classes of input, such as null or whitespace, only vowels, no vowels, very large strings and Unicode or emoji, rather than every combination.
+
 ## How to cite this talk
 
 Joe Skeen, "Falling in love with Unit Testing!", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Joe_Skeen_love_unit_testing

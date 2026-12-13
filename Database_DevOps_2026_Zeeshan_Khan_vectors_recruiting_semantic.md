@@ -14,6 +14,14 @@ A significant portion of the session focuses on governance and risk. Algorithmic
 
 Attendees will leave with a practical maturity framework for evaluating talent acquisition infrastructure, an understanding of the Five Layers of Predictive Talent Acquisition, and governance considerations they can apply when deploying AI in high-stakes automated decision-making.
 
+## Key takeaways
+
+- Most hiring problems are infrastructure problems: legacy ATS platforms were built for compliance and administration, with siloed data and no real-time or predictive insight.
+- Hiring systems mature through layers, from administrative tracking and data enrichment across ATS, HRIS and CRM, to NLP embeddings, skills graphs, vector search, prediction and self-optimization.
+- Assign skills to jobs, employees, tasks and learning in a skills graph to enable internal mobility, tailored career paths and better retention.
+- Vector search matches on meaning rather than keywords, for example surfacing an electrician for a solar technician role, but it depends on clean, well-indexed data.
+- Algorithmic screening must stay governed: explain why each candidate was recommended, audit models for bias and accuracy, and keep humans in the loop for every hiring decision.
+
 ## How to cite this talk
 
 Zeeshan Khan, "AI in Hiring: How Data Infrastructure Powers Smarter Talent Decisions", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Zeeshan_Khan_vectors_recruiting_semantic

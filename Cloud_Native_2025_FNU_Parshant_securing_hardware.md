@@ -14,6 +14,14 @@ Once operational, continuous runtime integrity checks monitor for anomalies, suc
 
 The evolution of AI has significantly heightened the demand for these security measures. AI systems depend on vast datasets and intricate algorithms, making them attractive targets for sophisticated attacks. Regular self-tests and periodic validations confirm that secure regions remain uncompromised, building trust in AI-driven decision-making systems. This layered security strategy not only defends intellectual property and sensitive data but also underpins the resilient operation of next-generation technology in an increasingly connected world.
 
+## Key takeaways
+
+- Hardware is the bedrock of AI security: Spectre and Meltdown showed that performance features like speculative execution can leak data through every layer above.
+- Partition the address space into secure and non-secure regions enforced by MMUs and security controllers, so keys and critical code never share memory with user applications.
+- Secure boot builds a chain of trust in which each stage verifies the cryptographic signature of the next, blocking rootkits that load before the operating system.
+- Complement secure boot with continuous runtime integrity checks, machine learning anomaly detection on hardware telemetry, and periodic self-tests that recompute hashes.
+- Enclaves such as Arm TrustZone and Intel SGX, plus supply chain attestation, keep model parameters and keys protected even if the main operating environment is breached.
+
 ## How to cite this talk
 
 FNU Parshant, "Securing Tomorrow’s Hardware: Dual-State Models in the AI Era", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_FNU_Parshant_securing_hardware

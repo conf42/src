@@ -12,6 +12,14 @@ This session presents a practical, DevOps-oriented framework for enforcing seman
 
 Additionally, we outline CI/CD-integrated validation workflows, semantic testing strategies, and observability patterns that help detect and prevent drift. Attendees will learn how to embed semantic guarantees into data pipelines, improving reproducibility, trust, and operational resilience in modern data platforms.
 
+## Key takeaways
+
+- The same SQL can return three different answers on Spark, Trino and Snowflake because type casts, null propagation, floating point aggregation and optimizer rewrites differ.
+- Define analytical intent once in a canonical semantic layer and generate each engine's dialect deterministically, so no one hand-writes engine-specific SQL.
+- Shift semantic checks left: every commit runs a semantic diff, a cross-engine dry run and an equivalence assertion that blocks the merge if results differ.
+- Use four semantic test types: equivalence tests on a reference dataset, null boundary tests, precision regression tests within a tolerance, and translation snapshot tests.
+- In production, run queries on engine pairs, compare result fingerprints, alert on divergence, and use lineage to find the root cause of semantic drift.
+
 ## How to cite this talk
 
 Muthupalaniappan Ramanathan, "Operationalizing Semantic Consistency: A DevOps Framework for Reliable Cross-Engine Analytics", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Muthupalaniappan_Ramanathan_queries_monitoring_sql

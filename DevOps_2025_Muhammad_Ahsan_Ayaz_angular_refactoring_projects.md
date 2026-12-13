@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=iPaNi3sqFoQ
 Ever feel like your codebase is more Frankenstein's Monster than a masterpiece? Juggling 180+ Angular projects can lead to inconsistencies, inefficiencies, and pure chaos. But what if there was a way to transform that patchwork into a beautiful, unified solution?
 Find out how in the talk.
 
+## Key takeaways
+
+- Moving 150+ separate Angular projects into one repository with two Nx workspaces (start and final) turned an upgrade from Angular 12 to 16 into work on two workspaces instead of 150.
+- A custom Nx plugin with a generator to create each app and an executor to rename it let readers run any recipe with a short npm run serve command, without the long chapter-based project name.
+- Putting shared fonts, Material icons and a toolbar layout into the generator templates, plus a shared SCSS library, gave every generated app a consistent look.
+- Generators only affect new apps, so when the Angular logo changed, Nx migrations rewrote the hard-coded header in every existing project to a shared header component and added its imports.
+- Nx migrations can be versioned with the plugin, giving a repeatable, workspace-wide way to apply future changes rather than editing each project by hand.
+
 ## How to cite this talk
 
 Muhammad Ahsan Ayaz, "From Patchwork to Picasso: Refactoring 80+ Angular projects and what went wrong", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Muhammad_Ahsan_Ayaz_angular_refactoring_projects

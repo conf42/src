@@ -18,6 +18,14 @@ By the end of this session, participants will be able to:
 2. Apply the VISIBLE™ Framework to assess how voice, identity, spotlight, inner work, belief, leverage, and elevation influence database operations communication.
 3. Design a practical communication strategy that helps teams surface database risks, explain tradeoffs, and move operational insight to action earlier.
 
+## Key takeaways
+
+- The biggest database risk is often not missing data but a signal someone already saw that never reached the decision-makers in time to act.
+- Watch for three visibility gaps: a signal seen but not shared, an issue shared but not understood by non-technical people, and a concern understood but never acted on.
+- The VISIBLE framework covers Voice, Identity, Spotlight, Inner Work, Belief, Leverage and Elevation, helping teams raise database concerns early and turn them into decisions.
+- Replace vague reassurance like we should be fine with a visibility statement: what we are seeing, why it matters, the possible impact, the options, and the decision we need.
+- People stop raising concerns when nothing changed the last time, so build safe channels such as one-on-ones or anonymous input, and ask in postmortems what stayed hidden too long.
+
 ## How to cite this talk
 
 Sheena Yap Chan, "When Database Risk Stays Hidden: Closing the Visibility Gap in Data Operations", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Sheena_Yap_Chan_incident_reliability_platform

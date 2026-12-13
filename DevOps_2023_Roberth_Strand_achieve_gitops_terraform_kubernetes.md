@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=uWpE_rKilM8
 GitOps might sound like a self-explanatory term, but it is not as easy as it sounds. Many think this just means to store your Infrastructure-as-Code in Git, then have pipeline run the code, but it is actually much more complicated than that. True GitOps takes the deployment out of CI/CD, and the most popular solutions are using Kubernetes controllers to do all the heavy lifting.
 So if we can't just store our HCL files in a repository and have that trigger a pipeline, how can we use Terraform in a true GitOps fashion? Let me take you through your options, but also show you how we at Amesto Fortytwo have implemented our Terraform-based GitOps workflow.
 
+## Key takeaways
+
+- Terraform stored in Git and run by pipelines is still CI/CD, not GitOps; GitOps moves deployment out of the pipeline into software agents.
+- The OpenGitOps principles say the desired state is declarative, versioned and immutable, pulled automatically, and continuously reconciled by agents.
+- The Weaveworks TF controller builds on Flux to define Terraform as a Kubernetes custom resource, running each plan and apply in a short-lived runner pod.
+- Without a configured backend the TF controller keeps the Terraform state and plan as Kubernetes secrets, which suits demos while production state belongs elsewhere, such as Terraform Cloud.
+- Terraform resources can write outputs to secrets and declare dependsOn, so a workload module waits for shared resources and reuses their subnet ID and resource group name.
+
 ## How to cite this talk
 
 Roberth Strand, "How to achieve (actual) GitOps with Terraform and Kubernetes", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Roberth_Strand_achieve_gitops_terraform_kubernetes

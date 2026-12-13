@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=p9Y3MryCyCc
 
 Apache Pulsar has taken enterprise event-driven messaging system to a new level, unifying message streaming, queueing, mediation, and transformation all on the same platform and operating efficiently in cloud native environments. We'll look at how Pulsar enables the Change Data Capture pattern.
 
+## Key takeaways
+
+- Change data capture detects changes in a source of truth, transforms them by filtering, mapping or enriching, and propagates them to downstream derived data stores.
+- Batch ETL is synchronous and heavy on network bandwidth; event-driven CDC streams changes as they happen for high-frequency ingestion with low latency.
+- Log-based CDC reads the database transaction log in commit order, avoiding the delay of polling and the database-specific limits of triggers.
+- A modern CDC system needs guaranteed delivery, preserved message ordering, loose coupling through publish-subscribe, and elastic scaling of nodes.
+- Apache Pulsar separates compute from storage with Apache BookKeeper, transforms messages with Pulsar Functions, and offloads cold data to cheaper storage such as S3 or HDFS.
+
 ## How to cite this talk
 
 Mary Grygleski, "Event-Driven Change Data Capture pattern using Apache Pulsar", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Mary_Grygleski_eventdriven_data_capture_pattern_apache_pulsar

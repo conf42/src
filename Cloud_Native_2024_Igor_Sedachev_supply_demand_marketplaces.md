@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=nDqBI2sPbyI
 
 Learn how to tackle the cold-start problem in social marketplaces! Discover strategies to balance supply and demand effectively for seamless user experiences. Join me to unlock the secrets of sustaining growth and fostering engagement in your platform.
 
+## Key takeaways
+
+- Marketplaces mature through cold start, growth and dominance, and most new products and features die in the cold start stage.
+- A social marketplace needs answers for four media areas: authors, content types, distribution and audience, since content type also shapes storage costs.
+- Start with an underserved segment, because creators who grow with a new platform stay emotionally and economically attached instead of being lured from big incumbents.
+- Supply matters more than demand for content platforms, so build supply first and stack several growth loops, like sharing and challenges, to drive network effects.
+- Measure density per isolated submarket, such as language or topic, and focus marketing and partnerships on a few submarkets before scaling outward.
+
 ## How to cite this talk
 
 Igor Sedachev, "Supply and demand in social marketplaces: how to solve cold-start problem?", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Igor_Sedachev_supply_demand_marketplaces

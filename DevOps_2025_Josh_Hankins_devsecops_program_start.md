@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=9sUvLoaj4Sg
 
 This presentation walks through the patterns of successfully starting of a DevSecOps program from scratch. It focuses on the strategies to be successful and the lessons learned along the way. Lastly, this talk concludes how the recent EO of SBOM shapes the next steps of DevSecOps maturity.
 
+## Key takeaways
+
+- Frame secure coding as a form of code quality and get it written into engineering managers' yearly goals, with sample SMART goals, so DevSecOps becomes a graded priority.
+- Secure a separate training budget from finance so neither the security nor the engineering team pays, and gate on-site classes behind a short OWASP prerequisite to find engaged developers.
+- Courses on writing secure code, taken asynchronously, worked better than web app pentesting training, because developers should be treated as developers, not pentesters.
+- A simple Grafana dashboard of SAST build-breaker compliance, linking each red dial to the tool and to colleagues who fixed similar issues, got 100% of revenue-generating apps compliant in year one.
+- Word choice matters: call pipeline checks evaluation points instead of tollgates, and pair them with automated, time-limited exceptions logged in the ticketing system.
+
 ## How to cite this talk
 
 Josh Hankins, "How to Start a Successful DevSecOps Program", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Josh_Hankins_devsecops_program_start

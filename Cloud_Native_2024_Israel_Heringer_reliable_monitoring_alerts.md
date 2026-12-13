@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=BNhxxkNiUU8
 
 Learn to ensure your cloud apps stay afloat! My talk covers everything you need to know: From selecting metrics to setting up robust dashboards and alerts for reliable monitoring, including how to leverage eventual failures for improvement. Don't miss out on mastering cloud app resilience!
 
+## Key takeaways
+
+- Monitor both business metrics such as KPIs and user behaviour and technical metrics such as response time, error rate, CPU, memory and I/O.
+- Use time series to spot spikes against seasonality, for example an error rate jumping from 0.1% to 1% during a rollout, which may mean stopping the rollout.
+- Dashboards should be simple and actionable, with expected-range guide lines, alert thresholds, filters by platform and drill-down to stack traces.
+- Alert only on critical metrics with clear severity levels, add trend alerts like a disk projected to fill by next week, and give each alert an escalation path.
+- After an incident keep asking why until the root cause is found, then add the dashboards and alerts that would have caught it earlier.
+
 ## How to cite this talk
 
 Israel Heringer, "How to set up reliable monitoring and alerts for cloud applications", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Israel_Heringer_reliable_monitoring_alerts

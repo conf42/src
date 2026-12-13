@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=oiLPU2DwiDM
 Let's explore some common costly mistakes in AWS and serverless and learn actionable tips for cutting down waste and reducing your AWS bill.
 Whether you're looking to cut down on CloudWatch costs or improve cost-efficiency for your serverless application, we've got some helpful tips for you.
 
+## Key takeaways
+
+- Set up AWS billing alarms first: a one-line change that broke secret caching made Lambda call Secrets Manager on every invocation, and the alarm caught it within days.
+- Cut CloudWatch Logs costs with structured logging at info level in production, sampling around 5 to 10 percent of debug logs, and retention of 7 to 30 days instead of never expire.
+- Lambda unlocks a second CPU core at about 1.8 GB and has six at 10 GB, so single-threaded Node.js code gains nothing from maximum memory; right-size with Lambda Power Tuning.
+- Synchronous Lambda-to-Lambda calls pay for two functions at once; merge them inside one service and expose an HTTP API across service boundaries instead.
+- Request-priced services like EventBridge or API Gateway win at low throughput, while uptime-priced ones like Kinesis or ALB get cheaper at thousands of requests per second.
+
 ## How to cite this talk
 
 Yan Cui, "Money-saving tips for the frugal serverless developer", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Yan_Cui_serverless_saving_tips

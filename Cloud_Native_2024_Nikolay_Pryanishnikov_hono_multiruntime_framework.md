@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ihgSwKq2OXY
 
 Meet Hono, a web framework making it possible to run the same code on different serverless cloud providers like AWS Lambda and Cloudflare Workers, and different runtimes like Node.js, Deno, and Bun. We'll explore Hono itself, Web Standard APIs, and WinterCG making this interoperability possible.
 
+## Key takeaways
+
+- JavaScript runtimes such as Node.js, Deno, Bun, AWS Lambda, Cloudflare Workers and Vercel Edge expose different APIs, so code often cannot move between them unchanged.
+- WinterCG pushes runtimes toward Web Standard APIs like fetch Request and Response, and returning a Response object prevents bugs from a forgotten return after sending data.
+- Hono is built on Web Standard APIs, so the same code runs on Node.js, Deno, Bun, Lambda, Lambda@Edge, Cloudflare Workers and Vercel, even embedded in a Next.js API folder.
+- Hono's SmartRouter picks between RegExpRouter and TrieRouter, and with the Node.js adapter it is about three times faster than Express.
+- Hono is fully type-safe: the RPC client infers every endpoint's inputs and outputs, the Zod validator checks requests, and the OpenAPI module serves docs with no build step.
+
 ## How to cite this talk
 
 Nikolay Pryanishnikov, "Hono: Multi-Runtime Web Framework for the Edges", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Nikolay_Pryanishnikov_hono_multiruntime_framework

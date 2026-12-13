@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=R7Ias3EeIYI
 Do you have a set of projects sitting in a mono-repo and having various workspaces, structures, and Terraform versions? The pain of switching the versions and remembering all combinations? I’d share my experience in managing such projects. How is it related to Docker Compose?
 I’ll tell you…
 
+## Key takeaways
+
+- Mono-repos with many Terraform projects suffer from mixed Terraform versions, inconsistent workspace names and folder layouts, and workspace combinations nobody can see in version control.
+- Terraform Cloud is pricey and still leaves workspaces hard to see, while Terragrunt, Terramate and Terraspace add their own required files and structure overhead.
+- Borrowing the Docker Compose idea, a YAML config of defaults and per-project aliases can run Terraform inside Docker, so each alias pins its own Terraform version, path, workspace and tfvars file.
+- Wrapping plan and apply to chain init, workspace selection, format check and validation shifts checks left and reduces CI validation failures.
+- Before and after hooks handle edge cases, such as deleting the .terraform folder when switching between different backend configs for an experimental state.
+
 ## How to cite this talk
 
 Dmytro Prekrasnyi, "Multiple Terraform Projects in a Mono-Repo. How to Survive a Mess?", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Dmytro_Prekrasnyi_multiple_terraform_projects

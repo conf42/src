@@ -23,6 +23,14 @@ Walk away with?
 - See API contract testing in action!
 - Know where to go, to get involved or learn more!
 
+## Key takeaways
+
+- Gartner expects up to 50 percent of microservices to fall outside traditional API management by 2025, raising the risk of zombie and shadow APIs.
+- Good extensibility helps: tolerant must-ignore clients, semantic versioning, clear extension points and changelogs, and never adding required inputs, removing outputs or changing property types.
+- Extensibility alone is not enough because of Hyrum's Law: with enough users, every observable behavior of an API becomes something someone depends on.
+- Leaning on end-to-end tests for microservices is slow, flaky and costly; if services cannot be deployed independently, the result is a distributed monolith.
+- Bi-directional contract testing in Pactflow compares a provider's verified OpenAPI contract with consumer pacts, and the can-i-deploy check blocks only changes that break real consumer expectations.
+
 ## How to cite this talk
 
 Frank Kilcommins, "Let's Make a Pact - Don't Break my API!", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Frank_Kilcommins_dont_break_my_api

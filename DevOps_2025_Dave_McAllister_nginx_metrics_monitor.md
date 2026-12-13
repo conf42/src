@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ZdhIWieJqzQ
 
 Let's take a look at some of the basic NGINX metrics to monitor and what they indicate. We start with the application layer and move down through process, server, hosting provider, external services, and user activity. With these metrics, you get coverage for active and incipient problems with NGINX
 
+## Key takeaways
+
+- NGINX Open Source exposes eight metrics plus a health check through the stub_status module enabled with one line in nginx.conf, while NGINX Plus adds an API with around 130 metrics.
+- Core NGINX metrics to watch include active connections, request rate, request and upstream response time, 4xx and 5xx error rates, SSL handshake time, bytes sent, blocked requests and cache hit ratio.
+- A sudden spike in active connections may be a traffic surge or a DDoS attack, so cross-check 403 and 404 rates; a gradual rise usually signals growth that needs capacity planning.
+- A tenfold jump in blocked requests usually means an attack or a recent firewall or WAF change causing false positives, while erratic blocked counts suggest intermittent probing by bots or scripts.
+- The native OpenTelemetry module for NGINX costs about 10% request performance versus about 50% for older modules, and the NGINX Prometheus Exporter makes metrics scrapeable by Prometheus.
+
 ## How to cite this talk
 
 Dave McAllister, "15 NGINX Metrics to Monitor", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Dave_McAllister_nginx_metrics_monitor

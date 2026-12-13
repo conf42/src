@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-isNp3F8Gh4
 
 What does it take in your organization for an idea to go from 0 (idea) to 60 (deployment)? Software factories have the promise of empowering teams to take an idea and build or compose a deployable solution on day 1 and iterate fast, within the organizational guardrails
 
+## Key takeaways
+
+- A software factory lets a team request a project by name and pick a boilerplate, then get a repository, branch, CI/CD hooks, a deployed environment and a DNS name for the service on day one.
+- Cover the full lifecycle, not just build and deploy: add research capabilities like data analytics and policies, and design capabilities like a design system and branding, to knowledge, infrastructure, workflow and governance.
+- Start with the catalog: gather scripts, generators, starters and wiki pages into one self-service place, then add automated infrastructure and finally governance guardrails that do not slow innovation.
+- Prefer managed and serverless cloud services, such as AWS Service Catalog, over self-hosting many CNCF projects, since each extra service raises total cost of ownership sharply.
+- Map the current idea-to-deployment journey with a value stream map, automate the most expensive steps first, and win buy-in by showing a working MVP rather than pitching the whole platform.
+
 ## How to cite this talk
 
 Murali Mallina, "0 to 60 on Day 1: The Promise of Software Factories", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Murali_Mallina_060_on_day1

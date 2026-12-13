@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=TMgpgW2_Ht0
 
 Karpenter simplifies K8s infrastructure with the right nodes at the right time. It automatically launches just the right compute resources to handle your cluster's applications. It is designed to let you take full advantage of the cloud with fast and simple provisioning for Kubernetes clusters.
 
+## Key takeaways
+
+- HPA and VPA scale only the application; Cluster Autoscaler adds nodes but only of the same instance type per Auto Scaling group, which leads to node group sprawl and slow scaling.
+- Karpenter is groupless: it bin-packs pending pods by their CPU and memory requests and calls the EC2 Fleet API directly to launch the best-fitting, cheapest instance, aiming for 1,000 pods in 30 seconds.
+- With spot and on-demand both allowed in a provisioner, Karpenter favours spot, falls back to on-demand, and handles the two-minute spot interruption notice by rescheduling pods.
+- Consolidation replaces underused or oversized nodes with cheaper ones and moves pods first; it is an alternative to removing empty nodes with ttlSecondsAfterEmpty.
+- Use a default provisioner with diverse instance types and zones, extra tainted provisioners for GPUs, ttlSecondsUntilExpired to refresh AMIs, and HPA alongside Karpenter.
+
 ## How to cite this talk
 
 Samuel Baruffi, "Just-in-time Nodes for Any AWS EKS Cluster - Auto Scaling with Karpenter", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Samuel_Baruffi_aws_eks_cluster_karpenter

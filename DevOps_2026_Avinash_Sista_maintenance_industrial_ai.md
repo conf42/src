@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=yb6CF76VLKk
 
 AI meets industrial reliability. Learn how vectorized motor health data turns raw sensor signals into predictive insights, enabling early fault detection, smarter maintenance, and higher uptime through DevOps aligned observability and AI driven analytics.
 
+## Key takeaways
+
+- Motor fault prediction has relied on threshold alarms and expert intuition in silos; a multi-layer model stitches design, input current and output reactions into one AI view.
+- Layer one, design signature analysis, digitizes the expected behavior from the specs and circle diagram: torque, RPM, 50 or 60 Hz supply, pole count and thermal profile.
+- Current signature analysis runs an FFT on supply current; the sidebands around harmonics, usually dismissed as noise, change in amplitude and width as a motor degrades.
+- Aging signature analysis vectorizes temperature, vibration, sound and current data against a baseline to flag bearing wear, winding losses and insulation decay before failure.
+- Storing unstructured sensor data, photos and videos in a document database feeds a continuous learning loop that makes early fault detection more accurate over time.
+
 ## How to cite this talk
 
 Avinash Sista, "AI Driven Vectorized Motor Health Monitoring for Reliable Industrial Operations", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Avinash_Sista_maintenance_industrial_ai

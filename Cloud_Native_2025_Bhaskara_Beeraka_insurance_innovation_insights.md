@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=O02Rexb5DDY
 
 Discover how AI is revolutionizing insurance! From 85% faster claims to 99.5% fraud detection accuracy, we’ll unveil cutting-edge strategies transforming underwriting, claims, and customer experience. Learn practical solutions to challenges and drive growth with AI-powered innovation.
 
+## Key takeaways
+
+- AI underwriting with neural networks and gradient boosting over medical records, credit histories and IoT data cut processing time by 70%, turning policy issuance from weeks into hours.
+- Predictive claims analytics reduced average settlement from 30 days to 4.5 days, and computer vision cut damage assessment from 48 hours to 2.4 hours.
+- Fraud detection that combines feature engineering with ensemble learning analyzes about 125,000 transactions per second while keeping false positives near 0.05%.
+- Legacy data silos and poor data quality limit AI, so integrate old systems through APIs, microservices and middleware, and use Spark and Kafka for distributed processing.
+- Explainable AI frameworks that produce step-by-step reasoning and audit trails support regulatory compliance and reduced customer disputes by 85%.
+
 ## How to cite this talk
 
 Bhaskara Beeraka, "Transforming Insurance Through AI: Advanced Applications, Data-Driven Insights, and Technical Challenges", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Bhaskara_Beeraka_insurance_innovation_insights

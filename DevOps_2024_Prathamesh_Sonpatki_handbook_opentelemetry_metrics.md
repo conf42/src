@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=4k2WHfq_OF0
 You have heard of OpenTelemetry in the context of traces. But did you know OpenTelemetry also supports metrics with a forward-looking data model?
 This talk will demystify everything about Otel Metrics, the data model, and the differences between Otel Metrics and Prometheus
 
+## Key takeaways
+
+- OpenTelemetry has no storage backend of its own; it standardizes APIs, SDKs and semantic conventions so metrics correlate with logs and traces, and Prometheus is the natural backend.
+- The OpenTelemetry Collector's Prometheus receiver can replace a Prometheus scraper, reusing the same scrape config and service discovery YAML.
+- Collector processors can rename, drop, aggregate and derive metrics, such as pod CPU utilization from usage divided by limit, replacing many recording rules before data reaches storage.
+- Prometheus uses cumulative temporality, which tolerates dropped samples, while delta temporality is stateless but loses data permanently when samples drop; Prometheus does not yet accept delta.
+- OpenTelemetry metric names use dots and required units while Prometheus uses underscores, so normalization during export can break existing dashboards built on the old names.
+
 ## How to cite this talk
 
 Prathamesh Sonpatki, "The Complete Handbook to OpenTelemetry Metrics", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Prathamesh_Sonpatki_handbook_opentelemetry_metrics

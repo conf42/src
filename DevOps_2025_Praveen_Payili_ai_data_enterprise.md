@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fuo_lGbejaM
 
 Discover how DoorDash revolutionized data access for 15,000+ employees with AskDataAI, achieving 40% better search relevance and 35% faster queries.Learn how we combined vector search,GPT-4 , robust security to build an AI platform that democratizes data while maintaining enterprise-grade protection
 
+## Key takeaways
+
+- AskDataAI gives 15,000+ DoorDash employees a natural-language interface to enterprise data, with context-aware agents specialized for different data domains.
+- A hybrid search combining Qdrant vector search with traditional search raised accuracy by 20%, and reciprocal rank fusion re-ranking on popularity and certification improved relevance by 40%.
+- Qdrant JSON filtering restricts each team agent to its own datasets, for example only finance data for the finance assistant, alongside role-based access control.
+- Caching prompt responses cut latency and LLM cost for repeated questions, and limiting chat history to eight turns or the token limit kept latency and cost down.
+- Thread-safe logging with user ID propagation gives full traceability of every request, supporting auditing and compliance for AI data access.
+
 ## How to cite this talk
 
 Praveen Payili, "AskDataAI: Democratizing Enterprise Data Access Through Context-Aware AI Agents", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Praveen_Payili_ai_data_enterprise

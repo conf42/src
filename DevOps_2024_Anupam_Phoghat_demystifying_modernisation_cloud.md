@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=J6nTNp3Q0Is
 
 In the fast-paced digital landscape, businesses are increasingly looking to leverage the true potential of cloud technology through digital modernization. This speech will focus on Application Modernization on the Cloud and how it is closely tied to Infrastructure Modernization and Data Modernization
 
+## Key takeaways
+
+- Digital modernization is more than migrating to the cloud: it combines application, infrastructure and data modernization as interconnected parts.
+- Infrastructure modernization means containers on Kubernetes, infrastructure as code with Terraform and Packer, and serverless platforms such as Cloud Run and Cloud Functions.
+- Data modernization moves workloads to warehouses like BigQuery, data lakes on Cloud Storage with Dataflow and Dataproc, and real-time streaming with Pub/Sub.
+- The migration Rs range from retire, retain and rehost (lift and shift) to replatform, repurchase with SaaS, and rearchitect, which costs the most but delivers cloud-native benefits.
+- Cloud migration is usually triggered by an expiring data center lease, while application modernization is driven by performance problems or the need for new capabilities.
+
 ## How to cite this talk
 
 Anupam Phoghat, "Demystifying Modernisation: True Potential of Cloud Technology", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Anupam_Phoghat_demystifying_modernisation_cloud

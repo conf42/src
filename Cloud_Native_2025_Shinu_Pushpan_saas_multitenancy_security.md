@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=SUDcQ4TiEnY
 
 Unlock the power of multi-tenancy! Learn how to cut cloud costs by 35%, boost performance 3x, and fortify security with AI-driven scaling, smart authentication, and cross-tenant isolation. Packed with real-world insights, this session is your blueprint for building high-performance SaaS at scale!
 
+## Key takeaways
+
+- Multi-tenant SaaS shares infrastructure and one codebase across tenants, lowering cost and allowing one update for everyone, at the price of less per-tenant customization than single-tenant setups.
+- Choose a storage pattern by isolation need: shared tables keyed by tenant ID are cheapest, separate schemas sit in the middle, and separate databases give maximum isolation at the highest cost.
+- Secure tenants with a zero trust model, stateless JWT authentication, role- and attribute-based access control, and network segmentation between tenants.
+- Prevent noisy neighbors with per-tenant caches, priority-aware load balancing, fair scheduling and resource limits tied to tenant-specific SLAs.
+- Support tenant-specific configuration through feature toggles and managed schema variations so customization does not fork the unified codebase.
+
 ## How to cite this talk
 
 Shinu Pushpan, "Optimizing Multi-Tenant SaaS: Scalable Architectures for Performance, Security, and Cost Efficiency", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Shinu_Pushpan_saas_multitenancy_security

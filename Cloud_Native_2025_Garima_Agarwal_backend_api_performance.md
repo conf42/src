@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=rR6IuqQIqJs
 
 In today's digital world, users expect fast and seamless interactions, making API performance a critical factor in the success of any application. Slow APIs can severely impact user experience, scalability, and business outcomes. In this talk, we will explore practical, real-world strategies for optimizing backend API performance, drawn from large-scale implementations. Key areas of focus will include handling large datasets through efficient pagination, improving throughput with asynchronous logging, reducing database load via caching, minimizing latency through payload compression, and optimizing database interactions with connection pooling. Attendees will leave with actionable insights and proven techniques to ensure their APIs are not only responsive and reliable but also prepared to scale under growing demands.
 
+## Key takeaways
+
+- Paginate large result sets with offset, cursor or page-based pagination, for example with Spring Boot's Pageable, so each request fetches only a small chunk.
+- Switch to asynchronous logging, such as Logback's AsyncAppender, so disk writes no longer block the request thread.
+- Cache frequently read data with Spring's @Cacheable annotation to cut repeated database hits and response times.
+- Compress responses with GZIP or Brotli, weighing the CPU cost against the bandwidth saved, especially for small payloads.
+- Reuse database connections through a pool such as HikariCP, tune the pool size to traffic, and monitor APIs with Prometheus and Grafana.
+
 ## How to cite this talk
 
 Garima Agarwal, "Optimizing Backend API Performance", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Garima_Agarwal_backend_api_performance

@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=spcGidcmb4w
 In today’s world, service downtime significantly impacts any business. Responding quickly and proactively to issues can dramatically reduce the repercussions of any incident, both financially and reputationally.
 Let's review some lessons learned and help improve your Incident Response practices.
 
+## Key takeaways
+
+- Write short, standard definitions of an incident and a major incident, such as any incident needing a coordinated multi-team response, ideally tied to a threshold like 100 errors per minute or 5% of customers affected.
+- Monitor business-impact metrics such as orders or stream starts per second rather than host CPU, so incident severity can be judged and incidents triggered automatically.
+- Make manual incident triggering easy for everyone, for example with a chat command, then follow a triage, mobilize, resolve and prevent sequence.
+- Based on the Incident Command System, the incident commander has final say and needs no technical knowledge, supported by a scribe, a deputy, internal and customer liaisons, and subject matter experts.
+- Practise with low-severity incidents treated as major or Failure Friday drills, use checklists, send internal updates every 30 minutes, and handle executive swoops by asking whether they wish to take command.
+
 ## How to cite this talk
 
 Daniel Afonso, "Don't Panic! Effective Incident Response", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Daniel_Afonso_incident_response_effective

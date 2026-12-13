@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-i3eR7j_Th4
 
 Unlock the future of enterprise innovation! Discover how SAP S/4HANA Cloud, SAP BTP, and SAP AI drive 40% efficiency gains with real-time analytics, AI-powered insights, and scalable architectures. Learn actionable strategies to transform operations, reduce costs, and outpace the competition!
 
+## Key takeaways
+
+- RISE with SAP targets large enterprises with deep customization and hybrid, public or private deployment, while GROW with SAP gives mid-sized companies S/4HANA public cloud with pre-configured, industry-tested processes.
+- GROW with SAP runs on shared multi-tenant infrastructure with a library of over 200 ready-made APIs, cutting IT cost and setup time for mid-market companies.
+- Instead of modifying the ERP core, extend it as separate modules on SAP BTP, which keeps upgrades safe and lowers customization cost.
+- Data migration from legacy systems goes smoother when SAP Data Intelligence automates validation, cleansing and transformation before go-live.
+- Change management with role-specific training, digital adoption platforms and continuous user support is needed to reach high user proficiency after moving to SAP cloud.
+
 ## How to cite this talk
 
 Sravan Kumar Nendrambaka, "The Next Generation of SAP Cloud ERP with AI (SAP S/4 HANA Cloud Public and Private editions)", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Sravan_Kumar_Nendrambaka_sap_enterprise_optimization

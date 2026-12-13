@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_gxUgFhRtR8
 
 Unlock the future of testing with cloud and serverless automation! This talk equips SDETs with practical strategies to validate APIs, test infrastructure, and tackle performance issues. With Java demos, you’ll learn what works, what to avoid, and how to build scalable, high-quality apps confidently.
 
+## Key takeaways
+
+- Validate infrastructure as code before deployment with Terratest, lint it with Checkov for security standards, and check regularly for configuration drift.
+- Layer serverless API tests from functional checks to integration, contract testing, fault injection, security checks and OpenAPI schema validation, using tools like Rest Assured or Karate.
+- Performance tests for serverless must cover cold starts, concurrency limits and scaling under sudden spikes, using tools like Gatling, JMeter, Artillery or AWS X-Ray inside CI/CD.
+- Automate environment cleanup with scripts, lifecycle policies and resource tagging so unused cloud resources do not pile up cost after test runs.
+- Mitigate cold starts with warm-up scripts or caching, and use ephemeral infrastructure from Terraform or CloudFormation to keep test environments consistent.
+
 ## How to cite this talk
 
 Saili Maliye, "Mastering Cloud and Serverless Automation: The SDET’s Guide to Success", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Saili_Maliye_serverless_automation_success

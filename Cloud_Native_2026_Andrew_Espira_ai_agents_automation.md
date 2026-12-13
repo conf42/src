@@ -37,6 +37,14 @@ Each agent carries a confidence score (0–1) that maps to a tiered decision fra
 - A confidence-gating framework applicable to any autonomous agent system
 - The tool itself — pure Go, zero dependencies, install with `go install`
 
+## Key takeaways
+
+- agentctl is a zero-dependency Go CLI that treats AI agents and MCP servers as managed services, with registration, start and stop, health checks and log viewing, much like kubectl does for pods.
+- agentctl discover finds agents automatically from running processes, well-known ports such as Ollama's 11434, and MCP config files from Claude Desktop, Cursor and VS Code.
+- agentctl dashboard is a live terminal view, like htop for the AI layer, showing which agents are running, which MCP tools they call and their health.
+- Instrumenting agents lets you apply SRE practice to them: push metrics to Grafana, define SLOs and SLIs, and track token usage and hallucinations with an audit trail of the reasoning chain.
+- Confidence gating maps an agent's score to tiers: auto-proceed at 0.85 or above, notify and proceed from 0.60, and escalate to a human below 0.60.
+
 ## How to cite this talk
 
 Andrew Espira, "agentctl: A CLI for Managing AI Agents and MCP Servers Like Infrastructure", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Andrew_Espira_ai_agents_automation

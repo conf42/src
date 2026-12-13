@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=9QxxNRI7cUg
 
 Despite countless innovations in CI/CD over the past 15 years, E2E testing remains stuck in the past. Instead of running E2E tests against each feature branch, most organizations test five or more branches at a time after merging to staging. Testing before merge limits bugs in staging (and production)
 
+## Key takeaways
+
+- Unit tests run easily on every commit, but end-to-end tests usually wait for staging because they need a production-like environment with the latest changes.
+- Testing several merged branches on staging leaves days between merge and test run and makes releases hard to estimate, as QA sends bugs back long after the code was written.
+- Attach a full-stack ephemeral environment, including the database, to every pull request so end-to-end tests run on each commit before code review and merge.
+- Request peer review only after end-to-end tests pass, so reviewers check best practices instead of hunting for bugs in someone else's code.
+- A GitHub Actions workflow can authenticate to a PR environment and run Cypress tests against its URL, while database snapshots reset the environment to an identical state for every run.
+
 ## How to cite this talk
 
 Natalie Lunbeck, "E2E Test Before Merge", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Natalie_Lunbeck_e2e_test_merge

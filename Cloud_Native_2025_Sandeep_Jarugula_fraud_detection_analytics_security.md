@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=QD0bcXGgsFw
 
 cloud-native AI is revolutionizing fraud detection with 90% accuracy, reducing false positives, and cutting fraud losses by 40%. Discover real-time anomaly detection and scalable AI models used by top financial giants
 
+## Key takeaways
+
+- Predictive models scoring transactions in milliseconds can reach detection rates near 90 percent while cutting false positives from up to 50 percent in rule-based systems to under 10 percent.
+- Behavior-based models compare live activity with historical profiles to flag anomalies such as unusual international wire transfers, location changes or abnormal purchase patterns.
+- Over 60 percent of fraud starts as irregular behavior, and institutions using AI behavior monitoring report up to 40 percent lower fraud losses.
+- Anomaly detection works in three steps: establish a baseline, monitor in real time, and generate alerts that feed transaction risk scoring and automated action.
+- Robust fraud programs rest on data governance, model validation and continuous monitoring, organized around prevention, detection and response.
+
 ## How to cite this talk
 
 Sandeep Jarugula, "AI-Powered Fraud Detection in Cloud-Native Financial Systems: Enhancing Security with Predictive and Behavioral Analytics", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Sandeep_Jarugula_fraud_detection_analytics_security

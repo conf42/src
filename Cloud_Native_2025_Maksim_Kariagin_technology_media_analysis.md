@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=y5FkZlwIkig
 
 This talk highlights how cloud-native AI and data science are transforming the music industry, empowering personalized experiences, real-time content creation, and data-driven audience engagement.
 
+## Key takeaways
+
+- The hard part in music data is making sense of it: trillions of streaming data points from DSPs, Chartmetric, Sodatone and audio features extracted with Librosa.
+- Because each streaming service keeps its own data and listeners cannot be tracked across platforms, uplift modeling and stream forecasting are the most useful AI tools.
+- Uplift modeling compares predicted engagement for users who saw an ad and those who did not, and cut the cost of a library add by 30% on TikTok and Spotify campaigns.
+- A three-month stream forecasting model with about 700 features improved accuracy by 60%, and partial dependence plots revealed spending plateaus that saved 27% of marketing costs.
+- A Streamlit front end calling a FastAPI backend that scores the model in real time put forecasting directly in the hands of business users.
+
 ## How to cite this talk
 
 Maksim Kariagin, "Cloud-Native AI in Entertainment: Revolutionizing the Music Industry with Data Science", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Maksim_Kariagin_technology_media_analysis

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=rD-Q-U_X5EA
 
 The term event-driven is becoming ubiquitous in modern software development, but what does it actually mean? How do you actually start to build an event-driven system and, importantly, what are the pitfalls to watch out for? This talk will answer all your questions and more.
 
+## Key takeaways
+
+- Event-driven architecture reverses dependencies: producers publish immutable business events such as order confirmed and never need to know their consumers.
+- Sparse notification events push consumers to call back to the producer for details, which can overload it as subscribers grow; fat events carry the state instead.
+- Treat event schemas as your API: use an RFC process for breaking changes, the metadata-data pattern or CloudEvents, and publish v1 and v2 side by side until consumers migrate.
+- Put a queue at each consumer's boundary to buffer sudden 100x spikes from upstream producers and validate incoming event schemas.
+- Embrace eventual consistency, pass trace or correlation IDs in every event, use thin synchronous APIs at the edges, and start small by adding events to an existing system.
+
 ## How to cite this talk
 
 James Eastham, "So You Want To Build An Event Driven System?", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_James_Eastham_event_driven_system

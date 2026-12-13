@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xfz47n8TrMw
 
 Discover how to architect real-time analytics pipelines that process 1M+ events/second with 99.99% uptime. Through hands-on case studies, learn how top companies built resilient data systems that reduced incident response by 67%.
 
+## Key takeaways
+
+- A real-time analytics pipeline has five parts: continuous data collection, processing, storage, delivery, and monitoring and resilience built into every component.
+- Processing cleans duplicates and incomplete records, transforms raw clickstreams into usable aggregates such as most-clicked products in 10 minutes, and feeds ML models; Apache Flink and Apache Spark handle over a million events per second.
+- Match storage to access pattern: Redis or Memcached for instant recommendations, NoSQL such as Cassandra or DynamoDB for large-scale data, InfluxDB or TimescaleDB for time series, and Amazon S3 or HDFS data lakes for history.
+- An end-to-end recommendation flow sends search events to a Kafka topic, processes them with Apache Flink, stores results in DynamoDB for millisecond delivery, and monitors the whole pipeline with Prometheus.
+- AI sentiment analysis on support tickets and chats was cited as speeding customer support request handling by 67% and reaching 90% first-contact resolution.
+
 ## How to cite this talk
 
 Amarnath Immadisetty, "Architecting Real-Time Analytics: Building Scalable Data Pipelines for Customer Experience Excellence", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Amarnath_Immadisetty_analytics_data_customer

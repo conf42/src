@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-c2P-9X80VY
 
 Generative AI meets precision with Retrieval-Augmented Generation (RAG), combining retrieval and generation for accurate, context-aware responses. This talk unveils a framework for automated RAG evaluation, integrated into CI/CD pipelines, ensuring continuous improvement and reliable AI solutions.
 
+## Key takeaways
+
+- Every change to an AI feature should pass an automated accuracy evaluation in addition to code review and unit tests, so a set accuracy level is kept before it reaches production.
+- With the Ragas library, evaluate a RAG retriever with context recall and context precision, and the generator with faithfulness and answer semantic similarity.
+- Low context precision means the most relevant document is not ranked first; adding a re-ranker or changing the indexing or search strategy can fix it.
+- Run the evaluation in a GitHub Actions workflow on each pull request, check each metric against its own threshold, and publish an accuracy CSV to inspect which questions failed.
+- Results depend on a test set covering easy, hard and combined questions with carefully written ground truth, and LLM-based metrics add API cost and small run-to-run variation.
+
 ## How to cite this talk
 
 Nirhoshan Sivaroopan, "Building Trust in Generative AI: Accuracy Evaluation and Automation", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Nirhoshan_Sivaroopan_ai_accuracy_trust

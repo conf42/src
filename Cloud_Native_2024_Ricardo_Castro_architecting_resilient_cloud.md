@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=h4DDl0hmq3o
 
 In cloud-native applications, resilience is paramount. This talk delves into a comprehensive toolkit of deployment and runtime patterns, equipping you with the knowledge to design and implement resilient systems that can withstand and gracefully recover from disruptions.
 
+## Key takeaways
+
+- Blue-green deployments keep two identical production environments and switch the load balancer from v1 to v2, with instant rollback by switching back.
+- Rolling updates replace instances gradually, one or a percentage at a time, so a rollout can be paused or reversed when monitoring shows errors.
+- Canary deployments shift a growing percentage of users to the new version while watching key metrics, and dark launches hide features behind flags or headers for selected users.
+- Timeouts stop waiting on slow dependencies, for example failing after 3 seconds instead of 5, and retries with increasing intervals avoid overwhelming a struggling service.
+- Rate limiting returns too-many-requests responses to protect fairness, bulkheads isolate replicas or features, and circuit breakers block calls to a failing service until it recovers.
+
 ## How to cite this talk
 
 Ricardo Castro, "Architecting Resilient Cloud Native Applications: A Practical Guide to Deployment and Runtime Patterns", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Ricardo_Castro_architecting_resilient_cloud

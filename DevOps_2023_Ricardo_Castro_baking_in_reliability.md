@@ -10,6 +10,14 @@ If you were tasked with implementing “reliability engineering” how would you
 The last few years saw a log of interest in Site Reliability Engineering (SRE). Ever since Google publish the first SRE book ([https://sre.google/books/](https://sre.google/books/)) there was an “explosion” in the interest on the subject. Many saw it as an approach to implement DevOps. Others said it was a DevOps evolution. Regardless, SRE is here to stay. Moreover, reliability is here to stay.
 But if you were tasked with implementing “reliability engineering” how would you approach? What would would be the steps you would take into achieving that audacious goal, both cultural and technical? That’s precisely what we’ll explore in this talk. We’ll talk about practical advice on how to get started but also algo to get the ball rolling. We’ll discuss culture and tech and how they have to work together if you wish to prioritize reliability engineering.
 
+## Key takeaways
+
+- Start by asking many people what reliability means to them and to the organization, to find a shared language and spot mismatches in expectations.
+- The career cold start algorithm uses 30-minute meetings with three questions: what do I need to know, what difficulties will I hit, and who should I talk to next.
+- Attack recurring pain points early to build credibility and free up time, but keep that firefighting time-bounded so there is room for project work.
+- Make reliability work visible by tracking it in the same tools and working model as other work, such as Jira tickets, epics and Scrum or Kanban.
+- Adopt a reliability framework such as SLOs so teams share one language and can decide whether to ship features or invest in operational work.
+
 ## How to cite this talk
 
 Ricardo Castro, "Baking in Reliability", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Ricardo_Castro_baking_in_reliability

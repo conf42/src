@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=kKneZdbrHMs
 
 Antibiotic resistance is a ticking time bomb what if AI and cloud-native tech could predict and combat it in real time Discover how cutting-edge analytics transformed a Phase 3 UTI trial, exposing resistance trends and redefining drug efficacy. Don't miss this game-changing fusion of AI and medicine
 
+## Key takeaways
+
+- The double-blind Phase 3 trial compared oral sulopenem with ciprofloxacin in 1,671 women with uncomplicated UTIs across 142 sites in 4 countries.
+- In ciprofloxacin non-susceptible infections, sulopenem reached a 62.6% success rate versus 26.6% for ciprofloxacin, and about 27% of pathogens were ciprofloxacin resistant.
+- Resistance surveillance found 32% of isolates resistant to trimethoprim-sulfamethoxazole and 18% to nitrofurantoin, and 41% of ciprofloxacin-susceptible isolates became resistant after treatment.
+- Overall, sulopenem was non-inferior to ciprofloxacin with a 65.6% versus 67.9% clinical cure rate, and mild diarrhea was the only notable side effect.
+- Asymptomatic bacteriuria after treatment showed no difference between groups, suggesting routine follow-up cultures in symptom-free patients add little.
+
 ## How to cite this talk
 
 Karthik Akinapelli, "Harnessing Cloud-Native AI for Real-Time Surveillance of Antibiotic Resistance: Insights from a Phase 3 UTI Treatment Trial", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Karthik_Akinapelli_intelligence_computation_monitoring

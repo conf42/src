@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=5y5xystzKuI
 
 Azure Landing Zones provide a scalable foundation for cloud transformation, ensuring governance, security, and operational excellence. Aligned with the Microsoft Cloud Adoption Framework, provides seamless workload deployment, cost efficiency, and compliance, setting the stage for sustainable growth
 
+## Key takeaways
+
+- The Azure Landing Zone belongs to the Ready phase of the Microsoft Cloud Adoption Framework, after strategy and planning and before migrating workloads.
+- Use multiple subscriptions instead of one to stay under per-subscription limits, such as the cap on virtual networks, and to govern resources more cleanly.
+- Management groups let you apply Azure Policy and RBAC once per environment, such as prod, pre-prod and dev, instead of configuring each subscription separately.
+- The reference design splits a Platform group into identity, management and connectivity subscriptions, with the connectivity subscription holding VPN and ExpressRoute as the network hub.
+- Greenfield teams can deploy the Landing Zone Accelerator from the portal or with ARM, Bicep or Terraform, while brownfield teams align existing setups by moving resources and adding policies.
+
 ## How to cite this talk
 
 Srinivasarao Thumala, "Azure Landing Zone: Accelerating Your Cloud Transformation", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Srinivasarao_Thumala_azure_cloud_transformation

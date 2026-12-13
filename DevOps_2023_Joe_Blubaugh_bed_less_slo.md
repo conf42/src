@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=LpOskhXZMWQ
 Bad on-call shifts make developers burn out and quit jobs. Noisy alerts that _don't mean anything_ give us the worst kind of on-call fatigue. Is the site still up? Then who cares if CPU usage is high?
 __Service Level Objectives__ make alerts meaningful by measuring what __really matters__ in your system. Understanding and monitoring the critical operations that users rely on can give you the confidence to stop getting paged for transient issues that don't affect end users. Learn how to choose the best indicators and useful objectives so you'll respond to the right problems if the pager goes off at 3 AM.
 
+## Key takeaways
+
+- Noisy, unactionable pages feed burnout through unclear expectations, no chance to unplug and no time for meaningful work.
+- Define service level indicators from what users need, such as successful requests over all requests or 99th percentile latency under a threshold, expressed as a number between 0 and 1.
+- Measure objectives over 7 to 28 days and start low: 99 percent over seven days allows about 1 hour 41 minutes of downtime, while five nines over a month allows only about 25 seconds.
+- Alert on symptoms users feel, like broken checkout, not causes like pods running out of memory; underlying causes belong in normal maintenance work.
+- Use multi-window error budget burn rate alerts, for example paging only when both the 5 minute and 1 hour burn rates exceed 14 times the budget.
+
 ## How to cite this talk
 
 Joe Blubaugh, "Don't get out of bed for anything less than an SLO", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Joe_Blubaugh_bed_less_slo

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=124pAAE1Q1Q
 
 Multi-tenancy is the secret to scalable, cost-efficient SaaS. But how do you balance customization, data isolation, and performance? This session unveils best practices, real-world strategies, and lessons learned from building multi-tenant architectures that maximize efficiency without complexity.
 
+## Key takeaways
+
+- In a multi-tenant architecture all customers share one code base and scaled infrastructure while each tenant gets its own isolated data store, so onboarding no longer means spinning up a new instance.
+- With one shared instance, a bug is fixed once and rolled out to every tenant, which cut one company's bug fix time from about five hours to under three.
+- Moving from single-tenant to multi-tenant setup cut one company's new tenant setup time from 232 hours to 106 hours.
+- Per-tenant customization such as white-labeled themes and selectively enabled features needs well-managed feature flags and role-based access in the shared code base.
+- Multi-tenancy concentrates risk in one platform, so strong data isolation, end-to-end encryption and solid backup and fallback plans are required before migrating.
+
 ## How to cite this talk
 
 Waqas Khan, "Optimizing Product Management with Multi-Tenancy Architecture: Strategies and Insights", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Waqas_Khan_multitenancy_optimization_strategy

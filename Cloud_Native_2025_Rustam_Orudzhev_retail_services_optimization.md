@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EL9-1NSjocQ
 
 This talk shows how cloud-native technologies are transforming retail by driving agility, personalization, and real-time decision-making to meet evolving customer expectations and future needs.
 
+## Key takeaways
+
+- After the pandemic, physical stores became experience hubs people visit by choice, as in Nike Live stores where staff use cloud-connected devices and customer profiles to tailor offers.
+- Omnichannel retail depends on unified customer profiles and real-time inventory, letting Nordstrom support buy online, pick up in store and ship orders from the nearest store.
+- Cloud analytics powers predictive personalization and dynamic pricing, as shown by Target promotions, Starbucks Rewards syncing offers across app and store, and Netflix recommendations.
+- Macy's uses RFID smart shelves to trigger automated restocking and Bluetooth beacons for consent-based in-store marketing.
+- Stitch Fix pairs machine learning style predictions with human stylists who curate the AI suggestions.
+
 ## How to cite this talk
 
 Rustam Orudzhev, "Cloud-Powered Retail: Serving Future Needs Today", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Rustam_Orudzhev_retail_services_optimization

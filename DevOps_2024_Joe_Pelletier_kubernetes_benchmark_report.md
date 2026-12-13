@@ -10,6 +10,14 @@ The 2024 Kubernetes Benchmark Report is out! Join us as we review the results of
 Key Takeaways:
 Benchmark yourself against others, see what you are doing well and what you need to improve, and get past issues that may be limiting your ability to gain the full value of Kubernetes.
 
+## Key takeaways
+
+- 37% of organizations have 50% or more of their containers over-provisioned, largely because developers guess resource requests and limits without feedback loops.
+- 78% of organizations have at least 10% of workloads missing CPU requests, up from about 50% the year before, a gap that pull request or admission-time guardrails can close.
+- About 66% of liveness and 69% of readiness probes are missing in deployments, and missing replicas or risky settings often spread when teams copy and paste manifests.
+- Running as root is declining: 30% of organizations run 70% or more of containers as root, down from 44%, while near-complete image scan coverage rose from 64% to about 84% of organizations.
+- Network policy adoption is split: about a third of organizations have under 10% of workloads without one, but most still leave over half their workloads able to talk to any pod.
+
 ## How to cite this talk
 
 Joe Pelletier, "The 2024 Kubernetes Benchmark Report", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Joe_Pelletier_kubernetes_benchmark_report

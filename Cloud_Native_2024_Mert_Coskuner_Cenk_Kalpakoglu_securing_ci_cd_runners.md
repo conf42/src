@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=UbwK8KDHUS8
 
 In this presentation, we will share some of our observations through showing different flavors of attack on possible development pipelines and introduce a tool to detect them.
 
+## Key takeaways
+
+- Malicious packages rose sharply year over year, with attackers using typosquatted packages, compromised pipeline tools and tampered artifacts to reach CI/CD pipelines.
+- A North Korea-linked npm package copied a legitimate profiling library to steal browser credentials and then download a Python script for remote control.
+- eBPF lets a security tool hook kernel calls without writing kernel modules, and its compile-once-run-everywhere model fits the newer Linux kernels on CI runners.
+- Since most supply chain attacks need the network, hooking tcp_v4_connect and ip4_datagram_connect and deciding in a user-space policy engine can block exfiltration.
+- The open source runner agent ships as a single binary or Docker image for GitHub Actions, blocking unapproved hosts while allowing GitHub meta IP ranges and artifact uploads.
+
 ## How to cite this talk
 
 Mert Coskuner and Cenk Kalpakoglu, "Securing CI/CD runners through eBPF agent", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Mert_Coskuner_Cenk_Kalpakoglu_securing_ci_cd_runners

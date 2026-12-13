@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=sIvMnQeDxAs
 
 In a world where data is the lifeblood of businesses, 'Securing the Skies' offers a comprehensive blueprint for safeguarding your organization's data in the cloud. We explore the latest techniques to protect your cloud infrastructure against cyber attacks.
 
+## Key takeaways
+
+- Orca Security data shows 91% of organizations have at least one vulnerability older than ten years, and containers, storage buckets and virtual machines are the top malware targets.
+- Avoid publicly accessible resources such as S3 buckets, container registries, databases and SageMaker notebooks unless truly needed; large public files invite denial-of-wallet attacks.
+- Keep an inventory of resources, misconfigurations and external endpoints; CSPM tools and CIS benchmark scores are a good start but not enough on their own.
+- Alert on anomalies and configuration changes such as a new IAM user, and analyze every alert, including likely false positives.
+- Encrypt in transit and at rest, track deprecated protocols like old TLS and SSL versions, and avoid isolating teams so security knowledge is shared.
+
 ## How to cite this talk
 
 Sena Yakut, "Securing the Sky: Strategies for Protecting Against Cloud Hacking", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Sena_Yakut_securing_sky_cloud

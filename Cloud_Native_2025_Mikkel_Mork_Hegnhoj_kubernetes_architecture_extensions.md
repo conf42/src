@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wJhB12q1yOY
 
 SpinKube streamlines developing, deploying and operating Spin WebAssembly applications in Kubernetes, resulting in delivering smaller, and more portable applications. The session will also introduce you to Spin and SpinKube, and compare and contrast the benefits and trade-off compared to containers.
 
+## Key takeaways
+
+- SpinKube runs Spin WebAssembly apps in Kubernetes through four pieces: the Spin operator, containerd-shim-spin, the Runtime Class Manager and the SpinKube CLI plugin.
+- spin registry push packages only the Wasm binary, the spin.toml manifest and config into an OCI image, and spin kube scaffold generates the SpinApp YAML.
+- The operator turns a SpinApp resource into native Deployments, Pods and Services and injects cluster-wide OpenTelemetry, variables from ConfigMaps and Secrets, so tools like Jaeger and KEDA work out of the box.
+- Wasm components start in under a millisecond and load per request, so only the host runtime holds memory; ZEISS cut compute costs by 60% on AKS this way.
+- Wasm apps are sandboxed with explicit network grants and run unchanged on x64 and ARM64 nodes, removing multi-arch image pipelines.
+
 ## How to cite this talk
 
 Mikkel Mork Hegnhoj, "Introduction to SpinKube", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Mikkel_Mork_Hegnhoj_kubernetes_architecture_extensions

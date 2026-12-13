@@ -9,6 +9,13 @@ Video: https://www.youtube.com/watch?v=uar5n0HsU-s
 Kubernetes Secrets by default aren't secure. In fact, some Kubernetes documentation itself even recommends taking a look at a third-party utility. In short it's because secrets are stored in plain-text by default.
 In this session, you'll learn how to fix that issue by combining Kubernetes and Vault
 
+## Key takeaways
+
+- Kubernetes Secrets are stored in etcd as base64 text with no encryption by default, so anyone or any service account with etcd access can read them.
+- For production, use a third-party secrets provider; HashiCorp Vault is a strong default because it is free to run and heavily documented for Kubernetes.
+- Install Vault with its Helm chart, enabling the UI and a LoadBalancer service in a dedicated vault namespace, so it can be versioned, upgraded and rolled back.
+- A freshly deployed Vault pod runs but is not ready until you run vault operator init and enter three unseal keys, after which the initial root token signs you in.
+
 ## How to cite this talk
 
 Michael Levan, "Kubernetes Secret Management The Right Way With Vault", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Michael_Levan_kubernetes_secret_management_vault

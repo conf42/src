@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=-p6PHr7ZUxU
 
 Learn how "less is more" in coding: sustainable principles to create maintainable, quality codebases that stand the test of time and evolve with ease.
 
+## Key takeaways
+
+- Treat coding as communication: the best code is no code, as shown by an auto-updating copyright year that created a bug that never needed to exist.
+- Avoid over-engineering CI: a GitHub Actions workflow that recursively reverts and rebuilds commits to find a healthy one risks an infinite loop, when simply fixing the broken commit is enough.
+- The best library is no library: formatting a duration with well-named variables replaced Moment.js in the same number of lines and saved about 145 KB of dependency code.
+- Encode team agreements as tooling, such as Prettier and ESLint config in the repository, and write a definition of done in the README with coverage targets, documentation and sign-off, then automate it.
+- Shorten feedback loops with daily pair or mob programming instead of once-a-day pull request reviews, and adopt a full set of principles plus steady team routines.
+
 ## How to cite this talk
 
 Denis Ermakov, "Practical Coding Principles for Sustainable Development", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Denis_Ermakov_coding_sustainable_development

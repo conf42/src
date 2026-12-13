@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=DCeyk4ympwM
 
 Discover how Software-Defined Networking (SDN) revolutionizes IoT and 5G with unmatched agility, scalability, and intelligence. Learn how SDN powers real-time decisions, network slicing, and edge computing, unlocking the future of hyper-connected, cloud-native ecosystems.
 
+## Key takeaways
+
+- SDN decouples the control plane from the data plane, giving centralized programmable control and dynamic bandwidth allocation that rigid hardware networks lack.
+- SDN enables 5G network slicing, running separate virtual lanes for enhanced mobile broadband and ultra-reliable low latency communication on the same physical infrastructure.
+- Centralized SDN control can add latency for time-sensitive traffic, and pairing it with edge computing cuts round-trip times by up to 60 percent.
+- The OpenFlow protocol standardizes control across multi-vendor hardware, allowing real-time policy updates and dynamic reconfiguration.
+- In smart grids SDN load balancing can cut energy use by up to 40 percent, and in industrial IoT predictive maintenance can reduce downtime by up to 45 percent.
+
 ## How to cite this talk
 
 Sai Charan Madugula, "Empowering Cloud-Native Solutions with Software-Defined Networking for IoT and 5G", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Sai_Charan_Madugula_networking_iot_5g

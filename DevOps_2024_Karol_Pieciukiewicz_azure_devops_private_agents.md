@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jMnUVBo2EN8
 
 In some cases private agent pools are mandatory. How to create it without a huge amount of work? How do manage them? How do choose the best approach? This and even more, you will find in my session!
 
+## Key takeaways
+
+- Self-hosted Azure DevOps agents are required when builds must reach network-isolated resources or need more CPU and memory; extra self-hosted licenses cost 15 US dollars a month versus 40 for Microsoft-hosted.
+- Azure Container Instances agents are a one-command setup but cannot build Docker images, AKS with KEDA scales on queue length but is complex, and virtual machine scale sets balance ease, Docker support and cost.
+- The open source runner-images repository that builds GitHub-hosted runners and Microsoft-hosted agents can be built with Packer into a golden image, including tests that fail the build if a tool breaks.
+- Store each golden image as a version in an Azure Compute Gallery so teams can move between agent pools gradually; the scale set needs overprovisioning off and manual upgrade mode.
+- Enable tearing down each VM after use so every build gets a clean agent; a pool of up to 15 agents cost about 150 US dollars a month, roughly 10 dollars per agent.
+
 ## How to cite this talk
 
 Karol Pieciukiewicz, "Azure DevOps - Easy to Build Private Agents at Scale", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Karol_Pieciukiewicz_azure_devops_private_agents

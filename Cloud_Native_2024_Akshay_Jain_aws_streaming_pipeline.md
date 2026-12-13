@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2SkwBnChnhA
 
 I am a data engineering professional and have helped companies like AWS manage streaming data at scale and support analytics over it. My solution helped organizations convert batch processing pipelines to real-time pipelines and hence reduce data freshness from 75+ hours to less than 30 minutes.
 
+## Key takeaways
+
+- The pipeline carried about 950 million DynamoDB inserts and updates a day, with batch jobs causing bursts that the Kinesis shard count and Lambda concurrency had to absorb.
+- Turn on Kinesis enhanced shard-level monitoring, a paid feature, to check whether records spread evenly and to spot hot and cold shards.
+- Even out shard load by using a hash of the record or a random value as the partition key, or by assigning explicit hash keys round robin from the stream's shard ranges.
+- Each shard accepts about 1 MB per second of writes, so compress growing records with Gzip or a format like Avro, or move descriptive fields to S3 and pass references.
+- Use the AWS Glue Schema Registry for versioned data contracts, and publish canary dummy events with CloudWatch metrics on both ends to alert on lag or loss.
+
 ## How to cite this talk
 
 Akshay Jain, "Best practices to manage AWS streaming data pipeline at scale", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Akshay_Jain_aws_streaming_pipeline

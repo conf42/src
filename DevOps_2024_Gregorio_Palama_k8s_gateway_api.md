@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=IsvPRHoMpt4
 
 As the Gateway API recently reached the stable level, we should switch from Ingresses to a more efficient way to route the requests to our services. We will delve into this role-oriented, expressive, and extensible project, with some examples and a live demo, comparing it with other major solutions
 
+## Key takeaways
+
+- The Ingress API was designed around a single owner persona and HTTP/HTTPS only, and its vendor-specific annotations make extensions non-portable between implementations.
+- Gateway API separates concerns across three personas: the infrastructure provider owns GatewayClasses, the cluster operator owns Gateways and TLS, and application developers own Routes.
+- Gateways can restrict which route kinds and namespaces may attach, giving security boundaries Ingress lacks, and routes cover HTTP, TLS, TCP, UDP and gRPC.
+- HTTPRoute rules support weighted backends for traffic splits like 90/10 or 20/80, exact header matches, path rewrites and header-adding filters, all configurable by application teams.
+- The GAMMA initiative extends Gateway API to east-west mesh traffic by letting a route attach directly to a Service; Ingress will not be deprecated but will not get new features.
+
 ## How to cite this talk
 
 Gregorio Palama, "K8s Gateway API 101", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Gregorio_Palama_k8s_gateway_api

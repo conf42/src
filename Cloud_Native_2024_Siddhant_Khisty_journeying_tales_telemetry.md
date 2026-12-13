@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=OKxdF1syG3g
 
 In the vast landscape of modern computing, understanding the inner workings of our systems is paramount. Observability and telemetry play pivotal roles in this quest for insight, enabling us to unravel the mysteries within software and infrastructure.
 
+## Key takeaways
+
+- Observability rests on three pillars: logs as timestamped events, metrics like CPU, memory and HTTP request counts, and traces made of spans that time calls between functions.
+- OpenTelemetry unified roughly 14 to 15 competing observability standards and is becoming the de facto framework for instrumenting code and infrastructure.
+- Applications are instrumented with OpenTelemetry SDKs and APIs, or with auto-instrumentation in supported languages such as Node.js; Kubernetes gets an operator installed via Helm.
+- The OpenTelemetry Collector runs receivers, processors and exporters in configurable pipelines, for example receiving OTLP over HTTP on port 4318 and batching before export.
+- The Collector stores nothing itself, so telemetry must be exported to a backend such as Grafana, Loki or SigLens or it is lost.
+
 ## How to cite this talk
 
 Siddhant Khisty, "Journeying through the Tales of Telemetry - A Dive into the OpenTelemetry Framework", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Siddhant_Khisty_journeying_tales_telemetry

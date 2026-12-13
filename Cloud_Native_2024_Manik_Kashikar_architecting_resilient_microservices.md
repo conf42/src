@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=m5n7SrYs_9I
 
 Join my talk and learn the ins and outs of building fault-tolerant, scalable microservices architectures, ensuring your applications stand resilient in the face of challenges. Elevate your understanding of service mesh dynamics and empower your development journey with the insights shared.
 
+## Key takeaways
+
+- A service mesh moves service-to-service concerns such as discovery, routing, retries, encryption, tracing, circuit breaking and rate limiting out of application code into proxies.
+- Envoy, created at Lyft and now a CNCF project, is a layer 4 and layer 7 proxy whose configuration updates dynamically without restarts or downtime.
+- Envoy handles traffic through four building blocks: listeners on an IP and port, routes matching paths and headers, clusters of upstream services, and endpoints.
+- For a European government stack, an Envoy security server in front of each building block enforces authentication, authorization and data exchange policies.
+- An Envoy control plane receives policy changes and pushes access rules to proxies over the xDS protocol at runtime, while Envoy can run as a gateway, sidecar or external-facing proxy.
+
 ## How to cite this talk
 
 Manik Kashikar, "Architecting Resilient Microservices: A Deep Dive into Building a Service Mesh with Envoy", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Manik_Kashikar_architecting_resilient_microservices

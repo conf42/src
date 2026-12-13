@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=PIp-uoV9B10
 
 How about learning to ship faster & secure artifacts from the fastest and safest motorsports in the world. In this talk, we're going to discuss different principles followed in F1, what lessons we can learn from and adopt in the way we design, architect, ship and secure our systems.
 
+## Key takeaways
+
+- Formula One safety rules map to software practices: one-click harness release to push-button automated deploys, and the 5-second cockpit exit test to chaos engineering.
+- Canary deployments test a change on a small subset of servers against error, latency and business thresholds, rolling back automatically when a threshold is crossed.
+- Reverse uptime means deliberately replacing nodes after a fixed period, such as a day, so an attacker loses their foothold and patched base images roll out within that window.
+- Contain attackers with mTLS between services, micro-segmentation that keeps data far from the internet, least privilege, defense in depth and zero trust.
+- IBM's cost of a data breach study puts the average breach above 4 million dollars and over 280 days to detect, so no system should reach production without security monitoring and logging.
+
 ## How to cite this talk
 
 Mohammed Aboullaite, "Move fast, build things… Safely!", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Mohammed_Aboullaite_move_fast_build_things

@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=YJ-AW7hwKhQ
 We, at Humana, Fortune 41 company, started our DevOps journey in 2018, when organizational change lead the way and we are excited to come back to provide an insightful update on our current DevOps journey and how our people are driving the change today, to keep the momentum going and serving our Humana Engineers, by providing the tools, platforms and streamlined processes so that they can continue to create delightful experiences for our Medicare, Medicaid, Tricare and Pharmacy customers.
 We are working hard each day to challenge the routine and pioneer simplicity and build a data-driven mindset around change, letting people drive the change based on data. In our session, we will provide you with some key lessons learned around how growing people and their engineering practices actually creates the differentiator for a business and not the technology or platforms that an organization purchases.
 
+## Key takeaways
+
+- Humana's DevOps model rests on active listening to engineers, empowering diverse teams to fail fast, guiding them with shared standards for branching, progressive delivery and GitOps, and measuring with data.
+- A core rule was that engineers never leave their native pipelines to release to production; change management, security and quality checks are integrated into the pipeline instead.
+- Greenlight API is a required pipeline task that checks each build against the SDLC, security and code-quality scans, then automatically opens ServiceNow change orders.
+- A developer control plane lets teams self-serve tools such as SonarQube projects and JFrog Artifactory repos, while teams own their pipelines as part of the application.
+- Across 1,600 applications and 17,000 CI/CD pipelines, Humana reports 56 percent automated releases, an 80 percent lead-time improvement and 97 percent of releases eligible for production.
+
 ## How to cite this talk
 
 Rupesh Kumar and Andrew Foster, "Humana DevOps Journey - The Road Less Traveled", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Rupesh_Kumar_Andrew_Foster_humana_devops_journey

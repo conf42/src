@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fi9zm7NfrQQ
 
 Discover how cloud-native AI slashes costs, automates sourcing, and predicts disruptions with 85% accuracy. From $3.8M savings to 60% faster contracts, see how AI transforms supply chains into strategic, risk-proof powerhouses.
 
+## Key takeaways
+
+- AI automation of purchase orders and supplier evaluations can cut procurement processing times by 37%, and spend analytics can reduce procurement costs by 15 to 20%.
+- AI-based supplier selection improved accuracy by 42%, and automated contract review that flags risky clauses cut contract processing time by 60%.
+- Demand forecasting models that combine sales trends, supplier performance and external factors raised forecast accuracy from 70% to 95%.
+- Data security concerns block 78% of organizations and 65% struggle with legacy ERP integration, so use middleware and a phased rollout instead of a big-bang launch.
+- AI early warning systems detect supply chain risks with 85% accuracy, and sustainability-aware supplier selection lowered carbon emissions by 28%.
+
 ## How to cite this talk
 
 Parameswara Rao Tatini, "Cloud-Native AI in Procurement: Automating Sourcing, Reducing Costs, and Enhancing Supply Chain Resilience", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Parameswara_Rao_Tatini_procurement_automation_resilience

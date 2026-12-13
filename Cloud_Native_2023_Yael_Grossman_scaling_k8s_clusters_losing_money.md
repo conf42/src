@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=mInIQ8fHhzI
 
 Cloud computing offers different options of powerful, sustainable, cost effective infrastructure. How do you tailor it to meet your K8s workload needs? Karpenter! In this talk we will review how Karpenter (open-source) simplifies and accelerates provisioning cost-effective infrastructure.
 
+## Key takeaways
+
+- Efficient autoscaling combines scale, density through bin packing, and flexibility across instance types, while keeping the operational overhead low.
+- Cluster Autoscaler needs homogeneous instance types in each Auto Scaling group, which forces teams to run and maintain many groups for different pod sizes.
+- Karpenter is groupless: it reads pending pods' requests, selectors and topology spread and makes a tailored EC2 Fleet call in seconds from over 600 instance types.
+- Karpenter follows Spot best practices by default, using the price-capacity-optimized strategy and handling interruptions, for discounts of up to 90%.
+- With multi-architecture images, one provisioner can mix Graviton, Intel and AMD nodes, and Graviton offers up to 40% better price performance.
+
 ## How to cite this talk
 
 Yael Grossman, "Scaling K8s Clusters Without Losing Your Mind or Your Money", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Yael_Grossman_scaling_k8s_clusters_losing_money

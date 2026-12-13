@@ -10,6 +10,14 @@ DevEx is about removing the suck, and the suck is toil, friction, and time-wasti
 
 Automations - guardrails, notifications, actions, or workflows - are the best way to remove toil. I’ll walk you though the best automations and show you how can use them as experiments to enable a loop of continuous learning and improvement
 
+## Key takeaways
+
+- Developer toil shows up as repeated manual steps, context switches like pinging everyone involved before a deploy, and keeping state in sync across Jira, Slack and wikis.
+- Good developer experience automations enforce agreed team norms, are low lift so they can be treated as experiments, and work across the existing toolchain from issue tracker to CI/CD and PagerDuty.
+- Guardrails set binary boundaries, such as requiring an issue key in every pull request title or capping changed files per pull request to keep batch size small.
+- Notifications should nudge behavior at the right moment, for example warning at day eight when draft pull requests should close by day ten, or before a 10-hour review goal expires.
+- Using PagerDuty as the source of truth to block merges in GitHub during an incident stops developers from deploying on top of a fire, which Slack announcements alone fail to do.
+
 ## How to cite this talk
 
 Dylan Etkin, "Developers, don't toil, Automate!", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Dylan_Etkin_dont_toil_automate

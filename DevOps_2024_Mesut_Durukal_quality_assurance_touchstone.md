@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=RsGZudfRbio
 
 Quality assurance is a crucial pillar of DevOps. It is essential to understand its real value and ways to ensure its effectiveness. Beyond measuring coverage, let's explore various methods to evaluate the effectiveness of testing. This discussion aims to emphasize the importance of QA and doing it correctly
 
+## Key takeaways
+
+- Speed up pipelines by profiling slow tests, removing unnecessary fixed waits, and making tests independent so the suite can run in parallel subsets.
+- Flaky tests cost delivery time twice: false alarms force retries and pipeline stops, while silent failures let real bugs pass into production unnoticed.
+- Apply quality gates such as static analysis and peer review to test code, and improve maintainability by keeping UI locators out of spec files and removing duplication.
+- Reduce escaped bugs by validating against requirements, not just the implementation, and by using equivalence partitioning, boundary value analysis, varied test data and persona-based scenarios.
+- Hold post-mortems on bugs and chart their distribution by severity and component to reveal process weaknesses and prevent similar defects later.
+
 ## How to cite this talk
 
 Mesut Durukal, "Quality Assurance as a DevOps Touchstone", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Mesut_Durukal_quality_assurance_touchstone

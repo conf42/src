@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=B7FGGACjoVI
 
 MariaDB is MySQL with a different name... or is it? Learn the history of MySQL and MariaDB, and explore technical topics such as storage engines, data masking, SQL and NoSQL, HA, automatic failover, and more. This talk widens the perspective on database usage, management, and deployment
 
+## Key takeaways
+
+- MariaDB was forked from MySQL by its original creator after Oracle acquired Sun, and many original MySQL developers moved to it; both stay GPL-licensed and highly compatible but have diverged.
+- MariaDB lets each table pick a storage engine, such as MyRocks for write-heavy comments and Aria or InnoDB for rarely changing categories, and one SQL query can join across engines.
+- ColumnStore handles analytical workloads, Spider shards data across nodes, and an S3 engine optimizes storage in the cloud.
+- The MaxScale database proxy understands SQL, so it can split writes to the primary and reads to replicas behind one connection string, and promote a new primary automatically when the primary fails.
+- MaxScale can also translate MongoDB queries into SQL and stream change data capture through Kafka, while SQL_MODE settings for Oracle, PostgreSQL and SQL Server ease migrations.
+
 ## How to cite this talk
 
 Alejandro Duarte, "The MariaDB Evolution: Just a Fork of MySQL?", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Alejandro_Duarte_mariadb_fork_mysql

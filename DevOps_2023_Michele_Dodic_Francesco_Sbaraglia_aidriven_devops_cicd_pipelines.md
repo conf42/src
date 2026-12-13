@@ -13,6 +13,14 @@ The first step is to establish observability, which focuses on enabling full-sta
 Once observability has been enabled across our end-to-end environment, we will employ AI/ML techniques in order to pre-emptively alert, as well as prevent any form of system degradation. We combine these strategies mentioned so far with SRE methodologies (e.g. SLO, error budget) when measuring our system's overall health. This type of approach provides an additional layer of reliability to DevOps pipelines.
 For this session, we have prepared and analyzed several use cases, followed main principles, summarized best practices and built a live demo through a combination of Observability and continuous deployment tools.
 
+## Key takeaways
+
+- A CI/CD platform is critical infrastructure, since hotfixes during outages depend on it, so treat it as a monitored service rather than a black box.
+- Track CD speed (which drives MTTR), build test success rate, deployments per month, lead time for changes, change success rate and platform availability.
+- Attaching OpenTelemetry to the Jenkins controller yields traces, metrics and logs for every pipeline stage without installing anything on each dynamic Kubernetes agent.
+- Run a synthetic smoke-test pipeline every 15 minutes across all stages, and gate production deploys on the remaining SLO error budget.
+- Feed pipeline KPIs into an AIOps tool such as Splunk IT Service Intelligence, train a random forest on 14 days of data to predict service health 30 minutes ahead, and alert or auto-remediate before failures.
+
 ## How to cite this talk
 
 Michele Dodic and Francesco Sbaraglia, "AI-driven DevOps CI/CD pipelines", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Michele_Dodic_Francesco_Sbaraglia_aidriven_devops_cicd_pipelines

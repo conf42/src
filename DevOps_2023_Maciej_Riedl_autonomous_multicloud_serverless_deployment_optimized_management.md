@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=07xrPFjb3Go
 
 This presentation describes how to implement Multi-Cloud native strategies using advanced an open source framework that allows for Cloud-agnostic Multi-Cloud deployment and optimized management of the serverless applications based on flexible monitoring, context-aware maximization of the application owner’s utility of the deployed serverless components, and autonomic reconfiguration based on the application’s current execution context.
 
+## Key takeaways
+
+- The open source Melodic platform deploys one application across clouds such as AWS and OpenStack from a cloud-agnostic CAMEL model, which can be built visually in the CAMEL Designer.
+- Instead of fixed machine sizes, the model sets constraints such as minimum and maximum RAM, and a solver picks concrete resources by maximizing a utility function, for example cost against performance.
+- Deployment runs as fetching offers, generating the constraint problem, reasoning, and deploying, which also installs software and wires up custom metrics.
+- In a genome analysis demo on Spark with 576 computations and a 60 minute deadline, Melodic added a second worker automatically once estimated time exceeded time left, with no manual action.
+- The Morphemic extension adds an ensemble of forecasting models such as ARIMA, TFT and Prophet, so the platform can reconfigure before a predicted load spike instead of reacting to it.
+
 ## How to cite this talk
 
 Maciej Riedl, "Autonomous Multi-Cloud Serverless Deployment and Optimized Management", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Maciej_Riedl_autonomous_multicloud_serverless_deployment_optimized_management

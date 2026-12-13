@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fiBcBJjE8bs
 
 Will you take the challenge to revolutionize your company's first cloud experience? I invite you to go through my cloud journey prism to uncover the strategic decision-making, CloudOps mastering, and uncover real-life experience with AWS to empower your business needs and get the best from the cloud.
 
+## Key takeaways
+
+- Before refactoring an inherited AWS workload, talk to the people who built it, study CloudWatch metrics, and use AWS Fault Injection Service to find blind spots safely.
+- Amazon SES has no delivery logging out of the box, so EventBridge, Lambda and CloudWatch Logs can process bounces and complaints and send weekly reports to non-AWS colleagues.
+- Keeping EC2 with one on-demand instance under a Savings Plan plus Spot instances, often 60 to 80% cheaper, beat Fargate, which would have cost about 473% more here.
+- EC2 Image Builder, cached Docker images, EFS for shared data and warm pools cut a roughly 500-second node boot, while an automated pipeline rebuilds and tests images.
+- Use gp3 instead of gp2 to avoid burst credit stalls, enable RDS Performance Insights, and consider Aurora Serverless v2, which cost about 35% less here with no code changes.
+
 ## How to cite this talk
 
 Dmytro Hlotenko, "Journey Beyond: AWS Quest for Excellence", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Dmytro_Hlotenko_aws_quest_excellence

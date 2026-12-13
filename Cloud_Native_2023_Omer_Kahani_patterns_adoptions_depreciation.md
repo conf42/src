@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=l2guSHfNaLI
 Infra and platform teams are usually required to support many tools. Retiring old tools, and intruduce new ones are a key factor in the cognitive load of the group.
 The talk will explore using incentives to improve the transition process with some real product use cases.
 
+## Key takeaways
+
+- Segment engineering teams with the technology adoption lifecycle, innovators, early adopters, majority and laggards, and use a different migration strategy for each.
+- Pick innovator teams with low-risk applications and spare sprint time as design partners, and use early adopters to validate the product and its onboarding guides before GA.
+- The majority fails to adopt when migration effort is too high; automatically opening pull requests for every team turned a config migration into a review and a merge click.
+- Test documentation by having a team member follow the guide word by word, doing nothing that is not written, to find where readers get stuck.
+- Build trust by demoing early adopter wins and involving influential staff engineers early, and use sticks like realistic support deadlines of four to eight weeks only after that.
+
 ## How to cite this talk
 
 Omer Kahani, "Patterns of Adoptions and Depreciation", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Omer_Kahani_patterns_adoptions_depreciation

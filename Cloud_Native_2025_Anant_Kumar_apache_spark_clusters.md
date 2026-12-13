@@ -19,6 +19,14 @@ Key Topics
 
 Attendees will gain practical insights into building cloud-native data infrastructure that scales effectively for AI/ML workloads, with real-world examples of Kubernetes configurations, deployment patterns, and operational best practices.
 
+## Key takeaways
+
+- On Kubernetes, the Spark driver and executors run as pods; resource requests, limits, namespace quotas, node affinity and taints keep GPU jobs on the right nodes and stop one app hogging the cluster.
+- The Spark Operator, installed with a Helm chart, manages Spark applications declaratively through custom resource definitions.
+- Prefer horizontal scaling with general-purpose instances, trigger autoscaling on CPU, memory or app metrics, and use spot instances only for non-critical Spark workloads.
+- Speed up Spark with data partitioning, an external shuffle service, caching, predicate pushdown, broadcast joins and the Catalyst optimizer.
+- Spark SQL with Hive Metastore and Apache Iceberg on S3 gives a terabyte-scale data lake with schema evolution and time travel for compliance.
+
 ## How to cite this talk
 
 Anant Kumar, "Cloud-Native ML Infrastructure: Building Resilient Apache Spark Clusters on Kubernetes for AI Workloads", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Anant_Kumar_apache_spark_clusters

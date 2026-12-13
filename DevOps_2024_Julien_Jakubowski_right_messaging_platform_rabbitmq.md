@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=mEV6yThWCCM
 
 Ready to elevate your game in event-driven apps? Learn how Pulsar's unique architecture offers hassle-free scaling, multi-tenancy, and geo-replication while remaining compatible with RabbitMQ & Kafka. Unlock new levels of performance and seamlessly integrate Pulsar into your existing app portfolio
 
+## Key takeaways
+
+- Data streaming needs strict ordering, high throughput, retention and big catch-up reads, as in Kafka, while message queuing needs dynamic consumers, non-blocking delivery, redelivery and dead letter queues, as in RabbitMQ.
+- Apache Pulsar handles both streaming and queuing semantics on one platform, so teams learn one SDK and run one broker instead of two systems.
+- Pulsar scales consumers by adding them to a shared or key-shared subscription, avoiding the Kafka need to add partitions and rebalance data.
+- Stateless brokers and Apache BookKeeper storage nodes scale separately, so new brokers take load without data movement and new bookies accept messages immediately.
+- Segment-based storage enables replication across bookies and transparent offload of old data to cheaper cloud storage, plus built-in geo-replication, multi-tenancy and protocol handlers for Kafka, RabbitMQ and MQTT clients.
+
 ## How to cite this talk
 
 Julien Jakubowski, "Choosing the Right Messaging Platform for Your Event-Driven Application: RabbitMQ, Kafka, or Pulsar?", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Julien_Jakubowski_right_messaging_platform_rabbitmq

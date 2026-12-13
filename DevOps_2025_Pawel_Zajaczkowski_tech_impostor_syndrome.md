@@ -14,6 +14,14 @@ According to research, Impostor Syndrome affects almost 90% of people working in
  
 *May contain traces of rubber ducks.
 
+## Key takeaways
+
+- Impostor syndrome, first described by Pauline Clance and Suzanne Imes in the late 1970s, is a lasting belief that you do not deserve your role despite clear evidence of competence, and it affects 50 to 90% of people.
+- The impostor cycle runs from anxiety to over-preparation or procrastination, then success that gets explained away as luck or extra hours, reinforcing the feeling each time.
+- IT magnifies it because the work is intangible, the field grows faster than anyone can learn, and half of developers have less than five years of experience.
+- Compare yourself only with your own earlier snapshots, since others show only their public state, and keep a written list of achievements to reread on bad days.
+- Team leads can normalize imperfection by sharing their own mistakes, and the 20-question Clance IP scale offers a way to measure impostor feelings over time.
+
 ## How to cite this talk
 
 Pawel Zajaczkowski, "Impostor syndrome in Tech", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Pawel_Zajaczkowski_tech_impostor_syndrome

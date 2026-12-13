@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=86tf66ici0s
 
 Building a scalable Kubernetes security policy design requires that you adopt a fully cloud-native mindset that takes into account how your streamlined CI/CD process should enable security policy provisioning. In this session, we'll cover the best practices for designing scalable security policies.
 
+## Key takeaways
+
+- Build container images with only what the app needs and scan them; the same hello world app had two vulnerabilities on an Ubuntu base image and none on a scratch image.
+- Banks and government agencies favour private image registries; the Calico operator's installation resource has a registry field to pull every component from one.
+- Kubernetes network policies are enforced by the CNI, have no explicit action field, and cannot target nodes or the whole cluster; Calico adds global and host endpoint policies.
+- Segment the network so a breach cannot move laterally, starting with a default deny policy that still allows DNS lookups to CoreDNS.
+- Monitor both the application and the infrastructure: Calico can expose Prometheus metrics once enabled, and node exporter covers the hosts.
+
 ## How to cite this talk
 
 Reza Ramezanpour, "Container and Kubernetes security policy design: 10 critical best practices", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Reza_Ramezanpour_kubernetes_security_policy_design_top10

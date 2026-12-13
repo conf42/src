@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=J5wbOyQwjVM
 
 Managing databases in the cloud is more challenging than it should be—complexity, performance issues, and hidden costs create constant headaches. This session dives into why current approaches are broken and explores practical strategies to simplify operations, optimize performance, and regain control.
 
+## Key takeaways
+
+- In cloud-native, multi-tenant stacks the database is the one layer that does not autoscale, so noisy neighbors and CPU spikes push teams into doubling RDS instance sizes.
+- Developers write the queries that hit the database while CloudOps owns its uptime, cost and performance, which leaves SRE teams reacting instead of preventing.
+- Managing a fleet starts with a bird's-eye view: rank instances by average query time, locks and CPU, then drill down to the single query or update causing the stress.
+- Rule-based automation can block, throttle or schedule heavy query patterns such as SELECT SQL_CALC_FOUND_ROWS, and cache repeated queries with table-based invalidation.
+- Using Rapydo rules, one customer dropped its RDS CPU baseline from 60-100% to 20-30% and then shrank instances by 75% while staying under 50% CPU.
+
 ## How to cite this talk
 
 Matan Nataf, "Managing Databases in the Cloud is BROKEN!", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Matan_Nataf_rapydo_databases_broken

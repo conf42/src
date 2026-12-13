@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=c-w-WbRrQ9s
 
 Kubernetes has provided basic controls for ingress traffic to your applications for some years with the Ingress API, but that's just the beginning of the story. In this talk we'll discuss Gateway API, the upcoming successor to Ingress with deep and rich controls and configuration options for traffic and operations. We'll also dive into some of the ongoing and upcoming aspects of the project, including service mesh support and our available tooling and show some practical examples. Attendees should walk away from this talk with a clear idea of what's coming on the Kubernetes SIG Network roadmap for Gateway API, and should know where to start if they would like to contribute and/or join into the community.
 
+## Key takeaways
+
+- Ingress offers only host and path matching to Services with TLS, and its 20-plus implementations rely on non-portable annotations, so new features now go into Gateway API instead.
+- Gateway API is role oriented: cluster operators own GatewayClass and Gateway resources while application teams own the HTTPRoutes attached to them, even across namespaces.
+- HTTPRoute adds header, method and query matching, request mirroring, redirects, URL rewrites and weight-based traffic splitting, and backendRefs can point beyond Services.
+- Conformance levels core, extended and custom let implementations add features portably, and ReferenceGrant explicitly allows references to resources in another namespace.
+- The GAMMA initiative applies Gateway API routes to east-west service mesh traffic, and the ingress2gateway tool helps convert existing Ingress resources.
+
 ## How to cite this talk
 
 Shane Utt, "Beyond Kubernetes Ingress (with Gateway API)", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Shane_Utt_beyondkubernetes_ingress_gateway_api

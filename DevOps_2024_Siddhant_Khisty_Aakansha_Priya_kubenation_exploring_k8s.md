@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=uqZ10obNqDo
 
 Did you know that Kubernetes is one of the most complex pieces of machinery that’s used in the modern day? Its distributed nature makes it even more challenging to understand. What if we told you that you encounter such a complex piece of machinery daily? This machinery is a country
 
+## Key takeaways
+
+- A Kubernetes cluster maps onto a country: servers with CPU, memory and storage are the land, each node is a city, and the control plane node is the capital where the authorities live.
+- The kube-apiserver is the president and single entry point for every request, the controller manager keeps the cluster healthy, and the kube-scheduler decides which node runs each task.
+- etcd is the country's central archive, a database built specifically for Kubernetes that stores the state and history of the cluster.
+- Containers are the people, pods are the homes they live in, and Services such as ClusterIP, NodePort and LoadBalancer act as telephones letting pods talk to each other.
+- The kubelet builds pods and runs their containers while kube-proxy handles networking, and both run on every node, including the control plane node.
+
 ## How to cite this talk
 
 Siddhant Khisty and Aakansha Priya, "Kube-Nation: Exploring the Land of Kubernetes", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Siddhant_Khisty_Aakansha_Priya_kubenation_exploring_k8s

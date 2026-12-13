@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ycJKJloxIxo
 
 Build failures in large-scale DevSecOps environments cause costly delays. We developed a multi-agent system using LLMs to automate build failure resolution within Infosys, supporting 100+ apps. This led to a 45% reduction in MTTR, 50% less troubleshooting time, and a 40% productivity boost.
 
+## Key takeaways
+
+- Five years of build logs, around 500,000 across 100 applications, yielded about 10,000 failure logs that were stripped of PII and turned into an evaluation dataset.
+- The approach evolved from prompt engineering on GPT-3.5 to RAG, then to a multi-agent system with an orchestrator and a build agent split into log analysis, diagnosis, resolution and notification sub-agents.
+- Changing models breaks prompts: moving to a cheaper GPT-4o mini dropped accuracy until prompts were reworked, so an LLM hub for model swapping and prompt evaluation is essential.
+- Human evaluation does not scale, so an evaluation chassis using an LLM as judge scores outputs with supporting evidence; a model's ability to judge correlates with its ability to solve the task.
+- Across 100 applications from January to September 2024, mean time to resolve dropped from about 4 hours to 2.2 hours, resolution quality rose about 30% and cost fell 25%.
+
 ## How to cite this talk
 
 Rajeshwari Ganesan and Chidambaram Ganapathy Sundaram, "DevSecOps at Scale: Multi-Agent System for Automating Build Failures with LLMs in Large Enterprise IT Ecosystems", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Rajeshwari_Ganesan_Chidambaram_Ganapathy_Sundaram_devsecops_automation_systems

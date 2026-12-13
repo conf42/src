@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NPXIGFgVTUM
 
 Discover how AI, IoT, and Kubernetes are revolutionizing fleet management! Learn how predictive analytics, real-time IoT insights, and scalable cloud-native platforms can slash costs, boost efficiency, and scale operations by 300%. Unleash smarter, greener, and safer fleets in this must-attend!
 
+## Key takeaways
+
+- Predictive maintenance models that analyze engine diagnostics, sensor data and maintenance history can forecast mechanical failures about two weeks ahead, so repairs are scheduled off-peak instead of as emergencies.
+- Real-time IoT sensors tracking engine performance, driver behavior and routing efficiency improved fuel efficiency by about 20 percent and cut carbon emissions.
+- Kubernetes is the backbone for fleet platforms, scaling the microservices that process IoT data and isolating workloads across cloud, on-premises and hybrid environments.
+- Running fleet systems across AWS, Azure and Google Cloud with automatic failover keeps service available while scaling to thousands of concurrent vehicle connections.
+- Start a fleet modernization by identifying key pain points and running pilot projects, then roll out AI, IoT and Kubernetes in phases with measurable KPIs.
+
 ## How to cite this talk
 
 Vamsi Anumolu, "Transforming Fleet Management with AI, IoT, and Kubernetes: Scalable, Smart, and Sustainable Solutions", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Vamsi_Anumolu_fleet_iot_optimization

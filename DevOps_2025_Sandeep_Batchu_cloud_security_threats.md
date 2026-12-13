@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=j-ZhF_eJjEI
 
 Discover how leading enterprises are revolutionizing cloud security with AI, quantum-resistant encryption, and zero-trust architectures. Learn battle-tested strategies that cut breach costs by millions, slash attack surfaces by 90%, and detect threats 50x faster.
 
+## Key takeaways
+
+- Zero trust treats every user and device as untrusted by default, combining MFA, continuous authentication based on behavior and device health, and adaptive access policies.
+- Micro-segmentation with VLANs, software-defined networks and network access controls applies least privilege to data flows and limits lateral movement after a breach.
+- Prepare for quantum threats with NIST-approved post-quantum algorithms, hybrid cryptography pairing RSA or ECC with lattice-based schemes, HSM key management and crypto agility.
+- Secure serverless with granular IAM per function, API gateways using OAuth, rate limiting and a WAF, and continuous scanning of third-party dependencies.
+- Continuous compliance turns regulations into machine-readable rules in infrastructure as code, with real-time monitoring, automated remediation in CI/CD and audit-ready reports.
+
 ## How to cite this talk
 
 Sandeep Batchu, "Beyond the Perimeter: Next-Generation Cloud Security Strategies in an Era of Evolving Threats", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Sandeep_Batchu_cloud_security_threats

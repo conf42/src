@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6C5TgMOtgHA
 
 Unlock the power of cloud-native tech to supercharge your enterprise data analytics! Discover how IaaS, PaaS, and SaaS fuel real-time insights, boost efficiency, and integrate AI/ML for a competitive edge. Get actionable strategies for scalable success. Don’t miss out!
 
+## Key takeaways
+
+- IaaS such as AWS EC2 or Google Compute Engine gives maximum infrastructure control with pay-per-use scaling and no up-front hardware spend.
+- PaaS such as Azure App Service or AWS Elastic Beanstalk removes infrastructure management and can cut time to insight by up to 40 percent.
+- SaaS analytics tools like Salesforce and Google Analytics deliver ready-made dashboards and AI insights without installation or maintenance.
+- Cloud analytics typically serves predictive modeling, real-time fraud detection and behavioral customer segmentation.
+- Security, cross-jurisdiction compliance and cost overruns are the main migration risks, managed through a governance framework with continuous usage monitoring.
+
 ## How to cite this talk
 
 Prithvi Raju Rudraraju, "Mastering Cloud Native Technologies: Enabling Scalable Data Analytics for Enterprise Success", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Prithvi_Raju_Rudraraju_technologies_enterprise_adoption

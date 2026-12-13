@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=XUo5SdVL4Q0
 
 Discover how human–AI collaboration transforms embedded automotive control systems. Learn how shared intelligence, multimodal sensing, and real-time decision-making boost safety, reliability, and trust, shaping the next generation of adaptive, human-centered mobility.
 
+## Key takeaways
+
+- Rule-based driver assistance handles predictable scenarios but lacks the situational awareness and driver state context needed for dynamic real-world conditions.
+- Fusing camera, radar and lidar outperforms any single sensor: cameras classify lanes and objects, radar works in all weather, lidar maps 3D obstacles.
+- Driver state monitoring from gaze and physiological signals reaches about 90 percent accuracy in detecting fatigue, distraction and readiness to take over.
+- Dynamic authority allocation shifts control between driver and AI based on context and readiness, using visual, audio and haptic cues to smooth takeovers.
+- Safety-critical DevOps relies on continuous validation pipelines, fleet-wide telemetry with anomaly detection, and gradual rollouts driven by driver feedback.
+
 ## How to cite this talk
 
 Alagar Raja Govindasa, "Human–AI Collaboration for Reliable Embedded Automotive Control Systems", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Alagar_Raja_Govindasa_human_automotive_control

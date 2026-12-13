@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=LZahLhuuxSQ
 
 Ever wonder how packets navigate the Amazon EKS maze? Join me for a wild ride from internet to pod, demystifying Route53, ALB, and VPC magic along the way. No more being stuck between teams during outages – become the go-to troubleshooter. It's like 'The Magic School Bus' for cloud networking!
 
+## Key takeaways
+
+- The Amazon VPC CNI gives each pod a VPC IP as a secondary address on a node ENI, with a /32 address and a static ARP entry pointing to the veth in the root namespace.
+- Traffic from a pod on a secondary ENI always goes through the VPC router as default gateway, even when the destination pod sits in the same subnet.
+- With ClusterIP, NodePort and LoadBalancer services, kube-proxy iptables rules may send traffic to a remote pod even when a local one exists, adding NAT hops and possible cross-AZ charges.
+- Setting externalTrafficPolicy to Local makes the NLB health check skip nodes without local pods and preserves the client IP by removing the source NAT.
+- The AWS Load Balancer Controller with target type IP registers pods directly in NLB or ALB target groups, bypassing NodePort and iptables, but watch the ELB target quotas.
+
 ## How to cite this talk
 
 Dumlu Timuralp, "Life of a packet in Amazon EKS", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Dumlu_Timuralp_networking_performance_optimization

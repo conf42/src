@@ -16,6 +16,14 @@ The session also addresses operational realities, including query overreach from
 
 Through real-world scenarios including clinical data pipelines governed by HIPAA, contract intelligence systems handling privileged information, and AML analytics platforms subject to GLBA and GDPR, attendees will learn how to design secure, compliant, and observable AI-driven data workflows with enforceable egress controls.
 
+## Key takeaways
+
+- Running an LLM inside a Trusted Execution Environment protects the model, not the data: a plain MCP tool call to a database breaks the security boundary.
+- Standard MCP falls short in enclaves because TLS cannot prove enclave identity, runtime schema discovery leaks metadata, and bearer tokens do not fit attestation-based identity.
+- Confidential MCP adds a three-zone topology, an Anonymization Transform Layer with entropy budgets across a whole workflow, and egress policies bound to the enclave at boot.
+- Smaller models over-request data with broad select-all queries, so pair redaction with query normalization that enforces least-privilege queries before they reach the database.
+- Attestation, transforms and policy checks add about 15 to 40 ms per tool call, sometimes 100 to 200 ms; attestation caches, lazy policy evaluation and streaming bring it down.
+
 ## How to cite this talk
 
 Ankur Aggarwal, "Securing Agentic AI Data Flows: Confidential MCP for Privacy-Safe Tooling in Database-Driven Systems", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Ankur_Aggarwal_llm_inference_models

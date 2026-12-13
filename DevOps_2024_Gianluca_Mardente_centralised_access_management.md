@@ -10,6 +10,14 @@ Platform admins might need to manage a fleet of Kubernetes clusters and provide 
 - platform admins to programmatically grant access to tenant admins
 - tenant admins to programmatically manage add-ons is crucial
 
+## Key takeaways
+
+- Sveltos runs in a management cluster and deploys add-ons to a fleet of managed Kubernetes clusters, auto-discovering Cluster API clusters and accepting registered ones like GKE or Rancher.
+- A ClusterProfile pairs a Kubernetes label selector with Helm charts, Kustomize sources from Git, and ConfigMaps or Secrets holding raw YAML or JSON resources to deploy on every matching cluster.
+- Helm values and resources can be written as templates filled from management cluster objects, such as the Cluster API pod CIDR block used when installing Calico.
+- To give each tenant its own clusters, assign each tenant a namespace and let them use namespaced Profiles, which only match clusters in that same namespace.
+- For clusters shared across tenants, a RoleRequest grants an admin specific roles on selected clusters, and a Kyverno policy labels each ClusterProfile with its creator so unauthorized deployments are blocked.
+
 ## How to cite this talk
 
 Gianluca Mardente, "A Centralised Solution for Access Management Across Multitude of Clusters and Tenants", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Gianluca_Mardente_centralised_access_management

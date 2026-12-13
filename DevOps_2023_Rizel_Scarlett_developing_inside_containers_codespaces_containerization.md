@@ -12,6 +12,14 @@ In this talk, we'll explore the answers to a few questions: - What are container
 - Why are people developing inside containers?
 - How do you use GitHub Codespaces?
 
+## Key takeaways
+
+- Containers package code with all its dependencies so dev mirrors production, ending the it-works-on-my-machine problem; the idea goes back to chroot in 1979, FreeBSD jails and cgroups before Docker in 2013.
+- GitHub Codespaces runs a development container on a cloud VM with a full IDE and terminal, unlike the browser-only web editor opened with the period key, and includes 60 free hours a month.
+- A devcontainer.json file defines the Dockerfile, extensions, forwarded ports and post-create commands, so new hires can commit code on day one instead of following setup documents.
+- Docker Compose in a codespace can run several containers at once, such as a web server alongside a Postgres database.
+- The gh CLI can list, create, rename and delete codespaces, and forwarded ports can be shared privately, within an organization or publicly.
+
 ## How to cite this talk
 
 Rizel Scarlett, "Why are people developing inside containers? How Codespaces takes containerization to the next level", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Rizel_Scarlett_developing_inside_containers_codespaces_containerization

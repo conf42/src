@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=HBomddyvQps
 
 When you deploy your API on the edge, you’re no more than 50ms from almost all the internet-connected folks in the world. It’s like running a brick-and-mortar business and having a store in 100+ cities worldwide, where you’re globally present but retain the local personalized approach to selling.
 
+## Key takeaways
+
+- Edge runtimes such as Cloudflare Workers run lightweight V8 functions at CDN points of presence with near-zero cold starts, but support only JavaScript or WebAssembly and limit bundle size and Node.js libraries.
+- Edge compute far from a central database can be slower than a co-located service and can exhaust connections; a database proxy, regional replicas or edge data stores like D1 mitigate this.
+- Run compute-heavy API work at an edge gateway: authentication, request validation with libraries like Ajv or Zod, bot filtering, rate limiting and caching, while core services stay near the data.
+- An edge ATM locator first took 1 to 2 seconds because the D1 query needed only 0.24 ms but the database sat far away, so network latency dominated.
+- Caching results at the edge keyed on truncated latitude and longitude cut repeat responses to roughly 25 to 40 ms, faster than the original API's 89 ms.
+
 ## How to cite this talk
 
 Adrian Machado, "Your API needs to operate on the worldwide edge", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Adrian_Machado_api_network_distribution

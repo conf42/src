@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=eWOOH_QMcok
 
 The Zero Tolerance model in cybersecurity refers to a strict and proactive approach where any security vulnerability or threat is not tolerated and is immediately addressed. It is a code of practice or standard in cybersecurity
 
+## Key takeaways
+
+- IoT devices need preventive rather than detective security controls, because a compromised device becomes a jump host for lateral movement, ransomware or data theft, as in the casino fish tank thermometer hack.
+- Default and weak credentials are a top IoT risk, since public lists of default passwords combined with Shodan or Google dorks enable automated attacks.
+- Protect all three states of device data: at rest on the device, in transit to the cloud, and in use, which is the most exposed to memory attacks and remote code execution.
+- Embedding security in the device itself helps meet regulations such as the US Cyber Trust Mark and the EU Cyber Resilience Act, which share requirements for access control, authentication with brute-force protection, and data protection.
+- Recent vulnerability data averages about 72 new vulnerabilities a day, about 11 of them critical, so devices must be hardened from within to stay safe against tomorrow's flaws.
+
 ## How to cite this talk
 
 Antoinette Hodes, "Why IoT Devices Mandate a Zero Tolerance Security Architecture. Saving Our Toasters, and Possibly the World!", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Antoinette_Hodes_iot_devices_saving_toasters

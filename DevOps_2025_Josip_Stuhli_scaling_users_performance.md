@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=XrpCdRDMAWQ
 
 Real-life examples from running a system that handles 25 million monthly active users generating 350 billion requests and 1 PB of data every month all without breaking the bank. Demystifying scale and showcasing easy low hanging fruit that is often overlooked.
 
+## Key takeaways
+
+- Varnish in front of the backend gives full-page caching plus request coalescing, so a cache miss under heavy load sends only one request to the origin instead of a stampede.
+- Separate the caching layer from the app servers and shard it with consistent hashing across two Varnish layers, so cache capacity grows linearly and hit rates stay high.
+- Moving Varnish to rented bare metal cut bandwidth costs about 10x, and moving everything else off AWS still gave roughly a 5x saving while over-provisioning by double.
+- Cache-Control headers such as s-maxage, stale-while-revalidate and stale-if-error keep the site up when backends are slow or unhealthy, and small TTL increases cut origin traffic a lot.
+- Geo-routed cache servers outside Europe cut Australian latency from about half a second to 80 ms, while Kubernetes with Longhorn volumes provides multi-datacenter resilience on bare metal.
+
 ## How to cite this talk
 
 Josip Stuhli, "Scaling: from 0 to 25 million users", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Josip_Stuhli_scaling_users_performance

@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=mpmdEz3Fch4
 
 Downtime costs millions! Azure Site Recovery (ASR) cuts recovery time by 87.5%, disaster recovery costs by 60%, and ensures 99.9% data retention. Leverage AI-driven orchestration for fast, scalable, and cost-effective business continuity. Future-proof your operations today!
 
+## Key takeaways
+
+- Azure Site Recovery replicates Azure VMs with no extra infrastructure, while VMware and physical servers need an on-premises appliance and a mobility agent, and Hyper-V uses the ASR Provider.
+- Real-time block replication, delta sync and VSS-integrated snapshots keep applications like SQL and SAP consistent, with RPOs near 30 seconds and RTOs around 15 minutes.
+- Pay-as-you-go pricing and dropping a secondary data center can cut disaster recovery costs by 40 to 60 percent.
+- A disaster recovery plan needs workload assessment, bandwidth and latency checks, step-by-step recovery runbooks and regular planned, unplanned and test failover drills.
+
 ## How to cite this talk
 
 Somaning Turwale, "Enhancing Business Resilience with Azure Site Recovery: A Data-Driven Approach to Cloud-Based Disaster Recovery", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Somaning_Turwale_resilience_disaster_mitigation

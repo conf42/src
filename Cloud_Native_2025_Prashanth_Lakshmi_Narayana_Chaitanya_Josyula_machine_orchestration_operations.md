@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=x6Gpoxbp0WA
 
 Unlock the future of AI with Kubernetes, In this talk, we'll reveal how to supercharge your machine learning workflows, scale models effortlessly, and deploy cutting-edge AI. Whether you're driving innovation or conquering data challenges, discover how Kubernetes takes ML to the next level
 
+## Key takeaways
+
+- Kubernetes helps ML workloads through four things: scalability, resource management, portability across clouds and on-premise, and automation.
+- Use node selectors, taints and tolerations to send only workloads that truly need GPUs, such as billion-parameter deep learning, to GPU nodes.
+- Resource quotas per namespace let teams like finance and sales submit ML jobs without consuming each other's CPU and GPU.
+- Persistent volumes, persistent volume claims and storage classes let long training jobs checkpoint intermediate models and parameters.
+- Kubeflow bundles training operators for frameworks like TensorFlow, KServe for model serving, Python-defined pipelines and Katib for AutoML, while KEDA and Knative add event-driven and serverless scaling.
+
 ## How to cite this talk
 
 Prashanth Lakshmi Narayana Chaitanya Josyula, "Machine Learning Meets Kubernetes: Orchestrating AI at Scale: Orchestrating AI at Scale", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Prashanth_Lakshmi_Narayana_Chaitanya_Josyula_machine_orchestration_operations

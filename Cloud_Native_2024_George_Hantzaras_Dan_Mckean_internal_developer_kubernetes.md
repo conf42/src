@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ogGYa_6Usd0
 
 In this presentation, we will dive deep into the world of Kubernetes operators and how they can be leveraged to empower platform engineering teams and extend Kubernetes as the platform of platforms.
 
+## Key takeaways
+
+- An internal developer platform composes capabilities like observability, managed databases and secrets behind golden paths, exposed through a CLI, GitOps or a portal like Backstage.
+- Kubernetes became the platform of platforms through declarative management, autoscaling, portability and extension points such as CSI, CRI and CNI.
+- Custom controllers pair with CRDs and run the same get desired state, get current state, reconcile loop as built-in controllers, giving self-healing and consistency.
+- Operators bundle controllers, CRDs, manifests and domain knowledge for an application's whole lifecycle, and external operators manage resources outside the cluster.
+- With the Atlas Kubernetes Operator and Argo CD, a git push of YAML creates MongoDB Atlas projects, clusters and users, and the operator writes connection strings into Kubernetes secrets.
+
 ## How to cite this talk
 
 George Hantzaras and Dan Mckean, "Building Internal Developer Platforms with Kubernetes Operators", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_George_Hantzaras_Dan_Mckean_internal_developer_kubernetes

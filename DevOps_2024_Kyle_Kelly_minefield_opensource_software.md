@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=02AQKHY9smY
 
 Discover how to identify and navigate the hidden risks in open source software (OSS). With over 90% of organizations using OSS, we'll discuss crucial risks such as security and compliance and how to manage and mitigate these risks effectively in your DevOps practices
 
+## Key takeaways
+
+- Any project typically uses only about 10% of an imported dependency's functionality, so most reported dependency vulnerabilities never touch code you actually run.
+- Code scanning reachability narrows hundreds of version-matched alerts to the few that are actually called; studies found only about 2% of alerts reachable, roughly a 98% false positive cut.
+- Prioritize high and critical advisories first; lower severities can usually wait, and EPSS and the CISA KEV catalog mostly cover commercial products rather than open source packages.
+- Use semantic versioning to find easy wins: patch and minor upgrades can usually be applied quickly, while major upgrades deserve a changelog review since about 20% of non-major Maven releases still broke things.
+- Keep manifest version ranges meaningful and regenerate lock files regularly, and treat transitive vulnerabilities as mostly ignorable since a ten-dependency JavaScript project pulls in hundreds of indirect packages.
+
 ## How to cite this talk
 
 Kyle Kelly, "Mapping the Minefield of Open Source Software Risks", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Kyle_Kelly_minefield_opensource_software

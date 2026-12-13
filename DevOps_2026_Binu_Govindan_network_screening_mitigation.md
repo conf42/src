@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=kVJYMsg5d1w
 
 Discover how AI-driven, multi-factor risk scoring and automated mitigation transform 5G UPF security. Learn how real-time behavioral detection and programmable defenses cut alert fatigue, speed incident response, and harden networks against emerging threats.
 
+## Key takeaways
+
+- 5G networks face protocol gaps in signaling and data planes, a wider attack surface from cloud-native Kubernetes deployments, and network slice misconfigurations.
+- Instead of signature matching, each UPF session gets an AI risk score from five factors: behavior, geographic context, time patterns, traffic volume and historical attack intelligence.
+- A tiered mitigation pipeline escalates automatically from enhanced monitoring to traffic shaping and QoS changes, then session isolation, then termination.
+- Automated first responses before analyst review cut alert fatigue and speed incident response, while the model keeps learning from new attacks.
+- Roll out gradually: observe for a few weeks to establish a baseline, define policies from telemetry like Prometheus and OpenTelemetry, then hand over to automation.
+
 ## How to cite this talk
 
 Binu Govindan, "AI-Driven Threat Screening for 5G UPF with Automated Risk Mitigation", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Binu_Govindan_network_screening_mitigation

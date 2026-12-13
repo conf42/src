@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2VTODlp16Ig
 
 Explore building a modern enterprise data ecosystem on the cloud with us. Discover data domain design, seamless transfer, user experience enhancements, crucial roles, robust security, and the power of machine learning. Don't miss unlocking the full potential of cloud-based data management.
 
+## Key takeaways
+
+- A bare data lake such as S3 fails when every publisher writes its own format, so standard data writer and reader components authenticate users and organize data by sub-organization and dataset.
+- Store datasets partitioned as delta files and aggregates in Parquet, using table formats like Apache Iceberg or Apache Hudi when transactional capabilities are needed.
+- A data pipeline orchestrated with a tool such as Airflow should run governance checks for schema, quality and sensitive data, apply light transformations and route data to the right sinks.
+- Publishers register datasets in a central catalog through a data portal, with tiers from publish-only to schema and then data quality and lineage, to reduce publishing friction.
+- In the cloud, tag every service with the sub-LOB's identity for billing, scan and mask or encrypt sensitive data, consider CDMC for governance, and plan for account capacity limits.
+
 ## How to cite this talk
 
 Raja Chattopadhyay, "Building a Modern Enterprise Data Ecosystem on Cloud: Challenges and Opportunities", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Raja_Chattopadhyay_building_modern_enterprise

@@ -12,6 +12,14 @@ In this talk we will introduce the problem, aimed at everyone from sysops gurus 
 * What can an attacker do with a successfully hijacked domain?
 * How we can detect and defend DNS issues at scale
 
+## Key takeaways
+
+- A dangling DNS record pointing at GitHub Pages with no site behind it can be claimed by anyone, because GitHub only checks that the record points to it before serving an attacker's repository.
+- An NS delegation to an AWS Route 53 hosted zone that does not exist can be taken over by repeatedly creating zones in another account until AWS assigns the same name servers, often within minutes.
+- DevOps habits widen the attack surface: more SaaS services, ticket delays between developers and the ops team that owns DNS, and copy-pasted Terraform NS records that look fine in review.
+- A hijacked subdomain enables credible phishing links, real email through MX records after an NS takeover, and theft of session tokens when cookies are loosely scoped with a leading dot.
+- Audit DNS regularly with a removal process, join bug bounty programs, extend pen test scope to DNS, and run the open source DNS Reaper in pipelines to fail deployments that create takeover risks.
+
 ## How to cite this talk
 
 Simon Gurney, "Subdomain hijacking - why DevOps is making us more vulnerable", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Simon_Gurney_subdomain_hijacking_vulnerable

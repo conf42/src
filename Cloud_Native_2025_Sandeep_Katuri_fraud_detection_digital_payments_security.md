@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=BSBjjMKi9OE
 
 AI is revolutionizing cloud-native digital payments! With fraud losses hitting $48B by 2025, can AI stop the surge? Discover real-time fraud detection, predictive analytics, and quantum-secure encryption—cut fraud by 40%, speed up transactions by 25%, and secure the future of fintech
 
+## Key takeaways
+
+- Rule-based fraud systems follow rigid rules fraudsters can study, while deep learning and anomaly detection models keep learning new patterns from live transaction data.
+- Multi-factor biometrics combining facial recognition, fingerprints and behavior analysis can authenticate in under 0.3 seconds, which helps cut cart abandonment by about 25 percent.
+- Federated learning and zero-knowledge proofs let institutions train shared fraud models and verify transactions without exposing customer data.
+- Attackers use adversarial AI that tweaks purchase patterns or timestamps to look normal, so defenders should train models on simulated attacks.
+- Prepare for quantum threats by adopting post-quantum cryptography such as lattice-based encryption, and use explainable AI so fraud decisions stay traceable for regulators.
+
 ## How to cite this talk
 
 Sandeep Katuri, "AI-Powered Fraud Detection in Cloud-Native Digital Payments: Real-Time Security and Future Innovations", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Sandeep_Katuri_fraud_detection_digital_payments_security

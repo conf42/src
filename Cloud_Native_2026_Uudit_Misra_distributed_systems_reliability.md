@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=OUm8z83DKrE
 
 Why do dashboards show "green" while users experience failures? Because traditional monitoring tells you when a system is broken, but it rarely tells you why. In this session, I break down the paradigm shift from legacy monitoring to true observability, specifically focusing on the most elusive layer: the network. I’ll dive into the "black box" of Kubernetes networking, explaining why traditional iptables and sidecar-based approaches often struggle to capture the full picture. I’ll introduce eBPF as the game-changing alternative, demonstrating how it operates as a kernel-level superpower that bypasses legacy bottlenecks. You will learn how eBPF-based agents deployed as DaemonSets can provide granular, real-time visibility into every packet traversing your cluster. Finally, I’ll walk through an open-source observability toolkit you can leverage today to map Pod-to-Pod and Pod-to-Node traffic. I’ll share a practical blueprint for building a network-aware platform that makes your infrastructure transparent, scalable, and most importantly easy to debug.
 
+## Key takeaways
+
+- Dashboards stay green during silent network policy drops, DNS timeouts while pods start, and traffic routed to wrong backends after label changes, because iptables drops packets without logs.
+- iptables walks rules linearly, slows as policies grow, sees only IPs and ports rather than pod names, and is blind to layer 7 details such as HTTP paths and DNS queries.
+- eBPF agents deployed as a DaemonSet hook into the kernel to produce per-flow records, DNS visibility and exact drop reasons without sidecars or application changes.
+- On an EKS benchmark at about 500 QPS, Retina used 47% less memory per node with flat CPU, while Cilium spiked CPU 31% but resolved pod identity on both sides and added HTTP and gRPC visibility.
+- Start with Retina via Helm and Prometheus, run hubble observe filtered on dropped verdicts during incidents, and add Cilium in CNI chaining mode alongside the AWS VPC CNI when you need identity and layer 7 data.
+
 ## How to cite this talk
 
 Uudit Misra, "Beyond Dashboards: Deep-Dive Network Observability with eBPF", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Uudit_Misra_distributed_systems_reliability

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=UtCwgo7hVQs
 
 This talk offers a comparative analysis of top open-source API gateways—like Kong, Traefik, and Envoy—helping you choose the right solution for scalable and secure API management in cloud-native environments.
 
+## Key takeaways
+
+- An API gateway is a reverse proxy that centralizes routing, authentication such as OAuth2, JWT and mTLS, caching, traffic splitting for canary releases, and observability.
+- Apache APISIX ranks fastest because LuaJIT runs its plugins faster, while Kong is slower due to OpenResty without JIT and Postgres persistence, partly offset by DB-less mode.
+- KrakenD is stateless and written in Go, ideal for API aggregation, but its open source version lacks WebSocket and gRPC support and hot reload is not recommended in production.
+- Tyk offers native GraphQL and Redis-backed rate limiting but uses the less permissive MPL license, while Gloo Edge builds on Envoy for Kubernetes-heavy deployments.
+- The Kubernetes Gateway API is replacing ingress controllers, with Gloo Edge and the Kong ingress controller among early adopters.
+
 ## How to cite this talk
 
 Roman Rastiehaiev, "Navigating the World of API Gateways: A Comparative Analysis of Open Source Solutions", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Roman_Rastiehaiev_api_gateways_comparison

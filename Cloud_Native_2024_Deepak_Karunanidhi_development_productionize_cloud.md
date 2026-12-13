@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=YE1YzpKZXE8
 
 Discover the secrets of creating and deploying AI/ML algorithms in the cloud! Join me in examining the complexities of producing cutting-edge models, leveraging my 15 years of experience. Let's look at the future of AI in the cloud, optimizing development workflows for maximum efficiency and impact.
 
+## Key takeaways
+
+- Start every ML project by defining the problem and the metrics, such as precision, recall and accuracy from the confusion matrix, before any training.
+- Split data into training, validation and test sets, for example 80/10/10 or 70/15/15, and clean text with special character removal, stop words, stemming and lemmatization.
+- Hugging Face's AutoTokenizer and AutoModelForSequenceClassification let you fine-tune a pre-trained BERT on GPUs for tasks like sentiment classification, tuning learning rate, epochs and batch size.
+- MLflow tracks each experiment's parameters and metrics, stored for example in S3, so you can tell which code version and settings produced a result.
+- Package the model as a TorchServe MAR file, store it in S3, push a Docker image to ECR and run it on ECS with Jenkins CI/CD as a cheaper alternative to SageMaker endpoints.
+
 ## How to cite this talk
 
 Deepak Karunanidhi, "Develop and Productionize the AI and ML algorithm in Cloud Environment", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Deepak_Karunanidhi_development_productionize_cloud

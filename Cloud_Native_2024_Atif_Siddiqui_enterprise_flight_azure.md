@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Hf5uAk8V_vY
 
 Azure Landing Zone should be a mandate in any organization's Cloud Program. It exemplifies design principles to launch a Cloud environment to drive business while adhering to best practices of security and governance. This talk provides guidance on implementing Landing Zone at the enterprise level.
 
+## Key takeaways
+
+- Start every Azure journey with the Cloud Adoption Framework, tying cloud motivations such as data center exits, cost savings or innovation to clear business outcomes.
+- Stakeholder alignment and a skills readiness assessment in the planning phase are underrated but decide whether the cloud program succeeds.
+- An Azure landing zone covers eight design areas, including billing and tenant, identity and access, hybrid connectivity, resource organization, security, management, governance and automation.
+- Separate a platform landing zone for shared networking and identity from application landing zones, with online and corporate groups plus decommissioned and sandbox management groups.
+- Microsoft's landing zone accelerators can be deployed through the Azure portal, Bicep or Terraform, with official Terraform modules suiting multi-cloud enterprises.
+
 ## How to cite this talk
 
 Atif Siddiqui, "Enterprise flight off Azure Landing Zone", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Atif_Siddiqui_enterprise_flight_azure

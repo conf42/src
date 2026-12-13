@@ -14,6 +14,14 @@ I'll cover topics such as:
 4. Resiliency & Security
 5. General development tips
 
+## Key takeaways
+
+- Keep one stack per business domain, owned by one team with one pipeline, so a failing deployment of one stack cannot block an urgent fix in another.
+- Split stacks into constructs by business domain and share organization-approved constructs, such as an encrypted SNS to SQS pattern, as a versioned library.
+- Drive per-environment settings from a profile variable, enabling DynamoDB point-in-time recovery and a retain removal policy in production only, with separate AWS accounts per environment.
+- Run cdk-nag before deployment to fail on security misconfigurations, and write least-privilege inline IAM policies instead of grant helpers that add permissions you do not need.
+- Refactoring constructs can change logical IDs and delete stateful resources, so add infrastructure unit tests asserting critical resources and their IDs, and review cdk diff output.
+
 ## How to cite this talk
 
 Ran Isenberg, "AWS CDK - Best Practices From The Trenches", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Ran_Isenberg_aws_cdk_best_practices

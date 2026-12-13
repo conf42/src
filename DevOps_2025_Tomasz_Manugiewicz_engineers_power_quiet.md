@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vJstVrKHhVY
 
 In the extrovert-dominated tech environment, the contributions of quiet engineers often go unnoticed. This talk will show the assets that introverts bring to the table and will provide a roadmap for both organizations and quiet professionals on how to maximize their potential.
 
+## Key takeaways
+
+- Carl Jung described introversion and extroversion as attitudes on a continuum, so most engineers are ambiverts who shift along the spectrum depending on the situation.
+- Jonathan Cheek's four types of introversion, social, thinking, restrained and anxious, help quiet engineers see which situations drain them and how to stretch step by step.
+- Quiet engineers bring deep technical focus, high code quality, persistence on hard bugs and thoughtful leadership that grants autonomy instead of micromanaging.
+- Before big meetings, protect mental energy, arrive early, plan an exit strategy, skip coffee and prepare a few conversation openers to make socializing easier.
+- Leaders should name quiet team members' strengths in calibrations, offer private workspace and multiple channels like Slack, email and pull requests, and value quality over speed.
+
 ## How to cite this talk
 
 Tomasz Manugiewicz, "The power of quiet engineers", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Tomasz_Manugiewicz_engineers_power_quiet

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=1W7Ss9AaOn0
 
 This presentation covers how threat actors performed the exploitation and IMDS abuse, as well as related security hardening guidance on how to detect, remediate, and prevent this type of instance metadata abuse in an organization’s environment.
 
+## Key takeaways
+
+- IMDSv1 on EC2 is a misconfiguration, not a vulnerability, so scanners miss it; one study found it on 93% of EC2 instances and in 95% of organizations.
+- An SSRF flaw in an internet-facing app, here a vulnerable Adminer version, lets attackers query the link-local metadata address, steal instance role keys and copy S3 data within hours.
+- IMDSv2 requires a PUT request for a session token and rejects requests carrying X-Forwarded-For, which blocked the same SSRF attack in the demo.
+- Find IMDSv1 with Security Hub, CloudWatch metrics, Config rules or tools like Prowler and Metabadger, and disable the metadata service entirely where no application needs it.
+- Prevent regressions with SCPs or IAM policies that only allow instances with HTTP tokens required, a hop limit of one, and user data scripts free of clear-text passwords.
+
 ## How to cite this talk
 
 Nader Zaveri and Brandan Schondorfer, "Old Services, New Tricks: Cloud Metadata Abuse by Threat Actors", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Nader_Zaveri_Brandan_Schondorfer_cloud_metadata_abuse_threat_actors

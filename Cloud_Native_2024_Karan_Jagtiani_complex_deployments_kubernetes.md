@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=toViG9WCtSE
 
 Dive into the world of Kubernetes as we unravel the secrets of complex deployments using Argo Rollouts. Discover strategies for robust, scalable applications and transform your deployment process into a seamless, resilient operation. Join us to master the art of modern Kubernetes deployments!
 
+## Key takeaways
+
+- Kubernetes natively offers recreate deployments, which cause downtime but avoid two versions writing to one data source, and rolling deployments that replace pods gradually.
+- Canary releases route a controlled subset of traffic, such as 20%, to the new version for real-world feedback and quick rollback, at the cost of complex routing and monitoring.
+- Blue-green deployments keep two full environments and swap them after testing, giving zero downtime and instant rollback but doubling resource usage.
+- Argo Rollouts adds blue-green with active and preview services and auto-promotion disabled, plus canary steps with weights and manual or timed pauses.
+- Common pitfalls are missing rollback procedures, insufficient load testing, ignored database migrations that break one environment, and inconsistent user experience mid-rollout.
+
 ## How to cite this talk
 
 Karan Jagtiani, "The Art of Complex Deployments in Kubernetes Using Argo Rollouts", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Karan_Jagtiani_complex_deployments_kubernetes

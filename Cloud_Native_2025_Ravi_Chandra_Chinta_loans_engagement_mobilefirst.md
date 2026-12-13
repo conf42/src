@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=F7lP07KXytI
 
 Discover how we transformed lending with a mobile-first borrower portal that slashed loan processing times by 30%, boosted customer satisfaction by 35%, and cut support calls by 40%. Learn actionable strategies to modernize platforms, optimize UX, and deliver superior digital experiences.
 
+## Key takeaways
+
+- The legacy desktop-only loan system blocked 40 percent of borrowers on mobile and saw 58 percent of applications abandoned midway.
+- A responsive Salesforce Experience Cloud portal with real-time document uploads, e-signatures, personalized dashboards and in-app messaging cut application time from 25 to 15 minutes.
+- E-signature integration cut closing time by 80 percent, and self-service features reduced technical support calls by 40 percent.
+- Einstein Analytics tracking of completion patterns and drop-off points helped cut abandonment by 45 percent.
+- Design mobile first, test across many devices with real borrowers, and iterate on feedback: 78 percent of surveyed users ranked mobile access as the top priority.
+
 ## How to cite this talk
 
 Ravi Chandra Chinta, "Transforming Borrower Engagement with a Mobile-First Loan Application Platform", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Ravi_Chandra_Chinta_loans_engagement_mobilefirst

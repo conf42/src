@@ -18,6 +18,14 @@ The massive Observability industry is shifting to OpenTelemetry, we'll talk abou
 * the magic bullet
 We'll also cover justifying the deploy time, what's supported out of the box, and how OpenTelemetry helps with root cause analysis
 
+## Key takeaways
+
+- Observability is a design criterion measured as time to understanding, the first half of time to resolution, not a single tool.
+- Microservices let new hires contribute in weeks instead of months, but they make outages harder to understand because nobody holds the whole map of services.
+- Distributed tracing adds a trace header early, passes it along with each request and stitches spans into a waterfall; roughly 99.9 percent of trace data is never viewed.
+- The OpenTelemetry Collector batches, filters and enriches data with processors, so PII can be stripped inside your own cloud before anything leaves the network.
+- Language support is better than the status table suggests, since Ruby is used in production at Shopify; for a proof of concept, report straight to Prometheus and add a collector later.
+
 ## How to cite this talk
 
 Nocnica Mellifera, "Open Source Observability with OpenTelemetry", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Nocnica_Mellifera_open_source_observability_opentelemetry

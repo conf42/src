@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=MAk97bq_nBY
 
 As a technical leader, I think the DORA metrics are very relevant as a tool to guide my actions. I decided to take my team from manual, error-prone, quarterly releases to stable weekly deploys in weeks rather than months. Let me show you how I did it and increased dev velocity by 70% along the way
 
+## Key takeaways
+
+- Track all four DORA metrics together, lead time, deployment frequency, time to restore and change failure rate, because any single metric is easy to game.
+- Synthetic monitoring, end-to-end tests of critical flows like login run on a schedule, can be set up in days and gives the safety net needed to change and simplify a system.
+- Start with easy wins, CI pipelines on GitHub Actions or an existing Jenkins plus removing unused code, branches and dependencies, then automate deploys and make services zero-downtime deployable.
+- Trunk-based development with small reviewed changes keeps main stable and makes failures easy to trace; the first weekly deploy took a day and dropped to hours after a retrospective.
+- Cross-functional you-build-it-you-run-it teams remove dependency meetings, and manual QA should move from a release gate to exploratory testing; the approach raised velocity by 70% in a 40-person team.
+
 ## How to cite this talk
 
 Daniel Paulus, "Going from Quarterly to Weekly Releases in a Small Startup Company", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Daniel_Paulus_releases_weekly_small_startup

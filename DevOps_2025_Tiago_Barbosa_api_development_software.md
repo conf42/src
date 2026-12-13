@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=0tvUq5OD1Ug
 
 In this session I'll explain why companies should build their products with an API-first mindset to foster innovation, improve communication across teams and improve team productivity. Having this approach is key for companies to survive and prosper. I'll do a mix of slides and demos.
 
+## Key takeaways
+
+- In code-first development the API contract is agreed mid-way, after frontend teams have built on mock data, which leads to tickets, waiting and costly refactoring.
+- API-first moves collaboration to the start: backend, frontend and product owner agree the contract, then a published API mock lets teams build in parallel with no wait times.
+- Treat the API as a product, even when it is internal, guided by three principles: design first, cross-functional collaboration and a focus on the developers who consume it.
+- A well-designed REST API let Rely.io add a Kubernetes operator, VS Code extension, Terraform provider, Raycast integration and AI agents without changing the API.
+- Follow existing standards, keep APIs simple, generate OpenAPI docs, automate API tests and monitor latency and usage to discover new integration trends.
+
 ## How to cite this talk
 
 Tiago Barbosa, "API-First Development: Supercharging Your Software's Potential", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Tiago_Barbosa_api_development_software

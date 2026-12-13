@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ku7FOuaYcjU
 
 Exploring the shift to 'platformless' in enterprise software: simplifying development by focusing on applications over platform management.
 
+## Key takeaways
+
+- Many enterprise teams spend their energy running Kubernetes and service meshes instead of shipping applications, so the business misses the value it expects.
+- Competitive advantage comes from digital experiences and the business platform, not the internal developer platform, whose capabilities are common to every enterprise.
+- Platformless rests on four pillars: API-first design, cloud native middleware, a rich self-service developer experience, and platform engineering as the foundation.
+- Cell-based architecture groups runtime components into cells connected by a mesh and secured with authentication and authorization to build a zero trust environment.
+- Whether you build a platform or buy one, treat it as a product run by a dedicated team, just as companies now consume Google Workspace instead of running mail servers.
+
 ## How to cite this talk
 
 Asanka Abeysinghe, "Embracing Platformless: A Revolutionary Approach to Enterprise Software Engineering", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Asanka_Abeysinghe_embracing_platformless_engineering

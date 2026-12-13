@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GBxMMxGOzPc
 
 See how transforming big data into real-time actionable insights becomes possible with cloud-native technologies driving smarter products and scale business success.
 
+## Key takeaways
+
+- Traditional batch analytics bases decisions on historical data, so with about 328 million terabytes generated daily the gap to real-time insight costs opportunities.
+- A real-time analytics stack combines event streaming with Kafka or AWS Kinesis, serverless compute, a data lake or warehouse, and AI and ML for predictions.
+- Uber streams millions of ride requests through Kafka, processes them in real time with Flink, and uses Databricks for deeper analysis to drive dynamic pricing and driver allocation.
+- Modernize step by step: map data sources, add streaming ingestion, store in a scalable data lake, process with serverless and AI, and surface results in live dashboards and alerts.
+- Watch for pipeline latency, runaway cost from inefficient real-time architecture, and security and compliance in regulated industries.
+
 ## How to cite this talk
 
 Nimit Bhardwaj, "Cloud-Native Analytics: Transforming Big Data into Real-Time Product Insights", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Nimit_Bhardwaj_big_data_analytics_realtime_insights

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cAHhYjCViE8
 
 Discover practical ways to speed up your Docker builds by optimizing cache usage. This talk covers simple techniques like organizing layers, using bind mounts, and working with cache mounts. Ideal for developers who want to save time and improve their build process.
 
+## Key takeaways
+
+- Each Dockerfile instruction creates an immutable layer, and a change in one layer invalidates the cache for every layer after it.
+- Copy requirements.txt and run pip install before copying the application code, so dependencies stay cached when only the code changes.
+- Place stable instructions before frequently changing ones, use a .dockerignore to shrink the build context, and use multi-stage builds to keep the final image small.
+- BuildKit cache mounts with --mount=type=cache persist package downloads across builds without adding layers, and Buildx can store the build cache in a registry for CI.
+- Measure cache reuse with docker build --progress=plain, docker history and timing the build before and after each change.
+
 ## How to cite this talk
 
 Eti Ijeoma, "Optimizing Cache Usage in Docker Builds", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Eti_Ijeoma_docker_cache_efficiency

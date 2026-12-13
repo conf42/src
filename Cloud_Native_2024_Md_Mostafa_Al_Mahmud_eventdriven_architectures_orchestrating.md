@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=PXiE6AE30nM
 
 Unlock the power of event-driven architectures in the cloud! Join me on a journey through orchestrating seamless workflows, leveraging the latest cloud-native tools and strategies. Revolutionize your approach to building scalable and resilient systems.
 
+## Key takeaways
+
+- Make event consumers idempotent by including a unique idempotency key in each event, so automatic retries such as Lambda re-invocations do not create duplicate orders.
+- Choose the messaging pattern by need: queues like Amazon SQS for point-to-point, SNS topics or EventBridge buses for publish-subscribe, and Kinesis or Amazon MSK for streaming.
+- Use choreography between bounded contexts and orchestration with AWS Step Functions inside a context where call order, state and retries must be controlled.
+- Step Functions Standard workflows run up to a year with exactly-once execution, while Express workflows run up to five minutes at least once for high-rate streaming and IoT.
+- When order matters, such as order updated after order created, use Kinesis Data Streams per shard or SQS FIFO per message group ID to guarantee sequencing.
+
 ## How to cite this talk
 
 Md. Mostafa Al Mahmud, "Event-Driven Architectures: Orchestrating Cloud Native Workflows", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Md_Mostafa_Al_Mahmud_eventdriven_architectures_orchestrating

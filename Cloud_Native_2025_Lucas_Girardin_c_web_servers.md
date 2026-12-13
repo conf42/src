@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ezE-e0_DZBk
 
 I built a web server with .NET Core, and it was an incredible learning journey! In this talk, I’ll cover why I did it, the tools I used, the challenges I faced, and how I solved them. You’ll gain insights into the process, lessons learned, and how this project can level up your skills.
 
+## Key takeaways
+
+- A web server starts as a TCP listener in a loop, and HTTP requests and responses are easy to parse: a status line, headers and a body separated by blank lines.
+- Limit connections with two thresholds: serve requests up to the first, answer quickly with an error response up to the second, and close new connections beyond that.
+- A pipeline of single-purpose middleware passing an HTTP context (logger, authentication, directory, router, terminal) makes the server modular, testable and secure by default.
+- Run a separate admin module on its own port with HTTP endpoints for status, reload, restart, logs and running uploaded scripts, so thousands of servers can be operated remotely.
+- Store a per-module logger in a static AsyncLocal execution context, so child tasks inherit it and every log line shows which module wrote it.
+
 ## How to cite this talk
 
 Lucas Girardin, "Why and how build your own web server in C#", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Lucas_Girardin_c_web_servers

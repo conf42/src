@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=am7Ca6YrFko
 
 Shift security left with threat modeling! Learn how to identify, mitigate, and validate risks in your DevOps pipelines without slowing down delivery. This practical guide for developers will arm you with tools, real-world examples, and actionable steps to build secure software at DevOps speed!
 
+## Key takeaways
+
+- Threat modeling is a cycle: define security requirements, diagram the system with trust boundaries, identify risks, implement mitigations and validate them with testing.
+- The STRIDE framework (spoofing, tampering, repudiation, information disclosure, denial of service, elevation of privilege) gives developers the right questions to ask about every component.
+- Add threat modeling work to the planning phase so time is allocated for it, and automate code and dependency scanning both in the IDE and in the CI/CD build.
+- For a React and Node.js e-commerce app, mitigate spoofing with OAuth2, tampering by signing code and Docker images, and API flooding with rate limiting, throttling and autoscaling.
+- Microsoft Threat Modeling Tool or the open source Threat Dragon visualize data flows and boundaries, while tools like Snyk or Checkmarx scan for vulnerabilities; start small with critical areas.
+
 ## How to cite this talk
 
 Krishna Chaitanya Rudraraju, "Threat Modeling in DevOps: A Practical Guide for Developers", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Krishna_Chaitanya_Rudraraju_threat_modeling_developers

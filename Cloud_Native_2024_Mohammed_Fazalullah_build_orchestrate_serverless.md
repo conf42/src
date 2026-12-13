@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=UhmOV51Hp10
 
 In the journey to build versatile serverless generative AI applications, discover the roadmap from concept to realization, all within an efficient, model-driven design setup. From principles to prototyping with the tools, learn how to bring your ideas to your users in a scalable, efficient manner.
 
+## Key takeaways
+
+- Amazon Bedrock exposes foundation models from AI21 Labs, Anthropic, Cohere, Stability AI, Meta Llama 2 and Amazon Titan through one API, so models can be swapped per use case.
+- AWS Step Functions integrates with over 220 services and 10,000 API actions, replacing glue code such as a Lambda that only reads one DynamoDB item.
+- The Bedrock InvokeModel integration enables prompt chaining in a workflow, passing each response back as context, while large payloads above 256 KB go through S3.
+- Parallel states can call a Bedrock model and a Hugging Face model via the HTTPS endpoint integration, with retries and backoff, and Redrive restarts failed executions.
+- Human review uses the callback pattern: a task token is emailed to a reviewer and the workflow resumes on SendTaskSuccess, then generates an avatar image with Stability.
+
 ## How to cite this talk
 
 Mohammed Fazalullah, "Build and orchestrate serverless generative AI applications", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Mohammed_Fazalullah_build_orchestrate_serverless

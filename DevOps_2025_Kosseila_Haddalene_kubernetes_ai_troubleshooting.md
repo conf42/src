@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CqozFYxfqJs
 
 Troubleshooting K8s clusters, including Oracle OKE, is challenging for DevOps teams. Enter K8sGPT era: a new tool leveraging AI to provide real-time insights and context analysis. Join this session to see how it integrates with AI (OpenAI, Cohere, or Ollama) to enhance Kubernetes operations.
 
+## Key takeaways
+
+- K8sGPT is a CNCF open source tool that scans a cluster with 19 built-in analyzers encoding SRE knowledge, then uses an AI backend to turn findings into readable fix suggestions.
+- Run k8sgpt analyze alone for free issue listing; only the explain flag calls the AI backend and costs money, so narrow runs with the filter and namespace flags.
+- The anonymize flag masks resource names before sending them to the AI, but events, ReplicaSets, pods and PVCs are not fully masked, so a local model via Ollama is the fully private option.
+- The CLI stores AI API keys in plain text in its k8sgpt.yaml config, so restrict file permissions or run a local inference server that needs no key.
+- Activating the Trivy integration adds vulnerability and config audit reports, and the in-cluster operator stores AI suggestions as Result custom resources that can feed a Grafana dashboard.
+
 ## How to cite this talk
 
 Kosseila Haddalene, "Give Your managed kubernetes Troubleshooting Skills a Superpower with AI and K8sGPT", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Kosseila_Haddalene_kubernetes_ai_troubleshooting

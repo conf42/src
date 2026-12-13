@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=WsReAFDsDTk
 
 Dimensigon is an open‐source Python platform that decentralizes and orchestrates complex inter‐server automation. It integrates diverse IT infrastructures via RESTful APIs, enabling continuous automation, secure distributed management, and real‐time log federation—even across disconnected networks.
 
+## Key takeaways
+
+- Dimensigon groups servers across separate subnets or data centers into a dimension, reachable through bridge nodes; one dimension per lifecycle stage such as production or development is recommended.
+- Each node runs dmCore, a Flask RESTful API, while the DShell CLI with tab completion translates commands into API calls and a distributed database built on SQLAlchemy handles split-brain.
+- Orchestrations are built from steps that reuse actions such as shell, Python or Ansible playbooks, with undo steps, parallel branches and immutable versions for every change.
+- Distributed commands run one shell command across chosen servers, and the software library sends files in chunks through proxy nodes to servers with no direct network path.
+- A catalog with a rising watermark spreads actions, orchestrations, software and scoped vault secrets to all nodes, and a manager catalog refresh pulls the latest version on demand.
+
 ## How to cite this talk
 
 Daniel Moya, "Orchestrating the Future: Decentralized Automation & RESTful Integration with Dimensigon DM", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Daniel_Moya_automation_decentralization_orchestration

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=0_MiJkthRwg
 
 LLMs are helping developers write more code with the same vulnerability. Security is already hopelessly outnumbered, and we’re barreling towards a future with no oversight. This talk will explore the numbers, a vision of what we're missing, and some open-source tools to jumpstart our journey there
 
+## Key takeaways
+
+- Controlled studies found developers using AI coding assistants wrote more insecure code than a control group, yet believed their code was more secure.
+- LLMs mirror the vulnerable human code they were trained on, and cannot reason about multi-step data flows across libraries, frameworks and runtime, so they will not produce secure code on their own.
+- Paved roads, such as framework types that enforce authentication or force access-control roles to compile, make secure code the default, and AI assistants tend to follow those patterns.
+- Runtime application self-protection (RASP) watches application behavior, like a SQL query crossing a token boundary, and is far more accurate than WAF traffic signatures; it blocked Log4j exploits.
+- Codemodder is an open source codemod library for Java and Python that takes findings from tools like Semgrep or Sonar and automatically rewrites code, for example replacing weak random calls with secure ones.
+
 ## How to cite this talk
 
 Arshan Dabirsiaghi, "Who Secures Our Code When an Army of Robots Is Writing It?", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Arshan_Dabirsiaghi_army_of_robots

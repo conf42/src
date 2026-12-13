@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xQS0Ew9oe4w
 
 Introduction to Cloud-Native: Explain what cloud-native means and how it differs from traditional architectures. Benefits for Data and AI: Discuss how cloud-native technologies enable flexibility, scalability, and automation for data processing, machine learning models, and AI workflows.
 
+## Key takeaways
+
+- Split AI systems into containerized services so inference, data ingestion and feature engineering scale independently and a failure in one does not stop the others.
+- For generative AI, extend CI/CD with continuous evaluation of models, and use MLOps with feature stores, model versioning and drift monitoring.
+- Serverless GPUs and inference services give autoscaling and pay-per-execution cost for chatbots, model inference and serverless ETL.
+- Secure AI workloads with differential privacy and data masking, HSM-backed key management, zero-trust least-privilege access, and OAuth2, JWT or mutual TLS on model endpoints.
+- A cloud-native RAG design containerizes every component, scales them with the Kubernetes Horizontal Pod Autoscaler, and runs the vector database as a stateful service with persistent storage.
+
 ## How to cite this talk
 
 Meethun Panda, "Building Scalable Data and AI Solutions with Cloud-Native Architecture", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Meethun_Panda_data_infrastructure_frameworks

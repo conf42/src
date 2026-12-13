@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ezF9ASaCfA8
 
 Since HTTP 1.1, we have the Cache-Control HTTP header to manage the cache flow mechanism. During the HTTP/2 and HTTP/3 developments, there was a lot of draft RFC to add more standards on the servers. See together the improvements and the new features that can be used to deal with the HTTP cache.
 
+## Key takeaways
+
+- RFC 2616 introduced the Cache-Control header with directives such as no-cache, no-store, max-age, s-maxage, must-revalidate, public and private.
+- Caching is only worth it when the cache is faster than the upstream, and today it should also not cost more money or energy than serving from the origin.
+- Edge Side Includes let a proxy like Varnish or Caddy cache a page template and fetch only the dynamic fragments, with fallbacks and try/except blocks for errors.
+- The stale-while-revalidate directive lets a cache serve a stale response while refreshing it in the background, so clients still get data when the upstream is down.
+- The 2022 Cache-Status header reports hit, forward reason, TTL and key, while Targeted Cache-Control headers set different lifetimes for the CDN, Varnish and Caddy layers.
+
 ## How to cite this talk
 
 Sylvain Combraque, "What’s next in the HTTP caching world", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Sylvain_Combraque_http_caching_world

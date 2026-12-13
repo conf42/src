@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vkefS7WQ9oc
 
 Leverage the power of gamification for industrial safety! Join me as we look at how gaming aspects may transform disaster preparedness, promote proactive safety cultures, and save lives in plant environments. It's more than simply a game; it's a lifesaving strategy!
 
+## Key takeaways
+
+- Conventional industrial safety relies on static procedures, periodic checklist inspections and past incident statistics, leaving employees outside the safety process.
+- Safety crowdsourcing makes every worker a risk hunter: spot a hazard, photograph it in a mobile app, categorize it, and earn points once a risk manager validates it.
+- Non-material rewards such as hunter levels and badges work better long term than vouchers, and seasonal hunting campaigns focus everyone on one risk type like electrical hazards.
+- Competitions between plants and teams, daily safety quests and location-based safety briefings keep engagement up, but reporters must be notified when their risk is eliminated.
+- Over three years the platform logged more than 150,000 risks, nearly 600 of them potentially fatal, cutting injuries by 25% and fatalities by almost 50%.
+
 ## How to cite this talk
 
 Ruslan Zaripov, "Integrating Gamification Into Daily Plant Practices", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Ruslan_Zaripov_integrating_gamification_practices

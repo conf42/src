@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EB_LvpsbwG4
 
 Serverless computing, its paradigm shift, and lessons learned from running serverless in production will be shared.
 
+## Key takeaways
+
+- Local tests against mocks only check your assumptions; remote code testing runs Lambda code locally against real AWS services, keeping debuggers and avoiding full redeploys.
+- Write tests that a test-mode environment variable can switch between remote code tests and end-to-end tests, so one suite also covers IAM, API Gateway schema validation and Cognito auth.
+- Avoid Lambda layers for sharing code: they lack semantic versioning, evade security scanners, cap at five per function and still count toward the 250 MB limit.
+- Prefer zip packages with managed runtimes, share code within a project through folders and across projects through a private npm registry.
+- Use one AWS account per stage, or per team per stage, and spin up ephemeral environments per feature or CI run, letting CloudFormation name resources or suffixing names with the stage.
+
 ## How to cite this talk
 
 Yan Cui, "Patterns for efficient serverless development", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Yan_Cui_patterns_efficient_serverless

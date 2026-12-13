@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=US93h8Dbh14
 
 Most organizations begin their AI journey with a single conversational interface. The architectural inflection point occurs when that interface evolves into a distributed, cloud-native system of collaborating agents executing real operational workflows. At this stage, complexity increases in ways that demos rarely expose: orchestration depth grows across services, latency compounds across agent hops, partial failures propagate through reasoning chains, and non-deterministic outputs introduce variability that must be governed rather than ignored. In this talk, I present the evolution of a production order-support platform that transitioned from a monolithic chatbot into a centrally orchestrated, multi-agent architecture deployed in a cloud-native environment. The redesign required explicit coordination control, isolation of failure domains to prevent cascading errors, and observability capable of reconstructing multi-hop reasoning paths across distributed components. The core challenge was not improving prompts, but engineering predictability, resilience, and trust in a system where autonomous agents collaborate. The session examines when orchestration provides advantages over decentralized agent swarms, how well-defined agent boundaries reduce contradictory outputs, and why observability must capture decision artifacts—not just infrastructure metrics. I will also discuss trade-offs between flexibility and determinism, and how governance becomes essential once agents influence production workflows. Attendees will leave with cloud-native architectural patterns and engineering principles for building resilient, traceable, and governable multi-agent systems under real-world workloads.
 
+## Key takeaways
+
+- Prefer centralized orchestration over decentralized swarms for operational workflows: an orchestrator that only delegates gives deterministic control flow and clear accountability.
+- Isolate agent failures with circuit breakers, sandboxed agents communicating over a durable message bus, timeout budgets propagated from the orchestrator, and a lower-capability fallback agent.
+- Infrastructure metrics can look healthy while agents produce wrong answers; trace which agent ran, what context it got, which tools it called and how conflicts were resolved under one shared ID.
+- In the cloud, a four-agent system with five tool calls each means 20 or more LLM calls per request, so enforce per-agent token budgets as hard limits at the orchestrator.
+- Version checkpoint formats like public APIs from day one, because in-flight workflows checkpointed under an old schema can fail to deserialize after a rolling deploy.
+
 ## How to cite this talk
 
 Sandeep Mannapur, "Engineering Production-Grade Multi-Agent Systems in the Cloud", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Sandeep_Mannapur_ai_agents_workflows

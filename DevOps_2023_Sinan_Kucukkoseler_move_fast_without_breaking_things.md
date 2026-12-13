@@ -15,6 +15,14 @@ You will take away techniques and concepts to apply on your next big challenge. 
 - Resiliency techniques that can save lots of time & effort down the road
 - How to adopt systems thinking on our day-to-day as a team
 
+## Key takeaways
+
+- Spending about 10 percent extra time and effort up front usually prevents around 90 percent of the issues a fast-moving team would otherwise face.
+- Experiments must meet current quality standards, because a slow or buggy feature can make users reject an idea they would actually have liked.
+- Set and broadcast priorities such as throughput over latency early, then use evolutionary architecture fitness functions and start with the lowest-complexity design.
+- Build a walking skeleton from week one and tackle high-value, high-complexity and risky parts first instead of joining components at the end.
+- Add timeouts, retries, circuit breakers, bulkheads, rate limiting and observability while building integrations, not in the last week, and rehearse failures with game days and runbooks.
+
 ## How to cite this talk
 
 Sinan Kucukkoseler, "How to move fast without breaking things!", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Sinan_Kucukkoseler_move_fast_without_breaking_things

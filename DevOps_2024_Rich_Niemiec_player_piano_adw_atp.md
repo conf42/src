@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=X77RbNjmTHo
 
 Emerging information technology trends for the cloud have the power to transform organizations. In the data management and analytics space, a key cloud service offering has arrived: Oracle Autonomous Data Warehouse (ADW) Cloud and Oracle Autonomous Transaction Processing (ATP)
 
+## Key takeaways
+
+- Oracle Autonomous Data Warehouse uses columnar, in-memory storage suited to analytics and summaries, while Autonomous Transaction Processing uses row format, caching and automatic indexing for fast single-record lookups.
+- An autonomous database provisioned in about two minutes in the demo, stopped in 25 seconds and scaled CPUs from a menu, with automatic patching, tuning, backups and encryption built in.
+- Real Application Clusters and Active Data Guard give automatic node and cross-region failover, and refreshable clones keep a copy updated from the main database.
+- Start machine learning from the business problem, pick a function such as classification or anomaly detection, then an algorithm like a support vector machine, training on 60% of the data and testing on 40%.
+- Even with autonomous databases, DBAs and DevOps engineers stay essential: tune before moving to the cloud, watch cloud spend, shut down unused resources and own security policies.
+
 ## How to cite this talk
 
 Rich Niemiec, "Player Piano - The World of ADW & ATP", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Rich_Niemiec_player_piano_adw_atp

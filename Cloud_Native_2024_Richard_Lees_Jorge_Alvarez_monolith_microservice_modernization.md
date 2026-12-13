@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=RGBemy3cs6A
 
 We’ll cover the Strangler Fig pattern - an industry-standard modernization approach. We’ll be hands-on as we go, demonstrating how you can modernize your monolith faster by leveraging AWS’ latest GenAI offering - Amazon Q.
 
+## Key takeaways
+
+- Customers modernize for speed and agility, security and resilience, and cost, usually via four pathways: cloud native, managed containers, managed databases and open source.
+- Monoliths are simple to start, deploy and test, but tight coupling forces full redeploys, lets one memory leak take down the app and blocks scaling components independently.
+- A two-step approach works for undocumented legacy apps: containerize first to gain cost, resilience and deployment benefits on AWS, then refactor into microservices.
+- AWS App2Container is a CLI for Java and .NET apps that discovers running applications without source code, generates the Dockerfile and deployment artifacts, and deploys to ECS on Fargate or EKS.
+- Amazon Q in the IDE can explain unfamiliar classes, suggest refactoring, list security issues in a pom.xml and upgrade a Java 11 application to Java 17.
+
 ## How to cite this talk
 
 Richard Lees and Jorge Alvarez, "Monolith to Microservices - Accelerate your Modernization with AWS App2Container and Amazon Q", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Richard_Lees_Jorge_Alvarez_monolith_microservice_modernization

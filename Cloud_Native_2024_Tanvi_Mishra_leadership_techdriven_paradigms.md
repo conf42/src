@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=FBV7wahXjTI
 
 Embrace Leadership 2.0! Join me in exploring the crucial shift in leadership demanded by the tech revolution. Learn how to navigate the dynamic tech landscape with agility, adaptability, and a forward-thinking mindset. Elevate your leadership game for the digital age!
 
+## Key takeaways
+
+- Product development runs in seven phases: idea generation, market research, conceptualization, design and planning, prototyping, testing and refinement, and launch with post-launch monitoring.
+- Visionary thinking, adaptability, clear communication and empathy for customers and teammates are the core traits of a modern product leader.
+- Prioritize the roadmap by business impact, strategic alignment and user feedback, sorting features into non-negotiable P0 items and P1 items that can wait six to twelve months.
+- Measure products with business-relevant metrics such as user engagement, click-through rate, conversion rate, customer satisfaction and retention.
+- After launch, manage the lifecycle by sunsetting products like the Kindle Voyage, pivoting as the Echo did into a smart home hub, or iterating continuously like Prime.
+
 ## How to cite this talk
 
 Tanvi Mishra, "Leadership 2.0: Adapting to Tech-Driven Paradigms", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Tanvi_Mishra_leadership_techdriven_paradigms

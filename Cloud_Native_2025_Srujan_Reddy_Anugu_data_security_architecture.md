@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=yNSddSuIzd0
 
 Discover how top enterprises crush data silos, scale seamlessly, and secure pipelines with zero-trust, AI-driven automation, and real-time streaming. Learn battle-tested strategies to cut costs, boost agility, and power 1.5M events/sec with sub-10ms latency
 
+## Key takeaways
+
+- Data integration moved from on-premises ETL like SAP Data Services and Informatica, through hybrid setups, to cloud-native services such as AWS Glue, Google Cloud Dataflow, SAP Datasphere and SAP BTP Integration Suite.
+- AWS, Microsoft Azure and Google Cloud together hold almost 80 percent of the cloud integration market, with AWS leading at about 34 percent.
+- Automated testing, standardized workflows and automated rollback in cloud-native pipelines cut deployment failures by about 72 percent and support near-continuous delivery.
+- Schema matching and mapping techniques break down data silos and cut manual integration work, while multi-layer security frameworks reduce incidents with only milliseconds of added access time.
+- Automated data validation and metadata management make data discovery faster and lineage tracking more accurate, which also shortens compliance audits.
+
 ## How to cite this talk
 
 Srujan Reddy Anugu, "Cloud-Native Data Integration: Architecting Scalable, Secure, and AI-Driven Solutions", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Srujan_Reddy_Anugu_data_security_architecture

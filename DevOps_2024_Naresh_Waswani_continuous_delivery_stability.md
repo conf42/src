@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=TE6edaqG3Gk
 
 Unlock microservices success! Join our session on efficient deployment, shifting from all-in-one releases to a single domain service. Perfect for beginners to intermediates, discover common pitfalls, why change is crucial, and practical continuous delivery improvements
 
+## Key takeaways
+
+- Deploying many microservices together on release day is a distributed monolith, caused by wrong service boundaries, shared data stores, too many shared libraries or a fixed release cadence.
+- Separate deployment from release: put every feature behind a feature flag that defaults to off, deploy each service as soon as its code is ready, and turn the flag on when the business is ready.
+- Feature flags enable trunk-based development, dark and beta launches for selected customers, and testing in production for a single test user when lower environments cannot cover an integration.
+- Testing every flag combination is impossible, so pick core use cases and services and verify they work with their flags both on and off.
+- Govern flags with clear naming, a planned lifetime enforced by fitness functions, product owners controlling production toggles, and observability and resiliency built in from day zero.
+
 ## How to cite this talk
 
 Naresh Waswani, "Efficiency in Motion: Mastering Continuous Delivery without Compromising Stability", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Naresh_Waswani_continuous_delivery_stability

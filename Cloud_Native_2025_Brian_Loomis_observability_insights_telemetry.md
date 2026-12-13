@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ToNCxx8Ljgk
 
 Logs and tracing are fine for debugging but fall short when trying to manage multiple customers operationally in software-as-a-service. We added OTEL to allow the business to price services on a consumption basis, show customers what they were using, and manage clusters for performance.
 
+## Key takeaways
+
+- Logs and traces track API calls and CPU, not the units customers buy, so a consumption-priced SaaS needs telemetry that aggregates low-level events into billable business operations.
+- Customers who cannot see their usage either overbuy and end up with shelfware or cap their own usage, and both outcomes hurt value and revenue.
+- Tiered OpenTelemetry collectors let each customer run a local collector and dashboard, then anonymize and opt in to forwarding data over OTLP to a global collector.
+- Telemetry feeds back into operations: a full cluster signals the provisioner to burst a tenant into a new cluster, going beyond what horizontal pod autoscaling alone can do.
+- Tagging telemetry by tenant keeps customers' data isolated for privacy and auditing, and one Helm chart serves SaaS, customer cloud and air-gapped installs alike.
+
 ## How to cite this talk
 
 Brian Loomis, "Unlocking Business Insights with OpenTelemetry: Beyond Logging for Cloud-Native Applications like Chef360™", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Brian_Loomis_observability_insights_telemetry

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=WG1M3caWOpA
 
 Unlock the power of NLP to revolutionize cloud-native applications! Learn how cutting-edge models like GPT-4, BERT, and advanced tokenization techniques are reshaping industries like healthcare, finance, and customer service. Discover deployment strategies, optimization tips
 
+## Key takeaways
+
+- The NLP market grew from about 8 billion dollars in 2018 to 26.4 billion in 2022, and cloud-based deployments now make up about 60% of the industry.
+- The core NLP pipeline is tokenization, part-of-speech tagging, named entity recognition and preprocessing, and good preprocessing can lift model performance by up to 30%.
+- Subword tokenization such as Byte Pair Encoding and WordPiece shrinks vocabulary size and handles unknown words and complex morphology better than word-based splitting.
+- Context-aware models like BERT push sentiment analysis above 90% accuracy, while hybrid rule-based and deep learning approaches help with sarcasm.
+- Deploying NLP at scale depends on optimized decoding for lower latency, high-quality data, MLOps model monitoring and bias detection frameworks.
+
 ## How to cite this talk
 
 Mohit Mittal, "Revolutionizing Cloud-Native Applications with NLP: The Future of Text Analytics and AI-Driven Language Generation", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Mohit_Mittal_nlp_text_processing_analytics

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jbFxZZkhEvQ
 
 Toil is a four-letter word. No one likes it, but it has to get done. You create some scripts for repetitive tasks for your team. That’s just the first step for tackling toil and reducing interruptions. Provide everyone in your organization with access to your expertise in a safe, auditable way with Rundeck
 
+## Key takeaways
+
+- Turning cloud ops and FinOps expertise into self-service jobs lets a developer request an environment with one click, with the budget check automated and every run logged for audit.
+- Good automation follows software practices: testable, flexible rather than hard coded, kept in version control, consistent across related systems, repeatable and auditable.
+- Automation for delegation is an internal product: support how users work, return helpful errors such as being over budget, avoid jargon and keep naming and options consistent.
+- Pick what to automate by plotting tasks from simple to complex and from read-only to high impact, or by how often a task runs and how long it takes; rare quarterly jobs benefit too.
+- Automation matures from human initiated, to triggered with oversight, to running with a human fallback, and finally to tasks reported only as metrics rather than tickets.
+
 ## How to cite this talk
 
 Mandi Walls, "Reduce Toil by Improving Your Automation", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Mandi_Walls_improve_automation_reduce_toil

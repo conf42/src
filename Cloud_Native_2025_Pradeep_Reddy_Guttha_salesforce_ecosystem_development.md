@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=8zmKcLzTaAU
 
 The Salesforce platform AI is indeed a cloud-native application, leveraging cloud-native technologies to build and deploy its services. #Cloud-Native Principles in SF Containerization and Microservices Kubernetes for Orchestration Multi-Cloud Support Metadata-Driven Design Scalability & Performance
 
+## Key takeaways
+
+- Salesforce moved from a monolith to containerized microservices orchestrated by Kubernetes, so individual platform components scale independently.
+- Salesforce Hyperforce lets the platform run on AWS, Google Cloud and Azure without significant reconfiguration.
+- A metadata-driven design defines most functionality as metadata rather than hard-coded logic, which speeds development and eases integration with other SaaS services.
+- Agentforce builds on Data Cloud and the Einstein Trust Layer, which adds data masking, dynamic grounding, audit trails and demasking around the LLMs.
+
 ## How to cite this talk
 
 Pradeep Reddy Guttha, "Salesforce Platform & AI Agentforce as a CloudNative App", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Pradeep_Reddy_Guttha_salesforce_ecosystem_development

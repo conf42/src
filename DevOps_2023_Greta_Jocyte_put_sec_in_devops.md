@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=YX6xFsRLfo8
 
 We often hear about how silos in organizations create issues and complexity around collaboration, productivity, strategy, and so many other areas. It’s also true for security, and it’s why as the term DevOps has become popular, so has the term DevSecOps. For developers that aren’t trained in security, how do we get them to adopt a security mindset and apply it in the process? How do we put the 'Sec' in DevOps for developers? In this talk, Greta Jocyte will discuss how she encourages a security-inclusive framework within her team, her customers, and her organization.
 
+## Key takeaways
+
+- IBM's latest breach report puts the average data breach at 4.35 million dollars, rising to 5.57 million without sufficient security measures, with about 227 days to remediate.
+- Document security best practices such as pull request review rules, logging and error handling, and a vulnerability management policy with severity-based deadlines, drawing on OWASP, the SANS Top 25 and the CSE Engineering Playbook.
+- Threat model every major architecture change with frameworks like STRIDE or MITRE ATT&CK and tools like OWASP Threat Dragon, and upskill at least one developer to lead it.
+- Automate security checks: container and dependency scanning with tools like Trivy or SonarQube, static analysis, git-secrets commit hooks and automated secret rotation, while knowing what the tools miss.
+- Cloud security is a shared responsibility: review provider defaults, such as Azure settings that allow access from other tenants, and phase recommendations to what the team can maintain.
+
 ## How to cite this talk
 
 Greta Jocyte, "Why Put Sec in DevOps – and How", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Greta_Jocyte_put_sec_in_devops

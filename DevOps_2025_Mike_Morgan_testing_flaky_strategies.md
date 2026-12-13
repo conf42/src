@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=gO0KPdrT-eE
 
 Flaky tests disrupt CI/CD, causing unreliable results and slowing pipelines. Join this session to learn how to identify, isolate, and eliminate them. Discover techniques to diagnose root causes, boost test reliability, and improve software delivery quality.
 
+## Key takeaways
+
+- A flaky test passes and fails without code changes; order dependency is the most common cause, cited at 59% of flaky tests, followed by test infrastructure problems at 28%.
+- Make tests atomic: independent of other tests, tightly scoped, deterministic with static predefined data, and cleaned up between runs, using mocks and stubs instead of downstream services.
+- Run every CI job in a fresh environment, such as ephemeral runners or a Docker container built from the same base image as production, to stop polluted workspaces causing failures.
+- Separate infrastructure failures from app failures by scanning build logs for known error strings and correlating job IDs with resource metrics, then route each to the right team.
+- Quarantining a flaky test should be temporary because the code it covered is now untested; assign it to an owner, fix or delete it, and swarm only when red builds block everyone.
+
 ## How to cite this talk
 
 Mike Morgan, "Tackling Flaky Tests: Strategies for Reliability in Continuous Testing", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Mike_Morgan_testing_flaky_strategies

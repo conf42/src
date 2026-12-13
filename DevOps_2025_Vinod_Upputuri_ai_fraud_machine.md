@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=nrYea0jegoo
 
 Discover how AI-powered fraud detection is revolutionizing financial security, achieving 97% accuracy in real-time threat detection while slashing false positives by 63%. Learn how our cutting-edge systems process 100k transactions per second, block 98% of phishing attempts
 
+## Key takeaways
+
+- AI-powered fraud detection reaches about 97 percent accuracy while cutting false positives by 63 percent, protecting both revenue and customer trust.
+- Supervised learning on labeled history catches known fraud patterns in real time, while unsupervised learning flags new tactics, improving fraud identification by 42 percent.
+- A real-time prevention system processes 100k transactions per second and scores each one in under 50 milliseconds, running around the clock.
+- Behavioral biometrics such as typing rhythm and mouse movement, combined with device fingerprinting, reduce account takeover attempts by 89 percent.
+- NLP models scanning a million daily interactions for urgency cues and requests for personal data block about 98 percent of phishing attempts.
+
 ## How to cite this talk
 
 Vinod Upputuri, "AI-Powered Fraud Detection: Revolutionizing Financial Security with Advanced Machine Learning Techniques", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Vinod_Upputuri_ai_fraud_machine

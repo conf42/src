@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=pOvWKjPAxHA
 
 Become a DevSecOps hero with Microsoft Sentinel. Learn how to impress your SecOps colleagues by building custom connectors, analytics rules, and playbooks; enhancing detection and remediation capabilities, and shortening the time required to detect and mitigate attacks.
 
+## Key takeaways
+
+- Publicly reported data breaches hit 3,205 in 2023, a 78 percent jump, and 74 percent of breaches involve the human element such as phishing and pretexting.
+- Microsoft Sentinel offers three connector options: Logic Apps, Azure Functions, and the Codeless Connector Framework, which is recommended because Microsoft hosts it with no customer resources.
+- Data collection rules normalize raw JSON at ingest time with KQL transformations, while ASIM parsers normalize data at query time into a consistent schema across sources.
+- Scheduled analytics rules turn KQL queries into alerts and incidents, for example 10 failed logins within five minutes, grouped by MITRE ATT&CK tactics and entity mapping.
+- A Sentinel solution in Microsoft's GitHub repo needs a DCR, polling config, table schema and connector definition, packaged with the PowerShell script and side-loaded via ARM template for testing.
+
 ## How to cite this talk
 
 Gareth Emslie, "From Zero to a DevSecOps Hero: Extending Microsoft Sentinel", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Gareth_Emslie_sentinel_security_automation

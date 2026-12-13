@@ -10,6 +10,14 @@ The path to Observability starts with instrumentation. But no lunch is free! The
 There are many different ways of instrumenting applications and components that affect observability, such as log aggregation, distributed tracing, application performance management, and synthetic monitoring. Each method has its own pros and cons.
 In order to determine the best way of instrumentation for the observability of software systems, it is important to consider the specific requirements of the system and the cost/benefit of each monitoring method. Different solutions may be more appropriate for different systems depending on the size, complexity, and budget of the organization.
 
+## Key takeaways
+
+- A default three-node Kubernetes cluster with Prometheus already ships about 40k active series, before any custom metrics are added.
+- The visible costs of instrumentation are cardinality, churn, operations, scale, tuning and toil; the biggest hidden cost is distraction from product work.
+- Teams often emit far more telemetry than they use, sometimes only 10 to 20 percent, yet pay for storing all of it.
+- Collect only vital early-warning signals, like a smartwatch tracking heart rate, and dig into detailed data only when those vitals look off.
+- Prune default metrics aggressively, shorten retention, and set organization-wide access and storage policies so instrumentation stays consistent and affordable.
+
 ## How to cite this talk
 
 Prathamesh Sonpatki, "The Hidden Cost of Instrumentation", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Prathamesh_Sonpatki_cost_instrumentation

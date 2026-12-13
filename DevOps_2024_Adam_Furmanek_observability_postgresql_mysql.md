@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ncIB34MzRIY
 
 You can’t deploy blindly and let your application fail. You need to prevent the bad code from reaching production, monitor your databases, and automatically troubleshoot when something is wrong. Let’s see how to do that in the SQL world!
 
+## Key takeaways
+
+- Unit, integration and end-to-end tests check only that query results are correct, not how fast they run, so performance regressions surface only in production with millions of rows.
+- One query joining many tables returned nearly 300,000 mostly duplicate rows and took about 25 seconds; splitting it into eight small queries and joining in code ran in milliseconds.
+- Rewriting a query with a CTE for readability made it run 13 seconds instead of 8 on an 8-million-row table, while the returned data and tests stayed identical.
+- Schema migrations can rewrite and lock tables, indexes speed up reads but slow writes and may silently stop being used, and lazy ORM loading causes N+1 queries.
+- Database guardrails capture OpenTelemetry traces in dev and CI, fetch execution plans with EXPLAIN, and compare them with production statistics to flag slow queries before deployment.
+
 ## How to cite this talk
 
 Adam Furmanek, "Effective Observability in PostgreSQL, MySQL, and Other SQL Databases", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Adam_Furmanek_observability_postgresql_mysql

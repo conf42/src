@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=8ACXRaa0TVs
 "Debugging is twice as hard as writing the code in the first place"-Brian Kernigham
 Debugging production is harder! To make matters worse, containerization & orchestration made debugging even harder. In this talk we review the debugging of a production app deployed with k8s with kubectl debug & more
 
+## Key takeaways
+
+- kubectl exec into a minimal or crashed container leaves you without tools, and installing them can break running processes; kubectl debug instead attaches an ephemeral container that shares process space and file system.
+- Never expose a JDWP remote debugging port; use kubectl port-forward to tunnel it to localhost so an IDE like IntelliJ IDEA can debug the remote pod securely.
+- Remote debuggers are risky in production: breakpoints stop threads, expensive conditions can crash the app, and writable state lets insiders read credentials or raise their own privileges.
+- Observability tools aimed at ops point at endpoints, not code lines; logs alone can exceed 30 percent of cloud spend, so embed SREs in teams and give developers production visibility.
+- Developer observability tools add logs, non-blocking snapshots and counters at a source line across tagged server groups, with conditions such as one user ID and CPU throttling.
+
 ## How to cite this talk
 
 Shai Almog, "Debugging at Scale in Production - Deep into your Containers with kubectl debug and observability", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Shai_Almog_debugging_containers_kubectl_debug_observabilit

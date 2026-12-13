@@ -11,6 +11,14 @@ But, what are these operators?
 Why do we need them?
 Why now?
 
+## Key takeaways
+
+- Kubernetes control loops watch API objects and reconcile the desired state stored in etcd with the observed state, such as recreating a crashed replica so a deployment keeps three pods.
+- Every controller is built from informers that watch state changes, work queues that queue and retry them, and events that represent create, update and delete operations.
+- Kubernetes avoids locking through optimistic concurrency: writes carry a resource version, stale updates are rejected, and the controller requeues, refetches and retries.
+- An operator pairs a custom resource, defined and validated by a CustomResourceDefinition schema, with a custom controller that encodes operational knowledge like backups and point-in-time recovery.
+- Operator SDK, built on Kubebuilder, scaffolds CRDs, RBAC and controller code in Go, Ansible or Helm, and Python developers can use Kopf; set owner references so child resources are deleted with the custom resource.
+
 ## How to cite this talk
 
 Rohit Mishra, "Deep Dive into Kubernetes Operators: Learning the "Why", "How" & "What" of DevOps's Best Friend", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Rohit_Mishra_deepdive_kubernetes_operators

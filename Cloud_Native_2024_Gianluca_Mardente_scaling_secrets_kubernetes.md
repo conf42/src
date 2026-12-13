@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=CrwG62X27fA
 
 A secret is any piece of information that you want to keep confidential, such as API keys, passwords, certificates, and SSH keys. The integration of External Secrets Operator and Sveltos enables a powerful solution for managing secrets in a multitude of Kubernetes clusters.
 
+## Key takeaways
+
+- A secrets management system stores keys, passwords and certificates encrypted in one place, with audit logs showing who accessed what and when.
+- External Secrets Operator syncs secrets from stores such as Google Cloud Secret Manager into Kubernetes Secrets and keeps them in sync when the source changes.
+- Installing External Secrets Operator in every cluster of a fleet does not scale, because credentials and configuration must be updated in each one.
+- Sveltos runs in a management cluster and uses ClusterProfile label selectors to deploy Helm charts, Kustomize output and raw resources to matching clusters.
+- Running External Secrets Operator only in the management cluster and letting Sveltos propagate the synced secret updates every managed cluster from one source.
+
 ## How to cite this talk
 
 Gianluca Mardente, "Scaling Secrets in Kubernetes: A Secure Multi-Cluster Approach", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Gianluca_Mardente_scaling_secrets_kubernetes

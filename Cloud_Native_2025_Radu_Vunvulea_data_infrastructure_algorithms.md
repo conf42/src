@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=__q4kOP56AY
 
 Discover the core principles and best practices of deploying AI solutions in the cloud. Learn how to leverage cloud services for efficient, scalable, and robust AI implementations. We dive into reference architecture, covering AI dimensions like pipelines, model training, deployment.
 
+## Key takeaways
+
+- Use Azure OpenAI with pre-trained models when no customization is needed, which covers most cases, and reserve Azure Machine Learning for custom training that needs data scientists and MLOps.
+- AI bottlenecks often come from the surrounding system, when AI floods API endpoints or emits too many triggers, so event-driven processing with serverless functions should absorb and scale that load.
+- Run AI workloads on Kubernetes such as AKS with mixed node pools, so GPU, CPU, memory-heavy and ARM workloads each land on the right node type and cost stays down.
+- A data catalog and governance layer such as Microsoft Purview ensures AI services and their users only see the data they are allowed to, for example salary data only for direct reports.
+- Prepare an existing app for AI in order: modernize to microservices and a governed data layer, automate infrastructure with ARM templates or Terraform, then add AI services with Key Vault, API Management and monitoring.
+
 ## How to cite this talk
 
 Radu Vunvulea, "Reference Architecture of AI in the Cloud", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Radu_Vunvulea_data_infrastructure_algorithms

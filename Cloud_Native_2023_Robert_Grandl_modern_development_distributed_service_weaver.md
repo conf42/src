@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=IucrT-g1OxI
 Cloud dev is complicated: app logic+cloud integration; many repos; hard to define microservice boundaries; deploy, test-a nightmare. Performance-an afterthought.
 Weaver-focus on the app logic; same experience to develop for laptop and cloud; 2x better app latency and 3x reduction in the cloud bill.
 
+## Key takeaways
+
+- Google's analysis found teams often split into microservices for weak reasons: most use one language, release all services together, and very few release more than daily.
+- Microservices bring versioning, API hardening, complex configs and hard end-to-end testing; Service Weaver lets you write a modular Go binary and deploy it as connected microservices.
+- A Service Weaver component is a Go interface plus a struct embedding weaver.Implements, obtained with weaver.Get and called with plain method calls, which become local calls when colocated.
+- The same binary runs with go run locally, weaver multi deploy as several processes, weaver ssh deploy on machines, or weaver gke deploy on Google Cloud with blue-green rollouts.
+- On the 11-service Online Boutique benchmark, Service Weaver needed less code and a tiny config, and handled the same throughput with fewer resources, cutting cost by up to 4x.
+
 ## How to cite this talk
 
 Robert Grandl, "Modern Development of Distributed Applications With Service Weaver", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Robert_Grandl_modern_development_distributed_service_weaver

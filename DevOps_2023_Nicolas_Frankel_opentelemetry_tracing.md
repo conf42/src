@@ -11,6 +11,14 @@ Tracking a request's flow across different components in distributed systems is 
 Observability is built on three pillars: logging, metrics, and tracing. OpenTelemetry is a joint effort to bring an open standard to them. Jaeger and Zipkin joined the effort so that they are now OpenTelemetry compatible.
 In this talk, I'll describe the above in more detail and showcase a (simple) use case to demo how you could benefit from OpenTelemetry in your distributed architecture.
 
+## Key takeaways
+
+- Observability rests on metrics, logging and tracing; for logs, print JSON to the console in containers and ship them to a centralized system so they can be parsed, searched and expired.
+- The W3C Trace Context spec defines a trace as the whole business transaction and spans as its parts in each component, linked by parent-child IDs.
+- OpenTelemetry merged OpenTracing and OpenCensus, is a CNCF project under the Apache license, and works with existing Jaeger and Zipkin collectors through their OpenTelemetry interfaces.
+- Start with auto-instrumentation, which needs no code changes: on the JVM just add the OpenTelemetry Java agent in the Dockerfile, and Apache APISIX has an OpenTelemetry plugin with per-route sampling.
+- Add manual instrumentation for detail, such as the @WithSpan and @SpanAttribute annotations in Spring Boot to capture internal methods and parameters like a product ID.
+
 ## How to cite this talk
 
 Nicolas Frankel, "Practical introduction to OpenTelemetry tracing", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Nicolas_Frankel_opentelemetry_tracing

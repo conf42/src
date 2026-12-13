@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=z4PCeUdiC2c
 
 With services and pipelines everywhere and the rise of internal developer platforms, you no longer have the luxury to copy and paste your CI/CD YAML between repositories. Learn how to craft reusable templates for your organization in Azure Pipelines
 
+## Key takeaways
+
+- Most pipeline steps such as versioning, private package access, artifact pushes, tagging and notifications are identical across services, so put them in YAML templates instead of copying them between repositories.
+- In Azure Pipelines, stages run in sequence and jobs run in parallel by default; use deployment jobs for deploys so they connect to environments and their checks.
+- Know the three variable syntaxes: template expressions render first at compile time, runtime expressions in between, and macro syntax last at task execution.
+- Host shared templates in a locked-down repository referenced as a resource, and version them by putting the major version in the file name so each template evolves independently without explicit refs.
+- Extending a base template lets the platform team inject required steps into every job and reject disallowed tasks such as raw bash, codifying security and best practices; one company runs over 2,000 pipeline definitions this way.
+
 ## How to cite this talk
 
 Travis Gosselin, "Maximize CI/CD Efficiency: Reusable Templates with Azure Pipelines", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Travis_Gosselin_cicd_efficiency_templates_azure

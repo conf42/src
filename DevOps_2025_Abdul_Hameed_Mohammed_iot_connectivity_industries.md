@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8KZ_Gqj-e1I
 
 Unlock the transformative power of IoT! Discover how 15+ billion connected devices are revolutionizing industries with smarter, faster, and more efficient solutions. From healthcare to smart homes, learn actionable insights and real-world breakthroughs driving the $1.39 trillion IoT revolution!
 
+## Key takeaways
+
+- The IoT market is projected to reach 1.39 trillion dollars, with about 15 billion connected devices today and connections expected to nearly double to 29.4 billion by 2030.
+- An IoT system rests on four components: sensors that collect data, actuators that act on it, gateways that process and secure data at the edge, and cloud platforms for analytics and scale.
+- Edge gateways process about 75% of IoT data locally, enabling real-time decisions and cutting cloud transmission costs by around 40% through filtering and compression.
+- Reported IoT gains include 35% lower patient monitoring costs in healthcare, 28% higher crop yields in agriculture and 23% energy savings in smart homes.
+- Adopt IoT in four steps: assess which inefficiencies it can address, choose reliable scalable components, implement strong security protocols, then analyse the data for continuous improvement.
+
 ## How to cite this talk
 
 Abdul Hameed Mohammed, "Intelligent Connectivity: Unlocking the True Potential of IoT in Transforming Industries", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Abdul_Hameed_Mohammed_iot_connectivity_industries

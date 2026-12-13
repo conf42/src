@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jHJiHQ_STrQ
 
 People struggle with giving feedback, both in positive and negative terms. In this talk, I present insights on the topic from Harvard Business School professors and personal experience being a manager of 30+ engineers. I reframe the issue in terms of positive reinforcement and constructive advice
 
+## Key takeaways
+
+- The standards-devotion matrix places you by how high your standards are and how devoted you are to someone's success; high standards with high devotion is the goal, while most managers swing between severity and fidelity.
+- Raise devotion through inquiry: ask people how you can help them succeed and what opportunities you can create, because the currency of care is attention.
+- Feedback norms vary by culture, from very direct in the Netherlands to very indirect in Japan, so avoid techniques like the compliment sandwich.
+- Reframe feedback as positive reinforcement, catching someone doing well and saying do more of this, and constructive advice: specific, non-judgmental, about ten seconds long and given as soon as possible.
+- Keep a five to one ratio of positive reinforcement to constructive advice, so advice given once a day needs reinforcement five times a day to stay credible.
+
 ## How to cite this talk
 
 Yasia Romanets, "Positive and Constructive Feedback - How You Had It All Wrong!", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Yasia_Romanets_positive_constructive_feedback

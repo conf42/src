@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=s3SHHKMgRWc
 Sharing code and internal libraries across your distributed microservice ecosystem feels like a recipe for disaster! After all, you have always been told and likely witnessed how this type of coupling can add a lot of friction to a world that is built for high velocity. But I'm also willing to bet you have experienced the opposite side effects of dealing with dozens of services that have had the same chunks of code copied and pasted over and over again, and now you need to make a standardized, simple header change to all services across your platform; talk about tedious, frictional, error-prone work that you probably will not do! Using a variety of code-sharing processes and techniques like inner sourcing, module design, automated updates, and service templates, reusing code in your organization can be built as an asset rather than a liability.
 In this talk, we will explore the architectural myth in microservices that you should NEVER share any code and explore the dos and don'ts of the types of reuse that you want to achieve through appropriate coupling. We will examine effective reuse patterns, including what a Service Template architecture looks like, while also spending time on the lifecycle of shared code and practically rolling it out to your services. We will finish it off with some considerations and struggles you are likely to run into introducing code reuse patterns into the enterprise.
 
+## Key takeaways
+
+- Copied code is cheap at first but costs more with every copy to maintain, while distributed reusable code costs more up front and pays off only when it is reused enough.
+- Apply the rule of three before extracting shared code: wait until at least three real production uses exist, and prefer duplication over the wrong abstraction.
+- The best candidates for reuse are cross-cutting concerns: structured JSON logging, RFC 7807 error formats, authentication and authorization, serialization rules, secrets access and feature flag keys.
+- Avoid catch-all utility libraries; keep shared packages small and task focused, because copying a little code beats pulling in a big library for one function.
+- A service chassis references versioned packages instead of copying code into a service template, so best practices reach existing services through updates opened by Dependabot or Renovate.
+
 ## How to cite this talk
 
 Travis Gosselin, "Compelling Code Reuse in the Enterprise", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Travis_Gosselin_compelling_codecreuse_enterprise

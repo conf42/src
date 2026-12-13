@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=r57HiqyWCZU
 
 Discover how to revolutionize mobile app performance using AI-driven monitoring and predictive analytics. Learn practical strategies from real-world examples to automate optimization, prevent performance issues before they occur, and create delightful user experiences that drive revenue.
 
+## Key takeaways
+
+- More than half of users are likely to abandon a mobile app that takes over three seconds to load, so aim for about 30% smaller app size and 50% faster loading.
+- Shrink apps by compressing images and video, minifying code, auditing redundant libraries and tree shaking unused code.
+- Load critical UI within the first second, defer the rest with IntersectionObserver, and use skeleton screens and blur-up images for progressive loading.
+- Smart memory and disk caching can cut server requests by up to 40% and load times from 2.5 to 1.5 seconds, while background threads keep the UI at 60 FPS.
+- Track startup time, HTTP requests and frame rates with Firebase Performance Monitoring and New Relic, add AI anomaly detection, and validate changes with A/B tests.
+
 ## How to cite this talk
 
 Jaspreet Kumar, "AI-Powered Mobile App Performance: From Data to Delightful User Experiences", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Jaspreet_Kumar_ai_mobile_performance

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zPK5fKXzgl0
 
 CDK dives into the core of Amazon SES. Crack the code of non-intrusive email tracking. Let’s do it together by disclosing the unknown, and creating CloudWatch metrics and alerts that will give you timely information. Elevate your email game! 🚀✉️
 
+## Key takeaways
+
+- Amazon SES offers little built-in observability, so tracking deliveries, opens, clicks, bounces and complaints has to be set up deliberately.
+- SES configuration sets attached to verified identities define how emails are tracked, including reputation metrics and event destinations.
+- Watch delivery rate, open rate, click-through rate, hard and soft bounces, complaint rate and rendering failures, which signal a template missing a parameter.
+- With AWS CDK in TypeScript, send SES events to an SNS topic for downstream processing and to CloudWatch dimensions for metrics.
+- Create CloudWatch alarms per event type with thresholds, statistics, evaluation periods and missing-data handling, notifying a separate topic such as one for Slack.
+
 ## How to cite this talk
 
 Marcos Henrique, "Discover the Unseen: Tracking SES with CDK and TypeScript", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Marcos_Henrique_unseen_tracking_cdk

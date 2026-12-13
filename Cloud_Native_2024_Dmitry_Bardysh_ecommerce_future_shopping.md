@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=15SIYRvKo0c
 
 Explore the future of shopping as I explain the changing environment of e-commerce and its impact on traditional retail. Join me for insights, trends, and forecasts on the future of traditional shopping in the digital age.
 
+## Key takeaways
+
+- E-commerce passed $6 trillion in global sales in 2022 with about an 18% share of retail, yet in-store sales grew almost 8% to nearly $21 trillion after the pandemic.
+- Speed decides online sales: 47% of shoppers expect a page to load in 2 seconds or less, 40% abandon after 3 seconds, and 88% are less likely to return after a bad experience.
+- Shoppers still choose stores to examine products, avoid shipping costs and delays, get human interaction and enjoy the store atmosphere.
+- Walmart, Starbucks and Sephora show the omnichannel model works, for example Starbucks with 31 million monthly app users and 41% of US sales from its rewards program.
+- Future retail combines personalized mobile shopping, sustainability practices and immersive tech such as IKEA's AR app, with consumers setting the balance between online and in person.
+
 ## How to cite this talk
 
 Dmitry Bardysh, "E-commerce: is there any future for traditional shopping?", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Dmitry_Bardysh_ecommerce_future_shopping

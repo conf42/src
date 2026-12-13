@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=um4Vh8DPhKM
 
 Ephemeral environments are becoming a necessity in the SDLC. Here's the gist: you can build full-stack, production-like environments based on every branch of your repo. These environments can be leveraged by your CI for automated testing and enable teammates to preview prior to a merge.
 
+## Key takeaways
+
+- A few shared static environments bottleneck testing, and one broken staging environment can take down coupled environments and delay fixes by days.
+- An ephemeral environment is a short-lived, full-stack copy of the application spun up through GitOps on every pull request and updated on each new commit.
+- Pointing CI end-to-end and integration tests at each branch's environment surfaces bugs within minutes, and teams report testing up to 40 times more often and shipping about 50% faster.
+- Per-branch environments let developers, product and QA review a production-like feature before merge, so staging tests only catch conflicts between already-tested branches.
+- Keep ephemeral environments isolated, use sanitized data without PII, protect them with SSO, and have them shut down automatically to control cloud costs.
+
 ## How to cite this talk
 
 Natalie Lunbeck, "Ephemeral Environments 101", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Natalie_Lunbeck_ephemeral_environments

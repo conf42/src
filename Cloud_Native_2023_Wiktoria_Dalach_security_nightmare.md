@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ZMjtDuF9TfU
 
 How to build secure products? After a decade of coding, I moved to the security team where I discovered a better, more manageable approach to security. From my talk, you will learn how to design with security in mind so that security isn’t a blocker but an enabler for innovation.
 
+## Key takeaways
+
+- Keep access control strict: roles need not mirror the org chart, and neither senior engineers nor the CEO need access to all production data or cloud instances.
+- Internal microservices still need authentication and authorization, because an obscure internal address is one of the easiest paths to a data breach.
+- Avoid default settings and plain-text credentials, and add SAST to pull requests early in a growing organization so the culture grows with security in mind.
+- Every threat fits the CIA triad, so ask how the confidentiality, integrity and availability of the thing you are building could be broken.
+- Shift security left into the design phase by adding a CIA section to solution briefs or RFC templates, instead of a security review in the last sprint.
+
 ## How to cite this talk
 
 Wiktoria Dalach, "Security Doesn't Have To Be a Nightmare", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Wiktoria_Dalach_security_nightmare

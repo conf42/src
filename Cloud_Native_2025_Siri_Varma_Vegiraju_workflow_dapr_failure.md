@@ -10,6 +10,14 @@ A long-running workflow typically consists of a series of steps leading to its c
 
 Dapr can help achieve best of both worlds. In this talk, we will explore how my team is using Dapr constructs such as stateful workflows, activities, and replays to curate workflows that minimize the cost of failures while still abstracting away the complexities of workflow management.
 
+## Key takeaways
+
+- Restarting a long-running workflow from scratch after a pod failure means reprocessing work already done; checkpointing progress at the file and offset level avoids that.
+- Building your own checkpointing engine means handling schemas, transactions, versioning and observability, a multi-month effort that Dapr Workflows provides out of the box.
+- In Dapr Workflows a workflow orchestrates activities, and the engine stores each activity's input and output, so on replay a completed activity returns its saved output instead of running again.
+- The Dapr state store, such as Azure Cosmos DB or Redis, can be swapped by changing a YAML component file, because the SDK never sees the store's internals.
+- When the Dapr sidecar authenticates to Azure with managed identity it takes longer to start, so the default timeout must be increased.
+
 ## How to cite this talk
 
 Siri Varma Vegiraju, "Enhancing Workflow Reliability with Dapr: Techniques to Minimize Failure Costs", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Siri_Varma_Vegiraju_workflow_dapr_failure

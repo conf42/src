@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=jSWvsZt0qNA
 
 DevOps is all about the orchestration of the developing and deploying of a pipeline, and in order to orchestrate your pipelines you need to secure your agent. Which option is best to choose, V-Net vs. Public Network? V-net takes more upfront work but offers customization. Public Network requires less to implement, but has limits when applying to individual projects. In this talk, Hong Bu will discuss the pros and cons of securing an agent with V-Net or a Public Network, and when you might want to go with one over the other. Every security agent has limitations, but with this guide you will be able to choose what is best for you.
 
+## Key takeaways
+
+- Microsoft-hosted Azure DevOps agents are quick to start, with prebuilt images, tools and managed patching, but they always run on the public network.
+- When an Azure web app restricts its SCM deployment site to the virtual network, a public hosted agent fails with an IP forbidden error.
+- Temporarily adding the agent's IP to the access list with a PowerShell script works, but a zero-trust security team can still reject any public IP allowance, even briefly.
+- The secure fix is a self-hosted agent pool: build a custom image of about 8 GB, publish it to an Azure compute gallery, run a VM scale set inside the VNet and point the pipeline's pool setting at it.
+- Treat security as the first design concern and talk to the customer's security team early, since a self-hosted agent took about a week of trial and error to stabilize.
+
 ## How to cite this talk
 
 Hong Bu, "V-Net Vs. Public Network: How to Choose What's Right For You", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Hong_Bu_vnet_public_network

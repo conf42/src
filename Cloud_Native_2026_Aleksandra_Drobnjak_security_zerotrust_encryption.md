@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=yaTtoU-9KHc
 
 Azure attacks evolved beyond passwords. Attackers exploit hybrid identities, abuse trusted relationships, and move with alarming sophistication. See real TTPs from Microsoft's Digital Defense Report via quick demos, then learn strategies to protect your environment and educate users.
 
+## Key takeaways
+
+- Over 97 percent of identity attacks are still password spray or brute force, often through legacy authentication that bypasses MFA, so find legacy sign-ins in Entra ID logs and block them with conditional access.
+- In device code phishing the victim enters the attacker's code on a real Microsoft sign-in page and completes MFA for the attacker's session; block the device code flow in conditional access where it is not needed.
+- Stolen session tokens bypass passwords and MFA, so combine compliant-device conditional access, token protection that binds tokens to a device, and continuous access evaluation to revoke sessions when risk changes.
+- Illicit consent grants give attacker apps persistent API access that survives password resets; restrict user consent, require admin approval for sensitive scopes and regularly audit OAuth app permissions.
+- Workload identities cannot do MFA and often keep broad privileges with no owner or expiry, so inventory service principals, apply least privilege, rotate secrets and restrict who can use Azure Run Command.
+
 ## How to cite this talk
 
 Aleksandra Drobnjak, "Azure Attacks Unpacked: Real-World Threats and Lessons Learned", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Aleksandra_Drobnjak_security_zerotrust_encryption

@@ -14,6 +14,14 @@ We’ll examine how DNS integrates with database replication, failover automatio
 
 This session is ideal for engineers managing databases at scale who want to strengthen reliability, optimize failover, and align DNS strategy with modern DevOps practices.
 
+## Key takeaways
+
+- A single DNS provider is a silent dependency that can outlast a database failure by minutes, so run two providers serving authoritative answers at the same time, not one on standby.
+- Expose three DNS endpoints: a write record that always points to the current primary, a latency-weighted read record across healthy replicas, and geo-routed regional endpoints.
+- Failover is only as good as its health checks: combine TCP and HTTP probes, replication lag thresholds to avoid promoting stale replicas, and node role detection.
+- Keep DNS records as code in version control, deploy them through CI/CD, and run drift detection plus a sync engine so both providers always hold the same records.
+- Lower TTLs do not guarantee faster failover, because they raise query volume against provider rate limits; also set a low SOA TTL so NXDOMAIN answers are not cached long.
+
 ## How to cite this talk
 
 Surya Lankalapalli, "Keeping Databases Always Available: Active-Active DNS Strategies for DevOps and Failover", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Surya_Lankalapalli_telemetry_analytics_delivery

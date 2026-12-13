@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=zSb2KiDKtZY
 
 Environment as a Service (EaaS) is about giving developers the ability to spin up production-like environments for development, preview and testing, so that developers can focus on direct productive activities, like designing and implementing the code, or spend more time on testing activities.
 
+## Key takeaways
+
+- Shared or simulated environments push integration bugs late into the process, and QA teams often share a single environment, which limits exploratory testing.
+- Environments as a Service lets developers spin up production-like environments on demand for development, preview, UAT and end-to-end testing.
+- Bunnyshell can build a full environment from an existing Docker Compose file, Helm chart or Kubernetes manifests, and caches builds to speed up redeploys.
+- Availability rules, such as running environments only 9:00 to 18:00 on weekdays, keep on-demand environments cost friendly.
+- Remote development syncs local files into the Kubernetes pod with Mutagen and forwards the debugger port, so you keep your usual IDE and breakpoints.
+
 ## How to cite this talk
 
 Sorin Dumitrescu, "Environments as a Service: Increase developer productivity and improve DX", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Sorin_Dumitrescu_environments_aas_improve_dx

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=dH4TDUYQGGA
 
 The deployment of AI projects often faces significant hurdles due to the fragmented nature of their components—datasets, models, and model weights are frequently stored in separate repositories. We will explore the critical challenges posed by this and how to overcome them with the help of modelkits
 
+## Key takeaways
+
+- Around 80 percent of ML models never reach production, largely because models, datasets, code and metadata sit in different places with no standard way to package and version them.
+- KitOps packages model, dataset, code, configuration and docs into one OCI-compliant ModelKit, described by a YAML Kitfile much like a Dockerfile describes an image.
+- Because ModelKits are OCI artifacts, they push to registries like Docker Hub or cloud registries and reuse existing CI/CD and deployment tools instead of a separate MLOps pipeline.
+- The kit CLI mirrors Docker with pack, push, pull and unpack, and unpack filters let a team fetch only the dataset or model layer it needs.
+- ModelKits can be signed for verification, tagged per experiment for comparison, and served on Kubernetes through an init container or the kit CLI container.
+
 ## How to cite this talk
 
 Shivay Lamba, "Bringing Container-Native Simplicity to AI/ML", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Shivay_Lamba_container_ecosystem_automation

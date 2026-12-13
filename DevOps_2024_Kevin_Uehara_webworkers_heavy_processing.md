@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=RXZ46Ury5sw
 
 In this talk, I will provide an overview of how we handle large processes on the client side (WebApp Applications) using a web API called Web Worker. We will create a simple application using vanilla JS, and I will introduce you to this feature
 
+## Key takeaways
+
+- JavaScript runs on a single main thread, so a heavy loop such as incrementing a value a hundred million times blocks the page and users cannot click anything until it finishes.
+- Web Workers are a browser API that runs heavy operations off the main thread, keeping the UI responsive while the work completes in the background.
+- To offload work, move the heavy function into a separate worker file, handle the request in its onmessage listener, and return the result with postMessage.
+- In the main script, create the worker with new Worker and the file path, send a named operation with postMessage, and render the result in the worker's onmessage callback.
+- A vanilla JavaScript demo with one button for the heavy task and one for changing the background color shows the page stays interactive once the work moves to a worker.
+
 ## How to cite this talk
 
 Kevin Uehara, "Web Workers: Handling Heavy Processing on the Client Side", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Kevin_Uehara_webworkers_heavy_processing

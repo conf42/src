@@ -14,6 +14,14 @@ The talk also covers architectural decisions, including how to safely deploy sel
 
 This session provides actionable guidance for engineers and teams looking to integrate intelligent automation into their database DevOps workflows while avoiding common pitfalls.
 
+## Key takeaways
+
+- In finance, AI query plan monitoring inside the CI/CD pipeline caught execution plan regressions within seconds of a release and rolled back to a stable configuration automatically.
+- For e-commerce promotions, models trained on past promotional patterns and fed by the marketing events pipeline allocated database resources before traffic arrived.
+- Make automated indexing safe with shadow evaluation against replayed production traffic, change provenance tagged with the model version, one-click rollback, and lock contention checks after each change.
+- A major application refactor made the model stale and degraded recommendations went unnoticed for nearly two weeks, so define accuracy thresholds and retraining triggers from day one.
+- Adopt in four stages: telemetry and baselines with no automated action, human-approved recommendations, automation of bounded reversible changes, then progressive expansion.
+
 ## How to cite this talk
 
 Naga Bellamkonda, "AI-Driven Database Tuning in DevOps: Real-World Lessons from Self-Optimizing Systems", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Naga_Bellamkonda_alerts_incident_platform

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=_-lzjTcFi0M
 
 With mobile app usage and attacks on the rise, automating Mobile AppSec is essential. MobSF, a powerful security platform for Android and iOS, integrates seamlessly with Jenkins pipelines to automate security assessments. This ensures consistent, efficient testing, strengthen app security at scale.
 
+## Key takeaways
+
+- Users now keep 80 to 100 apps installed and teams ship mobile updates monthly, so manual security assessments cannot keep pace without automation.
+- The 2024 OWASP Mobile Top 10 highlights improper credential usage, inadequate supply chain security, insecure communication and insecure data storage.
+- Running MobSF from its Docker image avoids the Python and Java version struggles of building the open source tool from source.
+- MobSF's REST API automates the flow: upload the APK or IPA, take the returned hash, start the scan with it, then fetch the scorecard and PDF report.
+- A Jenkins pipeline can trigger MobSF scans on each new build, fail the job on policy violations and email the report for early detection.
+
 ## How to cite this talk
 
 Sheshananda Reddy Kandula, "Mobile Application Security Assessments Automation with MobSF and Jenkins pipeline", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Sheshananda_Reddy_Kandula_mobile_security_automation

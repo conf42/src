@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=A16Yc05DWcs
 
 Explore how cloud computing and IoT are transforming last-mile delivery by enabling real-time tracking, predictive analytics, and smart logistics.
 
+## Key takeaways
+
+- Last-mile delivery accounts for 53% of total shipping costs, mostly driver wages, fuel, insurance and vehicle maintenance.
+- Cloud platforms process logistics data in real time for route optimization, use machine learning to forecast demand, and scale for peaks like Black Friday and Prime Day.
+- IoT devices such as GPS trackers and RFID tags add live location and condition monitoring, and fleet telematics helped DHL cut fuel costs by 15%.
+- UPS ORION route optimization saves about 10 million gallons of fuel a year, and Amazon cut delivery times by 25% by combining AWS analytics with IoT.
+- Drones and autonomous vehicles, enabled by cloud and IoT and easing regulation, are expected to reshape last-mile delivery by 2030.
+
 ## How to cite this talk
 
 Maimoon Saleem, "Revolutionizing Last-Mile Delivery: The Power of Cloud Computing and IoT", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Maimoon_Saleem_logistics_optimization_efficiency

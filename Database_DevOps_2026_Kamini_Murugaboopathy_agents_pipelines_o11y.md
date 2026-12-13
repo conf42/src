@@ -16,6 +16,14 @@ The talk will cover lessons learned from building and operating these systems in
 
 This session is ideal for engineers and architects looking to bridge the gap between database systems and DevOps practices, with concrete examples of how to build reliable, scalable, and high-performance real-time analytics platforms.
 
+## Key takeaways
+
+- A lakehouse combines a data lake for raw clickstream and app events with warehouse-style analytics, so the same foundation serves dashboards and machine learning.
+- Kafka carries every customer action as an event to many independent consumers, while Apache Flink or Spark Streaming process the data in motion for real-time segments.
+- Real-time audience segmentation relies on inverted indexes, bitmap indexes for yes-or-no behavior flags, and materialized views that precompute repeated dashboard questions.
+- Evolve streaming schemas without downtime using expand, migrate and contract, with a schema registry enforcing compatibility so one team cannot break another's pipeline.
+- Apply consistency selectively: strong for purchases and deduplication, causal for session stitching, eventual for click tracking, and scale ahead of spikes using ingestion rate as a leading signal.
+
 ## How to cite this talk
 
 Kamini Murugaboopathy, "Cloud-Native Data Architectures for Real-Time Marketing Analytics in Database DevOps", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Kamini_Murugaboopathy_agents_pipelines_o11y

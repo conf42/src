@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=hM-nqDBRuKs
 
 Test management in a DevOps framework, how to construct your strategy for testing, what to have in mind and why you should always have an individual test plan at SDLC level, at project level and company level. We will also learn the importance to have two test approaches working at the same time.
 
+## Key takeaways
+
+- Write test plans at three levels: an organizational plan for shared tools, compliance and quality goals, a project plan for scope, test cases and risks, and an SDLC plan tying test activities to each DevOps phase.
+- The organizational and SDLC test plans can be reused across projects, while the project-level plan is unique and builds on the organizational standards.
+- Shift-left testing starts with static testing, using tools such as SonarQube and peer reviews of requirements, code and test scripts, since a defect fixed in development is about 15 times cheaper than in production.
+- In risk-based testing, set each risk level by combining likelihood and impact, so a low-likelihood but critical-impact risk is still rated high, and identify risks through stakeholder workshops and interviews.
+- Run tests depth-first in strict descending risk order for robustness, then switch to breadth-first, the highest-risk script per feature, when time or budget runs short.
+
 ## How to cite this talk
 
 Clara Ramos Gonzalez, "DevOps Test Management Strategies", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Clara_Ramos_Gonzalez_test_management_strategies

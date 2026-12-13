@@ -10,6 +10,14 @@ Kubernetes' ecosystems are built to be shared.
 However, shared infrastructure raises a lot of challenges that could be summarized in having the administration governance and control while allowing flexibility of usage to the users.
 Thanks Ingress for your amazing job; let's welcome Gateway API!
 
+## Key takeaways
+
+- Kubernetes Ingress API has been frozen since October 2023: no new features will be added, in favour of the Gateway API standard, which reached its first stable release on 31 October 2023.
+- Ingress lacks native path rewriting and header manipulation, so teams fall back on controller-specific annotations that lock them into one Ingress controller implementation.
+- Gateway API is role-oriented: infrastructure providers supply the GatewayClass, cluster operators own the Gateway with hostnames and TLS, and developers only write HTTPRoute rules.
+- A Gateway can reference a TLS secret from another namespace and restrict which namespaces may attach routes, letting a separate team manage certificates.
+- On GKE, native HTTPRoute filters and rules handle header modification, URL rewrites, header-based canary routing and 50/50 weighted blue-green splits without any annotations.
+
 ## How to cite this talk
 
 Yuri Bacciarini, "Bye Kubernetes Ingress, Long Life to Gateway API", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Yuri_Bacciarini_kubernetes_ingress_gateway_api

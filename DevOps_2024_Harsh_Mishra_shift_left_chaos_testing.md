@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=A5QrrqWa1uQ
 
 Chaos testing with the aid of Cloud emulators help increase dev-velocity while maintaining agility & cutting costs. This talk unveils shifting left in chaos testing to enable high velocity, quality, nimble test-driven development, along with sharing practical lessons to avoid production mishaps
 
+## Key takeaways
+
+- Chaos testing managed cloud services usually means deploying to staging or production, which is costly and slow, so cloud emulators let you shift those experiments to the developer machine and CI.
+- Mock libraries like Moto and single-service emulators like DynamoDB Local diverge from real cloud behavior or lack integration between services, while a full cloud emulator like LocalStack runs interacting AWS services in one container.
+- A global RDS cluster failover that takes over an hour to set up on real AWS can be tested with boto3 assertions against LocalStack in a minute or two, with all resources disappearing on shutdown.
+- With AWS Fault Injection Simulator experiments on LocalStack, you can make Lambda unavailable, take down a whole region like us-east-1 or add API latency to see how a serverless app reacts.
+- Before chaos experiments, define a steady state from throughput, error rate or latency, write a hypothesis, target known issues first, then run the failover tests repeatedly in CI.
+
 ## How to cite this talk
 
 Harsh Mishra, "Shift Left Cloud Chaos Testing on Your Local Machine!", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Harsh_Mishra_shift_left_chaos_testing

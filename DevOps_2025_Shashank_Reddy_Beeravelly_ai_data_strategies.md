@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=TG7tBjuy8gw
 
 Unlock the power of AI to transform data quality! Learn how cutting-edge techniques boost accuracy by 42%, slash costs by 35%, and process data 250x faster. Packed with real-world case studies and actionable strategies, this session will revolutionize your approach to business intelligence.
 
+## Key takeaways
+
+- Data teams spend about 40% of their time on quality issues; enterprise systems run at 75 to 80% completeness, 25 to 30% of customer and vendor records are duplicates, and corporate data decays about 23% a year.
+- AI-based data quality tools can detect and fix inconsistencies automatically, standardize data across languages with NLP and fill gaps with machine learning instead of manual entry.
+- In financial services, machine learning sped up transaction validation and fraud detection by 250x and cut compliance-related data errors by 92%.
+- In manufacturing supply chains, automated harmonization of supplier data and ML-based delivery predictions replaced weeks of manual matching with minutes.
+- Start a data quality program with a baseline assessment and quantifiable goals, plan for about 42% yearly data growth, and pilot for 10 to 14 weeks with multi-layer validation.
+
 ## How to cite this talk
 
 Shashank Reddy Beeravelly, "Revolutionizing Business Intelligence with AI-Powered Data Quality: Metrics, Case Studies, and Strategies for Success", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Shashank_Reddy_Beeravelly_ai_data_strategies

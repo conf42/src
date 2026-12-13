@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=4AqvSsPRKAA
 
 Unlock the future of IoT with cutting-edge strategies for scalable, secure, and efficient data management! Explore hybrid edge-cloud architectures, real-time ML analytics, and quantum-safe encryption. From smart cities to healthcare, gain actionable insights to transform IoT performance, innovation!
 
+## Key takeaways
+
+- IoT architectures flow through four layers: perception with sensors and RFID, network using lightweight protocols like MQTT and CoAP, processing at edge and cloud, and application dashboards.
+- Fog computing lets local gateways preprocess data before it reaches the cloud, cutting bandwidth and latency where milliseconds matter, as in manufacturing.
+- Hybrid storage places time-sensitive data such as security camera footage at the edge and archives history in the cloud, using ML to balance cost and access time.
+- Combine batch processing for historical trends with in-memory real-time stream processing, and apply ML to sensor data for predictive maintenance and anomaly detection.
+- Quantum computers threaten RSA and ECC, so IoT needs lightweight post-quantum schemes such as lattice-based, hash-based and code-based cryptography plus migration paths for existing devices.
+
 ## How to cite this talk
 
 Gokul Balaguruswamy Naidu, "Transforming IoT Data Management: Scalable Architectures and Security Innovations", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Gokul_Balaguruswamy_Naidu_iot_data_security

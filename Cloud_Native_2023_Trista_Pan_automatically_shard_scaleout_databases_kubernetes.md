@@ -10,6 +10,14 @@ How to migrate your databases to the cloud or Kubernetes?
 How to create a distributed/sharding database system based on your existing monolithic databases?
 Find a solution to go cloud native and tackle the pain points and difficulties.
 
+## Key takeaways
+
+- Most distributed databases split compute from storage, so existing MySQL, PostgreSQL or Oracle instances can act as storage nodes behind a separate compute layer.
+- Apache ShardingSphere adds that compute layer, turning existing monolithic databases into a sharded, elastic cluster without replacing the infrastructure or DBA tooling.
+- ShardingSphere comes as a lightweight JDBC driver for Java applications or as a database proxy, and both offer sharding, distributed transactions and read/write splitting.
+- Read/write splitting sends updates to the primary and spreads select queries across replicas with random or round-robin strategies, raising overall QPS.
+- On Kubernetes, ShardingSphere on Cloud deploys the proxy with Helm charts, and DistSQL defines sharded tables, such as one logical table split into four shards by hash mod.
+
 ## How to cite this talk
 
 Trista Pan, "Automatically shard and scale-out your traditional databases on Kubernetes for true digital transformation", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Trista_Pan_automatically_shard_scaleout_databases_kubernetes

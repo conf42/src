@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=WbCvi0YWqa4
 
 Developer platforms are getting a lot of hype right now. But that’s just something big companies do, with huge Kubernetes clusters and deploying Backstage. Right? Wrong! Actually, it is all about improving developer productivity for a single developer or a company with 10,000 IT professionals.
 
+## Key takeaways
+
+- Platform teams fall into a downward spiral when they run undifferentiated services like their own Kubernetes or Kafka clusters instead of composing ready-made cloud and SaaS.
+- Teams that define themselves as the Kubernetes team resist change, so make improving developer productivity the platform team's core identity.
+- The DevEx framework models productivity through feedback loops, cognitive load and flow state, measured with perception surveys, workflow metrics and KPIs.
+- Apply Amazon's working backwards process to developers: find the prevailing friction, write a press release and FAQ, then test a minimum lovable product.
+- Developers code a median of about 52 minutes a day, so AI companions help most across the lifecycle: docs, user stories, troubleshooting and upgrades such as Java 7 code.
+
 ## How to cite this talk
 
 Christian Denich and Robert Hoffmann, "Forget Developer Platforms, Think Developer Productivity!", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Christian_Denich_Robert_Hoffmann_developer_productivity_platforms

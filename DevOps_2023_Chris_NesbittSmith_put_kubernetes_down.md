@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=6-UTY50pGx8
 
 Chris will explores how Kubernetes is the new pet in town and the consequences that presents. How to know you've got a pet, and what to do about it.
 
+## Key takeaways
+
+- Kubernetes turns nodes and workloads into cattle, but the clusters themselves become pets once each is hand-loaded with add-ons before any business app runs.
+- Running many clusters across environments and teams with different versions and ingress choices such as Kong, Nginx and Envoy creates a pet shop that is hard to patch and upgrade.
+- The operational layer of log aggregation, certificate issuers, policies and service mesh delivers no business value and undoes the cloud shared responsibility model.
+- Bespoke stacks mixing Linkerd, Istio, Kyverno, OPA and Helm make hiring a unicorn hunt and onboarding slow.
+- Keep it simple: prefer vanilla, managed cloud services, and keep a cluster only if it can be rebuilt immutably from code without anyone noticing.
+
 ## How to cite this talk
 
 Chris Nesbitt-Smith, "Is It Time To Put Your Pet Kubernetes Down?", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Chris_NesbittSmith_put_kubernetes_down

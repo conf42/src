@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=I5hhTJoNHbk
 
 It would help the environment and also assist people in understanding more about the carbon footprint and how to reduce it through their daily coding routine
 
+## Key takeaways
+
+- Hosting in the cloud still emits carbon through data centers; under the GHG Protocol, private cloud usage counts as scope 2 emissions and public or hybrid cloud as scope 3.
+- Measure emissions with the AWS, Google Cloud and Azure carbon calculators or the open source Cloud Carbon Footprint dashboard, and prefer regions the providers mark as low CO2.
+- Cut energy and cost together by caching static data, deleting unused storage, queueing non-urgent requests, right-sizing instances, using serverless and scaling down idle infrastructure.
+- Carbon-aware computing shifts non-urgent jobs to times of low carbon intensity, lowers output quality during high intensity, and routes requests to regions with cleaner electricity.
+- Green DevOps overlaps with FinOps: scaling a service from five nodes by day to two or three at night saves money and reduces emissions at the same time.
+
 ## How to cite this talk
 
 Neel Shah, "Green DevOps: Building Sustainable Software", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Neel_Shah_green_sustainable_software

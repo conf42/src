@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vxrSWGAt-r8
 
 Maintaining and developing SDKs for a multiple of lang can be time consuming. The biggest issue is creating SDKs quickly and streamlining app based consumption. In this talk we are going to look at some ways to automate your own SDK gen service and then testing the outputted SDK.
 
+## Key takeaways
+
+- OpenAPI Generator turns an OpenAPI spec, or older Swagger docs, into SDKs and docs for many languages, either as a local CLI or as a containerized service.
+- The default Mustache templates can be customized for your own SDK style, as Square did when it published its templates for community contributions.
+- Regenerate SDKs only when a new API version reaches staging, not continuously, and use distributed tracing to observe the API, the generator container and the generated SDKs.
+- When generating 40 to 50 SDKs at once, get the Python SDK working first: it is the strictest, and the other languages usually follow easily.
+- Always test generated SDKs before release, for example by deploying them to Lambda or containers to check memory use and cold starts; shipping untested SDKs once flooded support with broken reports.
+
 ## How to cite this talk
 
 DeveloperSteve Coochin, "Building, Deploying and Observing SDKs as a Service", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_DeveloperSteve_Coochin_building__deploying_observing_sdks_aas

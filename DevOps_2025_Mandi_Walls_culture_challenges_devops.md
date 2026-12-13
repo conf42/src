@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=M0F_oBRWFJ4
 
 When the only tool you have is a hammer, every problem looks like a nail. For technical teams, their control over their environment is often limited to the technical tools they choose to use to implement their projects.
 
+## Key takeaways
+
+- Culture shows in what an organization rewards, tolerates and punishes, and McKinsey found that about 70% of change initiatives fail, 70% of those for cultural reasons.
+- At the Battle of Crecy the French had no cultural scaffolding to adapt when the Welsh longbow changed the rules, a reminder that rigid cultures fail when circumstances shift.
+- Edgar Schein's model splits culture into basic assumptions, stated values and visible artifacts, and occupational cultures such as software engineering can outweigh the organizational one.
+- The Westrum model of pathological, bureaucratic and generative cultures gives individual contributors concrete moves: bridge to other teams, share postmortems and treat failure as inquiry.
+- Technical teams tend to reach for tools, but the C in CALMS is the hardest part; improving the microculture of a team or a group of related teams is far more achievable than changing a whole company.
+
 ## How to cite this talk
 
 Mandi Walls, "Culture is Still a Challenge", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Mandi_Walls_culture_challenges_devops

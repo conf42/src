@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ouzteg95NoI
 
 Discover how AI is transforming cloud architectures! Learn to slash costs by 42%, boost efficiency by 53%, and secure your infrastructure with 99.7% threat detection. Packed with real-world case studies and actionable insights, this session is your roadmap to revolutionizing DevOps.
 
+## Key takeaways
+
+- AI-driven predictive resource management reaches up to 91% allocation accuracy, and ML-based automated scaling during peak use improves efficiency by 67%.
+- Multi-cloud frameworks put most workloads on public clouds such as Azure and AWS for scale and uptime, while private clouds hold credit-sensitive data for compliance and control.
+- A modern cloud architecture has four layers: data processing, AI and ML integration, a zero trust security framework, and real-time monitoring and analytics.
+- A global manufacturer losing 12.3 million dollars a year to supply chain inefficiency used AI predictive analytics and real-time monitoring to cut downtime by 47% and save 4.2 million annually.
+- Assess infrastructure regularly, migrate workloads gradually to reduce risk, and track clear KPIs such as cost reduction, reliability and uptime.
+
 ## How to cite this talk
 
 Babita Kumari, "AI-Powered Cloud Architectures: Redefining Cost Optimization and Operational Excellence in DevOps", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Babita_Kumari_ai_cloud_devops

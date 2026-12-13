@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=yiE0K3ZUmmk
 
 The container ecosystem has exploded in the decade since it's been introduced and today boasts many public facing resources - open source projects & public registries. This talk we will unveil first of its kind research conducted by scanning the most popular and widely adopted open source projects.
 
+## Key takeaways
+
+- Kubescape data covered nearly 44,000 container images from about 180 registries plus YAML files and Helm charts from nearly 2,000 Git repositories.
+- Many top scanner findings are barely exploitable, such as the BusyBox netstat flaw or the Libgcrypt ElGamal issue in containers that hold only public keys.
+- An old protobuf vulnerability topping the CNCF graduated list was a false positive, caused by Grype misreading a Go package as a C package.
+- Using eBPF to see which packages are actually loaded in memory filters the SBOM, cutting one NGINX image from nearly 400 reported vulnerabilities to 4.
+- CNCF graduated projects are only slightly better: a random workload fails about 35% of Kubescape controls versus 38%, with missing resource limits a top issue.
+
 ## How to cite this talk
 
 Yiscah Levy-Silas, "Unpacking Open Source Security in Public Repos & Registries", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Yiscah_LevySilas_unpacking_open_source_security

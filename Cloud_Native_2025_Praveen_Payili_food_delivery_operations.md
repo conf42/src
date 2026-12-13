@@ -16,6 +16,14 @@ This session will demonstrate how the hybridization of AI and human oversight ca
 
 This innovative approach promises to be a benchmark for industries looking to implement AI-driven operational transformation, addressing both technological and human factors for scalable, efficient solutions.
 
+## Key takeaways
+
+- SafeChat+ uses NLP to flag inappropriate messages with 94.3 percent accuracy, processing 1,400 messages per minute under 50 ms latency across five languages.
+- AI moderation cut communication disputes by 63 percent and responded to incidents 82 percent faster than human moderation alone.
+- The ML infrastructure processes 15 petabytes of real-time data daily, with AI suggestions lifting orders by 28 percent and dynamic routing cutting delivery time by 18 percent.
+- Running about 800 A/B tests a month against more than 200 tracked metrics drives algorithm tuning and early issue detection.
+- A hybrid human-AI handoff design keeps 94.8 percent of context across roughly 72,000 daily transitions while holding 99.95 percent uptime at peak.
+
 ## How to cite this talk
 
 Praveen Payili, "Leveraging AI-Driven Innovation for Enhanced Food Delivery Operations", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Praveen_Payili_food_delivery_operations

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vxcwMg1oanA
 
 The power of Terraform providers & modules are undeniable, but so are the potential security risks if not properly managed. This session covers how widely-used Terraform open source components can be exploited to gain full control of a cloud production environment and best practices for mitigation.
 
+## Key takeaways
+
+- HashiCorp's own documentation warns that Terraform providers and modules get full access to variables and state, and Terraform cannot stop a malicious one from exfiltrating data.
+- An analysis of 10 widely used providers and modules found critical vulnerabilities in all three tiers, with community providers holding almost 60 percent of them.
+- A 2021 Terraform Vault provider CVE left GCE bound labels empty, letting an attacker with a read-only JWT authenticate as admin despite a correct configuration.
+- A malicious module can create a normal-looking EC2 instance while hiding a Base64-encoded backdoor in user data, so every third-party module needs code review before use.
+- Pin provider versions, track the .terraform.lock.hcl file, enable state locking, use temporary credentials and alert in CloudWatch on any read or write to the state file.
+
 ## How to cite this talk
 
 Uri Aronovici, "How to hack a cloud production environment with external Terraform manipulation", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Uri_Aronovici_cloud_terraform_hack

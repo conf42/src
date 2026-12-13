@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=utT9fJcvk7A
 
 Learn how to design cloud-native systems that are both resilient and scalable. Drawing from experience at Meta, Amazon, and PayPal, this talk explores microservices, containerization, and automation strategies to ensure fault tolerance and high availability in dynamic cloud environments.
 
+## Key takeaways
+
+- Build resilience in from the start with redundancy, loose coupling, failing fast and graceful degradation, so one failed server never shows users an error page.
+- Splitting an application into small single-purpose microservices lets you deploy, debug and scale the one hot service on its own instead of the whole system.
+- Separating a Spring Boot REST controller from its service layer keeps components loosely coupled and isolates faults.
+- A Dockerfile based on an OpenJDK image packages a service with its dependencies, and Kubernetes then handles scaling, health checks and self-healing of those containers.
+- CI/CD pipelines that run automated tests before deploy, plus Prometheus alerts and Grafana dashboards on CPU, memory and network, catch overloads and speed recovery.
+
 ## How to cite this talk
 
 Praful Konduru, "Cloud Native Resilience: Building Scalable and Fault-Tolerant Systems", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Praful_Konduru_resilience_scalability_faulttolerance

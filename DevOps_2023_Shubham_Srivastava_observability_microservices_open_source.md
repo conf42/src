@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=n9Q-LONGcec
 Observability is the ability to measure the internal states of a system by examining its outputs. Observability is about bringing visibility into a system - turning the lights on, to see and understand the state of each component of the system, with context to aid with debugging and performance tuning. In essence, it’s a method for learning about what you don’t know from what you do know. Today’s cloud-native applications must be developed with observability at the core of their design. **Observability is no longer a 'neat' practice that only superstar engineering teams incorporate but a clear day 1 developer concern.**
 Finding tooling that helps you bridge the correlation between logs, metrics and traces into a perfect concoction is crucial, thus building an efficient observability system might seem like a daunting and expensive task to many teams only recently venturing into the world of reliability. However, setting up a Day 1 observability structure can be much simpler than anticipated with the right insights and tooling, and can even be achieved solely with Open Source Solutions. **In this talk, I'll aim to acquaint the listeners to how observability is being achieved in organisations of different scales and how they can establish an efficient microservice observability system using just open source tools.**
 
+## Key takeaways
+
+- Observability should be a day-one concern: without it teams guess at failures, and sometimes the first sign of a problem is a huge cloud bill from premature autoscaling.
+- No single database stores logs, metrics and traces, so a fully open source backend uses Prometheus for metrics, Loki for logs, Tempo for traces and Grafana for visualization.
+- Odigos acts as an observability control plane that auto-instruments applications without code changes and deploys and scales collectors based on traffic.
+- Odigos can opt out to instrument every current and future application, or opt in to instrument only selected ones.
+- In Grafana, exemplars link a metric data point to its Tempo trace, and the trace ID then pulls the matching logs from Loki for end-to-end debugging.
+
 ## How to cite this talk
 
 Shubham Srivastava, "Observability of Microservices using Open Source Solutions", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Shubham_Srivastava_observability_microservices_open_source

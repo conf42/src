@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=pE36L9rSsVk
 
 Cloud infrastructure decisions, if uncontrolled, can easily limit future flexibility, making it harder to adapt to evolving cloud vendor offerings. This talk explores how systematically applying the 'Ports & Adapters' pattern helps teams keep options open and ensure system evolution as it scales.
 
+## Key takeaways
+
+- Cloud infrastructure choices are too often driven by faith, past experience, hype or the highest paid person's opinion instead of workload, SLAs, security, cost and time to market.
+- Set-based engineering keeps several candidate configurations open early, converges as facts arrive, and revisits options when production metrics change.
+- The Ports and Adapters pattern from Alistair Cockburn isolates application logic from infrastructure; ports group interfaces and swappable adapters implement them on specific services.
+- Derive primary ports from use case actors and external services, and secondary ports such as the database or clock from use case event flows.
+- Start with native serverless options such as Lambda, API Gateway and serverless databases for time to market, then swap adapters, for example to Kubernetes, when cost or performance demands it.
+
 ## How to cite this talk
 
 Asher Sterkin, "Focus on Core Value and Keep Cloud Infrastructure Flexible with Ports & Adapters", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Asher_Sterkin_cloud_flexibility_ports__adapters

@@ -12,6 +12,14 @@ We will examine foundational concepts such as the CAP theorem, replication model
 
 Additionally, the session will address modern security and governance practices including zero-trust infrastructure, certificate-based authentication, and distributed key management. Attendees will gain practical insights into managing distributed databases through DevOps methodologies, optimizing operational workflows, and building secure, scalable, and highly automated data platforms for modern enterprise and cloud-native applications.
 
+## Key takeaways
+
+- The CAP theorem means no database delivers consistency, availability and partition tolerance at once, so align the choice with your business SLAs and use case.
+- Single-leader replication, as in MongoDB, is simple but can lose unreplicated writes when the primary fails; multi-leader adds conflict resolution and leaderless needs tuned quorums.
+- Pick a sharding strategy by access pattern: range-based for contiguous key queries, hash-based for unique keys like order IDs, and directory-based when you accept a lookup table dependency.
+- Automate database operations with Terraform or Pulumi for provisioning, Ansible and Helm for configuration, and GitOps pipelines for schema migrations and canary rollouts.
+- Apply zero trust to databases with mutual TLS between clients and nodes, least-privilege role-based access, audit logging of admin actions, and managed certificates and keys.
+
 ## How to cite this talk
 
 Srikanth Uddanti, "Modern Distributed Databases: Architecture, DevOps, and Operational Trade-offs", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Srikanth_Uddanti_distributed_systems_delivery

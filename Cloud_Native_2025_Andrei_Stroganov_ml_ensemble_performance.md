@@ -8,6 +8,13 @@ Video: https://www.youtube.com/watch?v=_oY0IcgLDTI
 
 Tree ensemble methods (Random Forest, Gradient Boosting) are widely used in ML but can be inefficient in cloud-based, multi-threaded environments due to uneven workload distribution across heterogeneous CPU cores. This talk analyzes performance trade-offs in existing ONNX-based implementations, introduces a custom C++ wrapper for optimized task scheduling, and demonstrates a 4x speedup in cloud-based inference workloads.
 
+## Key takeaways
+
+- Heterogeneous big.LITTLE CPUs mix fast and energy-efficient cores and are moving from mobile into servers, which breaks assumptions in standard multithreaded code.
+- Random forest and gradient boosting inference in ONNX Runtime hits a concurrency penalty: adding threads past a point makes it slower, and gradient boosting gained only 1.2x.
+- Stock tree ensemble parallelism splits trees or data evenly across threads, so fast cores sit idle waiting for the slowest cores to finish.
+- A worker pool that hands out small batches of about 400 to 800 samples lets each core pull more work when free, removing the penalty and giving a 4x to 5x speedup.
+
 ## How to cite this talk
 
 Andrei Stroganov, "Tree Ensemble Classifiers on heterogeneous platforms: Performance & Scalability Challenges", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Andrei_Stroganov_ml_ensemble_performance

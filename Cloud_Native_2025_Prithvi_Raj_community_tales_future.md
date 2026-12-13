@@ -16,6 +16,14 @@ He is also a CNCF Ambassador and has closely worked with the CNCF community to r
 
 He has worked on global events, conferences, and meetups such as Chaos Carnival, Kubernetes Community Days Bengaluru & Chennai, CNCF Kubernetes Chaos Engineering Meetups, and more to help grow various communities in the DevOps ecosystem.
 
+## Key takeaways
+
+- Chaos engineering moved from Chaos Monkey terminating instances through open source tools like LitmusChaos, Chaos Mesh and Chaos Toolkit to enterprise offerings such as AWS FIS and Azure Chaos Studio.
+- Modern chaos practice needs team collaboration, ready-made experiment libraries, runs in CI/CD and staging with a controlled blast radius, and links to monitoring and incident management.
+- LitmusChaos grew to a CNCF incubating project with almost 5,000 GitHub stars and over 500 enterprises running it, with Slack as the first line of community support.
+- Splitting meetings into community, contributor and maintainer calls, adding an APAC slot, and tracking Slack response and close times helped the community scale.
+- Many chaos projects now need contributors, with Chaos Mesh at about 100 commits in a year, so end users should give engineers, content or case studies back to the projects.
+
 ## How to cite this talk
 
 Prithvi Raj, "Chaos Engineering Community Tales and Future", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Prithvi_Raj_community_tales_future

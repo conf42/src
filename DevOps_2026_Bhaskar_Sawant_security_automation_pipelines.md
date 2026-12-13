@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Idx2HgGgMsc
 
 AI-driven development changes your pipeline attack surface. This talk shows a practical blueprint for securing CI/CD—from code to containers—without slowing delivery. Real threats, real patterns, real fixes that DevOps teams can apply immediately.
 
+## Key takeaways
+
+- AI coding assistants bring new pipeline risks: prompt injection via comments, training data poisoning, dependency confusion through typosquatted package names, and obfuscated code.
+- SBOMs show what is inside every build and SLSA build provenance with signed attestations shows who built it, when and how, so production runs exactly what was built.
+- Policy as code keeps security rules versioned and tested, then enforces them consistently at commit, build, deploy and run time.
+- Harden build systems with ephemeral containers recreated per job, least-privilege time-limited tokens, network segmentation and artifact signing with Cosign or Sigstore.
+- Measurable goals: detect issues in under two minutes, keep near 100 percent artifact signature coverage, and watch for unsigned commits or mismatched checksums.
+
 ## How to cite this talk
 
 Bhaskar Sawant, "Shift Left, Shield Right: A DevSecOps Playbook for AI-Era CI/CD Pipelines", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Bhaskar_Sawant_security_automation_pipelines

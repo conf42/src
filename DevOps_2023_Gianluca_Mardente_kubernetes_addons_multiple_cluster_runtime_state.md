@@ -35,6 +35,14 @@ So sveltos can be set in DryRun mode. While in DryRun mode, we can make any chan
 After reviewing if fine with the change, Sveltos can be switched back to continuous mode and only then it will propagated changes to managed cluster.
 Sveltos also supports taking snapshots and rollback of the configuration.
 
+## Key takeaways
+
+- Sveltos runs in one management cluster and manages add-ons in every reachable cluster, detecting Cluster API clusters automatically and letting GKE or EKS clusters be registered.
+- A Sveltos ClusterProfile pairs a Kubernetes label selector with the Helm charts to deploy, such as Kyverno, on every matching cluster.
+- Chart values can be fetched from the management cluster at deploy time, for example passing each cluster's pod CIDR to Calico.
+- An agent in each managed cluster reports drift, so an add-on deleted by hand is redeployed automatically with no admin action.
+- A Classifier labels clusters by runtime state such as Kubernetes version, so upgrading a cluster from 1.24 to 1.25 swaps in the matching Gatekeeper version without manual relabeling.
+
 ## How to cite this talk
 
 Gianluca Mardente, "Manage Kubernetes addons for multiple cluster using runtime state", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Gianluca_Mardente_kubernetes_addons_multiple_cluster_runtime_state

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wqsypIAys7A
 
 As MCP servers become a new integration layer between AI systems, tools, and cloud services, they also create a new and often underestimated attack surface. Misplaced trust boundaries, excessive privileges, weak isolation, insecure tool exposure, and vulnerable connector logic can quickly turn MCP infrastructure into a high-impact security problem. In this talk, I will explore the main security risks associated with cloud-based MCP servers, propose a practical classification of vulnerability patterns, and show how these issues can affect real-world AI-enabled environments. I will also share actionable recommendations for building and operating MCP services more securely, including architecture choices, access control principles, validation strategies, and defensive monitoring approaches. The session is aimed at security engineers, cloud architects, AI platform teams, and anyone designing AI-connected cloud systems who wants to understand how to reduce risk before MCP becomes the next major blind spot.
 
+## Key takeaways
+
+- An MCP server that advertises tools to an AI client becomes part of the trust boundary and often the execution layer, so it must be treated as privileged infrastructure.
+- The riskiest MCP weaknesses are architectural: across the chain of user, model, agent, MCP client, server and downstream API, scopes and privileges can quietly widen at every step.
+- MCP vulnerabilities fall into six classes: identity and access, trust boundary and delegation failures, tool and connector exposure, isolation failures, validation and execution flaws, and visibility gaps.
+- Separate read paths from write paths, constrain tool scopes and allowed parameters, and require explicit confirmation gates for dangerous or irreversible operations.
+- Operate MCP services with short-lived credentials, per-tool scoped authorization, action allow lists, and audit trails that cover both MCP calls and their downstream effects.
+
 ## How to cite this talk
 
 Aleksandr Pinaev, "Cloud MCP Servers Under Fire: Security Risks, Vulnerability Patterns, and Practical Defenses", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Aleksandr_Pinaev_security_vulnerabilities_compliance

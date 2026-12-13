@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2awCEVyi_Lc
 
 Unlock the power of Generative AI with AWS GenAI! Dive into Amazon Bedrock, Trainium, Sagemaker, and more. Discover how to build, scale, and optimize your AI applications efficiently, cost-effectively, and at scale. Don't just keep up with the AI revolution, lead it!
 
+## Key takeaways
+
+- Amazon Bedrock exposes many foundation models from providers like Anthropic, Cohere, Meta, Mistral AI, Stability AI and Amazon Titan behind one API, priced per input and output token on demand.
+- SageMaker JumpStart deploys open models with one click, but you pay for the whole EC2 instance while it runs, so it can cost far more than per-token Bedrock calls for experiments.
+- Bedrock Knowledge Bases automate retrieval augmented generation: documents in S3 are embedded with Titan or Cohere and stored in a vector store such as OpenSearch Serverless.
+- Fine-tuning should be a last resort after prompt engineering and RAG; Bedrock can customize models privately from data in your own S3 bucket.
+- Agents for Bedrock call your APIs through Lambda using an OpenAPI spec, while Guardrails filter denied topics like investment advice on both input and output.
+
 ## How to cite this talk
 
 Samuel Baruffi, "Mastering Generative AI: Harnessing AWS GenAI for Your Solutions", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Samuel_Baruffi_mastering_generative_aws

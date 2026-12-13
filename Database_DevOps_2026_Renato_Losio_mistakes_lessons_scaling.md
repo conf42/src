@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wGuB9vW6ZSY
 
 After five years of managing serverless databases, I have learned that my rollercoaster journey is very similar to the CPU usage you dream of seeing in the console. This session shares five hard-earned lessons learned while working with so-called serverless databases.
 
+## Key takeaways
+
+- Serverless databases remove capacity management but not database engineering, and the label itself means little: DocumentDB serverless does not scale to zero, while Athena works serverlessly without the name.
+- On a production database, monthly storage and backup costs now exceed compute, so optimizing storage often matters more than choosing serverless CPU.
+- Inserting 100,000 rows one at a time took 2 to 4 seconds on Aurora, provisioned or Serverless v2, but about five minutes on RDS for MySQL, showing storage architecture outweighs serverless.
+- Serverless costs cannot be forecast from a provisioned baseline because bills have many usage components; run a serverless replica, such as Aurora Serverless v2, and measure.
+- Compatibility covers wire protocol, SQL, features, operational tools and versions; the more managed the service, the more you give up, and Aurora DSQL still lacks foreign keys.
+
 ## How to cite this talk
 
 Renato Losio, "Five Hard Lessons from Five Years of So-Called Serverless Databases", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Renato_Losio_mistakes_lessons_scaling

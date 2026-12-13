@@ -12,6 +12,14 @@ As a speaker, I will:
 * Discussing the features of Cloud Functions and how to use it to build and deploy serverless applications.
 * Sharing best practices for building and deploying serverless applications.
 
+## Key takeaways
+
+- Serverless computing hands scaling and maintenance to the provider, with event-driven execution, automatic scaling and pay-per-execution pricing.
+- Google Cloud Functions supports Node.js, Python, Go, Java and .NET, and can be triggered by HTTP requests, Cloud Storage, Firestore or Pub/Sub events.
+- Typical uses include webhooks such as GitHub events posted to Slack, real-time polls during live matches, resizing uploaded images and IoT automation.
+- Design stateless functions, keep dependencies lightweight and scanned, set up monitoring and logging, and tune execution time and timeout values through testing.
+- Grant functions least-privilege IAM roles and keep secrets out of code in a key management service or Vault, and plan for cold starts before traffic spikes.
+
 ## How to cite this talk
 
 Neel Shah, "Unlock the Power of Serverless Computing with Cloud Functions", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Neel_Shah_unlock_power_serverless

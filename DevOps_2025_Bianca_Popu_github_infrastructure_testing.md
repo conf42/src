@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=78veUXTWPXs
 
 Cloud-based CI/CD tools are great. But what happens when the tested product introduces limitations that don't allow for this approach? Learn how to securely achieve full integration between GitHub and privately hosted CI/CD services such as Jenkins without compromising the internal infrastructure.
 
+## Key takeaways
+
+- Self-hosted CI such as Jenkins is still needed when artifacts are too large for cloud limits, builds need licensed third-party tools, or builds are too resource-intensive for hosted runners.
+- A firewall blocks GitHub webhooks from reaching a private Jenkins server, so an ngrok tunnel with end-to-end encryption can forward webhook events without opening the firewall.
+- The Jenkins GitHub plugin handles push events at the github-webhook endpoint, the GitHub Pull Request Builder plugin handles PR and comment events, and the Generic Webhook Trigger plugin accepts any HTTP request.
+- Never let the commit status link point at the Jenkins server, since it can expose a private IP or require anonymous read access; publish sanitized results as a Markdown gist via the GitHub CLI instead.
+- Use a dedicated bot account with read and write rights to post commit statuses, so every commit and pull request carries test results from the same controlled environment.
+
 ## How to cite this talk
 
 Bianca Popu, "Secure Integration of Private Testing Infrastructure with Public GitHub Repositories", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Bianca_Popu_github_infrastructure_testing

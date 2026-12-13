@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=IDIzO55Mz5g
 
 GitOps pattern has taken a next dimension in term of adoption with the rise of Flux and ArgoCD, two GitOps tools for the Kubernetes platform. Although documentation thrives for each one of these tools, we think that the internet lacks of objective comparaison. The reason is, usually, people use one or the other, but not both. At Wescale we operate both in production and have some insights to share. It is not about opposing both tools, but rather having an overview of pros and cons of each to help you to choose the right tool according your constraints.
 
+## Key takeaways
+
+- GitOps replaces imperative pipelines that hold cluster credentials with an in-cluster agent that declaratively pulls manifests from git; never install Flux and ArgoCD on the same cluster.
+- Flux builds on familiar Kubernetes primitives with small single-purpose CRDs (sources, Kustomizations, HelmReleases) that form a dependency graph, while ArgoCD centers on one rich Application CRD grouped by AppProjects.
+- ArgoCD supports multi-cluster targets and multi-tenancy through AppProjects, RBAC and SSO out of the box; Flux needs one install per cluster and emulates tenancy with Kubernetes and git RBAC.
+- ArgoCD adds safety for less Kubernetes-savvy teams, with a web UI, manual sync buttons and no pruning by default, whereas Flux applies everything in git, including deletions.
+- In a benchmark of 200 deployments on EKS, both deployed equally fast, but ArgoCD used much more memory, growing with the number of objects it tracks.
+
 ## How to cite this talk
 
 Ismael Hommani and Clement Loiselet, "Flux or ArgoCD, which one to choose ?", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Ismael_Hommani_Clement_Loiselet_flux_argocd

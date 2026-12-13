@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=fkCu75rn85E
 
 Attacks on the OS supply chain are becoming more sophisticated. What are the essential first steps, and what should you focus on in the beginning? This raises the question of suitable methods and tools. At the same time, the company's strategic orientation must be included in this security strategy.
 
+## Key takeaways
+
+- Attackers now move along the supply chain to its weakest link, so even a 20-person supplier to a large company becomes a target, increasingly for political reasons.
+- The Linux Foundation's SLSA project documents source, build and dependency threats and defines maturity levels you can use to plan your next security step.
+- Start with static application security testing, since it works from the first line of code, and leave DAST, IAST and RASP for later as they need running systems or skilled staff.
+- Dependencies make up millions of lines versus your thousands, so store all binaries in one central repository and scan them with tools that understand dependency metadata.
+- The SolarWinds hack showed CI is not the only place to scan: check dependencies earlier in the IDE or CLI, and keep an SBOM to match new CVEs to shipped binaries.
+
 ## How to cite this talk
 
 Sven Ruppert, "Supply Chain Security for OpenSource Projects - it's time to prepare!", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Sven_Ruppert_supply_chain_security_opensource_projects

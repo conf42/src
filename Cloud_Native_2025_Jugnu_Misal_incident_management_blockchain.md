@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=EIQhn34BivM
 
 Transform security operations with blockchain-powered incident management! Learn how immutable audit trails, AI-driven threat detection (94% accuracy), and zero-trust security slash response times by 92% and cut costs by $1.2M/year.
 
+## Key takeaways
+
+- Central incident databases can be altered, delayed or lost at critical moments, while a blockchain ledger keeps an immutable record of what really happened.
+- Smart contracts can trigger incident responses and grant access permissions automatically, cutting delays and human error.
+- Combine encryption, smart contract access control and a zero-trust model where every action is checked before it is allowed.
+- In a financial services case study, blockchain cut incident resolution time by 72% from almost two days and made compliance reporting 89% faster.
+- Expect setup cost, training, culture change and legacy integration hurdles, so start small and scale up.
+
 ## How to cite this talk
 
 Jugnu Misal, "Blockchain-Powered Incident Management: Immutable Security in Cloud-Native Environments", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Jugnu_Misal_incident_management_blockchain

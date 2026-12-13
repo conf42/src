@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=4SZfN52ymmE
 
 In Agile development, CI/CD is crucial. Engineers collaborate for rapid, high-quality product delivery. The CI/CD pipeline is considered mission-critical infrastructure, facilitating rapid, quality-driven releases to meet evolving consumer demands and stay competitive in the market.
 
+## Key takeaways
+
+- Treating the CI/CD pipeline as observable infrastructure helps isolate faults, shorten MTTR, raise release rates and improve team transparency.
+- Jenkins can emit traces through its OpenTelemetry plugin: configure an OTLP endpoint on port 4317 and pass the backend's ingest key as an authentication header.
+- Each pipeline stage becomes a span, so slow steps such as a Docker image push show their exact duration and how much slower they ran than average.
+- Filtering traces by errors pinpoints the failing stage, such as a checkout cloning from the wrong repository, together with the full exception stack trace.
+- Pipeline dashboards track build counts, failed builds, average job duration, queue time and the slowest or most failing steps without opening individual traces.
+
 ## How to cite this talk
 
 Siddhartha Khare, "Tracing Triumph: O11Y in CI/CD", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Siddhartha_Khare_tracing_triumph_o11y

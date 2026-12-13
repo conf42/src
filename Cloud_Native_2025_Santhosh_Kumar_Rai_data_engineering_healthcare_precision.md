@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Djwdo55AIC4
 
 Harness cloud-native data engineering to transform healthcare! Discover how AI-driven analytics, real-time pipelines, and scalable architectures enable precision medicine, early disease detection, and smarter diagnostics. Explore the future of AI-powered, data-driven healthcare with us!
 
+## Key takeaways
+
+- Healthcare data engineering covers four steps: collecting structured and unstructured EHR data, integrating systems under HIPAA, processing through real-time ETL pipelines, and analysis with ML models.
+- Precision medicine combines genomic sequencing of over 200 GB per patient, longitudinal EHRs, medical imaging and IoT vital-sign streams into one patient profile.
+- Early detection models across 50-plus health indicators can forecast disease progression 6 to 12 months ahead, cutting late-stage progression by about 35 percent.
+- Real-time monitoring of over 1,000 vital signs per second with anomaly detection and prioritized alerts can cut critical event response times by 60 percent.
+- Healthcare uses over 40 data standards, and standardizing formats can cut analysis time by 65 percent while easing costly integration between EHR, lab and imaging systems.
+
 ## How to cite this talk
 
 Santhosh Kumar Rai, "Cloud-Native Data Engineering in Healthcare: Powering Precision Medicine and AI-Driven Diagnosis", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Santhosh_Kumar_Rai_data_engineering_healthcare_precision

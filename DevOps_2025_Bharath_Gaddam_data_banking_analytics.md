@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=MjlZGTfJuog
 
 Discover how leading banks slashed reporting time by 60% using modern data warehouse architectures. Get practical insights from $50M+ implementations, including hybrid cloud optimization, AI-driven quality management, and blockchain integration. Real architectures, real numbers, real results.
 
+## Key takeaways
+
+- Banking data warehouses evolved from 1990s batch reporting repositories, through 2000s BI-driven risk modeling, to today's hybrid cloud platforms with real-time analytics.
+- A financial data warehouse ingests transaction systems, market feeds and regulatory platforms into a staging area for validation and cleansing, then loads a core warehouse modelled with star or snowflake schemas.
+- End-to-end data lineage, role-based access, encryption and automated validation support compliance with Basel III, Dodd-Frank, SOX and GDPR.
+- Modern warehouses let banks produce reports 40 to 60% faster and cut reconciliation effort by about 30%, but initial deployments cost 5 to 50 million dollars.
+- Schema design should handle slowly changing dimensions and clear grain, with indexing and partitioning to keep query latency low on high-volume financial data.
+
 ## How to cite this talk
 
 Bharath Gaddam, "Modern Data Warehousing in Banking: How Smart Architecture Drives 60% Faster Analytics", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Bharath_Gaddam_data_banking_analytics

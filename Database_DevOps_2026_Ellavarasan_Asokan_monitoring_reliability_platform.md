@@ -16,6 +16,14 @@ Beyond the successes, we provide an honest look at challenges encountered, inclu
 
 Finally, we present a practical roadmap toward semi-autonomous database operations, where feedback loops continuously optimize performance with minimal human intervention. Attendees will leave with actionable insights, architecture patterns, and tooling strategies they can apply to improve database performance, scalability, and reliability in their own DevOps environments.
 
+## Key takeaways
+
+- Predictive workload forecasting with LSTM models trained on CPU, I/O, deployment schedules and seasonal trends lets teams allocate database resources before peaks like flash sales.
+- Reinforcement learning agents can watch query behavior and recommend, create and retire indexes, removing redundant ones that waste storage and slow writes as data grows.
+- AI anomaly detection on query latency, resource use and transaction patterns filters alert noise and catches deadlocks and execution plan regressions before they become incidents.
+- Keep a human in the loop: surface AI recommendations with confidence scores, require approval for high-risk changes, and test in shadow mode before live rollout.
+- Move toward autonomy in four stages: observability and baselines, AI recommendations reviewed by engineers, automation of low-risk tasks, then semi-autonomous operations with guardrails.
+
 ## How to cite this talk
 
 Ellavarasan Asokan, "AI-Driven Database DevOps: From Predictive Tuning to Autonomous Operations in Production", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Ellavarasan_Asokan_monitoring_reliability_platform

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3EUfAsySEtw
 
 You want to rotate secrets used by applications every two weeks without manually restarting applications. In this session, discover the cloud-native secret to handling dynamic secrets that frequently rotate - automation! Learn about application-agnostic and -aware methods for secrets injection.
 
+## Key takeaways
+
+- Secrets come in three kinds: static secrets copied and deleted by hand, rotated secrets stored automatically but cleaned up manually, and dynamic secrets that automation both generates and revokes.
+- In the application-agnostic pattern a separate process such as the Vault Secrets Operator authenticates to HashiCorp Vault, syncs Kubernetes secrets and triggers a rollout restart when they change.
+- With leased dynamic credentials, rotate after about two thirds of the lease lifetime so the old credentials can expire only once the application works with the new ones.
+- In the application-aware pattern, Spring Cloud Vault plus a refresh scope rebuilds objects like the database data source, because reloading properties alone leaves old credentials in use.
+- Before choosing a pattern, inventory runtimes, frameworks, availability needs and rotation frequency, then enable developers with documented patterns, code examples, office hours and live refactors.
+
 ## How to cite this talk
 
 Rosemary Wang, "The Secret to Handling Dynamic Secrets", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Rosemary_Wang_secrets_handling_security

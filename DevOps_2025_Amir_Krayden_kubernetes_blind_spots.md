@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ibS4mKCrYCk
 
 In this session, we'll share practical strategies for combining topology insights with existing observability tools to pinpoint issues faster and resolve them with confidence.
 
+## Key takeaways
+
+- Kubernetes troubleshooting is hard because the line between application and infrastructure issues blurs, pods are ephemeral, networking abstractions hide traffic, and noisy neighbours distort metrics.
+- Metrics lack context, logs are fragmented across components, and traces need instrumentation that legacy code rarely gets, so each alone leaves blind spots in distributed systems.
+- Real-time topology maps clusters, namespaces, pods, services and the APIs between them continuously, mirroring how engineers backtrace an error from the failing API to its root cause.
+- eBPF runs safe instrumentation in the Linux kernel to trace network sessions, kernel calls and application calls with low overhead, making it a natural source for building real-time topology.
+- Avoid incomplete instrumentation and stale maps, enrich the topology with Kubernetes labels, events and config maps, and start with the 20% of components that matter most before expanding.
+
 ## How to cite this talk
 
 Amir Krayden, "Kubernetes Minus the Blind Spots", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Amir_Krayden_kubernetes_blind_spots

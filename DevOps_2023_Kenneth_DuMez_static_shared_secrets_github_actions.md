@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=R8Y-dvN9enw
 This talk will focus on the existing vulnerabilities and downsides of using shared encrypted secrets to access key pieces of infrastructure programmatically using GitHub Actions and how you can greatly improve the security of your GitHub workflows. As GitHub Actions has matured as a product and more and more companies rely on it for their CI/CD workflows, an exposed secret in the repository can be the difference between a team being able to efficiently test/deploy code, and an infrastructure penetration nightmare. Allow your devops engineering team to sleep easier at night by replacing GitHub secret management with Teleport machineID, allowing your GitHub Actions workflow to manage infrastructure resources like Kubernetes clusters, databases and more, all without having to rely on shared secrets stored in your repository.
 The talk will include an overview of existing vulnerabilities, how Teleport MachineID rethinks automated infrastructure access, as well as a demo showing how you can control your Kubernetes clusters using GHA workflows without secrets while keeping a full audit trail and control of your workflow. Leave shared secrets behind in 2022 and enter the new year with Teleport MachineID, giving you, your engineers, and customers peace of mind.
 
+## Key takeaways
+
+- GitGuardian counted 6 million secrets leaked in 2021, double 2020, and a company with 400 developers finds about 1,050 unique leaked secrets, each appearing around 13 times.
+- GitHub encrypted secrets still leak through transformed values and unregistered dynamic credentials such as signed JWTs, and anyone with write access can read every repository secret.
+- Duplicating secrets in vaults and repositories makes rotation painful and widens the attack surface, while secret scanners only react after a leak.
+- Teleport Machine ID, added for GitHub Actions in Teleport 11, replaces long-lived credentials with short-lived certificates issued to a bot through a join token bound to a specific repository.
+- Give the Machine ID bot a least-privilege role and a dedicated login, and use the Teleport audit log to see exactly which commands each workflow ran on SSH nodes, databases or Kubernetes.
+
 ## How to cite this talk
 
 Kenneth DuMez, "Why you should never use static shared secrets in GitHub Actions", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Kenneth_DuMez_static_shared_secrets_github_actions

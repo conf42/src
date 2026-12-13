@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=gQitXDkq5oc
 
 In this talk we'll cover eBPF, and how this revolutionary technology is on its way to introducing completely new observability solutions for cloud-native environments
 
+## Key takeaways
+
+- Observability spend has reached 20 to 30 percent of infrastructure cost, and volume or cardinality based pricing makes the bill unpredictable as microservice counts grow.
+- SDK-based instrumentation ties observability to each team's development cycle, so with around 180 microservices per company SREs end up with blind spots and uneven coverage.
+- eBPF runs verified, sandboxed programs in the Linux kernel, letting one agent observe every container on a Kubernetes node out of band without code changes or risk of crashing the app.
+- Instead of random sampling and storing raw spans just to compute metrics like p50 latency, compute span-based metrics at the edge and capture full payloads only for failed or slow requests.
+- Keeping the data plane inside your own cloud account keeps logs and traces, which may contain PII, private while still offering a hosted user interface.
+
 ## How to cite this talk
 
 Shahar Azulay, "True Kubernetes Observability with eBPF", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Shahar_Azulay_kubernetes_observability_ebpf

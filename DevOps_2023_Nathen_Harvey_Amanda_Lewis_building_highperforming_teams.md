@@ -11,6 +11,14 @@ This talk will dive into some of the findings of the 2022 DORA research program.
 We will couple these findings with stories from the field about how teams are putting these ideas into practice. There will be success stories and cautionary tales: let's all learn from one another.
 Spoiler alert! The best teams focus on getting better at getting better. You can do this, too!
 
+## Key takeaways
+
+- In a Log4Shell story, a team with continuous integration, automated tests and independently deployable components patched in days, while a tightly coupled microservices site with manual builds took over 20 days.
+- The 2022 DORA research found software delivery performance predicts organizational performance only when operational performance, meaning reliability, is also high.
+- SRE investment follows a J-curve: teams adopting the first few practices may see reliability dip before it climbs, so stick with it.
+- Teams strong in version control and loosely coupled architecture show 3.8 times higher organizational performance, and generative high-trust cultures adopt supply chain security practices more readily.
+- There is no maturity model: start from the outcomes you want, find the capability holding the team back, and invest there instead of boiling the ocean.
+
 ## How to cite this talk
 
 Nathen Harvey and Amanda Lewis, "The State of DevOps - Capabilities for Building High-performing Technology Teams", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Nathen_Harvey_Amanda_Lewis_building_highperforming_teams

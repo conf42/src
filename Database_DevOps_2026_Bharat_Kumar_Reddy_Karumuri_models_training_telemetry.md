@@ -16,6 +16,14 @@ Key areas include designing resilient cloud native data and machine learning pip
 
 This session emphasizes a practical DevOps first approach to AI, where data, models, and infrastructure are treated as versioned, testable, and deployable assets. By aligning engineering discipline with AI innovation, organizations can move beyond experimentation to build reliable and scalable AI products that deliver measurable business impact.
 
+## Key takeaways
+
+- Database DevOps for AI rests on three pillars: continuous integration for data with quality gates, backward-compatible schema evolution, and end-to-end pipeline observability.
+- Build pipelines to be idempotent, modular, fault tolerant and backed by versioned datasets, so you can rerun safely and explain why a model behaved differently last week.
+- MLOps turns models into deployable assets through model versioning, automated CI/CD, and canary or shadow deployments instead of risky quarterly releases.
+- RAG often beats fine-tuning alone in the enterprise because it keeps answers fresh, traceable to source documents, cheaper to maintain, and governed by data-layer access controls.
+- Watch AI systems at three layers: pipeline SLAs and schema drift for data, distribution shift and freshness for features, and drift, latency and business KPIs for models.
+
 ## How to cite this talk
 
 Bharat Kumar Reddy Karumuri, "From Data Pipelines to AI Products: Operationalizing Machine Learning and Generative AI in Enterprise Decision Platforms", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Bharat_Kumar_Reddy_Karumuri_models_training_telemetry

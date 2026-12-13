@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2wCHiRSV_rU
 
 Discover how we’re revolutionizing UTI treatment in the fight against antibiotic resistance! Learn about sulopenem's groundbreaking success against multi-drug resistant pathogens, offering hope where other antibiotics fail. Join us for game-changing insights into the future of infection management!
 
+## Key takeaways
+
+- In a phase 3 double-blind trial of 1,672 women with uncomplicated UTIs, a five-day course of oral sulopenem was compared with a three-day course of ciprofloxacin.
+- E. coli caused about 85% of infections, 27% of them were not susceptible to ciprofloxacin, and around 13.5% of all isolates produced ESBL.
+- Against ciprofloxacin-resistant pathogens, sulopenem was clearly superior, with an 83% clinical response at day 12 versus 62.6% for ciprofloxacin.
+- After ciprofloxacin, 41.7% of initially susceptible pathogens developed resistance, while sulopenem MIC distributions stayed stable, pointing to a low risk of resistance.
+- Empiric ciprofloxacin should be avoided where local resistance exceeds 10%, weighed against sulopenem's higher rate of mild, mostly self-resolving diarrhea (12.4% vs 2.5%).
+
 ## How to cite this talk
 
 Karthik Akinapelli, "Combatting Antibiotic Resistance in UTI Treatment: Phase 3 Insights on Sulopenem vs. Ciprofloxacin", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Karthik_Akinapelli_antibiotic_treatment_resistance

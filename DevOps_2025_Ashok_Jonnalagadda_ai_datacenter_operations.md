@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=StzbPPXncAc
 
 Discover how we revolutionized data center operations using AI, slashing equipment failures by 47% and boosting efficiency by 31%. Get practical insights from real deployments that saved millions. Walk away with actionable strategies to transform your facility, whether it's 1MW or 50MW.
 
+## Key takeaways
+
+- AI and ML predictive maintenance cut critical equipment failures by 47%, giving 72 hours of warning with 96% prediction accuracy.
+- AI-driven resource optimization improved utilization by 31%, letting the data centers handle 40% more workloads without new hardware, while load balancing cut latency by 38%.
+- Smart thermal management that optimizes airflow in real time raised cooling efficiency by 42% and brought PUE below 1.25, with 23% lower cooling costs.
+- A deep learning security framework reached 98.5% threat detection accuracy with 0.08% false positives and cut incident response from five minutes to 45 seconds.
+- Capacity planning ran four steps: collect real-time server metrics, analyse over 500 million data points with ML, forecast 12 months ahead with 96% accuracy, then scale infrastructure automatically.
+
 ## How to cite this talk
 
 Ashok Jonnalagadda, "AI in the Machine Room: How Smart Algorithms Transformed Our Data Center Operations", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Ashok_Jonnalagadda_ai_datacenter_operations

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=kwkFGvaVfpI
 
 In this session, we'll uncover the power of GitOps and automation as we navigate the landscape of modern development, simplifying processes and enhancing efficiency for a seamless developer experience.
 
+## Key takeaways
+
+- GitOps keeps environment configuration right next to the application source code, so every stage of the software development lifecycle can be created and torn down automatically from the same golden path.
+- Shared pre-production environments cause confusing failures when one engineer's front-end change meets another's database migration; ephemeral per-branch environments test each change in isolation.
+- When an ephemeral environment is built from unchanged config, any test failure must come from the engineer's own change, not from drift in shared infrastructure.
+- Containerizing the inner dev loop can stretch a 5-minute iteration to 9 minutes, cutting a 6-hour day from 72 to 40 iterations, a 45% loss of productive cycles.
+- Production-like environments where a service running in the IDE with a debugger sits inside the real microservice call chain catch issues in the inner loop, before costly context switches.
+
 ## How to cite this talk
 
 Debosmit Ray, "Declarative everything: a GitOps/automation-based approach to building efficient developer platforms", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Debosmit_Ray_gitops_automation_efficient_platforms

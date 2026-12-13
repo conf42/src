@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Y6CDlq89kbM
 
 Struggling with data chaos? Learn how data lakehouse architectures unify data lakes & warehouses for better management. Explore Apache Iceberg, Delta Lake & Spark to cut costs, eliminate silos & enable real-time analytics. Future-proof your data—don’t miss this talk!
 
+## Key takeaways
+
+- A data lakehouse combines four layers: open-format storage such as Apache Iceberg or Delta Lake, a metadata layer for schema evolution and cataloging, Apache Spark and SQL engines for processing, and role-based governance.
+- Lakehouses bring ACID transactions to data lakes, so an e-commerce system processing thousands of orders per second never loses or duplicates an order after a failure.
+- Schema changes should follow plan, implement, validate and monitor steps, letting new data sources be added without downtime or broken queries.
+- Processing data in place instead of through separate ETL pipelines cut one healthcare company's patient data processing time from 24 hours to 30 minutes.
+- Tiered storage and less data duplication can reduce storage and compute costs by around 30 percent, with indexing and caching giving much faster queries.
+
 ## How to cite this talk
 
 Siddhartha Parimi, "Breaking Data Silos: How Lakehouse Architectures Are Transforming Exabyte-Scale Enterprise Data Management", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Siddhartha_Parimi_data_silos_unification

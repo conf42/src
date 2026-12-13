@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ifwyWHFeUf4
 
 Explore how self-directed AI agents and secure, transparent blockchain infrastructures combine to create trustworthy, autonomous solutions for next-generation innovation.
 
+## Key takeaways
+
+- AI automation runs fixed scripts, AI workflows such as Netflix recommendations follow defined decision points, and AI agents reason autonomously toward goals like inventory management.
+- An AI agent combines a learning system, goal framework, reasoning engine, short- and long-term memory, an interaction layer for APIs, and safety protocols that validate actions.
+- Blockchain adds a decentralized, immutable and transparent ledger with consensus, removing single points of failure where many stakeholders must trust the same data.
+- Agent decisions can be enforced through smart contracts and recorded on chain, giving an auditable trail of what each AI agent decided.
+- In supply chains, IoT and enterprise data feed AI agents whose insights trigger smart contract payments, so manufacturers, suppliers, carriers and retailers share one source of truth.
+
 ## How to cite this talk
 
 Shubham Gupta, "Agentic AI & Blockchain: Autonomous Systems for Next-Generation Innovations", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Shubham_Gupta_agentic_ai_blockchain

@@ -10,6 +10,14 @@ Can a Data Engineer be part of the domain team and implement the entire data lif
 After explaining DevOps best practices, DataOps best practices, and the Data Mesh paradigm, Agita will share her vision of how data teams can take advantage of them and eliminate dependencies by sharing lessons learned from her personal experience working in various DevOps and Data teams remotely and on-site.
 Agita is part of the Versatile Data Kit team and is working with the framework that automates the full DataOps lifecycle. She will briefly introduce the framework as part of this talk.
 
+## Key takeaways
+
+- If a process can be written down as paper instructions, it can be automated: a manual deployment checklist was scripted until it could run about 280 times in two hours.
+- DataOps applies DevOps to data engineering, with a lifecycle of plan, code, orchestrate, test, deploy, execute, monitor and feedback.
+- Data Mesh makes domain teams own their data as a product, but dependencies remain until those same teams also own orchestration, CI/CD and infrastructure.
+- Versatile Data Kit lets teams build, run and manage data pipelines with basic Python or SQL, with a control service for deployment, scheduling and alerts that tell user errors from platform errors.
+- The main blockers for combining DataOps and Data Mesh are the mix of domain, data and DevOps skills needed, and whether management trusts domain teams with full infrastructure ownership.
+
 ## How to cite this talk
 
 Agita Jaunzeme, "DevOps best practices for DataOps Mesh", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Agita_Jaunzeme_best_practices_dataops_mesh

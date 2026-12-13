@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=7xD0KlXH8kQ
 
 In today's fast-paced development environment, a robust and efficient release process is critical for delivering reliable software on time. Let's explore how continuously improving the release flow enables more frequent and agile updates even for complex products, such as custom Linux distros.
 
+## Key takeaways
+
+- The old Kuiper Linux release built every software component during image creation and shipped them only inside the image, so a bug in one component delayed the whole release.
+- A dedicated next-stable branch cut from master for each release lets the team stabilize and test while master keeps taking features, with fixes pushed to both branches.
+- Breaking the monolith into independent components released as Debian packages in a Linux package repository lets each one ship on its own schedule and makes install and rollback easy.
+- A modular configuration file lets users build custom images by choosing only the components and versions they need, plus a script to add other compatible tools.
+- Moving CI from Jenkins to GitHub Actions made build logs public, published fresh images on every merge, added 64-bit and basic or full builds, and used PR templates and code owners for reviews.
+
 ## How to cite this talk
 
 Andreea Andrisan, "Refining the Release Strategy of a Custom Linux Distro", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Andreea_Andrisan_linux_distro_release

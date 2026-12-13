@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=n1hF5E7RFMM
 
 AI is revolutionizing clinical trials—cutting timelines by 45%, improving safety predictions by 83%, and automating compliance with 94% accuracy. Learn how AI/ML accelerates insights, streamlines execution, and transforms statistical programming in the cloud.
 
+## Key takeaways
+
+- AI matching of electronic health records and genetic data against trial criteria reduced screening failures by 37 percent and sped up enrollment by 45 percent.
+- Deep learning models reached 83 percent accuracy in predicting adverse events, for example flagging arrhythmia risk from subtle ECG changes so clinicians can adjust treatment early.
+- Risk-based monitoring algorithms decide which trial sites need on-site visits and which can be monitored remotely, cutting site monitoring costs by about 25 percent.
+- Automating CDISC-standard data mapping and validation checks cut data validation time by about 65 percent and makes regulatory submissions more consistent.
+- Adopting AI in clinical trials needs a phased rollout, high-quality data and continuous validation of models for accuracy and bias, with clinical, IT and regulatory teams working together.
+
 ## How to cite this talk
 
 Vamsi Upputuri, "AI-Powered Clinical Trials: Transforming Statistical Programming for Speed, Compliance, and Precision", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Vamsi_Upputuri_biotech_analysis_compliance

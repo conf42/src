@@ -12,6 +12,14 @@ This session is a practitioner's defence of running AWS in regulated European en
 
 Sovereignty without operational maturity is just compliance theater. Let's talk about what real compliance engineering looks like.
 
+## Key takeaways
+
+- Data residency is not data sovereignty: jurisdiction follows whoever operates the control plane and holds the admin keys, not where the hardware physically sits.
+- DORA and NIS2 do not ban AWS, Azure or GCP; they demand risk assessments, concentration risk management, strong encryption and a documented exit strategy.
+- AWS Outposts solves physical data residency but keeps control plane metadata and EBS snapshot backups in the parent region, so CLOUD Act exposure matches eu-central-1.
+- Benchmark before migrating: with Locust and Playwright replaying real user flows, data center cores needed roughly twice the vCPUs on Outposts, and storage capped near 16,000 IOPS versus hundreds of thousands on a SAN.
+- AWS European Sovereign Cloud, launched January 2026, keeps metadata, CloudTrail and IAM inside its own EU partition, covering most DORA and NIS2 needs without abandoning familiar AWS tooling.
+
 ## How to cite this talk
 
 Dmytro Hlotenko, "Keep Calm and Run on AWS: Engineering Compliance Without Abandoning Your Stack", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Dmytro_Hlotenko_distributed_systems_resilience

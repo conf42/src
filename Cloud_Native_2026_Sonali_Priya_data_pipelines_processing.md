@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=grLK2XWaNPA
 
 Cloud-native analytics platforms must deliver consistency, accessibility, and performance across distributed teams, services, and interfaces. This session explores the architectural foundations required to build scalable design systems in modern cloud-native environments. It focuses on five measurable pillars: component modularity, token-driven theming, cross-platform consistency, versioning discipline, and governance maturity. We begin with component modularity, showing how decoupled UI primitives enable independent deployment, reduce duplication, and accelerate delivery across microservices-driven teams. The session then examines token-based theming, where design tokens act as a single source of truth for visual and interaction properties, enabling consistent updates across dynamically deployed applications. Next, we address cross-platform consistency, outlining patterns that ensure cohesive experiences across web dashboards, embedded analytics, mobile applications, and operational tools in distributed ecosystems. Attendees will learn how to maintain parity while supporting product-level flexibility. We also cover versioning strategies critical in cloud-native systems, including semantic versioning, release channels, and backward compatibility approaches that prevent breaking dependent services. Finally, we explore governance models that scale with organizational complexity, including contribution workflows, accessibility standards, and decision frameworks that balance autonomy with alignment.
 
+## Key takeaways
+
+- The classic three-layer design system of tokens, components and patterns ignores data volume, so tables built for a few hundred rows and charts built for a hundred points break at enterprise scale.
+- Extend design tokens for analytics with sequential, diverging and categorical data-viz palettes, density modes and semantic tokens such as threshold exceeded, compiled from one source to CSS, iOS, Android and Figma.
+- Provide data-aware components like virtualized tables, query builders and filter panels that handle pagination, streaming, loading, empty and error states, or teams will build their own.
+- Encode aggregation, sampling and level-of-detail rules in visualization primitives such as scales, legends and tooltips, with colorblind-safe palettes built in.
+- A semantic layer gives each metric like revenue one definition, units and thresholds, and governance assigns a named owner and semantic versioning to every metric and component.
+
 ## How to cite this talk
 
 Sonali Priya, "Design Systems for Scalable Cloud-Native Analytics Platforms", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Sonali_Priya_data_pipelines_processing

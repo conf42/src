@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=MkRb16rBCC8
 
 Serverless architecture and patterns have changed the velocity and scale at which modern business applications can be delivered. As serverless gains adoption, the would-be attackers come prowling - and this means serverless security needs to level up. This talk will show you how.
 
+## Key takeaways
+
+- In serverless the cloud provider handles far more of the shared responsibility model, leaving you mainly responsible for application logic, identity, access and data.
+- OWASP ZAP attacks web apps and APIs from an OpenAPI spec to find injection, XSS and broken authentication, but it cannot test async flows without an API endpoint.
+- Scan dependencies with OWASP Dependency-Check against known vulnerability databases on a daily or weekly schedule, and keep packages updated.
+- Gitleaks finds passwords, keys and certificates committed to git; rotate any secret it finds and add it as a pre-commit hook so secrets are never pushed.
+- Prowler checks a deployed AWS or Azure account for misconfigurations such as unencrypted data or missing CloudTrail logs, and AirIAM trims IAM roles to least privilege based on actual use.
+
 ## How to cite this talk
 
 Shlomi Kushchi, "Defending Your Cloud Native Apps Against the Serverless Top 10", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Shlomi_Kushchi_defending_apps_serverless_top_10

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=AXdmwIcdeNo
 
 Discover how AI transforms resource management in DevOps! Join us to explore groundbreaking AI strategies for optimizing infrastructure efficiency, reducing costs, and automating operations. Unveil the future of intelligent, self-adjusting IT environments with us!
 
+## Key takeaways
+
+- AI can turn a natural language request into infrastructure as code, for example identifying the DynamoDB table, Lambda functions, API Gateway and IAM policies for a serverless API and producing a roughly 400-line Terraform file.
+- Feeding historical usage patterns and performance metrics to AI helps anticipate demand and right-size resource allocation with minimal human intervention.
+- AI can generate least privilege IAM policies from a plain description of the services and permissions needed, and analyze how services connect to tighten access.
+- AI speeds security and compliance work by scanning large codebases for vulnerabilities and automating both standard and custom compliance checks.
+- Self-healing systems combine predictive analytics and anomaly detection to flag or fix issues before they escalate, reducing downtime and manual intervention.
+
 ## How to cite this talk
 
 Saurav Panda, "AI as a Catalyst: Redefining Resource Management in DevOps", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Saurav_Panda_catalyst_resource_management

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=NKsyUwfwtsI
 
 A battle-tested DevOps story: move a high-volume ticketing monolith from VMware/Oracle to GCE, then rebuild cloud-native on GKE + PostgreSQL—zero downtime tactics, dependency mapping, replication, Kubernetes security policies, and multi-region DR lessons.
 
+## Key takeaways
+
+- Decouple risk with two phases: lift and shift the VMware monolith to Compute Engine first to set a performance baseline, then containerize on GKE and migrate the database.
+- Phase one relied on network-level dependency mapping, a mirrored parallel environment, continuous Oracle replication and DNS plus load balancer cutover that took only minutes.
+- Moving from Oracle to Cloud SQL for PostgreSQL meant rewriting PL/SQL, handling time zones and character sets, change data capture and repeated load tests on Terraform-cloned stacks.
+- In GKE, default-deny network policies micro-segment over 200 pod-to-pod paths, and Workload Identity replaces long-lived service account keys with short-lived rotated tokens.
+- In hindsight, start schema simplification and distributed tracing before the lift and shift, and run regular wheel of misfortune DR drills to validate RTO and RPO.
+
 ## How to cite this talk
 
 Harris Baskaran, "From Lift-and-Shift to Kubernetes: A Two-Phase DevOps Modernization", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Harris_Baskaran_kubernetes_modernization_containers

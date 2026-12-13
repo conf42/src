@@ -10,6 +10,14 @@ Humans are essential to the development and reliability of our technical systems
 We spend all day thinking about our technical systems, but we often neglect the needs of our human systems. Ana and Julie will walk attendees through the principles of system reliability and how to not only apply them to their systems but their personal life to prevent burnout and enjoy their weekends more.
 In this talk, attendees will learn how to apply incident response and blameless practices into their everyday activities. Attendees will also walk away knowing how to build reliable socio-technical systems and some tips to apply them to the workplace.
 
+## Key takeaways
+
+- The AWS Well-Architected reliability principles are automatic recovery triggered by business KPIs, testing recovery procedures with chaos engineering, scaling horizontally to avoid single points of failure, and managing change through automation.
+- Incident response, which grew out of the Incident Command System created after 1970s California wildfires, runs through prepare, detect, assess, mobilize, respond, recover and learn, and the same steps work for personal crises.
+- About two in five tech workers show a high risk of burnout, and on-call DevOps and SRE roles likely face even more; watch for exhaustion, lost motivation, isolation and physical symptoms.
+- Apply observability and capacity planning to yourself: track sleep, mood and habits, know your limits, and check in at least quarterly with a burnout survey.
+- Run blameless postmortems at work and on yourself, asking how and what instead of why, and avoid single points of failure in people as well as systems.
+
 ## How to cite this talk
 
 Julie Gunderson and Ana Margarita Medina, "Don't Forget the Humans", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Julie_Gunderson_Ana_Margarita_Medina_dont_forget_humans

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Ic-dToqBe_8
 
 Delivering quality in the fast-evolving landscape of software and hardware integration requires automated, rigorous, and continuous testing - this is where our innovative test harness comes in. Let's learn how to enhance QA and streamline testing by using both general and custom-built technologies.
 
+## Key takeaways
+
+- Hardware Test Harness unifies system-level testing across AMD and Intel FPGA, Raspberry Pi and NXP platforms running the Kuiper Linux distribution.
+- Build binaries go to JFrog Artifactory first, which shares them across physical test locations, buffers concurrent builds from many repositories and keeps versions organized.
+- Jenkins agents must be physical machines because they control power, UART, Ethernet and JTAG; running agents in Docker containers lets one host drive several hardware setups.
+- NetBox tracks every device under test and generates the YAML configs that the in-house Nebula Python tools use to manage connections, PDUs and SD card muxes.
+- Golden boot files from the last passing run let the harness recover boards hung by faulty CI builds, leaving only physically damaged hardware for manual fixes.
+
 ## How to cite this talk
 
 Stefan Raus, "Advanced Test Harness Infrastructure for Validating ARM and FPGA-based Systems", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Stefan_Raus_arm_fpga_testing

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=MBQyAC9fDb4
 
 500,000+ emails daily. Real media tech insights. Communication that doesn't just send—it delivers. Reliably, with visibility and when you need it the most. By the person who powers and advocated AWS for the whole media giant of Austria.
 
+## Key takeaways
+
+- Verify a whole domain rather than single addresses in Amazon SES, and finish DNS validation within 72 hours before the DKIM keys expire.
+- Use Easy DKIM, a custom MAIL FROM subdomain, SPF and DMARC together, and keep the SES setup on a separate subdomain so it never affects the main corporate domain.
+- The SES send rate counts recipients per second, not messages, so calling the SendEmail API directly without rate limiting eventually leads to throttling and lost emails.
+- For high volume, queue emails in SQS with a dead letter queue and let an EventBridge and Step Functions heartbeat adjust Lambda concurrency every second to fill the rate limit safely.
+- Track every message ID and route SES events through SNS and Lambda into CloudWatch, DynamoDB and QuickSight so bounces and complaints become actionable reports.
+
 ## How to cite this talk
 
 Dmytro Hlotenko, "Netrunner's Guide to AWS SES: Hacking Communication Barriers", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Dmytro_Hlotenko_aws_communications_integration

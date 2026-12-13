@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=rhUwyieqdi8
 Container technologies have an impact on cloud computing and software architecture. It is considered simple when we think about service-oriented, or microservice, software architectures and the way they can be used to get benefits of cloud and container-based environments. She will explain the microservices-based applications development and managing them using containers. she will discuss the different architectural design and implementation approaches using .NET Core and Docker containers. She will focus on development and architecture guidance based on two technologies: Docker and .NET Core. She will showcase some architectural patterns and container design principles and finishing by deploying a container as a Docker image in Azure.
 You will learn: How to build a .NET Core solution container ready and aware, understand the difference between monolithic and microservices and architectural changes in .NET Core based solutions for cloud container hosting and they will get an overview of container technology using Docker.
 
+## Key takeaways
+
+- Microservices are small, independently deployable services that own their own data, supported by service discovery, an identity provider and an API gateway that handles routing, authentication, SSL termination and rate limiting.
+- A Docker image is an immutable snapshot and a container is its running instance; images can be tagged so several aliases point to the same build.
+- A multi-stage Dockerfile builds .NET apps on the official SDK image, copies the csproj and runs dotnet restore as a separate cached layer, then publishes into a smaller runtime image.
+- Visual Studio 2022 and Visual Studio Code with the Docker extension can add Docker support, build images and push them to Azure Container Registry or Docker Hub.
+- For running containers on Azure, use App Service or Container Instances for single containers, AKS for full orchestration, and Azure Container Apps to avoid Kubernetes complexity.
+
 ## How to cite this talk
 
 Hamida Rebai, "Architecting .NET Microservices in a Docker Ecosystem", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Hamida_Rebai_net_microservices_docker_ecosystem

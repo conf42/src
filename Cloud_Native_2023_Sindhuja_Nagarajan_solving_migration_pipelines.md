@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=m7REpUKRRTM
 Migration project often involves a two and fro system that means you will need 2x infrastructure to maintain 2x operational problems to solve.
 There are industry wide standards that can be opted for any Migration but how would you waive that into your specific Migration problem.
 
+## Key takeaways
+
+- Assess before you plan: inventory environments, dependencies, servers, CI/CD pipelines and even small scripts the current system quietly depends on.
+- Plan the migration end to end, including how business as usual runs on the target system, how users are onboarded, and with security and governance guiding every decision.
+- Test in phases for every persona, from database administrators to end users through user acceptance testing, and follow every migration with a post-migration audit.
+- Change data capture is either log based, replaying the source system's logs, or query based, copying changes between timestamps; the target always lags the source, so design for the cutover.
+- Assign each system one of the six Rs: rehost, replatform, repurchase, retain, retire or refactor; lift-and-shift rehosting suits moves between equivalent cloud services.
+
 ## How to cite this talk
 
 Sindhuja Nagarajan, "Solving Migration Pipelines", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Sindhuja_Nagarajan_solving_migration_pipelines

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3AJMzuHgGB0
 
 Do bugs and technical debt make you want to pull your hair out? You're not alone! Join us and learn about the effects of tech debt on our ability to deliver. Pick up easy-to-use strategies for dealing with tech debt and learn about DevOps- and lean principles like 'decide as late as possible'
 
+## Key takeaways
+
+- Warning signs of a slowing team include dedicated bug sprints, backlog items older than twelve months, work piling up in the testing column, and finishing less than 90% of planned work.
+- Technical debt falls into a prudent-reckless and deliberate-accidental quadrant; only take it on deliberately with a plan to pay it back, and never ignore debt once discovered.
+- Put technical debt items at the top of the sprint backlog every sprint and finish them first, because unpaid debt, like a disabled flaky test, feeds a cycle of more bugs and hotfixes.
+- The definition of done is a good place to find automation candidates, such as release notes, manual tests, quality gates and peer review checks.
+- An AHP matrix turns pairwise team comparisons into criteria weights, and a Pugh matrix then scores options like Pact, PactFlow and Postman against a baseline to replace opinion-driven decisions.
+
 ## How to cite this talk
 
 Ewald Verhoeven, "Accelerating Software Delivery: Why Your Team is Slowing Down", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Ewald_Verhoeven_software_delivery_team

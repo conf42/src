@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=prvToFySyBU
 
 We share our experiences building tooling that enables end-to-end testing of a platform release, and release bundling, improving the confidence developers have in changes beyond the level possible with standard unit, integration, and system testing
 
+## Key takeaways
+
+- At the scale of hundreds of Kubernetes clusters, version combinations of Terraform, Ansible, Kubespray and Helm tooling become a critical failure point that unit tests and per-team integration environments cannot cover affordably.
+- Grenade testing automatically spins up a minimal cluster whenever a core component like the base image or provisioning tool is released, using the latest versions of everything else, and checks the control plane is healthy.
+- Automating this pipeline shortens the time to detect incompatible versions from potentially weeks to hours and produces a record of version combinations known to work together.
+- Keeping the latest successful grenade cluster running lets new Helm chart versions and plug-in checks be tested against a real cluster, with passing bumps auto-merged into the integration environment.
+- Grenade testing complements rather than replaces integration, system and acceptance testing: it does not validate application behavior, and large version deltas still need engineers to pinpoint the faulting change.
+
 ## How to cite this talk
 
 Jonathan Mounty, "Automated ‘Grenade Testing’ for Platform Components", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Jonathan_Mounty_automared_grenade_testing_platform

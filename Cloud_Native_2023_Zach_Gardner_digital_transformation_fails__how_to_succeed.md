@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Hy0YhKr9TOE
 
 Digital Transformation has become the theme for 2023. Every CIO/CTO is already in the process of implementing it, or will be soon. There are four primary reasons why the transformation fails, but all is not lost. Attend this talk to better position for success, or ignore at your own peril.
 
+## Key takeaways
+
+- No single tool or architecture transforms a business: SOA, enterprise service buses and microservices all failed when treated as the one answer.
+- This time will not be different: the same teams and customers remain, so study why companies like DHL, Disney and Casey's succeeded and work backwards for your own business.
+- DHL's mobile-friendly chatbot for tracking, rescheduling and label QR codes raised both customer satisfaction and profit, because customers preferred not to talk to people.
+- The end user is the star of a digital transformation, and ride-alongs and watching users on mute build the empathy that a cited Forbes figure puts at a 100 to 1 return on UX spending.
+- Leadership must make the transformation a clear priority, and people whose mental model cannot stretch beyond the old way may need to leave the bus.
+
 ## How to cite this talk
 
 Zach Gardner, "4 Reasons why a "Digital Transformation" Fails, and How to Succeed", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Zach_Gardner_digital_transformation_fails__how_to_succeed

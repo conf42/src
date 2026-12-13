@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=SayTIUPve-Y
 
 Have you ever had any doubts about your applications going to the cloud? What about the remaining on-premise deployments? Edge? And what the heck is fog? Head spinning already? Good. We might just have a solution for you: a meta operating system approach to the cloud-fog-edge computing continuum.
 
+## Key takeaways
+
+- The cloud continuum mixes public clouds, private data centers, fog, multi-access edge sites and IoT devices, so heavy processing runs in the cloud while devices handle input and some local work.
+- A meta operating system spans many Kubernetes clusters across locations and automatically deploys, measures and reconfigures applications to maximise a utility function.
+- NebulOuS uses multi-criteria decision making to pick the best set of resources and adds smart contract based service level agreements across providers.
+- NebulOuS is open source under the Mozilla Public License 2.0, and its open calls fund 1.35 million euros across nine grants for existing continuum applications.
+- The Omphalos Fund runs AI-driven investing on AWS, Azure and a private data center, reporting a maximum drawdown of about 3 percent versus over 30 percent for the NASDAQ since January 2022.
+
 ## How to cite this talk
 
 Pawel Skrzypek, "Have your head in the clouds while keeping your feet firmly on the ground", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Pawel_Skrzypek_thinking_vision_groundedness

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=N8GpuF7V_k0
 
 As enterprises embed generative AI into cloud-native platforms, they often face fragmentation—isolated copilots, duplicated capabilities, inconsistent experiences, and governance gaps across distributed systems. This talk presents intent-based orchestration as a cloud-native architectural pattern for unifying enterprise AI into a scalable, composable assistant ecosystem. At the center is an enterprise Agentic AI platform designed with cloud-native principles: modular services, API-driven integration, and elastic scalability. Core components include intent analyzers for interpreting requests, orchestration layers for intelligent task routing, and reasoning engines for context-aware execution. Supporting capabilities such as vector-based knowledge retrieval, dynamic prompt libraries, and state tracking enable reliable, high-quality outputs across environments. The session explores how organizations evolve from passive Q&A bots to agentic workflows capable of multi-step task execution using LLM function calling, prompt chaining, and distributed state management. Real-world examples illustrate cross-domain automation in finance, HR, and IT—while maintaining governance, compliance, and operational observability. Attendees will gain practical guidance on phased cloud-native implementations, integrating AI into microservices architectures, and establishing governance frameworks that align with DevOps and platform engineering practices. We will also examine emerging patterns in AI interoperability and collaborative agent networks. By the end, participants will understand how to architect resilient, interoperable, and scalable AI ecosystems that move beyond isolated tools—transforming enterprise AI into a unified, cloud-native capability.
 
+## Key takeaways
+
+- Avoid the intelligence tax with a smart router that sends simple, low-reasoning tasks to cheaper small language models and reserves large reasoning models for ambiguous, critical workflows.
+- A multi-agent ecosystem needs six parts: intent intelligence, a multi-agent orchestrator, a specialized agent pool, a tools and skills registry, adaptive memory, and a human-in-the-loop policy gate.
+- Let the orchestrator decompose goals through prompt chaining and critique its own plan in a self-reflection loop before any tool or MCP server is invoked.
+- Pause high-stakes actions such as confidential system access for human approval, persisting the distributed agent state and an immutable audit trail for the reviewer.
+- Use trajectory evals to score the path an agent actually took against a predetermined policy graph, not just whether it reached an answer.
+
 ## How to cite this talk
 
 Dhivya Dhayakar, "Cloud-Native Intent Orchestration for Enterprise AI Ecosystems", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Dhivya_Dhayakar_ai_llm_prompts

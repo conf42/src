@@ -10,6 +10,14 @@ In my session, I will show you some best practices I have discovered over the la
 In my modern approach, we utilize several open-source frameworks to maximize the best features of all. We often start with Apache NiFi as the orchestrator of streams flowing into Apache Pulsar. From there, we build streaming ETL with Apache Spark and enhance events with Pulsar Functions for ML and enrichment. We build continuous queries against our topics with Flink SQL. We will stream data into various data stores. We use Python for microservices as Functions and stand-alone apps.
 We use the best streaming tools for the current applications with FLiPN. https://www.flipn.app/
 
+## Key takeaways
+
+- Apache Pulsar separates compute from storage, so clusters can be partitioned, rebalanced and scaled elastically without downtime, and old data can be tiered to cloud storage or Hadoop.
+- Always set a key and a producer name on each Pulsar message; keys help partitioning, compaction and lookups, and the built-in schema registry versions Avro, Protobuf and JSON schemas.
+- Pulsar protocol handlers accept MQTT, AMQP, Kafka and WebSockets, so existing Kafka Python libraries or Paho MQTT clients can send data without Pulsar-specific code.
+- Pulsar Functions in Python act like a small Lambda: a process method runs per message, can call libraries such as a sentiment model, and routes output and logs to configurable topics.
+- Each consumer subscription keeps its own position in the broker, so a client that reconnects resumes at the right message, and acknowledged messages can be cleaned up.
+
 ## How to cite this talk
 
 Tim Spann, "Building Modern Data Streaming Apps with Python", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Tim_Spann_modern_data_streaming_apps

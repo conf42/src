@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=A5l-K5IunIA
 
 At SreCON19, Todd Underwood from Google gave a presentation with the title “All of Our ML Ideas Are Bad (and We Should Feel Bad)”. Let’s see a few ML ideas implemented in the open-source Netdata that may not actually be that bad.
 
+## Key takeaways
+
+- Netdata collects per-second metrics with over 800 auto-discovered integrations and a built-in time series database, and can stream to as many parent nodes as needed.
+- In a test with 2.7 million samples per second, Netdata used a third less CPU and half the memory of Prometheus, at about 0.6 bytes per stored sample.
+- A model trained on one server does not transfer to an identical one, because it learns that server's workload, so Netdata trains models per metric on each node.
+- Netdata trains 18 unsupervised models per metric and stores an anomaly bit with every sample, but a single anomaly is noise you should not be paged for at 3 a.m.
+- When many metrics turn anomalous together, the host anomaly score flags a real issue, and highlighting a time window ranks the most anomalous metrics to speed up root cause analysis.
+
 ## How to cite this talk
 
 Costa Tsaousis, "Practical AI with Machine Learning for Observability in Netdata", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Costa_Tsaousis_practical_ai_machine

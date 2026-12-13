@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=RiDmwGI_Z8Q
 
 Discover how cloud-powered Open Banking is revolutionizing finance with staggering results: 71% higher engagement, 43% lower costs, and reaching millions of underserved customers. Learn how leading institutions are leveraging military-grade security
 
+## Key takeaways
+
+- 87% of financial institutions are implementing or planning open banking, linked to a 71% rise in customer engagement and a 43% drop in customer acquisition costs.
+- Cloud platforms securely handle around 2 billion monthly API calls between banks and third parties, extending financial product access to underserved groups by 34%.
+- Open banking relies on strong encryption, transparent customer consent and compliance with regulations such as PSD2 to keep customer trust.
+- Legacy system integration is handled with middleware, while data privacy rests on encryption and strict access controls.
+- Next steps include AI-driven predictive analytics, blockchain for transaction transparency and global API standards for cross-border financial services.
+
 ## How to cite this talk
 
 Narendra Bhargav Boggarapu, "Cloud-Powered Open Banking: Revolutionizing Financial Services with 71% Higher Consumer Engagement and Enhanced Security", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Narendra_Bhargav_Boggarapu_cloud_banking_security

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=znNHrHKKmXE
 
 As data lakes are growing and getting notoriously messy, companies struggle to change data in order to implement GDPR,CCPA data regulations as to how customer data can be used. So this session covers journey to data lake house architecture using open source table format and cloud native services
 
+## Key takeaways
+
+- Regular data lakes struggle with record-level updates and deletes required by GDPR and CCPA, with change data capture, reprocessing failed jobs, and enforcing schema on write.
+- Open table formats Apache Hudi, Apache Iceberg and Delta Lake add ACID transactions, time travel, schema evolution and engine neutrality on top of S3 storage.
+- One lakehouse option on AWS keeps a separate Amazon Redshift warehouse and an S3 data lake joined by Redshift Spectrum; the other builds it yourself with an open table format.
+- Choose Hudi for streaming and CDC thanks to its indexes and auto file sizing, Iceberg for easy schema and partition evolution, and Delta Lake for Spark-centric platforms.
+- Check engine support: Athena reads and writes Iceberg but only reads Hudi and Delta Lake, while EMR and Glue read and write all three formats.
+
 ## How to cite this talk
 
 Satish Mane and Rajeev Jaiiswal, "Build cloud native open format data lakehouse", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Satish_Mane_Rajeev_Jaiiswal_build_open_format_data_lakehouse

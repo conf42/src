@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vpZxngx0lwg
 
 Kubernetes cluster management platform's role in speeding up development, scaling AI infrastructure, and lowering computing costs will be discussed.
 
+## Key takeaways
+
+- Spark on Kubernetes saves money with cluster autoscaling, dynamic allocation and Spot nodes, and fast local SSD scratch space eases shuffle bottlenecks.
+- In cluster mode the Spark driver runs as a naked pod with no controller, so it is a single point of failure and scattered drivers can stop nodes from scaling down.
+- The default kube-scheduler suits scale-out microservices but lacks batch scheduling, multiple queues and gang scheduling needed for AI and ML workloads.
+- Chidori hosts Spark drivers inside a managed Kubernetes deployment, queues jobs through RabbitMQ or cloud queues, and caps concurrent jobs, memory and CPU.
+- Chidori exposes a REST API instead of the spark-submit CLI, targets Kubernetes, Databricks or Incorta, and adds job history monitoring with shareable signed links.
+
 ## How to cite this talk
 
 Ahmed Gaber and Nadine Khaled, "Chidori - AI/ML Cluster Management Platform", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Ahmed_Gaber_Nadine_Khaled_chidori_ai_ml_cluster

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ijoEIfs6XLQ
 
 Discover the power of Cloud Computing and embrace the future with Serverless Programming! Join me on a trip through cutting-edge technology and practical insights that will change the way you approach software development.
 
+## Key takeaways
+
+- AWS, Microsoft Azure and Google Cloud each offer 100 to 200+ services, with comparable building blocks such as EC2, Azure VMs and Compute Engine, and managed Kubernetes.
+- Serverless platforms like AWS Lambda and Azure Functions bill only for actual executions, which absorbs traffic spikes and costs nothing when traffic is idle.
+- Supercell runs its game infrastructure on AWS EC2 across multiple availability zones, storing up to 10 TB of game event data a day and scaling with player demand.
+- Protect sensitive data in serverless apps with provider security guidelines, regular audits and strong identity and access management to meet HIPAA and GDPR.
+- Limit vendor lock-in with containers and microservices, and control spend with AWS Cost Explorer or Azure Cost Management, budget alerts and resource cleanup.
+
 ## How to cite this talk
 
 Artem Lebedev, "Cloud Computing and Serverless Programming", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Artem_Lebedev_cloud_computing_serverless

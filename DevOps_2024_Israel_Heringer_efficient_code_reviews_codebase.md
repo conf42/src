@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=pKMhlmddYXY
 
 How to master efficient code reviews to transform your codebase: best practices for ensuring maintainability, security, and efficiency in an increasingly complex digital world. Tailor a code review process to your structure and goals, and tackle challenges with legacy code while balancing time management
 
+## Key takeaways
+
+- Before setting review rules, look at the team's seniority, time zones and work style, the code's standards, risky paths and legacy status, and the current goal, which may change over time.
+- Code review is not a stamp competition: read the code carefully and leave clear, actionable comments, labeling optional suggestions as nits so authors know what is blocking.
+- Automate style checks with auto-formatters, linters and CI warnings so reviewers never spend time on things like tabs versus spaces.
+- Authors share responsibility: split work into small meaningful pull requests, write for readers, and attach test evidence, while reviewers phrase feedback as questions like have you considered.
+- Avoid gatekeepers, plan workarounds such as on-call fixes with no approver around, and ease adoption by reviewing only critical paths, sampling reviews randomly or allowing non-blocking reviews at first.
+
 ## How to cite this talk
 
 Israel Heringer, "Mastering Efficient Code Reviews: A Path to Superior Codebase", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Israel_Heringer_efficient_code_reviews_codebase

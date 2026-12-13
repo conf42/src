@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=3myWump8Ruc
 
 Simplify Kubernetes connectivity with kconnect, a powerful tool that streamlines access to multiple clusters across env's. By automating context switching and credential management reduces complexity, enhances productivity, and empowers teams to navigate Kubernetes clusters seamlessly & securely.
 
+## Key takeaways
+
+- kconnect is an open source CLI from Fidelity that discovers clusters and generates kubeconfig files, removing manual context switching across roughly 1,000 clusters.
+- It supports EKS, AKS and Rancher clusters with SAML through saml2aws, Azure Active Directory via the Microsoft Authentication Library, AWS IAM and Rancher token authentication.
+- Connection history with aliases lets users reconnect to a cluster with one short command instead of repeating discovery and typing full cluster names.
+- Organization-wide configuration defaults standardize authentication settings for every user, which matters for teams running more than about 200 clusters.
+- Beyond interactive troubleshooting, kconnect provides role-based cluster authentication for pipelines in tools like Jenkins and SonarQube and for bulk application deployments.
+
 ## How to cite this talk
 
 Sai Sandeep Ogety, "Simplifying Kubernetes Connectivity With a Powerful CLI for SRE's", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Sai_Sandeep_Ogety_kubernetes_connectivity_cli

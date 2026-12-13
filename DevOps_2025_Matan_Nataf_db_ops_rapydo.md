@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xvFDiSRfGBY
 
 In this talk, Matan Nataf, co-founder, and CEO of Rapydo, addresses the complexities of managing relational databases in the cloud era. Focusing on the challenges brought by microservices and multi-tenant architectures, he underscores the limitations of current tools in achieving scalability and performance. Nataf highlights the key pillars for modern database management: observability, resiliency, and cost-efficiency. He introduces Rapido's solutions that offer consolidated visibility and automated query management to mitigate database issues. Finally, a live demo showcases Rapido's capabilities in optimizing database performance and stability.
 
+## Key takeaways
+
+- Applications in the cloud can autoscale 1000x, but a relational database stays a single shared-everything component, so fleets of MySQL and Postgres instances become the bottleneck.
+- Per-instance tools like RDS Performance Insights keep teams reactive across thousands of databases; a fleet-wide view of slow queries, CPU, connections, locks and deadlocks is needed.
+- Modern database operations rest on three pillars: observability across the fleet, resiliency guardrails that need no code changes, and keeping database cost from tracking CPU spikes.
+- Killing a runaway query only helps briefly when the application resends it; a proxy-level throttling rule that limits the query to two parallel runs stopped the CPU and connection exhaustion.
+- Query caching with table-based invalidation can offload repetitive reads safely, but it does not suit queries that use the current date, where throttling is the better guardrail.
+
 ## How to cite this talk
 
 Matan Nataf, "Revolutionizing DB OPS with Rapydo", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Matan_Nataf_db_ops_rapydo

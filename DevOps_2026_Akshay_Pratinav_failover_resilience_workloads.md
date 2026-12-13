@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=q6jCz-CY6zc
 
 Outages happen. At Intuit, a Kubernetes-native platform makes region failover boring: services declaratively onboard; we pre-scale from live traffic, promote standby DBs, and shift routes via Route53/Istio—slashing recovery time and standardizing resilience for hundreds of microservices.
 
+## Key takeaways
+
+- A system only recovers as fast as its slowest workload, so APIs, async workers, databases and routing must fail over together as one coordinated full-stack event.
+- Replace imperative runbooks with declarative intent: services declare capacity, dependencies, data needs and criticality, and the platform owns the failover mechanics.
+- Pre-scaling the standby region from live primary traffic removes cold capacity, so failover becomes a traffic move rather than an infrastructure scramble.
+- Intuit's DR plan runs as ordered stages, pre-scale pods, promote the database, dial traffic, reset HPA, driven by a state machine, Kafka agents and semaphore locks.
+- Treat failover as a reversible workflow with health gates and drift detection, avoid DR-only configs, and run regular game days so the first failover is never a real outage.
+
 ## How to cite this talk
 
 Akshay Pratinav, "The Multi‑Workload Challenge: Predictable Failover Across the Stack", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Akshay_Pratinav_failover_resilience_workloads

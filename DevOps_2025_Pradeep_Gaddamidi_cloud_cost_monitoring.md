@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=GzVN0bw95rQ
 
 Explore how a budget-tight startup successfully implemented an open-source monitoring and logging system. I'll share challenges, triumphs, and best practices from my journey, offering insights for any company weighing these options.
 
+## Key takeaways
+
+- Check every requirement before picking open source: free Elasticsearch could not send Slack alerts, so a Python script filtered the Kibana server log and posted alerts through a Slack webhook.
+- Size hardware per role: Elasticsearch master nodes run fine on small VMs, while data nodes doing heavy indexing and search need high-CPU instances.
+- Provision with Terraform and Ansible, deploy Grafana, Prometheus, Mimir and InfluxDB with Helm, and keep Grafana dashboards in Git with CI/CD so they can be recreated anytime.
+- At a startup, set up basic alerts before fancy dashboards and start SLIs with saturation (CPU, memory, network) before error rate, availability or throughput.
+- Under time pressure, tell management openly when a system is a single point of failure, track toil in tickets, and use blameless postmortems with the five whys.
+
 ## How to cite this talk
 
 Pradeep Gaddamidi, "Mastering the Chaos: A DevOps Engineer's Journey to Cost-Effective Cloud Monitoring and Logging", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Pradeep_Gaddamidi_cloud_cost_monitoring

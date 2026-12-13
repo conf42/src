@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xoLrWzStlE8
 
 Static LLMs are outdated the moment they're trained. Want AI that’s real-time, relevant, and enterprise-ready? Learn how RAG, CDPs, and cloud-native architectures unlock hyper-personalized AI, boost engagement by 3x, and solve data fragmentation at scale.
 
+## Key takeaways
+
+- LLMs trained on static data go stale, hallucinate and cannot personalize, and RAG with a generic knowledge base still misses the individual customer's context.
+- A customer data platform unifies events from web, mobile, chat and point-of-sale systems through identity resolution into one real-time profile per customer that AI apps can draw on.
+- Stuffing the entire customer profile into every prompt inflates cost and latency, while hand-picking fixed traits misses useful data other teams have recorded.
+- The recommended approach scores semantic similarity between the prompt and profile fields at runtime and injects only the relevant traits and events.
+- A CDP acts as long-term memory for LLMs, similar to ChatGPT's memory feature but spanning every digital touchpoint, and adds governance for sensitive data.
+
 ## How to cite this talk
 
 Ankit Awasthi, "Beyond Pre-training: Scaling Cloud-Native LLMs with Contextual Data for Real-Time AI", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Ankit_Awasthi_llm_data_performance

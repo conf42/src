@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=JnGvxySjylE
 
 An instinctive reaction is to close the security hole or fix the bug. Instead, you should be isolating the problem and restoring service! This talk is based on hundreds of incidents and years of operations experience.
 
+## Key takeaways
+
+- During an incident, mitigate rather than fix: developing and testing a code fix takes too long and may make things worse, so isolate the problem and restore service first.
+- Assign an incident manager who coordinates and never fixes anything, plus an operations lead on the keyboard, to avoid both the bystander effect and too many heroes.
+- Hand over roles explicitly, beat decision paralysis by proposing an action and asking who disagrees, and write down what was done and why.
+- Treat incidents as learning: they reveal issues like silence and escalate buttons placed too close together or runbooks that use a service's old name.
+- If you are wondering whether to declare an incident, declare it, and use the five whys on false alarms such as misconfigured dashboard thresholds.
+
 ## How to cite this talk
 
 Richard Finlay Tweed, "Why repair a burning house? A guide to incident management", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Richard_Finlay_Tweed_repair_burning_house

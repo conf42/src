@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=rmdzhO9paZ4
 
 Embark on a transformative journey from Reactive to Autonomous Observability in AWS. Navigate maturity stages, gain strategic insights, implement practical guidelines, and achieve future-ready Cloud Native excellence in observability. Drive unparalleled experiences to meet business objectives.
 
+## Key takeaways
+
+- The maturity model has four levels: reactive (keeping the lights on), proactive, predictive and autonomous, where systems self-heal from their own telemetry.
+- Not every system needs to be autonomous: most are well served between proactive and predictive, while mission-critical systems justify predictive and autonomous levels.
+- On AWS, start with CloudWatch RUM for front-end experience, then add APM and distributed tracing with OpenTelemetry to follow requests down to SQL queries.
+- Enable CloudWatch log and metric anomaly detection, which baseline normal behaviour and alert on new errors instead of relying on static thresholds.
+- Track MTTD, MTTR, MTBF and SLO attainment at each level, and avoid short log retention, coarse metrics, forgotten critical systems and siloed telemetry.
+
 ## How to cite this talk
 
 Indika Wimalasuriya, "Observability Maturity Model for AWS – From Reactive to Autonomous", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Indika_Wimalasuriya_observability_maturity_model

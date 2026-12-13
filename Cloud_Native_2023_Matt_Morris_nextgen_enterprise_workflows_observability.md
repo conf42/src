@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Kk3fdtgj1No
 
 For the longest time, observability & APM integrations to enterprise workflow tools like ServiceNow have been unimaginative and lackluster: just toss a webhook over the wall and let them figure out what to do with that incident or alert. Join this talk to hear and see some real examples of what is possible with a rich, bidirectional integration between observability tools and enterprise workflow tools to enable previously unachievable outcomes with a few clicks and minimal setup.
 
+## Key takeaways
+
+- Sending an alert webhook from an observability tool into an ITSM tool such as ServiceNow repeats the old throw-it-over-the-wall problem and strips away the context responders need.
+- Keeping a CMDB current for ephemeral cloud resources by hand is near impossible; populate it from telemetry, with service maps built from host attributes and trace parent-child relationships.
+- Attach an SLO to each change request and back the change out if the SLO starts burning after deployment, bringing ITSM into SRE practice at no extra cost to developers.
+- Every incident, whether detected by an alert or reported by a user, should open the affected service in the observability tool in one click, with severity and assignment group passed in the alert payload.
+- A Honeycomb to ServiceNow integration installed from an update set with only an API key can import entities, route SLO burn alerts and show transactions two hours either side of a change.
+
 ## How to cite this talk
 
 Matt Morris, "Next-generation Enterprise Workflows: Unlock Observability at Scale", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Matt_Morris_nextgen_enterprise_workflows_observability

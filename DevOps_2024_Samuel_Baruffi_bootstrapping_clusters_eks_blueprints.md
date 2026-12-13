@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=2qVAe8ypkUY
 
 EKS Blueprints help you compose complete EKS clusters that are fully bootstrapped with the operational software needed to deploy and operate workloads. With EKS Blueprints, you describe the configuration for the desired state of your EKS environment using modular IaC (Terraform or CDK)
 
+## Key takeaways
+
+- Amazon EKS runs the control plane for you, with etcd replicated across availability zones and a 99.95% SLA, leaving the data plane to managed node groups, Fargate or Karpenter.
+- Karpenter can launch a mix of EC2 instance types, including Spot, based on workload needs, while each managed node group is tied to a single instance type family.
+- EKS Blueprints is an open source framework in Terraform or CDK that creates the VPC and cluster, installs add-ons like Metrics Server or Kubecost in a couple of lines, and sets up teams.
+- Team definitions give the platform team admin access and dev teams read-only namespaces with resource quotas and limit ranges, leaving writes to GitOps tools like Argo CD or Flux.
+- Adding an add-on such as the AWS Load Balancer Controller means uncommenting one line and re-running Terraform, and the same code replicates clusters across accounts and regions.
+
 ## How to cite this talk
 
 Samuel Baruffi, "Bootstrapping Clusters with EKS Blueprints", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Samuel_Baruffi_bootstrapping_clusters_eks_blueprints

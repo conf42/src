@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=KzYuZFfvtwQ
 
 At your organization, how easy is for any product team ask for a new environment or either scale an existing one? It should be as fast as possible to not disturb fast flow to production.
 
+## Key takeaways
+
+- Agile, DevOps and platform engineering journeys often optimise only the flow after commit, while teams still wait three to six months for an environment just to start a small proof of concept.
+- An environment is everything a team needs to run software: infrastructure and configuration, secrets, promotion processes and standards, permissions, reusable assets and documentation, not just a VM or namespace.
+- Make environment costs visible to create shared responsibility, and offer short trial environments that teams can get in minutes or an hour to try a new technology.
+- Treat environment as a service as an internal platform product with training, observability, clear SLAs and delivery lead time as a key measure.
+- Crossplane can define custom environment APIs across infrastructure providers, Testkube adds on-demand test environments and continuous testing, and OpenCost gives real-time FinOps visibility.
+
 ## How to cite this talk
 
 Caio Medeiros Pinto, "Environment as a service: unlock innovation and speed up products development", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Caio_Medeiros_Pinto_environment_products_innovation

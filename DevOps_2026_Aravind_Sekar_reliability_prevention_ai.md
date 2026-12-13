@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=BkTlfUfygTM
 
 Transform your DevOps from firefighting to fire prevention. Discover how AI/ML reduce MTTR by 40-60%, predict failures before they happen, and automate incident resolution—so your team can focus on shipping, not scrambling. Real-world insights from teams already winning.
 
+## Key takeaways
+
+- Threshold-based monitors break down at scale: a regional outage can trigger thousands of alerts at once, an alert storm that hides what the on-call engineer should fix first.
+- ML-based reliability builds on anomaly detection, seasonal awareness of events like holidays or the Super Bowl, cross-signal correlation of metrics, logs and traces, and causal reasoning.
+- Predictive just-in-time scaling avoids both slow reactive scale-ups and idle over-provisioning, with figures of 92 percent SLO adherence and 35 percent lower cost.
+- Grouping related alerts into a single incident, as with PagerDuty's alert grouping, cut pager noise and alert fatigue by about 60 percent.
+- Adopt AIOps in phases: emit the right telemetry first, then correlate and map dependencies, then let AI recommend generic mitigations like rollbacks before letting it execute them.
+
 ## How to cite this talk
 
 Aravind Sekar, "AI-Powered Reliability: Stop Fighting Fires, Start Preventing Them", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Aravind_Sekar_reliability_prevention_ai

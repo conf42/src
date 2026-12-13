@@ -18,6 +18,14 @@ This reinforces best practices in Kubernetes automation, improving security and 
 
 Join the talk to learn how k0rdent enables scalable, GitOps-driven Kubernetes automation and helps platform engineers build secure Internal Developer Platforms (IDPs).
 
+## Key takeaways
+
+- Enterprise platform engineering needs developer self-service, operational simplicity, customization, central visibility and compliance, which DIY tool stacks and proprietary platforms struggle to deliver.
+- k0rdent is an open source layer over upstream Cluster API with provider controllers such as CAPA for AWS, CAPZ for Azure and CAPV for vSphere, plus k0smotron on a management cluster.
+- A ClusterDeployment custom resource references a cluster template and a credential, so one short YAML file provisions clusters on AWS, Azure, OpenStack or vSphere, including GPU nodes.
+- Service templates, applied through the integrated Sveltos controller, deploy add-ons like cert-manager to every child cluster just by listing them in the configuration.
+- k0rdent installs with a single Helm chart on any management cluster, even kind on a laptop, and exposes each child cluster's kubeconfig as a secret.
+
 ## How to cite this talk
 
 Bharath Nallapeta, "Simplifying Cluster Provisioning at Scale: A Cloud-Native Tool for the mass, k0rdent", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Bharath_Nallapeta_cluster_provisioning_scale

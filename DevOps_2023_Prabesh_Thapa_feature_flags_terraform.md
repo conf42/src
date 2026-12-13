@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=9mkNEazCtfY
 
 Terraform has taken over the world in the space of infra as code. It has become a key part of building a reproducible infrastructure. This talk will show some features of terraform which you can use to implement functionality like feature flag in your terraform code.
 
+## Key takeaways
+
+- Terraform feature toggles combine the count meta-argument with a conditional expression; setting count to 0 means the resource is not created at all.
+- Environment-based toggles use a variable such as env so dev gets one small VM while prod gets three larger instances from the same code.
+- Since Terraform 0.13, count can be passed to a whole module, so one flag can switch an entire load balancer or database module on or off.
+- Keeping all feature flags in a single configuration file gives a full picture of the infrastructure without digging through variables and resources.
+- Feature flags in infrastructure code support blue-green and canary rollouts, for example through floating IPs or AWS load balancer target groups.
+
 ## How to cite this talk
 
 Prabesh Thapa, "Feature flags in terraform", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Prabesh_Thapa_feature_flags_terraform

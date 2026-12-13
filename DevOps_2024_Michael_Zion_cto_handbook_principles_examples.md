@@ -12,6 +12,14 @@ Nail the DevOps part as your company's CTO:
 - Get simple _when-to-do-what_ DevOps guidelines
 ###*[Blogpost](https://www.meteorops.com/blog/the-cto-devops-handbook-simple-principles-and-examples)*
 
+## Key takeaways
+
+- A practical definition of DevOps: developers operate the system, meaning provision, deploy, monitor, secure, configure and scale, while DevOps engineers enable them and operate part of it themselves.
+- Balance the DevOps engineer's time between enabler, doer and automator; tools give more leverage than knowledge, and enabling others gives far more leverage than doing tasks by hand.
+- The biggest time-saving tools have native state management like Terraform, Kubernetes or Pulumi, a large community with good docs, and multiple interfaces such as API, CLI and UI.
+- Set a one-click environment as a goal so anyone can spin up a full copy of the system to test a change, which suits B2B clients needing their own cloud accounts.
+- When end-to-end tests per pull request get slow and costly, split deployments into shared resources like the database and cluster and environment-specific resources like the application.
+
 ## How to cite this talk
 
 Michael Zion, "The CTO DevOps Handbook: Simple Principles and Examples", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Michael_Zion_cto_handbook_principles_examples

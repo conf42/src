@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=q_m12JzrYOQ
 
 Cloud costs spiraling out of control. In this talk, we’ll break down how we saved millions optimizing AWS EMR and Databricks workloads without sacrificing performance. Learn realworld strategies, cost benchmarking insights, and best practices to maximize efficiency and slash cloud spend Dont miss it
 
+## Key takeaways
+
+- Check instance local storage before adding EBS: i3.4xlarge workers already carry about 3.6 TB of local disk for shuffle, and dropping needless EBS volumes can save 50 to 80 percent of that cost.
+- Autoscaling repeatedly calls AWS configuration APIs on every scale event, so jobs with known history should run on static cluster sizes, saving up to 28 percent.
+- Run high-SLA jobs on on-demand instances and low-SLA, restartable jobs on spot instances.
+- Cut Spark cost by tuning shuffle partitions to the core count, caching only where the Spark UI shows it helps, and salting skewed keys so data spreads across nodes.
+- On AWS EMR, Graviton instances cut cost by about 20 percent, and moving restartable jobs to EMR Serverless, vacuuming ACID tables, setting S3 retention and auto-shutting idle clusters save more.
+
 ## How to cite this talk
 
 Seshendranath Balla Venkata, "Cloud Compute Cost Showdown: How We Saved Millions Optimizing AWS EMR, Databricks workloads", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Seshendranath_Balla_Venkata_cost_cloud_efficiency

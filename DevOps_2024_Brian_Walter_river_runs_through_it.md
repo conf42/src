@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=g7SKnbeIP6M
 
 In this talk, we'll explore the unexpected intersection of fly fishing and DevOps when viewed through a sociotechnical lens, emphasizing the intertwined nature of complex technical systems and human dynamics
 
+## Key takeaways
+
+- Sociotechnical systems theory treats people, teams, code and infrastructure as one interconnected system, and DevOps has its roots in it.
+- A volunteer-run fish hatchery answering to more than a dozen agencies and interest groups shows the same stakeholder politics DevOps teams face, where shared goals and compromise keep work moving.
+- Introverts can thrive in collaboration-heavy DevOps work by leaning on asynchronous communication, deliberate writing and real-time context maps instead of large incident bridges.
+- Like anglers reading water flow, insects and fish behavior, DevOps teams should view the whole delivery lifecycle as one system and adjust in small steps based on monitoring and user feedback.
+- Failures are often human rather than technical, so resilience comes from documenting incidents, learning from them and treating colleagues with empathy.
+
 ## How to cite this talk
 
 Brian Walter, "A River Runs Through It: What I Learned About DevOps Ecologies from Standing in Cold Water", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Brian_Walter_river_runs_through_it

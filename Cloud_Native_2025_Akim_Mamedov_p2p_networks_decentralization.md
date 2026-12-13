@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=idJR53xQ9cQ
 
 Learn the core concepts of p2p networks, their main components and principles these networks are based on. The speech will help you to broaden your horisons and undertstand how popular p2p networks like BitTorrent and IPFS work.
 
+## Key takeaways
+
+- In a P2P network every peer is equal and peers talk directly: a peer learns another's address from a neighbor and then connects to it without using the neighbor as a proxy.
+- Peer discovery uses broadcast announcements or bootstrap nodes that hand out lists of nearby peers, and peer routing relies on routing tables to find paths to other peers.
+- Besides TCP and UDP, P2P transports include QUIC on top of UDP, plus WebTransport and WebRTC for efficient communication in browsers.
+- NAT traversal lets peers behind home routers join the network, commonly by keeping a long-lived connection to a public relay peer that forwards packets.
+- libp2p implements addressing, identity, discovery, routing, transports, secure channels and stream multiplexing, and underpins many protocols such as IPFS.
+
 ## How to cite this talk
 
 Akim Mamedov, "Decetralized P2P networks", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Akim_Mamedov_p2p_networks_decentralization

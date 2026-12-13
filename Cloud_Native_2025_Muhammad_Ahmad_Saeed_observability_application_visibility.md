@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=wmsUJAW9uAk
 
 This session explores how to build observability into cloud-native applications, providing real-time insights that improve reliability, performance, and incident response in modern systems.
 
+## Key takeaways
+
+- Monitoring tells you that something is wrong, while observability uses logs, metrics and traces to explain why, without predicting every failure in advance.
+- Without traces, a slow endpoint may be blamed on its own code when the real cause is a slower database at that moment.
+- Implement observability in five steps: instrument the code, centralize collection and storage, visualize with dashboards and alerts, correlate the signals, and automate the pipeline.
+- Common building blocks are Prometheus for metrics, Elasticsearch or Loki for logs, OpenTelemetry with Jaeger or Zipkin for traces, and Grafana or Kibana for dashboards.
+- Instrument early, use structured logs with the same format across services, track business-relevant metrics, and control cost with retention policies and tiered storage.
+
 ## How to cite this talk
 
 Muhammad Ahmad Saeed, "Building Observability into Cloud-Native Applications", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Muhammad_Ahmad_Saeed_observability_application_visibility

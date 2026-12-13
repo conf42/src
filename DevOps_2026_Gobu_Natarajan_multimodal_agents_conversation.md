@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=QmwTwUS-tDo
 
 Multimodal AI is leaving the demo stage. Learn how production ready voice, vision, and touch agents deliver 37% higher task success, and how DevOps teams design, deploy, observe, and scale these systems with real world architectures and metrics.
 
+## Key takeaways
+
+- Field studies across 250 households showed about 30 percent better task completion with multiple modalities, and users shifted to multimodal commands within three weeks untaught.
+- Split multimodal pipelines into ingestion, fusion, reasoning and action so each stage scales, fails and is observed independently; ingestion needs strict timestamp synchronization.
+- Early fusion is fast but brittle, late fusion isolates faults but adds latency, and most production systems settle on hybrid fusion chosen by latency budget and cost.
+- Evaluate beyond text with task success rate, grounding accuracy, modality agreement and temporal alignment, and use cross-modal tracing with correlation IDs in production.
+- Plan for failure: fall back to a single modality like voice when fusion fails, attribute GPU cost per modality, and roll out gradually behind feature flags.
+
 ## How to cite this talk
 
 Gobu Natarajan, "From Demo to Deployment: Building, Evaluating, and Observing Multimodal Conversational Agents", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Gobu_Natarajan_multimodal_agents_conversation

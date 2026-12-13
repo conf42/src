@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=vR3rtHkIX74
 
 Going through a DevOps transformation, engineers seek CTOs' support. Working alongside other C-level executives, I observed they also look for help from engineers. In my talk, I will tell engineers how CTOs think and how to become a CTO advisor and gain personal benefits
 
+## Key takeaways
+
+- DevOps is both a mindset and a toolchain; learning tools is easy, while the hard part is deciding who uses which tool and how development and operations collaborate.
+- Use Kurt Lewin's model to transform: unfreeze by creating a climate for change, change by enabling people with tools, training and one-on-ones, then freeze so new ways of working stick.
+- Break silos gradually by making deployment, containers and orchestration a shared responsibility of development and operations, built on trust and a no-blame culture.
+- The iceberg of ignorance suggests executives know only about 4% of an organization's problems, so building cognitive and emotional trust is what lets problems surface.
+- Watch for common executive biases such as choice-supportive bias, conservatism, confirmation bias, overconfidence and groupthink, and help your CTO by bringing alternatives and business context.
+
 ## How to cite this talk
 
 Tomasz Manugiewicz, "CTO View on DevOps Transformation", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Tomasz_Manugiewicz_cto_view_transformation

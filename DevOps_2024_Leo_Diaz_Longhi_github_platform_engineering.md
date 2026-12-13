@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=8gcnuy3p5ZI
 
 Revolutionize and accelerate your deployment process effortlessly! Our GitHub Actions-powered solution ensures swift and foolproof code deployment in minutes. No IaC expertise needed!
 
+## Key takeaways
+
+- Wrapping Terraform and Ansible in a Docker container with pre and post hooks removes local installs and compatibility issues from repeated infrastructure deployments.
+- A GitHub Action works like a Terraform module: the action YAML exposes only chosen inputs and outputs, isolating developers from the infrastructure code underneath.
+- Developers can deploy to an EC2 instance or GitHub Pages by adding one more workflow with a few inputs, keeping everything traceable inside their own repository.
+- Deriving variables from repository details such as repo name and branch, with sane defaults for the rest, lets a resource come up in minutes with little manual input.
+- An environment-per-repository layout with one workflow per resource lets platform engineers copy dev to QA and production by adjusting only a few variables.
+
 ## How to cite this talk
 
 Leo Diaz Longhi, "GitHub as a Platform Engineering Platform", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Leo_Diaz_Longhi_github_platform_engineering

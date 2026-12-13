@@ -14,6 +14,14 @@ The session will also discuss cutting-edge energy-aware pricing models, where ca
 
 As organizations seek to balance cost, performance, and environmental responsibility, this session will provide actionable insights into designing serverless applications that are not only cost-effective but also carbon-conscious, setting the stage for the next era of sustainable cloud computing.
 
+## Key takeaways
+
+- Serverless scales in milliseconds and bills per millisecond of compute, but its growing adoption makes its energy footprint a real concern.
+- Energy-aware autoscaling uses machine learning on historical workload patterns to allocate resources ahead of demand and cut energy waste while keeping response times low.
+- ARM-based processors and hardware-software co-design save significant power compared with x86, and co-locating chained functions with data caching removes redundant transfers.
+- Carbon-aware pricing and scheduling shift workloads to the times and regions with the cleanest, cheapest energy.
+- Sustainable serverless still lacks standardized energy benchmarks and accurate per-tenant energy measurement, while regulations like the EU Green Deal raise reporting demands.
+
 ## How to cite this talk
 
 Neetu Gangwani, "Energy-Efficient and Cost-Optimized Serverless Computing: Strategies, Challenges, and Future Directions", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Neetu_Gangwani_costoptimized_serverless

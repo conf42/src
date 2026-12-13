@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=hrpmyOlzSHI
 
 Learn to build scalable, low-maintenance backends using Docker, Kubernetes, and cloud platforms, ensuring automation, fault tolerance, and cost efficiency.
 
+## Key takeaways
+
+- Design microservices around business domains and skip them when the application does not need them, since complexity grows fast.
+- Serverless removes server management but brings cold starts and time limits, so a hybrid with managed services often works best.
+- Event brokers like Apache Kafka, AWS EventBridge and RabbitMQ decouple producers and consumers and give backpressure through consumer lag monitoring and rate limiting.
+- Keep services stateless, storing sessions in external caches or JWTs, so any instance can serve any request behind a load balancer and autoscaling group.
+- Use OpenTelemetry tracing, centralized logs and alerting, plus feature flags and API versioning, to keep a backend low-maintenance as it changes.
+
 ## How to cite this talk
 
 Rinku Mohan, "Low-Maintenance Backend Architectures for Scalable Applications", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Rinku_Mohan_backend_architecture_scalability

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=90yH2pe5-0U
 
 Building a cloud-agnostic multi-tenant Software as a Service (SaaS) application poses several challenges, given the diverse nature of cloud platforms and the need to cater to different tenants. In this session, I'll share lessons learned after building a few cloud-agnostic multi-tenant SaaS applications.
 
+## Key takeaways
+
+- Running every database, cache, broker and object store as containers on Kubernetes to stay cloud agnostic quietly rebuilds a worse data center and adds maintenance work.
+- Data center locations, GDPR limits, egress pricing and provider-specific Terraform code are leaky abstractions that make moving between clouds far from free.
+- A facade with per-cloud adapters, such as one messaging interface over Pub/Sub, Azure Service Bus or SNS, keeps microservice code untouched when switching providers.
+- Practice strategic lock-in: use managed services that have counterparts on other clouds, like Cloud SQL or Azure Database for PostgreSQL, and run only your services on Kubernetes.
+- Flow the tenant ID through JWT claims or a header via a shared library into logs, OpenTelemetry metrics and billing, then choose silo, bridge or pool data partitioning.
+
 ## How to cite this talk
 
 Abhay Dutt Paroha, "Cloud agnostic & multi tenant application challenges and solutions", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Abhay_Dutt_Paroha_cloud_agnostic_application

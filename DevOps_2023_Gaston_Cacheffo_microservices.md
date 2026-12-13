@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=cZCbfHBqzlQ
 
 How to plan your CICD automation, what inputs, triggers and configuration practices to consider. Avoid falling into high complex operability scenarios where deployment involves excessive planification. A quick start and help guide for your application delivery planification.
 
+## Key takeaways
+
+- Keep branching simple with trunk-based development or GitHub flow, use git tags for versioning, and gate pull requests with build validation pipelines.
+- Keep microservices lightweight by moving authentication to the API manager and using an external identity provider with JWT roles instead of building your own.
+- Promote the same built artifact through every environment instead of rebuilding, use shared pipeline templates, and automate schema changes with tools like Flyway or Liquibase.
+- Never commit secrets: keep sensitive values in a vault, environment-specific ones in variable groups, and use environment variables and Kubernetes ConfigMaps for shared infrastructure settings.
+- Use an APM tool for end-to-end tracing with daily ingestion caps and sampling that keeps all errors, and use feature flags to separate business releases from continuous deployment.
+
 ## How to cite this talk
 
 Gaston Cacheffo, "Microservices from a DevOps perspective", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Gaston_Cacheffo_microservices

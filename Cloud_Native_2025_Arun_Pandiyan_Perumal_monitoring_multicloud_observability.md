@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=naWe9a3loWk
 
 Unlock unparalleled observability across cloud landscapes. Discover how unified monitoring integrates robust security, real-time analytics, and resilient architectures. Explore cutting-edge strategies to gain deep insights, proactively mitigate risks, and ensure high-performance cloud operations.
 
+## Key takeaways
+
+- Each cloud provider ships its own monitoring and logging tools, which fragments data, creates security visibility gaps and drives up log and metric storage costs.
+- Consolidating logs, metrics and events in one place shortens root cause analysis and lowers mean time to resolve across multi-cloud environments.
+- A reference architecture moves data from per-cloud agents through log collectors, metric aggregators and event stream processors into central analytics, alerting and ITSM ticketing.
+- Open source tools like Prometheus, Grafana, Jaeger and OpenTelemetry are free but self-managed, while SaaS platforms scale elastically with costs that rise with data ingestion.
+- Normalize and correlate telemetry across clouds, choose a vendor-agnostic platform to avoid lock-in, and embed observability into CI/CD pipelines.
+
 ## How to cite this talk
 
 Arun Pandiyan Perumal, "Unified Multi-Cloud Monitoring: Achieving Seamless Observability Across Cloud Providers", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Arun_Pandiyan_Perumal_monitoring_multicloud_observability

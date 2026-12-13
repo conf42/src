@@ -17,6 +17,14 @@ The envisaged solution includes the following directions of work:
 * Conducting and monitoring smart contracts-based service level agreements.
 The talk will shed light on the goals of the NebulOus project and its approach to cloud-fog-edge computing continuum in a native way by embracing the Kubernetes platform.
 
+## Key takeaways
+
+- The cloud continuum extends the public cloud toward fog (private clouds and data centers), edge sites such as micro data centers and telco multi-access edge, and IoT devices.
+- Cloud-only setups fall short when latency, bandwidth, specialized hardware like FPGAs, or compliance rules such as GDPR, CCPA, PCI DSS and HIPAA require data or compute to stay off the cloud.
+- A meta operating system manages sets of computers across many sites and provides common services to programs running on them, layered on top of existing operating systems.
+- NebulOus models infrastructure, application requirements and data streams in declarative YAML built on Kubernetes custom resource definitions and custom controllers.
+- The planned NebulOus architecture uses two-layer orchestration: a core Kubernetes cluster federated with local clusters at each cloud, fog or edge site, which keep running degraded if disconnected.
+
 ## How to cite this talk
 
 Radoslaw Piliszek, "Have your head in the clouds while keeping your feet firmly on the ground", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Radoslaw_Piliszek_head_in_the_clouds_feet_firmly_on_the_ground

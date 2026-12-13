@@ -12,6 +12,14 @@ This talk will discuss managing structural changes to a database as part of a CD
 
 With AI and CI/CD we can provide something better than before: A more testable, repeatable, and open way to deploy stateful applications. This talk features a practical demo of how CD tooling can empower users to automate data migrations within Kubernetes.
 
+## Key takeaways
+
+- Blue-green and canary deployments run old and new app versions side by side, so every database schema change must stay backward compatible between them.
+- To split a JSON doc column into real Postgres columns with zero downtime, add the new columns, add triggers that sync both directions, then backfill existing rows in small batches, not one giant transaction.
+- Clone production data into staging, for example with Portworx, so data-specific bugs surface before prod, but give staging the same security controls or anonymize the data.
+- Validate each change with a dry run against a real database plus governance policies, such as never dropping table data in production, before a pull request is opened.
+- An AI-written UI test placed orders on both app versions and confirmed each saw the other's data, proving consistency during the migration; it took about 15 minutes to write.
+
 ## How to cite this talk
 
 Stephen Atwell, "Database DevOps: CD for Stateful Applications", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Stephen_Atwell_cd_stateful_applications

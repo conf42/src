@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=XHvSn8rgFSI
 
 Explore how AI subscription platforms are revolutionizing DevOps practices with 37% higher accuracy through continuous delivery, 31% cost reduction, and 61% faster deployment. Learn practical frameworks for implementation while navigating data quality and privacy challenges.
 
+## Key takeaways
+
+- An AI subscription platform rests on four foundations: data pipelines, scalable cloud infrastructure, model management with versioning and rollback, and service metering for billing.
+- MLOps extends CI to data and model artifacts, adds fairness checks and edge-case testing, and relies on canary rollouts with automated rollback for safe model releases.
+- Monitor for data drift, where inputs change, and concept drift, where real-world relationships change, with proactive alerts to keep model quality stable.
+- Privacy techniques like differential privacy, federated learning and adversarial defenses protect AI platforms, while machine unlearning is an emerging compliance need under GDPR and CCPA.
+- Continuous learning pipelines must balance retraining cost against freshness and structure human feedback loops so they do not reinforce bias.
+
 ## How to cite this talk
 
 Chandan Kumar, "AI Subscription Platforms in DevOps: Transforming Delivery Models & Operations", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Chandan_Kumar_subscriptions_platforms_operations

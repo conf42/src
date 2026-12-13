@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Mu-jFhAPITA
 
 In the ever-evolving landscape of large-scale data systems, ensuring robust security measures alongside efficient handling of data manipulation, retrieval, and system resilience are paramount. This abstract encapsulates a comprehensive exploration of critical aspects: Security, Pagination and Filtering, Caching, Error Handling, and Resilience.
 
+## Key takeaways
+
+- Pick a storage engine by its underlying data structure: B-trees for read-heavy range queries, quadtrees for maps and proximity search, LSM trees for write-heavy workloads.
+- LSM trees buffer writes in an in-memory table, flush immutable sorted SSTables to disk, and run background compaction with merge sort to keep reads fast.
+- Search engines rely on an inverted index that maps each keyword to the documents containing it, so queries return matching documents without scanning everything.
+- Local secondary indexes force scatter-and-gather queries across every partition, while a global secondary index avoids that cost at the price of maintaining a separate index.
+- Multi-leader replication can produce conflicting concurrent writes, which conflict-free replicated data types (CRDTs) resolve by merging updates deterministically.
+
 ## How to cite this talk
 
 Santosh Nikhil Kumar, "Architectural Best Practices for Large-Scale Data Systems", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Santosh_Nikhil_Kumar_architectural_largescale_data

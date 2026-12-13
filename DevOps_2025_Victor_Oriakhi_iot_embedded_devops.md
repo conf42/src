@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=nrLOdajjKB0
 
 Explore practical strategies to secure embedded systems in IoT using a DevOps approach. Learn how to integrate security into every stage of development, from design to deployment, ensuring resilience against cyber threats without compromising innovation or performance.
 
+## Key takeaways
+
+- Embedded IoT devices face risks at three levels: physical hardware tampering, outdated firmware with weak encryption, and interceptable Wi-Fi and Bluetooth protocols.
+- Automated security testing in the CI/CD pipeline can simulate attacks on IoT devices to find vulnerabilities before deployment, not after.
+- Security belongs in the design stage: TLS-encrypted communication, secure boot so only trusted software starts, and trusted platform modules to protect hardware integrity.
+- After deployment, log-based automated alerts and remote firmware patch management keep devices secure without physical intervention.
+- Regular threat modeling at every lifecycle stage plus clear, actionable incident response protocols build the user trust that drives IoT adoption.
+
 ## How to cite this talk
 
 Victor Oriakhi, "Securing Embedded Systems in IoT: A Practical DevOps Approach", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Victor_Oriakhi_iot_embedded_devops

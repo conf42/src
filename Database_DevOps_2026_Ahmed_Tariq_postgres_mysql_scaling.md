@@ -16,6 +16,14 @@ The framework, three axes for scoring any migration workflow on blast radius, re
 
 Attendees leave with concrete CI/CD patterns they can adopt next sprint, the specific failure modes to design around, and a practical decision rule for keeping engineering judgement in control of production data.
 
+## Key takeaways
+
+- You can roll back code but not always wrong customer data, so schema migrations need locking checks, dry runs and rollback plans that stateless deploys do not.
+- Use expand, migrate, contract: add a nullable column with no default, dual-write old and new fields, backfill in rate-limited batches, switch reads behind a feature flag, and drop the old field last.
+- Gate migrations with a linter for locking DDL and unsafe type changes, a dry run on a production-sized clone, application tests on old and new paths, a rollback rehearsal, and human approval.
+- Watch replication lag, lock wait time, p95 and p99 latency, error rates and IOPS during a migration against a captured baseline, and wait for a cool-down before declaring success.
+- Let AI review diffs, summarize risks, draft tests and runbooks, but never auto-approve or apply: it lacks production context and can hallucinate syntax or rollbacks that lose rows.
+
 ## How to cite this talk
 
 Ahmed Tariq, "Schema Migrations in CI/CD: When AI Helps, When It Hurts, and How to Tell the Difference", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Ahmed_Tariq_postgres_mysql_scaling

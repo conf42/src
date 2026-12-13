@@ -9,6 +9,14 @@ Video: https://www.youtube.com/watch?v=K8Zk7jiOU4I
 Imagine if you could shift left on your cloud testing and shorten the development loop from hours to seconds.
 In this session,We’ll explore how remocal development can create realistic testing scenarios, enabling teams to uncover critical issues before they impact production.
 
+## Key takeaways
+
+- Testing cloud-native apps only at the end of the pipeline means production-only bugs surface late and force slow build-push-test cycles that can cost hours or days.
+- Mocks encode assumptions rather than real production state, cannot reproduce real databases, environment variables and resources, and add their own maintenance burden.
+- Shifting cloud testing left lets developers validate code against a real cluster while still coding, and a shared development environment avoids paying for one cloud environment per developer.
+- mirrord runs a layer in the local process and a temporary agent pod in the target pod's network namespace, giving local code the cluster's network, files and environment variables.
+- mirrord mirrors traffic by default or can steal it, works from VS Code, IntelliJ or the CLI without root access, and its agent removes itself when the debugging session ends.
+
 ## How to cite this talk
 
 Anita Ihuman, "Cloud Testing Without the Wait: Transforming the Kubernetes development experience", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Anita_Ihuman_kubernetes_development_testing

@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=20IWxo9vC6M
 
 The race to the cloud is on, with enterprises everywhere migrating core infrastructure to stay competitive and cost effective. But when it comes to the messaging systems that power cross-component communications, a simple “lift and shift” isn’t adequate and can be a recipe for failure. The migration path is riddled with complex decisions and design pitfalls unique to every use case. In this session, AWS Cloud Support expert Tom will walk you through the critical stages of rehosting, replatforming, and refactoring, showing you how to unlock maximum performance and reliability for messaging systems. Additionally, Tom will compare traditional message brokers with more modernized serverless messaging services on AWS. By the end of the session, you will have a much more comprehensive understanding of the migration process, key questions to ask and some best practices for harnessing the benefits of Cloud.
 
+## Key takeaways
+
+- Rehosting a broker on EC2 is fastest but keeps OS patching, broker maintenance and monitoring with your team; replatforming to Amazon MQ hands patching, TLS, KMS encryption and CloudWatch metrics to AWS.
+- Single-node Amazon MQ brokers suit proof-of-concept work only; production should use cluster deployments that mirror messages across three availability zones so no data is lost.
+- In RabbitMQ clients using Pika, always acknowledge consumed messages with basic ack and close channels and connections, or the broker wastes resources and drops inactive consumers.
+- Refactoring to serverless means choosing the delivery model: Amazon SNS for publish-subscribe, Amazon SQS for point-to-point, and SQS FIFO queues only when strict ordering outweighs scale.
+- SQS and SNS cap payloads at about 1 MB by default, but the AWS extended client libraries store bodies in S3 and pass a pointer, allowing messages up to 2 GB.
+
 ## How to cite this talk
 
 Ran Tao, "Migration from On-Prem Messaging System to The Cloud: What, How and Why", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Ran_Tao_data_analytics_insights
