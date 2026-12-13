@@ -50,7 +50,7 @@
         {% macro card(post, big=False, cut=False) %}
           {% set le = post.linked.event if post.linked else None %}
           {% set url = post.ExternalURL or "./" + post.path %}
-          <div class="{{ 'col-12 col-md-6' if big else 'col-12 col-sm-6 col-lg-3' }} d-flex bl-post{% if big %} bl-big{% endif %}{% if cut %} bl-cut{% endif %}" style="--ev: {{ le.color if le and le.color else '#335eea' }};" data-q="{{ [post.Title, post.Description, post.Tags, post.Event, post.Sponsor] | select | join(' | ') | lower | e }}">
+          <div class="{{ 'col-12 col-md-6' if big else 'col-12 col-sm-6 col-lg-3' }} d-flex bl-post{% if big %} bl-big{% endif %}{% if cut %} bl-cut{% endif %}" style="--ev: {{ le.color if le and le.color else '#335eea' }};">
             <div class="card mb-6 shadow-light-lg lift lift-lg w-100">
               <a class="card-img-top" href="{{ url }}">
                 <img src="{{ post.ThumbnailPath | default(picture_placeholder, True) }}" alt="{{ post.Title }}" class="card-img-top"{% if not big %} loading="lazy"{% endif %}>
@@ -75,32 +75,52 @@
             </div>
           </div>
         {% endmacro %}
-        {% if posts | length > 2 %}
+        {# AEO 2026-12-12: /blog holds the newest posts only (bl_list, generate.py) plus the archive by period
+           (/blog/<year>, /blog/<year>-q<n>, /blog/<year>-<mm>): one 2 MB page became a set of small ones. Search looks
+           through every post via /blog-search.json, fetched on the first search. #}
+        <div id="bl-list">
+        {% set featured = archive is not defined and bl_list | length > 2 %}
+        {% if archive is defined %}
+        <div class="tk-track-row"><h2 class="tk-track">Posts from {{ archive.label }} ({{ bl_list | length }})</h2></div>
+        {% endif %}
+        {% if featured %}
         <div class="bl-month bl-featured">
           <div class="tk-track-row"><h2 class="tk-track">Latest posts</h2></div>
-          <div class="row">{% for post in posts[:2] %}{{ card(post, True) }}{% endfor %}</div>
+          <div class="row">{% for post in bl_list[:2] %}{{ card(post, True) }}{% endfor %}</div>
         </div>
         {% endif %}
-        {% for post in (posts[2:] if posts | length > 2 else posts) %}
+        {% set cut_at = 12 if archive is not defined else 100000 %}
+        {% for post in (bl_list[2:] if featured else bl_list) %}
           {% set month = post.Date.strftime('%B %Y') %}
           {% if loop.changed(month) %}
             {% if not loop.first %}</div></div>{% endif %}
             {# the current month reads "This month" (Marek 2026-11-11); a month whose posts are all past the first 12 starts hidden #}
-            <div class="bl-month{% if loop.index0 >= 12 %} bl-cut{% endif %}">
-              <div class="tk-track-row"><h2 class="tk-track">{{ "This month" if month == this_month else month }}</h2></div>
+            <div class="bl-month{% if loop.index0 >= cut_at %} bl-cut{% endif %}">
+              <div class="tk-track-row"><h3 class="tk-track">{{ "This month" if month == this_month else month }}</h3></div>
               <div class="row">
           {% endif %}
-          {{ card(post, cut=loop.index0 >= 12) }}
+          {{ card(post, cut=loop.index0 >= cut_at) }}
           {% if loop.last %}</div></div>{% endif %}
         {% endfor %}
-        {# on open: the 2 latest + 3 rows of four, then "Show 8 more" / "Show all"; search always looks through every post (Marek 2026-12-10) #}
-        {% set rest = (posts[2:] if posts | length > 2 else posts) | length %}
-        {% if rest > 12 %}
+        {# on open: the 2 latest + 3 rows of four, then "Show 8 more" / "Show all" (Marek 2026-12-10) #}
+        {% set rest = (bl_list[2:] if featured else bl_list) | length %}
+        {% if rest > cut_at %}
         <div class="text-center blog-more-wrap" id="bl-more">
           <button type="button" class="btn btn-primary-soft mb-6 mx-1" id="bl-more-8">Show {{ [8, rest - 12] | min }} more</button>
           {% if rest - 12 > 8 %}<button type="button" class="btn btn-primary-soft mb-6 mx-1" id="bl-more-all">Show all</button>{% endif %}
         </div>
         {% endif %}
+        {% if blog_periods %}
+        <nav class="bl-archive" aria-label="Blog archive">
+          <div class="tk-track-row"><h2 class="tk-track">Archive: every post by period</h2></div>
+          {% for y in blog_periods %}
+          <p class="bl-archive-year"><b>{{ y.year }}</b>{% for pd in y.periods %}<a class="tk-chip-btn{% if archive is defined and archive.slug == pd.slug %} on{% endif %}" href="./blog/{{ pd.slug }}">{{ pd.short }} <span>({{ pd.n }})</span></a>{% endfor %}</p>
+          {% endfor %}
+          {% if archive is defined %}<p class="mt-2"><a class="tk-chip-btn" href="./blog">Newest posts</a></p>{% endif %}
+        </nav>
+        {% endif %}
+        </div> <!-- / #bl-list -->
+        <div class="row" id="bl-results"></div>
         <p class="tk-res-none" id="tk-res-none" hidden>No post matches that search.</p>
         </div> <!-- / .tk-all -->
       </div>
@@ -108,15 +128,15 @@
 
     <script>
     (function () {
-      var q = document.getElementById('tk-q'), all = document.getElementById('tk-all');
+      var q = document.getElementById('tk-q'), all = document.getElementById('tk-all'), list = document.getElementById('bl-list'), res = document.getElementById('bl-results');
       if (!q || !all) return;
-      var posts = [].slice.call(all.querySelectorAll('.bl-post')), months = [].slice.call(all.querySelectorAll('.bl-month')), more = document.getElementById('bl-more'),
-          list = posts.filter(function (t) { return !t.classList.contains('bl-big'); }), shown = 12;
-      // "Show 8 more" / "Show all": cards past `shown` carry bl-cut (hidden unless searching); a month with no shown card hides too
+      var months = [].slice.call(all.querySelectorAll('.bl-month')), more = document.getElementById('bl-more'),
+          cards = [].slice.call(all.querySelectorAll('.bl-post')).filter(function (t) { return !t.classList.contains('bl-big'); }), shown = 12;
+      // "Show 8 more" / "Show all": cards past `shown` carry bl-cut; a month with no shown card hides too
       function cut() {
-        list.forEach(function (t, i) { t.classList.toggle('bl-cut', i >= shown); });
+        cards.forEach(function (t, i) { t.classList.toggle('bl-cut', i >= shown); });
         months.forEach(function (m) { if (!m.classList.contains('bl-featured')) m.classList.toggle('bl-cut', !m.querySelector('.bl-post:not(.bl-cut)')); });
-        var left = list.length - shown;
+        var left = cards.length - shown;
         if (!more) return;
         if (left <= 0) { more.remove(); more = null; return; }
         document.getElementById('bl-more-8').textContent = 'Show ' + Math.min(8, left) + ' more';
@@ -125,10 +145,9 @@
       if (more) {
         document.getElementById('bl-more-8').addEventListener('click', function () { shown += 8; cut(); this.blur(); });
         var allBtn = document.getElementById('bl-more-all');
-        if (allBtn) allBtn.addEventListener('click', function () { shown = list.length; cut(); });
+        if (allBtn) allBtn.addEventListener('click', function () { shown = cards.length; cut(); });
       }
       function fold(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }   // "garcia" finds "García"
-      posts.forEach(function (t) { t._q = fold(t.getAttribute('data-q')); t._w = t._q.split(/[^a-z0-9]+/).filter(Boolean); });
       // slight typos, as on the conference pages: a typed word matches when it appears as is, or when a word of the post
       // (or its start) is at most one letter off - missing, extra, swapped or different
       function lev1(a, b) {
@@ -143,21 +162,38 @@
         return lev1(w, x) || lev1(w, x.slice(0, w.length)) || lev1(w, x.slice(0, w.length - 1)) || lev1(w, x.slice(0, w.length + 1));
       }
       function has(t, w) { return t._q.indexOf(w) >= 0 || t._w.some(function (x) { return wordClose(w, x); }); }
-      function run() {
-        var words = fold(q.value).split(/\s+/).filter(Boolean), on = words.length > 0, n = 0;
-        posts.forEach(function (t) {
-          var hit = !on || words.every(function (w) { return has(t, w); });
-          t.classList.toggle('tk-hide', !hit); if (on && hit) n++;
+      // every post, for the search: /blog-search.json (build/blog.py write_blog_search), fetched once on the first search
+      var data = null, loading = null;
+      function load() {
+        if (!loading) loading = fetch('/blog-search.json').then(function (r) { return r.json(); }).then(function (d) {
+          data = d.map(function (p) { p._q = fold(p.q); p._w = p._q.split(/[^a-z0-9]+/).filter(Boolean); return p; });
         });
-        all.classList.toggle('tk-searching', on);
-        // while searching every post counts (the 12 + "show more" cut is off); clearing brings the list back as it was
-        months.forEach(function (m) { m.classList.toggle('tk-hide', on && !m.querySelector('.bl-post:not(.tk-hide)')); });
-        if (more) more.classList.toggle('tk-hide', on);
-        document.getElementById('tk-res-note').hidden = !on;
-        document.getElementById('tk-res-n').textContent = on ? n + (n === 1 ? ' post' : ' posts') + ' of ' + posts.length : '';
-        document.getElementById('tk-res-none').hidden = !on || n > 0;
+        return loading;
       }
-      q.addEventListener('input', run);
+      function esc(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); }
+      // the same markup as the card macro above (small card)
+      function card(p) {
+        var meta = p.w ? '<div class="card-meta mt-auto"><hr class="card-meta-divider"><p class="h6 text-uppercase text-muted mb-0 bl-meta">' + esc(p.w) + '</p></div>'
+                 : p.p ? '<div class="card-meta mt-auto"><hr class="card-meta-divider"><p class="mb-0"><span class="bl-conf">' + esc(p.p) + '</span></p></div>' : '';
+        return '<div class="col-12 col-sm-6 col-lg-3 d-flex bl-post" style="--ev: ' + esc(p.c || '#335eea') + ';"><div class="card mb-6 shadow-light-lg lift lift-lg w-100">' +
+               '<a class="card-img-top" href="' + esc(p.u) + '"><img src="' + esc(p.i) + '" alt="' + esc(p.t) + '" class="card-img-top" loading="lazy"></a>' +
+               '<a class="card-body" href="' + esc(p.u) + '"><h3 class="mb-0">' + esc(p.t) + '</h3></a>' + meta + '</div></div>';
+      }
+      function run() {
+        var words = fold(q.value).split(/\s+/).filter(Boolean), on = words.length > 0;
+        all.classList.toggle('tk-searching', on);
+        list.classList.toggle('tk-hide', on);
+        document.getElementById('tk-res-note').hidden = !on;
+        if (!on) { res.innerHTML = ''; document.getElementById('tk-res-none').hidden = true; return; }
+        load().then(function () {
+          if (fold(q.value).split(/\s+/).filter(Boolean).join(' ') !== words.join(' ')) return;   // typed on meanwhile
+          var hits = data.filter(function (t) { return words.every(function (w) { return has(t, w); }); });
+          res.innerHTML = hits.slice(0, 120).map(card).join('');
+          document.getElementById('tk-res-n').textContent = hits.length + (hits.length === 1 ? ' post' : ' posts') + ' of ' + data.length + (hits.length > 120 ? ', the newest 120 shown' : '');
+          document.getElementById('tk-res-none').hidden = hits.length > 0;
+        });
+      }
+      var timer; q.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(run, 120); });
       // /blog?q=kubernetes starts with that search (the WebSite SearchAction in the JSON-LD points here); otherwise the
       // field starts empty - a browser restoring it on Back must not leave a filtered list behind
       q.value = new URLSearchParams(location.search).get('q') || ''; run();

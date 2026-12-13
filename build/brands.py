@@ -55,7 +55,7 @@ def live(site):
     return out
 
 
-def brands_context(path, events):
+def brands_context(path, events, facts=None):
     with open(path, encoding="utf-8") as f:
         data = yaml.safe_load(f)
     own = [e for e in events if "external_url" not in e]
@@ -63,8 +63,12 @@ def brands_context(path, events):
     years = [int(str(e.get("date"))[:4]) for e in own if str(e.get("date") or "")[:4].isdigit()]
     for b in data["brands"]:
         if b.get("key") == "conf42":
-            b["stats"] = [("%d" % len(own), "conferences"), ("{:,}+".format(talks // 100 * 100), "talks"),
-                          (str(min(years)) if years else "2020", "since")]
+            # the same figures as the home page and /about (build/meta.py site_facts): events held, talks published
+            if facts:
+                b["stats"] = [(facts["events_held_s"], "conferences"), (facts["talks_s"], "talks"), (str(facts["first_year"]), "since")]
+            else:
+                b["stats"] = [("%d" % len(own), "conferences"), ("{:,}+".format(talks // 100 * 100), "talks"),
+                              (str(min(years)) if years else "2020", "since")]
             continue
         fb = b.get("fallback") or {}
         try:

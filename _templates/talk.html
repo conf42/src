@@ -43,11 +43,13 @@
             {% if secret_mode is defined %}
             <span class="ev-chip"><i class="fe fe-unlock"></i>Content unlocked</span>
             {% else %}
-            <span class="ev-chip"><i class="fe fe-calendar"></i><time datetime="{{ event.date }}">{{ event.date.strftime('%B') }} {{ event.date.day }}</time></span>
+            <span class="ev-chip"><i class="fe fe-calendar"></i><time datetime="{{ event.date }}">{{ event.date | long_date }}</time></span>
             {% endif %}
             {% if talk.Track %}<span class="ev-chip"><i class="fe fe-layers"></i>{{ talk.Track }}</span>{% endif %}
-            {% if can_watch and talk.transcript and talk.transcript.metadata.audio_duration %}
-            <span class="ev-chip{% if walled %} c42-after{% endif %}" title="Talk duration"><i class="fe fe-clock"></i>{{ (talk.transcript.metadata.audio_duration / 60) | round | int }} min</span>
+            {# the length from the transcript (AssemblyAI audio_duration, else the last subtitle cue) or the sheet's Duration #}
+            {% set talk_sec = talk | talk_seconds %}
+            {% if can_watch and talk_sec %}
+            <span class="ev-chip{% if walled %} c42-after{% endif %}" title="Talk duration"><i class="fe fe-clock"></i>{{ (talk_sec / 60) | round | int }} min</span>
             {% endif %}
           </div>
 
@@ -447,13 +449,17 @@
             <h3><i class="fe fe-file-text"></i>Abstract</h3>
 <!-- Text -->
 {% markdown %}
-{{ talk.Abstract }}
+{{ talk.Abstract | demote_md }}
 {% endmarkdown %}
 <!-- End Text -->
             {# keyword pills dropped from the abstract card (Marek 2026-09-23) #}
             {% set writeup = (post_of_talk or {}).get(talk.short_url) %}
             {% if writeup %}
             <p class="mt-3 mb-0"><a href="{{ writeup.canonical }}" class="tk-chip-btn">Read the write-up on the Conf42 blog</a></p>
+            {% endif %}
+            {# how to cite (AEO 2026-12-12): the same line as the .md twin's "How to cite this talk" (build/blog.py cite_line) #}
+            {% if talk.Title %}
+            <p class="mt-3 mb-0 small text-muted tk-cite"><b>How to cite this talk:</b> {{ talk | cite_line(event) }}</p>
             {% endif %}
             {% if talk.topics %}
             <p class="mt-3 mb-0 small text-muted">More Conf42 talks on {% for tp in talk.topics %}<a href="https://www.conf42.com/topics/{{ tp.slug }}">{{ tp.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>

@@ -28,65 +28,60 @@
     <link rel="stylesheet" href="{{ './assets/css/various.css' | asset }}" />
     <link rel="stylesheet" href="{{ './assets/css/jakarta.css' | asset }}" />
 
+    {# Titles and descriptions (AEO 2026-12-12): every page its own, from build/meta.py (meta = {title, description});
+       blog posts and topic hubs build theirs here. Share previews (og/twitter) use the same text - never the current
+       event's tagline. #}
+    {% set m = meta if meta is defined and meta else {} %}
     {% if post is defined %}
-    <title>{{ post.Title }} | Conf42 Blog</title>
-    <meta name="description" content="{{ post.description }}">
+    {% set _title = (post.page_title or post.Title) ~ " | Conf42 Blog" %}{% set _desc = post.description %}
     {% elif hub is defined %}
-    <title>{% if hub %}Conf42 talks on {{ hub.name }} ({{ hub.talks | length }} talks){% else %}Conf42 talks by topic{% endif %}</title>
-    <meta name="description" content="{% if hub %}{{ hub.intro }}{% else %}Every Conf42 conference talk grouped by subject: Kubernetes, observability, SRE, AI agents, LLMs, security, Go, Python, Rust and more.{% endif %}">
+    {% set _title = ("Conf42 talks on " ~ hub.name ~ " (" ~ (hub.talks | length) ~ " talks)") if hub else "Conf42 talks by topic" %}
+    {% set _desc = hub.intro if hub else "Every Conf42 conference talk grouped by subject: Kubernetes, observability, SRE, AI agents, LLMs, security, Go, Python, Rust and more." %}
     {% else %}
-    <title>Conf42: {% if talk is defined %}{{ talk.Title }}{% elif event is defined %}{{ event.name }} {{ event.year }}{% else %}online tech events{% endif %}</title>
-    <meta name="description" content="{% if talk is defined and talk.Abstract %}{{ talk.Abstract_s | replace("\n"," ") }}{% elif event is defined %}{{ event.description | replace("\n","") }}{% else %}quality tech events{% endif %}">
+    {% set _title = m.title or "Conf42: online tech conferences" %}
+    {% set _desc = m.description or "Conf42 has run free online tech conferences since 2020, and every talk is published with its video and transcript." %}
     {% endif %}
+    <title>{{ _title | e }}</title>
+    <meta name="description" content="{{ _desc | e }}">
     {% if canonical is defined and canonical and page != "404.html" %}<link rel="canonical" href="{{ canonical }}">{% endif %}
     <link rel="alternate" type="application/atom+xml" title="Conf42 Blog" href="https://www.conf42.com/{{ blog_feed | default('blog.xml') }}">
     {% if markdown_alt is defined and markdown_alt %}<link rel="alternate" type="text/markdown" href="{{ markdown_alt }}">{% endif %}
     {% for block in site_jsonld or [] %}<script type="application/ld+json">{{ block | tojson }}</script>
     {% endfor %}
 
+    <meta property="og:site_name" content="Conf42"/>
+    {% if canonical is defined and canonical %}<meta property="og:url" content="{{ canonical }}"/>{% endif %}
     {% if talk is defined %}
-    <meta name="image" property="og:image" content="{{ talk.Picture }}">
-    <meta property="og:type" content="article"/>
-    <meta property="og:title" content="{{ talk.Title }} | Conf42"/>
-    <meta property="og:description" content="{{ talk.Abstract.replace('\n',' ') }}"/>
-    <meta property="og:url" content="{{ canonical }}"/>
+    {% set _og_title = _title %}{% set _og_desc = talk.Abstract.replace('\n',' ') if talk.Abstract else _desc %}
+    {% set _og_image = talk.Picture %}{% set _og_type = "article" %}
     {% if talk_video %}<script type="application/ld+json">{{ talk_video | tojson }}</script>{% endif %}
     {% elif speaker is defined %}
-    <meta name="image" property="og:image" content="{{ items[0].talk.Picture }}">
-    <meta property="og:type" content="article"/>
-    <meta property="og:title" content="Conf42: {{ speaker }} - speaker profile"/>
-    <meta property="og:description" content="{{ speaker }} gave {{ items|length }} talks"/>
-    <meta property="og:url" content="{{ canonical }}"/>
+    {% set _og_title = m.og_title or _title %}{% set _og_desc = _desc %}
+    {% set _og_image = items[0].talk.Picture %}{% set _og_type = "profile" %}
     {% if speaker_ld is defined and speaker_ld %}<script type="application/ld+json">{{ speaker_ld | tojson }}</script>{% endif %}
     {% elif event is defined %}
-    <meta name="image" property="og:image" content="https://www.conf42.com/{{ event.thumbnail_path | replace("./", "") }}">
-    <meta property="og:type" content="article"/>
-    <meta property="og:title" content="Conf42: {{ event.name }}"/>
-    <meta property="og:description" content="{{ event.description.replace('\n',' ') }}"/>
-    <meta property="og:url" content="{{ canonical }}"/>
+    {% set _og_title = m.og_title or ("Conf42 " ~ event.name ~ " " ~ event.year) %}{% set _og_desc = _desc %}
+    {% set _og_image = "https://www.conf42.com/" ~ (event.thumbnail_path | replace("./", "")) %}{% set _og_type = "website" %}
     {% elif post is defined %}
-    {% if post.image_abs %}<meta name="image" property="og:image" content="{{ post.image_abs }}">{% endif %}
-    <meta property="og:type" content="article"/>
-    <meta property="og:site_name" content="Conf42"/>
-    <meta property="og:title" content="{{ post.Title }}"/>
-    <meta property="og:description" content="{{ post.description }}"/>
-    <meta property="og:url" content="{{ canonical }}"/>
+    {% set _og_title = post.Title %}{% set _og_desc = post.description %}
+    {% set _og_image = post.image_abs %}{% set _og_type = "article" %}
     <meta property="article:published_time" content="{{ post.date_iso }}"/>
     <meta property="article:modified_time" content="{{ post.updated_iso }}"/>
-    <meta name="twitter:card" content="summary_large_image"/>
-    <meta name="twitter:title" content="{{ post.Title }}"/>
-    <meta name="twitter:description" content="{{ post.description }}"/>
-    {% if post.image_abs %}<meta name="twitter:image" content="{{ post.image_abs }}"/>{% endif %}
     {% for block in post.jsonld %}
     <script type="application/ld+json">{{ block | tojson }}</script>
     {% endfor %}
-    {% elif current_event is defined %}
-    <meta name="image" property="og:image" content="https://www.conf42.com/{{ current_event.thumbnail_path | replace("./", "") }}">
-    <meta property="og:type" content="article"/>
-    <meta property="og:title" content="Conf42: online tech events"/>
-    <meta property="og:description" content="{{ current_event.description.replace('\n',' ') }}"/>
-    <meta property="og:url" content="{{ canonical }}"/>
+    {% else %}
+    {% set _og_title = _title %}{% set _og_desc = _desc %}
+    {% set _og_image = "https://www.conf42.com/assets/brandkit/conf42/social/conf42-og-image-1200x630.png" %}{% set _og_type = "website" %}
     {% endif %}
+    {% if _og_image %}<meta name="image" property="og:image" content="{{ _og_image }}">{% endif %}
+    <meta property="og:type" content="{{ _og_type }}"/>
+    <meta property="og:title" content="{{ _og_title | e }}"/>
+    <meta property="og:description" content="{{ _og_desc | e }}"/>
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:title" content="{{ _og_title | e }}"/>
+    <meta name="twitter:description" content="{{ _og_desc | e }}"/>
+    {% if _og_image %}<meta name="twitter:image" content="{{ _og_image }}"/>{% endif %}
 
     <link rel="shortcut icon" href="./assets/favicon/favicon.ico" type="image/x-icon" />
     <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-touch-icon.png">
@@ -113,6 +108,9 @@
   {# Timed release: a talk or event page built before its event's release carries the talks behind a wall
      (.c42-wall, .c42-before / .c42-after); this script lifts it at the release moment in the visitor's
      browser, or at once in preview mode (/<event>/show, see 404.html). Secret pages are never walled. #}
+  {# sponsor pages never offer the free call for papers (standing rule 2026-12-09): no cfp.ninja link on /sponsor,
+     /sponsorship or a sponsor's own page #}
+  {% set sponsor_page = (page is defined and page in ["sponsor.html", "sponsorship.html"]) or (sponsor is defined and sponsor) %}
   {% set c42_walled = event is defined and event.release_iso and not event.released and secret_mode is not defined %}
   <body{% if c42_walled %} data-c42-release="{{ event.release_iso }}" data-c42-event="{{ event.short_url | replace('.html', '') }}"{% endif %}>
     {% if c42_walled %}
@@ -283,7 +281,7 @@
               <div class="dropdown-menu nav-panel nav-panel-list p-0" aria-labelledby="navbarCommunity">
                 <div class="nav-panel-inner">
                   <a class="dropdown-item" href="https://discord.gg/mvHyZzRGaQ" target="_blank" style="--i:1"><i class="fe fe-message-circle" aria-hidden="true"></i>Discord</a>
-                  <a class="dropdown-item" href="https://cfp.ninja/?q=Conf42&amp;type=online&amp;status=open&amp;page=1" target="_blank" style="--i:2"><i class="fe fe-send" aria-hidden="true"></i>Become a Speaker</a>
+                  {% if not sponsor_page %}<a class="dropdown-item" href="https://cfp.ninja/?q=Conf42&amp;type=online&amp;status=open&amp;page=1" target="_blank" style="--i:2"><i class="fe fe-send" aria-hidden="true"></i>Become a Speaker</a>{% endif %}
                   <a class="dropdown-item" href="./about" style="--i:3"><i class="fe fe-users" aria-hidden="true"></i>About the team</a>
                   <a class="dropdown-item" href="./testimonials" style="--i:4"><i class="fe fe-heart" aria-hidden="true"></i>Testimonials</a>
                   <a class="dropdown-item" href="./speakers" style="--i:5"><i class="fe fe-mic" aria-hidden="true"></i>Our speakers</a>
@@ -358,8 +356,17 @@
     
             <!-- Text -->
             <p class="text-gray-700 mb-2">
-              Online tech events
+              Free online tech conferences since 2020
             </p>
+            {# the family line (AEO 2026-12-12, guide 5.3) and where to speak (8.2; never on sponsor pages) #}
+            <p class="text-gray-700 mb-2 footer-family">
+              Conf42 is organised by the team behind <a class="text-reset fw-bold" href="https://sreday.com">SREday</a>, <a class="text-reset fw-bold" href="https://llmday.com">LLMday</a> and <a class="text-reset fw-bold" href="https://platformday.com">PLATFORMday</a>.
+            </p>
+            {% if not sponsor_page %}
+            <p class="text-gray-700 mb-4 footer-cfp">
+              Speak at our events: <a class="text-reset fw-bold" href="https://cfp.ninja">cfp.ninja</a>
+            </p>
+            {% endif %}
     
             <!-- Social -->
             <ul class="list-unstyled list-inline list-social mb-5">

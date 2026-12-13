@@ -45,16 +45,23 @@ INDEXNOW_LIST = "./_indexnow.json"
 
 # the one Conf42 entity every page's JSON-LD points at (@id), so engines tie talks, posts and events to the same brand
 ORG_ID = SITE + "#organization"
+# only Conf42's own profiles (AEO 2026-12-12: luma.com/sre is the SREday + LLMday + PLATFORMday calendar, not Conf42)
 ORG_SAME_AS = ["https://www.youtube.com/channel/UCXGkmsJSnu4SuG1BLWcLAGQ", "https://www.linkedin.com/company/49110720/",
-               "https://luma.com/sre"]
+               "https://github.com/conf42"]
+# the real logo (the brand kit's 400 px square avatar), never the footer's QR code
+ORG_LOGO = {"@type": "ImageObject", "url": SITE + "assets/brandkit/conf42/avatars/conf42-avatar-square-400.png",
+            "width": 400, "height": 400}
+# the one sentence that says what Conf42 is (home page, /about, llms.txt, JSON-LD), AEO 2026-12-12
+ORG_SENTENCE = ("Conf42 has run free online tech conferences since 2020, and every talk is published with its video and "
+                "transcript. Conf42 is organised by the team behind SREday, LLMday and PLATFORMday.")
 ORG_REF = {"@type": "Organization", "@id": ORG_ID, "name": "Conf42", "url": SITE}
 
 
 def site_jsonld():
     """Organization + WebSite (with the blog search as its SearchAction), on every page."""
     org = dict(ORG_REF, **{"@context": "https://schema.org", "alternateName": "Conf42.com",
-                           "logo": {"@type": "ImageObject", "url": SITE + "assets/conf42/CONF42.QR.png"},
-                           "description": "Conf42 runs free online tech events: SRE, DevOps, DevSecOps, Cloud Native, "
+                           "logo": ORG_LOGO,
+                           "description": ORG_SENTENCE + " Topics: SRE, DevOps, DevSecOps, Cloud Native, "
                                           "Platform Engineering, Observability, LLMs, AI agents, MLOps, Golang, Python, "
                                           "Rust, JavaScript and more.",
                            "sameAs": ORG_SAME_AS})
@@ -119,10 +126,11 @@ def speaker_jsonld(speaker, items, url):
 def event_jsonld(event):
     """Event (what event.html used to inline, plus who spoke and whether it is over) + the ItemList of its talk pages."""
     talks = [t for t in event.get("talks_raw") or [] if t.get("short_url")]
-    status = "EventCompleted" if event.get("is_past") else "EventScheduled"
+    # schema.org has no "completed" status: a finished event stays EventScheduled, its past endDate says it is over
+    status = "EventScheduled"
     data = {
         "@context": "https://schema.org", "@type": "Event",
-        "name": "Conf42: %s %s" % (event.get("name"), event.get("year")),
+        "name": "Conf42 %s %s" % (event.get("name"), event.get("year")),
         "url": SITE + event.get("short_url", "").replace(".html", ""),
         "startDate": event["date"].strftime("%Y-%m-%dT17:00:00Z"),
         "endDate": event["date"].strftime("%Y-%m-%dT23:00:00Z"),
@@ -131,11 +139,13 @@ def event_jsonld(event):
         "location": {"@type": "VirtualLocation", "url": event.get("url") or SITE + event.get("short_url", "").replace(".html", "")},
         "image": [absolute(event.get("thumbnail_path") or "")],
         "description": (event.get("description") or "").replace("\n", " "),
-        "offers": {"@type": "Offer", "url": event.get("url") or SITE, "price": "0", "priceCurrency": "USD",
-                   "availability": "https://schema.org/InStock", "validFrom": "2021-01-01T00:00"},
         "organizer": ORG_REF,
         "isAccessibleForFree": True,
     }
+    # free registration is offered only while the event is ahead; a finished one advertises no offer/availability
+    if not event.get("is_past"):
+        data["offers"] = {"@type": "Offer", "url": event.get("url") or SITE, "price": "0", "priceCurrency": "USD",
+                          "availability": "https://schema.org/InStock"}
     seen, performers = set(), []
     for t in talks:
         for p in people_jsonld(t):
@@ -363,6 +373,34 @@ def _iso_duration(minutes):
         return None
 
 
+def talk_seconds(talk):
+    """The talk's length in seconds from the data the build has: AssemblyAI's audio_duration, else the end of the last
+    subtitle cue, else the sheet's Duration cell (minutes). None when none of them is there."""
+    tr = talk.get("transcript") if isinstance(talk.get("transcript"), dict) else {}
+    try:
+        sec = float(((tr.get("metadata") or {}).get("audio_duration")) or 0)
+    except (TypeError, ValueError):
+        sec = 0
+    if not sec and tr.get("chunks"):
+        last = tr["chunks"][-1]
+        sec = float(last.get("end_precise_s") or last.get("timestamp_s") or 0)
+    if not sec:
+        try:
+            sec = float(talk.get("Duration")) * 60
+        except (TypeError, ValueError):
+            sec = 0
+    return int(sec) if sec > 0 else None
+
+
+def iso_seconds(sec):
+    """ISO 8601 duration: 1834 -> PT30M34S."""
+    if not sec:
+        return None
+    h, rest = divmod(int(sec), 3600)
+    m, s = divmod(rest, 60)
+    return "PT" + ("%dH" % h if h else "") + ("%dM" % m if m else "") + ("%dS" % s if s or not (h or m) else "")
+
+
 def video_jsonld(talk, event, url):
     """schema.org VideoObject for a talk with a YouTube video, or None."""
     yid = _youtube_id(talk)
@@ -382,14 +420,25 @@ def video_jsonld(talk, event, url):
     }
     if event and event.get("date"):
         data["uploadDate"] = event["date"].isoformat() + "T17:00:00Z"
-        data["isPartOf"] = event_ref(event)
-    duration = _iso_duration(talk.get("Duration"))
+        # a recording of the event: recordedAt (CreativeWork -> Event); isPartOf expects a CreativeWork
+        data["recordedAt"] = dict(event_ref(event), startDate=event["date"].isoformat(),
+                                  eventAttendanceMode="https://schema.org/OnlineEventAttendanceMode",
+                                  location={"@type": "VirtualLocation", "url": SITE + event.get("short_url", "").replace(".html", "")},
+                                  organizer=ORG_REF)
+    duration = iso_seconds(talk_seconds(talk))
     if duration:
         data["duration"] = duration
     if speakers:
-        data["actor"] = people_jsonld(talk)
-    if (talk.get("Keywords") or "").strip():
-        data["keywords"] = [k.strip() for k in talk["Keywords"].split(",") if k.strip()]
+        data["author"] = people_jsonld(talk)
+    # keywords = the talk's topic hubs and its track, never the words of the page address (the Keywords cell)
+    keywords = []
+    for k in [h.get("name") for h in talk.get("topics") or []] + [(talk.get("Track") or "").strip(), (event or {}).get("name")]:
+        if k and k.casefold() not in {x.casefold() for x in keywords}:
+            keywords.append(k)
+    if keywords:
+        data["keywords"] = keywords
+    if talk.get("topics"):
+        data["about"] = [{"@type": "Thing", "name": h["name"], "url": SITE + "topics/" + h["slug"]} for h in talk["topics"] if h.get("slug")]
     # the same transcript text the page prints (talk.html's panel), capped: engines quote the talk from it
     chunks = ((talk.get("transcript") or {}).get("chunks") or []) if isinstance(talk.get("transcript"), dict) else []
     text = re.sub(r"\s+", " ", " ".join((c.get("text") or "") for c in chunks)).strip()
@@ -410,7 +459,7 @@ def _post_jsonld(post):
         "mainEntityOfPage": post["canonical"],
         "url": post["canonical"],
         "author": {"@type": "Person", "name": author} if author and author != "Conf42" else ORG_REF,
-        "publisher": dict(ORG_REF, logo={"@type": "ImageObject", "url": SITE + "assets/conf42/CONF42.QR.png"}),
+        "publisher": dict(ORG_REF, logo=ORG_LOGO),
         "isAccessibleForFree": True,
     }
     if post.get("image_abs"):
@@ -541,6 +590,14 @@ def load_posts(context, base_folder, today=None, path=BLOG_CSV):
             post["description"] = post.get("Description") or re.sub(r"\s+", " ", re.sub(r"[#*_>\[\]`]|\(http[^)]*\)", "", post["Body"]))[:200].strip()
             post["jsonld"] = _post_jsonld(post)
     visible.sort(key=lambda p: (p["Date"], p.get("ShortURL") or ""), reverse=True)
+    # two posts with the same Title get their event (or date) in the page <title>, so no two pages share one
+    seen = {}
+    for p in visible:
+        seen.setdefault((p.get("Title") or "").strip().casefold(), []).append(p)
+    for same in (v for v in seen.values() if len(v) > 1):
+        for p in same:
+            ev = (p.get("linked") or {}).get("event")
+            p["page_title"] = "%s (%s)" % (p["Title"], "Conf42 %s %s" % (ev.get("name"), ev.get("year")) if ev else p["date_iso"])
     for slug in spread_images(visible):
         print("WARN blog: %s has the same picture as the post before it" % slug)
     return visible, dropped
@@ -635,9 +692,18 @@ def write_llms(context, posts, base_folder):
                                                 ", %d talks" % n if n else "")
 
     lines = ["# Conf42", "",
-             "> Conf42 runs free online tech events (SRE, DevOps, DevSecOps, Cloud Native, Kubernetes, Platform "
-             "Engineering, Observability, LLMs, AI agents, MLOps, Golang, Python, Rust, JavaScript and more). Every talk "
-             "has its own page with the video, abstract, speaker bio and transcript.", "",
+             "> " + ORG_SENTENCE + " Topics: SRE, DevOps, DevSecOps, Cloud Native, Kubernetes, Platform Engineering, "
+             "Observability, LLMs, AI agents, MLOps, Golang, Python, Rust, JavaScript and more. Every talk has its own page "
+             "with the video, abstract, the speaker's name, role and company, and the transcript.", "",
+             "## About",
+             "- [About Conf42](%sabout): what Conf42 is, who runs it, Conf42 in short" % SITE,
+             "- [Conf42 and its sister brands](%sbrands): SREday, LLMday, PLATFORMday and the rest of the family" % SITE,
+             "- [SREday](https://sreday.com): in-person SRE conferences, same team",
+             "- [LLMday](https://llmday.com): in-person LLM and AI conferences, same team",
+             "- [PLATFORMday](https://platformday.com): in-person platform engineering conferences, same team",
+             "- [Sponsor Conf42](%ssponsor): how to sponsor an event" % SITE,
+             "- [YouTube channel](https://www.youtube.com/@conf42): every Conf42 talk video",
+             "- [Speak at our events](https://cfp.ninja): open calls for papers", "",
              "## Upcoming events"] + [ev(e) for e in upcoming] + ["", "## Recent events"] + [ev(e) for e in recent]
     lines += ["", "## Blog", "- [All posts](%sblog): talk previews, conference roundups, sponsor keynotes, webinars" % SITE,
               "- [Every post as JSON](%sblog.json): title, Markdown URL, event, speakers, talk page, video, topics" % SITE,
@@ -679,8 +745,9 @@ def _talk_md(talk, event):
             role = " @ ".join(x for x in ((talk.get("JobTitle%d" % k) or "").strip(), (talk.get("Company%d" % k) or "").strip()) if x)
             people.append("[%s](%s%s)%s" % (name, SITE, generate_speaker_url(name), " (%s)" % role if role else ""))
     out = ["# %s" % (talk.get("Title") or "").strip(), "",
-           "A talk at [Conf42 %s %s](%s%s) by %s. Page: %s" % (event.get("name"), event.get("year"), SITE,
-                                                              event["short_url"].replace(".html", ""), " and ".join(people), url), ""]
+           "A talk at [Conf42 %s %s](%s%s) by %s, %s. Page: %s" % (event.get("name"), event.get("year"), SITE,
+                                                              event["short_url"].replace(".html", ""), " and ".join(people),
+                                                              long_date(event["date"]), url), ""]
     yid = _youtube_id(talk)
     released = event.get("released") and yid
     if released:
@@ -689,9 +756,24 @@ def _talk_md(talk, event):
     transcript = talk.get("transcript") if isinstance(talk.get("transcript"), dict) else {}
     if released and transcript.get("summary"):
         out += ["## Key takeaways", ""] + ["- %s" % x for x in transcript["summary"]] + [""]
+    out += ["## How to cite this talk", "", cite_line(talk, event), ""]
     if released and transcript.get("chunks"):
         out += ["## Transcript", "", re.sub(r"\s+", " ", " ".join((c.get("text") or "") for c in transcript["chunks"])).strip(), ""]
     return "\n".join(out)
+
+
+def long_date(d):
+    """December 3 2026 (the site's date format, generate.py's long_date filter)."""
+    return "%s %d %d" % (d.strftime("%B"), d.day, d.year)
+
+
+def cite_line(talk, event):
+    """Speaker(s), "Title", Conf42 <event> <year>, <date>. <URL> - the talk page and its .md twin print the same line."""
+    names = [n.strip() for n in (talk.get("Name1"), talk.get("Name2")) if (n or "").strip()]
+    who = " and ".join(names)
+    url = SITE + (talk.get("short_url") or "").replace(".html", "")
+    return '%s"%s", Conf42 %s %s, %s. %s' % (who + ", " if who else "", (talk.get("Title") or "").strip(),
+                                            event.get("name"), event.get("year"), long_date(event["date"]), url)
 
 
 def write_markdown(context, posts, base_folder):
@@ -777,6 +859,63 @@ def write_blog_index(context, posts, base_folder):
     with open(os.path.join(base_folder, "blog.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
     print("Writing out blog.json + blog.md (%d posts)" % len(out))
+
+
+def write_blog_search(posts, base_folder):
+    """/blog-search.json (AEO 2026-12-12): what /blog and its archive pages search, fetched on the first search, so
+    the HTML pages no longer carry every post. One short record per post, newest first."""
+    out = []
+    for p in posts:
+        linked = p.get("linked") or {}
+        talk, event = linked.get("talk"), linked.get("event")
+        img = p.get("ThumbnailPath") or "./assets/conf42/CONF42.QR.png"
+        if not re.match(r"^https?://", img):
+            img = "/" + re.sub(r"^\./", "", img).lstrip("/")
+        who = " & ".join(n.strip() for n in ((talk or {}).get("Name1"), (talk or {}).get("Name2")) if (n or "").strip())
+        rec = {"t": p.get("card_title") or p.get("Title"), "u": p.get("ExternalURL") or "/" + p["path"], "i": img,
+               "q": " | ".join(x for x in (p.get("Title"), p.get("Description"), p.get("Tags"), p.get("Event"), p.get("Sponsor"), who) if x).lower()}
+        if who:
+            rec["w"] = who
+        elif p.get("conf_pill"):
+            rec["p"] = p["conf_pill"]
+        if event and event.get("color"):
+            rec["c"] = event["color"]
+        out.append(rec)
+    with open(os.path.join(base_folder, "blog-search.json"), "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+    print("Writing out blog-search.json (%d posts)" % len(out))
+
+
+def blog_periods(posts, limit=200):
+    """The blog archive's pages: a year, or its quarters when the year has more than `limit` posts, or a quarter's
+    months when the quarter still has more. -> [{year, periods: [{slug, label, short, n, posts}]}], newest first."""
+    by_year = {}
+    for p in posts:
+        if p.get("ExternalURL"):
+            continue
+        by_year.setdefault(p["Date"].year, []).append(p)
+    years = []
+    for y in sorted(by_year, reverse=True):
+        periods = []
+        if len(by_year[y]) <= limit:
+            periods.append({"slug": str(y), "label": str(y), "short": "All", "posts": by_year[y]})
+        else:
+            for qn in (4, 3, 2, 1):
+                qp = [p for p in by_year[y] if (p["Date"].month - 1) // 3 + 1 == qn]
+                if not qp:
+                    continue
+                if len(qp) <= limit:
+                    periods.append({"slug": "%d-q%d" % (y, qn), "label": "Q%d %d" % (qn, y), "short": "Q%d" % qn, "posts": qp})
+                    continue
+                for mo in range(qn * 3, qn * 3 - 3, -1):
+                    mp = [p for p in qp if p["Date"].month == mo]
+                    if mp:
+                        name = datetime.date(y, mo, 1).strftime("%B")
+                        periods.append({"slug": "%d-%02d" % (y, mo), "label": "%s %d" % (name, y), "short": name[:3], "posts": mp})
+        for pd in periods:
+            pd["n"] = len(pd["posts"])
+        years.append({"year": y, "periods": periods})
+    return years
 
 
 def write_indexnow(posts, base_folder, today=None, lastmod=None):
