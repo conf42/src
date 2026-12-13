@@ -1,12 +1,16 @@
 # Sustainability with Performance & Resilience Testing
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Arun Kumar Dutta](https://www.conf42.com/speaker_Arun_Kumar_Dutta) (Associate Principal - Quality Engineering @ LTIMindtree). Page: https://www.conf42.com/Incident_Management_2024_Arun_Kumar_Dutta_8_sustainability_performance_resilience
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Arun Kumar Dutta](https://www.conf42.com/speaker_Arun_Kumar_Dutta) (Associate Principal - Quality Engineering @ LTIMindtree), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Arun_Kumar_Dutta_8_sustainability_performance_resilience
 
 Video: https://www.youtube.com/watch?v=YKeLn1AjTmo
 
 ## Abstract
 
 Sustainability is the need of the hour. Performance, and resilience testing assists in sustainability. I will discuss on how Performance & Resilience Testing can assist to improve Sustainability post Digital Transformation. Blog-https://testsigma.com/blog/sustainable-performance-resilience-testing/
+
+## How to cite this talk
+
+Arun Kumar Dutta, "Sustainability with Performance & Resilience Testing", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Arun_Kumar_Dutta_8_sustainability_performance_resilience
 
 ## Transcript
 

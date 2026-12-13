@@ -1,6 +1,6 @@
 # Strategic Framework for Successful Oracle Migrations to AWS: Navigating the Future
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Krishna Anumula](https://www.conf42.com/speaker_Krishna_Anumula) (Specialist- System Management @ LTIMindtree). Page: https://www.conf42.com/Machine_Learning_2025_Krishna_Anumula_oracle_migrations_aws
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Krishna Anumula](https://www.conf42.com/speaker_Krishna_Anumula) (Specialist- System Management @ LTIMindtree), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Krishna_Anumula_oracle_migrations_aws
 
 Video: https://www.youtube.com/watch?v=QZGuGcnRJUA
 
@@ -20,6 +20,10 @@ By leveraging key data points—such as how **62% of enterprises struggle with d
 By examining the **critical strategies for migration readiness**, including the benefits of **structured pre-migration assessments**, and showcasing **real-world examples of successful migrations**, this session will equip attendees to execute **seamless, efficient, and cost-effective database migrations to AWS**.
 Organizations that adopt these strategies are well-positioned to:
 - Gain a **competitive edge** - Drive **operational efficiency** - Foster **long-term technological transformation**
+
+## How to cite this talk
+
+Krishna Anumula, "Strategic Framework for Successful Oracle Migrations to AWS: Navigating the Future", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Krishna_Anumula_oracle_migrations_aws
 
 ## Transcript
 

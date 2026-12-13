@@ -1,6 +1,6 @@
 # Postmortem Culture at Google: How do we learn from failures and how can you too?
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Ramon Medrano Llamas](https://www.conf42.com/speaker_Ramon_Medrano_Llamas) (Senior Staff SRE @ Google). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Ramon_Medrano_Llamas_postmortem_culture_google
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Ramon Medrano Llamas](https://www.conf42.com/speaker_Ramon_Medrano_Llamas) (Senior Staff SRE @ Google), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Ramon_Medrano_Llamas_postmortem_culture_google
 
 Video: https://www.youtube.com/watch?v=qgHWzQ2zcqQ
 
@@ -19,6 +19,10 @@ Writing postmortems after incidents and outages is an essential part of Google's
 - Google has some review clubs, we have some postmortem of the month. I think it's interesting for socializing it and for other people to understand what failure modes a system has. How do we execute on action plans?
 
 - There are many more scenarios and many more angles for site reliability engineering. So we have these two books. The first one is the original SRE book, which covers the principles and the general practices. The second one, the workgroup, is an extension of the SRE.
+
+## How to cite this talk
+
+Ramon Medrano Llamas, "Postmortem Culture at Google: How do we learn from failures and how can you too?", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Ramon_Medrano_Llamas_postmortem_culture_google
 
 ## Transcript
 

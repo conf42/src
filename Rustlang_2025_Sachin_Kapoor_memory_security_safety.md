@@ -1,12 +1,16 @@
 # Building Zero Trust Security Infrastructure in Rust: Memory Safety Meets Network Security
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Sachin Kapoor](https://www.conf42.com/speaker_Sachin_Kapoor) (College of Technology, Pantnagar, India). Page: https://www.conf42.com/Rustlang_2025_Sachin_Kapoor_memory_security_safety
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Sachin Kapoor](https://www.conf42.com/speaker_Sachin_Kapoor) (College of Technology, Pantnagar, India), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Sachin_Kapoor_memory_security_safety
 
 Video: https://www.youtube.com/watch?v=QniXguUMaY0
 
 ## Abstract
 
 Why choose between security and speed? Rust's Zero Trust implementations crush traditional C++ solutions while eliminating memory bugs that cause 70% of security breaches. See how top companies build unhackable infrastructure with blazing performance
+
+## How to cite this talk
+
+Sachin Kapoor, "Building Zero Trust Security Infrastructure in Rust: Memory Safety Meets Network Security", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Sachin_Kapoor_memory_security_safety
 
 ## Transcript
 

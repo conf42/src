@@ -1,6 +1,6 @@
 # Reduce Toil by Improving Your Automation
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Mandi Walls](https://www.conf42.com/speaker_Mandi_Walls) (DevOps Advocate @ PagerDuty). Page: https://www.conf42.com/DevOps_2024_Mandi_Walls_improve_automation_reduce_toil
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Mandi Walls](https://www.conf42.com/speaker_Mandi_Walls) (DevOps Advocate @ PagerDuty), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Mandi_Walls_improve_automation_reduce_toil
 
 Video: https://www.youtube.com/watch?v=jbFxZZkhEvQ
 
@@ -23,6 +23,10 @@ Toil is a four-letter word. No one likes it, but it has to get done. You create 
 - You can also think about automating the tasks that you do most often or the stuff that takes the most time. And get yourself to the point where you figure out okay, we're going to get back x number of person hours every week by automation.
 
 - Starting on the left we have automation opportunities. The most common one is human initiated automation. This is automation that runs on its own in response to some environmental trigger. Not all of your tasks are going to reach all of these phases. If you want to talk about Pagerduty, we are always available.
+
+## How to cite this talk
+
+Mandi Walls, "Reduce Toil by Improving Your Automation", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Mandi_Walls_improve_automation_reduce_toil
 
 ## Transcript
 

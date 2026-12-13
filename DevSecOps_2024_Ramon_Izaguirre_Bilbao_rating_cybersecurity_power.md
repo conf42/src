@@ -1,12 +1,16 @@
 # Introducing the power of Rating in Cybersecurity
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Ramon Izaguirre Bilbao](https://www.conf42.com/speaker_Ramon_Izaguirre_Bilbao) (Founder & CEO @ Internet2.ai). Page: https://www.conf42.com/DevSecOps_2024_Ramon_Izaguirre_Bilbao_rating_cybersecurity_power
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Ramon Izaguirre Bilbao](https://www.conf42.com/speaker_Ramon_Izaguirre_Bilbao) (Founder & CEO @ Internet2.ai), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Ramon_Izaguirre_Bilbao_rating_cybersecurity_power
 
 Video: https://www.youtube.com/watch?v=8FZRHFqd3w4
 
 ## Abstract
 
 Never presented before at the time of writing. The idea is original, and the talk is about applying the power of rating to cybersecurity and its benefits, such as enhancing the security perimeter, getting closer to malicious attackers, and all the implications of embracing this approach. Really a disruptive talk.
+
+## How to cite this talk
+
+Ramon Izaguirre Bilbao, "Introducing the power of Rating in Cybersecurity", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Ramon_Izaguirre_Bilbao_rating_cybersecurity_power
 
 ## Transcript
 

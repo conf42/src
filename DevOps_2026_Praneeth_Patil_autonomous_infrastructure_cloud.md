@@ -1,12 +1,16 @@
 # From Reactive IaC to Autonomous Cloud Engineering: LLM-Driven Multi-Cloud Infrastructure for 2026 and Beyond
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Praneeth Patil](https://www.conf42.com/speaker_Praneeth_Patil) (Senior Staff Software Engineer - Product Software @ Equinix). Page: https://www.conf42.com/DevOps_2026_Praneeth_Patil_autonomous_infrastructure_cloud
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Praneeth Patil](https://www.conf42.com/speaker_Praneeth_Patil) (Senior Staff Software Engineer - Product Software @ Equinix), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Praneeth_Patil_autonomous_infrastructure_cloud
 
 Video: https://www.youtube.com/watch?v=b1x15aQI1U8
 
 ## Abstract
 
 Unlock the future of DevOps with autonomous LLM-driven cloud systems. Learn how AI agents gain real-time infrastructure awareness, prevent misconfigurations, and orchestrate multi-cloud environments—faster, safer, and smarter than ever before.
+
+## How to cite this talk
+
+Praneeth Patil, "From Reactive IaC to Autonomous Cloud Engineering: LLM-Driven Multi-Cloud Infrastructure for 2026 and Beyond", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Praneeth_Patil_autonomous_infrastructure_cloud
 
 ## Transcript
 

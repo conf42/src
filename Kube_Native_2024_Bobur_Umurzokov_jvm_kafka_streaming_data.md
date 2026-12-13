@@ -1,12 +1,16 @@
 # No JVM, no Kafka: Shape the future of streaming data pipelines
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Bobur Umurzokov](https://www.conf42.com/speaker_Bobur_Umurzokov) (Developer Relations Manager @ GlassFlow). Page: https://www.conf42.com/Kube_Native_2024_Bobur_Umurzokov_jvm_kafka_streaming_data
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Bobur Umurzokov](https://www.conf42.com/speaker_Bobur_Umurzokov) (Developer Relations Manager @ GlassFlow), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Bobur_Umurzokov_jvm_kafka_streaming_data
 
 Video: https://www.youtube.com/watch?v=I1Y5iEYwYOM
 
 ## Abstract
 
 Learn how to build streaming data pipelines with serverless infrastructure from day 1.
+
+## How to cite this talk
+
+Bobur Umurzokov, "No JVM, no Kafka: Shape the future of streaming data pipelines", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Bobur_Umurzokov_jvm_kafka_streaming_data
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Go-Powered Telecom BSS: Scaling Enterprise Solutions with Microservices, AI, and Cloud-Native Architecture
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Bhaskara Beeraka](https://www.conf42.com/speaker_Bhaskara_Beeraka) (Senior Developer @ American Family Insurance). Page: https://www.conf42.com/Golang_2025_Bhaskara_Beeraka_telecom_microservices_scaling
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Bhaskara Beeraka](https://www.conf42.com/speaker_Bhaskara_Beeraka) (Senior Developer @ American Family Insurance), April 3 2025. Page: https://www.conf42.com/Golang_2025_Bhaskara_Beeraka_telecom_microservices_scaling
 
 Video: https://www.youtube.com/watch?v=bBN4B1Vw4RA
 
 ## Abstract
 
 Discover how Go powers telecom systems handling millions of transactions hourly! Learn to build high-performance microservices and AI-driven BSS solutions that slash costs 40% while boosting scalability 3x. Real-world engineering insights with zero fluff.
+
+## How to cite this talk
+
+Bhaskara Beeraka, "Go-Powered Telecom BSS: Scaling Enterprise Solutions with Microservices, AI, and Cloud-Native Architecture", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Bhaskara_Beeraka_telecom_microservices_scaling
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # A Policy-as-Code Approach to RBAC Authorization
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Graziano Casto](https://www.conf42.com/speaker_Graziano_Casto) (Developer Relations Engineer @ Mia-Platform). Page: https://www.conf42.com/DevSecOps_2024_Graziano_Casto_policy_rbac_authorization
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Graziano Casto](https://www.conf42.com/speaker_Graziano_Casto) (Developer Relations Engineer @ Mia-Platform), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Graziano_Casto_policy_rbac_authorization
 
 Video: https://www.youtube.com/watch?v=OjgSHChzT4I
 
 ## Abstract
 
 The cloud-native landscape brings advantages but also new security challenges. Manual policy management risks breaches. Policy-as-Code uses code to define and manage policies, preventing violations. Learn to implement PaC with Rönd and Open Policy Agent to secure your APIs with RBAC authorization.
+
+## How to cite this talk
+
+Graziano Casto, "A Policy-as-Code Approach to RBAC Authorization", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Graziano_Casto_policy_rbac_authorization
 
 ## Transcript
 

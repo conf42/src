@@ -1,6 +1,6 @@
 # Reliability Nirvana
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Daniel Selans](https://www.conf42.com/speaker_Daniel_Selans) (Co-Founder @ Batch). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Daniel_Selans_reliability_nirvana
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Daniel Selans](https://www.conf42.com/speaker_Daniel_Selans) (Co-Founder @ Batch), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Daniel_Selans_reliability_nirvana
 
 Video: https://www.youtube.com/watch?v=3ZLBQ1iQP50
 
@@ -29,6 +29,10 @@ Learn what is involved in building and operating an event-driven distributed sys
 - You should totally start off with Martin Fowler's event driven. This article talks about the fact that event driven actually contains multiple different architectures. It's just a good overview really of event driven in general. But to get there you should probably spend a little bit more research and reading on this topic.
 
 - Do not rely on ordering. Create your system so that order doesn't really matter. That's like where item potency comes into play. High throughput observability is not really a thing yet. If you are thinking about going to event driven, come talk to me.
+
+## How to cite this talk
+
+Daniel Selans, "Reliability Nirvana", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Daniel_Selans_reliability_nirvana
 
 ## Transcript
 

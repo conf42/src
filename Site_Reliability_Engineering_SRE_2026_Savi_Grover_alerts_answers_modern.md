@@ -1,12 +1,16 @@
 # From Alerts to Answers: Modern SRE with Observability, AI, and Agentic Ops
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Savi Grover](https://www.conf42.com/speaker_Savi_Grover) (Site Reliability Engineer @ Tekskills Inc). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Savi_Grover_alerts_answers_modern
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Savi Grover](https://www.conf42.com/speaker_Savi_Grover) (Site Reliability Engineer @ Tekskills Inc), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Savi_Grover_alerts_answers_modern
 
 Video: https://www.youtube.com/watch?v=tTUOTjWv3tk
 
 ## Abstract
 
 Traditional monitoring tells us something is broken—modern observability tells us why. This talk explores how SRE teams can evolve from reactive alert handling to proactive reliability engineering using distributed tracing, golden signals, and AI-powered agents. We’ll discuss real-world patterns for reducing MTTR, eliminating alert fatigue, and using agent-based systems to triage incidents automatically in cloud-native environments.
+
+## How to cite this talk
+
+Savi Grover, "From Alerts to Answers: Modern SRE with Observability, AI, and Agentic Ops", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Savi_Grover_alerts_answers_modern
 
 ## Transcript
 

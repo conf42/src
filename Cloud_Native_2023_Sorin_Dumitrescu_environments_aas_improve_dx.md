@@ -1,6 +1,6 @@
 # Environments as a Service: Increase developer productivity and improve DX
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Sorin Dumitrescu](https://www.conf42.com/speaker_Sorin_Dumitrescu) (VP of Engineering @ Bunnyshell). Page: https://www.conf42.com/Cloud_Native_2023_Sorin_Dumitrescu_environments_aas_improve_dx
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Sorin Dumitrescu](https://www.conf42.com/speaker_Sorin_Dumitrescu) (VP of Engineering @ Bunnyshell), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Sorin_Dumitrescu_environments_aas_improve_dx
 
 Video: https://www.youtube.com/watch?v=zSb2KiDKtZY
 
@@ -19,6 +19,10 @@ Environment as a Service (EaaS) is about giving developers the ability to spin u
 - To demonstrate the value of environment as a service, I will next deploy an application starting from a Docker compose file. Afterwards I will start a development session to demonstrate how it actually works.
 
 - With environment as a service, you can have real production like environments for development, for staging, for UAT. The concept can truly revolutionize how engineering teams work. I hope you found the demo clarifying and things are much more clear for you now.
+
+## How to cite this talk
+
+Sorin Dumitrescu, "Environments as a Service: Increase developer productivity and improve DX", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Sorin_Dumitrescu_environments_aas_improve_dx
 
 ## Transcript
 

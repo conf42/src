@@ -1,6 +1,6 @@
 # Top 13 best security practices for Azure
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Radu Vunvulea](https://www.conf42.com/speaker_Radu_Vunvulea) (Group Head of Cloud @ Endava). Page: https://www.conf42.com/DevSecOps_2022_Radu_Vunvulea_top_13_security_practices_azure
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Radu Vunvulea](https://www.conf42.com/speaker_Radu_Vunvulea) (Group Head of Cloud @ Endava), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Radu_Vunvulea_top_13_security_practices_azure
 
 Video: https://www.youtube.com/watch?v=z_rNQnU1xnU
 
@@ -23,6 +23,10 @@ Security nowadays is just a buzzword. Even so, by joining this session, we disco
 - Application configuration is very sensitive. It can reveal a lot about how you are building the application. Key and secrets different from application settings is very very important. Storage desk management is one of the primary. things that is part of all cloud services of all Microsoft Azure.
 
 - Column level encryption is another core service of Azure Sql. Microsoft Defender for cloud gives us the ability to do active scanning of our cloud infrastructure. We are moving, we are externalized that security layer of building internally to an external service. The benefit? We can focus more on the business.
+
+## How to cite this talk
+
+Radu Vunvulea, "Top 13 best security practices for Azure", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Radu_Vunvulea_top_13_security_practices_azure
 
 ## Transcript
 

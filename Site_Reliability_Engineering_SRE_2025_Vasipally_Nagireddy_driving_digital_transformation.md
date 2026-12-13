@@ -1,12 +1,16 @@
 # Driving Digital Transformation: Using Oracle Tech for E-Governance & Digital Inclusion in Rural Areas
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Vasipally Nagireddy](https://www.conf42.com/speaker_Vasipally_Nagireddy) (Principal Consultant @ Creoal + SMX). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vasipally_Nagireddy_driving_digital_transformation
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Vasipally Nagireddy](https://www.conf42.com/speaker_Vasipally_Nagireddy) (Principal Consultant @ Creoal + SMX), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vasipally_Nagireddy_driving_digital_transformation
 
 Video: https://www.youtube.com/watch?v=33V4brj0bQo
 
 ## Abstract
 
 Explore how Oracle technologies bridge the digital divide through e-governance, transforming rural communities. From enhancing healthcare and agriculture to improving administration, innovative strategies drive digital inclusion and empower underserved populations for a brighter future!
+
+## How to cite this talk
+
+Vasipally Nagireddy, "Driving Digital Transformation: Using Oracle Tech for E-Governance & Digital Inclusion in Rural Areas", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vasipally_Nagireddy_driving_digital_transformation
 
 ## Transcript
 

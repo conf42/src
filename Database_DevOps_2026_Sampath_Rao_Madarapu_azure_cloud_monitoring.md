@@ -1,6 +1,6 @@
 # AI Assisted Azure Ops with Copilot for Diagnostics and Resource Control
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Sampath Rao Madarapu](https://www.conf42.com/speaker_Sampath_Rao_Madarapu) (Sr Technical Advisor @ Microsoft). Page: https://www.conf42.com/Database_DevOps_2026_Sampath_Rao_Madarapu_azure_cloud_monitoring
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Sampath Rao Madarapu](https://www.conf42.com/speaker_Sampath_Rao_Madarapu) (Sr Technical Advisor @ Microsoft), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Sampath_Rao_Madarapu_azure_cloud_monitoring
 
 Video: https://www.youtube.com/watch?v=BlRzRJs1SEc
 
@@ -15,6 +15,10 @@ Behind this capability is an architecture that combines Large Language Models wi
 The session will also highlight the role of engineers and technical advisors who contribute to Copilot’s diagnostic intelligence by validating telemetry mappings, reviewing system behavior, and building trusted troubleshooting guidance. Their input ensures that AI driven recommendations remain accurate, transparent, and operationally reliable.
 
 Attendees will gain insight into how AI assisted operations can support DevOps and database teams by improving troubleshooting workflows, strengthening observability, and enabling more responsive cloud governance in Azure environments.
+
+## How to cite this talk
+
+Sampath Rao Madarapu, "AI Assisted Azure Ops with Copilot for Diagnostics and Resource Control", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Sampath_Rao_Madarapu_azure_cloud_monitoring
 
 ## Transcript
 

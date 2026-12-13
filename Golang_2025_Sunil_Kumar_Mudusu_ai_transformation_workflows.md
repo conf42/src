@@ -1,12 +1,16 @@
 # Optimizing Data Transformation with Golang in AI Workflows
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Sunil Kumar Mudusu](https://www.conf42.com/speaker_Sunil_Kumar_Mudusu) (Lead AI Engineer/Data Engineer @ Church Mutual Insurance Company). Page: https://www.conf42.com/Golang_2025_Sunil_Kumar_Mudusu_ai_transformation_workflows
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Sunil Kumar Mudusu](https://www.conf42.com/speaker_Sunil_Kumar_Mudusu) (Lead AI Engineer/Data Engineer @ Church Mutual Insurance Company), April 3 2025. Page: https://www.conf42.com/Golang_2025_Sunil_Kumar_Mudusu_ai_transformation_workflows
 
 Video: https://www.youtube.com/watch?v=6epPhwd1PH8
 
 ## Abstract
 
 power of Golang to streamline data transformation in AI workflows. With its high-performance concurrency and speed, Golang accelerates the preprocessing of large datasets, enabling faster, more efficient AI model training and real-time data processing boosting productivity.
+
+## How to cite this talk
+
+Sunil Kumar Mudusu, "Optimizing Data Transformation with Golang in AI Workflows", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Sunil_Kumar_Mudusu_ai_transformation_workflows
 
 ## Transcript
 

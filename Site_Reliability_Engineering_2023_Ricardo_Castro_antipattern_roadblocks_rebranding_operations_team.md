@@ -1,6 +1,6 @@
 # Overcoming SRE Anti-Pattern Roadblocks: Rebranding the Operations Team
 
-A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Ricardo Castro](https://www.conf42.com/speaker_Ricardo_Castro) (Founder & CTO @ FanDuel/Blip.pt). Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Ricardo_Castro_antipattern_roadblocks_rebranding_operations_team
+A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Ricardo Castro](https://www.conf42.com/speaker_Ricardo_Castro) (Founder & CTO @ FanDuel/Blip.pt), May 4 2023. Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Ricardo_Castro_antipattern_roadblocks_rebranding_operations_team
 
 Video: https://www.youtube.com/watch?v=0VHIgUMXwTw
 
@@ -19,6 +19,10 @@ This talk will detail the anti-pattern where traditional operations are rebrande
 - When an operations team is rebranded to SRE, but little else changes. How can we fix this? First and foremost, we have to educate ourselves. Always a good idea is to invest in observability.
 
 - So a brief summary of what we discussed today. We saw the why of SRE, saw its origins and what it looks like today. Antipattern are a problem for our industry. And at the end, we just saw that SRE can have monitor patterns. I hope this was informative for you guys.
+
+## How to cite this talk
+
+Ricardo Castro, "Overcoming SRE Anti-Pattern Roadblocks: Rebranding the Operations Team", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Ricardo_Castro_antipattern_roadblocks_rebranding_operations_team
 
 ## Transcript
 

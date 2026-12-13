@@ -1,12 +1,16 @@
 # Revolutionizing Infrastructure Management: The Future of GitOps in Modern DevOps
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Kowshik Sakinala](https://www.conf42.com/speaker_Kowshik_Sakinala) (California State University Fullerton). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Kowshik_Sakinala_revolutionizing_infrastructure_management
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Kowshik Sakinala](https://www.conf42.com/speaker_Kowshik_Sakinala) (California State University Fullerton), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Kowshik_Sakinala_revolutionizing_infrastructure_management
 
 Video: https://www.youtube.com/watch?v=dfIBtaoXG5M
 
 ## Abstract
 
 Unlock the future of DevOps with GitOps! Automate infrastructure management, streamline deployment, and boost system reliability. See how top companies use GitOps to transform workflows and deliver software faster & more efficiently. Don’t miss out on this game-changing approach!
+
+## How to cite this talk
+
+Kowshik Sakinala, "Revolutionizing Infrastructure Management: The Future of GitOps in Modern DevOps", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Kowshik_Sakinala_revolutionizing_infrastructure_management
 
 ## Transcript
 

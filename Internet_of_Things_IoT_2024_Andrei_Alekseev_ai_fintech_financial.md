@@ -1,12 +1,16 @@
 # Innovating FinTech: Leveraging AI for Transformative Financial Solutions
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Andrei Alekseev](https://www.conf42.com/speaker_Andrei_Alekseev) (CMO @ Weltrade). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Andrei_Alekseev_ai_fintech_financial
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Andrei Alekseev](https://www.conf42.com/speaker_Andrei_Alekseev) (CMO @ Weltrade), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Andrei_Alekseev_ai_fintech_financial
 
 Video: https://www.youtube.com/watch?v=QpsWvs4rnR8
 
 ## Abstract
 
 Discover how AI is revolutionizing FinTech! Join Andrei Alekseev as he shares cutting-edge AI strategies that are transforming marketing, customer service, and financial operations.
+
+## How to cite this talk
+
+Andrei Alekseev, "Innovating FinTech: Leveraging AI for Transformative Financial Solutions", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Andrei_Alekseev_ai_fintech_financial
 
 ## Transcript
 

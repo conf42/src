@@ -1,6 +1,6 @@
 # A Product Manager’s Take on the “AI-fication” in the World of Fintech
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Adhikar Babu](https://www.conf42.com/speaker_Adhikar_Babu) (Senior Product Manager @ Worldpay). Page: https://www.conf42.com/Machine_Learning_2024_Adhikar_Babu_product_manager_aification
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Adhikar Babu](https://www.conf42.com/speaker_Adhikar_Babu) (Senior Product Manager @ Worldpay), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Adhikar_Babu_product_manager_aification
 
 Video: https://www.youtube.com/watch?v=39lxJEWFf1U
 
@@ -19,6 +19,10 @@ Artificial intelligence is revolutionizing fintech, reshaping online payment met
 - With AI, there are certain challenges. The AI hallucinations are real, are a problem. Second is the data integrity or the data quality. Third is governance controls in terms of monitoring what AI can and cannot do. Fourth is overengineering. AI should be a means to a problem and not the opposite way.
 
 - I thank you for taking this time to hear my talk. You can find me on X or Twitter or you can just do message me on LinkedIn. Thanks for your time.
+
+## How to cite this talk
+
+Adhikar Babu, "A Product Manager’s Take on the “AI-fication” in the World of Fintech", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Adhikar_Babu_product_manager_aification
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Building Bulletproof Pipelines: How Security as Code Transforms Platform Engineering at Scale
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Naresh Yelkoti](https://www.conf42.com/speaker_Naresh_Yelkoti) (Sr. Information Security engineer @ U.S. Bank). Page: https://www.conf42.com/Platform_Engineering_2025_Naresh_Yelkoti_transforms_code_bulletproof
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Naresh Yelkoti](https://www.conf42.com/speaker_Naresh_Yelkoti) (Sr. Information Security engineer @ U.S. Bank), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Naresh_Yelkoti_transforms_code_bulletproof
 
 Video: https://www.youtube.com/watch?v=B3JDyvm4ARs
 
 ## Abstract
 
 Stop firefighting security! Learn how Fortune 500 teams slash vulnerabilities 65% while shipping 50% faster using Security as Code. Live demos: serverless scanning, IaC validation, secrets detection. Walk away with blueprints that cut security costs 35% in year one.
+
+## How to cite this talk
+
+Naresh Yelkoti, "Building Bulletproof Pipelines: How Security as Code Transforms Platform Engineering at Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Naresh_Yelkoti_transforms_code_bulletproof
 
 ## Transcript
 

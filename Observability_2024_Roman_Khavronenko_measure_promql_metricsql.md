@@ -1,6 +1,6 @@
 # How to Measure PromQL / MetricsQL Expression Complexity
 
-A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Roman Khavronenko](https://www.conf42.com/speaker_Roman_Khavronenko) (Co-Founder @ VictoriaMetrics). Page: https://www.conf42.com/Observability_2024_Roman_Khavronenko_measure_promql_metricsql
+A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Roman Khavronenko](https://www.conf42.com/speaker_Roman_Khavronenko) (Co-Founder @ VictoriaMetrics), June 13 2024. Page: https://www.conf42.com/Observability_2024_Roman_Khavronenko_measure_promql_metricsql
 
 Video: https://www.youtube.com/watch?v=lDyxBqoC_ww
 
@@ -19,6 +19,10 @@ Dive into the complexities of PromQL/MetricsQL expressions with Roman! Learn abo
 - Victoria metrics provide a set of optimizations and instruments which will help you to understand and to understand complexity of the query and improve its performance. With query trace you can understand exactly what's happening when you execute the query. This will tremendously reduce the amount of resources your time series database need to have.
 
 - You can find more information in this additional materials if you scan the QR code. You will go to the slides of this presentation and all links there will be available for you. I will be happy to answer any questions if you will have them.
+
+## How to cite this talk
+
+Roman Khavronenko, "How to Measure PromQL / MetricsQL Expression Complexity", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Roman_Khavronenko_measure_promql_metricsql
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Scaling Kafka on Kubernetes: Cloud-Native Streaming for 100,000+ Messages Per Second
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Shalini Katyayani Koney](https://www.conf42.com/speaker_Shalini_Katyayani_Koney) (Senior Engineering Manager @ Walmart). Page: https://www.conf42.com/Kube_Native_2025_Shalini_Katyayani_Koney_kafka_streaming_scalable
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Shalini Katyayani Koney](https://www.conf42.com/speaker_Shalini_Katyayani_Koney) (Senior Engineering Manager @ Walmart), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Shalini_Katyayani_Koney_kafka_streaming_scalable
 
 Video: https://www.youtube.com/watch?v=2JiR_gJ5fHg
 
 ## Abstract
 
 Transform your Kafka deployments with proven Kubernetes patterns that deliver million+ msg/sec throughput! Learn StatefulSet optimization, pod autoscaling, and GitOps workflows that slash deployment time while maintaining sub-50ms latency. Real-world strategies for production streaming at scale.
+
+## How to cite this talk
+
+Shalini Katyayani Koney, "Scaling Kafka on Kubernetes: Cloud-Native Streaming for 100,000+ Messages Per Second", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Shalini_Katyayani_Koney_kafka_streaming_scalable
 
 ## Transcript
 

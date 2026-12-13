@@ -1,12 +1,16 @@
 # Unlocking the Cosmos: Revolutionizing Data Engineering for Space Exploration
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Siddhartha Parimi](https://www.conf42.com/speaker_Siddhartha_Parimi) (Product Manager at Dell Technologies). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Siddhartha_Parimi_unlocking_cosmos_revolutionizing
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Siddhartha Parimi](https://www.conf42.com/speaker_Siddhartha_Parimi) (Product Manager at Dell Technologies), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Siddhartha_Parimi_unlocking_cosmos_revolutionizing
 
 Video: https://www.youtube.com/watch?v=Xnr0ut5v9Sk
 
 ## Abstract
 
 Cutting-edge data engineering is transforming space exploration! By managing vast data streams and using quantum computing & real-time processing, it's powering missions like the James Webb Space Telescope and driving the $423.8B space economy forward. Explore these groundbreaking innovations!
+
+## How to cite this talk
+
+Siddhartha Parimi, "Unlocking the Cosmos: Revolutionizing Data Engineering for Space Exploration", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Siddhartha_Parimi_unlocking_cosmos_revolutionizing
 
 ## Transcript
 

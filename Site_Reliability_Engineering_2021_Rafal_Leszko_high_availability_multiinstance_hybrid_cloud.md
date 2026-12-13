@@ -1,6 +1,6 @@
 # 5 Levels of High Availability: from Multi-instance to Hybrid Cloud
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Rafal Leszko](https://www.conf42.com/speaker_Rafal_Leszko) (Cloud-Native Tech Lead @ Hazelcast). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Rafal_Leszko_high_availability_multiinstance_hybrid_cloud
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Rafal Leszko](https://www.conf42.com/speaker_Rafal_Leszko) (Cloud-Native Tech Lead @ Hazelcast), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Rafal_Leszko_high_availability_multiinstance_hybrid_cloud
 
 Video: https://www.youtube.com/watch?v=N_JC8aX3h9g
 
@@ -38,6 +38,10 @@ In this session you'll learn:
 - Multicloud means that if a cloud provider is down, the system is still available. The main reasons for going multicloud is like avoiding vendor lock in. Also, sometimes it's also about low latency.
 
 - Hybrid cloud means if all cloud providers are down, your system will still be available. There are different reasons for hybrid cloud. It's usually about data requirements, regulations, data security. And it's also sometimes about cost reduction.
+
+## How to cite this talk
+
+Rafal Leszko, "5 Levels of High Availability: from Multi-instance to Hybrid Cloud", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Rafal_Leszko_high_availability_multiinstance_hybrid_cloud
 
 ## Transcript
 

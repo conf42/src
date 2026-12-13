@@ -1,12 +1,16 @@
 # Python packaging for busy people
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Dmitriy Volkov](https://www.conf42.com/speaker_Dmitriy_Volkov) (AI Cyber Evals Lead @ Palisade Research). Page: https://www.conf42.com/Python_2025_Dmitriy_Volkov_packaging_busy_people
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Dmitriy Volkov](https://www.conf42.com/speaker_Dmitriy_Volkov) (AI Cyber Evals Lead @ Palisade Research), February 6 2025. Page: https://www.conf42.com/Python_2025_Dmitriy_Volkov_packaging_busy_people
 
 Video: https://www.youtube.com/watch?v=YD6S68UqGyc
 
 ## Abstract
 
 Dive into Python’s peculiar packaging woes, the breakthrough of a GIL-free future, and how AI is turbocharging CPython. This talk unpacks challenges, showcases innovations, and explores how Python is gearing up to stay the dominant programming language for decades to come.
+
+## How to cite this talk
+
+Dmitriy Volkov, "Python packaging for busy people", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Dmitriy_Volkov_packaging_busy_people
 
 ## Transcript
 

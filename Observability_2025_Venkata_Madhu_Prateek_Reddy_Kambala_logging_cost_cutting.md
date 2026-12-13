@@ -1,12 +1,16 @@
 # Logging in the Age of Cost-Cutting: Smart Strategies to Reduce Bills
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Venkata Madhu Prateek Reddy Kambala](https://www.conf42.com/speaker_Venkata_Madhu_Prateek_Reddy_Kambala) (Senior DevOps Engineer @ Synapsis). Page: https://www.conf42.com/Observability_2025_Venkata_Madhu_Prateek_Reddy_Kambala_logging_cost_cutting
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Venkata Madhu Prateek Reddy Kambala](https://www.conf42.com/speaker_Venkata_Madhu_Prateek_Reddy_Kambala) (Senior DevOps Engineer @ Synapsis), June 5 2025. Page: https://www.conf42.com/Observability_2025_Venkata_Madhu_Prateek_Reddy_Kambala_logging_cost_cutting
 
 Video: https://www.youtube.com/watch?v=IVC8lfsO244
 
 ## Abstract
 
 As organizations adopt cloud-native architectures, logging costs have surged due to escalating data volumes, vendor pricing models, and inefficient practices. This paper examines the root causes of rising logging expenses (e.g., unstructured data, over-retention) and presents a framework for cost optimization without compromising observability. We evaluate three key strategies: (1) sampling (head- and tail-based) to reduce volume, (2) filtering to eliminate low-value logs (e.g., health checks), and (3) tiered storage (hot/cold) to align retention with access needs. Furthermore, we compare open-source alternatives (Grafana Loki, SigNoz) to commercial solutions (Datadog, Elastic Cloud), highlighting trade-offs in cost, scalability, and functionality. A case study demonstrates how structured logging and pipeline optimizations reduced costs by 60% for a mid-sized enterprise. The paper concludes with best practices for implementing these strategies, emphasizing the importance of context-aware logging and vendor-agnostic tooling. This work provides actionable insights for engineering teams seeking to balance cost efficiency with diagnostic capability in distributed systems.
+
+## How to cite this talk
+
+Venkata Madhu Prateek Reddy Kambala, "Logging in the Age of Cost-Cutting: Smart Strategies to Reduce Bills", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Venkata_Madhu_Prateek_Reddy_Kambala_logging_cost_cutting
 
 ## Transcript
 

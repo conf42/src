@@ -1,12 +1,16 @@
 # Beyond Prediction: How Generative AI is Revolutionizing Business Intelligence in Cloud ERP Ecosystems
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Pavan Kumar Bollineni](https://www.conf42.com/speaker_Pavan_Kumar_Bollineni) (Manager @ Deloitte). Page: https://www.conf42.com/Machine_Learning_2025_Pavan_Kumar_Bollineni_cloud_erp
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Pavan Kumar Bollineni](https://www.conf42.com/speaker_Pavan_Kumar_Bollineni) (Manager @ Deloitte), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Pavan_Kumar_Bollineni_cloud_erp
 
 Video: https://www.youtube.com/watch?v=345dp7yeqo8
 
 ## Abstract
 
 Discover how Generative AI transforms ERP analytics with proven results in inventory savings, better forecasting, and cost reduction. Get the exact framework for rapid ROI that's revolutionizing business intelligence forever.
+
+## How to cite this talk
+
+Pavan Kumar Bollineni, "Beyond Prediction: How Generative AI is Revolutionizing Business Intelligence in Cloud ERP Ecosystems", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Pavan_Kumar_Bollineni_cloud_erp
 
 ## Transcript
 

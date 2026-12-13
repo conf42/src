@@ -1,6 +1,6 @@
 # Get maximum benefit from zero-cost abstractions
 
-A talk at [Conf42 Rustlang 2022](https://www.conf42.com/rustlang2022) by [Tim McNamara](https://www.conf42.com/speaker_Tim_McNamara) (Senior Software Engineer @ AWS). Page: https://www.conf42.com/Rustlang_2022_Tim_McNamara_maximum_benefit_zerocost_abstractions
+A talk at [Conf42 Rustlang 2022](https://www.conf42.com/rustlang2022) by [Tim McNamara](https://www.conf42.com/speaker_Tim_McNamara) (Senior Software Engineer @ AWS), September 1 2022. Page: https://www.conf42.com/Rustlang_2022_Tim_McNamara_maximum_benefit_zerocost_abstractions
 
 Video: https://www.youtube.com/watch?v=2Py4tQWBrkg
 
@@ -60,6 +60,10 @@ There are a few ways to polymorphism in Rust. Generics and trait objects are wel
 - There are very few traits inside the rust standard library that have more than one method that you need to implement. To make it smoother, there is a crate calledenum dispatch which takes a lot of that pain away. It's much, much faster.
 
 - That's everything that I have for you today. You are very welcome to say hi in the comments. Hit me up on Twitter and let's see where we can go. Take care.
+
+## How to cite this talk
+
+Tim McNamara, "Get maximum benefit from zero-cost abstractions", Conf42 Rustlang 2022, September 1 2022. https://www.conf42.com/Rustlang_2022_Tim_McNamara_maximum_benefit_zerocost_abstractions
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Chaos multi-domain scenarios and its business impacts
 
-A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Tejendra Bhandari](https://www.conf42.com/speaker_Tejendra_Bhandari) (Cloud security architect @ Nokia). Page: https://www.conf42.com/Chaos_Engineering_2024_Tejendra_Bhandari_multidomain_scenarios
+A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Tejendra Bhandari](https://www.conf42.com/speaker_Tejendra_Bhandari) (Cloud security architect @ Nokia), February 15 2024. Page: https://www.conf42.com/Chaos_Engineering_2024_Tejendra_Bhandari_multidomain_scenarios
 
 Video: https://www.youtube.com/watch?v=Re9sA6aW5iE
 
@@ -17,6 +17,10 @@ Multi-domain impacts of chaos theory and its implementation are currently the re
 - The use cases could be from open source use cases, from your learning use cases. There would be multiple ways you can try these experiments and create a value using these experiments. Which open source or which license cases tool would be helpful for me or for my organization? It solely solely depend upon your experiments.
 
 - A prediction of these experiments and outcomes will help you to reduce the outages and issues which you are facing in your landscapes of chaos engineering. Revenue realization is the most important part. converting your use cases into revenues. Easy use for any user across organization which can take your chaos engineering experiments without any pain.
+
+## How to cite this talk
+
+Tejendra Bhandari, "Chaos multi-domain scenarios and its business impacts", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Tejendra_Bhandari_multidomain_scenarios
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Tackling Flaky Tests: Strategies for Reliability in Continuous Testing
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Mike Morgan](https://www.conf42.com/speaker_Mike_Morgan) (Solutions Architect @ Buildkite). Page: https://www.conf42.com/DevOps_2025_Mike_Morgan_testing_flaky_strategies
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Mike Morgan](https://www.conf42.com/speaker_Mike_Morgan) (Solutions Architect @ Buildkite), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Mike_Morgan_testing_flaky_strategies
 
 Video: https://www.youtube.com/watch?v=gO0KPdrT-eE
 
 ## Abstract
 
 Flaky tests disrupt CI/CD, causing unreliable results and slowing pipelines. Join this session to learn how to identify, isolate, and eliminate them. Discover techniques to diagnose root causes, boost test reliability, and improve software delivery quality.
+
+## How to cite this talk
+
+Mike Morgan, "Tackling Flaky Tests: Strategies for Reliability in Continuous Testing", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Mike_Morgan_testing_flaky_strategies
 
 ## Transcript
 

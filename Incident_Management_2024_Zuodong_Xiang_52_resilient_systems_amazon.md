@@ -1,12 +1,16 @@
 # What can possibly go wrong: lessons in building resilient systems at Amazon and Meta
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Zuodong Xiang](https://www.conf42.com/speaker_Zuodong_Xiang). Page: https://www.conf42.com/Incident_Management_2024_Zuodong_Xiang_52_resilient_systems_amazon
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Zuodong Xiang](https://www.conf42.com/speaker_Zuodong_Xiang), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Zuodong_Xiang_52_resilient_systems_amazon
 
 Video: https://www.youtube.com/watch?v=gMyrTQ3QAUI
 
 ## Abstract
 
 In an ideal world, you wouldn't want a pager waking you, your dog, or your neighbors in the middle of the night! How could this have been handled differently? Drawing from real-life experiences, this talk will share valuable lessons to help keep those late-night pager alerts at bay
+
+## How to cite this talk
+
+Zuodong Xiang, "What can possibly go wrong: lessons in building resilient systems at Amazon and Meta", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Zuodong_Xiang_52_resilient_systems_amazon
 
 ## Transcript
 

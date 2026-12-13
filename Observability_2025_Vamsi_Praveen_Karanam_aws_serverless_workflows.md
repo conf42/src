@@ -1,12 +1,16 @@
 # AI-Driven Observability for Massive AWS Serverless Workflows
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Vamsi Praveen Karanam](https://www.conf42.com/speaker_Vamsi_Praveen_Karanam) (Software Development Engineer @ Amazon). Page: https://www.conf42.com/Observability_2025_Vamsi_Praveen_Karanam_aws_serverless_workflows
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Vamsi Praveen Karanam](https://www.conf42.com/speaker_Vamsi_Praveen_Karanam) (Software Development Engineer @ Amazon), June 5 2025. Page: https://www.conf42.com/Observability_2025_Vamsi_Praveen_Karanam_aws_serverless_workflows
 
 Video: https://www.youtube.com/watch?v=7wmZsEkiYII
 
 ## Abstract
 
 When a Step Functions fan-out unleashes thousands of Lambdas, cost spikes, latency cliffs, and tracing gaps follow. By streaming telemetry into a SageMaker-hosted graph neural network, you can pinpoint hot branches in real time and let AI auto-tune chunk sizes to keep SLOs and budgets safe.
+
+## How to cite this talk
+
+Vamsi Praveen Karanam, "AI-Driven Observability for Massive AWS Serverless Workflows", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Vamsi_Praveen_Karanam_aws_serverless_workflows
 
 ## Transcript
 

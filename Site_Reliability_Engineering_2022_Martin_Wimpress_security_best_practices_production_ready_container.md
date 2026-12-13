@@ -1,6 +1,6 @@
 # 5 Security Best Practices For Production Ready Containers
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Martin Wimpress](https://www.conf42.com/speaker_Martin_Wimpress) (Senior Director, Developer Community Relations @ Slim.ai). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Martin_Wimpress_security_best_practices_production_ready_container
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Martin Wimpress](https://www.conf42.com/speaker_Martin_Wimpress) (Senior Director, Developer Community Relations @ Slim.ai), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Martin_Wimpress_security_best_practices_production_ready_container
 
 Video: https://www.youtube.com/watch?v=TDm-EN_afuY
 
@@ -15,6 +15,10 @@ No developer wants to be part of the morning news due to a security breach, but 
 - Docker builds can be slow, so we use layer caching to reuse build steps from prior builds. Caching can lead to insecure images for most Docker file commands. Using docker build pulls no cache to ensure you have all the security updates. Knowing what's inside your container is critical to securing your software supply chain.
 
 - Docker slim is a free and open source software available from GitHub. It can automatically optimize your containers. Slimmed containers can be up to 30 times smaller than fat containers. Has Slimming also improved the vulnerability assessment? Let's find out.
+
+## How to cite this talk
+
+Martin Wimpress, "5 Security Best Practices For Production Ready Containers", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Martin_Wimpress_security_best_practices_production_ready_container
 
 ## Transcript
 

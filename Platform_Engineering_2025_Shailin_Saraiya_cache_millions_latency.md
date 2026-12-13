@@ -1,12 +1,16 @@
 # Building Self-Healing Cache Infrastructure: How Platform Engineering Reduced Latency by 83% While Scaling to Millions
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Shailin Saraiya](https://www.conf42.com/speaker_Shailin_Saraiya) (Senior Software Engineering Manager @ Roku). Page: https://www.conf42.com/Platform_Engineering_2025_Shailin_Saraiya_cache_millions_latency
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Shailin Saraiya](https://www.conf42.com/speaker_Shailin_Saraiya) (Senior Software Engineering Manager @ Roku), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Shailin_Saraiya_cache_millions_latency
 
 Video: https://www.youtube.com/watch?v=HgmBVS06BDc
 
 ## Abstract
 
 Transform your platform with caching that thinks for itself! 83% latency drop, 6.5x user growth, 97% hit rates—all automated. Get the blueprints for self-healing infrastructure that eliminates toil and empowers developers. Production-proven strategies revealed
+
+## How to cite this talk
+
+Shailin Saraiya, "Building Self-Healing Cache Infrastructure: How Platform Engineering Reduced Latency by 83% While Scaling to Millions", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Shailin_Saraiya_cache_millions_latency
 
 ## Transcript
 

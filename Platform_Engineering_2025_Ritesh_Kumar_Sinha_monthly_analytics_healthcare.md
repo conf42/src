@@ -1,12 +1,16 @@
 # Platform Engineering at Scale: Building Cloud-Native Data Infrastructure for 140TB Monthly Healthcare Analytics
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Ritesh Kumar Sinha](https://www.conf42.com/speaker_Ritesh_Kumar_Sinha) (Associate Vice President - Relationship Management @ Kotak Mahindra Bank). Page: https://www.conf42.com/Platform_Engineering_2025_Ritesh_Kumar_Sinha_monthly_analytics_healthcare
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Ritesh Kumar Sinha](https://www.conf42.com/speaker_Ritesh_Kumar_Sinha) (Associate Vice President - Relationship Management @ Kotak Mahindra Bank), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Ritesh_Kumar_Sinha_monthly_analytics_healthcare
 
 Video: https://www.youtube.com/watch?v=ZbLYt21GGWA
 
 ## Abstract
 
 From 12-hour queries to 2.4 hours. From 15TB to 140TB monthly. $2.3M saved. See how platform engineering transformed a Fortune 500's healthcare data chaos into a self-service powerhouse that accelerated drug discovery by 4.2 months per compound. Real metrics, real impact.
+
+## How to cite this talk
+
+Ritesh Kumar Sinha, "Platform Engineering at Scale: Building Cloud-Native Data Infrastructure for 140TB Monthly Healthcare Analytics", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Ritesh_Kumar_Sinha_monthly_analytics_healthcare
 
 ## Transcript
 

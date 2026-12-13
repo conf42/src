@@ -1,6 +1,6 @@
 # Artificial Intelligence through the ages
 
-A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Vasco Veloso](https://www.conf42.com/speaker_Vasco_Veloso) (Senior Software Engineer @ ING Bank). Page: https://www.conf42.com/Machine_Learning_2022_Vasco_Veloso_ai_through_the_ages
+A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Vasco Veloso](https://www.conf42.com/speaker_Vasco_Veloso) (Senior Software Engineer @ ING Bank), May 19 2022. Page: https://www.conf42.com/Machine_Learning_2022_Vasco_Veloso_ai_through_the_ages
 
 Video: https://www.youtube.com/watch?v=ccE6gL2StMo
 
@@ -27,6 +27,10 @@ Everyone who is curious about Artificial Intelligence should attend. It does not
 - Are our algorithms fair? Let's ask ourselves if the models we are building are fair. Here are some examples of models that didn't quite turn out as they were meant to be.
 
 - An active field of research nowadays is understanding the machine learning models. These models fall into one of two categories: black box models or white box models. Black box models produce results that are hard to explain and may not even be understood by domain experts. The goal is to have as little black boxes models as possible and as many white boxes as possible.
+
+## How to cite this talk
+
+Vasco Veloso, "Artificial Intelligence through the ages", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Vasco_Veloso_ai_through_the_ages
 
 ## Transcript
 

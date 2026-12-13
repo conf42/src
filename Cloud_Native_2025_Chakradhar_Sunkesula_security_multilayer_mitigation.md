@@ -1,12 +1,16 @@
 # Empowering Cloud Security: AI-Driven Multi-Layer Defense for Scalable and Proactive Threat Mitigation
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Chakradhar Sunkesula](https://www.conf42.com/speaker_Chakradhar_Sunkesula) (Engineering Manager @ Compass). Page: https://www.conf42.com/Cloud_Native_2025_Chakradhar_Sunkesula_security_multilayer_mitigation
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Chakradhar Sunkesula](https://www.conf42.com/speaker_Chakradhar_Sunkesula) (Engineering Manager @ Compass), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Chakradhar_Sunkesula_security_multilayer_mitigation
 
 Video: https://www.youtube.com/watch?v=uL9t_ulN8bc
 
 ## Abstract
 
 Discover how to revolutionize cloud security with a cutting-edge, AI-powered multi-layer defense framework. From zero-trust network segmentation to intelligent API protection, learn actionable strategies that deliver 60% better threat mitigation redefine resilience in the evolving cloud landscape.
+
+## How to cite this talk
+
+Chakradhar Sunkesula, "Empowering Cloud Security: AI-Driven Multi-Layer Defense for Scalable and Proactive Threat Mitigation", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Chakradhar_Sunkesula_security_multilayer_mitigation
 
 ## Transcript
 

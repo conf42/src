@@ -1,6 +1,6 @@
 # K8s Gateway API 101
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Gregorio Palama](https://www.conf42.com/speaker_Gregorio_Palama) (Senior Cloud Engineer & DevOps @ Lutech). Page: https://www.conf42.com/DevOps_2024_Gregorio_Palama_k8s_gateway_api
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Gregorio Palama](https://www.conf42.com/speaker_Gregorio_Palama) (Senior Cloud Engineer & DevOps @ Lutech), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Gregorio_Palama_k8s_gateway_api
 
 Video: https://www.youtube.com/watch?v=IsvPRHoMpt4
 
@@ -23,6 +23,10 @@ As the Gateway API recently reached the stable level, we should switch from Ingr
 - Gum stands for Gateway API for mesh management and administration. It is an initiative that allows the API to works not only north south but east west. A route can be associated directly with a service too.
 
 - The ingresses API has an insufficient permission model. The Gateway API permission model with the three personas is definitely better than the Ingress API one. So that's why we should start using the Gateway API instead of Ingress. I hope you will switch to the gateway API very soon.
+
+## How to cite this talk
+
+Gregorio Palama, "K8s Gateway API 101", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Gregorio_Palama_k8s_gateway_api
 
 ## Transcript
 

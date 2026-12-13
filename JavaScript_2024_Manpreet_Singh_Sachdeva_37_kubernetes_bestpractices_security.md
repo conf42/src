@@ -1,12 +1,16 @@
 # Kubernetes security for JavaScript applications
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Manpreet Singh Sachdeva](https://www.conf42.com/speaker_Manpreet_Singh_Sachdeva) (Staff Software Engineer @ Walmart Global Tech). Page: https://www.conf42.com/JavaScript_2024_Manpreet_Singh_Sachdeva_37_kubernetes_bestpractices_security
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Manpreet Singh Sachdeva](https://www.conf42.com/speaker_Manpreet_Singh_Sachdeva) (Staff Software Engineer @ Walmart Global Tech), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Manpreet_Singh_Sachdeva_37_kubernetes_bestpractices_security
 
 Video: https://www.youtube.com/watch?v=2rI1zo0vtrc
 
 ## Abstract
 
 Unlock the secrets to securing Kubernetes clusters in a rapidly evolving threat landscape! Discover cutting-edge strategies for protecting control planes, nodes, and workloads with real-world insights into RBAC, encryption, and runtime protections. Elevate your Kubernetes security game
+
+## How to cite this talk
+
+Manpreet Singh Sachdeva, "Kubernetes security for JavaScript applications", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Manpreet_Singh_Sachdeva_37_kubernetes_bestpractices_security
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Building a Serverless FinTech Startup on Azure
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Daniel Bass](https://www.conf42.com/speaker_Daniel_Bass) (CTO @ Zeti). Page: https://www.conf42.com/Cloud_Native_2021_Daniel_Bass_serverless_fintech_startup_azure
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Daniel Bass](https://www.conf42.com/speaker_Daniel_Bass) (CTO @ Zeti), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Daniel_Bass_serverless_fintech_startup_azure
 
 Video: https://www.youtube.com/watch?v=QtNAl56HXdI
 
@@ -23,6 +23,10 @@ Zeti is a pay-per-mile green vehicle financing platform, accelerating the move t
 - To scale any sort of web application, what you generally start to look at doing is separating out the front and the back end. Scaling so far has been good, I've not noticed any problems at all. For a serverless, for a startup that's very, very cheap.
 
 - Speaking of growing our business, we are hiring and we'd love to have applications through for c sharp developers and front end generally react. And yeah, any questions, please get in touch with me on Twitter or email me dambass at zeti co. UK.
+
+## How to cite this talk
+
+Daniel Bass, "Building a Serverless FinTech Startup on Azure", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Daniel_Bass_serverless_fintech_startup_azure
 
 ## Transcript
 

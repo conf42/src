@@ -1,12 +1,16 @@
 # Schema-Driven Experiment Portals: Low-Code UI & Pipeline Generation for Quantum R&D
 
-A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Vamsi Praveen Karanam](https://www.conf42.com/speaker_Vamsi_Praveen_Karanam) (Software Development Engineer @ Amazon). Page: https://www.conf42.com/Quantum_Computing_2025_Vamsi_Praveen_Karanam_low_code_experimentation
+A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Vamsi Praveen Karanam](https://www.conf42.com/speaker_Vamsi_Praveen_Karanam) (Software Development Engineer @ Amazon), June 19 2025. Page: https://www.conf42.com/Quantum_Computing_2025_Vamsi_Praveen_Karanam_low_code_experimentation
 
 Video: https://www.youtube.com/watch?v=4QVRaDASDDw
 
 ## Abstract
 
 Stop wiring notebooks by hand. JSON-schema documents can auto-generate the front-end control panels and the back-end pipelines that launch, monitor, and version quantum circuits, letting researchers adjust a simple manifest instead of wrestling with a huge codebase.
+
+## How to cite this talk
+
+Vamsi Praveen Karanam, "Schema-Driven Experiment Portals: Low-Code UI & Pipeline Generation for Quantum R&D", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Vamsi_Praveen_Karanam_low_code_experimentation
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Gaining Confidence with Cypress Tests
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Rob Richardson](https://www.conf42.com/speaker_Rob_Richardson) (Developer Advocate @ Shoreline.io). Page: https://www.conf42.com/JavaScript_2022_Rob_Richardson_confidence_cypress_tests
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Rob Richardson](https://www.conf42.com/speaker_Rob_Richardson) (Developer Advocate @ Shoreline.io), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Rob_Richardson_confidence_cypress_tests
 
 Video: https://www.youtube.com/watch?v=J_l8g3J9sus
 
@@ -17,6 +17,10 @@ Have you ever wanted to refactor mercilessly but didn't want to break the fragil
 - Test using Todo MVC. The purpose of todo MVC is to create a client side MVC application in each framework. If ever you refactor your website and the pages move around, you want to make sure that you're hitting the actual page.
 
 - Use fixtures for mocking data. Use frequent commands for frequent tasks. Run cypress tests in production. Use these best practices on your website.
+
+## How to cite this talk
+
+Rob Richardson, "Gaining Confidence with Cypress Tests", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Rob_Richardson_confidence_cypress_tests
 
 ## Transcript
 

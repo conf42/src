@@ -1,6 +1,6 @@
 # Trust but Verify: Catching Data Masking Failures Before Test Data Ships  Talk Type or Format:
 
-A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Siyuan Feng](https://www.conf42.com/speaker_Siyuan_Feng) (Data Analyst @ CSC). Page: https://www.conf42.com/DevSecOps_2026_Siyuan_Feng_datamasking_testdata_validation
+A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Siyuan Feng](https://www.conf42.com/speaker_Siyuan_Feng) (Data Analyst @ CSC), October 1 2026. Page: https://www.conf42.com/DevSecOps_2026_Siyuan_Feng_datamasking_testdata_validation
 
 Video: https://www.youtube.com/watch?v=aSxhDvJyQZE
 
@@ -13,6 +13,10 @@ This session presents an architecture that narrows the problem before performing
 This makes it possible to distinguish actual masking failures from legitimate dictionary-replacement collisions without generating keys for the entire dataset.
 
 The session walks through the complete decision tree, SQL-oriented examples, architectural tradeoffs, and important limitations such as duplicate candidates and composite-key stability. Attendees will learn how to design a scalable validation layer that preserves evidence, reduces unnecessary computation, and supports repeatable privacy checks in complex test-data environments.
+
+## How to cite this talk
+
+Siyuan Feng, "Trust but Verify: Catching Data Masking Failures Before Test Data Ships  Talk Type or Format:", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Siyuan_Feng_datamasking_testdata_validation
 
 ## Transcript
 

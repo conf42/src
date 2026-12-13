@@ -1,12 +1,16 @@
 # Unlocking Developer Efficiency: AI-Enhanced Tools for the Future of DevOps
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Kartheek Medhavi Penagamuri Shriram](https://www.conf42.com/speaker_Kartheek_Medhavi_Penagamuri_Shriram) (Senior Software Engineer @ Microsoft). Page: https://www.conf42.com/DevOps_2025_Kartheek_Medhavi_Penagamuri_Shriram_devops_efficiency_tools
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Kartheek Medhavi Penagamuri Shriram](https://www.conf42.com/speaker_Kartheek_Medhavi_Penagamuri_Shriram) (Senior Software Engineer @ Microsoft), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Kartheek_Medhavi_Penagamuri_Shriram_devops_efficiency_tools
 
 Video: https://www.youtube.com/watch?v=anyiawLFMNk
 
 ## Abstract
 
 Unlock the future of DevOps with AI-powered tools that supercharge developer productivity! Learn how to leverage AI-driven coding assistants, smart integrations, and cutting-edge models to accelerate development, reduce errors, and innovate faster. Don’t miss out on transforming your DevOps workflow
+
+## How to cite this talk
+
+Kartheek Medhavi Penagamuri Shriram, "Unlocking Developer Efficiency: AI-Enhanced Tools for the Future of DevOps", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Kartheek_Medhavi_Penagamuri_Shriram_devops_efficiency_tools
 
 ## Transcript
 

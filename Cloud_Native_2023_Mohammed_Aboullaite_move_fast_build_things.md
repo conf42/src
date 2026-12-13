@@ -1,6 +1,6 @@
 # Move fast, build things… Safely!
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Mohammed Aboullaite](https://www.conf42.com/speaker_Mohammed_Aboullaite) (Backend engineer @ Spotify). Page: https://www.conf42.com/Cloud_Native_2023_Mohammed_Aboullaite_move_fast_build_things
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Mohammed Aboullaite](https://www.conf42.com/speaker_Mohammed_Aboullaite) (Backend engineer @ Spotify), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Mohammed_Aboullaite_move_fast_build_things
 
 Video: https://www.youtube.com/watch?v=PIp-uoV9B10
 
@@ -21,6 +21,10 @@ How about learning to ship faster & secure artifacts from the fastest and safest
 - Software engineers use chaos engineering to identify failures before they become outages. From a software engineering perspective, this is not only designing for failures, but actually testing for failures. What would happen if we start to adopt the same attitude as the pit grows?
 
 - There are other metrics that we can adopt basically to ensure the security of our system. From a security point of view, even a zero day vulnerability, the maximum amount of time to fix all your vulnerabilities is basically the reverse uptime. And there are a lot of benefits of having a loosely coupled system.
+
+## How to cite this talk
+
+Mohammed Aboullaite, "Move fast, build things… Safely!", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Mohammed_Aboullaite_move_fast_build_things
 
 ## Transcript
 

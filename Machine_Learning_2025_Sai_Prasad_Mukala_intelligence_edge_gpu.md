@@ -1,12 +1,16 @@
 # Edge Intelligence Revolution: Unlocking Enterprise Value with GPU-Accelerated AI at the Edge
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sai Prasad Mukala](https://www.conf42.com/speaker_Sai_Prasad_Mukala) (Enterprise Architect @ Info Keys). Page: https://www.conf42.com/Machine_Learning_2025_Sai_Prasad_Mukala_intelligence_edge_gpu
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sai Prasad Mukala](https://www.conf42.com/speaker_Sai_Prasad_Mukala) (Enterprise Architect @ Info Keys), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Sai_Prasad_Mukala_intelligence_edge_gpu
 
 Video: https://www.youtube.com/watch?v=THVArDpC0Bs
 
 ## Abstract
 
 Discover how GPU-accelerated edge AI revolutionizes enterprises with 15x performance gains and sub-10ms inference. Learn from real cases showing 43% less downtime, 28% cost savings, and 65% faster response times. Get practical strategies for security, compliance and innovation at the edge.
+
+## How to cite this talk
+
+Sai Prasad Mukala, "Edge Intelligence Revolution: Unlocking Enterprise Value with GPU-Accelerated AI at the Edge", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sai_Prasad_Mukala_intelligence_edge_gpu
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Fault isolation using shuffle sharding
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Andrew Robinson](https://www.conf42.com/speaker_Andrew_Robinson) (Principal Solution Architect @ AWS). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Andrew_Robinson_fault_isolation_shuffle_sharding
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Andrew Robinson](https://www.conf42.com/speaker_Andrew_Robinson) (Principal Solution Architect @ AWS), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Andrew_Robinson_fault_isolation_shuffle_sharding
 
 Video: https://www.youtube.com/watch?v=Ag0Yn7CzYSY
 
@@ -15,6 +15,10 @@ Distributing user requests to resources in a combinatorial way to reduce the imp
 -  reliability is the ability of a workload to perform its required function correctly and consistently over an expected period of time. We need to build systems that embrace failure as a natural occurrence. There's a collection of over 60 labs here helping you to get hands on with some of the best practices.
 
 - Shuffle sharding is a technique for sharding workloads. By minimizing the number of components that a single customer can interact with, we can limit the impact of any potential issues. The scope of the impact could be related to the numbers of customers divided by the amount of sharding.
+
+## How to cite this talk
+
+Andrew Robinson, "Fault isolation using shuffle sharding", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Andrew_Robinson_fault_isolation_shuffle_sharding
 
 ## Transcript
 

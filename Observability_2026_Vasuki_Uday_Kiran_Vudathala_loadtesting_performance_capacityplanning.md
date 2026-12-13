@@ -1,6 +1,6 @@
 # Automating peak readiness: turning observability signals into workload engineering insights
 
-A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Vasuki Uday Kiran Vudathala](https://www.conf42.com/speaker_Vasuki_Uday_Kiran_Vudathala) (Staff Performance Engineer @ ServiceNow). Page: https://www.conf42.com/Observability_2026_Vasuki_Uday_Kiran_Vudathala_loadtesting_performance_capacityplanning
+A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Vasuki Uday Kiran Vudathala](https://www.conf42.com/speaker_Vasuki_Uday_Kiran_Vudathala) (Staff Performance Engineer @ ServiceNow), September 10 2026. Page: https://www.conf42.com/Observability_2026_Vasuki_Uday_Kiran_Vudathala_loadtesting_performance_capacityplanning
 
 Video: https://www.youtube.com/watch?v=lhZltcdXe6s
 
@@ -20,6 +20,10 @@ This session presents an observability-driven workload engineering framework tha
 The session includes live examples using NRQL and Dynatrace Real User Monitoring, while keeping the framework vendor-neutral and transferable across observability platforms.
 
 Rather than using observability only to explain incidents after they happen, this approach turns production telemetry into a proactive engineering instrument for anticipating and engineering for peak demand before it arrives.
+
+## How to cite this talk
+
+Vasuki Uday Kiran Vudathala, "Automating peak readiness: turning observability signals into workload engineering insights", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Vasuki_Uday_Kiran_Vudathala_loadtesting_performance_capacityplanning
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Modular Architecture: Enhancing Agility and Efficiency in Enterprise Application Design
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Anusha Reddy Guntakandla](https://www.conf42.com/speaker_Anusha_Reddy_Guntakandla) (Software Engineer @ Wayfair). Page: https://www.conf42.com/Observability_2025_Anusha_Reddy_Guntakandla_modular_agility_application
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Anusha Reddy Guntakandla](https://www.conf42.com/speaker_Anusha_Reddy_Guntakandla) (Software Engineer @ Wayfair), June 5 2025. Page: https://www.conf42.com/Observability_2025_Anusha_Reddy_Guntakandla_modular_agility_application
 
 Video: https://www.youtube.com/watch?v=xH5HOI4oSRU
 
 ## Abstract
 
 Unlock the future of enterprise apps with Modular Architecture! Break down complex systems into interchangeable modules to boost agility, cut IT overheads, & accelerate dev cycles by 35%. Top companies deploy code 973x more often & restore services 6570x faster. #TechInnovation
+
+## How to cite this talk
+
+Anusha Reddy Guntakandla, "Modular Architecture: Enhancing Agility and Efficiency in Enterprise Application Design", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Anusha_Reddy_Guntakandla_modular_agility_application
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # SRE Best Practices for API Design
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Navendu Pottekkat](https://www.conf42.com/speaker_Navendu_Pottekkat) (Developer Advocate @ API7.ai). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Navendu_Pottekkat_sre_best_practices_api_design
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Navendu Pottekkat](https://www.conf42.com/speaker_Navendu_Pottekkat) (Developer Advocate @ API7.ai), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Navendu_Pottekkat_sre_best_practices_api_design
 
 Video: https://www.youtube.com/watch?v=YwR7a7cCLAU
 
@@ -34,6 +34,10 @@ In this talk, Navendu will talk about best practices for API design that lean to
 - What happens when you change the path of your API? How does it affect users and how can you ensure reliability in such a case? How do you let your client know that this is the new API endpoint?
 
 -  reliability is more than just the uptime. It is also about consistency, availability, low latency, security and status. We also looked into API gateways and how they overcome the issues faced by the traditional API architectures. If you'd like to learn more, check out the Apache API six documentation.
+
+## How to cite this talk
+
+Navendu Pottekkat, "SRE Best Practices for API Design", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Navendu_Pottekkat_sre_best_practices_api_design
 
 ## Transcript
 

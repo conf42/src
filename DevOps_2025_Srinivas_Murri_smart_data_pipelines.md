@@ -1,12 +1,16 @@
 # Smart Data Pipelines: Revolutionizing Data Engineering with AI Automation
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Srinivas Murri](https://www.conf42.com/speaker_Srinivas_Murri) (Data Engineering). Page: https://www.conf42.com/DevOps_2025_Srinivas_Murri_smart_data_pipelines
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Srinivas Murri](https://www.conf42.com/speaker_Srinivas_Murri) (Data Engineering), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Srinivas_Murri_smart_data_pipelines
 
 Video: https://www.youtube.com/watch?v=dju387QxWBk
 
 ## Abstract
 
 In today’s fast-paced data-driven world, traditional data pipelines are often unable to keep up with the scale and complexity of modern data needs. This talk will explore how AI is transforming data engineering by automating and optimizing data pipelines. By integrating machine learning and AI, data pipelines can now adapt in real-time to changing data flows, detect anomalies, and improve their own efficiency without human intervention. With AI’s ability to learn from data patterns, organizations can build smarter, more resilient data systems that handle everything from data ingestion to analysis with greater speed and accuracy, revolutionizing how we approach data engineering.
+
+## How to cite this talk
+
+Srinivas Murri, "Smart Data Pipelines: Revolutionizing Data Engineering with AI Automation", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Srinivas_Murri_smart_data_pipelines
 
 ## Transcript
 

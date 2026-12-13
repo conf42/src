@@ -1,6 +1,6 @@
 # Your AI Kill Switch Is Probably Broken
 
-A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Parthiban Rajasekaran](https://www.conf42.com/speaker_Parthiban_Rajasekaran) (Principal Dev Engineer @ Capital One). Page: https://www.conf42.com/Feature_Flags_2026_Parthiban_Rajasekaran_ai_kill_switch
+A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Parthiban Rajasekaran](https://www.conf42.com/speaker_Parthiban_Rajasekaran) (Principal Dev Engineer @ Capital One), October 15 2026. Page: https://www.conf42.com/Feature_Flags_2026_Parthiban_Rajasekaran_ai_kill_switch
 
 Video: https://www.youtube.com/watch?v=ptOND07GfnU
 
@@ -37,6 +37,10 @@ The takeaway is simple:
 A flag value is intent. Containment is something you have to prove.
 
 If your kill switch has never been exercised, do not wait for an AI incident to discover what it really switches off.
+
+## How to cite this talk
+
+Parthiban Rajasekaran, "Your AI Kill Switch Is Probably Broken", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Parthiban_Rajasekaran_ai_kill_switch
 
 ## Transcript
 

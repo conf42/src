@@ -1,6 +1,6 @@
 # Beyond On and Off: Using Feature Flags for Safer Cloud Deployments
 
-A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Emmanuela Opurum](https://www.conf42.com/speaker_Emmanuela_Opurum) (Solutions Architect @ SoftNet Technologies). Page: https://www.conf42.com/Feature_Flags_2026_Emmanuela_Opurum_flags_cloud_deployments
+A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Emmanuela Opurum](https://www.conf42.com/speaker_Emmanuela_Opurum) (Solutions Architect @ SoftNet Technologies), October 15 2026. Page: https://www.conf42.com/Feature_Flags_2026_Emmanuela_Opurum_flags_cloud_deployments
 
 Video: https://www.youtube.com/watch?v=iAmEsR7l0q8
 
@@ -13,6 +13,10 @@ In this session, I’ll explore how feature flags can be integrated into modern 
 The talk will also cover common mistakes teams make when managing feature flags, including technical debt, complexity growth, and governance challenges. Attendees will leave with practical guidance on using feature flags as part of reliable and scalable software delivery practices.
 
 Whether you are introducing feature flags for the first time or refining an existing approach, this session provides practical lessons that can be applied immediately.
+
+## How to cite this talk
+
+Emmanuela Opurum, "Beyond On and Off: Using Feature Flags for Safer Cloud Deployments", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Emmanuela_Opurum_flags_cloud_deployments
 
 ## Transcript
 

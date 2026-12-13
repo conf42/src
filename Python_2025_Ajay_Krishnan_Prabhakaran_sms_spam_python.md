@@ -1,6 +1,6 @@
 # SMS Spam Detection Using Python
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Ajay Krishnan Prabhakaran](https://www.conf42.com/speaker_Ajay_Krishnan_Prabhakaran) (Data Engineer @ Meta). Page: https://www.conf42.com/Python_2025_Ajay_Krishnan_Prabhakaran_sms_spam_python
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Ajay Krishnan Prabhakaran](https://www.conf42.com/speaker_Ajay_Krishnan_Prabhakaran) (Data Engineer @ Meta), February 6 2025. Page: https://www.conf42.com/Python_2025_Ajay_Krishnan_Prabhakaran_sms_spam_python
 
 Video: https://www.youtube.com/watch?v=zyATwSOTXlA
 
@@ -10,6 +10,10 @@ Tired of unwanted SMS spam? Leverage powerful machine learning techniques to acc
 * Natural Language Processing (NLP) for text analysis.
 * Supervised learning algorithms for robust classification.
 * High accuracy and low false positives.
+
+## How to cite this talk
+
+Ajay Krishnan Prabhakaran, "SMS Spam Detection Using Python", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Ajay_Krishnan_Prabhakaran_sms_spam_python
 
 ## Transcript
 

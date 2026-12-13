@@ -1,6 +1,6 @@
 # Level-up Your DevOps with GitHub Actions and Kubernetes
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Rob Richardson](https://www.conf42.com/speaker_Rob_Richardson) (Developer Advocate @ Cyral). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Rob_Richardson_levelup_DevOps_GitHub_Actions_Kubernetes
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Rob Richardson](https://www.conf42.com/speaker_Rob_Richardson) (Developer Advocate @ Cyral), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Rob_Richardson_levelup_DevOps_GitHub_Actions_Kubernetes
 
 Video: https://www.youtube.com/watch?v=bb1zekbC9hQ
 
@@ -24,6 +24,10 @@ You too can automate your deployments.
 - Building a new workflow for DockerPr Yaml. This will run for pull requests. It will build on all branches that are not main and it will only do all of the build steps inside of our docker file. With that in our registry then we will push that up to Kubernetes.
 
 - Robrich shows how you can level up your DevOps for containers with Docker and Kubernetes. Thanks for joining us at Comp 42. At it comp 42 Sre 2021 conference thanks.
+
+## How to cite this talk
+
+Rob Richardson, "Level-up Your DevOps with GitHub Actions and Kubernetes", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Rob_Richardson_levelup_DevOps_GitHub_Actions_Kubernetes
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Adding Generative AI to Real-Time Streaming Pipelines
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Principal Developer Advocate @ Cloudera). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Tim_Spann_generative_ai_streaming
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Principal Developer Advocate @ Cloudera), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Tim_Spann_generative_ai_streaming
 
 Video: https://www.youtube.com/watch?v=Yeua8NlzQ3Y
 
@@ -19,6 +19,10 @@ Let's build streaming pipelines that convert streaming events into prompts, call
 - So what we can do is, well, I want to get a meetup chat going. I have a processor here that just listens for events as they come from slack. And then I'm going to clean it up, add a couple fields and push that out to slack. Every model is a little bit of different tweaking.
 
 - Nifi acts as a whole website. And as you see here, it can be get, post, put, whatever you want. We send that response back to flink and it shows up here. Thank you for attending this talk. I'm going to be speaking at some other events very shortly.
+
+## How to cite this talk
+
+Tim Spann, "Adding Generative AI to Real-Time Streaming Pipelines", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Tim_Spann_generative_ai_streaming
 
 ## Transcript
 

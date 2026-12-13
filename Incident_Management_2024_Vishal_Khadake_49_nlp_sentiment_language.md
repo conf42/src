@@ -1,12 +1,16 @@
 # Leveraging NLP for Enhanced Incident Management: Sentiment Analysis and Language Generation
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Vishal Khadake](https://www.conf42.com/speaker_Vishal_Khadake) (NLP data scientist @ HYR Global source Inc). Page: https://www.conf42.com/Incident_Management_2024_Vishal_Khadake_49_nlp_sentiment_language
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Vishal Khadake](https://www.conf42.com/speaker_Vishal_Khadake) (NLP data scientist @ HYR Global source Inc), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Vishal_Khadake_49_nlp_sentiment_language
 
 Video: https://www.youtube.com/watch?v=S-lQL8drAyU
 
 ## Abstract
 
 Discover how NLP revolutionizes incident management! Learn to harness Sentiment Analysis for real-time insights and Language Generation for automated, accurate responses. Boost your incident response speed and accuracy—unlock the potential of AI to elevate your incident management game
+
+## How to cite this talk
+
+Vishal Khadake, "Leveraging NLP for Enhanced Incident Management: Sentiment Analysis and Language Generation", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Vishal_Khadake_49_nlp_sentiment_language
 
 ## Transcript
 

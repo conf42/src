@@ -1,6 +1,6 @@
 # Journey from monolith to microservices on AWS
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Lerna Ekmekcioglu](https://www.conf42.com/speaker_Lerna_Ekmekcioglu) (Senior Solutions Architect @ AWS). Page: https://www.conf42.com/Cloud_Native_2022_Lerna_Ekmekcioglu_monolith_microservices_aws
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Lerna Ekmekcioglu](https://www.conf42.com/speaker_Lerna_Ekmekcioglu) (Senior Solutions Architect @ AWS), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Lerna_Ekmekcioglu_monolith_microservices_aws
 
 Video: https://www.youtube.com/watch?v=gLOLcVQasYQ
 
@@ -25,6 +25,10 @@ The session is targeted for cloud teams who are looking to modernize their monol
 - One of the major benefits of moving towards microservices architecture is that we can develop each microservice using different technology stacks that is most suitable for the use case. Refactor spaces is enabling us to follow best practices in having account level isolation for these services.
 
 - We will be creating refactor spaces environments. In reality, in real world, you would likely first have the monolith and then add the new microservices as you create them. Best practice is to have multiple accounts, one account per application per environment. Let's dive into our app modernizing workshop.
+
+## How to cite this talk
+
+Lerna Ekmekcioglu, "Journey from monolith to microservices on AWS", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Lerna_Ekmekcioglu_monolith_microservices_aws
 
 ## Transcript
 

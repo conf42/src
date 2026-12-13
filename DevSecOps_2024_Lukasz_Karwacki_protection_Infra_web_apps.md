@@ -1,12 +1,16 @@
 # Comprehensive protection for Infrastructure and Web Applications: Key Differences and Strategies
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Lukasz Karwacki](https://www.conf42.com/speaker_Lukasz_Karwacki) (Security Solution Architect (Edge Network) @ Gcore). Page: https://www.conf42.com/DevSecOps_2024_Lukasz_Karwacki_protection_Infra_web_apps
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Lukasz Karwacki](https://www.conf42.com/speaker_Lukasz_Karwacki) (Security Solution Architect (Edge Network) @ Gcore), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Lukasz_Karwacki_protection_Infra_web_apps
 
 Video: https://www.youtube.com/watch?v=L8IBGQvNDo8
 
 ## Abstract
 
 In today’s complex threat landscape, safeguarding web applications and infrastructure requires an integrated security approach. Web Application and API Protection (WAAP) solutions are critical for defending against sophisticated application layers. However, without robust DDoS protection, organizations remain vulnerable to high-volume attacks that can cripple their infrastructure and render applications inaccessible.This presentation explores why combining WAAP with DDoS protection is essential for comprehensive security. Attendees will learn how this dual approach ensures both application-layer and network-layer resilience and minimizes risks. Case studies and actionable strategies will highlight how businesses can achieve a unified, scalable defense against modern cyber threats in 2025.
+
+## How to cite this talk
+
+Lukasz Karwacki, "Comprehensive protection for Infrastructure and Web Applications: Key Differences and Strategies", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Lukasz_Karwacki_protection_Infra_web_apps
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Transforming IoT Data Management: Scalable Architectures and Security Innovations
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Gokul Balaguruswamy Naidu](https://www.conf42.com/speaker_Gokul_Balaguruswamy_Naidu) (Software Development Manager @ Amazon). Page: https://www.conf42.com/DevOps_2025_Gokul_Balaguruswamy_Naidu_iot_data_security
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Gokul Balaguruswamy Naidu](https://www.conf42.com/speaker_Gokul_Balaguruswamy_Naidu) (Software Development Manager @ Amazon), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Gokul_Balaguruswamy_Naidu_iot_data_security
 
 Video: https://www.youtube.com/watch?v=4AqvSsPRKAA
 
 ## Abstract
 
 Unlock the future of IoT with cutting-edge strategies for scalable, secure, and efficient data management! Explore hybrid edge-cloud architectures, real-time ML analytics, and quantum-safe encryption. From smart cities to healthcare, gain actionable insights to transform IoT performance, innovation!
+
+## How to cite this talk
+
+Gokul Balaguruswamy Naidu, "Transforming IoT Data Management: Scalable Architectures and Security Innovations", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Gokul_Balaguruswamy_Naidu_iot_data_security
 
 ## Transcript
 

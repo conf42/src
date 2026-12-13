@@ -1,12 +1,16 @@
 # When AI Automation Goes Wrong: Real-World MLOps Lessons from Warehouse Deployment Disasters
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Shubham Beldar](https://www.conf42.com/speaker_Shubham_Beldar) (Solutions Engineer @ Symbotic LLC). Page: https://www.conf42.com/MLOps_2025_Shubham_Beldar_when_ai_automation
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Shubham Beldar](https://www.conf42.com/speaker_Shubham_Beldar) (Solutions Engineer @ Symbotic LLC), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Shubham_Beldar_when_ai_automation
 
 Video: https://www.youtube.com/watch?v=IzIwSGEHA3Y
 
 ## Abstract
 
 Million-dollar AI warehouse disasters reveal critical MLOps blind spots. Learn from 4 catastrophic failures and discover battle-tested strategies that prevent crashes, save budgets, and turn disasters into wins
+
+## How to cite this talk
+
+Shubham Beldar, "When AI Automation Goes Wrong: Real-World MLOps Lessons from Warehouse Deployment Disasters", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Shubham_Beldar_when_ai_automation
 
 ## Transcript
 

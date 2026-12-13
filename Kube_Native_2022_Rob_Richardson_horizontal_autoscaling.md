@@ -1,6 +1,6 @@
 # Horizontal Autoscaling with Kubernetes
 
-A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Rob Richardson](https://www.conf42.com/speaker_Rob_Richardson) (Developer Advocate @ Jetpack.io). Page: https://www.conf42.com/Kube_Native_2022_Rob_Richardson_horizontal_autoscaling
+A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Rob Richardson](https://www.conf42.com/speaker_Rob_Richardson) (Developer Advocate @ Jetpack.io), October 20 2022. Page: https://www.conf42.com/Kube_Native_2022_Rob_Richardson_horizontal_autoscaling
 
 Video: https://www.youtube.com/watch?v=r-tVKhb1W98
 
@@ -23,6 +23,10 @@ Now that the app is running in Kubernetes, how do we scale it to meet demand? Wh
 -  Kubernetes scales based on pods. How might we look to other metrics? There are lots of different adapters that we can look at. These best practices will help us to make good scaling decisions.
 
 - Next up, we may scale too slow. What if when we deploy a new version, it always resets to one pod and then scales back up? Kubernetes will automatically block additional scaling operations until our system has reached stability. How do we overcome this?
+
+## How to cite this talk
+
+Rob Richardson, "Horizontal Autoscaling with Kubernetes", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Rob_Richardson_horizontal_autoscaling
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Go CDK! What this Means for the World of IaC
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Roy Tal](https://www.conf42.com/speaker_Roy_Tal) (Engineering Team Lead @ Firefly). Page: https://www.conf42.com/Cloud_Native_2022_Roy_Tal_cdk_iac
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Roy Tal](https://www.conf42.com/speaker_Roy_Tal) (Engineering Team Lead @ Firefly), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Roy_Tal_cdk_iac
 
 Video: https://www.youtube.com/watch?v=Uf1uns6EP2U
 
@@ -19,6 +19,10 @@ In this talk, we'll dive into why CDK is a game changer for AWS-based deployment
 - AWS CDK supports multiple languages if it's typescript. It doesn't require any DSL or config such as JSon or YAMls. You can create complex yak projects with it. Also lastly, it's AWS oriented. It's going to be the best experience on AWS cloud if you're going to do infrastructure as code at all.
 
 - Roy: CDK is a rising technology. I recommend you to use the CDK now instead of later on. Migrate your project and make your life much better when using AWS, CDK and the other one. I'd like to keep in touch for any questions you have.
+
+## How to cite this talk
+
+Roy Tal, "Go CDK! What this Means for the World of IaC", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Roy_Tal_cdk_iac
 
 ## Transcript
 

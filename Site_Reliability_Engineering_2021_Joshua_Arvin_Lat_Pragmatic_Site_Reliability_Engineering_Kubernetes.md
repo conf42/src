@@ -1,6 +1,6 @@
 # Pragmatic Site Reliability Engineering for Kubernetes in the Cloud
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Joshua_Arvin_Lat_Pragmatic_Site_Reliability_Engineering_Kubernetes
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Joshua_Arvin_Lat_Pragmatic_Site_Reliability_Engineering_Kubernetes
 
 Video: https://www.youtube.com/watch?v=hw3ezm246aI
 
@@ -29,6 +29,10 @@ In this session, we will discuss the different solutions when dealing with produ
 - Kubernetes is like any other tool. If it's not configured properly, then it can be attacked and compromised. Knowing the weakest links of your system when it becomes CTO security is critical. It's important that we plan when there is minimal pressure.
 
 - Joshua Arvin Lat talks about pragmatic site reliability engineering for kubernetes in the cloud. If you have any questions, feel free to reach out to me. I hope you learned something today.
+
+## How to cite this talk
+
+Joshua Arvin Lat, "Pragmatic Site Reliability Engineering for Kubernetes in the Cloud", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Joshua_Arvin_Lat_Pragmatic_Site_Reliability_Engineering_Kubernetes
 
 ## Transcript
 

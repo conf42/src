@@ -1,12 +1,16 @@
 # Prompt Engineering at Scale: Driving AI-Powered Transformation in Insurance Workflows
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Chetan Prakash Ratnawat](https://www.conf42.com/speaker_Chetan_Prakash_Ratnawat) (Senior Manager @ Capgemini). Page: https://www.conf42.com/Prompt_Engineering_2025_Chetan_Prakash_Ratnawat_insurance_transformation_workflows
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Chetan Prakash Ratnawat](https://www.conf42.com/speaker_Chetan_Prakash_Ratnawat) (Senior Manager @ Capgemini), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Chetan_Prakash_Ratnawat_insurance_transformation_workflows
 
 Video: https://www.youtube.com/watch?v=NjEUyVlMX8w
 
 ## Abstract
 
 Explore how prompt engineering powers real-world AI in insurance. From claims triage to underwriting automation, learn how enterprises deploy prompts for speed, accuracy, and compliance at scale.
+
+## How to cite this talk
+
+Chetan Prakash Ratnawat, "Prompt Engineering at Scale: Driving AI-Powered Transformation in Insurance Workflows", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Chetan_Prakash_Ratnawat_insurance_transformation_workflows
 
 ## Transcript
 

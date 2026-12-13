@@ -1,6 +1,6 @@
 # Go and Redis, better together!
 
-A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Abhishek Gupta](https://www.conf42.com/speaker_Abhishek_Gupta) (Principal Developer Advocate @ AWS). Page: https://www.conf42.com/Golang_2023_Abhishek_Gupta_go_redis_better_together
+A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Abhishek Gupta](https://www.conf42.com/speaker_Abhishek_Gupta) (Principal Developer Advocate @ AWS), April 20 2023. Page: https://www.conf42.com/Golang_2023_Abhishek_Gupta_go_redis_better_together
 
 Video: https://www.youtube.com/watch?v=IfL6J_6el7E
 
@@ -47,6 +47,10 @@ This talk will demonstrate how Go and Redis can work well together and are (prob
 - Here are a few resources which you might find interesting. A link to the GitHub repo for the redis client as well as the Discord channel where you can interact with the core maintainers. If you want to build practical solutions or try out advanced use cases, give it a go.
 
 - All right, that's that. I would love to have your feedback. All you need to do is take out your phone, scan this QR code, or you can use the link directly here. Once you finish submitting your feedback, you should get a download link to this presentation as well.
+
+## How to cite this talk
+
+Abhishek Gupta, "Go and Redis, better together!", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Abhishek_Gupta_go_redis_better_together
 
 ## Transcript
 

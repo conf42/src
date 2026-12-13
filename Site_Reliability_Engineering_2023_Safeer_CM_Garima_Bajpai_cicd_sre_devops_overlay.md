@@ -1,6 +1,6 @@
 # CICD - The SRE-DevOps Overlay
 
-A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Safeer CM](https://www.conf42.com/speaker_Safeer_CM) (Senior Staff SRE @ Flipkart, CD Foundation) and [Garima Bajpai](https://www.conf42.com/speaker_Garima_Bajpai) (Founder - Canada DevOps Community of Practice @ Crowdbyte Solutions). Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Safeer_CM_Garima_Bajpai_cicd_sre_devops_overlay
+A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Safeer CM](https://www.conf42.com/speaker_Safeer_CM) (Senior Staff SRE @ Flipkart, CD Foundation) and [Garima Bajpai](https://www.conf42.com/speaker_Garima_Bajpai) (Founder - Canada DevOps Community of Practice @ Crowdbyte Solutions), May 4 2023. Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Safeer_CM_Garima_Bajpai_cicd_sre_devops_overlay
 
 Video: https://www.youtube.com/watch?v=lL_vsqhja3U
 
@@ -33,6 +33,10 @@ Site reliability engineering and DevOps practice boundaries merge and are often 
 - Site reliability engineering and DevOps would be pivoting to an optimal operating model. To fully realize the potential of DevOps at scale, the integration of SRE practices is essential. Balancing investment in tools, upskilling for reliability, visa vis rapid innovation is needed.
 
 - Continuous delivery practices and associated practices can provide that common core for SRE and DevOps overlay. Gartner believes 60% of the organizations procuring software in 2025. Functional advancements of supercloud, providing interoperability with specifically content delivery capability.
+
+## How to cite this talk
+
+Safeer CM and Garima Bajpai, "CICD - The SRE-DevOps Overlay", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Safeer_CM_Garima_Bajpai_cicd_sre_devops_overlay
 
 ## Transcript
 

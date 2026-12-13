@@ -1,12 +1,16 @@
 # The Future of IoT and CRM Integration: Enabling Proactive Customer Service for SMEs
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Elena Budnik](https://www.conf42.com/speaker_Elena_Budnik) (CEO @ PapaFinance). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Elena_Budnik_crm_service
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Elena Budnik](https://www.conf42.com/speaker_Elena_Budnik) (CEO @ PapaFinance), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Elena_Budnik_crm_service
 
 Video: https://www.youtube.com/watch?v=TIVxHVsPzOE
 
 ## Abstract
 
 Integrating IoT with CRM empowers SMEs to predict customer needs, automate responses, and reduce service delays. With real-time data, SMEs can shift from reactive to proactive service, building loyalty and efficiency. It’s a game-changer for SMEs aiming to provide top-notch customer experiences.
+
+## How to cite this talk
+
+Elena Budnik, "The Future of IoT and CRM Integration: Enabling Proactive Customer Service for SMEs", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Elena_Budnik_crm_service
 
 ## Transcript
 

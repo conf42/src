@@ -1,12 +1,16 @@
 # Zero-Trust Security in DevOps: Automating Trust Verification Across 5G Pipelines
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Vijayakumar Venganti](https://www.conf42.com/speaker_Vijayakumar_Venganti) (Software Engineer @ Cisco Systems Inc). Page: https://www.conf42.com/DevOps_2026_Vijayakumar_Venganti_zerotrust_security_networks
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Vijayakumar Venganti](https://www.conf42.com/speaker_Vijayakumar_Venganti) (Software Engineer @ Cisco Systems Inc), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Vijayakumar_Venganti_zerotrust_security_networks
 
 Video: https://www.youtube.com/watch?v=cIOwsgL4pzM
 
 ## Abstract
 
 Transform DevOps pipelines into self-defending systems with zero-trust security and AI-driven threat detection. Learn practical frameworks for continuous authentication, automated threat response, and embedding security into every CI/CD stage—without sacrificing deployment speed.
+
+## How to cite this talk
+
+Vijayakumar Venganti, "Zero-Trust Security in DevOps: Automating Trust Verification Across 5G Pipelines", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Vijayakumar_Venganti_zerotrust_security_networks
 
 ## Transcript
 

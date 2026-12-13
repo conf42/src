@@ -1,6 +1,6 @@
 # Great Security Is One Question Away
 
-A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Wiktoria Dalach](https://www.conf42.com/speaker_Wiktoria_Dalach) (Software and Security Engineer, Writer and Speaker). Page: https://www.conf42.com/Python_2023_Wiktoria_Dalach_great_security_one_question_away
+A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Wiktoria Dalach](https://www.conf42.com/speaker_Wiktoria_Dalach) (Software and Security Engineer, Writer and Speaker), March 9 2023. Page: https://www.conf42.com/Python_2023_Wiktoria_Dalach_great_security_one_question_away
 
 Video: https://www.youtube.com/watch?v=Q1NF_vC2m1w
 
@@ -17,6 +17,10 @@ After a decade of writing code, I moved to the security team. At the job, I disc
 - The CIA triad let us put the whole ocean into three buckets. Confidentiality, integrity and availability. How can the CIA of your project be broken? It's so powerful because it works for everything.
 
 - Shift security left is this new way of thinking about security. It means shifting security, thinking aboutSecurity, approaching security to the design phase. Security cannot be just an ad hoc action. It needs to be part of your process. I hope the CIA triad will help you create more secure software.
+
+## How to cite this talk
+
+Wiktoria Dalach, "Great Security Is One Question Away", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Wiktoria_Dalach_great_security_one_question_away
 
 ## Transcript
 

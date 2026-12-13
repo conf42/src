@@ -1,12 +1,16 @@
 # Next-Generation AI Agents: Orchestrating Technological Evolution
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Alex Vyatkin](https://www.conf42.com/speaker_Alex_Vyatkin) (Co-Founder & CEO @ QF Network). Page: https://www.conf42.com/Machine_Learning_2026_Alex_Vyatkin_orchestrating_technological_generation
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Alex Vyatkin](https://www.conf42.com/speaker_Alex_Vyatkin) (Co-Founder & CEO @ QF Network), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Alex_Vyatkin_orchestrating_technological_generation
 
 Video: https://www.youtube.com/watch?v=M_AA2Tftvws
 
 ## Abstract
 
 AI is evolving from isolated models to autonomous agents that interact with complex environments. Aleksandr Viatkin will explain how next-generation AI agents, inspired by principles from neuroscience and active inference, can be orchestrated to solve real-world tasks efficiently and adaptively. Attendees will learn how these approaches can reduce computational overhead, improve interpretability, and scale AI beyond traditional deep learning architectures.
+
+## How to cite this talk
+
+Alex Vyatkin, "Next-Generation AI Agents: Orchestrating Technological Evolution", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Alex_Vyatkin_orchestrating_technological_generation
 
 ## Transcript
 

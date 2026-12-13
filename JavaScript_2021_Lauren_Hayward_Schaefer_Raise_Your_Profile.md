@@ -1,6 +1,6 @@
 # How to Raise Your Profile as a Developer (And Why You Should Bother!)
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Lauren Hayward Schaefer](https://www.conf42.com/speaker_Lauren_Hayward_Schaefer) (Developer Advocate @ MongoDB). Page: https://www.conf42.com/JavaScript_2021_Lauren_Hayward_Schaefer_Raise_Your_Profile
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Lauren Hayward Schaefer](https://www.conf42.com/speaker_Lauren_Hayward_Schaefer) (Developer Advocate @ MongoDB), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Lauren_Hayward_Schaefer_Raise_Your_Profile
 
 Video: https://www.youtube.com/watch?v=gTjPWm_N2UE
 
@@ -31,6 +31,10 @@ The worksheet is available [here](https://www.slideshare.net/LaurenHaywardSchaef
 - One of the tips for raising your profile is to become the Goto person. contribute to open source or public projects. Write blog posts or articles. Lead an employee networking group. Answer questions publicly online. And advertise your work.
 
 - All right, I hope you've made a plan. You're ready to start taking small steps to raise your profile. How are you going to evaluate success and how will you hold yourself accountable? I cannot wait to hear about you in the coming weeks and months.
+
+## How to cite this talk
+
+Lauren Hayward Schaefer, "How to Raise Your Profile as a Developer (And Why You Should Bother!)", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Lauren_Hayward_Schaefer_Raise_Your_Profile
 
 ## Transcript
 

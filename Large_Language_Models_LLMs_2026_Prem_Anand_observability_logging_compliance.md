@@ -1,6 +1,6 @@
 # Log-Centric Intelligence: Enabling Real-Time Compliance Observability with LLM-Ready Architectures
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Prem Anand](https://www.conf42.com/speaker_Prem_Anand) (Software Engineer Lead). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Prem_Anand_observability_logging_compliance
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Prem Anand](https://www.conf42.com/speaker_Prem_Anand) (Software Engineer Lead), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Prem_Anand_observability_logging_compliance
 
 Video: https://www.youtube.com/watch?v=WqC_RE0yOfc
 
@@ -13,6 +13,10 @@ This session presents a practical architecture that transforms distributed logs 
 Attendees will learn how this decoupled architecture powers database-agnostic dashboards, accelerates anomaly detection, and simplifies observability across distributed financial systems. The talk will also explore how structured log intelligence creates an LLM-ready foundation for advanced operational use cases such as natural language compliance investigations, contextual alert summarization, intelligent incident triage, and conversational analytics.
 
 Through real-world architectural lessons, this session will discuss implementation tradeoffs, scalability considerations, security implications, and operational outcomes observed while building and evolving the system. Participants will leave with actionable insights into designing resilient, observable, and AI-compatible compliance infrastructures that reduce engineering friction while improving transparency, responsiveness, and decision-making across complex enterprise environments.
+
+## How to cite this talk
+
+Prem Anand, "Log-Centric Intelligence: Enabling Real-Time Compliance Observability with LLM-Ready Architectures", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Prem_Anand_observability_logging_compliance
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Ethics for Quantum Computing and Artificial Intelligence
 
-A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Roberto Magnani](https://www.conf42.com/speaker_Roberto_Magnani) (Advisor @ AEIT Milan and EuropIA). Page: https://www.conf42.com/Quantum_Computing_2023_Roberto_Magnani_ethics_artificial_intelligence
+A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Roberto Magnani](https://www.conf42.com/speaker_Roberto_Magnani) (Advisor @ AEIT Milan and EuropIA), June 29 2023. Page: https://www.conf42.com/Quantum_Computing_2023_Roberto_Magnani_ethics_artificial_intelligence
 
 Video: https://www.youtube.com/watch?v=wKJv3TEljZ0
 
@@ -21,6 +21,10 @@ Different organisations (private, public and international) are starting to deve
 - European Artificial Intelligence act focuses on artificial intelligence but will have effect also in quantum computing use for specifically application. Goal is to enable Europe to lead a correct approach to any kind of artificial intelligence and identify prohibited high risk areas. Risk of obsolete given the speed of technology innovation is high.
 
 - There are existing ethical frameworks for understanding the impact of technology. Enterprises should convene internal leaders and experts to determine trigger events. Quantum computing promises to be extremely powerful. Now is organization's opportunity to potentially avoid the kind of ethical pitfalls.
+
+## How to cite this talk
+
+Roberto Magnani, "Ethics for Quantum Computing and Artificial Intelligence", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Roberto_Magnani_ethics_artificial_intelligence
 
 ## Transcript
 

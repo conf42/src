@@ -1,6 +1,6 @@
 # HTTP Server on random available port in Go
 
-A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Kazuki Higashiguchi](https://www.conf42.com/speaker_Kazuki_Higashiguchi) (Software Engineer @ Autify). Page: https://www.conf42.com/Golang_2022_Kazuki_Higashiguchi_http_server_on_random_available_port
+A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Kazuki Higashiguchi](https://www.conf42.com/speaker_Kazuki_Higashiguchi) (Software Engineer @ Autify), March 31 2022. Page: https://www.conf42.com/Golang_2022_Kazuki_Higashiguchi_http_server_on_random_available_port
 
 Video: https://www.youtube.com/watch?v=bYSo78dwgH8
 
@@ -31,6 +31,10 @@ I think this presentation will give audiences not only a knowledge of Go, but al
 - Kazgir is a backend engineer at autify. Autify is a no code AI powered software testing automation platform. Today he talks about how go works to bind a port and listen for the port when starting an HTTP.
 
 - An HTTP server binds an available port dynamically and listens to it. Knowing the internal specification will help you make more profound design decisions. This talk will give you the basic knowledge to answer these questions.
+
+## How to cite this talk
+
+Kazuki Higashiguchi, "HTTP Server on random available port in Go", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Kazuki_Higashiguchi_http_server_on_random_available_port
 
 ## Transcript
 

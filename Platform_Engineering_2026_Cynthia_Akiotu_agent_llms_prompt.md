@@ -1,6 +1,6 @@
 # From Prompt Engineering to Agent Engineering: When LLMs Can Take Action
 
-A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Cynthia Akiotu](https://www.conf42.com/speaker_Cynthia_Akiotu) (AI Security & Data Protection Associate Manager @ Accenture). Page: https://www.conf42.com/Platform_Engineering_2026_Cynthia_Akiotu_agent_llms_prompt
+A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Cynthia Akiotu](https://www.conf42.com/speaker_Cynthia_Akiotu) (AI Security & Data Protection Associate Manager @ Accenture), November 5 2026. Page: https://www.conf42.com/Platform_Engineering_2026_Cynthia_Akiotu_agent_llms_prompt
 
 Video: https://www.youtube.com/watch?v=TWXwkFYsX4w
 
@@ -28,6 +28,10 @@ Attendees will learn:
 * Why prompt injection and untrusted context become more consequential when agents can take actions
 * Practical principles for building controlled, observable, and secure AI agents
 * How to evolve from thinking only about prompt engineering to thinking about agent engineering
+
+## How to cite this talk
+
+Cynthia Akiotu, "From Prompt Engineering to Agent Engineering: When LLMs Can Take Action", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Cynthia_Akiotu_agent_llms_prompt
 
 ## Transcript
 

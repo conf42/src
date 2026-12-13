@@ -1,12 +1,16 @@
 # Beyond Chatbots: How Amazon Bedrock Agents Drive Enterprise AI
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Samuel Baruffi](https://www.conf42.com/speaker_Samuel_Baruffi) (Principal Global Solutions Architect @ AWS). Page: https://www.conf42.com/Machine_Learning_2025_Samuel_Baruffi_chatbots_bedrock_enterprise
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Samuel Baruffi](https://www.conf42.com/speaker_Samuel_Baruffi) (Principal Global Solutions Architect @ AWS), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Samuel_Baruffi_chatbots_bedrock_enterprise
 
 Video: https://www.youtube.com/watch?v=w-pyY7sLVLM
 
 ## Abstract
 
 Amazon Bedrock Agents aren’t just chatbots—they're fully managed AI orchestrators that can transform enterprise operations. By automating complex decision-making, securely accessing business data, and integrating with APIs, Bedrock Agents enable scalable and intelligent applications.
+
+## How to cite this talk
+
+Samuel Baruffi, "Beyond Chatbots: How Amazon Bedrock Agents Drive Enterprise AI", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Samuel_Baruffi_chatbots_bedrock_enterprise
 
 ## Transcript
 

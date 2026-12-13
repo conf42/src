@@ -1,6 +1,6 @@
 # Implementing a performant URL parser from scratch
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Yagiz Nizipli](https://www.conf42.com/speaker_Yagiz_Nizipli) (Node.js Core Member, Senior Software Engineer). Page: https://www.conf42.com/JavaScript_2022_Yagiz_Nizipli_performant_url_parser
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Yagiz Nizipli](https://www.conf42.com/speaker_Yagiz_Nizipli) (Node.js Core Member, Senior Software Engineer), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Yagiz_Nizipli_performant_url_parser
 
 Video: https://www.youtube.com/watch?v=k0zWsIYQUAA
 
@@ -19,6 +19,10 @@ I've been working on implementing the URL parser, currently written in C++, in R
 - Can we write a fast URL parses using Javascript? Dipli: Today I'm going to talk about the road fast URL parser for nodejs. URL state machine mpm package rise is available through GitHub.
 
 - The JavaScript based parser was 566 66% faster compared to the other JavaScript implementation. If you want to make things faster, you need to find shortcuts. The current implementation is 99.9 perfect spec compliant.
+
+## How to cite this talk
+
+Yagiz Nizipli, "Implementing a performant URL parser from scratch", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Yagiz_Nizipli_performant_url_parser
 
 ## Transcript
 

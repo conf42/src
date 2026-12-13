@@ -1,6 +1,6 @@
 # Using Apache NiFi, Apache Kafka, RisingWave, and Apache Iceberg with Stock Data and LLM
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Karin Wolok](https://www.conf42.com/speaker_Karin_Wolok) (Developer Relations, Dev Marketing, and Community Programming @ Project Elevate) and [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Principal Developer Advocate @ Cloudera). Page: https://www.conf42.com/Python_2024_Karin_Wolok_Tim_Spann_nifi__kafka_risingwave_iceberg_llm
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Karin Wolok](https://www.conf42.com/speaker_Karin_Wolok) (Developer Relations, Dev Marketing, and Community Programming @ Project Elevate) and [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Principal Developer Advocate @ Cloudera), February 29 2024. Page: https://www.conf42.com/Python_2024_Karin_Wolok_Tim_Spann_nifi__kafka_risingwave_iceberg_llm
 
 Video: https://www.youtube.com/watch?v=FD16_oZ65Ug
 
@@ -25,6 +25,10 @@ In this talk, we'll discuss how to use Apache NiFi, Apache Kafka, RisingWave, an
 - Python can be used to process documents and different stock APIs. It's easy to send data from Python to Kafka. Something to think about while you're learning, trying things out.
 
 - I want to show you a couple of different things in Nifi. One of them is I could read data from Slack. There's a lot of different thing I could do within Nifi with Python. Another talk has more in depth on Nifi and working with the various Python processors.
+
+## How to cite this talk
+
+Karin Wolok and Tim Spann, "Using Apache NiFi, Apache Kafka, RisingWave, and Apache Iceberg with Stock Data and LLM", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Karin_Wolok_Tim_Spann_nifi__kafka_risingwave_iceberg_llm
 
 ## Transcript
 

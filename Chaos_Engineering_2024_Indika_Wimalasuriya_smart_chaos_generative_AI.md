@@ -1,6 +1,6 @@
 # Smart Chaos : Leveraging Generative AI in Chaos Engineering
 
-A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Indika Wimalasuriya](https://www.conf42.com/speaker_Indika_Wimalasuriya) (Senior Systems Engineering Manager @ Virtusa). Page: https://www.conf42.com/Chaos_Engineering_2024_Indika_Wimalasuriya_smart_chaos_generative_AI
+A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Indika Wimalasuriya](https://www.conf42.com/speaker_Indika_Wimalasuriya) (Senior Systems Engineering Manager @ Virtusa), February 15 2024. Page: https://www.conf42.com/Chaos_Engineering_2024_Indika_Wimalasuriya_smart_chaos_generative_AI
 
 Video: https://www.youtube.com/watch?v=1HapyDruZeU
 
@@ -31,6 +31,10 @@ The contemporary distributed ecosystem, characterized by speed, scale, and compl
 - We are able to use generative AI, every aspects of our chaos engineering workflow. We can use it to discover our services, understand the dependencies and it will come up with a hypothesis. Once the experiments have been executed, we can monitor using observability tools. This is what I call the smart chaos.
 
 - I'd like to finish my session. It was wonderful being part of Chaos Engineering 2024. I hope you enjoy my presentation and there are a lot of other presentations. Have a nice day.
+
+## How to cite this talk
+
+Indika Wimalasuriya, "Smart Chaos : Leveraging Generative AI in Chaos Engineering", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Indika_Wimalasuriya_smart_chaos_generative_AI
 
 ## Transcript
 

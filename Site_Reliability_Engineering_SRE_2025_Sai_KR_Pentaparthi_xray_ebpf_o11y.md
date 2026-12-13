@@ -1,6 +1,6 @@
 # Network X-Ray Vision: Harnessing eBPF for Cloud-Native Observability Superpowers
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sai KR Pentaparthi](https://www.conf42.com/speaker_Sai_KR_Pentaparthi). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sai_KR_Pentaparthi_xray_ebpf_o11y
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sai KR Pentaparthi](https://www.conf42.com/speaker_Sai_KR_Pentaparthi), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sai_KR_Pentaparthi_xray_ebpf_o11y
 
 Video: https://www.youtube.com/watch?v=tgOH4nK44x0
 
@@ -11,6 +11,10 @@ As Kubernetes clusters proliferate across enterprises, the invisible mesh of net
 Through real-world implementation stories, you'll discover how organizations have slashed their mean time to resolution (MTTR) by over 70% for complex networking issues. We'll explore how eBPF enables teams to visualize previously invisible service-to-service dependencies, detect anomalous network behavior in real-time without costly packet captures, implement automated remediation workflows triggered by microsecond-level events, and optimize networking costs by identifying inefficient communication patterns.
 
 This session bridges theory and practice, translating low-level kernel technology into actionable patterns that SREs and platform engineers can implement immediately. You'll leave with practical strategies for deploying eBPF-based observability in your environment, regardless of your kernel expertise level.
+
+## How to cite this talk
+
+Sai KR Pentaparthi, "Network X-Ray Vision: Harnessing eBPF for Cloud-Native Observability Superpowers", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sai_KR_Pentaparthi_xray_ebpf_o11y
 
 ## Transcript
 

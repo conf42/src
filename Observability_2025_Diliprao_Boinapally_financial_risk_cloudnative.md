@@ -1,12 +1,16 @@
 # Observing the Invisible: Cloud-Native Observability for Real-Time Financial Risk Detection
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Diliprao Boinapally](https://www.conf42.com/speaker_Diliprao_Boinapally) (G2 Risk Solutions). Page: https://www.conf42.com/Observability_2025_Diliprao_Boinapally_financial_risk_cloudnative
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Diliprao Boinapally](https://www.conf42.com/speaker_Diliprao_Boinapally) (G2 Risk Solutions), June 5 2025. Page: https://www.conf42.com/Observability_2025_Diliprao_Boinapally_financial_risk_cloudnative
 
 Video: https://www.youtube.com/watch?v=JadAZVXVFMU
 
 ## Abstract
 
 When financial risk systems fail, the cost is catastrophic. Learn how we turned a compliance black hole into a real-time, observable, serverless pipeline—boosting detection accuracy by 92%, cutting delays by 78%, and making risk visible before it strikes.
+
+## How to cite this talk
+
+Diliprao Boinapally, "Observing the Invisible: Cloud-Native Observability for Real-Time Financial Risk Detection", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Diliprao_Boinapally_financial_risk_cloudnative
 
 ## Transcript
 

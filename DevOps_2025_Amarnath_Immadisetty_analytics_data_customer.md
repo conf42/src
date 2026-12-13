@@ -1,12 +1,16 @@
 # Architecting Real-Time Analytics: Building Scalable Data Pipelines for Customer Experience Excellence
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Amarnath Immadisetty](https://www.conf42.com/speaker_Amarnath_Immadisetty) (Engineering Leader @ Lowe’s Companies Inc). Page: https://www.conf42.com/DevOps_2025_Amarnath_Immadisetty_analytics_data_customer
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Amarnath Immadisetty](https://www.conf42.com/speaker_Amarnath_Immadisetty) (Engineering Leader @ Lowe’s Companies Inc), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Amarnath_Immadisetty_analytics_data_customer
 
 Video: https://www.youtube.com/watch?v=xfz47n8TrMw
 
 ## Abstract
 
 Discover how to architect real-time analytics pipelines that process 1M+ events/second with 99.99% uptime. Through hands-on case studies, learn how top companies built resilient data systems that reduced incident response by 67%.
+
+## How to cite this talk
+
+Amarnath Immadisetty, "Architecting Real-Time Analytics: Building Scalable Data Pipelines for Customer Experience Excellence", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Amarnath_Immadisetty_analytics_data_customer
 
 ## Transcript
 

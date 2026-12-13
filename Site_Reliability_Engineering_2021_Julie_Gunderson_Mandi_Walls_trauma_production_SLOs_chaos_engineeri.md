@@ -1,6 +1,6 @@
 # Reducing Trauma in Production with SLOs and Chaos Engineering
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Julie Gunderson](https://www.conf42.com/speaker_Julie_Gunderson) (Senior Reliability Advocate @ Gremlin) and [Mandi Walls](https://www.conf42.com/speaker_Mandi_Walls) (DevOps Advocate @ PagerDuty). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Julie_Gunderson_Mandi_Walls_trauma_production_SLOs_chaos_engineeri
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Julie Gunderson](https://www.conf42.com/speaker_Julie_Gunderson) (Senior Reliability Advocate @ Gremlin) and [Mandi Walls](https://www.conf42.com/speaker_Mandi_Walls) (DevOps Advocate @ PagerDuty), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Julie_Gunderson_Mandi_Walls_trauma_production_SLOs_chaos_engineeri
 
 Video: https://www.youtube.com/watch?v=MU97UqRP5mw
 
@@ -23,6 +23,10 @@ In this talk Julie and Mandi will discuss what Service Levels Objectives are, wh
 - Some people say that you can only do chaos engineering in production. But you can actually adopt the practice in development, right? You're architecting for failure. You just want to work iteratively like you would with code.
 
 - Mandi, talk about working with upstream dependencies. Make sure you're prioritizing the user experience first. Work with your error budgets. Focusing on user experience is a real downstream tool of setting goals.
+
+## How to cite this talk
+
+Julie Gunderson and Mandi Walls, "Reducing Trauma in Production with SLOs and Chaos Engineering", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Julie_Gunderson_Mandi_Walls_trauma_production_SLOs_chaos_engineeri
 
 ## Transcript
 

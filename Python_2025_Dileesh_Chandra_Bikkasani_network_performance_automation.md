@@ -1,12 +1,16 @@
 # Optimizing Network Performance and Automation Using Apache Airflow, Python, and Data Science
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Dileesh Chandra Bikkasani](https://www.conf42.com/speaker_Dileesh_Chandra_Bikkasani) (Lead Software Engineer @ AT&T Labs). Page: https://www.conf42.com/Python_2025_Dileesh_Chandra_Bikkasani_network_performance_automation
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Dileesh Chandra Bikkasani](https://www.conf42.com/speaker_Dileesh_Chandra_Bikkasani) (Lead Software Engineer @ AT&T Labs), February 6 2025. Page: https://www.conf42.com/Python_2025_Dileesh_Chandra_Bikkasani_network_performance_automation
 
 Video: https://www.youtube.com/watch?v=GU_2qZXacRs
 
 ## Abstract
 
 Discover how Apache Airflow + Python transforms network performance and workflow automation. Learn how it powers real-time monitoring, resource optimization, and predictive analytics to tackle challenges in network operations.
+
+## How to cite this talk
+
+Dileesh Chandra Bikkasani, "Optimizing Network Performance and Automation Using Apache Airflow, Python, and Data Science", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Dileesh_Chandra_Bikkasani_network_performance_automation
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Database DevOps: CD for Stateful Applications
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Stephen Atwell](https://www.conf42.com/speaker_Stephen_Atwell) (Director of Product @ Harness). Page: https://www.conf42.com/Database_DevOps_2026_Stephen_Atwell_cd_stateful_applications
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Stephen Atwell](https://www.conf42.com/speaker_Stephen_Atwell) (Director of Product @ Harness), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Stephen_Atwell_cd_stateful_applications
 
 Video: https://www.youtube.com/watch?v=rpJ0WdHfCIw
 
@@ -11,6 +11,10 @@ Running stateful applications can provide many of the same advantages as statele
 This talk will discuss managing structural changes to a database as part of a CD process. The talk will dive into automation approaches and tooling for managing data migrations between environments and running database migrations within a CI/CD pipeline. The talk will feature real-world examples where we discuss specific schema migrations, their possible performance impacts and downtime implications. We will demonstrate how a complex migration can be done with 0 downtime.
 
 With AI and CI/CD we can provide something better than before: A more testable, repeatable, and open way to deploy stateful applications. This talk features a practical demo of how CD tooling can empower users to automate data migrations within Kubernetes.
+
+## How to cite this talk
+
+Stephen Atwell, "Database DevOps: CD for Stateful Applications", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Stephen_Atwell_cd_stateful_applications
 
 ## Transcript
 

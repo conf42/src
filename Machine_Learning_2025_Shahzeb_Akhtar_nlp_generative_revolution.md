@@ -1,12 +1,16 @@
 # Data-Driven NLP: Quantifying the Revolution from Statistics to Generative AI
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Shahzeb Akhtar](https://www.conf42.com/speaker_Shahzeb_Akhtar) (Director @ UnitedLex). Page: https://www.conf42.com/Machine_Learning_2025_Shahzeb_Akhtar_nlp_generative_revolution
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Shahzeb Akhtar](https://www.conf42.com/speaker_Shahzeb_Akhtar) (Director @ UnitedLex), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Shahzeb_Akhtar_nlp_generative_revolution
 
 Video: https://www.youtube.com/watch?v=PkuOlKBoN_c
 
 ## Abstract
 
 Discover NLP's explosive journey from 78% accuracy to near-human performance through cold, hard numbers. I'll decode the 300,000× computational leap, benchmark breakthroughs, and reveal the metrics that will determine AI's future winners—all backed by data, not hype.
+
+## How to cite this talk
+
+Shahzeb Akhtar, "Data-Driven NLP: Quantifying the Revolution from Statistics to Generative AI", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Shahzeb_Akhtar_nlp_generative_revolution
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Building Self-Healing Cloud Infrastructure with Feature Flags
 
-A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Prateek Jindal](https://www.conf42.com/speaker_Prateek_Jindal) (Staff Software Engineer @ Confluent Inc). Page: https://www.conf42.com/Feature_Flags_2026_Prateek_Jindal_cloud_infrastructure_flags
+A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Prateek Jindal](https://www.conf42.com/speaker_Prateek_Jindal) (Staff Software Engineer @ Confluent Inc), October 15 2026. Page: https://www.conf42.com/Feature_Flags_2026_Prateek_Jindal_cloud_infrastructure_flags
 
 Video: https://www.youtube.com/watch?v=gKcoOk6s6BU
 
@@ -15,6 +15,10 @@ The session also examines how automated detection and recovery mechanisms can re
 A key focus will be limiting the blast radius of failures. Feature flags can help restrict changes to selected services, workloads, clusters, or environments, preventing one localized issue from becoming a wider platform disruption.
 
 Designed for cloud engineers, DevOps professionals, SREs, platform engineers, and infrastructure architects, this session provides practical architectural guidance for building cloud systems that detect problems, recover automatically, contain failures, and remain manageable during operational change.
+
+## How to cite this talk
+
+Prateek Jindal, "Building Self-Healing Cloud Infrastructure with Feature Flags", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Prateek_Jindal_cloud_infrastructure_flags
 
 ## Transcript
 

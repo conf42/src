@@ -1,12 +1,16 @@
 # Optimizing Business Operations with AI-Driven OCR: Enhancing Efficiency, Accuracy, and Compliance
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Mohit Sachdeva](https://www.conf42.com/speaker_Mohit_Sachdeva) (Guru Gobind Singh Indraprastha University, New Delhi, India). Page: https://www.conf42.com/Golang_2025_Mohit_Sachdeva_ocr_ai_automation
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Mohit Sachdeva](https://www.conf42.com/speaker_Mohit_Sachdeva) (Guru Gobind Singh Indraprastha University, New Delhi, India), April 3 2025. Page: https://www.conf42.com/Golang_2025_Mohit_Sachdeva_ocr_ai_automation
 
 Video: https://www.youtube.com/watch?v=6gzREjHAR2o
 
 ## Abstract
 
 Unlock AI-Driven OCR!  Explore how cutting-edge OCR achieves 99% accuracy, speeds processing, and enhances compliance. From real-time handwriting recognition to AI automation, discover the future of intelligent document processing!
+
+## How to cite this talk
+
+Mohit Sachdeva, "Optimizing Business Operations with AI-Driven OCR: Enhancing Efficiency, Accuracy, and Compliance", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Mohit_Sachdeva_ocr_ai_automation
 
 ## Transcript
 

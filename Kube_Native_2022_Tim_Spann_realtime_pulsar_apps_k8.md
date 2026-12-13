@@ -1,6 +1,6 @@
 # Building Real-time Pulsar Apps on K8
 
-A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Developer Advocate @ StreamNative). Page: https://www.conf42.com/Kube_Native_2022_Tim_Spann_realtime_pulsar_apps_k8
+A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Developer Advocate @ StreamNative), October 20 2022. Page: https://www.conf42.com/Kube_Native_2022_Tim_Spann_realtime_pulsar_apps_k8
 
 Video: https://www.youtube.com/watch?v=346PAVtrJNE
 
@@ -15,6 +15,10 @@ I will get you started with real-time cloud native streaming programming with Ja
 - When we do a Kubernetes deploy of pulsar, we provide you with a couple of yamls that you cloud specify. And then that gets deployed as a graph of connections between all these functions. This makes it great for doing things like event sourcing or any high bandwidth workload.
 
 - Tim Spann: Pulsar lets you manage a number of clusters, all your tenants, namespaces and topics within the environment. Makes it very easy for you to take in data, scale it out in a real time messaging environment. Have fun with the rest of your talk.
+
+## How to cite this talk
+
+Tim Spann, "Building Real-time Pulsar Apps on K8", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Tim_Spann_realtime_pulsar_apps_k8
 
 ## Transcript
 

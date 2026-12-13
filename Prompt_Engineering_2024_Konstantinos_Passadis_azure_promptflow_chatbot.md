@@ -1,12 +1,16 @@
 # Azure AI Prompt Flow, Vectors & Embeddings: End-to-End Chatbot Web App with Your Own Data
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Konstantinos Passadis](https://www.conf42.com/speaker_Konstantinos_Passadis) (Cloud Solutions Architect @ EPAM). Page: https://www.conf42.com/Prompt_Engineering_2024_Konstantinos_Passadis_azure_promptflow_chatbot
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Konstantinos Passadis](https://www.conf42.com/speaker_Konstantinos_Passadis) (Cloud Solutions Architect @ EPAM), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Konstantinos_Passadis_azure_promptflow_chatbot
 
 Video: https://www.youtube.com/watch?v=VxTS8dnDh3Q
 
 ## Abstract
 
 Join our workshop on the future of intelligent chatbot development! Seamlessly integrate Azure Cosmos DB for vectorization, leverage Hugging Face, and craft Prompt Flows within React. This workshop is designed for all audiences looking to learn chatbot development skills and AI development.
+
+## How to cite this talk
+
+Konstantinos Passadis, "Azure AI Prompt Flow, Vectors & Embeddings: End-to-End Chatbot Web App with Your Own Data", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Konstantinos_Passadis_azure_promptflow_chatbot
 
 ## Transcript
 

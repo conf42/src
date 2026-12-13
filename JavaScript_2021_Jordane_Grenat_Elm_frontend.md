@@ -1,6 +1,6 @@
 # Highway to Elm, a safer and funnier front-end world!
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Jordane Grenat](https://www.conf42.com/speaker_Jordane_Grenat) (Software Engineer, Web @ Viseo). Page: https://www.conf42.com/JavaScript_2021_Jordane_Grenat_Elm_frontend
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Jordane Grenat](https://www.conf42.com/speaker_Jordane_Grenat) (Software Engineer, Web @ Viseo), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Jordane_Grenat_Elm_frontend
 
 Video: https://www.youtube.com/watch?v=IiZMILEPOa0
 
@@ -27,6 +27,10 @@ Let's see how this wonderful language – specifically designed to build web app
 - In Elm, HTML is created by using n function, taking two arguments. The view function receives the model, the model that we have declared right here. But here, as you can see, we are always returning the safer model. So our application cannot do anything because the update is not doing anything. We need to implement a second screen.
 
 - Elm is a functional programming language, meaning there is no side effect. In elm you don't execute side effects, you let the runtime execute them. In the update function you can return a command. Once the coin is flipped, the compiler will return a new message that we need to end up.
+
+## How to cite this talk
+
+Jordane Grenat, "Highway to Elm, a safer and funnier front-end world!", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Jordane_Grenat_Elm_frontend
 
 ## Transcript
 

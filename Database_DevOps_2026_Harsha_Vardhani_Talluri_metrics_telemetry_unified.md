@@ -1,6 +1,6 @@
 # Unified DOCSIS Chipset Development: Simplifying Multi-Vendor Deployment, Interoperability, and Network Performance
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Harsha Vardhani Talluri](https://www.conf42.com/speaker_Harsha_Vardhani_Talluri) (Independent Researcher). Page: https://www.conf42.com/Database_DevOps_2026_Harsha_Vardhani_Talluri_metrics_telemetry_unified
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Harsha Vardhani Talluri](https://www.conf42.com/speaker_Harsha_Vardhani_Talluri) (Independent Researcher), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Harsha_Vardhani_Talluri_metrics_telemetry_unified
 
 Video: https://www.youtube.com/watch?v=JdRFywRslGI
 
@@ -13,6 +13,10 @@ This session explores how a unified DOCSIS chipset development approach can redu
 The presentation will also cover the practical impact of chipset standardization on validation pipelines, field trials, rollout readiness, centralized monitoring, and incident response. By reducing implementation variability, operators can streamline deployment workflows, accelerate troubleshooting, and improve coordination across engineering, operations, and field teams.
 
 Finally, the session will connect chipset unification to longer-term network evolution, including high-split architectures, next-generation DOCSIS readiness, and more scalable broadband infrastructure. Attendees will leave with a practical framework for using chipset standardization to strengthen performance consistency, improve operational efficiency, and build a more reliable foundation for future network transformation.
+
+## How to cite this talk
+
+Harsha Vardhani Talluri, "Unified DOCSIS Chipset Development: Simplifying Multi-Vendor Deployment, Interoperability, and Network Performance", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Harsha_Vardhani_Talluri_metrics_telemetry_unified
 
 ## Transcript
 

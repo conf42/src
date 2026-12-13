@@ -1,6 +1,6 @@
 # True Kubernetes Observability with eBPF
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Shahar Azulay](https://www.conf42.com/speaker_Shahar_Azulay) (Co-Founder & CEO @ groundcover). Page: https://www.conf42.com/Cloud_Native_2023_Shahar_Azulay_kubernetes_observability_ebpf
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Shahar Azulay](https://www.conf42.com/speaker_Shahar_Azulay) (Co-Founder & CEO @ groundcover), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Shahar_Azulay_kubernetes_observability_ebpf
 
 Video: https://www.youtube.com/watch?v=gQitXDkq5oc
 
@@ -17,6 +17,10 @@ In this talk we'll cover eBPF, and how this revolutionary technology is on its w
 - EBPF allows basically to run business logic in a sandbox environment inside the Linux kernel. What it actually means is that you can actually get value from the kernel really fast. Getting all these teams to do all this at the same time is the real pain in being part of the development cycle.
 
 - Ground cover is built differently than digesting data, storing it on the vendor side, and then accessing it. It allows teams to enjoy and reuse that value, and also allow them to keep that private. This is the current reality of ground cover and all future cloud native solutions.
+
+## How to cite this talk
+
+Shahar Azulay, "True Kubernetes Observability with eBPF", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Shahar_Azulay_kubernetes_observability_ebpf
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Prompt Engineering for AI-Powered NEPA Compliance Automation
 
-A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Mohit Upadhyay](https://www.conf42.com/speaker_Mohit_Upadhyay) (Technology Partner Aka Principal Solutions Architect @ Tech Mahindra). Page: https://www.conf42.com/Prompt_Engineering_2026_Mohit_Upadhyay_nepa_compliance_automation
+A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Mohit Upadhyay](https://www.conf42.com/speaker_Mohit_Upadhyay) (Technology Partner Aka Principal Solutions Architect @ Tech Mahindra), October 29 2026. Page: https://www.conf42.com/Prompt_Engineering_2026_Mohit_Upadhyay_nepa_compliance_automation
 
 Video: https://www.youtube.com/watch?v=kRY4wobAIz0
 
@@ -15,6 +15,10 @@ The platform integrates large language models, computer vision, geospatial intel
 The presentation will cover practical implementation lessons, including prompt design for regulatory reasoning, retrieval grounding techniques, multi-source evidence synthesis, documentation generation, auditability, and human-in-the-loop validation. It will also discuss architectural decisions, integration challenges, and workflow automation approaches that reduced environmental data retrieval time and streamlined coordination across multiple agencies.
 
 Attendees will leave with reusable prompt engineering patterns and system design approaches that can be applied to other high-stakes domains where accuracy, explainability, compliance, and operational efficiency are critical.
+
+## How to cite this talk
+
+Mohit Upadhyay, "Prompt Engineering for AI-Powered NEPA Compliance Automation", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Mohit_Upadhyay_nepa_compliance_automation
 
 ## Transcript
 

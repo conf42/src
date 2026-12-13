@@ -1,12 +1,16 @@
 # Scaling Conversational AI in Production: MLOps Strategies for Contact Center Transformation and Operational Excellence
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Manoj Kumar Vunnava](https://www.conf42.com/speaker_Manoj_Kumar_Vunnava) (Senior Telecom Engineer @ Godaddy). Page: https://www.conf42.com/MLOps_2025_Manoj_Kumar_Vunnava_scaling_conversational_ai
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Manoj Kumar Vunnava](https://www.conf42.com/speaker_Manoj_Kumar_Vunnava) (Senior Telecom Engineer @ Godaddy), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Manoj_Kumar_Vunnava_scaling_conversational_ai
 
 Video: https://www.youtube.com/watch?v=OcRzCsrCTgs
 
 ## Abstract
 
 Learn battle-tested MLOps strategies for scaling conversational AI in production! Discover CI/CD pipelines, monitoring frameworks, and deployment patterns that power millions of customer interactions daily. Real-world case studies + actionable frameworks for your AI systems.
+
+## How to cite this talk
+
+Manoj Kumar Vunnava, "Scaling Conversational AI in Production: MLOps Strategies for Contact Center Transformation and Operational Excellence", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Manoj_Kumar_Vunnava_scaling_conversational_ai
 
 ## Transcript
 

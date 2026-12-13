@@ -1,12 +1,16 @@
 # Looking for Flow in All the Wrong Places
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Chris Gallivan](https://www.conf42.com/speaker_Chris_Gallivan) (Principal Flow Advisor @ Planview). Page: https://www.conf42.com/Kube_Native_2024_Chris_Gallivan_flow_process_optimization
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Chris Gallivan](https://www.conf42.com/speaker_Chris_Gallivan) (Principal Flow Advisor @ Planview), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Chris_Gallivan_flow_process_optimization
 
 Video: https://www.youtube.com/watch?v=F8j-6U4KfoM
 
 ## Abstract
 
 I will talk about the corporate world’s efficiency obsession, and how it has caused us to lose track of what really matters when trying to deliver faster value to customers.  Just like Johnny Lee was searching for love in all the wrong places, we've been searching for flow in all the wrong places.
+
+## How to cite this talk
+
+Chris Gallivan, "Looking for Flow in All the Wrong Places", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Chris_Gallivan_flow_process_optimization
 
 ## Transcript
 

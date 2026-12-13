@@ -1,12 +1,16 @@
 # AI-Augmented DevOps with Platform Engineering
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Romano Roth](https://www.conf42.com/speaker_Romano_Roth) (Global Chief of DevOps @ Zuhlke Group). Page: https://www.conf42.com/Platform_Engineering_2024_Romano_Roth_aiaugmented_devops_engineering
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Romano Roth](https://www.conf42.com/speaker_Romano_Roth) (Global Chief of DevOps @ Zuhlke Group), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Romano_Roth_aiaugmented_devops_engineering
 
 Video: https://www.youtube.com/watch?v=CNhoyLoZRJY
 
 ## Abstract
 
 Explore the fusion of AI with DevOps and platform engineering to automate workflows, enhance efficiency, and drive innovation. Learn about cutting-edge tools, practices, and future trends.
+
+## How to cite this talk
+
+Romano Roth, "AI-Augmented DevOps with Platform Engineering", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Romano_Roth_aiaugmented_devops_engineering
 
 ## Transcript
 

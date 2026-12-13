@@ -1,6 +1,6 @@
 # How to implement a DevSecOps pipeline with zero-trust
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Evan Gertis](https://www.conf42.com/speaker_Evan_Gertis) (Founder & CEO @ Inner Growth Training & Services). Page: https://www.conf42.com/DevSecOps_2022_Evan_Gertis_implement_devsecops_pipeline_zerotrust
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Evan Gertis](https://www.conf42.com/speaker_Evan_Gertis) (Founder & CEO @ Inner Growth Training & Services), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Evan_Gertis_implement_devsecops_pipeline_zerotrust
 
 Video: https://www.youtube.com/watch?v=si5IgdpJy-U
 
@@ -21,6 +21,10 @@ The purpose of this talk is to discuss how to implement a full scale Developer S
 - With consistent scanning, what we noticed was the vulnerabilities in the application went down because the results were so overwhelming. Do you want to save time and money by implementing this program? For more information, please reach out to me.
 
 - Evan Gertis is a Devsecops engineer. He graduated from the University of North Carolina at Chapel Hill with a bachelor's in science and physics. He also has a master's in computer science from Georgia Southern University. He is a certified security plus information security professional.
+
+## How to cite this talk
+
+Evan Gertis, "How to implement a DevSecOps pipeline with zero-trust", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Evan_Gertis_implement_devsecops_pipeline_zerotrust
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Ballerina - A Cloud Native Programming Language
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Anupama Pathirage](https://www.conf42.com/speaker_Anupama_Pathirage) (Director Of Engineering @ WSO2). Page: https://www.conf42.com/Cloud_Native_2023_Anupama_Pathirage_ballerina_programming_language
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Anupama Pathirage](https://www.conf42.com/speaker_Anupama_Pathirage) (Director Of Engineering @ WSO2), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Anupama_Pathirage_ballerina_programming_language
 
 Video: https://www.youtube.com/watch?v=3ZjD6yiBVpA
 
@@ -19,6 +19,10 @@ This talk will discuss code-to-cloud aspects of the everyday developers using th
 - Every ballerina program is automatically observable by any open telemetry tool. You can connect to external systems like Prometheus, Grafana, Yeager or any other login platforms. Ballerina is designed carefully not to have tight coupling with the Java or JVM. It has support for many cloud connectors and cloud deployment capabilities.
 
 - So in today's session I covered in detail about features of the language. There are so many capabilities that you can try out. My request is try the language and try to use it in your applications and share your feedback with us.
+
+## How to cite this talk
+
+Anupama Pathirage, "Ballerina - A Cloud Native Programming Language", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Anupama_Pathirage_ballerina_programming_language
 
 ## Transcript
 

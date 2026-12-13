@@ -1,12 +1,16 @@
 # Building AI Applications with LLMs: Practical Tips and Best Practices
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Sourabh Gawande](https://www.conf42.com/speaker_Sourabh_Gawande) (Co-founder @ Kusho). Page: https://www.conf42.com/Python_2025_Sourabh_Gawande_ai_applications_practical
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Sourabh Gawande](https://www.conf42.com/speaker_Sourabh_Gawande) (Co-founder @ Kusho), February 6 2025. Page: https://www.conf42.com/Python_2025_Sourabh_Gawande_ai_applications_practical
 
 Video: https://www.youtube.com/watch?v=vI1-ATx7tls
 
 ## Abstract
 
 Understand the problems and trade-offs you'll encounter when building an AI application on top of LLMs based on my learnings of building KushoAI, an AI agent used by 5000+ engineers to make API testing completely autonomous by leveraging LLMs.
+
+## How to cite this talk
+
+Sourabh Gawande, "Building AI Applications with LLMs: Practical Tips and Best Practices", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Sourabh_Gawande_ai_applications_practical
 
 ## Transcript
 

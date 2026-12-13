@@ -1,12 +1,16 @@
 # A lap around GitHub Dependabot, CodeQL and other built-in security features
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Peter De Tender](https://www.conf42.com/speaker_Peter_De_Tender) (Business Program Manager - Lead Technical Trainer @ Microsoft). Page: https://www.conf42.com/Remix_2026_Peter_De_Tender_github_dependabot_codeql
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Peter De Tender](https://www.conf42.com/speaker_Peter_De_Tender) (Business Program Manager - Lead Technical Trainer @ Microsoft), August 20 2026. Page: https://www.conf42.com/Remix_2026_Peter_De_Tender_github_dependabot_codeql
 
 Video: https://www.youtube.com/watch?v=PHmnkhLZWj0
 
 ## Abstract
 
 Like any other development process, security should be at the forefront of the dev cycle. That's where GitHub provides built-in solutions with Dependabot, CodeQL and several others. Learn in this session how to enable security features to protect code from vulnerabilities, full demos, no slides...
+
+## How to cite this talk
+
+Peter De Tender, "A lap around GitHub Dependabot, CodeQL and other built-in security features", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Peter_De_Tender_github_dependabot_codeql
 
 ## Transcript
 

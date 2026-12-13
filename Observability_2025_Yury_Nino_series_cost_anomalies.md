@@ -1,12 +1,16 @@
 # Proactive Cost Management: Detecting Anomalies in Logs with Time Series Analysis
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Yury Nino](https://www.conf42.com/speaker_Yury_Nino) (Cloud Applications Modernization Engineer @ Google). Page: https://www.conf42.com/Observability_2025_Yury_Nino_series_cost_anomalies
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Yury Nino](https://www.conf42.com/speaker_Yury_Nino) (Cloud Applications Modernization Engineer @ Google), June 5 2025. Page: https://www.conf42.com/Observability_2025_Yury_Nino_series_cost_anomalies
 
 Video: https://www.youtube.com/watch?v=NBMen0k6N6k
 
 ## Abstract
 
 Traditional methods of reviewing logs after they arrive often only identify issues reactively. This talk explores a proactive approach: leveraging the power of time series analysis on Logging to detect billing anomalies and predict potential cost increases before they happen.
+
+## How to cite this talk
+
+Yury Nino, "Proactive Cost Management: Detecting Anomalies in Logs with Time Series Analysis", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Yury_Nino_series_cost_anomalies
 
 ## Transcript
 

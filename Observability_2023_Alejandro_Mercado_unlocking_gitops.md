@@ -1,6 +1,6 @@
 # Observability: the Key to Unlocking GitOps
 
-A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Alejandro Mercado](https://www.conf42.com/speaker_Alejandro_Mercado) (Sales & DevOps Engineer @ KMMX). Page: https://www.conf42.com/Observability_2023_Alejandro_Mercado_unlocking_gitops
+A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Alejandro Mercado](https://www.conf42.com/speaker_Alejandro_Mercado) (Sales & DevOps Engineer @ KMMX), June 8 2023. Page: https://www.conf42.com/Observability_2023_Alejandro_Mercado_unlocking_gitops
 
 Video: https://www.youtube.com/watch?v=yjpbdhiDVRE
 
@@ -20,6 +20,10 @@ Internal observability allows the GitOps controller to identify configuration dr
 - You have to install Argo CD in the Kubernetes cluster. Of course you can sync manually. But for demo purposes I just wanted to sync it by clicking this button to synchronize. If something is going wrong, you are going to see it pretty, visually, it's going to put in red.
 
 - GitHubs is currently in the stage of its germination. A lot of companies are adopting the Githubs way to do their releases and to manage our Kubernetes clusters. It's unlikely that GitHub will become something bigger than DevOps, it's complement DevOps.
+
+## How to cite this talk
+
+Alejandro Mercado, "Observability: the Key to Unlocking GitOps", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Alejandro_Mercado_unlocking_gitops
 
 ## Transcript
 

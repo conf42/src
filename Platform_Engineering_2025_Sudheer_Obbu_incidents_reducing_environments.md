@@ -1,12 +1,16 @@
 # Building Secure AI Platform Infrastructure: A Zero Trust Framework for Reducing Security Incidents by 73% in Cloud-Native Environments
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Sudheer Obbu](https://www.conf42.com/speaker_Sudheer_Obbu) (Senior Lead Software Engineer @ JPMorgan Chase). Page: https://www.conf42.com/Platform_Engineering_2025_Sudheer_Obbu_incidents_reducing_environments
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Sudheer Obbu](https://www.conf42.com/speaker_Sudheer_Obbu) (Senior Lead Software Engineer @ JPMorgan Chase), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Sudheer_Obbu_incidents_reducing_environments
 
 Video: https://www.youtube.com/watch?v=kuzT122H6wk
 
 ## Abstract
 
 AI platforms are under siege—73% fewer breaches with Zero Trust! Live demos of battle-tested frameworks from 200+ deployments. Stop model poisoning, secure your ML pipelines, and sleep better at night. Real code, real results, zero fluff.
+
+## How to cite this talk
+
+Sudheer Obbu, "Building Secure AI Platform Infrastructure: A Zero Trust Framework for Reducing Security Incidents by 73% in Cloud-Native Environments", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Sudheer_Obbu_incidents_reducing_environments
 
 ## Transcript
 

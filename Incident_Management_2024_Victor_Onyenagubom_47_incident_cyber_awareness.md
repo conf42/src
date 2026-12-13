@@ -1,12 +1,16 @@
 # React and Respond: Enhancing Incident Management with Cyber-Awareness
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Victor Onyenagubom](https://www.conf42.com/speaker_Victor_Onyenagubom) (Lecturer in Cybersecurity @ Teesside University). Page: https://www.conf42.com/Incident_Management_2024_Victor_Onyenagubom_47_incident_cyber_awareness
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Victor Onyenagubom](https://www.conf42.com/speaker_Victor_Onyenagubom) (Lecturer in Cybersecurity @ Teesside University), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Victor_Onyenagubom_47_incident_cyber_awareness
 
 Video: https://www.youtube.com/watch?v=lzeiYutA5bw
 
 ## Abstract
 
 Transform your incident management strategy with "React and Respond: Enhancing Incident Management with Cyber-Awareness." Discover how fostering a culture of cyber-awareness can lead to faster, more effective responses to cyber threats. Equip your team with the knowledge to handle incidents!
+
+## How to cite this talk
+
+Victor Onyenagubom, "React and Respond: Enhancing Incident Management with Cyber-Awareness", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Victor_Onyenagubom_47_incident_cyber_awareness
 
 ## Transcript
 

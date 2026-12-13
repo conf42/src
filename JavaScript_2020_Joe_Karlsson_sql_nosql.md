@@ -1,6 +1,6 @@
 # From SQL to NoSQL: A Gentle Introduction For Developers
 
-A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Joe Karlsson](https://www.conf42.com/speaker_Joe_Karlsson) (Developer Advocate @ MongoDB). Page: https://www.conf42.com/JavaScript_2020_Joe_Karlsson_sql_nosql
+A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Joe Karlsson](https://www.conf42.com/speaker_Joe_Karlsson) (Developer Advocate @ MongoDB), September 30 2020. Page: https://www.conf42.com/JavaScript_2020_Joe_Karlsson_sql_nosql
 
 Video: https://www.youtube.com/watch?v=Y9qSp8kd1u4
 
@@ -19,6 +19,10 @@ When you need to model data, is your first instinct to start breaking it down in
 - MongoDB uses a data structure analogous to objects, dictionaries or hash maps. It converts easily to most major programming languages. It allows you to program faster and pivot easier. It also lets you to query your data faster and scale cheaper.
 
 - If I've inspired you at all, I highly recommend breaking out university mongodb. com. It's a totally free and open training source developed by MongoDB. Other thing I'd recommend too is just get out there and do it right.
+
+## How to cite this talk
+
+Joe Karlsson, "From SQL to NoSQL: A Gentle Introduction For Developers", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Joe_Karlsson_sql_nosql
 
 ## Transcript
 

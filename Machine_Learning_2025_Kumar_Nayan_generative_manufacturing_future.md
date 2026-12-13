@@ -1,12 +1,16 @@
 # Beyond Prediction: How Generative AI is Reshaping the Future of Smart Manufacturing
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Kumar Nayan](https://www.conf42.com/speaker_Kumar_Nayan) (University of Illinois, Urbana Champaign). Page: https://www.conf42.com/Machine_Learning_2025_Kumar_Nayan_generative_manufacturing_future
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Kumar Nayan](https://www.conf42.com/speaker_Kumar_Nayan) (University of Illinois, Urbana Champaign), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Kumar_Nayan_generative_manufacturing_future
 
 Video: https://www.youtube.com/watch?v=wo4kbQPxELU
 
 ## Abstract
 
 Discover how manufacturing leaders use generative AI to slash development cycles by 40% and boost efficiency by 35%. I'll share case studies showing 300% ROI within months and a practical roadmap for transforming operations beyond what predictive analytics alone can achieve.
+
+## How to cite this talk
+
+Kumar Nayan, "Beyond Prediction: How Generative AI is Reshaping the Future of Smart Manufacturing", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Kumar_Nayan_generative_manufacturing_future
 
 ## Transcript
 

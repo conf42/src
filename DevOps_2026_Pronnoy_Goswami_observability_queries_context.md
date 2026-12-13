@@ -1,12 +1,16 @@
 # From Signal to Insight: Building Queryable Observability with the Model Context Protocol
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Pronnoy Goswami](https://www.conf42.com/speaker_Pronnoy_Goswami) (Software Engineer / Tech Lead @ Workday Inc.). Page: https://www.conf42.com/DevOps_2026_Pronnoy_Goswami_observability_queries_context
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Pronnoy Goswami](https://www.conf42.com/speaker_Pronnoy_Goswami) (Software Engineer / Tech Lead @ Workday Inc.), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Pronnoy_Goswami_observability_queries_context
 
 Video: https://www.youtube.com/watch?v=a97Sa5nonZ8
 
 ## Abstract
 
 Drowning in logs, metrics, and traces? Learn how to build structured, queryable observability using MCP, which is an open protocol that embeds context directly into telemetry. We'll walk through a practical architecture that cut our MTTD by 40% and reduced alert fatigue.
+
+## How to cite this talk
+
+Pronnoy Goswami, "From Signal to Insight: Building Queryable Observability with the Model Context Protocol", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Pronnoy_Goswami_observability_queries_context
 
 ## Transcript
 

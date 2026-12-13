@@ -1,6 +1,6 @@
 # Vue.js form validation with vee-validate v4
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Abdelrahman Awad](https://www.conf42.com/speaker_Abdelrahman_Awad) (Senior Frontend Engineer @ Octopods). Page: https://www.conf42.com/JavaScript_2021_Abdelrahman_Awad_Vuejs_form_validation_veevalidate_v4
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Abdelrahman Awad](https://www.conf42.com/speaker_Abdelrahman_Awad) (Senior Frontend Engineer @ Octopods), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Abdelrahman_Awad_Vuejs_form_validation_veevalidate_v4
 
 Video: https://www.youtube.com/watch?v=55TzYYKhEjM
 
@@ -32,6 +32,10 @@ We will cover:
 -  UI nux is a form generator that allows you to add progressive integration. For example, you can prevent submission if the form is invalid and submit using exactly the same flow if everything is valid. There are a lot of meta flags like touched dirty and validated, and many others. Check the documentation for more information about what else is available here.
 
 - You can use the components API along with the composition API. The composition API allows you to integrate the vvalidate features into your own components. This is the main goal of the composition by veevalidate help you build your own custom components and custom forms.
+
+## How to cite this talk
+
+Abdelrahman Awad, "Vue.js form validation with vee-validate v4", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Abdelrahman_Awad_Vuejs_form_validation_veevalidate_v4
 
 ## Transcript
 

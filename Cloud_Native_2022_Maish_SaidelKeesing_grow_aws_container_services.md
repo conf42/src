@@ -1,6 +1,6 @@
 # Grow Your Company with AWS Container Services
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Maish Saidel-Keesing](https://www.conf42.com/speaker_Maish_SaidelKeesing) (Senior Entreprise Developer Advocate @ AWS). Page: https://www.conf42.com/Cloud_Native_2022_Maish_SaidelKeesing_grow_aws_container_services
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Maish Saidel-Keesing](https://www.conf42.com/speaker_Maish_SaidelKeesing) (Senior Entreprise Developer Advocate @ AWS), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Maish_SaidelKeesing_grow_aws_container_services
 
 Video: https://www.youtube.com/watch?v=zdkSsOeuelE
 
@@ -21,6 +21,10 @@ In this session you will learn more about the native container services availabl
 - Amazon Elastic container Services allows companies to run applications in the cloud. ECS is a fully managed control plane and AWS. Customers don't need to maintain any Amis or container host clusters. It's easy to scale to ensure better utilization and cost savings.
 
 - The second thing we touched today was serverless containers. You do not need to manage any of the underlying infrastructure underneath in order to run the container. All of that is managed and taken care of by AWS in the cloud. Before I leave you to go into your next session, I want you to put here two links to different resources.
+
+## How to cite this talk
+
+Maish Saidel-Keesing, "Grow Your Company with AWS Container Services", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Maish_SaidelKeesing_grow_aws_container_services
 
 ## Transcript
 

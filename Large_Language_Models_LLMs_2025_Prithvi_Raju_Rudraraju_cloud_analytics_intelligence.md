@@ -1,12 +1,16 @@
 # Empowering Large Language Models with Scalable Cloud Analytics: Driving Enterprise Intelligence
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Prithvi Raju Rudraraju](https://www.conf42.com/speaker_Prithvi_Raju_Rudraraju) (SAP ABAP/BW/HANA Consultant @ IT America). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Prithvi_Raju_Rudraraju_cloud_analytics_intelligence
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Prithvi Raju Rudraraju](https://www.conf42.com/speaker_Prithvi_Raju_Rudraraju) (SAP ABAP/BW/HANA Consultant @ IT America), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Prithvi_Raju_Rudraraju_cloud_analytics_intelligence
 
 Video: https://www.youtube.com/watch?v=DPOax6hZIwk
 
 ## Abstract
 
 Unlock AI-driven insights with cloud-scale LLM analytics! Discover how enterprises can streamline LLM deployments, cut costs, and optimize data pipelines using cloud technologies. Learn to harness GPUs and drive real-time intelligence for a competitive edge!
+
+## How to cite this talk
+
+Prithvi Raju Rudraraju, "Empowering Large Language Models with Scalable Cloud Analytics: Driving Enterprise Intelligence", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Prithvi_Raju_Rudraraju_cloud_analytics_intelligence
 
 ## Transcript
 

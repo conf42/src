@@ -1,6 +1,6 @@
 # Idiomatic Pandas
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Matt Harrison](https://www.conf42.com/speaker_Matt_Harrison) (Python & Data Science Corporate Trainer @ MetaSnake). Page: https://www.conf42.com/Python_2021_Matt_Harrison_Idiomatic_Pandas
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Matt Harrison](https://www.conf42.com/speaker_Matt_Harrison) (Python & Data Science Corporate Trainer @ MetaSnake), May 27 2021. Page: https://www.conf42.com/Python_2021_Matt_Harrison_Idiomatic_Pandas
 
 Video: https://www.youtube.com/watch?v=PHhOTEYDvHQ
 
@@ -34,6 +34,10 @@ This talk will cut through some of the biggest issues I've seen with Pandas code
 - Don't mutate. Apply is generally your enemy, so if you're trying to do math operations with apply, you're probably doing it the wrong way. Aggregations are very powerful. If you use this chain style and start building them up, it's going to help you understand what's going on.
 
 - I hope you enjoyed this. If you want two learn more about pandas, you can follow me on Twitter. I also have a discount code to my pandas. Course it's going to be 50% off for people who are watching this.
+
+## How to cite this talk
+
+Matt Harrison, "Idiomatic Pandas", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Matt_Harrison_Idiomatic_Pandas
 
 ## Transcript
 

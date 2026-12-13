@@ -1,12 +1,16 @@
 # Zero Data Loss at Scale: Building Resilient Asynchronous Messaging Systems for Modern Distributed Architectures
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Vignesh Kuppa Amarnath](https://www.conf42.com/speaker_Vignesh_Kuppa_Amarnath) (Software Engineer @ MSRCOSMOS LLC). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vignesh_Kuppa_Amarnath_zero_data_loss
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Vignesh Kuppa Amarnath](https://www.conf42.com/speaker_Vignesh_Kuppa_Amarnath) (Software Engineer @ MSRCOSMOS LLC), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vignesh_Kuppa_Amarnath_zero_data_loss
 
 Video: https://www.youtube.com/watch?v=p-S1aIJIW4w
 
 ## Abstract
 
 Discover how to achieve the holy grail of messaging systems: zero data loss with high performance at scale. Learn battle-tested patterns that prevent catastrophic failures, slash recovery times, and maintain data integrity even when everything goes wrong.
+
+## How to cite this talk
+
+Vignesh Kuppa Amarnath, "Zero Data Loss at Scale: Building Resilient Asynchronous Messaging Systems for Modern Distributed Architectures", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vignesh_Kuppa_Amarnath_zero_data_loss
 
 ## Transcript
 

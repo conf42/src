@@ -1,6 +1,6 @@
 # Testing in Go: 101
 
-A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Francisco Daines](https://www.conf42.com/speaker_Francisco_Daines) (Principal Software Engineer @ Walmart). Page: https://www.conf42.com/Golang_2022_Francisco_Daines_testing_101
+A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Francisco Daines](https://www.conf42.com/speaker_Francisco_Daines) (Principal Software Engineer @ Walmart), March 31 2022. Page: https://www.conf42.com/Golang_2022_Francisco_Daines_testing_101
 
 Video: https://www.youtube.com/watch?v=VlI7Ke9JYV4
 
@@ -46,6 +46,10 @@ The final part works as an introduction for Behavior Driven Development, checkin
 -  behavior driven development focuses on the gap between specification and coding. It uses a simple DSL to convert structured human language into executable tests. The idea is to make easy the task to match between acceptance criteria and every related test related to this acceptance criteria.
 
 - Thank you very much for joining me in this session. If you have any question, you can find me using my nickname, fdinus. And remember, as a gophers, we have many options to make test, to create test. See you another ten by.
+
+## How to cite this talk
+
+Francisco Daines, "Testing in Go: 101", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Francisco_Daines_testing_101
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Real-Time Edge Observability: The New Frontier of Security Monitoring and Threat Detection
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Chintan Udeshi](https://www.conf42.com/speaker_Chintan_Udeshi) (Principal Product Manager @ Palo Alto Networks). Page: https://www.conf42.com/Observability_2025_Chintan_Udeshi_edge_realtime_security
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Chintan Udeshi](https://www.conf42.com/speaker_Chintan_Udeshi) (Principal Product Manager @ Palo Alto Networks), June 5 2025. Page: https://www.conf42.com/Observability_2025_Chintan_Udeshi_edge_realtime_security
 
 Video: https://www.youtube.com/watch?v=jH0ztwU3vxI
 
 ## Abstract
 
 Discover how cutting-edge observability transforms edge security! Learn techniques that slash threat detection from 197 hours to just 3.8, catch 84% of anomalies within minutes, and prevent attacks before they happen.
+
+## How to cite this talk
+
+Chintan Udeshi, "Real-Time Edge Observability: The New Frontier of Security Monitoring and Threat Detection", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Chintan_Udeshi_edge_realtime_security
 
 ## Transcript
 

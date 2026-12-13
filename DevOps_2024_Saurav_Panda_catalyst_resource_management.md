@@ -1,6 +1,6 @@
 # AI as a Catalyst: Redefining Resource Management in DevOps
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Saurav Panda](https://www.conf42.com/speaker_Saurav_Panda) (Co-founder & CEO @ Cloud Code AI). Page: https://www.conf42.com/DevOps_2024_Saurav_Panda_catalyst_resource_management
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Saurav Panda](https://www.conf42.com/speaker_Saurav_Panda) (Co-founder & CEO @ Cloud Code AI), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Saurav_Panda_catalyst_resource_management
 
 Video: https://www.youtube.com/watch?v=AXdmwIcdeNo
 
@@ -19,6 +19,10 @@ Discover how AI transforms resource management in DevOps! Join us to explore gro
 -  AI can step in in revolutionizing IAM. By analyzing the usage pattern, behavior and connection between the services, AI can generate dynamic IAM policies. This not only tightens the security, but also enhances the operational efficiency of your product.
 
 -  AI can be used for error detection and self healing systems. These systems are designed to detect and resolve issues as they arise automatically. AI is going to be a big game changer when it comes to it resource management.
+
+## How to cite this talk
+
+Saurav Panda, "AI as a Catalyst: Redefining Resource Management in DevOps", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Saurav_Panda_catalyst_resource_management
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # How to architect for continuous delivery?
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Romano Roth](https://www.conf42.com/speaker_Romano_Roth) (Chief of DevOps & Partner @ Zuhlke). Page: https://www.conf42.com/DevSecOps_2023_Romano_Roth_architect_continuous_delivery
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Romano Roth](https://www.conf42.com/speaker_Romano_Roth) (Chief of DevOps & Partner @ Zuhlke), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Romano_Roth_architect_continuous_delivery
 
 Video: https://www.youtube.com/watch?v=WW2srirtw3M
 
@@ -29,6 +29,10 @@ In today’s world, everybody wants to do DevOps. But why? What problems are we 
 - Today we are talking about platform engineering. Platform engineering is here to enable DevOps or devsecops in the product teams. Gartner, BCG, McKinsey say that building such a platform is very important in the upcoming next five years.
 
 - This brings us to the summary how to architect for continuous delivery. You need to go away from that project's mindset into a product's mindset. Then it is very important to apply DevOps or devsecops. This is about bringing all the people, process and technology together to continuously deliver value.
+
+## How to cite this talk
+
+Romano Roth, "How to architect for continuous delivery?", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Romano_Roth_architect_continuous_delivery
 
 ## Transcript
 

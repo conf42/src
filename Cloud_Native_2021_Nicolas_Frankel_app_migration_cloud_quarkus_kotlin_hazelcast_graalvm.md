@@ -1,6 +1,6 @@
 # Pragmatic App Migration to the Cloud: Quarkus, Kotlin, Hazelcast and GraalVM in action
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Nicolas Frankel](https://www.conf42.com/speaker_Nicolas_Frankel) (Developer Advocate @ Hazelcast). Page: https://www.conf42.com/Cloud_Native_2021_Nicolas_Frankel_app_migration_cloud_quarkus_kotlin_hazelcast_graalvm
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Nicolas Frankel](https://www.conf42.com/speaker_Nicolas_Frankel) (Developer Advocate @ Hazelcast), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Nicolas_Frankel_app_migration_cloud_quarkus_kotlin_hazelcast_graalvm
 
 Video: https://www.youtube.com/watch?v=-0J5-_pCUs0
 
@@ -25,6 +25,10 @@ With the Cloud becoming ubiquitous, it's time to assert whether our traditional 
 - Instead of having the Tomcat we just replace everything with Quarkus. Now we have a single process and it's a native binary. The best stuff happens when you want to deploy in a container.
 
 - The idea is I want to build that for the cloud. When possible, reuse your existing sync code. leverage different frameworks, cloud native frameworks. The demo that I've showed you is publicly available. If you got interested in Hazelcast, please join our slack.
+
+## How to cite this talk
+
+Nicolas Frankel, "Pragmatic App Migration to the Cloud: Quarkus, Kotlin, Hazelcast and GraalVM in action", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Nicolas_Frankel_app_migration_cloud_quarkus_kotlin_hazelcast_graalvm
 
 ## Transcript
 

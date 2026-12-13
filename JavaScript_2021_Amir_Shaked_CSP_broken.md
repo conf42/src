@@ -1,6 +1,6 @@
 # CSP is broken, let’s fix it
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Amir Shaked](https://www.conf42.com/speaker_Amir_Shaked) (Senior VP R&D @ PerimeterX). Page: https://www.conf42.com/JavaScript_2021_Amir_Shaked_CSP_broken
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Amir Shaked](https://www.conf42.com/speaker_Amir_Shaked) (Senior VP R&D @ PerimeterX), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Amir_Shaked_CSP_broken
 
 Video: https://www.youtube.com/watch?v=-9Xnhc8vgUM
 
@@ -37,6 +37,10 @@ Attendee takeaways include:
 - A very strict policy, a very good policy, might also protect you from potential bugs in the browser's implementation. Once you have a safe list, nothing really protects you from sending different kinds of information. The next these was let's try to protect it, maybe by query programs.
 
 - Skimmers are those using the javascript to inject content and steal data from the website. CSP is not a silver bullet and you should have a checklist for your own site. These are the three things I want you to take from this session.
+
+## How to cite this talk
+
+Amir Shaked, "CSP is broken, let’s fix it", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Amir_Shaked_CSP_broken
 
 ## Transcript
 

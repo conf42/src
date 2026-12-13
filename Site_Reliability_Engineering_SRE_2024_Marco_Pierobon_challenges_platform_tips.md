@@ -1,6 +1,6 @@
 # The challenges of Platform teams (and a few tips & tricks to overcome them)
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Marco Pierobon](https://www.conf42.com/speaker_Marco_Pierobon) (Lead Developer @ Thoughtworks). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Marco_Pierobon_challenges_platform_tips
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Marco Pierobon](https://www.conf42.com/speaker_Marco_Pierobon) (Lead Developer @ Thoughtworks), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Marco_Pierobon_challenges_platform_tips
 
 Video: https://www.youtube.com/watch?v=zKnW0FkP0EQ
 
@@ -19,6 +19,10 @@ If you are a platform engineer or a platform manager and you want to improve the
 -  platform teams should make sure that the internal platform roadmap is aligned with a roadmap of the product they serve. It's important to build a platform product as an ecosystem where different solutions integrate. evaluation techniques should be in place and should be approved by the organization at large.
 
 - We talked about the most common challenges that platform team face on their day to day operations. We analyzed how those challenges can be addressed and even how platform team can shift their mindset into a more agile and product driven mindset. Thank you very much for attending.
+
+## How to cite this talk
+
+Marco Pierobon, "The challenges of Platform teams (and a few tips & tricks to overcome them)", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Marco_Pierobon_challenges_platform_tips
 
 ## Transcript
 

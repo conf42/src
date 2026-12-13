@@ -1,12 +1,16 @@
 # Zero to Fifty: Engineering Sub-50ms IAM Architecture for High-Stakes Gaming Platforms
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Aditi Mallesh](https://www.conf42.com/speaker_Aditi_Mallesh) (Syracuse University). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Aditi_Mallesh_zero_fifty_engineering
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Aditi Mallesh](https://www.conf42.com/speaker_Aditi_Mallesh) (Syracuse University), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Aditi_Mallesh_zero_fifty_engineering
 
 Video: https://www.youtube.com/watch?v=TJzUenrmk6c
 
 ## Abstract
 
 Discover how we slashed authentication times to under 50ms globally while cutting infrastructure costs. Our edge-deployed identity proxies and stateless JWT system handle thousands of gaming transactions per second with zero database lookups. Milliseconds matter—learn how we made them count.
+
+## How to cite this talk
+
+Aditi Mallesh, "Zero to Fifty: Engineering Sub-50ms IAM Architecture for High-Stakes Gaming Platforms", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Aditi_Mallesh_zero_fifty_engineering
 
 ## Transcript
 

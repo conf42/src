@@ -1,12 +1,16 @@
 # Secure Integration of Private Testing Infrastructure with Public GitHub Repositories
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Bianca Popu](https://www.conf42.com/speaker_Bianca_Popu) (DevOps Software Engineer @ Analog Devices). Page: https://www.conf42.com/DevOps_2025_Bianca_Popu_github_infrastructure_testing
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Bianca Popu](https://www.conf42.com/speaker_Bianca_Popu) (DevOps Software Engineer @ Analog Devices), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Bianca_Popu_github_infrastructure_testing
 
 Video: https://www.youtube.com/watch?v=78veUXTWPXs
 
 ## Abstract
 
 Cloud-based CI/CD tools are great. But what happens when the tested product introduces limitations that don't allow for this approach? Learn how to securely achieve full integration between GitHub and privately hosted CI/CD services such as Jenkins without compromising the internal infrastructure.
+
+## How to cite this talk
+
+Bianca Popu, "Secure Integration of Private Testing Infrastructure with Public GitHub Repositories", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Bianca_Popu_github_infrastructure_testing
 
 ## Transcript
 

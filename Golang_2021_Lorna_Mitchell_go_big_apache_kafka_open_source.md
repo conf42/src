@@ -1,6 +1,6 @@
 # Go Big with Apache Kafka
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Lorna Mitchell](https://www.conf42.com/speaker_Lorna_Mitchell) (Developer Advocate @ Aiven.io). Page: https://www.conf42.com/Golang_2021_Lorna_Mitchell_go_big_apache_kafka_open_source
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Lorna Mitchell](https://www.conf42.com/speaker_Lorna_Mitchell) (Developer Advocate @ Aiven.io), June 24 2021. Page: https://www.conf42.com/Golang_2021_Lorna_Mitchell_go_big_apache_kafka_open_source
 
 Video: https://www.youtube.com/watch?v=hl98ShsDQ4k
 
@@ -33,6 +33,10 @@ We'll also show how you can use Kafka from your Go applications, and showcase th
 - Async API is an open standard for describing event driven architectures. It works for all the streaming type platforms, like messagey things, qish things. Once you have that description, then you can go ahead and do all sorts of things. You can generate code, you can do automatic integrations and generate documentation.
 
 - If you have data flowing between components, especially if it's eventish or there's a lot of it, Kafka can be a really good addition to your setup. Most common in the banking and manufacturing industries. It's an opensource project. There's plenty of room for more contributions.
+
+## How to cite this talk
+
+Lorna Mitchell, "Go Big with Apache Kafka", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Lorna_Mitchell_go_big_apache_kafka_open_source
 
 ## Transcript
 

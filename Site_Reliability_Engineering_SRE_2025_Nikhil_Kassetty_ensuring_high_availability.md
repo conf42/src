@@ -1,12 +1,16 @@
 # Ensuring High Availability and Low Latency in Distributed Systems Using Kubernetes
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Nikhil Kassetty](https://www.conf42.com/speaker_Nikhil_Kassetty) (Software Engineer @ Intuit). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Nikhil_Kassetty_ensuring_high_availability
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Nikhil Kassetty](https://www.conf42.com/speaker_Nikhil_Kassetty) (Software Engineer @ Intuit), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Nikhil_Kassetty_ensuring_high_availability
 
 Video: https://www.youtube.com/watch?v=bWedF6CLCaQ
 
 ## Abstract
 
 Supercharge your distributed systems with Kubernetes for lightning-fast, low-latency data processing! Learn how Kubernetes' auto-scaling, fault tolerance, and seamless resource management boost performance and reliability, powering real-time applications in financial, IoT, and other critical sectors
+
+## How to cite this talk
+
+Nikhil Kassetty, "Ensuring High Availability and Low Latency in Distributed Systems Using Kubernetes", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Nikhil_Kassetty_ensuring_high_availability
 
 ## Transcript
 

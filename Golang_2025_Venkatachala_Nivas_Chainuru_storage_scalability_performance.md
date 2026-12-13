@@ -1,12 +1,16 @@
 # Optimizing Hybrid Object Storage for Scalability, Performance, and Cost Across Environments
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Venkatachala Nivas Chainuru](https://www.conf42.com/speaker_Venkatachala_Nivas_Chainuru) (California State University Northridge). Page: https://www.conf42.com/Golang_2025_Venkatachala_Nivas_Chainuru_storage_scalability_performance
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Venkatachala Nivas Chainuru](https://www.conf42.com/speaker_Venkatachala_Nivas_Chainuru) (California State University Northridge), April 3 2025. Page: https://www.conf42.com/Golang_2025_Venkatachala_Nivas_Chainuru_storage_scalability_performance
 
 Video: https://www.youtube.com/watch?v=MEO_I8VGW-I
 
 ## Abstract
 
 Unlock the power of hybrid object storage! Learn how to optimize performance, reduce costs by 40%, and ensure compliance across on-premises and cloud environments. Discover real-world strategies to scale your data, improve throughput by 22.3%, and save thousands annually in operational costs!
+
+## How to cite this talk
+
+Venkatachala Nivas Chainuru, "Optimizing Hybrid Object Storage for Scalability, Performance, and Cost Across Environments", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Venkatachala_Nivas_Chainuru_storage_scalability_performance
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Understand & Where to use AI & Machine Learning 101
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Rich Niemiec](https://www.conf42.com/speaker_Rich_Niemiec) (Chief Innovation Officer @ Viscosity North America). Page: https://www.conf42.com/DevSecOps_2023_Rich_Niemiec_ai_machine_learning_101
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Rich Niemiec](https://www.conf42.com/speaker_Rich_Niemiec) (Chief Innovation Officer @ Viscosity North America), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Rich_Niemiec_ai_machine_learning_101
 
 Video: https://www.youtube.com/watch?v=AbEoMu7piQ4
 
@@ -25,6 +25,10 @@ How to leverage AI and Machine Learning (ML) by understanding what you can do wi
 - Most AI is powered by machine learning. You could also use virtual assistant with robots. And you could also leverage database with virtual reality, mixed reality, augmented reality. The key for you is to see which pieces matter.
 
 - What does generative AI do? Makes it a little faster yet. What started all this gen AI? Well, something called transformers at Google Brain. But don't forget, things may come to those who wait, but only the things left by those who hustle.
+
+## How to cite this talk
+
+Rich Niemiec, "Understand & Where to use AI & Machine Learning 101", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Rich_Niemiec_ai_machine_learning_101
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # TypeScript's Strict Compiler Options
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Daniel Danielecki](https://www.conf42.com/speaker_Daniel_Danielecki) (Software Engineer @ Capgemini). Page: https://www.conf42.com/JavaScript_2021_Daniel_Danielecki_TypeScripts_Strict_Compiler
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Daniel Danielecki](https://www.conf42.com/speaker_Daniel_Danielecki) (Software Engineer @ Capgemini), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Daniel_Danielecki_TypeScripts_Strict_Compiler
 
 Video: https://www.youtube.com/watch?v=o0HEbXdCyKg
 
@@ -27,6 +27,10 @@ Audience takeaway: strict options are here to help us write better code, but wit
 - Ustrick makes sure that your javascript is in a strict mode, not in a sloppy mode. Strict enables wide range of type checkings. There are many other rules which are not enabled. It's recommended no implicit use stricter.
 
 - The compile option is about improving code quality. Allows synthetic default imports. Force consistent casing in file names. Allows you to create react apps. At the end of the presentation I will go through single page application frameworks and how they integrate with strict.
+
+## How to cite this talk
+
+Daniel Danielecki, "TypeScript's Strict Compiler Options", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Daniel_Danielecki_TypeScripts_Strict_Compiler
 
 ## Transcript
 

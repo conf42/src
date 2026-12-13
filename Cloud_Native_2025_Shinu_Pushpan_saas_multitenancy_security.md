@@ -1,12 +1,16 @@
 # Optimizing Multi-Tenant SaaS: Scalable Architectures for Performance, Security, and Cost Efficiency
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Shinu Pushpan](https://www.conf42.com/speaker_Shinu_Pushpan) (Principal Software Development Engineer @ Expedia Group). Page: https://www.conf42.com/Cloud_Native_2025_Shinu_Pushpan_saas_multitenancy_security
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Shinu Pushpan](https://www.conf42.com/speaker_Shinu_Pushpan) (Principal Software Development Engineer @ Expedia Group), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Shinu_Pushpan_saas_multitenancy_security
 
 Video: https://www.youtube.com/watch?v=SUDcQ4TiEnY
 
 ## Abstract
 
 Unlock the power of multi-tenancy! Learn how to cut cloud costs by 35%, boost performance 3x, and fortify security with AI-driven scaling, smart authentication, and cross-tenant isolation. Packed with real-world insights, this session is your blueprint for building high-performance SaaS at scale!
+
+## How to cite this talk
+
+Shinu Pushpan, "Optimizing Multi-Tenant SaaS: Scalable Architectures for Performance, Security, and Cost Efficiency", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Shinu_Pushpan_saas_multitenancy_security
 
 ## Transcript
 

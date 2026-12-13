@@ -1,6 +1,6 @@
 # Stop Committing Your Secrets - Git Hooks To The Rescue!
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Dwayne McDaniel](https://www.conf42.com/speaker_Dwayne_McDaniel) (Developer Advocate @ GitGuardian). Page: https://www.conf42.com/DevSecOps_2022_Dwayne_McDaniel_stop_committing_your_secrets_git_hooks
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Dwayne McDaniel](https://www.conf42.com/speaker_Dwayne_McDaniel) (Developer Advocate @ GitGuardian), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Dwayne_McDaniel_stop_committing_your_secrets_git_hooks
 
 Video: https://www.youtube.com/watch?v=PmZdsGJdKXg
 
@@ -15,6 +15,10 @@ Committing secrets is a huge problem.  By the time GitHub, or other services, sc
 - In 2021 we found over 6 million keys or credentials secrets just laying in public repos. About three out of every thousand commits contain something that shouldn't probably be in there. If you touch the software development lifecycle, you are responsible for making sure your secrets don't end up in the wrong place.
 
 -  AWS labs has git secrets. It lets you triple check before you make the commit. Shuffle hog is an open source framework. All of them are straightforward to do. Pre commit hook setup is the only one that threw a little bit tricky at me.
+
+## How to cite this talk
+
+Dwayne McDaniel, "Stop Committing Your Secrets - Git Hooks To The Rescue!", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Dwayne_McDaniel_stop_committing_your_secrets_git_hooks
 
 ## Transcript
 

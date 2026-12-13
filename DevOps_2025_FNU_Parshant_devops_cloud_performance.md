@@ -1,12 +1,16 @@
 # Scaling DevOps Infrastructure: Lessons from HPC Architecture for Cloud-Native Performance and Efficiency
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [FNU Parshant](https://www.conf42.com/speaker_FNU_Parshant) (Arm Ltd). Page: https://www.conf42.com/DevOps_2025_FNU_Parshant_devops_cloud_performance
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [FNU Parshant](https://www.conf42.com/speaker_FNU_Parshant) (Arm Ltd), January 23 2025. Page: https://www.conf42.com/DevOps_2025_FNU_Parshant_devops_cloud_performance
 
 Video: https://www.youtube.com/watch?v=kxPHi4YBRSU
 
 ## Abstract
 
 Discover how cutting-edge HPC architecture secrets can supercharge your DevOps infrastructure! Learn to leverage 400 Gb/s interconnects and integrated CPU-GPU solutions to slash power costs by 75% while maximizing performance.
+
+## How to cite this talk
+
+FNU Parshant, "Scaling DevOps Infrastructure: Lessons from HPC Architecture for Cloud-Native Performance and Efficiency", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_FNU_Parshant_devops_cloud_performance
 
 ## Transcript
 

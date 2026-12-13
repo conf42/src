@@ -1,12 +1,16 @@
 # AI’s Hidden History: Unpacking Bias, Power, and the Builders Who Shaped It
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Lianne Potter](https://www.conf42.com/speaker_Lianne_Potter) (Co-Founder, Podcast Host and Author @ Compromising Positions). Page: https://www.conf42.com/Machine_Learning_2025_Lianne_Potter_bias_builders_history
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Lianne Potter](https://www.conf42.com/speaker_Lianne_Potter) (Co-Founder, Podcast Host and Author @ Compromising Positions), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Lianne_Potter_bias_builders_history
 
 Video: https://www.youtube.com/watch?v=jSMmErYHnIg
 
 ## Abstract
 
 Ever wondered how the early builders of AI shaped the tech we use today? Whether you're a developer or researcher, this talk offers valuable insights into how our past influences the future of AI—and how we can learn from it to avoid the same mistakes.
+
+## How to cite this talk
+
+Lianne Potter, "AI’s Hidden History: Unpacking Bias, Power, and the Builders Who Shaped It", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Lianne_Potter_bias_builders_history
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Don't Forget the Humans
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Julie Gunderson](https://www.conf42.com/speaker_Julie_Gunderson) (Senior Developer Advocate, Community Engagement @ AWS) and [Ana Margarita Medina](https://www.conf42.com/speaker_Ana_Margarita_Medina) (Staff Developer Advocate @ Lightstep). Page: https://www.conf42.com/DevOps_2023_Julie_Gunderson_Ana_Margarita_Medina_dont_forget_humans
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Julie Gunderson](https://www.conf42.com/speaker_Julie_Gunderson) (Senior Developer Advocate, Community Engagement @ AWS) and [Ana Margarita Medina](https://www.conf42.com/speaker_Ana_Margarita_Medina) (Staff Developer Advocate @ Lightstep), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Julie_Gunderson_Ana_Margarita_Medina_dont_forget_humans
 
 Video: https://www.youtube.com/watch?v=9B4jRr98gpQ
 
@@ -33,6 +33,10 @@ In this talk, attendees will learn how to apply incident response and blameless 
 - Make sure to check in with yourself often, whatever often means for you. Check in on your teammates and loved ones just to make sure that they're also hanging in there. Do something nice for yourself every once in a while. All images in this presentation were created by humans.
 
 - And then to kind of finish up Anna's story, I was the person that she lost in the ocean. I did end up about a quarter of a mile away, and it was a fun walk back. Ultimately, I'm alive, did not get eaten by a shark.
+
+## How to cite this talk
+
+Julie Gunderson and Ana Margarita Medina, "Don't Forget the Humans", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Julie_Gunderson_Ana_Margarita_Medina_dont_forget_humans
 
 ## Transcript
 

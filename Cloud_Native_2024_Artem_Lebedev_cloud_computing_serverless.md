@@ -1,6 +1,6 @@
 # Cloud Computing and Serverless Programming
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Artem Lebedev](https://www.conf42.com/speaker_Artem_Lebedev) (Software Engineer @ Microsoft). Page: https://www.conf42.com/Cloud_Native_2024_Artem_Lebedev_cloud_computing_serverless
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Artem Lebedev](https://www.conf42.com/speaker_Artem_Lebedev) (Software Engineer @ Microsoft), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Artem_Lebedev_cloud_computing_serverless
 
 Video: https://www.youtube.com/watch?v=ijoEIfs6XLQ
 
@@ -25,6 +25,10 @@ Discover the power of Cloud Computing and embrace the future with Serverless Pro
 - Edge computing is gaining popularity because it brings computation closer to the data source. Machine learning and AI are increasingly being integrated with cloud and serverless platforms. New applications right now and the next trend hybrid and multicloud solutions.
 
 - The rise of cloud computing is reshaping the digital world. It creates new opportunities for scalable and cost effective deployment cycles. Despite some potential security concerns and serverless architectures, these technologies have a promising future.
+
+## How to cite this talk
+
+Artem Lebedev, "Cloud Computing and Serverless Programming", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Artem_Lebedev_cloud_computing_serverless
 
 ## Transcript
 

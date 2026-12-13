@@ -1,6 +1,6 @@
 # Autonomy with Guardrails: Operating Agentic Automation in High-Risk Production Systems
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Ajay Athitya Ramanathan](https://www.conf42.com/speaker_Ajay_Athitya_Ramanathan) (Data & AI Engineer @ FourthSquare). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Ajay_Athitya_Ramanathan_autonomy_guardrails_operating
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Ajay Athitya Ramanathan](https://www.conf42.com/speaker_Ajay_Athitya_Ramanathan) (Data & AI Engineer @ FourthSquare), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Ajay_Athitya_Ramanathan_autonomy_guardrails_operating
 
 Video: https://www.youtube.com/watch?v=iUXbQsRt5SQ
 
@@ -15,6 +15,10 @@ The core of the talk presents reliability-oriented design patterns for agentic w
 The session also explores human-in-the-loop controls as reliability mechanisms, not process overhead. Escalation thresholds, review queues, and approval checkpoints are discussed as tools for limiting impact and enabling safe recovery under uncertainty. Finally, the talk emphasizes traceability and auditability as SRE fundamentals, highlighting decision provenance, structured logging, and reproducible reasoning paths as essential for incident investigation, postmortems, and continuous improvement.
 
 Attendees will leave with a pragmatic framework for operating agentic automation in high-stakes environments, equipped with concrete patterns that help SRE teams balance autonomy with control, contain failure modes, and build systems that can be trusted under real production pressure.
+
+## How to cite this talk
+
+Ajay Athitya Ramanathan, "Autonomy with Guardrails: Operating Agentic Automation in High-Risk Production Systems", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Ajay_Athitya_Ramanathan_autonomy_guardrails_operating
 
 ## Transcript
 

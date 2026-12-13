@@ -1,12 +1,16 @@
 # Voice Biometrics in Healthcare: Securing Systems and Streamlining Workflows
 
-A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Sreenivasul Reddy Meegada](https://www.conf42.com/speaker_Sreenivasul_Reddy_Meegada) (System Analyst Technical Lead). Page: https://www.conf42.com/Incident_Management_2025_Sreenivasul_Reddy_Meegada_healthcare_biometrics_security
+A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Sreenivasul Reddy Meegada](https://www.conf42.com/speaker_Sreenivasul_Reddy_Meegada) (System Analyst Technical Lead), October 2 2025. Page: https://www.conf42.com/Incident_Management_2025_Sreenivasul_Reddy_Meegada_healthcare_biometrics_security
 
 Video: https://www.youtube.com/watch?v=uxGHNubWqFE
 
 ## Abstract
 
 Discover how voice biometrics are revolutionizing healthcare security and efficiency. Learn from real-world deployments using NICE and Omilia to cut breaches, speed up workflows, and boost compliance without sacrificing patient care. Future-proof your incident response strategy today!
+
+## How to cite this talk
+
+Sreenivasul Reddy Meegada, "Voice Biometrics in Healthcare: Securing Systems and Streamlining Workflows", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Sreenivasul_Reddy_Meegada_healthcare_biometrics_security
 
 ## Transcript
 

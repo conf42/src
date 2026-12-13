@@ -1,6 +1,6 @@
 # Multi-Cloud Deployments with GitHub Actions
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Rob Earlam](https://www.conf42.com/speaker_Rob_Earlam) (Senior Developer Advocate @ Sitecore). Page: https://www.conf42.com/Cloud_Native_2023_Rob_Earlam_multicloud_deployments_github_actions
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Rob Earlam](https://www.conf42.com/speaker_Rob_Earlam) (Senior Developer Advocate @ Sitecore), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Rob_Earlam_multicloud_deployments_github_actions
 
 Video: https://www.youtube.com/watch?v=f4xCMCPI8yg
 
@@ -19,6 +19,10 @@ We recently completed a project - migrating and rebuilding several sites to all 
 - In here we're just deploying net six code so we can use the net CLI. Once that's completed, we'll then go to production. Here we only have two deployment phase, which is for preview and production. In Azure we have two different web apps which is what we saw before.
 
 - GitHub actions itself as a platform is super flexible. The ability to use shared templates within these YAML definitions hugely reduced the actual amount of code that we wrote to deploy each of these sites. Finally, the ability to create shared templates makes it a much more nicer way of building out your CI CD.
+
+## How to cite this talk
+
+Rob Earlam, "Multi-Cloud Deployments with GitHub Actions", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Rob_Earlam_multicloud_deployments_github_actions
 
 ## Transcript
 

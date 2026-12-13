@@ -1,12 +1,16 @@
 # IoT Data Lakehouse: Scalable Architectures for Connected Device Analytics
 
-A talk at [Conf42 Internet of Things (IoT) 2025](https://www.conf42.com/iot2025) by [Bhanudeepti Chinta](https://www.conf42.com/speaker_Bhanudeepti_Chinta) (Engineering Manager, Data @ Dave). Page: https://www.conf42.com/Internet_of_Things_IoT_2025_Bhanudeepti_Chinta_lakehouse_analytics_scalable
+A talk at [Conf42 Internet of Things (IoT) 2025](https://www.conf42.com/iot2025) by [Bhanudeepti Chinta](https://www.conf42.com/speaker_Bhanudeepti_Chinta) (Engineering Manager, Data @ Dave), December 18 2025. Page: https://www.conf42.com/Internet_of_Things_IoT_2025_Bhanudeepti_Chinta_lakehouse_analytics_scalable
 
 Video: https://www.youtube.com/watch?v=b34tpd-0uSk
 
 ## Abstract
 
 Learn how IoT Lakehouse architectures solve massive sensor data challenges by unifying streaming telemetry, device logs, and analytics in scalable platforms that power predictive maintenance, smart city monitoring, and connected device intelligence.
+
+## How to cite this talk
+
+Bhanudeepti Chinta, "IoT Data Lakehouse: Scalable Architectures for Connected Device Analytics", Conf42 Internet of Things (IoT) 2025, December 18 2025. https://www.conf42.com/Internet_of_Things_IoT_2025_Bhanudeepti_Chinta_lakehouse_analytics_scalable
 
 ## Transcript
 

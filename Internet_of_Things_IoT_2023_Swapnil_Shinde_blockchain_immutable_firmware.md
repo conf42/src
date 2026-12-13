@@ -1,6 +1,6 @@
 # Leveraging Blockchain for Secure and Immutable Firmware Updates
 
-A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Swapnil Shinde](https://www.conf42.com/speaker_Swapnil_Shinde) (Contributor @ OWASP). Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Swapnil_Shinde_blockchain_immutable_firmware
+A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Swapnil Shinde](https://www.conf42.com/speaker_Swapnil_Shinde) (Contributor @ OWASP), December 14 2023. Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Swapnil_Shinde_blockchain_immutable_firmware
 
 Video: https://www.youtube.com/watch?v=6WguTfdHV3A
 
@@ -15,6 +15,10 @@ In an era where firmware security and distribution is of utmost importance, this
 - You can either go with public blockchains or private blockchains. You can use Hyperledger or polka dot substrate to create your own private network. Depending on your use case and your needs, you have to choose your consensus mechanism. Let's see how strong it is when somebody tries to attack into the infrastructure.
 
 - The project my team is working on for a hackathon for the similar use case of securing OTA updates using blockchain. First the binary file will be uploaded to decentralized storage which is ipfs. Watch just to see the transaction happening inside the chain.
+
+## How to cite this talk
+
+Swapnil Shinde, "Leveraging Blockchain for Secure and Immutable Firmware Updates", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Swapnil_Shinde_blockchain_immutable_firmware
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Three Python Concurrency Patterns: Choosing the Right One
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Iyanuoluwa Ajao](https://www.conf42.com/speaker_Iyanuoluwa_Ajao) (Senior Software Engineer @ Fyyne). Page: https://www.conf42.com/Python_2025_Iyanuoluwa_Ajao_python_concurrency_patterns
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Iyanuoluwa Ajao](https://www.conf42.com/speaker_Iyanuoluwa_Ajao) (Senior Software Engineer @ Fyyne), February 6 2025. Page: https://www.conf42.com/Python_2025_Iyanuoluwa_Ajao_python_concurrency_patterns
 
 Video: https://www.youtube.com/watch?v=e1GoeJPTSrE
 
@@ -9,6 +9,10 @@ Video: https://www.youtube.com/watch?v=e1GoeJPTSrE
 Python is the 2nd best language for everything. But the arrival of languages that are faster and handle concurrency well can make Python become relegated. 
 
 This talk will expose you to the different concurrency patterns available to a Python developer and their respective advantages.
+
+## How to cite this talk
+
+Iyanuoluwa Ajao, "Three Python Concurrency Patterns: Choosing the Right One", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Iyanuoluwa_Ajao_python_concurrency_patterns
 
 ## Transcript
 

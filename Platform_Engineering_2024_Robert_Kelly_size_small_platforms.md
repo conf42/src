@@ -1,12 +1,16 @@
 # Platforms MUST Be Small, Regardless of Their Size
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Robert Kelly](https://www.conf42.com/speaker_Robert_Kelly) (VP Technology Enablement @ Liatrio). Page: https://www.conf42.com/Platform_Engineering_2024_Robert_Kelly_size_small_platforms
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Robert Kelly](https://www.conf42.com/speaker_Robert_Kelly) (VP Technology Enablement @ Liatrio), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Robert_Kelly_size_small_platforms
 
 Video: https://www.youtube.com/watch?v=un_FOIzFkqE
 
 ## Abstract
 
 New platforms are inherently disruptive technologies because they are often designed to abstract away or replace existing ones. There are common traits that help disruptive products succeed. I will discuss how "perceived size" is the most important trait of the platforms we're building today.
+
+## How to cite this talk
+
+Robert Kelly, "Platforms MUST Be Small, Regardless of Their Size", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Robert_Kelly_size_small_platforms
 
 ## Transcript
 

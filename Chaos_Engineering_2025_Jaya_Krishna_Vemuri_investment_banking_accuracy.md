@@ -1,12 +1,16 @@
 # Revolutionizing Investment Banking: Cloud-Driven Reconciliation for Financial Accuracy and Efficiency
 
-A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Jaya Krishna Vemuri](https://www.conf42.com/speaker_Jaya_Krishna_Vemuri) (Vice President @ State Street Bank and Trust Company). Page: https://www.conf42.com/Chaos_Engineering_2025_Jaya_Krishna_Vemuri_investment_banking_accuracy
+A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Jaya Krishna Vemuri](https://www.conf42.com/speaker_Jaya_Krishna_Vemuri) (Vice President @ State Street Bank and Trust Company), February 20 2025. Page: https://www.conf42.com/Chaos_Engineering_2025_Jaya_Krishna_Vemuri_investment_banking_accuracy
 
 Video: https://www.youtube.com/watch?v=QIhW-O8Q9OU
 
 ## Abstract
 
 Discover how cloud-driven reconciliation is revolutionizing investment banking! Learn to eliminate data errors, cut costs by 40%, and automate processes for unmatched efficiency. Unveil real-world strategies to boost accuracy, ensure compliance, and transform financial operations. Don’t miss out!
+
+## How to cite this talk
+
+Jaya Krishna Vemuri, "Revolutionizing Investment Banking: Cloud-Driven Reconciliation for Financial Accuracy and Efficiency", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Jaya_Krishna_Vemuri_investment_banking_accuracy
 
 ## Transcript
 

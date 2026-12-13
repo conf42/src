@@ -1,6 +1,6 @@
 # 4 Tricks That Help You Leverage Your Airflow Pipelines
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Aliaksandr Sheliutsin](https://www.conf42.com/speaker_Aliaksandr_Sheliutsin) (Freelance Data Engineer & Architect). Page: https://www.conf42.com/DevOps_2024_Aliaksandr_Sheliutsin_leverage_airflow_pipelines
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Aliaksandr Sheliutsin](https://www.conf42.com/speaker_Aliaksandr_Sheliutsin) (Freelance Data Engineer & Architect), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Aliaksandr_Sheliutsin_leverage_airflow_pipelines
 
 Video: https://www.youtube.com/watch?v=OdioqPcklag
 
@@ -20,6 +20,10 @@ Don't miss out!
 - How to generate decks based on your airflow entities. All the configuration is already in the MySQL in your metadata DB. Pros no need to handle external API calls. Cons Configuration can be lost.
 
 - Do not rely on schedule. Create airflow entities. In case you need your results of your pipelines as soon as some event was triggered, you can make your airflow pipelines event driven. If you have any questions, add me to the social network.
+
+## How to cite this talk
+
+Aliaksandr Sheliutsin, "4 Tricks That Help You Leverage Your Airflow Pipelines", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Aliaksandr_Sheliutsin_leverage_airflow_pipelines
 
 ## Transcript
 

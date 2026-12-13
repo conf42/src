@@ -1,12 +1,16 @@
 # Utilizing ArgoCD & Kubernetes to provide and expand Suicide Prevention and Crisis Intervention Services for LGBTQ+ Youth
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Paul Pham](https://www.conf42.com/speaker_Paul_Pham) (Engineering Manager @ The Trevor Project) and [Jesus Alfredo Pizana Espinosa](https://www.conf42.com/speaker_Jesus_Alfredo_Pizana_Espinosa) (Technical Lead @ The Trevor Project). Page: https://www.conf42.com/Kube_Native_2024_Paul_Pham_Jesus_Alfredo_Pizana_Espinosa_argocd_kubernetes_crisis_intervention
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Paul Pham](https://www.conf42.com/speaker_Paul_Pham) (Engineering Manager @ The Trevor Project) and [Jesus Alfredo Pizana Espinosa](https://www.conf42.com/speaker_Jesus_Alfredo_Pizana_Espinosa) (Technical Lead @ The Trevor Project), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Paul_Pham_Jesus_Alfredo_Pizana_Espinosa_argocd_kubernetes_crisis_intervention
 
 Video: https://www.youtube.com/watch?v=3kSAYOaXbR0
 
 ## Abstract
 
 Discover Trevor Project's global expansion for suicide prevention. On National Coming Out Day 2022, they expanded life-saving services to Mexico with ArgoCD, Kubernetes, and Redis. Explore their switch from Salesforce to an open-source stack, showcasing resilience and innovation on a tight budget.
+
+## How to cite this talk
+
+Paul Pham and Jesus Alfredo Pizana Espinosa, "Utilizing ArgoCD & Kubernetes to provide and expand Suicide Prevention and Crisis Intervention Services for LGBTQ+ Youth", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Paul_Pham_Jesus_Alfredo_Pizana_Espinosa_argocd_kubernetes_crisis_intervention
 
 ## Transcript
 

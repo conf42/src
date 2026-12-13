@@ -1,12 +1,16 @@
 # Kube-Native ETL at Scale: Optimizing PySpark + Airflow Workflows in Cloud-Native Environments
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Sruthi Erra Hareram](https://www.conf42.com/speaker_Sruthi_Erra_Hareram) (Data Engineer @ TELUS Digital). Page: https://www.conf42.com/Kube_Native_2025_Sruthi_Erra_Hareram_etl_airflow_optimization
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Sruthi Erra Hareram](https://www.conf42.com/speaker_Sruthi_Erra_Hareram) (Data Engineer @ TELUS Digital), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Sruthi_Erra_Hareram_etl_airflow_optimization
 
 Video: https://www.youtube.com/watch?v=3cAgChisXXw
 
 ## Abstract
 
 Discover how to scale PySpark + Airflow ETL in Kubernetes-native environments! Learn real-world tuning tactics that cut latency by 50%, enabled 1,000+ DAGs/day, and supercharged cloud-native orchestration for data platforms at scale.
+
+## How to cite this talk
+
+Sruthi Erra Hareram, "Kube-Native ETL at Scale: Optimizing PySpark + Airflow Workflows in Cloud-Native Environments", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Sruthi_Erra_Hareram_etl_airflow_optimization
 
 ## Transcript
 

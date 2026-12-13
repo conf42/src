@@ -1,6 +1,6 @@
 # The Digital Factory
 
-A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Romano Roth](https://www.conf42.com/speaker_Romano_Roth) (Chief of DevOps and Partner @ Zuhlke Group). Page: https://www.conf42.com/Platform_Engineering_2023_Romano_Roth_the_digital_factory
+A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Romano Roth](https://www.conf42.com/speaker_Romano_Roth) (Chief of DevOps and Partner @ Zuhlke Group), September 7 2023. Page: https://www.conf42.com/Platform_Engineering_2023_Romano_Roth_the_digital_factory
 
 Video: https://www.youtube.com/watch?v=czBslOClK1E
 
@@ -15,6 +15,10 @@ We are entering the age of the industrialization of software development. The Di
 - Scaling DevOps is already quite difficult. It's not only about tools, it's also about these technical practices. Can you scale DevOps? Is that really possible?
 
 - The platform engineering is the foundation of the digital factory. It enables the teams to do DevOps. And here again, it's very important, they need to love the platform. When you want to deliver complex products, you need a holistic approach.
+
+## How to cite this talk
+
+Romano Roth, "The Digital Factory", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Romano_Roth_the_digital_factory
 
 ## Transcript
 

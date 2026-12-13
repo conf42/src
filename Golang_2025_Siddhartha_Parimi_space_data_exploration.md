@@ -1,12 +1,16 @@
 # Harnessing Data from the Cosmos: Pioneering Engineering Solutions for Space Exploration
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Siddhartha Parimi](https://www.conf42.com/speaker_Siddhartha_Parimi) (Product Manager @ Dell Technologies). Page: https://www.conf42.com/Golang_2025_Siddhartha_Parimi_space_data_exploration
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Siddhartha Parimi](https://www.conf42.com/speaker_Siddhartha_Parimi) (Product Manager @ Dell Technologies), April 3 2025. Page: https://www.conf42.com/Golang_2025_Siddhartha_Parimi_space_data_exploration
 
 Video: https://www.youtube.com/watch?v=g3WbhUL-LyE
 
 ## Abstract
 
 Explore how cutting-edge data engineering powers space exploration! From real-time processing to quantum computing, discover how we're handling massive data volumes with revolutionary systems that drive mission success and fuel the $423.8B space economy. Ready to unlock the future of space data?
+
+## How to cite this talk
+
+Siddhartha Parimi, "Harnessing Data from the Cosmos: Pioneering Engineering Solutions for Space Exploration", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Siddhartha_Parimi_space_data_exploration
 
 ## Transcript
 

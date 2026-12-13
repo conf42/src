@@ -1,12 +1,16 @@
 # Harnessing the Power of Generative AI for Intelligent Applications
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Shivali Naik](https://www.conf42.com/speaker_Shivali_Naik) (Solutions Consultant @ Snowflake). Page: https://www.conf42.com/Machine_Learning_2025_Shivali_Naik_intelligent_generative_applications
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Shivali Naik](https://www.conf42.com/speaker_Shivali_Naik) (Solutions Consultant @ Snowflake), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Shivali_Naik_intelligent_generative_applications
 
 Video: https://www.youtube.com/watch?v=iNrGVuDMsTM
 
 ## Abstract
 
 Unlock the potential of Generative AI to transform your business! Join this session to learn how to implement cutting-edge AI models for text generation, summarization, and automation. Discover best practices for optimizing AI workflows, ensuring security, and maintaining ethical governance.
+
+## How to cite this talk
+
+Shivali Naik, "Harnessing the Power of Generative AI for Intelligent Applications", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Shivali_Naik_intelligent_generative_applications
 
 ## Transcript
 

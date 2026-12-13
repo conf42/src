@@ -1,12 +1,16 @@
 # Empowering Organizations with Data Portals: Unlocking Self-Service Analytics for Smarter Decisions
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Robin Sarkar](https://www.conf42.com/speaker_Robin_Sarkar) (Director of Analytics & Digital @ Enstall). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Robin_Sarkar_data_analytics_portal
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Robin Sarkar](https://www.conf42.com/speaker_Robin_Sarkar) (Director of Analytics & Digital @ Enstall), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Robin_Sarkar_data_analytics_portal
 
 Video: https://www.youtube.com/watch?v=yT2OnovkePs
 
 ## Abstract
 
 Discover how data portals revolutionize decision-making by enabling seamless, self-service analytics for everyone—no technical skills required. Learn to enhance collaboration, boost efficiency by 25%, and drive insights faster with centralized, accessible data.
+
+## How to cite this talk
+
+Robin Sarkar, "Empowering Organizations with Data Portals: Unlocking Self-Service Analytics for Smarter Decisions", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Robin_Sarkar_data_analytics_portal
 
 ## Transcript
 

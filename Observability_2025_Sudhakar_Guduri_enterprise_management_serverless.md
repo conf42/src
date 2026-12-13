@@ -1,12 +1,16 @@
 # Serverless Revolution: How Cloud-Based Data Integration is Transforming Enterprise Data Management
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Sudhakar Guduri](https://www.conf42.com/speaker_Sudhakar_Guduri) (Senior ETL Data Quality Engineer @ Jawaharlal Nehru Technological University). Page: https://www.conf42.com/Observability_2025_Sudhakar_Guduri_enterprise_management_serverless
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Sudhakar Guduri](https://www.conf42.com/speaker_Sudhakar_Guduri) (Senior ETL Data Quality Engineer @ Jawaharlal Nehru Technological University), June 5 2025. Page: https://www.conf42.com/Observability_2025_Sudhakar_Guduri_enterprise_management_serverless
 
 Video: https://www.youtube.com/watch?v=jMMt2llCY24
 
 ## Abstract
 
 Discover how serverless data integration is revolutionizing enterprises: 90% lower costs, 75% faster insights, and seamless scaling. See how industry leaders are transforming financial services, healthcare, and manufacturing with cloud platforms that deliver unprecedented ROI within months.
+
+## How to cite this talk
+
+Sudhakar Guduri, "Serverless Revolution: How Cloud-Based Data Integration is Transforming Enterprise Data Management", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Sudhakar_Guduri_enterprise_management_serverless
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Build your own Svelte
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Li Hau Tan](https://www.conf42.com/speaker_Li_Hau_Tan) (Senior Expert Engineer @ Shopee). Page: https://www.conf42.com/JavaScript_2022_Li_Hau_Tan_svelte
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Li Hau Tan](https://www.conf42.com/speaker_Li_Hau_Tan) (Senior Expert Engineer @ Shopee), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Li_Hau_Tan_svelte
 
 Video: https://www.youtube.com/watch?v=E5JMyl8r3zc
 
@@ -27,6 +27,10 @@ In this 40-min talk, we will write a Svelte compiler from scratch, and learn eve
 - The idea of generating each code will be as simple as going through each node. Figure out what are the instructions that we need to insert for creating and destroying the elements. Then analyze and parse and then analyze our code.
 
 - We figure out how to write a compiler within a span of maybe 40, 50 minutes. All the codes that you saw just now is available on GitHub called Minisvelt. I have also recorded some of this talk and subsequent following up content in my YouTube channel. Do subscribe to his YouTube channel and I shall see you and hope you enjoy the rest of the conference.
+
+## How to cite this talk
+
+Li Hau Tan, "Build your own Svelte", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Li_Hau_Tan_svelte
 
 ## Transcript
 

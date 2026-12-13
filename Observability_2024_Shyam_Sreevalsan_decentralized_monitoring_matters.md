@@ -1,6 +1,6 @@
 # Why Decentralized Monitoring Matters
 
-A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Shyam Sreevalsan](https://www.conf42.com/speaker_Shyam_Sreevalsan) (Senior Technical Product Manager @ Netdata). Page: https://www.conf42.com/Observability_2024_Shyam_Sreevalsan_decentralized_monitoring_matters
+A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Shyam Sreevalsan](https://www.conf42.com/speaker_Shyam_Sreevalsan) (Senior Technical Product Manager @ Netdata), June 13 2024. Page: https://www.conf42.com/Observability_2024_Shyam_Sreevalsan_decentralized_monitoring_matters
 
 Video: https://www.youtube.com/watch?v=tYjf2t9muFM
 
@@ -35,6 +35,10 @@ Ever felt frustrated by the slow detection and resolution of issues? Ever wonder
 - Netada's decentralized architecture enables horizontal scalability. The cloud is just querying the data in real time and it's just showing it to you. I would welcome you to explore how decentralized monitoring looks and feels.
 
 - Creating a decentralized observability platform is not easy. Changing from a centralized architecture to a decentralized architecture is even harder. Big players in the industry will find it really hard to move away from their existing architecture. I believe that the future is decentralized and that hard problems can be solved.
+
+## How to cite this talk
+
+Shyam Sreevalsan, "Why Decentralized Monitoring Matters", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Shyam_Sreevalsan_decentralized_monitoring_matters
 
 ## Transcript
 

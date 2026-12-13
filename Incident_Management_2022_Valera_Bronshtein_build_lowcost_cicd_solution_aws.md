@@ -1,6 +1,6 @@
 # How to build low-cost CI/CD solution on top of AWS
 
-A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Valera Bronshtein](https://www.conf42.com/speaker_Valera_Bronshtein) (Head of DevOps @ Memphis{dev}). Page: https://www.conf42.com/Incident_Management_2022_Valera_Bronshtein_build_lowcost_cicd_solution_aws
+A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Valera Bronshtein](https://www.conf42.com/speaker_Valera_Bronshtein) (Head of DevOps @ Memphis{dev}), September 29 2022. Page: https://www.conf42.com/Incident_Management_2022_Valera_Bronshtein_build_lowcost_cicd_solution_aws
 
 Video: https://www.youtube.com/watch?v=Tq4_HQmXT68
 
@@ -23,6 +23,10 @@ Typical start-up build its initial infrastructure quick and dirty to get relevan
 - The first one is for my big workloads, for my massive pipelines. The second is for the cron jobs, for the backup processing. What is the difference in the cost of those two instances? And you have the difference, you can realize it.
 
 - The big ac two pipeline will run on this particular node and the small will trigger a new machine, a new node in my auto scaling group. While we're waiting for it to start, I want to show you how it's configured. If you have any questions, feel free to contact me in my email.
+
+## How to cite this talk
+
+Valera Bronshtein, "How to build low-cost CI/CD solution on top of AWS", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Valera_Bronshtein_build_lowcost_cicd_solution_aws
 
 ## Transcript
 

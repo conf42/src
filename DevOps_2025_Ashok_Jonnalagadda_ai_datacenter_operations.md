@@ -1,12 +1,16 @@
 # AI in the Machine Room: How Smart Algorithms Transformed Our Data Center Operations
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Ashok Jonnalagadda](https://www.conf42.com/speaker_Ashok_Jonnalagadda) (Principal Infrastructure Engineer @ Hilmar Cheese Company, Inc.). Page: https://www.conf42.com/DevOps_2025_Ashok_Jonnalagadda_ai_datacenter_operations
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Ashok Jonnalagadda](https://www.conf42.com/speaker_Ashok_Jonnalagadda) (Principal Infrastructure Engineer @ Hilmar Cheese Company, Inc.), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Ashok_Jonnalagadda_ai_datacenter_operations
 
 Video: https://www.youtube.com/watch?v=StzbPPXncAc
 
 ## Abstract
 
 Discover how we revolutionized data center operations using AI, slashing equipment failures by 47% and boosting efficiency by 31%. Get practical insights from real deployments that saved millions. Walk away with actionable strategies to transform your facility, whether it's 1MW or 50MW.
+
+## How to cite this talk
+
+Ashok Jonnalagadda, "AI in the Machine Room: How Smart Algorithms Transformed Our Data Center Operations", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Ashok_Jonnalagadda_ai_datacenter_operations
 
 ## Transcript
 

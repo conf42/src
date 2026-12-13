@@ -1,12 +1,16 @@
 # Breaking Down Silos: A DevSecOps Roadmap for Scalable Security Integration
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs) and [Raphael Joseph Rosario](https://www.conf42.com/speaker_Raphael_Joseph_Rosario) (Information Technology Supervisor @ NuWorks Interactive Labs). Page: https://www.conf42.com/DevSecOps_2024_Joshua_Arvin_Lat_Raphael_Joseph_Rosario_devsecops_roadmap_integration
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs) and [Raphael Joseph Rosario](https://www.conf42.com/speaker_Raphael_Joseph_Rosario) (Information Technology Supervisor @ NuWorks Interactive Labs), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Joshua_Arvin_Lat_Raphael_Joseph_Rosario_devsecops_roadmap_integration
 
 Video: https://www.youtube.com/watch?v=diDyK-tLZA8
 
 ## Abstract
 
 In this talk, we will explore various strategies and best practices when rolling out and integrating security into DevOps at scale. We will dive deep into scenarios and roadmaps that allow teams to collaborate effectively and automate security processes without slowing down the development work.
+
+## How to cite this talk
+
+Joshua Arvin Lat and Raphael Joseph Rosario, "Breaking Down Silos: A DevSecOps Roadmap for Scalable Security Integration", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Joshua_Arvin_Lat_Raphael_Joseph_Rosario_devsecops_roadmap_integration
 
 ## Transcript
 

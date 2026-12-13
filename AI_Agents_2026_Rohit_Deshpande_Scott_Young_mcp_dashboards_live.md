@@ -1,6 +1,6 @@
 # From Prompt to Production Dashboard: Agentic AI with MCP Servers and Live Data
 
-A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Rohit Deshpande](https://www.conf42.com/speaker_Rohit_Deshpande) (Sr Staff Engineer @ SAP) and [Scott Young](https://www.conf42.com/speaker_Scott_Young) (Sr. Director Innovation @ SAP). Page: https://www.conf42.com/AI_Agents_2026_Rohit_Deshpande_Scott_Young_mcp_dashboards_live
+A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Rohit Deshpande](https://www.conf42.com/speaker_Rohit_Deshpande) (Sr Staff Engineer @ SAP) and [Scott Young](https://www.conf42.com/speaker_Scott_Young) (Sr. Director Innovation @ SAP), September 24 2026. Page: https://www.conf42.com/AI_Agents_2026_Rohit_Deshpande_Scott_Young_mcp_dashboards_live
 
 Video: https://www.youtube.com/watch?v=eYYo9EIJT-A
 
@@ -15,6 +15,10 @@ Dashboards aren't throwaway artifacts — they're versioned resources. An append
 The architecture is built on portable, open technologies: LangGraph for agent orchestration, FastAPI for the service layer, and Strawberry GraphQL for the subscription API. No vendor lock-in, no proprietary frameworks.
 
 This is a live demo talk. You'll watch the system handle ambiguous prompts, recover from MCP server failures, and validate outputs through structured tool schemas — then walk away with an architecture pattern you can implement Monday morning.
+
+## How to cite this talk
+
+Rohit Deshpande and Scott Young, "From Prompt to Production Dashboard: Agentic AI with MCP Servers and Live Data", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Rohit_Deshpande_Scott_Young_mcp_dashboards_live
 
 ## Transcript
 

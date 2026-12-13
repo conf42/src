@@ -1,6 +1,6 @@
 # Not Just Syntax: How AI is Changing Code Review
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Shubham Singh](https://www.conf42.com/speaker_Shubham_Singh) (Freelance). Page: https://www.conf42.com/Python_2025_Shubham_Singh_ai_code_review
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Shubham Singh](https://www.conf42.com/speaker_Shubham_Singh) (Freelance), February 6 2025. Page: https://www.conf42.com/Python_2025_Shubham_Singh_ai_code_review
 
 Video: https://www.youtube.com/watch?v=q3J_RNmMMBo
 
@@ -8,6 +8,10 @@ Video: https://www.youtube.com/watch?v=q3J_RNmMMBo
 
 Transform your pull request reviews with AI! 
 Learn how to go beyond basic syntax checks using context-aware systems that analyze code, provide actionable feedback, and help developers write better software. A must-see session for anyone aiming to make code reviews faster and smarter.
+
+## How to cite this talk
+
+Shubham Singh, "Not Just Syntax: How AI is Changing Code Review", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Shubham_Singh_ai_code_review
 
 ## Transcript
 

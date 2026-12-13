@@ -1,12 +1,16 @@
 # AI vs. AI: How to Test AI Systems Using AI
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Robin Gupta](https://www.conf42.com/speaker_Robin_Gupta) (Co-Founder @ Testzeus). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Robin_Gupta_test_systems_process
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Robin Gupta](https://www.conf42.com/speaker_Robin_Gupta) (Co-Founder @ Testzeus), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Robin_Gupta_test_systems_process
 
 Video: https://www.youtube.com/watch?v=Tc8D5o1Ht-M
 
 ## Abstract
 
 AI systems are non-deterministic, hallucinate, and evolve fast—how do we test them? Traditional testing falls short. In this session, we’ll explore how AI can test AI, leveraging rule-based and AI-driven evaluations to detect bias, hallucinations, and inconsistencies using open source soluions.
+
+## How to cite this talk
+
+Robin Gupta, "AI vs. AI: How to Test AI Systems Using AI", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Robin_Gupta_test_systems_process
 
 ## Transcript
 

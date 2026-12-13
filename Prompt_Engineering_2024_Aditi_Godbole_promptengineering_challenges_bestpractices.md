@@ -1,12 +1,16 @@
 # Prompt Engineering: Challenges, Considerations, and Best Practices
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Aditi Godbole](https://www.conf42.com/speaker_Aditi_Godbole) (Data Science, AI and ML @ SAP). Page: https://www.conf42.com/Prompt_Engineering_2024_Aditi_Godbole_promptengineering_challenges_bestpractices
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Aditi Godbole](https://www.conf42.com/speaker_Aditi_Godbole) (Data Science, AI and ML @ SAP), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Aditi_Godbole_promptengineering_challenges_bestpractices
 
 Video: https://www.youtube.com/watch?v=EspiJdWdB8M
 
 ## Abstract
 
 Prompt engineering is a crucial skill for effective AI interaction. This talk explores challenges like ambiguity and bias, key considerations, and best practices such as clear instructions and iterative refinement. Learn to craft prompts that elicit accurate, relevant AI responses.
+
+## How to cite this talk
+
+Aditi Godbole, "Prompt Engineering: Challenges, Considerations, and Best Practices", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Aditi_Godbole_promptengineering_challenges_bestpractices
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Guardrails That Outlive the Rollout: Adaptive Statistical Risk Control for Feature Flags
 
-A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Rakshay Pawar](https://www.conf42.com/speaker_Rakshay_Pawar) (Senior Research Associate @ Codeflow Capital). Page: https://www.conf42.com/Feature_Flags_2026_Rakshay_Pawar_guardrails_rollout_risk
+A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Rakshay Pawar](https://www.conf42.com/speaker_Rakshay_Pawar) (Senior Research Associate @ Codeflow Capital), October 15 2026. Page: https://www.conf42.com/Feature_Flags_2026_Rakshay_Pawar_guardrails_rollout_risk
 
 Video: https://www.youtube.com/watch?v=0DPV8SENK64
 
@@ -11,6 +11,10 @@ Guardrail metrics are usually built for one rollout shape — a fixed percentage
 Using a rigorous, multi-decade financial dataset as a stress-test proxy — U.S. Treasury yield data, chosen for its long out-of-sample history and well-documented regime shifts — the study compares static (Gaussian) bounds, rolling recalibration, adaptive conformal methods, and bounds calibrated to a fixed, predefined set of exposure scenarios. Each approach is scored not just on average accuracy but on whether its misses cluster in time — the same failure mode that turns a guardrail from "safe" into "quietly broken" during a bad rollout window.
 
 The results show a real tradeoff. A single guardrail built to cover every possible exposure shape closes the average-accuracy gap but still produces clustered failures during regime change — false confidence at exactly the moment a rollout is riskiest. A guardrail scoped to a known, bounded set of exposure scenarios is tighter and more reliable within that scope, but breaks its guarantee the moment a genuinely new configuration appears. The talk lands on a practical two-layer architecture: a broad, reusable guardrail for exposures you haven't anticipated, paired with a narrower, sharper guardrail for exposures you have. Attendees leave with a concrete framework for deciding when a guardrail can be trusted to generalize — and when it needs to be re-scoped as flags evolve.
+
+## How to cite this talk
+
+Rakshay Pawar, "Guardrails That Outlive the Rollout: Adaptive Statistical Risk Control for Feature Flags", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Rakshay_Pawar_guardrails_rollout_risk
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Securing the software supply chain: beyond SBOM - Vulnerability Risk Assessment in DevSecOps Environments
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Marek Najmajer](https://www.conf42.com/speaker_Marek_Najmajer) (Sales Director @ Linux Polska) and [Aleksander Baranowski](https://www.conf42.com/speaker_Aleksander_Baranowski) (DevOps / System Engineer @ EuroLinux). Page: https://www.conf42.com/DevSecOps_2023_Marek_Najmajer_Aleksander_Baranowski_beyond_sbom_risk_assessment
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Marek Najmajer](https://www.conf42.com/speaker_Marek_Najmajer) (Sales Director @ Linux Polska) and [Aleksander Baranowski](https://www.conf42.com/speaker_Aleksander_Baranowski) (DevOps / System Engineer @ EuroLinux), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Marek_Najmajer_Aleksander_Baranowski_beyond_sbom_risk_assessment
 
 Video: https://www.youtube.com/watch?v=ZwwikVitVpU
 
@@ -17,6 +17,10 @@ Unlock the Secrets to Securing Your Software Supply Chain! Join us for a deep di
 - If something is popular there is a higher chance that it will be safe because more people will try to break it, not use it, break it. The other thing is distribution of activity over the time. Next thing is the difference of delta basically of active contributor over time. If the code quality is high it'll be easier to maintain this project in the long run.
 
 - Scarm is opensource nation automation of Checking OpenSource. System to assess if you are using the right components. Includes security and security assessment, obvious risk. Will give you the ability to run images that are secured on various platforms.
+
+## How to cite this talk
+
+Marek Najmajer and Aleksander Baranowski, "Securing the software supply chain: beyond SBOM - Vulnerability Risk Assessment in DevSecOps Environments", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Marek_Najmajer_Aleksander_Baranowski_beyond_sbom_risk_assessment
 
 ## Transcript
 

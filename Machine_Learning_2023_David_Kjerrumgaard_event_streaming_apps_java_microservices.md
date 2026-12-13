@@ -1,6 +1,6 @@
 # Build ML Enhanced Event Streaming Apps with Java Microservices
 
-A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [David Kjerrumgaard](https://www.conf42.com/speaker_David_Kjerrumgaard) (Developer Advocate @ StreamNative). Page: https://www.conf42.com/Machine_Learning_2023_David_Kjerrumgaard_event_streaming_apps_java_microservices
+A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [David Kjerrumgaard](https://www.conf42.com/speaker_David_Kjerrumgaard) (Developer Advocate @ StreamNative), May 18 2023. Page: https://www.conf42.com/Machine_Learning_2023_David_Kjerrumgaard_event_streaming_apps_java_microservices
 
 Video: https://www.youtube.com/watch?v=0UMmAvQm_H8
 
@@ -25,6 +25,10 @@ The easy way to build and scale machine learning apps.
 - There are two maven modules within this repo. The first is a Java based microservice that will be using the machine learning model to perform a sentiment analysis on raw tweet data. The second is a tweet simulator that will publish data out for us. We will use these modules for deployment in a minute.
 
 - So now let's pivot and start generating the source data. Let's create a pulsar client to consume. Now let's start creating the pulsar sentiment analysis function. And shortly we'll start seeing the tweets coming in one by one.
+
+## How to cite this talk
+
+David Kjerrumgaard, "Build ML Enhanced Event Streaming Apps with Java Microservices", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_David_Kjerrumgaard_event_streaming_apps_java_microservices
 
 ## Transcript
 

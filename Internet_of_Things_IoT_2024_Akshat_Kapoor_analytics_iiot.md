@@ -1,12 +1,16 @@
 # Real-Time Analytics in IIoT: Transforming Data Into Decisions
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Akshat Kapoor](https://www.conf42.com/speaker_Akshat_Kapoor) (Director Product Management @ Alcatel-Lucent Enterprise). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Akshat_Kapoor_analytics_iiot
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Akshat Kapoor](https://www.conf42.com/speaker_Akshat_Kapoor) (Director Product Management @ Alcatel-Lucent Enterprise), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Akshat_Kapoor_analytics_iiot
 
 Video: https://www.youtube.com/watch?v=7i6-UH696k0
 
 ## Abstract
 
 Unlock the future of industry with 'Real-time Analytics in IIoT: Transforming Data into Decisions.' Discover how real-time data from connected devices powers predictive maintenance, optimizes production, and minimizes downtime—driving smarter, faster decisions that keep your business ahead.
+
+## How to cite this talk
+
+Akshat Kapoor, "Real-Time Analytics in IIoT: Transforming Data Into Decisions", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Akshat_Kapoor_analytics_iiot
 
 ## Transcript
 

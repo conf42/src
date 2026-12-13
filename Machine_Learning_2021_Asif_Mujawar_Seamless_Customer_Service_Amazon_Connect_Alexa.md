@@ -1,6 +1,6 @@
 # Seamless Customer Service with Amazon Connect and Alexa, using AI / ML
 
-A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Asif Mujawar](https://www.conf42.com/speaker_Asif_Mujawar) (Database Specialist SA @ AWS). Page: https://www.conf42.com/Machine_Learning_2021_Asif_Mujawar_Seamless_Customer_Service_Amazon_Connect_Alexa
+A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Asif Mujawar](https://www.conf42.com/speaker_Asif_Mujawar) (Database Specialist SA @ AWS), July 29 2021. Page: https://www.conf42.com/Machine_Learning_2021_Asif_Mujawar_Seamless_Customer_Service_Amazon_Connect_Alexa
 
 Video: https://www.youtube.com/watch?v=q4Cgqq5NlbY
 
@@ -29,6 +29,10 @@ The seamless aspect of the solution refers to the effortless and trouble-free tr
 - We build a three dimensional relationship with the customer to see customer to sentiment, customer to product and customer to spend. And then we then pair up the agent to the customer call to be able to better serve that customer. AWS far AWS converting the inquiries to sales goes at the same time.
 
 - We looked at the Amazon Connect, the first truly omnichannel cloud contact sensor. How our customers are using it to deliver dynamic, natural and personalized experiences at call using ML technologies in the background. Thank you for tuning in and thanks to conf fourty two team for opportunity.
+
+## How to cite this talk
+
+Asif Mujawar, "Seamless Customer Service with Amazon Connect and Alexa, using AI / ML", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Asif_Mujawar_Seamless_Customer_Service_Amazon_Connect_Alexa
 
 ## Transcript
 

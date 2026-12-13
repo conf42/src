@@ -1,12 +1,16 @@
 # Architecting Secure and Scalable Integration Platforms for FinTech
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Satya Purella](https://www.conf42.com/speaker_Satya_Purella) (Tech Lead Java Backend Developer with AWS @ Fifth Third Bank). Page: https://www.conf42.com/Kube_Native_2025_Satya_Purella_integration_fintech_platforms
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Satya Purella](https://www.conf42.com/speaker_Satya_Purella) (Tech Lead Java Backend Developer with AWS @ Fifth Third Bank), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Satya_Purella_integration_fintech_platforms
 
 Video: https://www.youtube.com/watch?v=pwdrAMzIT1M
 
 ## Abstract
 
 Discover how to design FinTech integration platforms that are secure, compliant, and scalable. Learn best practices for identity management, API security, data protection, and high-performance architectures to power the next generation of financial services.
+
+## How to cite this talk
+
+Satya Purella, "Architecting Secure and Scalable Integration Platforms for FinTech", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Satya_Purella_integration_fintech_platforms
 
 ## Transcript
 

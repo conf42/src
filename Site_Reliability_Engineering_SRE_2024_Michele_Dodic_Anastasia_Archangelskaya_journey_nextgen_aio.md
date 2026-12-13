@@ -1,6 +1,6 @@
 # Journey to Next-Gen AIOps Powered by eBPF and GenAI
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Michele Dodic](https://www.conf42.com/speaker_Michele_Dodic) (SRE Associate Manager @ Accenture) and [Anastasia Archangelskaya](https://www.conf42.com/speaker_Anastasia_Archangelskaya) (Cloud Advisory Manager @ Accenture). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Michele_Dodic_Anastasia_Archangelskaya_journey_nextgen_aio
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Michele Dodic](https://www.conf42.com/speaker_Michele_Dodic) (SRE Associate Manager @ Accenture) and [Anastasia Archangelskaya](https://www.conf42.com/speaker_Anastasia_Archangelskaya) (Cloud Advisory Manager @ Accenture), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Michele_Dodic_Anastasia_Archangelskaya_journey_nextgen_aio
 
 Video: https://www.youtube.com/watch?v=qMxcF6-W5Vo
 
@@ -25,6 +25,10 @@ Dive deep into the journey to Next-Gen AIOps! Beginning with foundational steps,
 - This demo is based on a devsecops use case. The goal of the pipeline is to deploy a containerized application. After which we will use this EBPF data with our genai copilot, which will provide suggestions in case any vulnerabilities are fine. The entire end to end process is then visualized.
 
 -  AIops enablement steps start from reactive monitoring by slowly enhancing observability, contextualization and automation. North Star is represented by zero touch operations, where systems are able to automatically resolve the issue before the failure occurs. And the final takeaway from today's session, start simple and scale fast.
+
+## How to cite this talk
+
+Michele Dodic and Anastasia Archangelskaya, "Journey to Next-Gen AIOps Powered by eBPF and GenAI", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Michele_Dodic_Anastasia_Archangelskaya_journey_nextgen_aio
 
 ## Transcript
 

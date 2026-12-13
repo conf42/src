@@ -1,6 +1,6 @@
 # Autonomous Cloud Infrastructure with Go: Building Self-Healing Systems
 
-A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Sudhakar Pallaprolu](https://www.conf42.com/speaker_Sudhakar_Pallaprolu) (Indian Institute of Engineering Science and Technology @ Indian Institute of Engineering Science and Technology). Page: https://www.conf42.com/Golang_2026_Sudhakar_Pallaprolu_autonomous_cloud_infrastructure
+A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Sudhakar Pallaprolu](https://www.conf42.com/speaker_Sudhakar_Pallaprolu) (Indian Institute of Engineering Science and Technology @ Indian Institute of Engineering Science and Technology), May 21 2026. Page: https://www.conf42.com/Golang_2026_Sudhakar_Pallaprolu_autonomous_cloud_infrastructure
 
 Video: https://www.youtube.com/watch?v=PT274TuaM2o
 
@@ -15,6 +15,10 @@ The talk will unpack practical use cases where predictive failure prevention min
 Through platforms such as Azure Automanage, AWS Fault Injection Simulator, and GCP Active Assist, organizations are automating remediation and chaos validation, enabling engineering teams to focus on innovation.
 
 Attendees will gain practical architectural patterns, tooling strategies, and cultural insights needed to design and operate autonomous, self-healing cloud systems using Go.
+
+## How to cite this talk
+
+Sudhakar Pallaprolu, "Autonomous Cloud Infrastructure with Go: Building Self-Healing Systems", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Sudhakar_Pallaprolu_autonomous_cloud_infrastructure
 
 ## Transcript
 

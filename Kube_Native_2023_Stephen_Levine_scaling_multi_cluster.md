@@ -1,6 +1,6 @@
 # Scaling Multi-cluster Kubernetes at Teleport Cloud
 
-A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Stephen Levine](https://www.conf42.com/speaker_Stephen_Levine) (Software Engineer @ Teleport). Page: https://www.conf42.com/Kube_Native_2023_Stephen_Levine_scaling_multi_cluster
+A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Stephen Levine](https://www.conf42.com/speaker_Stephen_Levine) (Software Engineer @ Teleport), September 28 2023. Page: https://www.conf42.com/Kube_Native_2023_Stephen_Levine_scaling_multi_cluster
 
 Video: https://www.youtube.com/watch?v=f4qxdG79QrI
 
@@ -17,6 +17,10 @@ This talk covers our strategy for configuration management, multi-cluster coordi
 - Teleport is an open source infrastructure access platform that makes use of reverse tunnels. For teleport cloud, we run a dedicated instance of teleport for every customer. Maintaining highly available, ultra long lived reverse tunnels to the resources that people need access to is a top thing.
 
 - How do we upgrade teleport, auth and proxy across six regions in a coordinated way? The first thing we tried was Gitops. We built something that just solves this problem in a really narrow way. It's called sync controller.
+
+## How to cite this talk
+
+Stephen Levine, "Scaling Multi-cluster Kubernetes at Teleport Cloud", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Stephen_Levine_scaling_multi_cluster
 
 ## Transcript
 

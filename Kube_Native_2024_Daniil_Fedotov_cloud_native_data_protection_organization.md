@@ -1,12 +1,16 @@
 # Using cloud native approach to organize data protection
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Daniil Fedotov](https://www.conf42.com/speaker_Daniil_Fedotov) (Senior Open Source Engineer @ Kasten by Veeam). Page: https://www.conf42.com/Kube_Native_2024_Daniil_Fedotov_cloud_native_data_protection_organization
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Daniil Fedotov](https://www.conf42.com/speaker_Daniil_Fedotov) (Senior Open Source Engineer @ Kasten by Veeam), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Daniil_Fedotov_cloud_native_data_protection_organization
 
 Video: https://www.youtube.com/watch?v=AB-b4ScpPNQ
 
 ## Abstract
 
 Modern cloud applications and platforms make it easy to use multiple data services and tools resulting in wide range of deployments, services and data stores. In this talk we're going to learn how to use K8s tools to organize data protection and make day2 operations easier using CNCF project Kanister
+
+## How to cite this talk
+
+Daniil Fedotov, "Using cloud native approach to organize data protection", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Daniil_Fedotov_cloud_native_data_protection_organization
 
 ## Transcript
 

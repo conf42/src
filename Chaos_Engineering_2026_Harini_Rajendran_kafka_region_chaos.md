@@ -1,6 +1,6 @@
 # When a Region Fails: Chaos Engineering for Multi-Region Kafka
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Harini Rajendran](https://www.conf42.com/speaker_Harini_Rajendran) (Tech Lead @ Citadel). Page: https://www.conf42.com/Chaos_Engineering_2026_Harini_Rajendran_kafka_region_chaos
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Harini Rajendran](https://www.conf42.com/speaker_Harini_Rajendran) (Tech Lead @ Citadel), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Harini_Rajendran_kafka_region_chaos
 
 Video: https://www.youtube.com/watch?v=un5puI2fWv8
 
@@ -21,6 +21,10 @@ Key takeaways:
 - How Kafka's ISR, acknowledgments, and quorum configurations influence durability and availability.
 - How to validate recovery, not merely detect failures.
 - Practical lessons for turning architectural resilience assumptions into testable guarantees.
+
+## How to cite this talk
+
+Harini Rajendran, "When a Region Fails: Chaos Engineering for Multi-Region Kafka", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Harini_Rajendran_kafka_region_chaos
 
 ## Transcript
 

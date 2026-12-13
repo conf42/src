@@ -1,12 +1,16 @@
 # Intelligent Connectivity: Unlocking the True Potential of IoT in Transforming Industries
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Abdul Hameed Mohammed](https://www.conf42.com/speaker_Abdul_Hameed_Mohammed) (Software Engineer @ 7-Eleven). Page: https://www.conf42.com/DevOps_2025_Abdul_Hameed_Mohammed_iot_connectivity_industries
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Abdul Hameed Mohammed](https://www.conf42.com/speaker_Abdul_Hameed_Mohammed) (Software Engineer @ 7-Eleven), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Abdul_Hameed_Mohammed_iot_connectivity_industries
 
 Video: https://www.youtube.com/watch?v=8KZ_Gqj-e1I
 
 ## Abstract
 
 Unlock the transformative power of IoT! Discover how 15+ billion connected devices are revolutionizing industries with smarter, faster, and more efficient solutions. From healthcare to smart homes, learn actionable insights and real-world breakthroughs driving the $1.39 trillion IoT revolution!
+
+## How to cite this talk
+
+Abdul Hameed Mohammed, "Intelligent Connectivity: Unlocking the True Potential of IoT in Transforming Industries", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Abdul_Hameed_Mohammed_iot_connectivity_industries
 
 ## Transcript
 

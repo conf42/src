@@ -1,12 +1,16 @@
 # Secure Self-Service BI: Democratizing Data Access in the DevSecOps Era
 
-A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Mallikarjun Bussa](https://www.conf42.com/speaker_Mallikarjun_Bussa) (Lead Business Intelligence Engineer @ Dropbox). Page: https://www.conf42.com/DevSecOps_2025_Mallikarjun_Bussa_data_access_secure
+A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Mallikarjun Bussa](https://www.conf42.com/speaker_Mallikarjun_Bussa) (Lead Business Intelligence Engineer @ Dropbox), December 4 2025. Page: https://www.conf42.com/DevSecOps_2025_Mallikarjun_Bussa_data_access_secure
 
 Video: https://www.youtube.com/watch?v=jP5dW9j_Zlw
 
 ## Abstract
 
 Unlock the power of secure self-service BI! Discover how AI, NLP, and augmented analytics can deliver rapid insights while embedding DevSecOps principles of governance, automation, and trust. Learn to democratize data without sacrificing security or compliance.
+
+## How to cite this talk
+
+Mallikarjun Bussa, "Secure Self-Service BI: Democratizing Data Access in the DevSecOps Era", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Mallikarjun_Bussa_data_access_secure
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # AI in Data Centers: Achieving 47% Failure Reduction and 31% Efficiency Gains Through ML-Driven Operations
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Ashok Jonnalagadda](https://www.conf42.com/speaker_Ashok_Jonnalagadda) (Principal Infrastructure Engineer @ Hilmar). Page: https://www.conf42.com/Python_2025_Ashok_Jonnalagadda_ai_datacenters_operations
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Ashok Jonnalagadda](https://www.conf42.com/speaker_Ashok_Jonnalagadda) (Principal Infrastructure Engineer @ Hilmar), February 6 2025. Page: https://www.conf42.com/Python_2025_Ashok_Jonnalagadda_ai_datacenters_operations
 
 Video: https://www.youtube.com/watch?v=A1_hTbee4KU
 
 ## Abstract
 
 Discover how we achieved 47% fewer equipment failures and 31% better resource efficiency using AI in data centers. Through real case studies and hard metrics, learn how ML transformed our operations from predictive maintenance to security, delivering $2.4M annual savings for enterprise deployments.
+
+## How to cite this talk
+
+Ashok Jonnalagadda, "AI in Data Centers: Achieving 47% Failure Reduction and 31% Efficiency Gains Through ML-Driven Operations", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Ashok_Jonnalagadda_ai_datacenters_operations
 
 ## Transcript
 

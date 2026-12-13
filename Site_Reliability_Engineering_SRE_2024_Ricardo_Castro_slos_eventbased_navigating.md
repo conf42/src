@@ -1,6 +1,6 @@
 # SLOs for Event-Based Systems: Navigating the Triad of Availability, Freshness, and Correctness
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Ricardo Castro](https://www.conf42.com/speaker_Ricardo_Castro) (Principal Engineer, SRE @ FanDuel). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Ricardo_Castro_slos_eventbased_navigating
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Ricardo Castro](https://www.conf42.com/speaker_Ricardo_Castro) (Principal Engineer, SRE @ FanDuel), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Ricardo_Castro_slos_eventbased_navigating
 
 Video: https://www.youtube.com/watch?v=Y54wK5rZufw
 
@@ -11,6 +11,10 @@ In the dynamic landscape of event-based systems, ensuring optimal performance is
 ## Key takeaways
 
 - Event driven systems offer flexibility, scalability and a real time focus. Events can power everything from user interactions in web applications to complex data processing in IoT or financial systems. To achieve true reliability in event driven systems, lets concentrate on three fundamental. core availability, freshness and correctness.
+
+## How to cite this talk
+
+Ricardo Castro, "SLOs for Event-Based Systems: Navigating the Triad of Availability, Freshness, and Correctness", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Ricardo_Castro_slos_eventbased_navigating
 
 ## Transcript
 

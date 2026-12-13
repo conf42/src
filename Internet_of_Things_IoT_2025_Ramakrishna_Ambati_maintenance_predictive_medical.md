@@ -1,12 +1,16 @@
 # Secure IoT Edge Architecture: Predictive Maintenance for Medical Diagnostic Systems
 
-A talk at [Conf42 Internet of Things (IoT) 2025](https://www.conf42.com/iot2025) by [Ramakrishna Ambati](https://www.conf42.com/speaker_Ramakrishna_Ambati) (Enterprise Solutions Architect @ Visby Medical). Page: https://www.conf42.com/Internet_of_Things_IoT_2025_Ramakrishna_Ambati_maintenance_predictive_medical
+A talk at [Conf42 Internet of Things (IoT) 2025](https://www.conf42.com/iot2025) by [Ramakrishna Ambati](https://www.conf42.com/speaker_Ramakrishna_Ambati) (Enterprise Solutions Architect @ Visby Medical), December 18 2025. Page: https://www.conf42.com/Internet_of_Things_IoT_2025_Ramakrishna_Ambati_maintenance_predictive_medical
 
 Video: https://www.youtube.com/watch?v=Zpe_4tsvoks
 
 ## Abstract
 
 Real IoT deployment: 157 medical devices, 97.8% uptime, $437K savings, 91.3% failure prediction accuracy. Edge computing + ML + Zero Trust security = proven results. Learn the architecture that transformed healthcare maintenance operations.
+
+## How to cite this talk
+
+Ramakrishna Ambati, "Secure IoT Edge Architecture: Predictive Maintenance for Medical Diagnostic Systems", Conf42 Internet of Things (IoT) 2025, December 18 2025. https://www.conf42.com/Internet_of_Things_IoT_2025_Ramakrishna_Ambati_maintenance_predictive_medical
 
 ## Transcript
 

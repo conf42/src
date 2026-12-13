@@ -1,12 +1,16 @@
 # Building Bulletproof AI Platforms: From Container Chaos to Production Paradise
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Bhaskar Goyal](https://www.conf42.com/speaker_Bhaskar_Goyal) (Software Engineer @ Google). Page: https://www.conf42.com/Platform_Engineering_2025_Bhaskar_Goyal_container_paradise_chaos
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Bhaskar Goyal](https://www.conf42.com/speaker_Bhaskar_Goyal) (Software Engineer @ Google), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Bhaskar_Goyal_container_paradise_chaos
 
 Video: https://www.youtube.com/watch?v=1zzXcJciecU
 
 ## Abstract
 
 Turn AI deployment hell into heaven! Learn battle-tested patterns that slash deployment time 90%, eliminate 3AM firefights, and build platforms devs actually love. Real metrics, zero fluff—walk away with blueprints you'll use Monday morning.
+
+## How to cite this talk
+
+Bhaskar Goyal, "Building Bulletproof AI Platforms: From Container Chaos to Production Paradise", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Bhaskar_Goyal_container_paradise_chaos
 
 ## Transcript
 

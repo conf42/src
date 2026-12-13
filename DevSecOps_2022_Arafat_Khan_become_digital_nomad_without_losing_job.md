@@ -1,6 +1,6 @@
 # How to become a digital nomad without losing your job!!
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Arafat Khan](https://www.conf42.com/speaker_Arafat_Khan) (Software Developer @ Shopify). Page: https://www.conf42.com/DevSecOps_2022_Arafat_Khan_become_digital_nomad_without_losing_job
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Arafat Khan](https://www.conf42.com/speaker_Arafat_Khan) (Software Developer @ Shopify), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Arafat_Khan_become_digital_nomad_without_losing_job
 
 Video: https://www.youtube.com/watch?v=MhPQxelA2v4
 
@@ -33,6 +33,10 @@ Have you ever wanted to take the full advantage of your remote job by traveling 
 - For me, traveling is about having a new outlook on life. I think it combines all the other aspects of life that give me meaning and joy. Whatever you choose, it doesn't really matter as long as you're enjoying yourself.
 
 - If you want to have remote work, one way to do it is by joining Shopify. Just hop onto our careers page and apply for the job that fits you best. I wish you the very best of luck in everything.
+
+## How to cite this talk
+
+Arafat Khan, "How to become a digital nomad without losing your job!!", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Arafat_Khan_become_digital_nomad_without_losing_job
 
 ## Transcript
 

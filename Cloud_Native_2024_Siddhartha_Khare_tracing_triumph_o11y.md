@@ -1,6 +1,6 @@
 # Tracing Triumph: O11Y in CI/CD
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Siddhartha Khare](https://www.conf42.com/speaker_Siddhartha_Khare) (Technical Account Manager @ New Relic). Page: https://www.conf42.com/Cloud_Native_2024_Siddhartha_Khare_tracing_triumph_o11y
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Siddhartha Khare](https://www.conf42.com/speaker_Siddhartha_Khare) (Technical Account Manager @ New Relic), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Siddhartha_Khare_tracing_triumph_o11y
 
 Video: https://www.youtube.com/watch?v=4SZfN52ymmE
 
@@ -15,6 +15,10 @@ In Agile development, CI/CD is crucial. Engineers collaborate for rapid, high-qu
 - The process is very simple here. What we have leveraged is opentelemetry. Once you install the plugin, go back to manage Jenkins inside system. You will see the information about the response time throughput, the error rate of the application. Here are the errors, which potential errors due to which the anomaly detection engine has occurred.
 
 - I'll end my session in for observability in Ci CD pipeline. I hope you have enjoyed this session and please give it a try. If you face any problems feel free to reach out to me on my LinkedIn. Happy learning.
+
+## How to cite this talk
+
+Siddhartha Khare, "Tracing Triumph: O11Y in CI/CD", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Siddhartha_Khare_tracing_triumph_o11y
 
 ## Transcript
 

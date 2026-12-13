@@ -1,6 +1,6 @@
 # Securing Tomorrow’s Hardware: Dual-State Models in the AI Era
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [FNU Parshant](https://www.conf42.com/speaker_FNU_Parshant) (Arm Ltd). Page: https://www.conf42.com/Cloud_Native_2025_FNU_Parshant_securing_hardware
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [FNU Parshant](https://www.conf42.com/speaker_FNU_Parshant) (Arm Ltd), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_FNU_Parshant_securing_hardware
 
 Video: https://www.youtube.com/watch?v=Kb77GEqw_6A
 
@@ -13,6 +13,10 @@ To counter these threats, systems partition their address space into secure and 
 Once operational, continuous runtime integrity checks monitor for anomalies, such as unusual memory access patterns or execution behaviors. AI-driven anomaly detection further enhances vigilance, identifying subtle signs of intrusion in real time. Hardware-level boundary markers and fine-grained access controls isolate secure processes, ensuring that even if non-secure applications are breached, critical functions remain protected.
 
 The evolution of AI has significantly heightened the demand for these security measures. AI systems depend on vast datasets and intricate algorithms, making them attractive targets for sophisticated attacks. Regular self-tests and periodic validations confirm that secure regions remain uncompromised, building trust in AI-driven decision-making systems. This layered security strategy not only defends intellectual property and sensitive data but also underpins the resilient operation of next-generation technology in an increasingly connected world.
+
+## How to cite this talk
+
+FNU Parshant, "Securing Tomorrow’s Hardware: Dual-State Models in the AI Era", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_FNU_Parshant_securing_hardware
 
 ## Transcript
 

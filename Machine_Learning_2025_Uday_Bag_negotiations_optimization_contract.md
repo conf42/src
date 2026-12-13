@@ -1,12 +1,16 @@
 # AI-Driven Contract Rate Optimization: Enhancing Provider Negotiations and Reducing Payment Discrepancies
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Uday Bag](https://www.conf42.com/speaker_Uday_Bag) (Lead Prod. Consultant-Technical @ Cognizant). Page: https://www.conf42.com/Machine_Learning_2025_Uday_Bag_negotiations_optimization_contract
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Uday Bag](https://www.conf42.com/speaker_Uday_Bag) (Lead Prod. Consultant-Technical @ Cognizant), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Uday_Bag_negotiations_optimization_contract
 
 Video: https://www.youtube.com/watch?v=b5ZdEP_-py8
 
 ## Abstract
 
 Unlock the future of provider contract negotiations with AI-driven predictive analytics! Improve payment accuracy, reduce discrepancies, and streamline workflows. Learn strategies to optimize rates, enhance provider satisfaction, and drive cost efficiency in healthcare.
+
+## How to cite this talk
+
+Uday Bag, "AI-Driven Contract Rate Optimization: Enhancing Provider Negotiations and Reducing Payment Discrepancies", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Uday_Bag_negotiations_optimization_contract
 
 ## Transcript
 

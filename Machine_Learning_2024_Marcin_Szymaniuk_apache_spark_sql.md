@@ -1,6 +1,6 @@
 # Optimising Apache Spark and SQL for improved performance
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Marcin Szymaniuk](https://www.conf42.com/speaker_Marcin_Szymaniuk) (CEO @ TantusData). Page: https://www.conf42.com/Machine_Learning_2024_Marcin_Szymaniuk_apache_spark_sql
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Marcin Szymaniuk](https://www.conf42.com/speaker_Marcin_Szymaniuk) (CEO @ TantusData), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Marcin_Szymaniuk_apache_spark_sql
 
 Video: https://www.youtube.com/watch?v=z77vlwwk6dc
 
@@ -23,6 +23,10 @@ Unlock the secrets of Apache Spark optimisation. Dive into manual aspects and te
 - The problem here is that all the records are processed within just a single executors. The simple technique to avoid this kind of behavior is salting in the product table. Instead of processing all the nine records in the same task, it will be processed by two separate tasks.
 
 - Lazy evaluation is something which is thought at the very beginning of every single spark curse. In some cases it really leads to growing complexity of the execution plan. If your execution plan is growing out of hand, it's worth considering checkpointing or materializing results on the way.
+
+## How to cite this talk
+
+Marcin Szymaniuk, "Optimising Apache Spark and SQL for improved performance", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Marcin_Szymaniuk_apache_spark_sql
 
 ## Transcript
 

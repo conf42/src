@@ -1,6 +1,6 @@
 # Adding DAST to CI/CD, Without Any Losing Friends
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Tanya Janca](https://www.conf42.com/speaker_Tanya_Janca) (Founder, CEO, Security Trainer @ We Hack Purple). Page: https://www.conf42.com/DevSecOps_2022_Tanya_Janca_dast_cicd
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Tanya Janca](https://www.conf42.com/speaker_Tanya_Janca) (Founder, CEO, Security Trainer @ We Hack Purple), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Tanya_Janca_dast_cicd
 
 Video: https://www.youtube.com/watch?v=iMAWioCq80k
 
@@ -25,6 +25,10 @@ Everyone wants to put tests into the release pipeline, but no one wants to wait 
 - It's really important if you're going to put an app on the Internet that you do security testing. Dynamic testing in a pipeline must be fast and it must be accurate. Other types of testing are still needed to find as many vulnerabilities as possible.
 
 - Tanya Janca: I would like to invite all of you to join the we hack purple community. We have a whole bunch of free courses about application security. Every Monday on Twitter I use this hashtag, cyber mentoring Monday to help people find professional mentors.
+
+## How to cite this talk
+
+Tanya Janca, "Adding DAST to CI/CD, Without Any Losing Friends", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Tanya_Janca_dast_cicd
 
 ## Transcript
 

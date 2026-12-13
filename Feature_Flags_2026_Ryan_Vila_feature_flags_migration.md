@@ -1,6 +1,6 @@
 # Making Cloud-Native Migrations Gradual, Measurable, and Reversible
 
-A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Ryan Vila](https://www.conf42.com/speaker_Ryan_Vila) (Americas Advisory Director @ Harness). Page: https://www.conf42.com/Feature_Flags_2026_Ryan_Vila_feature_flags_migration
+A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Ryan Vila](https://www.conf42.com/speaker_Ryan_Vila) (Americas Advisory Director @ Harness), October 15 2026. Page: https://www.conf42.com/Feature_Flags_2026_Ryan_Vila_feature_flags_migration
 
 Video: https://www.youtube.com/watch?v=Q1nDdka4AiU
 
@@ -13,6 +13,10 @@ This session examines how feature flags and experimentation support safer cloud-
 We’ll look at measuring performance, cost, and reliability throughout the transition, so a successful deployment becomes the start of validation. Production testing will include operational guardrails, governance, and automated rollback, giving teams a controlled way to learn under live conditions.
 
 Whether you’re moving workloads to the cloud, replacing APIs, or breaking a monolith into microservices, you’ll leave with a practical approach to incremental modernization: validate each change, retire legacy components as replacements prove themselves, and keep delivery moving while limiting disruption.
+
+## How to cite this talk
+
+Ryan Vila, "Making Cloud-Native Migrations Gradual, Measurable, and Reversible", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Ryan_Vila_feature_flags_migration
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # How to monitor your business, and not just your pods
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Or Rozenzweig](https://www.conf42.com/speaker_Or_Rozenzweig) (Backend Developer @ Wix). Page: https://www.conf42.com/Kube_Native_2024_Or_Rozenzweig_business_monitoring_pods_monitoring
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Or Rozenzweig](https://www.conf42.com/speaker_Or_Rozenzweig) (Backend Developer @ Wix), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Or_Rozenzweig_business_monitoring_pods_monitoring
 
 Video: https://www.youtube.com/watch?v=j5gZlJqZcto
 
 ## Abstract
 
 Your dashboard glows green, but angry users flood support. Revenue drops sharply. Hours later, you uncover a critical bug. 0 alerts. Join me to revolutionize your monitoring. Learn to catch business-killing issues before they strike. Live demo included. Don't just watch pods—safeguard your business.
+
+## How to cite this talk
+
+Or Rozenzweig, "How to monitor your business, and not just your pods", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Or_Rozenzweig_business_monitoring_pods_monitoring
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Container and Kubernetes security policy design: 10 critical best practices
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Reza Ramezanpour](https://www.conf42.com/speaker_Reza_Ramezanpour) (Developer Advocate @ Tigera). Page: https://www.conf42.com/Cloud_Native_2023_Reza_Ramezanpour_kubernetes_security_policy_design_top10
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Reza Ramezanpour](https://www.conf42.com/speaker_Reza_Ramezanpour) (Developer Advocate @ Tigera), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Reza_Ramezanpour_kubernetes_security_policy_design_top10
 
 Video: https://www.youtube.com/watch?v=86tf66ici0s
 
@@ -23,6 +23,10 @@ Building a scalable Kubernetes security policy design requires that you adopt a 
 - We can change this by installing Tigera operator and Calico on our cluster. Next stop is network segmentation. Create a couple of security policy resources to secure communication between Calico and Kubernetes components.
 
 - Calico components are capable of exposing Prometheus metrics, however, this is disabled by the default configuration. For infrastructure monitoring, I'm going to use the node exporter helm chart that can gather vital information from my vms. Use the top link in this page to create the demo and check each step by yourself.
+
+## How to cite this talk
+
+Reza Ramezanpour, "Container and Kubernetes security policy design: 10 critical best practices", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Reza_Ramezanpour_kubernetes_security_policy_design_top10
 
 ## Transcript
 

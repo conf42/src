@@ -1,12 +1,16 @@
 # Platform Engineering for Subscription Payment Systems: Building Self-Service Infrastructure at Scale
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [George Thomas](https://www.conf42.com/speaker_George_Thomas) (Engineering Manager / Enterprise Integration Architect @ Chegg). Page: https://www.conf42.com/Platform_Engineering_2025_George_Thomas_subscription_payment_service
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [George Thomas](https://www.conf42.com/speaker_George_Thomas) (Engineering Manager / Enterprise Integration Architect @ Chegg), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_George_Thomas_subscription_payment_service
 
 Video: https://www.youtube.com/watch?v=iYD6vyTIPDQ
 
 ## Abstract
 
 Turn payment chaos into platform gold! Build self-service infrastructure that lets teams ship faster while auto-recovering millions in failed transactions. See how smart platform engineering transforms payments from cost center to competitive advantage.
+
+## How to cite this talk
+
+George Thomas, "Platform Engineering for Subscription Payment Systems: Building Self-Service Infrastructure at Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_George_Thomas_subscription_payment_service
 
 ## Transcript
 

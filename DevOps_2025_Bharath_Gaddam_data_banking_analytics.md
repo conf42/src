@@ -1,12 +1,16 @@
 # Modern Data Warehousing in Banking: How Smart Architecture Drives 60% Faster Analytics
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Bharath Gaddam](https://www.conf42.com/speaker_Bharath_Gaddam) (Senior Database Developer @ Campbellsville University). Page: https://www.conf42.com/DevOps_2025_Bharath_Gaddam_data_banking_analytics
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Bharath Gaddam](https://www.conf42.com/speaker_Bharath_Gaddam) (Senior Database Developer @ Campbellsville University), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Bharath_Gaddam_data_banking_analytics
 
 Video: https://www.youtube.com/watch?v=MjlZGTfJuog
 
 ## Abstract
 
 Discover how leading banks slashed reporting time by 60% using modern data warehouse architectures. Get practical insights from $50M+ implementations, including hybrid cloud optimization, AI-driven quality management, and blockchain integration. Real architectures, real numbers, real results.
+
+## How to cite this talk
+
+Bharath Gaddam, "Modern Data Warehousing in Banking: How Smart Architecture Drives 60% Faster Analytics", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Bharath_Gaddam_data_banking_analytics
 
 ## Transcript
 

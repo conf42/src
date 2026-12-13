@@ -1,6 +1,6 @@
 # A guide to join operational works in your new DevOps team
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Kazuki Higashiguchi](https://www.conf42.com/speaker_Kazuki_Higashiguchi) (Software Engineer @ Autify). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Kazuki_Higashiguchi_join_operational_works_devops_team
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Kazuki Higashiguchi](https://www.conf42.com/speaker_Kazuki_Higashiguchi) (Software Engineer @ Autify), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Kazuki_Higashiguchi_join_operational_works_devops_team
 
 Video: https://www.youtube.com/watch?v=VV99Ls11HKo
 
@@ -28,6 +28,10 @@ Check the big picture of your service reliability (e.g. is there any SLA? SLO? S
 - Kazki is a senior backend engineer at ODFI in Autify. His role includes infrastructure development and operations like instant handling. This talk will give you tips on quickly catching up your service specific knowledge.
 
 - Troubleshooting is one of the critical activities for anyone who operations web services. Lack of service understanding can be a challenge within that process. The more you jump into problem reports, the more knowledge you gain about problem patents. Keep participating in operations is essential.
+
+## How to cite this talk
+
+Kazuki Higashiguchi, "A guide to join operational works in your new DevOps team", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Kazuki_Higashiguchi_join_operational_works_devops_team
 
 ## Transcript
 

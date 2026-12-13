@@ -1,6 +1,6 @@
 # Overcoming IoT Security Threats from the Start
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Jonathan Williams](https://www.conf42.com/speaker_Jonathan_Williams) (Product Manager @ Twilio IoT). Page: https://www.conf42.com/DevSecOps_2021_Jonathan_Williams_IoT_Security_Threats
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Jonathan Williams](https://www.conf42.com/speaker_Jonathan_Williams) (Product Manager @ Twilio IoT), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Jonathan_Williams_IoT_Security_Threats
 
 Video: https://www.youtube.com/watch?v=PqE11hbWs6Q
 
@@ -15,6 +15,10 @@ Here’s the sobering reality: Across the Internet of Things (IoT), security has
 - An amazing 1.51 billion IoT devices were breached in the first six months of 2021. With the anticipated number of connected devices worldwide predicted to reach 50 billion by 2030, there is still a lot that needs to be done to ensure that these devices are protected. Security must be considered as a necessary system component within your device or system architecture.
 
 - Microsoft identifies seven properties that they think must be shared by all highly secure network connected devices. These include a hardware based route of trust, in depth compartmentalization of code, certificate based authentication, renewable security and built in failure reporting. Other things that we should consider necessary for a secure device implementation include secure boot and secure factory provisioning.
+
+## How to cite this talk
+
+Jonathan Williams, "Overcoming IoT Security Threats from the Start", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Jonathan_Williams_IoT_Security_Threats
 
 ## Transcript
 

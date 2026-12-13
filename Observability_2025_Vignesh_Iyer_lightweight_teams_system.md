@@ -1,12 +1,16 @@
 # Building lightweight observability system for Lean Teams
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Vignesh Iyer](https://www.conf42.com/speaker_Vignesh_Iyer) (Software Engineer @ Nvidia). Page: https://www.conf42.com/Observability_2025_Vignesh_Iyer_lightweight_teams_system
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Vignesh Iyer](https://www.conf42.com/speaker_Vignesh_Iyer) (Software Engineer @ Nvidia), June 5 2025. Page: https://www.conf42.com/Observability_2025_Vignesh_Iyer_lightweight_teams_system
 
 Video: https://www.youtube.com/watch?v=9VU_2ud21yA
 
 ## Abstract
 
 Have less resources to spend? Don't worry. Discover innovative open-source tools and practical strategies to build lightweight telemetry pipelines to monitor and debug your distributed system.
+
+## How to cite this talk
+
+Vignesh Iyer, "Building lightweight observability system for Lean Teams", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Vignesh_Iyer_lightweight_teams_system
 
 ## Transcript
 

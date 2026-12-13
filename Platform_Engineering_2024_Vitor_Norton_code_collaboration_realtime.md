@@ -1,12 +1,16 @@
 # The Code Behind Every Real-Time Collaboration Tool
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Vitor Norton](https://www.conf42.com/speaker_Vitor_Norton) (Developer Advocate @ SuperViz). Page: https://www.conf42.com/Platform_Engineering_2024_Vitor_Norton_code_collaboration_realtime
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Vitor Norton](https://www.conf42.com/speaker_Vitor_Norton) (Developer Advocate @ SuperViz), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Vitor_Norton_code_collaboration_realtime
 
 Video: https://www.youtube.com/watch?v=RUreD6HcOYk
 
 ## Abstract
 
 Presentation on the PubSub design pattern and WebSocket will showcase real-case scenarios.
+
+## How to cite this talk
+
+Vitor Norton, "The Code Behind Every Real-Time Collaboration Tool", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Vitor_Norton_code_collaboration_realtime
 
 ## Transcript
 

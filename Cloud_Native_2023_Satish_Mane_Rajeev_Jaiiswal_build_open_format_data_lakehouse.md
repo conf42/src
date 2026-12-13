@@ -1,6 +1,6 @@
 # Build cloud native open format data lakehouse
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Satish Mane](https://www.conf42.com/speaker_Satish_Mane) (Senior Solutions Architect @ AWS) and [Rajeev Jaiiswal](https://www.conf42.com/speaker_Rajeev_Jaiiswal) (Senior Solutions Architect @ AWS). Page: https://www.conf42.com/Cloud_Native_2023_Satish_Mane_Rajeev_Jaiiswal_build_open_format_data_lakehouse
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Satish Mane](https://www.conf42.com/speaker_Satish_Mane) (Senior Solutions Architect @ AWS) and [Rajeev Jaiiswal](https://www.conf42.com/speaker_Rajeev_Jaiiswal) (Senior Solutions Architect @ AWS), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Satish_Mane_Rajeev_Jaiiswal_build_open_format_data_lakehouse
 
 Video: https://www.youtube.com/watch?v=znNHrHKKmXE
 
@@ -23,6 +23,10 @@ As data lakes are growing and getting notoriously messy, companies struggle to c
 - Apache Hoodie follows timeline based transaction model. Apache Iceberg follows snapshot based transaction models. Delta Lake employs optimistic concurrency control. You could also do time travel using according to snapshot id and timestamp. These table formats are integrated with AWS analytics services.
 
 - Apache hoodie is considered suitable for streaming use cases whether it's IoT data or change data capture from database. Third option is Delta Lake which is suitable if your data platform is built around spark framework. Here are final thoughts on choosing data Lake table format for building lake House architecture on AWS.
+
+## How to cite this talk
+
+Satish Mane and Rajeev Jaiiswal, "Build cloud native open format data lakehouse", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Satish_Mane_Rajeev_Jaiiswal_build_open_format_data_lakehouse
 
 ## Transcript
 

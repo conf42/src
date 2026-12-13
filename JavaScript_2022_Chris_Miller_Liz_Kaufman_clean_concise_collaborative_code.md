@@ -1,6 +1,6 @@
 # Clean, Concise, Collaborative Code
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Chris Miller](https://www.conf42.com/speaker_Chris_Miller) (Internal Services Lead @ School Of Code) and [Liz Kaufman](https://www.conf42.com/speaker_Liz_Kaufman) (Lead Coach and Head of Bootcamps @ School Of Code). Page: https://www.conf42.com/JavaScript_2022_Chris_Miller_Liz_Kaufman_clean_concise_collaborative_code
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Chris Miller](https://www.conf42.com/speaker_Chris_Miller) (Internal Services Lead @ School Of Code) and [Liz Kaufman](https://www.conf42.com/speaker_Liz_Kaufman) (Lead Coach and Head of Bootcamps @ School Of Code), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Chris_Miller_Liz_Kaufman_clean_concise_collaborative_code
 
 Video: https://www.youtube.com/watch?v=MhiilrjyCwM
 
@@ -33,6 +33,10 @@ I have worked in the industry on and off since the year 2000.  I now teach code 
 - If you were hit by a bus tomorrow, could anybody else pick up your work? If the answer is no, perhaps it's time to revisit some of your code. The panacea of code that can be run by anybody.
 
 - Liz: Why does clean, collaborative coding matter? Chris: I think it matters because, like I said before, coding is hard. Let's have that rule of leaving the code better than when you found it. If you want to know more about the school of code, please head to school of.
+
+## How to cite this talk
+
+Chris Miller and Liz Kaufman, "Clean, Concise, Collaborative Code", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Chris_Miller_Liz_Kaufman_clean_concise_collaborative_code
 
 ## Transcript
 

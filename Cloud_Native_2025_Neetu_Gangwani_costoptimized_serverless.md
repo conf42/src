@@ -1,6 +1,6 @@
 # Energy-Efficient and Cost-Optimized Serverless Computing: Strategies, Challenges, and Future Directions
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Neetu Gangwani](https://www.conf42.com/speaker_Neetu_Gangwani) (Associate Director @ UBS). Page: https://www.conf42.com/Cloud_Native_2025_Neetu_Gangwani_costoptimized_serverless
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Neetu Gangwani](https://www.conf42.com/speaker_Neetu_Gangwani) (Associate Director @ UBS), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Neetu_Gangwani_costoptimized_serverless
 
 Video: https://www.youtube.com/watch?v=zQcu1zP2wdM
 
@@ -13,6 +13,10 @@ This talk explores the intersection of energy efficiency and cost-effectiveness 
 The session will also discuss cutting-edge energy-aware pricing models, where carbon-aware serverless pricing could incentivize up to 50% reduction in energy waste. Real-world case studies will highlight how organizations have achieved cost reductions of up to 60% through dynamic serverless resource allocation and energy profiling tools. Attendees will gain insights into standardized benchmarking methodologies, the challenges of multi-tenant energy measurement, and the need for regulatory compliance in sustainable cloud computing.
 
 As organizations seek to balance cost, performance, and environmental responsibility, this session will provide actionable insights into designing serverless applications that are not only cost-effective but also carbon-conscious, setting the stage for the next era of sustainable cloud computing.
+
+## How to cite this talk
+
+Neetu Gangwani, "Energy-Efficient and Cost-Optimized Serverless Computing: Strategies, Challenges, and Future Directions", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Neetu_Gangwani_costoptimized_serverless
 
 ## Transcript
 

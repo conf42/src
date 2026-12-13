@@ -1,6 +1,6 @@
 # How to Empower Developers to Troubleshoot K8s Independently
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Itiel Shwartz](https://www.conf42.com/speaker_Itiel_Shwartz) (CTO @ Komodor). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Itiel_Shwartz_troubleshoot_K8s_independently
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Itiel Shwartz](https://www.conf42.com/speaker_Itiel_Shwartz) (CTO @ Komodor), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Itiel_Shwartz_troubleshoot_K8s_independently
 
 Video: https://www.youtube.com/watch?v=yuoTwL117aY
 
@@ -22,6 +22,10 @@ Join us as Itiel Shwartz, co-founding CTO at Komodor, discusses:
 - Itiel Shwartz is the CTO and co founder of Commodore, the first Kubernetes native troubleshooting platform. He believes in the shiftlab movement in dev empowerment. He talks about the challenges of troubleshooting and how to overcome them.
 
 - I think one thing that good operation and developers love to do is to automate themselves out of the process. Having the developer as a critical part of the troubleshooting process is a must for every organization that want CTO move fast. Over the long term it's worth your time.
+
+## How to cite this talk
+
+Itiel Shwartz, "How to Empower Developers to Troubleshoot K8s Independently", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Itiel_Shwartz_troubleshoot_K8s_independently
 
 ## Transcript
 

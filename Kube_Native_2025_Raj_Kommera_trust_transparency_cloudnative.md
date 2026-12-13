@@ -1,12 +1,16 @@
 # Kube-Native Trust: Architecting Transparent AI Systems for Cloud-Native Environments
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Raj Kommera](https://www.conf42.com/speaker_Raj_Kommera) (Senior Engineer @ ON24). Page: https://www.conf42.com/Kube_Native_2025_Raj_Kommera_trust_transparency_cloudnative
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Raj Kommera](https://www.conf42.com/speaker_Raj_Kommera) (Senior Engineer @ ON24), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Raj_Kommera_trust_transparency_cloudnative
 
 Video: https://www.youtube.com/watch?v=c2KkOjuUf4E
 
 ## Abstract
 
 Deploying AI in Kubernetes is easy. Making it trustworthy isn’t. Learn how to build cloud-native predictive systems that are explainable, traceable, and user-aligned—using telemetry, confidence scoring, feedback loops, and observability-driven design.
+
+## How to cite this talk
+
+Raj Kommera, "Kube-Native Trust: Architecting Transparent AI Systems for Cloud-Native Environments", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Raj_Kommera_trust_transparency_cloudnative
 
 ## Transcript
 

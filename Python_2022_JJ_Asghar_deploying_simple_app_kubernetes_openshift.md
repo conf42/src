@@ -1,6 +1,6 @@
 # Deploying a simple Python app to Kubernetes/OpenShift
 
-A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [JJ Asghar](https://www.conf42.com/speaker_JJ_Asghar) (Developer Advocate @ IBM). Page: https://www.conf42.com/Python_2022_JJ_Asghar_deploying_simple_app_kubernetes_openshift
+A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [JJ Asghar](https://www.conf42.com/speaker_JJ_Asghar) (Developer Advocate @ IBM), January 27 2022. Page: https://www.conf42.com/Python_2022_JJ_Asghar_deploying_simple_app_kubernetes_openshift
 
 Video: https://www.youtube.com/watch?v=t6r3SgK-bDQ
 
@@ -31,6 +31,10 @@ JJ will walk you through deploying a simple python application to Kubernetes/Ope
 - GitHub JJ Asghar cloud native Python example app. Most important part is being able to get this to talk to or deploying this to Openshift. They have built in webhooks for each build config.
 
 - IBM's John Jasgar shows you how to deploy to openshift in under 30 minutes. You can have liveliness checks inside of it, so if you have applications that take a while to start. There's other ways to extend it to do testing before releasing to the production environment.
+
+## How to cite this talk
+
+JJ Asghar, "Deploying a simple Python app to Kubernetes/OpenShift", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_JJ_Asghar_deploying_simple_app_kubernetes_openshift
 
 ## Transcript
 

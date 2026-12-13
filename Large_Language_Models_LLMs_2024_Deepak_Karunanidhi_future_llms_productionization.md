@@ -1,6 +1,6 @@
 # Future of LLM's and Machine learning Productionization
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Deepak Karunanidhi](https://www.conf42.com/speaker_Deepak_Karunanidhi) (Associate Director - Data Science & Machine Learning @ Novartis). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Deepak_Karunanidhi_future_llms_productionization
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Deepak Karunanidhi](https://www.conf42.com/speaker_Deepak_Karunanidhi) (Associate Director - Data Science & Machine Learning @ Novartis), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Deepak_Karunanidhi_future_llms_productionization
 
 Video: https://www.youtube.com/watch?v=mCh6qtqNBes
 
@@ -25,6 +25,10 @@ Unlock the future of LLMs and Machine Learning Productionization in my talk! Div
 - The difference between prompting and fine tuning wise and alternatives. Most of the problem can be solved well enough by using the right amount of prompting technique. Still, I am not saying that we should go only for prompt engineering.
 
 - Langsmith can be used to create a prototype and productionization of the model. Using a prompt template and an output parser, you can get an output from a large language model. Once again, thank you all for your time and listening to the session.
+
+## How to cite this talk
+
+Deepak Karunanidhi, "Future of LLM's and Machine learning Productionization", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Deepak_Karunanidhi_future_llms_productionization
 
 ## Transcript
 

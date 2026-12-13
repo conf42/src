@@ -1,12 +1,16 @@
 # Have your head in the clouds while keeping your feet firmly on the ground
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Pawel Skrzypek](https://www.conf42.com/speaker_Pawel_Skrzypek) (Software Architect, Cloud & e-commerce solutions @ 7bulls.com). Page: https://www.conf42.com/Cloud_Native_2025_Pawel_Skrzypek_thinking_vision_groundedness
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Pawel Skrzypek](https://www.conf42.com/speaker_Pawel_Skrzypek) (Software Architect, Cloud & e-commerce solutions @ 7bulls.com), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Pawel_Skrzypek_thinking_vision_groundedness
 
 Video: https://www.youtube.com/watch?v=SayTIUPve-Y
 
 ## Abstract
 
 Have you ever had any doubts about your applications going to the cloud? What about the remaining on-premise deployments? Edge? And what the heck is fog? Head spinning already? Good. We might just have a solution for you: a meta operating system approach to the cloud-fog-edge computing continuum.
+
+## How to cite this talk
+
+Pawel Skrzypek, "Have your head in the clouds while keeping your feet firmly on the ground", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Pawel_Skrzypek_thinking_vision_groundedness
 
 ## Transcript
 

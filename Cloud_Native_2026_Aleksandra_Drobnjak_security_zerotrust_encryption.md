@@ -1,12 +1,16 @@
 # Azure Attacks Unpacked: Real-World Threats and Lessons Learned
 
-A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Aleksandra Drobnjak](https://www.conf42.com/speaker_Aleksandra_Drobnjak) (Security Engineer). Page: https://www.conf42.com/Cloud_Native_2026_Aleksandra_Drobnjak_security_zerotrust_encryption
+A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Aleksandra Drobnjak](https://www.conf42.com/speaker_Aleksandra_Drobnjak) (Security Engineer), April 23 2026. Page: https://www.conf42.com/Cloud_Native_2026_Aleksandra_Drobnjak_security_zerotrust_encryption
 
 Video: https://www.youtube.com/watch?v=yaTtoU-9KHc
 
 ## Abstract
 
 Azure attacks evolved beyond passwords. Attackers exploit hybrid identities, abuse trusted relationships, and move with alarming sophistication. See real TTPs from Microsoft's Digital Defense Report via quick demos, then learn strategies to protect your environment and educate users.
+
+## How to cite this talk
+
+Aleksandra Drobnjak, "Azure Attacks Unpacked: Real-World Threats and Lessons Learned", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Aleksandra_Drobnjak_security_zerotrust_encryption
 
 ## Transcript
 

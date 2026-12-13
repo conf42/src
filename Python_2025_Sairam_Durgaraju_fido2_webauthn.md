@@ -1,12 +1,16 @@
 # Python for Passwordless Authentication: Implementing FIDO2 and WebAuthn for a Secure Future
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Sairam Durgaraju](https://www.conf42.com/speaker_Sairam_Durgaraju) (Architecture Senior Advisor @ Evernorth Health Services). Page: https://www.conf42.com/Python_2025_Sairam_Durgaraju_fido2_webauthn
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Sairam Durgaraju](https://www.conf42.com/speaker_Sairam_Durgaraju) (Architecture Senior Advisor @ Evernorth Health Services), February 6 2025. Page: https://www.conf42.com/Python_2025_Sairam_Durgaraju_fido2_webauthn
 
 Video: https://www.youtube.com/watch?v=hxmFNUuu8qg
 
 ## Abstract
 
 The era of passwords is ending, and passwordless authentication is the future. This session showcases how Python can be used to implement secure, phishing-resistant authentication using FIDO2, WebAuthn, and biometric authentication. Attendees will learn how to build passwordless login systems, integrate hardware security keys, and use Python to enforce strong authentication policies.
+
+## How to cite this talk
+
+Sairam Durgaraju, "Python for Passwordless Authentication: Implementing FIDO2 and WebAuthn for a Secure Future", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Sairam_Durgaraju_fido2_webauthn
 
 ## Transcript
 

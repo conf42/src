@@ -1,6 +1,6 @@
 # Using OpenTelemetry in a polyglot environment
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Michael Sickles](https://www.conf42.com/speaker_Michael_Sickles) (Solution Architect @ Honeycomb.io). Page: https://www.conf42.com/Cloud_Native_2021_Michael_Sickles_telemetry_polyglot_environment
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Michael Sickles](https://www.conf42.com/speaker_Michael_Sickles) (Solution Architect @ Honeycomb.io), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Michael_Sickles_telemetry_polyglot_environment
 
 Video: https://www.youtube.com/watch?v=RyxqYe8TGJU
 
@@ -23,6 +23,10 @@ Michael will talk about the challenges he faced to get everything to connect and
 - So my next steps, add more information. Just recently I wanted to figure out how to use baggage. Eventually we also want to use this as a demo environment. We want to be able to add some arbitrary slowness. I definitely need to add more manual instrumentation.
 
 - Thank you. Here's some of the resources. At the bottom there you can see the microservices fork that I created on our GitHub repository page. Also you can look at the Opentelemetry docs and GitHub. And then there is also a Slack channel.
+
+## How to cite this talk
+
+Michael Sickles, "Using OpenTelemetry in a polyglot environment", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Michael_Sickles_telemetry_polyglot_environment
 
 ## Transcript
 

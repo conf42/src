@@ -1,12 +1,16 @@
 # Rust-Powered Data Engineering: Building Performance-Critical Systems for Global Impact
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Ritesh Kumar Sinha](https://www.conf42.com/speaker_Ritesh_Kumar_Sinha) (Associate Vice President - Relationship Management @ Kotak Mahindra Bank). Page: https://www.conf42.com/Rustlang_2025_Ritesh_Kumar_Sinha_memory_safety_zero
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Ritesh Kumar Sinha](https://www.conf42.com/speaker_Ritesh_Kumar_Sinha) (Associate Vice President - Relationship Management @ Kotak Mahindra Bank), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Ritesh_Kumar_Sinha_memory_safety_zero
 
 Video: https://www.youtube.com/watch?v=fohPVZ_Asoc
 
 ## Abstract
 
 Discover how Rust is revolutionizing data engineering with 10x performance gains and zero-cost safety! Learn to build petabyte-scale pipelines that process global climate data in real-time while using 60% less compute. See live demos of memory-safe systems serving billions of users daily.
+
+## How to cite this talk
+
+Ritesh Kumar Sinha, "Rust-Powered Data Engineering: Building Performance-Critical Systems for Global Impact", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Ritesh_Kumar_Sinha_memory_safety_zero
 
 ## Transcript
 

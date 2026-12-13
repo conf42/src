@@ -1,12 +1,16 @@
 # Intelligent Error Response: How ML-Driven Slack Integration Cut MTTR by 88.5% Across 17 Enterprise Systems
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Sreelatha Pasuparthi](https://www.conf42.com/speaker_Sreelatha_Pasuparthi) (Principal Software Engineer @ Liberty Mutual Insurance). Page: https://www.conf42.com/MLOps_2025_Sreelatha_Pasuparthi_intelligent_error_response
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Sreelatha Pasuparthi](https://www.conf42.com/speaker_Sreelatha_Pasuparthi) (Principal Software Engineer @ Liberty Mutual Insurance), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Sreelatha_Pasuparthi_intelligent_error_response
 
 Video: https://www.youtube.com/watch?v=Kxp3Ebhhhd8
 
 ## Abstract
 
 We turned alert chaos into $2.3M savings using ML that predicts which errors will break your business. 88.5% faster incident response, 93.8% accuracy, zero custom dev. I'll show you the exact models, Slack bots, and production secrets that made it happen. Ready to sleep again?
+
+## How to cite this talk
+
+Sreelatha Pasuparthi, "Intelligent Error Response: How ML-Driven Slack Integration Cut MTTR by 88.5% Across 17 Enterprise Systems", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Sreelatha_Pasuparthi_intelligent_error_response
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # When Database Risk Stays Hidden: Closing the Visibility Gap in Data Operations
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Sheena Yap Chan](https://www.conf42.com/speaker_Sheena_Yap_Chan) (Founder @ The Tao of Self-Confidence). Page: https://www.conf42.com/Database_DevOps_2026_Sheena_Yap_Chan_incident_reliability_platform
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Sheena Yap Chan](https://www.conf42.com/speaker_Sheena_Yap_Chan) (Founder @ The Tao of Self-Confidence), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Sheena_Yap_Chan_incident_reliability_platform
 
 Video: https://www.youtube.com/watch?v=r7L5k3L86D0
 
@@ -17,6 +17,10 @@ By the end of this session, participants will be able to:
 1. Identify three visibility gaps that can affect database reliability, incident response, migration risk, performance tuning, and stakeholder trust.
 2. Apply the VISIBLE™ Framework to assess how voice, identity, spotlight, inner work, belief, leverage, and elevation influence database operations communication.
 3. Design a practical communication strategy that helps teams surface database risks, explain tradeoffs, and move operational insight to action earlier.
+
+## How to cite this talk
+
+Sheena Yap Chan, "When Database Risk Stays Hidden: Closing the Visibility Gap in Data Operations", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Sheena_Yap_Chan_incident_reliability_platform
 
 ## Transcript
 

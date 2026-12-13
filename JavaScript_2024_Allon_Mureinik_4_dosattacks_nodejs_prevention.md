@@ -1,12 +1,16 @@
 # This DoS goes loop-di-loop - preventing DoS attacks in your Node.js application
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Allon Mureinik](https://www.conf42.com/speaker_Allon_Mureinik) (Senior Engineering Manager @ Black Duck). Page: https://www.conf42.com/JavaScript_2024_Allon_Mureinik_4_dosattacks_nodejs_prevention
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Allon Mureinik](https://www.conf42.com/speaker_Allon_Mureinik) (Senior Engineering Manager @ Black Duck), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Allon_Mureinik_4_dosattacks_nodejs_prevention
 
 Video: https://www.youtube.com/watch?v=ICwdGUjpV-o
 
 ## Abstract
 
 Node.js’ single-threaded nature makes it very susceptible to DOS attacks. In this talk I’ll cover some common mistakes that could make a Node.js application may vulnerable to DoS attacks and some common best-practices to defend against such attacks.
+
+## How to cite this talk
+
+Allon Mureinik, "This DoS goes loop-di-loop - preventing DoS attacks in your Node.js application", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Allon_Mureinik_4_dosattacks_nodejs_prevention
 
 ## Transcript
 

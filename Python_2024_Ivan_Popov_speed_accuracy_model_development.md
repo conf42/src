@@ -1,6 +1,6 @@
 # Balancing speed and accuracy in model development
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Ivan Popov](https://www.conf42.com/speaker_Ivan_Popov) (Data Scientist @ Abound). Page: https://www.conf42.com/Python_2024_Ivan_Popov_speed_accuracy_model_development
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Ivan Popov](https://www.conf42.com/speaker_Ivan_Popov) (Data Scientist @ Abound), February 29 2024. Page: https://www.conf42.com/Python_2024_Ivan_Popov_speed_accuracy_model_development
 
 Video: https://www.youtube.com/watch?v=U7DS7PQWw4w
 
@@ -15,6 +15,10 @@ When building a commercial ML model, it's crucial to contemplate not only its pr
 - Get yourself a good data set with quality data and good labels. Data preprocessing is a part of model development where a lot of code is written. How to identify your model's needs you need to understand your business objectives.
 
 - Use numpy instead of pandas for data preprocessing. Feature selection is essentially the final step of data pre processing. By selecting the most important features and removing irrelevant ones, you can simplify your model and reduce the risk of overfitting.
+
+## How to cite this talk
+
+Ivan Popov, "Balancing speed and accuracy in model development", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Ivan_Popov_speed_accuracy_model_development
 
 ## Transcript
 

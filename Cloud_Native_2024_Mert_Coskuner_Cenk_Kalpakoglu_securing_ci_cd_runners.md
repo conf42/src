@@ -1,6 +1,6 @@
 # Securing CI/CD runners through eBPF agent
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Mert Coskuner](https://www.conf42.com/speaker_Mert_Coskuner) (Principal Product Security Engineer @ Yahoo) and [Cenk Kalpakoglu](https://www.conf42.com/speaker_Cenk_Kalpakoglu) (CEO & Co-Founder @ Kondukto). Page: https://www.conf42.com/Cloud_Native_2024_Mert_Coskuner_Cenk_Kalpakoglu_securing_ci_cd_runners
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Mert Coskuner](https://www.conf42.com/speaker_Mert_Coskuner) (Principal Product Security Engineer @ Yahoo) and [Cenk Kalpakoglu](https://www.conf42.com/speaker_Cenk_Kalpakoglu) (CEO & Co-Founder @ Kondukto), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Mert_Coskuner_Cenk_Kalpakoglu_securing_ci_cd_runners
 
 Video: https://www.youtube.com/watch?v=UbwK8KDHUS8
 
@@ -17,6 +17,10 @@ In this presentation, we will share some of our observations through showing dif
 - EBPF technology is a way to write kernel level applications without literally writing or compiling anything in the kernel. The tool will basically run any newer Linux kernels which most of the Ci CD runners will apply. The aim is to develop a full fledged open source ci CD security solutions with EBPF power.
 
 - So that was it for today. Please join or contribute to this project. If you ever have any questions, feel free to reach us. We are happy to answer or even contribute to your questions.
+
+## How to cite this talk
+
+Mert Coskuner and Cenk Kalpakoglu, "Securing CI/CD runners through eBPF agent", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Mert_Coskuner_Cenk_Kalpakoglu_securing_ci_cd_runners
 
 ## Transcript
 

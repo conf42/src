@@ -1,12 +1,16 @@
 # Distributed Caching & Queueing in the Cloud
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Wisdom Matthew](https://www.conf42.com/speaker_Wisdom_Matthew) (Senior Backend Engineer @ NALA). Page: https://www.conf42.com/Cloud_Native_2025_Wisdom_Matthew_distributed_caching_queueing
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Wisdom Matthew](https://www.conf42.com/speaker_Wisdom_Matthew) (Senior Backend Engineer @ NALA), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Wisdom_Matthew_distributed_caching_queueing
 
 Video: https://www.youtube.com/watch?v=9Bzj3ItW1qw
 
 ## Abstract
 
 Learn how to supercharge your backend with distributed caching and queueing! Handle traffic spikes, slash latency, and scale gracefully in the cloud. Perfect for any developer seeking practical performance boosts—no microservices required.
+
+## How to cite this talk
+
+Wisdom Matthew, "Distributed Caching & Queueing in the Cloud", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Wisdom_Matthew_distributed_caching_queueing
 
 ## Transcript
 

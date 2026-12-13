@@ -1,12 +1,16 @@
 # Building Resilient Test Automation: A Universal Framework for SRE Success
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sujeeth Manchikanti](https://www.conf42.com/speaker_Sujeeth_Manchikanti) (Test Architect @ Capgemini). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sujeeth_Manchikanti_building_resilient_test
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sujeeth Manchikanti](https://www.conf42.com/speaker_Sujeeth_Manchikanti) (Test Architect @ Capgemini), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sujeeth_Manchikanti_building_resilient_test
 
 Video: https://www.youtube.com/watch?v=mCGCrUDcERQ
 
 ## Abstract
 
 Unlock the future of test automation with the Universal Automation Framework (UAF)! A tool-agnostic, scalable solution that tackles software testing challenges, reduces costs, and boosts productivity. Discover how UAF empowers SRE teams to speed up delivery and ensure reliability!
+
+## How to cite this talk
+
+Sujeeth Manchikanti, "Building Resilient Test Automation: A Universal Framework for SRE Success", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sujeeth_Manchikanti_building_resilient_test
 
 ## Transcript
 

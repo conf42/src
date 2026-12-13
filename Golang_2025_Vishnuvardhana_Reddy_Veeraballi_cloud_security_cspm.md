@@ -1,12 +1,16 @@
 # Revolutionizing Cloud Security: Leveraging Cloud Security Posture Management (CSPM) for Proactive Defense and Regulatory Compliance
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Vishnuvardhana Reddy Veeraballi](https://www.conf42.com/speaker_Vishnuvardhana_Reddy_Veeraballi) (Cloud Advisor). Page: https://www.conf42.com/Golang_2025_Vishnuvardhana_Reddy_Veeraballi_cloud_security_cspm
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Vishnuvardhana Reddy Veeraballi](https://www.conf42.com/speaker_Vishnuvardhana_Reddy_Veeraballi) (Cloud Advisor), April 3 2025. Page: https://www.conf42.com/Golang_2025_Vishnuvardhana_Reddy_Veeraballi_cloud_security_cspm
 
 Video: https://www.youtube.com/watch?v=_iBZ8JjVriY
 
 ## Abstract
 
 Unlock the power of Cloud Security Posture Management (CSPM) to transform your cloud security strategy! Discover how CSPM ensures real-time threat detection, automates compliance, and maximizes efficiency, helping you stay ahead of evolving threats while safeguarding your cloud investments.
+
+## How to cite this talk
+
+Vishnuvardhana Reddy Veeraballi, "Revolutionizing Cloud Security: Leveraging Cloud Security Posture Management (CSPM) for Proactive Defense and Regulatory Compliance", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Vishnuvardhana_Reddy_Veeraballi_cloud_security_cspm
 
 ## Transcript
 

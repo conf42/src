@@ -1,6 +1,6 @@
 # Securing Real Time Mobile Analytics: Identity Binding and Low Latency Authorization for Distributed Enterprise Data
 
-A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Ashwin Kumar](https://www.conf42.com/speaker_Ashwin_Kumar) (Senior Manager of Data Engineering and Analytics @ Tesla). Page: https://www.conf42.com/DevSecOps_2026_Ashwin_Kumar_mobile_authorization_identity
+A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Ashwin Kumar](https://www.conf42.com/speaker_Ashwin_Kumar) (Senior Manager of Data Engineering and Analytics @ Tesla), October 1 2026. Page: https://www.conf42.com/DevSecOps_2026_Ashwin_Kumar_mobile_authorization_identity
 
 Video: https://www.youtube.com/watch?v=ZTEGZ_RHX-o
 
@@ -13,6 +13,10 @@ The talk covers how enterprise identity binding is enforced on unmanaged devices
 A central challenge addressed is securing cross domain data integration, reconciling manufacturing, sales, service, and workforce data, each governed by its own source system and access policy, into a single mobile experience without creating gaps in the permission model during multi level drill down from enterprise summary to individual shift. The session also covers how minute level data freshness sourced from a distributed warehouse architecture is kept consistent with access control at every refresh, so speed never comes at the cost of a stale or incorrectly scoped permission state.
 
 Finally, the talk looks at the security implications of push based, AI augmented insight delivery and natural language querying on mobile, where extending conversational, retrieval augmented access to operational data introduces new questions around query scoped authorization and data exposure. Attendees will leave with a concrete blueprint for building mobile analytics platforms where identity, access control, and low latency performance are treated as one design problem rather than three separate concerns.
+
+## How to cite this talk
+
+Ashwin Kumar, "Securing Real Time Mobile Analytics: Identity Binding and Low Latency Authorization for Distributed Enterprise Data", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Ashwin_Kumar_mobile_authorization_identity
 
 ## Transcript
 

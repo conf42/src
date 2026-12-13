@@ -1,6 +1,6 @@
 # Going Beyond Metadata: Why We Need to Think of Adopting Static Analysis in Dependency Tools
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Joseph Hejderup](https://www.conf42.com/speaker_Joseph_Hejderup) (Research Engineer @ Endor Labs). Page: https://www.conf42.com/DevSecOps_2022_Joseph_Hejderup_going_beyond_metadata_adopting_static_analysis_dependency_tools
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Joseph Hejderup](https://www.conf42.com/speaker_Joseph_Hejderup) (Research Engineer @ Endor Labs), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Joseph_Hejderup_going_beyond_metadata_adopting_static_analysis_dependency_tools
 
 Video: https://www.youtube.com/watch?v=Ct-qukdHdj0
 
@@ -15,6 +15,10 @@ Software supply chain threats is on the rise. Existing dependency analyzers are 
 - US Department of Commerce has a management guideline to how we should do software reuse. It says reusing well designed, well developed, and well documented software improves productivity and reduces software development time, cost and risk. Here we look at some of the problems with using package managers.
 
 - Not all dependencies are runtime libraries. There are 16 times non reachable transfer dependencies. Should we use more like program analysis, or shouldn't we use program analysis when we do dependency analysis?
+
+## How to cite this talk
+
+Joseph Hejderup, "Going Beyond Metadata: Why We Need to Think of Adopting Static Analysis in Dependency Tools", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Joseph_Hejderup_going_beyond_metadata_adopting_static_analysis_dependency_tools
 
 ## Transcript
 

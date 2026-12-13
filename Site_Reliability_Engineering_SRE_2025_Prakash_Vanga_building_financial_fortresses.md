@@ -1,12 +1,16 @@
 # Building Financial Fortresses: Scaling Cloud-Native AI for Real-Time Fraud Detection
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Prakash Vanga](https://www.conf42.com/speaker_Prakash_Vanga) (Sriven technologies LLC). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Prakash_Vanga_building_financial_fortresses
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Prakash Vanga](https://www.conf42.com/speaker_Prakash_Vanga) (Sriven technologies LLC), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Prakash_Vanga_building_financial_fortresses
 
 Video: https://www.youtube.com/watch?v=5uZi0W938KQ
 
 ## Abstract
 
 Discover how SRE principles power AI fraud detection that processes millions of transactions in milliseconds. Learn battle-tested strategies for scaling ML pipelines, preventing failures, and achieving 99.99% availability while stopping fraudsters in real-time. Real metrics, real solutions.
+
+## How to cite this talk
+
+Prakash Vanga, "Building Financial Fortresses: Scaling Cloud-Native AI for Real-Time Fraud Detection", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Prakash_Vanga_building_financial_fortresses
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # The Next Generation of SAP Cloud ERP with AI (SAP S/4 HANA Cloud Public and Private editions)
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Sravan Kumar Nendrambaka](https://www.conf42.com/speaker_Sravan_Kumar_Nendrambaka) (SAP S/4 HANA, Cloud, Architect & SAP Lead Engineer @ Nike). Page: https://www.conf42.com/Cloud_Native_2025_Sravan_Kumar_Nendrambaka_sap_enterprise_optimization
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Sravan Kumar Nendrambaka](https://www.conf42.com/speaker_Sravan_Kumar_Nendrambaka) (SAP S/4 HANA, Cloud, Architect & SAP Lead Engineer @ Nike), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Sravan_Kumar_Nendrambaka_sap_enterprise_optimization
 
 Video: https://www.youtube.com/watch?v=-i3eR7j_Th4
 
 ## Abstract
 
 Unlock the future of enterprise innovation! Discover how SAP S/4HANA Cloud, SAP BTP, and SAP AI drive 40% efficiency gains with real-time analytics, AI-powered insights, and scalable architectures. Learn actionable strategies to transform operations, reduce costs, and outpace the competition!
+
+## How to cite this talk
+
+Sravan Kumar Nendrambaka, "The Next Generation of SAP Cloud ERP with AI (SAP S/4 HANA Cloud Public and Private editions)", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Sravan_Kumar_Nendrambaka_sap_enterprise_optimization
 
 ## Transcript
 

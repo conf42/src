@@ -1,6 +1,6 @@
 # Engineering Race-Condition Resilience in Distributed Systems
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Shanmukha Rao Nadella](https://www.conf42.com/speaker_Shanmukha_Rao_Nadella) (Lead Application Development Engineer @ American Family Insurance). Page: https://www.conf42.com/Chaos_Engineering_2026_Shanmukha_Rao_Nadella_race_distributed_resilience
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Shanmukha Rao Nadella](https://www.conf42.com/speaker_Shanmukha_Rao_Nadella) (Lead Application Development Engineer @ American Family Insurance), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Shanmukha_Rao_Nadella_race_distributed_resilience
 
 Video: https://www.youtube.com/watch?v=g7decs-dKoI
 
@@ -15,6 +15,10 @@ Attendees will explore how partitioning transactions by business identifiers ena
 The session also examines recovery mechanisms that preserve failed transaction metadata, evaluate retry conditions, retrieve current record states, and isolate persistent failures for investigation.
 
 Attendees will leave with practical design patterns for handling concurrency failures, strengthening data consistency, improving recovery reliability, and building distributed systems that remain predictable under challenging operating conditions.
+
+## How to cite this talk
+
+Shanmukha Rao Nadella, "Engineering Race-Condition Resilience in Distributed Systems", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Shanmukha_Rao_Nadella_race_distributed_resilience
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Operationalizing Predictive Analytics in Education: MLOps Strategies for Scalable, Ethical Student Success
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Venkatesan Kandavelu](https://www.conf42.com/speaker_Venkatesan_Kandavelu) (Senior Project Manager @ HCLTech). Page: https://www.conf42.com/DevOps_2026_Venkatesan_Kandavelu_education_mlops_ethics
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Venkatesan Kandavelu](https://www.conf42.com/speaker_Venkatesan_Kandavelu) (Senior Project Manager @ HCLTech), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Venkatesan_Kandavelu_education_mlops_ethics
 
 Video: https://www.youtube.com/watch?v=FXIkMfkKmh4
 
 ## Abstract
 
 Learn how DevOps and MLOps turn predictive analytics into scalable, ethical systems that improve student success. From ML pipelines to model monitoring, discover how data-driven education works in production.
+
+## How to cite this talk
+
+Venkatesan Kandavelu, "Operationalizing Predictive Analytics in Education: MLOps Strategies for Scalable, Ethical Student Success", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Venkatesan_Kandavelu_education_mlops_ethics
 
 ## Transcript
 

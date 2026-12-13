@@ -1,6 +1,6 @@
 # Maximizing Error Injection Realism for Chaos Engineering with System Calls
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Long Zhang](https://www.conf42.com/speaker_Long_Zhang) (PhD Student in Computer Science @ KTH Royal Institute of Technology). Page: https://www.conf42.com/Chaos_Engineering_2021_Long_Zhang_error_injection_system_calls
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Long Zhang](https://www.conf42.com/speaker_Long_Zhang) (PhD Student in Computer Science @ KTH Royal Institute of Technology), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Long_Zhang_error_injection_system_calls
 
 Video: https://www.youtube.com/watch?v=NbAUmoifzdQ
 
@@ -27,6 +27,10 @@ The corresponding research paper could be found here: https://arxiv.org/abs/2006
 - Using EPPF, it's quite easy to capture the system call invocation information. Fabi of course has its limitations and we need to do lots of future work to explore this field. Still, the response time, the cpu load and the memory usage are quite slightly improved.
 
 - Fabi takes the naturally happening errors as input and automatically synthesize realistic error models for chaos engineering experiments in the FAbi. The framework has already been made open source. If you feel interested please you are welcome to contact me at any time.
+
+## How to cite this talk
+
+Long Zhang, "Maximizing Error Injection Realism for Chaos Engineering with System Calls", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Long_Zhang_error_injection_system_calls
 
 ## Transcript
 

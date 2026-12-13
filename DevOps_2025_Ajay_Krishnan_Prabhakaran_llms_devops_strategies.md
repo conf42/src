@@ -1,12 +1,16 @@
 # Leveraging LLMs in DevOps
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Ajay Krishnan Prabhakaran](https://www.conf42.com/speaker_Ajay_Krishnan_Prabhakaran) (Data Engineer @ Meta). Page: https://www.conf42.com/DevOps_2025_Ajay_Krishnan_Prabhakaran_llms_devops_strategies
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Ajay Krishnan Prabhakaran](https://www.conf42.com/speaker_Ajay_Krishnan_Prabhakaran) (Data Engineer @ Meta), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Ajay_Krishnan_Prabhakaran_llms_devops_strategies
 
 Video: https://www.youtube.com/watch?v=ZbfvIL-IiQc
 
 ## Abstract
 
 LLMs like ChatGPT are revolutionizing DevOps by automating code reviews, enhancing CI/CD pipelines, and streamlining incident management. This session explores how LLMs boost efficiency, reduce errors, and transform workflows, while addressing challenges like data security and ethical considerations
+
+## How to cite this talk
+
+Ajay Krishnan Prabhakaran, "Leveraging LLMs in DevOps", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Ajay_Krishnan_Prabhakaran_llms_devops_strategies
 
 ## Transcript
 

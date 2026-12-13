@@ -1,6 +1,6 @@
 # How to fit Sec into DevOps without Security team
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Roman Zhukov](https://www.conf42.com/speaker_Roman_Zhukov) (Product Security Manager @ Intel). Page: https://www.conf42.com/DevSecOps_2022_Roman_Zhukov_fit_sec_into_devops_security_team
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Roman Zhukov](https://www.conf42.com/speaker_Roman_Zhukov) (Product Security Manager @ Intel), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Roman_Zhukov_fit_sec_into_devops_security_team
 
 Video: https://www.youtube.com/watch?v=ZM58CbLxICw
 
@@ -25,6 +25,10 @@ It could be hard for DevOps engineers to learn all that vulnerability handling a
 - There are four key messages I wanted to deliver to you. Don't forget, of course, to secure your container on Kubernetes stuff. Select image responsibly, use official docker security guidance. Run scanning tools and intel tools like headerlint for example.
 
 - Salsa is an open framework that help you to understand and justify originality of every artifact on each development stage. Consider runtime security when you are running your Kubernetes clusters. Everything that I'm sharing today is easily integrated, is easily automated.
+
+## How to cite this talk
+
+Roman Zhukov, "How to fit Sec into DevOps without Security team", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Roman_Zhukov_fit_sec_into_devops_security_team
 
 ## Transcript
 

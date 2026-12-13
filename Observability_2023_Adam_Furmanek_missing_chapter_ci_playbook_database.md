@@ -1,6 +1,6 @@
 # The missing chapter in your CI playbook: database guardrails
 
-A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Adam Furmanek](https://www.conf42.com/speaker_Adam_Furmanek) (DevRel @ Metis). Page: https://www.conf42.com/Observability_2023_Adam_Furmanek_missing_chapter_ci_playbook_database
+A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Adam Furmanek](https://www.conf42.com/speaker_Adam_Furmanek) (DevRel @ Metis), June 8 2023. Page: https://www.conf42.com/Observability_2023_Adam_Furmanek_missing_chapter_ci_playbook_database
 
 Video: https://www.youtube.com/watch?v=LUmTXMGIkp0
 
@@ -25,6 +25,10 @@ CI/CD is now a part of software development. We review our code and make sure it
 - In order to understand how SQL queries are executed, we need to understand SQL engine. To do that we can use the modern observability tooling, which is called open telemetry. Open telemetry allows us to capture logs, track metrics from our applications to provide better observability.
 
 - Matis integrates with your source code with various languages, various orms, various databases. It analyzes your pull requests, merge requests, for instance in GitHub actions. Built proper database guardrails into your CI CD pipeline. Hope you enjoyed the rest of your conference.
+
+## How to cite this talk
+
+Adam Furmanek, "The missing chapter in your CI playbook: database guardrails", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Adam_Furmanek_missing_chapter_ci_playbook_database
 
 ## Transcript
 

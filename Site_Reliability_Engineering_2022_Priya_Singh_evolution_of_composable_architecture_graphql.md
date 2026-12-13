@@ -1,6 +1,6 @@
 # Build the next evolution of composable architecture using GraphQL
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Priya Singh](https://www.conf42.com/speaker_Priya_Singh) (Senior Solutions Engineer @ Mulesoft). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Priya_Singh_evolution_of_composable_architecture_graphql
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Priya Singh](https://www.conf42.com/speaker_Priya_Singh) (Senior Solutions Engineer @ Mulesoft), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Priya_Singh_evolution_of_composable_architecture_graphql
 
 Video: https://www.youtube.com/watch?v=ALFcjl1xcyo
 
@@ -30,6 +30,10 @@ At MuleSoft, we’re helping customers go digital faster by turning every asset 
 - Sana combines data from the sales API and the order API. Address, order status and expected delivery date are now combined into one order object. Collaboration is enabled because you want this data type to be added to other schema queries.
 
 - GraphQl allows front end developers to easily integrate APIs into a graphql query. You can use that graphQl endpoint on your postman or arc or any other API testing tool that you have. Using metrics, you can even further optimize your queries.
+
+## How to cite this talk
+
+Priya Singh, "Build the next evolution of composable architecture using GraphQL", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Priya_Singh_evolution_of_composable_architecture_graphql
 
 ## Transcript
 

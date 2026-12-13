@@ -1,6 +1,6 @@
 # Managing k8s: moving from the Openstack Magnum to the Cluster API
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Andrei Novoselov](https://www.conf42.com/speaker_Andrei_Novoselov) (Сloud Ops PaaS team lead @ Gcore). Page: https://www.conf42.com/Cloud_Native_2023_Andrei_Novoselov_managing_k8s_openstack_magnum_cluster_api
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Andrei Novoselov](https://www.conf42.com/speaker_Andrei_Novoselov) (Сloud Ops PaaS team lead @ Gcore), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Andrei_Novoselov_managing_k8s_openstack_magnum_cluster_api
 
 Video: https://www.youtube.com/watch?v=HpdBZhmVuqQ
 
@@ -17,6 +17,10 @@ When considering both technologies, it would be explained why magnum was chosen 
 -  Cluster API manages the lifecycle of the Kubernetes cluster using a declarative API. It works in different environments, both on premises and in the cloud. It can be extended to support any infrastructure.
 
 - We moved from the cluster API to the Magnum and what we got from it we got a great speed up. We have 1.24, 1.25 and 1.26 version of the Kubernetes out of the box and we can update all the infrastructure inside the client's cluster with our Argo CD applications.
+
+## How to cite this talk
+
+Andrei Novoselov, "Managing k8s: moving from the Openstack Magnum to the Cluster API", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Andrei_Novoselov_managing_k8s_openstack_magnum_cluster_api
 
 ## Transcript
 

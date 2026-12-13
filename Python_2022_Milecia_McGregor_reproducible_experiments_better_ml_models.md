@@ -1,6 +1,6 @@
 # Using Reproducible Experiments To Create Better Machine Learning Models
 
-A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Milecia McGregor](https://www.conf42.com/speaker_Milecia_McGregor) (Developer Advocate @ Iterative). Page: https://www.conf42.com/Python_2022_Milecia_McGregor_reproducible_experiments_better_ml_models
+A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Milecia McGregor](https://www.conf42.com/speaker_Milecia_McGregor) (Developer Advocate @ Iterative), January 27 2022. Page: https://www.conf42.com/Python_2022_Milecia_McGregor_reproducible_experiments_better_ml_models
 
 Video: https://www.youtube.com/watch?v=mjaHYXwubY4
 
@@ -19,6 +19,10 @@ In this talk, you will learn how you can use the open-source tool, DVC, to incre
 - DVC is a tool that helps us manage all of this experiment. It works on top of git so that you're able to bundle your code, your data, and any hyperparameters together for each experiment you run. With DVC, there's no API calls to slow down your training.
 
 - DVC shows how youll experiments should guide your model training. With something like DVC, you're just able to do this kind of whimsical experimentation without worrying about taking notes every 2 seconds. That is just this awesome thing you need to get out to production right now.
+
+## How to cite this talk
+
+Milecia McGregor, "Using Reproducible Experiments To Create Better Machine Learning Models", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Milecia_McGregor_reproducible_experiments_better_ml_models
 
 ## Transcript
 

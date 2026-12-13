@@ -1,12 +1,16 @@
 # Emotional Intelligence in the Cloud: Adaptive Interfaces for Enterprise Decision-Making
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Karthik Mohan Muralidharan](https://www.conf42.com/speaker_Karthik_Mohan_Muralidharan) (Campbellsville University). Page: https://www.conf42.com/Observability_2025_Karthik_Mohan_Muralidharan_intelligence_adaptive_interfaces
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Karthik Mohan Muralidharan](https://www.conf42.com/speaker_Karthik_Mohan_Muralidharan) (Campbellsville University), June 5 2025. Page: https://www.conf42.com/Observability_2025_Karthik_Mohan_Muralidharan_intelligence_adaptive_interfaces
 
 Video: https://www.youtube.com/watch?v=gPi-ktY-sDY
 
 ## Abstract
 
 Discover how emotionally-intelligent cloud interfaces reduce errors by 40% and boost decision confidence in high-stakes environments. See real-world implementations that transform enterprise systems without biometrics—ethically enhancing both performance and wellbeing.
+
+## How to cite this talk
+
+Karthik Mohan Muralidharan, "Emotional Intelligence in the Cloud: Adaptive Interfaces for Enterprise Decision-Making", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Karthik_Mohan_Muralidharan_intelligence_adaptive_interfaces
 
 ## Transcript
 

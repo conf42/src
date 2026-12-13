@@ -1,12 +1,16 @@
 # Why and how build your own web server in C#
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Lucas Girardin](https://www.conf42.com/speaker_Lucas_Girardin) (Could Specialist). Page: https://www.conf42.com/Cloud_Native_2025_Lucas_Girardin_c_web_servers
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Lucas Girardin](https://www.conf42.com/speaker_Lucas_Girardin) (Could Specialist), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Lucas_Girardin_c_web_servers
 
 Video: https://www.youtube.com/watch?v=ezE-e0_DZBk
 
 ## Abstract
 
 I built a web server with .NET Core, and it was an incredible learning journey! In this talk, I’ll cover why I did it, the tools I used, the challenges I faced, and how I solved them. You’ll gain insights into the process, lessons learned, and how this project can level up your skills.
+
+## How to cite this talk
+
+Lucas Girardin, "Why and how build your own web server in C#", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Lucas_Girardin_c_web_servers
 
 ## Transcript
 

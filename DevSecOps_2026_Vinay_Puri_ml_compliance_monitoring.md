@@ -1,6 +1,6 @@
 # Building ML-Based Compliance Monitoring for Automated Risk Detection
 
-A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Vinay Puri](https://www.conf42.com/speaker_Vinay_Puri) (Systems Development Manager @ Amazon). Page: https://www.conf42.com/DevSecOps_2026_Vinay_Puri_ml_compliance_monitoring
+A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Vinay Puri](https://www.conf42.com/speaker_Vinay_Puri) (Systems Development Manager @ Amazon), October 1 2026. Page: https://www.conf42.com/DevSecOps_2026_Vinay_Puri_ml_compliance_monitoring
 
 Video: https://www.youtube.com/watch?v=SIdz64ciQ6M
 
@@ -13,6 +13,10 @@ This session shares a real-world case study of building and deploying a Machine 
 The presentation will cover the engineering considerations behind implementing an AI-driven monitoring solution, including data analysis approaches, anomaly detection strategies, alert design, system integration, and maintaining transparency through human oversight. It will also highlight lessons learned from introducing automation into an enterprise compliance workflow, including challenges, design decisions, and operational improvements.
 
 Attendees will gain practical insights into how machine learning can be applied to build scalable risk detection systems that improve governance, reduce manual effort, and strengthen operational processes. This session demonstrates how automation and intelligent monitoring can help teams create more reliable, secure, and efficient enterprise workflows.
+
+## How to cite this talk
+
+Vinay Puri, "Building ML-Based Compliance Monitoring for Automated Risk Detection", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Vinay_Puri_ml_compliance_monitoring
 
 ## Transcript
 

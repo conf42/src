@@ -1,6 +1,6 @@
 # Reacting to an Event-Driven World
 
-A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Grace Jansen](https://www.conf42.com/speaker_Grace_Jansen) (Developer Advocate @ IBM). Page: https://www.conf42.com/Enterprise_Software_2021_Grace_Jansen_event_driven_world
+A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Grace Jansen](https://www.conf42.com/speaker_Grace_Jansen) (Developer Advocate @ IBM), March 25 2021. Page: https://www.conf42.com/Enterprise_Software_2021_Grace_Jansen_event_driven_world
 
 Video: https://www.youtube.com/watch?v=0GJpApGGF4U
 
@@ -31,6 +31,10 @@ The amount of data being produced is growing exponentially and a large amount of
 - We need to create the microprofile config properties for each microservice. We're using the incoming annotation because we're consuming from Kafka, but we're still consuming from the same system load. Make sure you save because otherwise your application won't be able to build.
 
 - Right now these version of Kafka we're using needs zookeeper for metadata information. So hopefully that should show you that actually it can be fairly easy utilizing a reactive framework or toolkit to create really reactive responsive Java kafka based applications.
+
+## How to cite this talk
+
+Grace Jansen, "Reacting to an Event-Driven World", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Grace_Jansen_event_driven_world
 
 ## Transcript
 

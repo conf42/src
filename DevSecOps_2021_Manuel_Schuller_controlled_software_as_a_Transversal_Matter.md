@@ -1,6 +1,6 @@
 # Controlled Software as a Transversal Matter: Every Software Released Automatically Complies with Control Standards
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Manuel Schuller](https://www.conf42.com/speaker_Manuel_Schuller) (Senior DevOps Evangelist). Page: https://www.conf42.com/DevSecOps_2021_Manuel_Schuller_controlled_software_as_a_Transversal_Matter
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Manuel Schuller](https://www.conf42.com/speaker_Manuel_Schuller) (Senior DevOps Evangelist), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Manuel_Schuller_controlled_software_as_a_Transversal_Matter
 
 Video: https://www.youtube.com/watch?v=aG88dghxb7Q
 
@@ -22,6 +22,10 @@ In this session we will present and discuss:
 - The bill of material describes all the artifacts that are used or that has been generated to deploy the application. It's used for automation, for compliance, for security. But since it's an extension, the content of the material may change over time.
 
 - A couple of lessons learned. Do implement DevOps processes, DevOps controls, automated bill of material. Follow the state of the art company wide, because the competitors do. With the automation that we've implemented, it's very easy that the best practices will get disseminated within the organization.
+
+## How to cite this talk
+
+Manuel Schuller, "Controlled Software as a Transversal Matter: Every Software Released Automatically Complies with Control Standards", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Manuel_Schuller_controlled_software_as_a_Transversal_Matter
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Hyper-Personalization: Using AI & Analytics to Fuel Digital Transformation & Growth
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Lakshmi Narayana Gupta Koralla](https://www.conf42.com/speaker_Lakshmi_Narayana_Gupta_Koralla) (Senior Data Engineer @ Starbucks). Page: https://www.conf42.com/Machine_Learning_2025_Lakshmi_Narayana_Gupta_Koralla_hyper_personalization
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Lakshmi Narayana Gupta Koralla](https://www.conf42.com/speaker_Lakshmi_Narayana_Gupta_Koralla) (Senior Data Engineer @ Starbucks), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Lakshmi_Narayana_Gupta_Koralla_hyper_personalization
 
 Video: https://www.youtube.com/watch?v=q0AW7QRC9IQ
 
@@ -15,6 +15,10 @@ Attendees will gain insights into how precision engagement systems, behavioral m
 We will also dive into the ethical considerations, privacy challenges, and regulatory frameworks that are critical in balancing personalized experiences with data protection.
 A growing market for AI-driven personalization, projected to expand by USD 7.43 billion by 2029, highlights the ongoing potential for innovation.
 By the end of this session, participants will have a deeper understanding of how to harness hyper-personalization strategies to improve ROI—organizations that implement such systems experience a 35% higher marketing ROI—while maintaining consumer trust through transparent, privacy-conscious design.
+
+## How to cite this talk
+
+Lakshmi Narayana Gupta Koralla, "Hyper-Personalization: Using AI & Analytics to Fuel Digital Transformation & Growth", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Lakshmi_Narayana_Gupta_Koralla_hyper_personalization
 
 ## Transcript
 

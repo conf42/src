@@ -1,6 +1,6 @@
 # Pragmatic Machine Learning and ML Engineering in the Cloud with Amazon SageMaker
 
-A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs). Page: https://www.conf42.com/Machine_Learning_2021_Joshua_Arvin_Lat_Pragmatic_Machine_Learning_and_ML_Engineering_Amazon_SageMake
+A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs), July 29 2021. Page: https://www.conf42.com/Machine_Learning_2021_Joshua_Arvin_Lat_Pragmatic_Machine_Learning_and_ML_Engineering_Amazon_SageMake
 
 Video: https://www.youtube.com/watch?v=Fv9cbZ0G8Yg
 
@@ -25,6 +25,10 @@ We will start by discussing some of the important concepts and patterns used in 
 - The advantage of using Sagemaker would be that it has great integration with the other services and features of AWS. If you were CTO, make the most out of Sagemaker. There's a lot of features and capabilities there, which just requires probably three to four lines of code.
 
 -  automated workflows are very important because you don't want to run your experiments manually every single time. With Sagemaker pipelines, you can make use of the dedicated sagemaker pipelines to help you prepare your model. Sagemaker continues to evolve, even today, probably in one month there's a new feature.
+
+## How to cite this talk
+
+Joshua Arvin Lat, "Pragmatic Machine Learning and ML Engineering in the Cloud with Amazon SageMaker", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Joshua_Arvin_Lat_Pragmatic_Machine_Learning_and_ML_Engineering_Amazon_SageMake
 
 ## Transcript
 

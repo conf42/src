@@ -1,6 +1,6 @@
 # From Prompt to Product: How I Used AI to Design, Build, Integrate, and Launch Real Apps
 
-A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [LaShawnda Rodgers](https://www.conf42.com/speaker_LaShawnda_Rodgers) (Founder|AI Strategist|Global Speaker @ RGLC). Page: https://www.conf42.com/Prompt_Engineering_2026_LaShawnda_Rodgers_product_apps_launch
+A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [LaShawnda Rodgers](https://www.conf42.com/speaker_LaShawnda_Rodgers) (Founder|AI Strategist|Global Speaker @ RGLC), October 29 2026. Page: https://www.conf42.com/Prompt_Engineering_2026_LaShawnda_Rodgers_product_apps_launch
 
 Video: https://www.youtube.com/watch?v=d4Brb6kkD_I
 
@@ -12,6 +12,10 @@ Prompting is not the beginning of bringing your idea to life it starts long befo
 2. Participants will understand how to go from novice prompt to expert
 3. How to make sure your prompt keeps your product in scope and recognize when it hallucinates.
 4. The attendees will leave with a sense of understanding how to use tools like Resend, OpenAI Realtime, APIs, and other tools for integration and how they fit in the process.
+
+## How to cite this talk
+
+LaShawnda Rodgers, "From Prompt to Product: How I Used AI to Design, Build, Integrate, and Launch Real Apps", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_LaShawnda_Rodgers_product_apps_launch
 
 ## Transcript
 

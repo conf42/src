@@ -1,12 +1,16 @@
 # Privacy-Preserving Search: Innovations, Applications, and Performance Benchmarks
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Siddharth Pratap Singh](https://www.conf42.com/speaker_Siddharth_Pratap_Singh) (Product Manager @ Dell Technologies). Page: https://www.conf42.com/Golang_2025_Siddharth_Pratap_Singh_search_privacy_performance
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Siddharth Pratap Singh](https://www.conf42.com/speaker_Siddharth_Pratap_Singh) (Product Manager @ Dell Technologies), April 3 2025. Page: https://www.conf42.com/Golang_2025_Siddharth_Pratap_Singh_search_privacy_performance
 
 Video: https://www.youtube.com/watch?v=NVavxUL1zXo
 
 ## Abstract
 
 Unlock the future of search with privacy-preserving tech! Discover how federated learning, homomorphic encryption, and differential privacy revolutionize sectors like healthcare & finance. Explore success stories, performance benchmarks, and strategies to secure data without compromising relevance!
+
+## How to cite this talk
+
+Siddharth Pratap Singh, "Privacy-Preserving Search: Innovations, Applications, and Performance Benchmarks", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Siddharth_Pratap_Singh_search_privacy_performance
 
 ## Transcript
 

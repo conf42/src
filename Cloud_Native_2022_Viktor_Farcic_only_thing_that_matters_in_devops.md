@@ -1,6 +1,6 @@
 # The Only Thing That Matters In DevOps Is...
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Viktor Farcic](https://www.conf42.com/speaker_Viktor_Farcic) (Developer Advocate @ Upbound). Page: https://www.conf42.com/Cloud_Native_2022_Viktor_Farcic_only_thing_that_matters_in_devops
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Viktor Farcic](https://www.conf42.com/speaker_Viktor_Farcic) (Developer Advocate @ Upbound), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Viktor_Farcic_only_thing_that_matters_in_devops
 
 Video: https://www.youtube.com/watch?v=FXHredN-q5A
 
@@ -23,6 +23,10 @@ We'll combine tools like Backstage, Argo CD, Crossplane, and quite a few others 
 - Argo CD already baked into that cluster and I can prove it to you. Let's say that it should be a backend application with database. Those let the details and the complexity into the hands of whoever is creating those crossplane compositions. Let Argo CD get it to the management cluster and let Crossplane do the rest.
 
 - Victor: What you saw in this demo was very brief, but probably gave you a glimpse of what you can do with Crossplane. Crossplane is open source. It was donated to cloud Native Computing foundation, CNCF, so you can use it freely. See you next time in the next conference or in my YouTube channel.
+
+## How to cite this talk
+
+Viktor Farcic, "The Only Thing That Matters In DevOps Is...", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Viktor_Farcic_only_thing_that_matters_in_devops
 
 ## Transcript
 

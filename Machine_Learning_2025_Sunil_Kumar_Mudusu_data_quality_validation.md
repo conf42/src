@@ -1,12 +1,16 @@
 # Data Quality and Validation in ML Pipelines
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sunil Kumar Mudusu](https://www.conf42.com/speaker_Sunil_Kumar_Mudusu) (Lead AI Engineer/Data Engineer @ Church Mutual Insurance Company). Page: https://www.conf42.com/Machine_Learning_2025_Sunil_Kumar_Mudusu_data_quality_validation
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sunil Kumar Mudusu](https://www.conf42.com/speaker_Sunil_Kumar_Mudusu) (Lead AI Engineer/Data Engineer @ Church Mutual Insurance Company), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Sunil_Kumar_Mudusu_data_quality_validation
 
 Video: https://www.youtube.com/watch?v=4fNHeQWpRYg
 
 ## Abstract
 
 In machine learning, data quality isn't just a nice-to-have—it's make or break. Bad data can silently derail your models, leading to poor predictions, wasted resources, and lost trust. In this talk, we’ll explore how to bring data validation into your ML pipelines using three powerful open-source tools: Great Expectations, Deequ, and TensorFlow Data Validation. We'll look at how each tool helps catch issues like missing values, schema drift, and unexpected data distributions before they become bigger problems. You'll see how they work, where they shine, and how to choose the right one for your workflow—whether you're building batch pipelines, streaming systems, or end-to-end ML platforms. If you care about building reliable, production-ready ML systems, this session will give you the practical tools to keep your data in check.
+
+## How to cite this talk
+
+Sunil Kumar Mudusu, "Data Quality and Validation in ML Pipelines", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sunil_Kumar_Mudusu_data_quality_validation
 
 ## Transcript
 

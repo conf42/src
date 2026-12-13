@@ -1,12 +1,16 @@
 # Building Autonomous MLOps: Self-Healing Infrastructure and AI-Driven Code Evolution
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Mohan Singh](https://www.conf42.com/speaker_Mohan_Singh) (Software Development Manager @ Amazon). Page: https://www.conf42.com/MLOps_2025_Mohan_Singh_building_autonomous_mlops
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Mohan Singh](https://www.conf42.com/speaker_Mohan_Singh) (Software Development Manager @ Amazon), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Mohan_Singh_building_autonomous_mlops
 
 Video: https://www.youtube.com/watch?v=Fostk7boNTA
 
 ## Abstract
 
 End 3AM infrastructure alerts forever! Watch AI predict failures, auto-scale systems, and cut ops overhead 80%. Live demos of self-healing ML platforms already transforming production. The autonomous future starts here
+
+## How to cite this talk
+
+Mohan Singh, "Building Autonomous MLOps: Self-Healing Infrastructure and AI-Driven Code Evolution", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Mohan_Singh_building_autonomous_mlops
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Driving Service Ownership with Distributed Tracing
 
-A talk at [Conf42 Site Reliability Engineering 2020](https://www.conf42.com/sre2020) by [Daniel "Spoons" Spoonhower](https://www.conf42.com/speaker_Daniel_Spoons_Spoonhower) (CTO & Co-Founder @ LightStep). Page: https://www.conf42.com/Site_Reliability_Engineering_2020_Daniel_Spoons_Spoonhower_service_ownership_distributed_tracing
+A talk at [Conf42 Site Reliability Engineering 2020](https://www.conf42.com/sre2020) by [Daniel "Spoons" Spoonhower](https://www.conf42.com/speaker_Daniel_Spoons_Spoonhower) (CTO & Co-Founder @ LightStep), August 27 2020. Page: https://www.conf42.com/Site_Reliability_Engineering_2020_Daniel_Spoons_Spoonhower_service_ownership_distributed_tracing
 
 Video: https://www.youtube.com/watch?v=azmyU4_7VYI
 
@@ -35,6 +35,10 @@ In this talk, I’ll cover how distributed tracing can serve as the backbone of 
 - Documentation is a way of establishing ownership hands. It's critical information for folks that are on call or need to understand how a system is behaving on call. Give teams agency to make changes to improve reliability. Rolling out new tools and processes must be a bottom up thing.
 
 - So with that, I wanted to thank everyone for your attention. You can find me at Dave Spoons on Twitter. I'm always excited to talk about service ownership. Thanks.
+
+## How to cite this talk
+
+Daniel "Spoons" Spoonhower, "Driving Service Ownership with Distributed Tracing", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Daniel_Spoons_Spoonhower_service_ownership_distributed_tracing
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Chaos Engineering for Policy: Injecting Poisoned Rules Into AI-Agent Guardrails
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Vamshidher Reddy Jannapu Reddy](https://www.conf42.com/speaker_Vamshidher_Reddy_Jannapu_Reddy) (Principal DevOps Engineer @ Amtrak). Page: https://www.conf42.com/Chaos_Engineering_2026_Vamshidher_Reddy_Jannapu_Reddy_policy_guardrails_agent
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Vamshidher Reddy Jannapu Reddy](https://www.conf42.com/speaker_Vamshidher_Reddy_Jannapu_Reddy) (Principal DevOps Engineer @ Amtrak), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Vamshidher_Reddy_Jannapu_Reddy_policy_guardrails_agent
 
 Video: https://www.youtube.com/watch?v=EacKUBZVA-U
 
@@ -15,6 +15,10 @@ I built a fault-injection benchmark to find out: **500 Kubernetes and Terraform 
 - Provenance plus authority checks got to **zero**.
 
 You will leave with a repeatable way to run policy-poisoning experiments against your own hooks and admission controllers, the blast-radius patterns we saw, and the open-source corpus and harness to do it.
+
+## How to cite this talk
+
+Vamshidher Reddy Jannapu Reddy, "Chaos Engineering for Policy: Injecting Poisoned Rules Into AI-Agent Guardrails", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Vamshidher_Reddy_Jannapu_Reddy_policy_guardrails_agent
 
 ## Transcript
 

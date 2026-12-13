@@ -1,12 +1,16 @@
 # Scaling Trust: VM Security with Confidential Computing and Zero Trust Architecture
 
-A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Priyadarshni Shanmugavadivelu](https://www.conf42.com/speaker_Priyadarshni_Shanmugavadivelu) (Principal Product Manager @ Microsoft). Page: https://www.conf42.com/JavaScript_2025_Priyadarshni_Shanmugavadivelu_scaling_trust_security
+A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Priyadarshni Shanmugavadivelu](https://www.conf42.com/speaker_Priyadarshni_Shanmugavadivelu) (Principal Product Manager @ Microsoft), October 30 2025. Page: https://www.conf42.com/JavaScript_2025_Priyadarshni_Shanmugavadivelu_scaling_trust_security
 
 Video: https://www.youtube.com/watch?v=93LtQ5pi3Ko
 
 ## Abstract
 
 Traditional VM security is outdated. Discover how Confidential Computing, Trusted Launch, and Zero Trust reshape cloud security—protecting data even from the cloud itself. Learn how to secure workloads at scale and build trust into every layer.
+
+## How to cite this talk
+
+Priyadarshni Shanmugavadivelu, "Scaling Trust: VM Security with Confidential Computing and Zero Trust Architecture", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Priyadarshni_Shanmugavadivelu_scaling_trust_security
 
 ## Transcript
 

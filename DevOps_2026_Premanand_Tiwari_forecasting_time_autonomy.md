@@ -1,12 +1,16 @@
 # AgentCast: Autonomous AI-Driven Time Series Forecasting for DevOps at Scale
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Premanand Tiwari](https://www.conf42.com/speaker_Premanand_Tiwari) (Amazon logo @ Amazon). Page: https://www.conf42.com/DevOps_2026_Premanand_Tiwari_forecasting_time_autonomy
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Premanand Tiwari](https://www.conf42.com/speaker_Premanand_Tiwari) (Amazon logo @ Amazon), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Premanand_Tiwari_forecasting_time_autonomy
 
 Video: https://www.youtube.com/watch?v=3Xx9AH3onCk
 
 ## Abstract
 
 Watch AI completely automate time series forecasting! Live demos: capacity planning, performance monitoring, predictive maintenance - zero ML expertise required. The future of autonomous DevOps operations is here.
+
+## How to cite this talk
+
+Premanand Tiwari, "AgentCast: Autonomous AI-Driven Time Series Forecasting for DevOps at Scale", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Premanand_Tiwari_forecasting_time_autonomy
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # The Role of Artificial Intelligence in Transforming Dialysis Healthcare: Advancements, Applications, and Future Directions
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Ram Meka](https://www.conf42.com/speaker_Ram_Meka) (Principal Systems Developer @ Fresenius Medical Care). Page: https://www.conf42.com/Kube_Native_2024_Ram_Meka_artificial_intelligence_dialysis_healthcare
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Ram Meka](https://www.conf42.com/speaker_Ram_Meka) (Principal Systems Developer @ Fresenius Medical Care), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Ram_Meka_artificial_intelligence_dialysis_healthcare
 
 Video: https://www.youtube.com/watch?v=J5rG5xUK37E
 
 ## Abstract
 
 Discover how AI is revolutionizing dialysis healthcare by predicting hospitalizations, personalizing treatment, and boosting clinic efficiency.Uncover case studies on AI-driven innovations,from predictive maintenance to wearables, and explore the future of AI in improving outcomes and access to care
+
+## How to cite this talk
+
+Ram Meka, "The Role of Artificial Intelligence in Transforming Dialysis Healthcare: Advancements, Applications, and Future Directions", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Ram_Meka_artificial_intelligence_dialysis_healthcare
 
 ## Transcript
 

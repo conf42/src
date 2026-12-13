@@ -1,12 +1,16 @@
 # AI-Powered Anomaly Detection and Self-Healing Systems for Resilient and Efficient Supply Chains
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Venkata Anil Kumar Nilisetty](https://www.conf42.com/speaker_Venkata_Anil_Kumar_Nilisetty) (Java Full Stack Lead Developer @ Cognizant). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Venkata_Anil_Kumar_Nilisetty_ai_powered_anomaly
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Venkata Anil Kumar Nilisetty](https://www.conf42.com/speaker_Venkata_Anil_Kumar_Nilisetty) (Java Full Stack Lead Developer @ Cognizant), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Venkata_Anil_Kumar_Nilisetty_ai_powered_anomaly
 
 Video: https://www.youtube.com/watch?v=yRu07ppC230
 
 ## Abstract
 
 Unlock the future of supply chains with AI-driven anomaly detection and self-healing systems! Discover how advanced technologies like AI, blockchain, and real-time data processing can drastically reduce disruption, enhance fraud prevention, and boost operational efficiency in just minutes.
+
+## How to cite this talk
+
+Venkata Anil Kumar Nilisetty, "AI-Powered Anomaly Detection and Self-Healing Systems for Resilient and Efficient Supply Chains", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Venkata_Anil_Kumar_Nilisetty_ai_powered_anomaly
 
 ## Transcript
 

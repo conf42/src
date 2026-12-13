@@ -1,6 +1,6 @@
 # Clean code is no longer a myth
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Karan Balkar](https://www.conf42.com/speaker_Karan_Balkar) (Software Engineer @ LTI). Page: https://www.conf42.com/JavaScript_2021_Karan_Balkar_Clean_code
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Karan Balkar](https://www.conf42.com/speaker_Karan_Balkar) (Software Engineer @ LTI), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Karan_Balkar_Clean_code
 
 Video: https://www.youtube.com/watch?v=4zhBnBwPsm8
 
@@ -27,6 +27,10 @@ This talk describes how software developers can use open source frameworks to en
 - A node version manager is used to install a specific version of a framework or library. This would help you ensure that there's a consistency among the versions. It could help you to basically even avoid any dependency conflicts, aversion conflicts in the future.
 
 - Writing clean code definitely would help you to improve the efficiency and the overall output of your code. Project team should focus more on the environmental setup and configuring the frameworks for clean code before even the actual development starts. Refactoring should definitely be made a continuous process.
+
+## How to cite this talk
+
+Karan Balkar, "Clean code is no longer a myth", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Karan_Balkar_Clean_code
 
 ## Transcript
 

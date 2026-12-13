@@ -1,6 +1,6 @@
 # Chaos Validation Made Easy: Plug & Play with Resilience Probes
 
-A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Neelanjan Manna](https://www.conf42.com/speaker_Neelanjan_Manna) (Software Engineer @ Harness) and [Sayan Mondal](https://www.conf42.com/speaker_Sayan_Mondal) (Senior Software Engineer @ Harness). Page: https://www.conf42.com/Chaos_Engineering_2024_Neelanjan_Manna_Sayan_Mondal_chaos_validation_resilience_probes
+A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Neelanjan Manna](https://www.conf42.com/speaker_Neelanjan_Manna) (Software Engineer @ Harness) and [Sayan Mondal](https://www.conf42.com/speaker_Sayan_Mondal) (Senior Software Engineer @ Harness), February 15 2024. Page: https://www.conf42.com/Chaos_Engineering_2024_Neelanjan_Manna_Sayan_Mondal_chaos_validation_resilience_probes
 
 Video: https://www.youtube.com/watch?v=_nvpNdvqfvk
 
@@ -21,6 +21,10 @@ Observability is crucial in Chaos Engineering. Beyond injecting faults, measurin
 - You can upload your own AML, you can create your template or you can just start from a blank canvas. And this is the section where you actually add the resilience probes. Now let's try and run an experiment and see the observation, see how it's going.
 
 - For the monitoring I actually have set up the Grafana and Prometheus integration. Once we run it, we are checking if certain rules are met or not. Then we are actually installing the chaos faults and then we'll actually do the pod delete. The aim is to determine the resilience percentage of an application.
+
+## How to cite this talk
+
+Neelanjan Manna and Sayan Mondal, "Chaos Validation Made Easy: Plug & Play with Resilience Probes", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Neelanjan_Manna_Sayan_Mondal_chaos_validation_resilience_probes
 
 ## Transcript
 

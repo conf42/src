@@ -1,12 +1,16 @@
 # DevSecOps Revolution: AI-Powered Autonomous Cloud Security & Infrastructure
 
-A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Venkatesh Kata](https://www.conf42.com/speaker_Venkatesh_Kata) (SR. MIDDLEWARE/DEVOPS ENGINEER @ CGI). Page: https://www.conf42.com/DevSecOps_2025_Venkatesh_Kata_ai_cloud_auto
+A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Venkatesh Kata](https://www.conf42.com/speaker_Venkatesh_Kata) (SR. MIDDLEWARE/DEVOPS ENGINEER @ CGI), December 4 2025. Page: https://www.conf42.com/DevSecOps_2025_Venkatesh_Kata_ai_cloud_auto
 
 Video: https://www.youtube.com/watch?v=Yxjclmav97k
 
 ## Abstract
 
 Discover how AI/ML transforms DevSecOps from manual security gates to autonomous protection, enabling shift-left security with 40% fewer production vulnerabilities and 25% faster deployment cycles.
+
+## How to cite this talk
+
+Venkatesh Kata, "DevSecOps Revolution: AI-Powered Autonomous Cloud Security & Infrastructure", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Venkatesh_Kata_ai_cloud_auto
 
 ## Transcript
 

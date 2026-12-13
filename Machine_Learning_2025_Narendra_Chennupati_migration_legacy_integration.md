@@ -1,12 +1,16 @@
 # AI-Powered Zero-Touch Integration: Revolutionizing Legacy System Migration to Cloud Architectures
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Narendra Chennupati](https://www.conf42.com/speaker_Narendra_Chennupati) (JNTU Hyderabad | India). Page: https://www.conf42.com/Machine_Learning_2025_Narendra_Chennupati_migration_legacy_integration
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Narendra Chennupati](https://www.conf42.com/speaker_Narendra_Chennupati) (JNTU Hyderabad | India), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Narendra_Chennupati_migration_legacy_integration
 
 Video: https://www.youtube.com/watch?v=7vy9N8DdAw4
 
 ## Abstract
 
 Unlock the future of cloud migration with Zero-Touch AI! Revolutionize legacy system migration by reducing costs, cutting migration time by 70%, and eliminating manual processes. Accelerate digital transformation with AI-powered automation for seamless, scalable success!
+
+## How to cite this talk
+
+Narendra Chennupati, "AI-Powered Zero-Touch Integration: Revolutionizing Legacy System Migration to Cloud Architectures", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Narendra_Chennupati_migration_legacy_integration
 
 ## Transcript
 

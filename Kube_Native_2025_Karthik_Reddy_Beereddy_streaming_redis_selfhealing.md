@@ -1,12 +1,16 @@
 # Self-Healing Patterns for Cloud-Native Streaming: Resilient Architectures with Kubernetes, Redis Streams & Azure Event Hub
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Karthik Reddy Beereddy](https://www.conf42.com/speaker_Karthik_Reddy_Beereddy) (Senior Site Reliability Engineer @ LexisNexis Risk Solutions.). Page: https://www.conf42.com/Kube_Native_2025_Karthik_Reddy_Beereddy_streaming_redis_selfhealing
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Karthik Reddy Beereddy](https://www.conf42.com/speaker_Karthik_Reddy_Beereddy) (Senior Site Reliability Engineer @ LexisNexis Risk Solutions.), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Karthik_Reddy_Beereddy_streaming_redis_selfhealing
 
 Video: https://www.youtube.com/watch?v=ZONIocLvQss
 
 ## Abstract
 
 Learn proven patterns to build self-healing Kubernetes-based streaming systems with Redis Streams & Azure Event Hub. Recover from failures quickly, scale on demand, and ensure zero data loss in high-throughput environments.
+
+## How to cite this talk
+
+Karthik Reddy Beereddy, "Self-Healing Patterns for Cloud-Native Streaming: Resilient Architectures with Kubernetes, Redis Streams & Azure Event Hub", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Karthik_Reddy_Beereddy_streaming_redis_selfhealing
 
 ## Transcript
 

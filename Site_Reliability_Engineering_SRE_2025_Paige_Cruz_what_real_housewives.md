@@ -1,6 +1,6 @@
 # What Real Housewives Taught Me About Postmortem Meetings
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Paige Cruz](https://www.conf42.com/speaker_Paige_Cruz) (Principal Developer Advocate @ Chronosphere). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Paige_Cruz_what_real_housewives
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Paige Cruz](https://www.conf42.com/speaker_Paige_Cruz) (Principal Developer Advocate @ Chronosphere), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Paige_Cruz_what_real_housewives
 
 Video: https://www.youtube.com/watch?v=XKOSBUmY12s
 
@@ -9,6 +9,10 @@ Video: https://www.youtube.com/watch?v=XKOSBUmY12s
 What if I told you that watching The Real Housewives made me better at postmortems? 
 
 From bringing "receipts" to "the meeting before the meeting", reality TV drama offers unexpectedly useful lessons for running more structured, blame-aware, and productive incident reviews.
+
+## How to cite this talk
+
+Paige Cruz, "What Real Housewives Taught Me About Postmortem Meetings", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Paige_Cruz_what_real_housewives
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Chaos Engineering for Developers: Breaking Systems for Resilience
 
-A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Dhiraj Kumar Jain](https://www.conf42.com/speaker_Dhiraj_Kumar_Jain) (Software Engineer @ AWS). Page: https://www.conf42.com/Chaos_Engineering_2024_Dhiraj_Kumar_Jain_developers_breaking_systems
+A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Dhiraj Kumar Jain](https://www.conf42.com/speaker_Dhiraj_Kumar_Jain) (Software Engineer @ AWS), February 15 2024. Page: https://www.conf42.com/Chaos_Engineering_2024_Dhiraj_Kumar_Jain_developers_breaking_systems
 
 Video: https://www.youtube.com/watch?v=v_jSTMcoWvU
 
@@ -21,6 +21,10 @@ This talk explores developer techniques to run controlled experiments that build
 - Always test using real world conditions. Always conduct post incident analysis after each experiment. If you run regular experiments, you'll be able to increase your resiliency scores.
 
 - Chaos engineering is the way 63% of like 400 plus IT professionals say that they have performed chaos experiments. 30% claim that they run it in production. GitHub has like over 200 plus Chaos experiments related projects with like 16k plus stars. Build your resilience score, increase your nines and inculcate chaos engineering as a habit.
+
+## How to cite this talk
+
+Dhiraj Kumar Jain, "Chaos Engineering for Developers: Breaking Systems for Resilience", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Dhiraj_Kumar_Jain_developers_breaking_systems
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Stop using JavaScript for that: moving features from JS to CSS and HTML
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Kilian Valkhof](https://www.conf42.com/speaker_Kilian_Valkhof) (Founder @ Polypane). Page: https://www.conf42.com/JavaScript_2023_Kilian_Valkhof_moving_features_css_html
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Kilian Valkhof](https://www.conf42.com/speaker_Kilian_Valkhof) (Founder @ Polypane), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Kilian_Valkhof_moving_features_css_html
 
 Video: https://www.youtube.com/watch?v=7Anf2Sk9vaA
 
@@ -27,6 +27,10 @@ We'll walk through common patterns that you might think can only be done with JS
 - Hash selector allows us for the first time to style elements based on their relation to other elements. At this moment it's available in Chrome and Webkit, but it's in Firefox's nightly. It's easy to follow CSS and there's no javascript needed.
 
 -  scroll driven animations are now available in chromium. They let you link animations in CSS to scroll positions. So those are the things you can do in modern browsers that no longer need JavaScript. I think we have a great future ahead of us once these features land in browsers.
+
+## How to cite this talk
+
+Kilian Valkhof, "Stop using JavaScript for that: moving features from JS to CSS and HTML", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Kilian_Valkhof_moving_features_css_html
 
 ## Transcript
 

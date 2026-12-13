@@ -1,12 +1,16 @@
 # When a Feature Flag Changes a KPI: Managing Analytics Logic Safely
 
-A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Pratham Yadav](https://www.conf42.com/speaker_Pratham_Yadav) (Data Engineer @ College of Southern Nevada). Page: https://www.conf42.com/Feature_Flags_2026_Pratham_Yadav_flag_kpi_analytics
+A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Pratham Yadav](https://www.conf42.com/speaker_Pratham_Yadav) (Data Engineer @ College of Southern Nevada), October 15 2026. Page: https://www.conf42.com/Feature_Flags_2026_Pratham_Yadav_flag_kpi_analytics
 
 Video: https://www.youtube.com/watch?v=OGb1qcDo7yk
 
 ## Abstract
 
 Feature flags are commonly used to change application functionality, but what happens when the flagged behavior changes the data behind an important KPI? A seemingly small change in business logic can alter dashboards, reports, alerts, and executive metrics. This talk explores how data teams can treat analytics logic as a controlled deployment, using feature flags to introduce new calculations while comparing results against existing definitions. We will discuss metric versioning, reconciliation, data lineage, dashboard validation, and communicating changes to downstream consumers.
+
+## How to cite this talk
+
+Pratham Yadav, "When a Feature Flag Changes a KPI: Managing Analytics Logic Safely", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Pratham_Yadav_flag_kpi_analytics
 
 ## Transcript
 

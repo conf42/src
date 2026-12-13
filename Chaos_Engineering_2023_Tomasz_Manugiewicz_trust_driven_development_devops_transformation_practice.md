@@ -1,6 +1,6 @@
 # Trust Driven Development - DevOps transformation in practice
 
-A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Tomasz Manugiewicz](https://www.conf42.com/speaker_Tomasz_Manugiewicz) (General Manager @ Grand Parade / William Hill). Page: https://www.conf42.com/Chaos_Engineering_2023_Tomasz_Manugiewicz_trust_driven_development_devops_transformation_practice
+A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Tomasz Manugiewicz](https://www.conf42.com/speaker_Tomasz_Manugiewicz) (General Manager @ Grand Parade / William Hill), February 16 2023. Page: https://www.conf42.com/Chaos_Engineering_2023_Tomasz_Manugiewicz_trust_driven_development_devops_transformation_practice
 
 Video: https://www.youtube.com/watch?v=gRbhNHO0jRk
 
@@ -21,6 +21,10 @@ We all know that Software Development Lifecycle can be a complicated process. We
 - There are challenges in the per programming. There is a fear of being assessed. Once it's assessed, a relationship is being built and is built and trust is established. Similar with a code review process. If we will be brave enough to show ourselves, then it helps building trust.
 
 - What does it mean to be vulnerable? It means to show our weaknesses to others. In order to have meaningful conversation, we need to show ourselves as we are. To have proper numbers and to have proper meaning numbers, we must trust each other.
+
+## How to cite this talk
+
+Tomasz Manugiewicz, "Trust Driven Development - DevOps transformation in practice", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Tomasz_Manugiewicz_trust_driven_development_devops_transformation_practice
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Before You Pick an Agent Orchestrator: What I Learned Wiring a Self-Driving SDLC
 
-A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Yedidya Schwartz](https://www.conf42.com/speaker_Yedidya_Schwartz) (CTO @ Quicklizard). Page: https://www.conf42.com/Platform_Engineering_2026_Yedidya_Schwartz_orchestrator_sdlc_agent
+A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Yedidya Schwartz](https://www.conf42.com/speaker_Yedidya_Schwartz) (CTO @ Quicklizard), November 5 2026. Page: https://www.conf42.com/Platform_Engineering_2026_Yedidya_Schwartz_orchestrator_sdlc_agent
 
 Video: https://www.youtube.com/watch?v=NrSuCJJVCfY
 
@@ -13,6 +13,10 @@ I built a self-driving SDLC that specs, codes, tests, reviews and ships. To get 
 No orchestrator is a free lunch - each is great at one thing and painful at another - and I'll map the tradeoffs. Then the part that bites whichever you pick: durable execution wants a world that never changes; an LLM invents a new answer every time. Keep them apart - a thin controller that picks the next step, the real work (model calls, file writes) outside it - or a crash re-runs your expensive model calls and pays twice.
 
 You'll walk away knowing which engine to grab and which to skip, the failures that find you no matter the tool, why your agents will lie about success - and an honest answer to whether it's all worth the price.
+
+## How to cite this talk
+
+Yedidya Schwartz, "Before You Pick an Agent Orchestrator: What I Learned Wiring a Self-Driving SDLC", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Yedidya_Schwartz_orchestrator_sdlc_agent
 
 ## Transcript
 

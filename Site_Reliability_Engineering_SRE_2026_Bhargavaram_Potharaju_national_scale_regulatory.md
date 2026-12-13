@@ -1,6 +1,6 @@
 # SRE for National-Scale Regulatory Reporting: HA, DR, and Audit-Ready Design
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Bhargavaram Potharaju](https://www.conf42.com/speaker_Bhargavaram_Potharaju) (Senior Infrastructure Engineer @ Wells Fargo). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Bhargavaram_Potharaju_national_scale_regulatory
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Bhargavaram Potharaju](https://www.conf42.com/speaker_Bhargavaram_Potharaju) (Senior Infrastructure Engineer @ Wells Fargo), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Bhargavaram_Potharaju_national_scale_regulatory
 
 Video: https://www.youtube.com/watch?v=9cs89GFPR5U
 
@@ -11,6 +11,10 @@ National-scale regulatory reporting platforms are compliance-critical systems wh
 This session presents a high-availability infrastructure framework for regulatory reporting systems operating at national scale, positioning infrastructure and reliability engineering as direct drivers of compliance outcomes—not passive operational concerns. Grounded in modern cloud and hybrid platform engineering principles, the framework addresses end-to-end workloads spanning ingestion, validation, transformation, submission, and audit replay during peak regulatory conditions.
 
 Drawing from real-world regulatory implementations, the session highlights measurable improvements in processing throughput, reductions in end-to-end reporting cycle latency, consistently high data accuracy, and minimal unplanned downtime during peak regulatory windows. The talk introduces a repeatable, compliance-aware reference architecture designed for federal and enterprise regulatory ecosystems, with high availability, disaster recovery, and audit readiness treated as first-class design constraints.
+
+## How to cite this talk
+
+Bhargavaram Potharaju, "SRE for National-Scale Regulatory Reporting: HA, DR, and Audit-Ready Design", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Bhargavaram_Potharaju_national_scale_regulatory
 
 ## Transcript
 

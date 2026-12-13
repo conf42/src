@@ -1,6 +1,6 @@
 # A Gentle Introduction to Building Data-Intensive Applications in Go
 
-A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Joe Karlsson](https://www.conf42.com/speaker_Joe_Karlsson) (Senior Developer Advocate @ SingleStore). Page: https://www.conf42.com/Golang_2022_Joe_Karlsson_dataintensive_applications
+A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Joe Karlsson](https://www.conf42.com/speaker_Joe_Karlsson) (Senior Developer Advocate @ SingleStore), March 31 2022. Page: https://www.conf42.com/Golang_2022_Joe_Karlsson_dataintensive_applications
 
 Video: https://www.youtube.com/watch?v=jllPMWL5rK8
 
@@ -32,6 +32,10 @@ You will leave this talk a clear understanding of what makes an application “d
 - Next step I would recommend you checking out designing data intensive applications by Martin Kletman I also recommend setting up your own project. The best way to learn something is to build it yourself.
 
 - Joe Karlsson is a software engineer and he works at single store. If you want to follow me, check me out at Joe Karlsson one on Twitter. All right, I'm ahead out. Talk to you later.
+
+## How to cite this talk
+
+Joe Karlsson, "A Gentle Introduction to Building Data-Intensive Applications in Go", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Joe_Karlsson_dataintensive_applications
 
 ## Transcript
 

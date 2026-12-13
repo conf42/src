@@ -1,6 +1,6 @@
 # Sensory Friendly Monitoring: Keeping the Noise Down
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Quintessence Anx](https://www.conf42.com/speaker_Quintessence_Anx) (Developer Advocate @ PagerDuty). Page: https://www.conf42.com/Chaos_Engineering_2021_Quintessence_Anx_monitoring_sensory_friendly
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Quintessence Anx](https://www.conf42.com/speaker_Quintessence_Anx) (Developer Advocate @ PagerDuty), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Quintessence_Anx_monitoring_sensory_friendly
 
 Video: https://www.youtube.com/watch?v=F6czQRpCjiw
 
@@ -21,6 +21,10 @@ The ability to monitor infrastructure has been exploding with new tools on the m
 - You also want to make sure that you have enough redundancy in order to prevent a vacuum. Are you regularly evaluating the reliability of your services? And this includes internal tools.
 
 - Quintessence: How to clean things out when you notice that they're clogged. Every time an alert triggered triggers, ask is it needed? Was it resolved, can it be automated? And is there a permanent solution? And was it urgent?
+
+## How to cite this talk
+
+Quintessence Anx, "Sensory Friendly Monitoring: Keeping the Noise Down", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Quintessence_Anx_monitoring_sensory_friendly
 
 ## Transcript
 

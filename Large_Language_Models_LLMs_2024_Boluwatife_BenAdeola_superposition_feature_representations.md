@@ -1,6 +1,6 @@
 # Superposition in LLM Feature Representations
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Boluwatife Ben-Adeola](https://www.conf42.com/speaker_Boluwatife_BenAdeola) (Independent AI Researcher). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Boluwatife_BenAdeola_superposition_feature_representations
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Boluwatife Ben-Adeola](https://www.conf42.com/speaker_Boluwatife_BenAdeola) (Independent AI Researcher), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Boluwatife_BenAdeola_superposition_feature_representations
 
 Video: https://www.youtube.com/watch?v=0xpgLo4-cX4
 
@@ -21,6 +21,10 @@ Dive into the quantum realm of LLMs! Join me as we unravel the superposition in 
 - The paper I shared basically tries to do this by tackling a smaller model. They use something called a sparse encoder and a BSN Autoencoder. Since this information is flowing through our entire network, each discrete component is going to need to do some version of this.
 
 - So basically that would mean if again, with the network of the quarter on the right, if the, on the input and output was 512 different like neurons. They were able to extract way over 100,000 reasonable features. And the future of this work could basically look like scaling up larger models and uncover more useful features.
+
+## How to cite this talk
+
+Boluwatife Ben-Adeola, "Superposition in LLM Feature Representations", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Boluwatife_BenAdeola_superposition_feature_representations
 
 ## Transcript
 

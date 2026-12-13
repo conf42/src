@@ -1,6 +1,6 @@
 # Your Agent Is Confidently Wrong: Guardrails for Agentic AI in Real Engineering Work
 
-A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Girish Konda](https://www.conf42.com/speaker_Girish_Konda) (Principal Software Engineer @ Microsoft). Page: https://www.conf42.com/Feature_Flags_2026_Girish_Konda_agent_guardrails_ai
+A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Girish Konda](https://www.conf42.com/speaker_Girish_Konda) (Principal Software Engineer @ Microsoft), October 15 2026. Page: https://www.conf42.com/Feature_Flags_2026_Girish_Konda_agent_guardrails_ai
 
 Video: https://www.youtube.com/watch?v=9VbGcnTuUCk
 
@@ -15,6 +15,10 @@ The capability is real. The failure modes are too, and they are not the ones the
 This talk is about the discipline that makes agents safe to keep using. Force sources inline, so a claim with no source cannot survive. Verify before recommending, not after. Make the agent write its corrections down where you can see them. Keep "submitted" and "confirmed" as separate states in anything an agent tracks, because an agent will collapse them.
 
 I will go through what I ended up with, the guardrails that held up, and the ones I dropped. You will leave knowing how to tell whether your agent is working or just sounds like it is.
+
+## How to cite this talk
+
+Girish Konda, "Your Agent Is Confidently Wrong: Guardrails for Agentic AI in Real Engineering Work", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Girish_Konda_agent_guardrails_ai
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Cloud-Powered Open Banking: Revolutionizing Financial Services with 71% Higher Consumer Engagement and Enhanced Security
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Narendra Bhargav Boggarapu](https://www.conf42.com/speaker_Narendra_Bhargav_Boggarapu) (Lead Software Engineer @ Wellsfargo). Page: https://www.conf42.com/DevOps_2025_Narendra_Bhargav_Boggarapu_cloud_banking_security
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Narendra Bhargav Boggarapu](https://www.conf42.com/speaker_Narendra_Bhargav_Boggarapu) (Lead Software Engineer @ Wellsfargo), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Narendra_Bhargav_Boggarapu_cloud_banking_security
 
 Video: https://www.youtube.com/watch?v=RiDmwGI_Z8Q
 
 ## Abstract
 
 Discover how cloud-powered Open Banking is revolutionizing finance with staggering results: 71% higher engagement, 43% lower costs, and reaching millions of underserved customers. Learn how leading institutions are leveraging military-grade security
+
+## How to cite this talk
+
+Narendra Bhargav Boggarapu, "Cloud-Powered Open Banking: Revolutionizing Financial Services with 71% Higher Consumer Engagement and Enhanced Security", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Narendra_Bhargav_Boggarapu_cloud_banking_security
 
 ## Transcript
 

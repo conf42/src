@@ -1,12 +1,16 @@
 # Enhancing System Reliability with Secure SRE Practices: An Expertise-Driven Approach to DevSecOps
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Nagarjuna Malladi](https://www.conf42.com/speaker_Nagarjuna_Malladi) (Principal Software Engineer SRE @ Oracle). Page: https://www.conf42.com/DevSecOps_2024_Nagarjuna_Malladi_reliability_sre_practices
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Nagarjuna Malladi](https://www.conf42.com/speaker_Nagarjuna_Malladi) (Principal Software Engineer SRE @ Oracle), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Nagarjuna_Malladi_reliability_sre_practices
 
 Video: https://www.youtube.com/watch?v=D11iEyeg7MI
 
 ## Abstract
 
 Discover how Site Reliability Engineering (SRE) and DevSecOps combine to create resilient, secure systems! In this talk, we’ll explore cutting-edge strategies like AI-driven security, chaos engineering, and cloud-native tools to enhance system reliability and performance.
+
+## How to cite this talk
+
+Nagarjuna Malladi, "Enhancing System Reliability with Secure SRE Practices: An Expertise-Driven Approach to DevSecOps", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Nagarjuna_Malladi_reliability_sre_practices
 
 ## Transcript
 

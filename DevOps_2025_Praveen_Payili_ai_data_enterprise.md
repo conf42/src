@@ -1,12 +1,16 @@
 # AskDataAI: Democratizing Enterprise Data Access Through Context-Aware AI Agents
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Praveen Payili](https://www.conf42.com/speaker_Praveen_Payili) (Senior Data Engineer @ Horizonsoft Solutions). Page: https://www.conf42.com/DevOps_2025_Praveen_Payili_ai_data_enterprise
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Praveen Payili](https://www.conf42.com/speaker_Praveen_Payili) (Senior Data Engineer @ Horizonsoft Solutions), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Praveen_Payili_ai_data_enterprise
 
 Video: https://www.youtube.com/watch?v=fuo_lGbejaM
 
 ## Abstract
 
 Discover how DoorDash revolutionized data access for 15,000+ employees with AskDataAI, achieving 40% better search relevance and 35% faster queries.Learn how we combined vector search,GPT-4 , robust security to build an AI platform that democratizes data while maintaining enterprise-grade protection
+
+## How to cite this talk
+
+Praveen Payili, "AskDataAI: Democratizing Enterprise Data Access Through Context-Aware AI Agents", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Praveen_Payili_ai_data_enterprise
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Cgroups for the best: Using container technologies as a PaaS provider
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [M4dz](https://www.conf42.com/speaker_M4dz) (Tech Evangelist - Developer Advocate @ alwaysdata). Page: https://www.conf42.com/Cloud_Native_2021_M4dz_cgroups_container_technologies_paas_provider
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [M4dz](https://www.conf42.com/speaker_M4dz) (Tech Evangelist - Developer Advocate @ alwaysdata), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_M4dz_cgroups_container_technologies_paas_provider
 
 Video: https://www.youtube.com/watch?v=ao0yfZ7U_84
 
@@ -19,6 +19,10 @@ We power a PaaS platform, but we don't choose to rely on fancy containers techno
 - Most of our prediction server are running with Linux and Linux is POSIX compatible. The underlying technology under every container technology is a feature in the Linux kernel called C groups. It's not the same things that containers because it's something more complex. But it's easier in the long term than running containers.
 
 - Cgroups based isolation is a mechanism that isolate its process per user. It allows you to finely grain your permission and the resources that you add to a dedicated process. Nevertheless, you will still need an orchestrator to maintain everything.
+
+## How to cite this talk
+
+M4dz, "Cgroups for the best: Using container technologies as a PaaS provider", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_M4dz_cgroups_container_technologies_paas_provider
 
 ## Transcript
 

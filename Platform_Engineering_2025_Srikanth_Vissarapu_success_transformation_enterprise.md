@@ -1,12 +1,16 @@
 # Platform-First Cloud Transformation: Engineering Scalable Infrastructure for Enterprise Success
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Srikanth Vissarapu](https://www.conf42.com/speaker_Srikanth_Vissarapu) (Staff Software Engineer @ Crusoe). Page: https://www.conf42.com/Platform_Engineering_2025_Srikanth_Vissarapu_success_transformation_enterprise
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Srikanth Vissarapu](https://www.conf42.com/speaker_Srikanth_Vissarapu) (Staff Software Engineer @ Crusoe), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Srikanth_Vissarapu_success_transformation_enterprise
 
 Video: https://www.youtube.com/watch?v=H_6IDsng6Xw
 
 ## Abstract
 
 Unlock platform engineering secrets from Fortune 500 cloud transformations! 40% faster deployments, 60% less overhead, 3x developer satisfaction. Battle-tested blueprints you implement immediately. Stop cloud chaos, start platform excellence
+
+## How to cite this talk
+
+Srikanth Vissarapu, "Platform-First Cloud Transformation: Engineering Scalable Infrastructure for Enterprise Success", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Srikanth_Vissarapu_success_transformation_enterprise
 
 ## Transcript
 

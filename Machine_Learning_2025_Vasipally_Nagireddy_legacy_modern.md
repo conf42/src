@@ -1,6 +1,6 @@
 # Bridging Legacy and Modern: Architectural Patterns for Oracle SOA Suite Integration with Cloud-Native Spring Boot Services
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Vasipally Nagireddy](https://www.conf42.com/speaker_Vasipally_Nagireddy) (Principal Consultant @ Creoal + SMX). Page: https://www.conf42.com/Machine_Learning_2025_Vasipally_Nagireddy_legacy_modern
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Vasipally Nagireddy](https://www.conf42.com/speaker_Vasipally_Nagireddy) (Principal Consultant @ Creoal + SMX), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Vasipally_Nagireddy_legacy_modern
 
 Video: https://www.youtube.com/watch?v=DgDC-vRsnzg
 
@@ -29,6 +29,10 @@ With the adoption of **DevOps practices**, continuous integration and deployment
 ---
 This framework offers **practical, data-backed recommendations**, including **metrics** for evaluating integration performance in terms of scalability and security. These insights offer a roadmap for organizations undergoing digital transformation, enabling them to successfully bridge legacy systems with modern, cloud-native microservices.
 The session equips attendees with **concrete architectural patterns** and **implementation strategies**, ensuring they are well-prepared to address the complexities of **hybrid cloud architectures**.
+
+## How to cite this talk
+
+Vasipally Nagireddy, "Bridging Legacy and Modern: Architectural Patterns for Oracle SOA Suite Integration with Cloud-Native Spring Boot Services", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Vasipally_Nagireddy_legacy_modern
 
 ## Transcript
 

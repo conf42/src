@@ -1,12 +1,16 @@
 # Observability for Large Language Models
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Ankush Sharma](https://www.conf42.com/speaker_Ankush_Sharma) (Engineering Leader). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Ankush_Sharma_observability_models_predictions
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Ankush Sharma](https://www.conf42.com/speaker_Ankush_Sharma) (Engineering Leader), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Ankush_Sharma_observability_models_predictions
 
 Video: https://www.youtube.com/watch?v=YgzqnyrThzw
 
 ## Abstract
 
 Unlock the secrets to scaling and maintaining Large Language Models! Discover how cutting-edge SRE practices can supercharge observability for AI systems. Learn how to ensure reliability, optimize performance, and keep these complex models running smoothly in production. Your AI future starts here!
+
+## How to cite this talk
+
+Ankush Sharma, "Observability for Large Language Models", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Ankush_Sharma_observability_models_predictions
 
 ## Transcript
 

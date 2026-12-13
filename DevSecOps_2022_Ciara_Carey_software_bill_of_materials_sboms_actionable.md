@@ -1,6 +1,6 @@
 # Making Software Bill of Materials (SBOMs) Actionable
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Ciara Carey](https://www.conf42.com/speaker_Ciara_Carey) (Developer Relations @ Cloudsmith). Page: https://www.conf42.com/DevSecOps_2022_Ciara_Carey_software_bill_of_materials_sboms_actionable
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Ciara Carey](https://www.conf42.com/speaker_Ciara_Carey) (Developer Relations @ Cloudsmith), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Ciara_Carey_software_bill_of_materials_sboms_actionable
 
 Video: https://www.youtube.com/watch?v=LVSHkqXtETU
 
@@ -31,6 +31,10 @@ You can tune into this session to learn about this emerging standard, how it can
 - Gripe. Brilliant. So we've created a vulnerability JSON file, and we can actually also push that to our container image in another layer as well. Next thing we want to do in our workflow is to actually quarantine that image. And that's using the cloudsmith Cli.
 
 - Future work needs to concentrate on more tooling, better workflows. You can generate your sboms now using tooling. These workflows are only going to get better. Thanks for listening to my session. Talk to you.
+
+## How to cite this talk
+
+Ciara Carey, "Making Software Bill of Materials (SBOMs) Actionable", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Ciara_Carey_software_bill_of_materials_sboms_actionable
 
 ## Transcript
 

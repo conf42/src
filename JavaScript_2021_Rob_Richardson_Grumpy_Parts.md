@@ -1,6 +1,6 @@
 # JavaScript the Grumpy Parts
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Rob Richardson](https://www.conf42.com/speaker_Rob_Richardson) (Developer Advocate @ Cyral). Page: https://www.conf42.com/JavaScript_2021_Rob_Richardson_Grumpy_Parts
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Rob Richardson](https://www.conf42.com/speaker_Rob_Richardson) (Developer Advocate @ Cyral), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Rob_Richardson_Grumpy_Parts
 
 Video: https://www.youtube.com/watch?v=ibNyKisDalM
 
@@ -27,6 +27,10 @@ We love JavaScript, but we must admit: it's weird. Why does `this` behave as it 
 - Let's use arrow functions. It defines a function in a really these syntax, but it also sets this at the point where the function is created. When we look at the event loop, we can see some really interesting things. This site is a great way to be able to visualize mechanisms.
 
 - Async and await is really neat, and it's a pattern clearly stolen. Inspired by c sharp. Parallel library and JavaScript uses async and await over the top of promises and generators. We have a great interop story between promises and await.
+
+## How to cite this talk
+
+Rob Richardson, "JavaScript the Grumpy Parts", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Rob_Richardson_Grumpy_Parts
 
 ## Transcript
 

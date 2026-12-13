@@ -1,6 +1,6 @@
 # AI Maintenance Platforms for Reliable Power Plant Operations
 
-A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Mohan Kumar Dalai](https://www.conf42.com/speaker_Mohan_Kumar_Dalai) (staff software engineer @ GEVERNOVA). Page: https://www.conf42.com/Platform_Engineering_2026_Mohan_Kumar_Dalai_maintenance_power_plant
+A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Mohan Kumar Dalai](https://www.conf42.com/speaker_Mohan_Kumar_Dalai) (staff software engineer @ GEVERNOVA), November 5 2026. Page: https://www.conf42.com/Platform_Engineering_2026_Mohan_Kumar_Dalai_maintenance_power_plant
 
 Video: https://www.youtube.com/watch?v=lX1GI6cLX2k
 
@@ -15,6 +15,10 @@ The session examines how machine learning, deep learning, expert systems, and na
 Attendees will gain practical insight into what it takes to move from reactive maintenance and disconnected analytics toward a more integrated AI-enabled asset reliability platform. The talk shares a structured five-step implementation framework, highlights adoption barriers such as data quality gaps and integration complexity, and concludes with future-facing capabilities such as digital twins, autonomous inspection robotics, and enterprise-wide asset analytics.
 
 The goal is to provide engineers, architects, and platform practitioners with clear, practical takeaways for building and operating AI-driven maintenance systems that improve reliability, reduce maintenance friction, and support safer, more sustainable power generation.
+
+## How to cite this talk
+
+Mohan Kumar Dalai, "AI Maintenance Platforms for Reliable Power Plant Operations", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Mohan_Kumar_Dalai_maintenance_power_plant
 
 ## Transcript
 

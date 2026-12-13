@@ -1,6 +1,6 @@
 # Chaos engineering war games – prepare for the unexpected
 
-A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Gabor Gerencser](https://www.conf42.com/speaker_Gabor_Gerencser) (Tech Lead @ Vodafone UK). Page: https://www.conf42.com/Chaos_Engineering_2024_Gabor_Gerencser_war_games
+A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Gabor Gerencser](https://www.conf42.com/speaker_Gabor_Gerencser) (Tech Lead @ Vodafone UK), February 15 2024. Page: https://www.conf42.com/Chaos_Engineering_2024_Gabor_Gerencser_war_games
 
 Video: https://www.youtube.com/watch?v=cN5n-D7XKjw
 
@@ -25,6 +25,10 @@ Chaos engineering war games is a potent tool to drive resiliency goals. We condu
 - One of the most important side of war games is the participant. Their knowledge, skills and readiness determines how well an organization can handle unexpected events. To set goals it's essential to consider both business and technical goals.
 
 - Nearly the final topic delivering results it's important to identify your improvement areas. Clear communication of the effort, findings and result of war games is important. Continuous improvements are essential to maintain resilience and effectiveness.
+
+## How to cite this talk
+
+Gabor Gerencser, "Chaos engineering war games – prepare for the unexpected", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Gabor_Gerencser_war_games
 
 ## Transcript
 

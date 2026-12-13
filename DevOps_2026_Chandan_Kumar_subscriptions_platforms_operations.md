@@ -1,12 +1,16 @@
 # AI Subscription Platforms in DevOps: Transforming Delivery Models & Operations
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Chandan Kumar](https://www.conf42.com/speaker_Chandan_Kumar) (Senior Engineering Manager @ Adobe). Page: https://www.conf42.com/DevOps_2026_Chandan_Kumar_subscriptions_platforms_operations
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Chandan Kumar](https://www.conf42.com/speaker_Chandan_Kumar) (Senior Engineering Manager @ Adobe), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Chandan_Kumar_subscriptions_platforms_operations
 
 Video: https://www.youtube.com/watch?v=XHvSn8rgFSI
 
 ## Abstract
 
 Explore how AI subscription platforms are revolutionizing DevOps practices with 37% higher accuracy through continuous delivery, 31% cost reduction, and 61% faster deployment. Learn practical frameworks for implementation while navigating data quality and privacy challenges.
+
+## How to cite this talk
+
+Chandan Kumar, "AI Subscription Platforms in DevOps: Transforming Delivery Models & Operations", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Chandan_Kumar_subscriptions_platforms_operations
 
 ## Transcript
 

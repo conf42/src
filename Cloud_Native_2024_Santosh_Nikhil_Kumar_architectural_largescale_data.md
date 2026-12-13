@@ -1,6 +1,6 @@
 # Architectural Best Practices for Large-Scale Data Systems
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Santosh Nikhil Kumar](https://www.conf42.com/speaker_Santosh_Nikhil_Kumar) (Senior Software Engineer @ ByteDance). Page: https://www.conf42.com/Cloud_Native_2024_Santosh_Nikhil_Kumar_architectural_largescale_data
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Santosh Nikhil Kumar](https://www.conf42.com/speaker_Santosh_Nikhil_Kumar) (Senior Software Engineer @ ByteDance), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Santosh_Nikhil_Kumar_architectural_largescale_data
 
 Video: https://www.youtube.com/watch?v=Mu-jFhAPITA
 
@@ -27,6 +27,10 @@ In the ever-evolving landscape of large-scale data systems, ensuring robust secu
 -  replication involves copying data from one data center to the other asynchronously so that they are all consistent. How can you resolve such conflict during the multilider data replication? We need to use some data types, specific data types called conflict free replicated data types.
 
 - When considering the end to end design of a system, there are two types, inside out and outside in. Inside out architecture can be say monolithic to microservices decomposition. Outside in architecture example can be product driven or user driven.
+
+## How to cite this talk
+
+Santosh Nikhil Kumar, "Architectural Best Practices for Large-Scale Data Systems", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Santosh_Nikhil_Kumar_architectural_largescale_data
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Wait...can my browser do that?
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Francesco Leardini](https://www.conf42.com/speaker_Francesco_Leardini) (Senior consultant & Angular Trainer @ Trivadis). Page: https://www.conf42.com/JavaScript_2021_Francesco_Leardini_browser_web_APIs
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Francesco Leardini](https://www.conf42.com/speaker_Francesco_Leardini) (Senior consultant & Angular Trainer @ Trivadis), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Francesco_Leardini_browser_web_APIs
 
 Video: https://www.youtube.com/watch?v=3iVnmIBWCIo
 
@@ -27,6 +27,10 @@ We can directly use hardware devices and just through our browser! Let's explore
 -  contact Picker API allows users to select contacts from the device list and use them within the context of a web application. It works mainly with Android browser, opera mobile and of course Chrome for Android. The browser compatibility for this API is not exactly wide yet.
 
 - Vibration API is our last API for this session. Allows to interact with the hardware of the device. Of course only if the target device allows it to vibrate. Could be another scenario where we can provide some more interesting or entertaining features to our quiz or web app.
+
+## How to cite this talk
+
+Francesco Leardini, "Wait...can my browser do that?", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Francesco_Leardini_browser_web_APIs
 
 ## Transcript
 

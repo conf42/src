@@ -1,6 +1,6 @@
 # Turn on easy mode for full-stack development with Figma and AWS Amplify
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Arundeep Nagaraj](https://www.conf42.com/speaker_Arundeep_Nagaraj) (Manager, Solutions Architect @ AWS). Page: https://www.conf42.com/JavaScript_2023_Arundeep_Nagaraj_easy_mode_fullstack_figma_aws_amplify
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Arundeep Nagaraj](https://www.conf42.com/speaker_Arundeep_Nagaraj) (Manager, Solutions Architect @ AWS), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Arundeep_Nagaraj_easy_mode_fullstack_figma_aws_amplify
 
 Video: https://www.youtube.com/watch?v=a32OpMspmf8
 
@@ -19,6 +19,10 @@ Are you a front-end developer that wants to build full-stack apps? You can now u
 - The first step is to install the amplify packages and build your data model. Now in this particular cat review application, my data model consists of a reviews model. This showcases the power as to how easy it is to bind your UI components to data through the visual development environment.
 
 -  AWS amplify pulls all of the code that is there in studio to your local development environment so that we can continue to function locally. Any changes that you're going to make on studio, you need to pull them locally. The same form that we designed on amplify studio is running on your local environment.
+
+## How to cite this talk
+
+Arundeep Nagaraj, "Turn on easy mode for full-stack development with Figma and AWS Amplify", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Arundeep_Nagaraj_easy_mode_fullstack_figma_aws_amplify
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # How Golang Changed My Life
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Namkat Cedrick](https://www.conf42.com/speaker_Namkat_Cedrick) (Technical Lead @ Iknite Studio). Page: https://www.conf42.com/Golang_2025_Namkat_Cedrick_career_experience_journey
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Namkat Cedrick](https://www.conf42.com/speaker_Namkat_Cedrick) (Technical Lead @ Iknite Studio), April 3 2025. Page: https://www.conf42.com/Golang_2025_Namkat_Cedrick_career_experience_journey
 
 Video: https://www.youtube.com/watch?v=JAOAEGMVK9k
 
 ## Abstract
 
 "The only easy day was yesterday. ”, Revisiting your past Programming Fears/Challenges/Experiences with a Different perspective and Mindset.
+
+## How to cite this talk
+
+Namkat Cedrick, "How Golang Changed My Life", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Namkat_Cedrick_career_experience_journey
 
 ## Transcript
 

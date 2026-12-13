@@ -1,6 +1,6 @@
 # Quantum-Resistant Native Go Programs: Taking the (Quantum) Leap
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Mathilde Raynal](https://www.conf42.com/speaker_Mathilde_Raynal) (Lead Developer @ Kudelski Security). Page: https://www.conf42.com/Golang_2021_Mathilde_Raynal_quantumresistant_native_go_programs
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Mathilde Raynal](https://www.conf42.com/speaker_Mathilde_Raynal) (Lead Developer @ Kudelski Security), June 24 2021. Page: https://www.conf42.com/Golang_2021_Mathilde_Raynal_quantumresistant_native_go_programs
 
 Video: https://www.youtube.com/watch?v=UvnBJr4-xX4
 
@@ -19,6 +19,10 @@ Among the remaining candidates, we selected Kyber and Dilithium - two  schemes o
 - Public key cryptography has two main uses. authentication is given by digital signature algorithms. A second case where public key cryptography is very useful is for encryption. Kudelski Security's implementation is open source and available at the following link.
 
 - Our library is both theoretically and practically secure in comparison to the other libraries that provide the crystal sweeps. We integrated countermeasure for many of the published implementation attacks. Regarding the runtime and the size of the outputs, we reported the numbers for the recommended security level.
+
+## How to cite this talk
+
+Mathilde Raynal, "Quantum-Resistant Native Go Programs: Taking the (Quantum) Leap", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Mathilde_Raynal_quantumresistant_native_go_programs
 
 ## Transcript
 

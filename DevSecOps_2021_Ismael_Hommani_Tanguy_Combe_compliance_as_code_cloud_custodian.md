@@ -1,6 +1,6 @@
 # Compliance As Code with Cloud Custodian
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Ismael Hommani](https://www.conf42.com/speaker_Ismael_Hommani) (Cloud Native Developer @ Wescale) and [Tanguy Combe](https://www.conf42.com/speaker_Tanguy_Combe) (Cloud Builder @ Wescale). Page: https://www.conf42.com/DevSecOps_2021_Ismael_Hommani_Tanguy_Combe_compliance_as_code_cloud_custodian
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Ismael Hommani](https://www.conf42.com/speaker_Ismael_Hommani) (Cloud Native Developer @ Wescale) and [Tanguy Combe](https://www.conf42.com/speaker_Tanguy_Combe) (Cloud Builder @ Wescale), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Ismael_Hommani_Tanguy_Combe_compliance_as_code_cloud_custodian
 
 Video: https://www.youtube.com/watch?v=H3hLVALwkqc
 
@@ -31,6 +31,10 @@ Through the example of a common Finops problem, this session will demonstrate th
 - When we want to batch operation on the cloud platform, we usually go through scripts. But cloud custodian through the filtering and the action is able to really to batch your action. Here I have a policy to filter on GCP instance labeled Devfest in order to delete them.
 
 - Wescale is a company that have built a community of 50 experts who helps you to become cloud native. We are currently CNCF service providers and also Azure Corp, AWS and GCP partners. We actively hiring in France in and remotely. If you have any questions, feel free to contact us.
+
+## How to cite this talk
+
+Ismael Hommani and Tanguy Combe, "Compliance As Code with Cloud Custodian", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Ismael_Hommani_Tanguy_Combe_compliance_as_code_cloud_custodian
 
 ## Transcript
 

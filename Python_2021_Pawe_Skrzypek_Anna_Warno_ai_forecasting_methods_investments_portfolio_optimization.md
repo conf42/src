@@ -1,6 +1,6 @@
 # Complex AI Forecasting Methods for Investments Portfolio Optimization
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Paweł Skrzypek](https://www.conf42.com/speaker_Pawe_Skrzypek) (CTO @ 7bulls.com) and [Anna Warno](https://www.conf42.com/speaker_Anna_Warno) (Data Scientist @ 7bulls.com). Page: https://www.conf42.com/Python_2021_Pawe_Skrzypek_Anna_Warno_ai_forecasting_methods_investments_portfolio_optimization
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Paweł Skrzypek](https://www.conf42.com/speaker_Pawe_Skrzypek) (CTO @ 7bulls.com) and [Anna Warno](https://www.conf42.com/speaker_Anna_Warno) (Data Scientist @ 7bulls.com), May 27 2021. Page: https://www.conf42.com/Python_2021_Pawe_Skrzypek_Anna_Warno_ai_forecasting_methods_investments_portfolio_optimization
 
 Video: https://www.youtube.com/watch?v=AiavxedXWJA
 
@@ -19,6 +19,10 @@ It shows how the complex AI system which covers both supervised and reinforcemen
 - How can we access stock price data from Python? For just learning purposes we will use Python package y finance based on Apache software license for Yahoo Finance historical data. Time series transformation might be crucial for some of the statistical models. And finally we will try create an automatic investment strategy.
 
 - Our goal will be prediction of closed stock price. We will use daily and weekly frequency, usually stock prices. Next step will be creating a fully automatic investment strategy with reinforcement learning.
+
+## How to cite this talk
+
+Paweł Skrzypek and Anna Warno, "Complex AI Forecasting Methods for Investments Portfolio Optimization", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Pawe_Skrzypek_Anna_Warno_ai_forecasting_methods_investments_portfolio_optimization
 
 ## Transcript
 

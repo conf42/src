@@ -1,6 +1,6 @@
 # Let's talk about Kubernetes Cluster Monitoring
 
-A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Twinkll Sisodia](https://www.conf42.com/speaker_Twinkll_Sisodia) (Software Engineer @ Red Hat). Page: https://www.conf42.com/Kube_Native_2022_Twinkll_Sisodia_kubernetes_cluster_monitoring
+A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Twinkll Sisodia](https://www.conf42.com/speaker_Twinkll_Sisodia) (Software Engineer @ Red Hat), October 20 2022. Page: https://www.conf42.com/Kube_Native_2022_Twinkll_Sisodia_kubernetes_cluster_monitoring
 
 Video: https://www.youtube.com/watch?v=VKl51fi2gm0
 
@@ -18,6 +18,10 @@ You’ll leave this talk with a better understanding of how can a Kubernetes clu
 - We deployed an app, we deployed observability operator which installed Prometheus and alert manager. Then we deployed Grafana operator and its components. And lastly we imported custom dashboards to see insightful graphs us.
 
 - So here I would like to thank everyone. I hope you all enjoyed it. If you want to get connected, I'm there on LinkedIn and if anyone wants to do like a hands on you can visit my GitHub repository.
+
+## How to cite this talk
+
+Twinkll Sisodia, "Let's talk about Kubernetes Cluster Monitoring", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Twinkll_Sisodia_kubernetes_cluster_monitoring
 
 ## Transcript
 

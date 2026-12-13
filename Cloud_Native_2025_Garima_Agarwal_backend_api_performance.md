@@ -1,12 +1,16 @@
 # Optimizing Backend API Performance
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Garima Agarwal](https://www.conf42.com/speaker_Garima_Agarwal) (Application Programmer @ Bank of America). Page: https://www.conf42.com/Cloud_Native_2025_Garima_Agarwal_backend_api_performance
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Garima Agarwal](https://www.conf42.com/speaker_Garima_Agarwal) (Application Programmer @ Bank of America), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Garima_Agarwal_backend_api_performance
 
 Video: https://www.youtube.com/watch?v=rR6IuqQIqJs
 
 ## Abstract
 
 In today's digital world, users expect fast and seamless interactions, making API performance a critical factor in the success of any application. Slow APIs can severely impact user experience, scalability, and business outcomes. In this talk, we will explore practical, real-world strategies for optimizing backend API performance, drawn from large-scale implementations. Key areas of focus will include handling large datasets through efficient pagination, improving throughput with asynchronous logging, reducing database load via caching, minimizing latency through payload compression, and optimizing database interactions with connection pooling. Attendees will leave with actionable insights and proven techniques to ensure their APIs are not only responsive and reliable but also prepared to scale under growing demands.
+
+## How to cite this talk
+
+Garima Agarwal, "Optimizing Backend API Performance", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Garima_Agarwal_backend_api_performance
 
 ## Transcript
 

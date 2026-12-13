@@ -1,12 +1,16 @@
 # AI-Driven Data Quality Management: Boosting Accuracy and Speed with Python
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Shashank Reddy Beeravelly](https://www.conf42.com/speaker_Shashank_Reddy_Beeravelly) (Software Engineer @ Walmart). Page: https://www.conf42.com/Python_2025_Shashank_Reddy_Beeravelly_data_quality_management
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Shashank Reddy Beeravelly](https://www.conf42.com/speaker_Shashank_Reddy_Beeravelly) (Software Engineer @ Walmart), February 6 2025. Page: https://www.conf42.com/Python_2025_Shashank_Reddy_Beeravelly_data_quality_management
 
 Video: https://www.youtube.com/watch?v=YG4KIWkuBIQ
 
 ## Abstract
 
 Unlock the power of Python and AI to revolutionize data quality management! Learn how to boost accuracy by 42%, slash costs by 35%, and validate 850K records/min with 99% precision. Real-world case studies, best practices, and actionable insights—transform your data into a competitive advantage!
+
+## How to cite this talk
+
+Shashank Reddy Beeravelly, "AI-Driven Data Quality Management: Boosting Accuracy and Speed with Python", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Shashank_Reddy_Beeravelly_data_quality_management
 
 ## Transcript
 

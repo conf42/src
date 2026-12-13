@@ -1,12 +1,16 @@
 # React and the Art of Gamification
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Courtney Yatteau](https://www.conf42.com/speaker_Courtney_Yatteau) (Developer Advocate @ Esri). Page: https://www.conf42.com/JavaScript_2024_Courtney_Yatteau_15_react_gamification_frontend
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Courtney Yatteau](https://www.conf42.com/speaker_Courtney_Yatteau) (Developer Advocate @ Esri), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Courtney_Yatteau_15_react_gamification_frontend
 
 Video: https://www.youtube.com/watch?v=7WICBITeuc4
 
 ## Abstract
 
 Looking to make your React apps more engaging? Learn how to add a playful edge with gamification techniques like scoring systems, badges, and interactive challenges. Let’s level up your user experience, one game element at a time!
+
+## How to cite this talk
+
+Courtney Yatteau, "React and the Art of Gamification", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Courtney_Yatteau_15_react_gamification_frontend
 
 ## Transcript
 

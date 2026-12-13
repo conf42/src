@@ -1,6 +1,6 @@
 # Chaos Engineering in the Fast Lane: Accelerating Resilience with AI and eBPF
 
-A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Francesco Sbaraglia](https://www.conf42.com/speaker_Francesco_Sbaraglia) (SRE Tech lead ASG @ Accenture) and [Michele Dodic](https://www.conf42.com/speaker_Michele_Dodic) (SRE Associate Manager @ Accenture). Page: https://www.conf42.com/Chaos_Engineering_2024_Francesco_Sbaraglia_Michele_Dodic_accelerating_resilience_ebpf
+A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Francesco Sbaraglia](https://www.conf42.com/speaker_Francesco_Sbaraglia) (SRE Tech lead ASG @ Accenture) and [Michele Dodic](https://www.conf42.com/speaker_Michele_Dodic) (SRE Associate Manager @ Accenture), February 15 2024. Page: https://www.conf42.com/Chaos_Engineering_2024_Francesco_Sbaraglia_Michele_Dodic_accelerating_resilience_ebpf
 
 Video: https://www.youtube.com/watch?v=VcTYEkCL8aE
 
@@ -32,6 +32,10 @@ In this session, we will provide a detailed walkthrough on how to ideate, plan, 
 - So there will be a new experimentation that will come directly using a BPF. If you are interested, you can ping us also after this talk and I will hand over to Michaela for the wrap up. Thanks Francesco, for the fantastic demo.
 
 - Today we saw how we can leverage AI Genai and EBPF to better detect running chaos experiments. Start simple and scale fast.
+
+## How to cite this talk
+
+Francesco Sbaraglia and Michele Dodic, "Chaos Engineering in the Fast Lane: Accelerating Resilience with AI and eBPF", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Francesco_Sbaraglia_Michele_Dodic_accelerating_resilience_ebpf
 
 ## Transcript
 

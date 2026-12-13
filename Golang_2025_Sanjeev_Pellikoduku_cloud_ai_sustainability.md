@@ -1,12 +1,16 @@
 # Enhancing Cloud Computing with AI and Golang: Overcoming Challenges and Driving Sustainable Growth
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Sanjeev Pellikoduku](https://www.conf42.com/speaker_Sanjeev_Pellikoduku) (Senior Cloud Software Engineer @ SLB). Page: https://www.conf42.com/Golang_2025_Sanjeev_Pellikoduku_cloud_ai_sustainability
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Sanjeev Pellikoduku](https://www.conf42.com/speaker_Sanjeev_Pellikoduku) (Senior Cloud Software Engineer @ SLB), April 3 2025. Page: https://www.conf42.com/Golang_2025_Sanjeev_Pellikoduku_cloud_ai_sustainability
 
 Video: https://www.youtube.com/watch?v=fzx6thJjdpw
 
 ## Abstract
 
 Unlock the future of cloud computing with AI and Golang! Learn how to tackle security, performance, and ethical challenges while driving innovation. Discover how Golang’s power can streamline AI integration, optimize cloud operations, and ensure fairness, all while securing your AI-driven solutions
+
+## How to cite this talk
+
+Sanjeev Pellikoduku, "Enhancing Cloud Computing with AI and Golang: Overcoming Challenges and Driving Sustainable Growth", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Sanjeev_Pellikoduku_cloud_ai_sustainability
 
 ## Transcript
 

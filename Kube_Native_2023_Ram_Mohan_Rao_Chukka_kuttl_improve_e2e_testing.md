@@ -1,6 +1,6 @@
 # Who broke the build? — Using Kuttl to improve E2E testing and release faster
 
-A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Ram Mohan Rao Chukka](https://www.conf42.com/speaker_Ram_Mohan_Rao_Chukka) (Senior Software Engineer R&D @ JFrog). Page: https://www.conf42.com/Kube_Native_2023_Ram_Mohan_Rao_Chukka_kuttl_improve_e2e_testing
+A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Ram Mohan Rao Chukka](https://www.conf42.com/speaker_Ram_Mohan_Rao_Chukka) (Senior Software Engineer R&D @ JFrog), September 28 2023. Page: https://www.conf42.com/Kube_Native_2023_Ram_Mohan_Rao_Chukka_kuttl_improve_e2e_testing
 
 Video: https://www.youtube.com/watch?v=XlSK2vC3cuk
 
@@ -21,6 +21,10 @@ No one wants to be responsible for breaking the build. But what can you do as a 
 - Kuttl is both a CLI tool as well as an API for testing. It allows you to test kubernetes applications without writing any go code. Kuttl also provides a cloud native way of doing testing. Here's a demo of how to use kuttl.
 
 - Kuttl is an open source tool anybody can contribute and it's free to use. It can be used for local end to end testing. It provides detailed output logging onto the console. Can also be integrated with the CI pipeline to see how the test actually failed.
+
+## How to cite this talk
+
+Ram Mohan Rao Chukka, "Who broke the build? — Using Kuttl to improve E2E testing and release faster", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Ram_Mohan_Rao_Chukka_kuttl_improve_e2e_testing
 
 ## Transcript
 

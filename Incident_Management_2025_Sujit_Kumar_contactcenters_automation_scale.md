@@ -1,12 +1,16 @@
 # Incident-Ready Contact Centers: AI, Automation, and Resilience at Scale
 
-A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Sujit Kumar](https://www.conf42.com/speaker_Sujit_Kumar) (Vice President of Technology @ Copart). Page: https://www.conf42.com/Incident_Management_2025_Sujit_Kumar_contactcenters_automation_scale
+A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Sujit Kumar](https://www.conf42.com/speaker_Sujit_Kumar) (Vice President of Technology @ Copart), October 2 2025. Page: https://www.conf42.com/Incident_Management_2025_Sujit_Kumar_contactcenters_automation_scale
 
 Video: https://www.youtube.com/watch?v=69XSds6sN0s
 
 ## Abstract
 
 Incidents are inevitable—but chaos isn’t. Learn how AI-driven contact centers reduce toil, speed up resolution, and stay resilient under pressure. This talk delivers real-world insights and proven patterns to turn your support systems into calm, coordinated incident-response engines.
+
+## How to cite this talk
+
+Sujit Kumar, "Incident-Ready Contact Centers: AI, Automation, and Resilience at Scale", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Sujit_Kumar_contactcenters_automation_scale
 
 ## Transcript
 

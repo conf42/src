@@ -1,12 +1,16 @@
 # Seeing Beyond the Signatures: Federated Multisig Observability
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Onyebuchi Mark Irozuru](https://www.conf42.com/speaker_Onyebuchi_Mark_Irozuru) (DevOps Lead @ Botanixlabs). Page: https://www.conf42.com/Observability_2025_Onyebuchi_Mark_Irozuru_signatures_observability_federated
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Onyebuchi Mark Irozuru](https://www.conf42.com/speaker_Onyebuchi_Mark_Irozuru) (DevOps Lead @ Botanixlabs), June 5 2025. Page: https://www.conf42.com/Observability_2025_Onyebuchi_Mark_Irozuru_signatures_observability_federated
 
 Video: https://www.youtube.com/watch?v=7d0NeC0VEw0
 
 ## Abstract
 
 Visibility into your federated multisig ecosystem! Discover how to implement monitoring for node operators using Grafana Alloy, revealing hidden bottlenecks, security anomalies, and insights locked in the black box of distributed signing. Transform trust assumptions into verifiable metrics.
+
+## How to cite this talk
+
+Onyebuchi Mark Irozuru, "Seeing Beyond the Signatures: Federated Multisig Observability", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Onyebuchi_Mark_Irozuru_signatures_observability_federated
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Who's managing the credential for your data infrastructure?
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Dewan Ahmed](https://www.conf42.com/speaker_Dewan_Ahmed) (Senior Developer Advocate @ Aiven). Page: https://www.conf42.com/DevSecOps_2022_Dewan_Ahmed_managing_credential_managed_database
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Dewan Ahmed](https://www.conf42.com/speaker_Dewan_Ahmed) (Senior Developer Advocate @ Aiven), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Dewan_Ahmed_managing_credential_managed_database
 
 Video: https://www.youtube.com/watch?v=r7uO0sPQV0c
 
@@ -23,6 +23,10 @@ If data infrastructure is evolving to a dynamic nature, why are you still using 
 - In this demo we are creating database secrets. We will only be able to read the weekly matrix reporting table and not the employee salary table. We can connect using the admin credentials or using dynamic credentials. This is for demo purposes. Do not use this in production.
 
 - The demo shows how you can use auditing to see who accessed your resources. Do you have a break glass procedure for data infrastructure security? You might be wanting to do the demo yourself.
+
+## How to cite this talk
+
+Dewan Ahmed, "Who's managing the credential for your data infrastructure?", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Dewan_Ahmed_managing_credential_managed_database
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Feature Flag–Driven API Resilience Through Autonomous Monitoring and Auto-Healing
 
-A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Anil Kumar](https://www.conf42.com/speaker_Anil_Kumar) (Sr. Full Stack Developer @ Allstate Silutions Pvt Ltd.). Page: https://www.conf42.com/Feature_Flags_2026_Anil_Kumar_api_resilience_monitoring
+A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Anil Kumar](https://www.conf42.com/speaker_Anil_Kumar) (Sr. Full Stack Developer @ Allstate Silutions Pvt Ltd.), October 15 2026. Page: https://www.conf42.com/Feature_Flags_2026_Anil_Kumar_api_resilience_monitoring
 
 Video: https://www.youtube.com/watch?v=0jp7KlfqCcY
 
@@ -17,6 +17,10 @@ In addition to the architecture, the talk shares practical lessons learned from 
 Participants will leave with actionable patterns for integrating feature flags into reliability workflows, designing self-healing API platforms, and improving operational resilience through automation, observability, and adaptive scaling.
 
 This session is intended for platform engineers, SREs, architects, and engineering leaders responsible for building and operating reliable cloud-native systems.
+
+## How to cite this talk
+
+Anil Kumar, "Feature Flag–Driven API Resilience Through Autonomous Monitoring and Auto-Healing", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Anil_Kumar_api_resilience_monitoring
 
 ## Transcript
 

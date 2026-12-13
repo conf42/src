@@ -1,6 +1,6 @@
 # Setting up and managing GitHub actions for multiple projects in an organization
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Ranjan Mohan](https://www.conf42.com/speaker_Ranjan_Mohan) (Senior Security / Software Engineer @ Menlo Security). Page: https://www.conf42.com/DevSecOps_2022_Ranjan_Mohan_setting_up_managing_github_actions_multiple_projects
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Ranjan Mohan](https://www.conf42.com/speaker_Ranjan_Mohan) (Senior Security / Software Engineer @ Menlo Security), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Ranjan_Mohan_setting_up_managing_github_actions_multiple_projects
 
 Video: https://www.youtube.com/watch?v=5q6UoQm9p3Y
 
@@ -26,6 +26,10 @@ With over 56 million developers using GitHub globally, Git and GitHub are becomi
 - GitHub secrets can be used to trigger API calls or do some work. You need to be wary whenever you run GitHub actions on pull requests or changes that come from forked repositories. When you go to settings, the actions tab lets you configure only a restricted amount of things.
 
 - Three links that you could use to set up GitHub actions for your repositories. Also maybe look into using it for many other programming languages such as Go, JavaScript, and so on. Feel free to refer them, and feel free to post any questions, his comments, or reach out to me via LinkedIn.
+
+## How to cite this talk
+
+Ranjan Mohan, "Setting up and managing GitHub actions for multiple projects in an organization", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Ranjan_Mohan_setting_up_managing_github_actions_multiple_projects
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # The Impact of Internet of Things on Supply Chain Cyber security
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Nathalie Takpah](https://www.conf42.com/speaker_Nathalie_Takpah) (Supply Chain Analyst @ ParcelP). Page: https://www.conf42.com/DevOps_2025_Nathalie_Takpah_iot_supply_chain_security
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Nathalie Takpah](https://www.conf42.com/speaker_Nathalie_Takpah) (Supply Chain Analyst @ ParcelP), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Nathalie_Takpah_iot_supply_chain_security
 
 Video: https://www.youtube.com/watch?v=wKWFDJtOzpk
 
 ## Abstract
 
 The growing adoption of the Internet of Things (IoT) in supply chain operations through smart devices, sensors, and connected logistics systems has transformed efficiency and transparency. What are the the risk involve and how are these mitigated? This is the focus of my talk.
+
+## How to cite this talk
+
+Nathalie Takpah, "The Impact of Internet of Things on Supply Chain Cyber security", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Nathalie_Takpah_iot_supply_chain_security
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Is your team any good? 4 key metrics for measuring your team's performance
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Cristina Buenahora](https://www.conf42.com/speaker_Cristina_Buenahora) (Founding Engineer @ Cortex). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Cristina_Buenahora_4_key_metrics_team_performance
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Cristina Buenahora](https://www.conf42.com/speaker_Cristina_Buenahora) (Founding Engineer @ Cortex), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Cristina_Buenahora_4_key_metrics_team_performance
 
 Video: https://www.youtube.com/watch?v=AzUe2PsDXCQ
 
@@ -21,6 +21,10 @@ DORA metrics have become the standard for gauging the efficacy of your software 
 - This is the average amount of time it takes your team to restore service when there's a service disruption. It offers a look into the stability of your software and the agility of your team in the face of a challenge. And it's something that you need to be thinking about as your team thinks about the meantime to resolve.
 
 - Change failure rate can include bugs that affect customers or releases that result in downtime. This can also be a good indicator for how much time your team is spending fixing processes rather than working on new features. Key is to empower your developers and give them the tools that they need to succeed.
+
+## How to cite this talk
+
+Cristina Buenahora, "Is your team any good? 4 key metrics for measuring your team's performance", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Cristina_Buenahora_4_key_metrics_team_performance
 
 ## Transcript
 

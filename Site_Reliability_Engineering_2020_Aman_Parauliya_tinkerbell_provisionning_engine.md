@@ -1,6 +1,6 @@
 # Tinkerbell: An Automated Bare Metal Provisioning Engine
 
-A talk at [Conf42 Site Reliability Engineering 2020](https://www.conf42.com/sre2020) by [Aman Parauliya](https://www.conf42.com/speaker_Aman_Parauliya) (Senior Software Engineer @ Infracloud). Page: https://www.conf42.com/Site_Reliability_Engineering_2020_Aman_Parauliya_tinkerbell_provisionning_engine
+A talk at [Conf42 Site Reliability Engineering 2020](https://www.conf42.com/sre2020) by [Aman Parauliya](https://www.conf42.com/speaker_Aman_Parauliya) (Senior Software Engineer @ Infracloud), August 27 2020. Page: https://www.conf42.com/Site_Reliability_Engineering_2020_Aman_Parauliya_tinkerbell_provisionning_engine
 
 Video: https://www.youtube.com/watch?v=tMow4OAWkwY
 
@@ -25,6 +25,10 @@ In Cloud Native world, bare metal servers are critical for performance & securit
 - Tinkerbell. org has functionality of create, delete, get list and update. Demo shows how to start a new virtual machine with the help of virtualbox. Shows the progress of the workflow creation part.
 
 - Tinker YG and GitHub. com. These are the two links. Let's go to the sites back again. This is all about the demo.
+
+## How to cite this talk
+
+Aman Parauliya, "Tinkerbell: An Automated Bare Metal Provisioning Engine", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Aman_Parauliya_tinkerbell_provisionning_engine
 
 ## Transcript
 

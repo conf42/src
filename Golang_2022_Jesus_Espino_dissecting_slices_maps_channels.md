@@ -1,6 +1,6 @@
 # Dissecting Slices, Maps and Channels in Go
 
-A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Jesus Espino](https://www.conf42.com/speaker_Jesus_Espino) (Staff Engineer @ Mattermost). Page: https://www.conf42.com/Golang_2022_Jesus_Espino_dissecting_slices_maps_channels
+A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Jesus Espino](https://www.conf42.com/speaker_Jesus_Espino) (Staff Engineer @ Mattermost), March 31 2022. Page: https://www.conf42.com/Golang_2022_Jesus_Espino_dissecting_slices_maps_channels
 
 Video: https://www.youtube.com/watch?v=VfAff-aBpNg
 
@@ -25,6 +25,10 @@ If you don't know about that, this is your talk. I going to access the go runtim
 - When a resize happens, it's going to reserve another chunk of memory and migrate all the data. This way you don't have a big blocked. When you need to resize a map, you have just resized the map. Getting that structure that in a readable way.
 
 - Reading the go runtime code is not complicated. It's not super straightforward, but it's not especially complicated. Understanding the building blocks of the language is going to help you to understand the implications that that building blocks comes with. Dissecting go and just reproduce these experiments is a lot of fun and some conclusions.
+
+## How to cite this talk
+
+Jesus Espino, "Dissecting Slices, Maps and Channels in Go", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Jesus_Espino_dissecting_slices_maps_channels
 
 ## Transcript
 

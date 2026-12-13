@@ -1,6 +1,6 @@
 # Web Workers: Handling Heavy Processing on the Client Side
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Kevin Uehara](https://www.conf42.com/speaker_Kevin_Uehara) (Staff Front-end Engineer @ iFood). Page: https://www.conf42.com/DevOps_2024_Kevin_Uehara_webworkers_heavy_processing
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Kevin Uehara](https://www.conf42.com/speaker_Kevin_Uehara) (Staff Front-end Engineer @ iFood), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Kevin_Uehara_webworkers_heavy_processing
 
 Video: https://www.youtube.com/watch?v=RXZ46Ury5sw
 
@@ -19,6 +19,10 @@ In this talk, I will provide an overview of how we handle large processes on the
 - Web worker are mechanisms that allow operations, usually large populations or huge operations to be executed from the main thread. Here is an example of an application without using web worker.
 
 - Let's start our application, use the live server. Let's refact our application. If I start the large process we can interact with our page while our large process is being executed on the web worker. Main thread is free to the user interact with your page. This is our example and how we can use the webhook worker.
+
+## How to cite this talk
+
+Kevin Uehara, "Web Workers: Handling Heavy Processing on the Client Side", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Kevin_Uehara_webworkers_heavy_processing
 
 ## Transcript
 

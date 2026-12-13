@@ -1,6 +1,6 @@
 # Implementing a Virtual-Physical Environment Manipulation System based on ROS using Python and Three.js
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Ivan Chiou](https://www.conf42.com/speaker_Ivan_Chiou) (Senior Technical Manager @ PAIA). Page: https://www.conf42.com/Python_2024_Ivan_Chiou_virtualphysical_ros_python_threejs
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Ivan Chiou](https://www.conf42.com/speaker_Ivan_Chiou) (Senior Technical Manager @ PAIA), February 29 2024. Page: https://www.conf42.com/Python_2024_Ivan_Chiou_virtualphysical_ros_python_threejs
 
 Video: https://www.youtube.com/watch?v=D2x5pJLiv14
 
@@ -19,6 +19,10 @@ By leveraging Python+rosbridge and VueJS+Three.js, it becomes straightforward to
 - Open source tool is open source and already someone create docker files. We can easy to start this service by WebRTC streamer this GitHub project. In production our main system digital twins and also the web artist tumor API server all deployed on cloud simultaneously.
 
 - ROS cluster connect virtual and physical environment through Rosebridge library. We use Python language connected with c sharp language to control the physical robotic arm. In the end we use DevOps skills to containerize our applications to make them easy deploy.
+
+## How to cite this talk
+
+Ivan Chiou, "Implementing a Virtual-Physical Environment Manipulation System based on ROS using Python and Three.js", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Ivan_Chiou_virtualphysical_ros_python_threejs
 
 ## Transcript
 

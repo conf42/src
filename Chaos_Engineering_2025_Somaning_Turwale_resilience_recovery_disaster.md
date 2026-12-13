@@ -1,12 +1,16 @@
 # Enhancing Resilience with Azure Site Recovery: A Modern Approach to Cloud-Based Disaster Recovery
 
-A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Somaning Turwale](https://www.conf42.com/speaker_Somaning_Turwale) (Senior Tech Support Engineer @ Microsoft). Page: https://www.conf42.com/Chaos_Engineering_2025_Somaning_Turwale_resilience_recovery_disaster
+A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Somaning Turwale](https://www.conf42.com/speaker_Somaning_Turwale) (Senior Tech Support Engineer @ Microsoft), February 20 2025. Page: https://www.conf42.com/Chaos_Engineering_2025_Somaning_Turwale_resilience_recovery_disaster
 
 Video: https://www.youtube.com/watch?v=-zQpPTSu6nA
 
 ## Abstract
 
 Discover how Azure Site Recovery transforms disaster recovery with lightning-fast RTOs, AI-driven failover, and up to 60% cost savings. Learn real-world strategies to cut downtime by 76%, boost resilience, and proof your operations. Join us to unlock seamless business continuity in the cloud era!
+
+## How to cite this talk
+
+Somaning Turwale, "Enhancing Resilience with Azure Site Recovery: A Modern Approach to Cloud-Based Disaster Recovery", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Somaning_Turwale_resilience_recovery_disaster
 
 ## Transcript
 

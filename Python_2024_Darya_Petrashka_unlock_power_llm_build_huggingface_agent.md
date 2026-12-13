@@ -1,6 +1,6 @@
 # Unlock the Power of LLM: Build a HuggingFace Agent
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Darya Petrashka](https://www.conf42.com/speaker_Darya_Petrashka) (Data Scientist @ SLB). Page: https://www.conf42.com/Python_2024_Darya_Petrashka_unlock_power_llm_build_huggingface_agent
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Darya Petrashka](https://www.conf42.com/speaker_Darya_Petrashka) (Data Scientist @ SLB), February 29 2024. Page: https://www.conf42.com/Python_2024_Darya_Petrashka_unlock_power_llm_build_huggingface_agent
 
 Video: https://www.youtube.com/watch?v=VL0tKhMTFw4
 
@@ -19,6 +19,10 @@ Empower your projects with HuggingFace agents and tools! Harness the strength of
 - Let's have a look at translation and audio generation tools. It can translate to and from over 80 languages and it can voice the text easily. Under the hood, the translation is being curated by the meta. No language left behind an LLB model.
 
 - Hagenphase provides you with several tools based on transformers. And we can have different tools. The first it's document question answering. The next is text segmentation. And also we can also create a custom tool. These tools are transformers agnostic, because they can use different models.
+
+## How to cite this talk
+
+Darya Petrashka, "Unlock the Power of LLM: Build a HuggingFace Agent", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Darya_Petrashka_unlock_power_llm_build_huggingface_agent
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Leveraging Golang Expertise to Drive Transformative Social Impact in Healthcare, Education, and Sustainability
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Satish Puram](https://www.conf42.com/speaker_Satish_Puram) (Specialist Leader @ Deloitte). Page: https://www.conf42.com/Golang_2025_Satish_Puram_healthcare_sustainability_impact
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Satish Puram](https://www.conf42.com/speaker_Satish_Puram) (Specialist Leader @ Deloitte), April 3 2025. Page: https://www.conf42.com/Golang_2025_Satish_Puram_healthcare_sustainability_impact
 
 Video: https://www.youtube.com/watch?v=6-d6LoSMWwk
 
 ## Abstract
 
 how Golang is revolutionizing healthcare, education, and sustainability! In this talk, we’ll explore how consulting expertise, powered by Golang's performance and scalability, drives transformative digital solutions that improve outcomes, increase efficiency, and create lasting social impact
+
+## How to cite this talk
+
+Satish Puram, "Leveraging Golang Expertise to Drive Transformative Social Impact in Healthcare, Education, and Sustainability", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Satish_Puram_healthcare_sustainability_impact
 
 ## Transcript
 

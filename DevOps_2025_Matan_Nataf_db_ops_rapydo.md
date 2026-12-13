@@ -1,12 +1,16 @@
 # Revolutionizing DB OPS with Rapydo
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Matan Nataf](https://www.conf42.com/speaker_Matan_Nataf) (Co-Founder & CEO @ Rapydo). Page: https://www.conf42.com/DevOps_2025_Matan_Nataf_db_ops_rapydo
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Matan Nataf](https://www.conf42.com/speaker_Matan_Nataf) (Co-Founder & CEO @ Rapydo), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Matan_Nataf_db_ops_rapydo
 
 Video: https://www.youtube.com/watch?v=xvFDiSRfGBY
 
 ## Abstract
 
 In this talk, Matan Nataf, co-founder, and CEO of Rapydo, addresses the complexities of managing relational databases in the cloud era. Focusing on the challenges brought by microservices and multi-tenant architectures, he underscores the limitations of current tools in achieving scalability and performance. Nataf highlights the key pillars for modern database management: observability, resiliency, and cost-efficiency. He introduces Rapido's solutions that offer consolidated visibility and automated query management to mitigate database issues. Finally, a live demo showcases Rapido's capabilities in optimizing database performance and stability.
+
+## How to cite this talk
+
+Matan Nataf, "Revolutionizing DB OPS with Rapydo", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Matan_Nataf_db_ops_rapydo
 
 ## Transcript
 

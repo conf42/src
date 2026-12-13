@@ -1,12 +1,16 @@
 # Quantum-Enhanced Edge AI: Revolutionizing Embedded Systems Through Hybrid Quantum-Classical Processing
 
-A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Anushree Nagvekar](https://www.conf42.com/speaker_Anushree_Nagvekar) (Manager Software Engineering @ AEye). Page: https://www.conf42.com/Quantum_Computing_2025_Anushree_Nagvekar_quantum_edge_ai
+A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Anushree Nagvekar](https://www.conf42.com/speaker_Anushree_Nagvekar) (Manager Software Engineering @ AEye), June 19 2025. Page: https://www.conf42.com/Quantum_Computing_2025_Anushree_Nagvekar_quantum_edge_ai
 
 Video: https://www.youtube.com/watch?v=nFdfCbQORrs
 
 ## Abstract
 
 Discover how quantum computing is supercharging edge AI! Learn how our breakthrough hybrid architecture slashes processing time by 78%, handles 3.2x larger neural networks, and cuts power usage by 67%. Join this session to master quantum-enhanced edge technology before your
+
+## How to cite this talk
+
+Anushree Nagvekar, "Quantum-Enhanced Edge AI: Revolutionizing Embedded Systems Through Hybrid Quantum-Classical Processing", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Anushree_Nagvekar_quantum_edge_ai
 
 ## Transcript
 

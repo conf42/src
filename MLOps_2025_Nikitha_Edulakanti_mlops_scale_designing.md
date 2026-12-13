@@ -1,12 +1,16 @@
 # MLOps at Scale: Designing Governed AI Pipelines for Healthcare Impact
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Nikitha Edulakanti](https://www.conf42.com/speaker_Nikitha_Edulakanti) (Manager, Data and AI Solutions @ Fresenius Medical Care). Page: https://www.conf42.com/MLOps_2025_Nikitha_Edulakanti_mlops_scale_designing
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Nikitha Edulakanti](https://www.conf42.com/speaker_Nikitha_Edulakanti) (Manager, Data and AI Solutions @ Fresenius Medical Care), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Nikitha_Edulakanti_mlops_scale_designing
 
 Video: https://www.youtube.com/watch?v=V6iOKA7Mmck
 
 ## Abstract
 
 Discover how to design secure, governed MLOps pipelines that scale across enterprise healthcare systems. Learn lessons from real-world deployments using GenAI, data governance frameworks, and AI-enhanced care workflows to accelerate innovation responsibly.
+
+## How to cite this talk
+
+Nikitha Edulakanti, "MLOps at Scale: Designing Governed AI Pipelines for Healthcare Impact", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Nikitha_Edulakanti_mlops_scale_designing
 
 ## Transcript
 

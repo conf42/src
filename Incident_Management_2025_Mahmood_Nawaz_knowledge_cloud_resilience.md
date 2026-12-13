@@ -1,12 +1,16 @@
 # AI-Powered Knowledge Systems for Resilient Cloud Incident Response
 
-A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Mahmood Nawaz](https://www.conf42.com/speaker_Mahmood_Nawaz) (Senior Specialist - Data Engineering @ LTIMindtree). Page: https://www.conf42.com/Incident_Management_2025_Mahmood_Nawaz_knowledge_cloud_resilience
+A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Mahmood Nawaz](https://www.conf42.com/speaker_Mahmood_Nawaz) (Senior Specialist - Data Engineering @ LTIMindtree), October 2 2025. Page: https://www.conf42.com/Incident_Management_2025_Mahmood_Nawaz_knowledge_cloud_resilience
 
 Video: https://www.youtube.com/watch?v=5IkZFSr4J88
 
 ## Abstract
 
 Discover how AI-powered knowledge ecosystems revolutionize cloud incident response slashing resolution times, reducing cognitive load, and accelerating innovation. Learn how to turn every incident into a catalyst for continuous learning and resilience at scale.
+
+## How to cite this talk
+
+Mahmood Nawaz, "AI-Powered Knowledge Systems for Resilient Cloud Incident Response", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Mahmood_Nawaz_knowledge_cloud_resilience
 
 ## Transcript
 

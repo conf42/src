@@ -1,6 +1,6 @@
 # Database DevOps at Scale: Deterministic Routing, Data Locality, and Performance Gains
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Ritvik Pandya](https://www.conf42.com/speaker_Ritvik_Pandya) (Engineering Manager @ JP Morgan Chase). Page: https://www.conf42.com/Database_DevOps_2026_Ritvik_Pandya_monitoring_telemetry_reliability
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Ritvik Pandya](https://www.conf42.com/speaker_Ritvik_Pandya) (Engineering Manager @ JP Morgan Chase), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Ritvik_Pandya_monitoring_telemetry_reliability
 
 Video: https://www.youtube.com/watch?v=m7kohrY4oTM
 
@@ -24,6 +24,10 @@ Production impact:
 - Detection of 41× anomalies missed by traditional monitoring
 
 The session also covers trade-offs such as hot-key amplification, load imbalance, and fallback strategies when deterministic routing is not ideal.
+
+## How to cite this talk
+
+Ritvik Pandya, "Database DevOps at Scale: Deterministic Routing, Data Locality, and Performance Gains", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Ritvik_Pandya_monitoring_telemetry_reliability
 
 ## Transcript
 

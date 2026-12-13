@@ -1,6 +1,6 @@
 # LLM Agents as Co Pilots for Scalable Decision Systems in Production Environments
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Mazdul Choudhury](https://www.conf42.com/speaker_Mazdul_Choudhury) (Staff Product Manager @ Walmart). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Mazdul_Choudhury_copilots_decision_agents
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Mazdul Choudhury](https://www.conf42.com/speaker_Mazdul_Choudhury) (Staff Product Manager @ Walmart), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Mazdul_Choudhury_copilots_decision_agents
 
 Video: https://www.youtube.com/watch?v=6nLRZtMYfmw
 
@@ -13,6 +13,10 @@ This session presents a practical approach to embedding LLM driven agents into r
 The session highlights key challenges encountered in deploying such systems, including managing hallucinations, ensuring consistency across decisions, handling latency constraints, and maintaining cost efficiency at scale. It also explores patterns for grounding LLM outputs using enterprise data, orchestrating multi step reasoning, and integrating agents into existing operational workflows without disrupting system stability.
 
 Rather than replacing human expertise, LLM agents augment decision making by reducing cognitive load and enabling faster scenario evaluation. Attendees will gain actionable insights into designing, deploying, and scaling LLM powered decision systems that move beyond experimentation into measurable business impact, along with practical considerations for building reliable and adaptable AI driven architectures in production environments.
+
+## How to cite this talk
+
+Mazdul Choudhury, "LLM Agents as Co Pilots for Scalable Decision Systems in Production Environments", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Mazdul_Choudhury_copilots_decision_agents
 
 ## Transcript
 

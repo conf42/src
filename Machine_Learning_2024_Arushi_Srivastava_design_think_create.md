@@ -1,6 +1,6 @@
 # Design Think before you create your next AI product
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Arushi Srivastava](https://www.conf42.com/speaker_Arushi_Srivastava) (Senior Director @ NTT Data). Page: https://www.conf42.com/Machine_Learning_2024_Arushi_Srivastava_design_think_create
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Arushi Srivastava](https://www.conf42.com/speaker_Arushi_Srivastava) (Senior Director @ NTT Data), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Arushi_Srivastava_design_think_create
 
 Video: https://www.youtube.com/watch?v=s_kvQcr1aNI
 
@@ -31,6 +31,10 @@ Usually, the talks on AI are about technical issues & future predictions, result
 - Coming to mode three idea in this mode, you basically try to get as much ideas for solution as possible. The next mode is prototype. Here, people create the physical form of the best ideas, the prioritized ideas, and then they allow people to experience and interact with them.
 
 - Again, thank you so much for your time today. Let me know if you have any questions. You can always shoot me a note at arushi dot shivastava mail. com. I would like to consider diverse data sets in my thinking as well.
+
+## How to cite this talk
+
+Arushi Srivastava, "Design Think before you create your next AI product", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Arushi_Srivastava_design_think_create
 
 ## Transcript
 

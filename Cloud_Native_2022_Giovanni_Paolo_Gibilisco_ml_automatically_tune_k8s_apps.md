@@ -1,6 +1,6 @@
 # Cheap or Fast? How we got both by leveraging ML to automatically tune K8s apps
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Giovanni Paolo Gibilisco](https://www.conf42.com/speaker_Giovanni_Paolo_Gibilisco) (Head of Engineering @ Akamas). Page: https://www.conf42.com/Cloud_Native_2022_Giovanni_Paolo_Gibilisco_ml_automatically_tune_k8s_apps
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Giovanni Paolo Gibilisco](https://www.conf42.com/speaker_Giovanni_Paolo_Gibilisco) (Head of Engineering @ Akamas), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Giovanni_Paolo_Gibilisco_ml_automatically_tune_k8s_apps
 
 Video: https://www.youtube.com/watch?v=31Gw8UoYVbU
 
@@ -28,6 +28,10 @@ Results of real-world cases will be used to document how much this new approach 
 - Another configuration found by ML at experiment number 14. This time ML picked settings that significantly change the shape of the container. The peak on the response time upon the scaling out is significantly lower. This clearly improves the service resilience. As the optimization goal changes, results and limits may need to be increased or decreased.
 
 - When tuning the modern applications, the interplay between different application layers and technologies require tuning the full stack configuration. Developers cannot simply rely on manual tuning or utilization based autoscaling mechanisms. Mlbased methods can automatically converge to optimal configuration within hours.
+
+## How to cite this talk
+
+Giovanni Paolo Gibilisco, "Cheap or Fast? How we got both by leveraging ML to automatically tune K8s apps", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Giovanni_Paolo_Gibilisco_ml_automatically_tune_k8s_apps
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # The Importance of Open Communication in Site Reliability Engineering
 
-A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Florian Hoeppner, Marco Torre, Alexander Schaper](https://www.conf42.com/speaker_Florian_Hoeppner_Marco_Torre_Alexander_Schaper) (Accenture). Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Florian_Hoeppner_Marco_Torre_Alexander_Schaper_open_communication
+A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Florian Hoeppner, Marco Torre, Alexander Schaper](https://www.conf42.com/speaker_Florian_Hoeppner_Marco_Torre_Alexander_Schaper) (Accenture), May 4 2023. Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Florian_Hoeppner_Marco_Torre_Alexander_Schaper_open_communication
 
 Video: https://www.youtube.com/watch?v=uBVxIThRnMs
 
@@ -45,6 +45,10 @@ Reach out to:
 - Site reliability engineering is so niche that it's hard to fill. Being able to be more open will allow us to maybe find some of these systemic issues that are around. And I'm sure there's also some organizational impacts that probably Florian would love to touch on.
 
 - One key topic I want to touch on is really this, we talked now about the team level, but also this is enabling full enterprise transformation. A lot of teams don't keep psychology safe enough to go into a risk situation. We are always happy to talk about this topic or also other topics in SIE, DevOps and so on.
+
+## How to cite this talk
+
+Florian Hoeppner, Marco Torre, Alexander Schaper, "The Importance of Open Communication in Site Reliability Engineering", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Florian_Hoeppner_Marco_Torre_Alexander_Schaper_open_communication
 
 ## Transcript
 

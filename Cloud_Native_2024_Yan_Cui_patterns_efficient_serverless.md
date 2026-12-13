@@ -1,6 +1,6 @@
 # Patterns for efficient serverless development
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Yan Cui](https://www.conf42.com/speaker_Yan_Cui) (Developer Advocate @ Lumigo). Page: https://www.conf42.com/Cloud_Native_2024_Yan_Cui_patterns_efficient_serverless
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Yan Cui](https://www.conf42.com/speaker_Yan_Cui) (Developer Advocate @ Lumigo), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Yan_Cui_patterns_efficient_serverless
 
 Video: https://www.youtube.com/watch?v=EB_LvpsbwG4
 
@@ -17,6 +17,10 @@ Serverless computing, its paradigm shift, and lessons learned from running serve
 - A lot of clients and students suffer from self inflicted wounds when it comes to how they deploy their serverless application. For 90% of use cases you shouldn't use any of these options. As much as possible, you should stick with using zip files and manage runtimes.
 
 - Use of FML environments or temporary environments is perhaps one of the most impactful things you can do when it comes to working with serverless technologies. Because you've got this usage based pricing, you can have as many of these environments as you need.
+
+## How to cite this talk
+
+Yan Cui, "Patterns for efficient serverless development", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Yan_Cui_patterns_efficient_serverless
 
 ## Transcript
 

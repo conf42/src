@@ -1,6 +1,6 @@
 # How to achieve (actual) GitOps with Terraform and Kubernetes
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Roberth Strand](https://www.conf42.com/speaker_Roberth_Strand) (Principal Cloud Engineer @ Amesto Fortytwo). Page: https://www.conf42.com/DevOps_2023_Roberth_Strand_achieve_gitops_terraform_kubernetes
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Roberth Strand](https://www.conf42.com/speaker_Roberth_Strand) (Principal Cloud Engineer @ Amesto Fortytwo), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Roberth_Strand_achieve_gitops_terraform_kubernetes
 
 Video: https://www.youtube.com/watch?v=uWpE_rKilM8
 
@@ -28,6 +28,10 @@ So if we can't just store our HCL files in a repository and have that trigger a 
 - So when you're doing a terraform plan, if you don't output that into a plan files, you could potentially have a different result the next time you're running. What we want to do is put in a new, to show off a little bit more capabilities we're using, is a new customization.
 
 - But one of the main things why I really like this way of doing terraform is because I'm building platforms on kubernetes. We as platform engineers can kind of facilitate this automation in a more proper fashion. There's plenty of things that you can do with this.
+
+## How to cite this talk
+
+Roberth Strand, "How to achieve (actual) GitOps with Terraform and Kubernetes", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Roberth_Strand_achieve_gitops_terraform_kubernetes
 
 ## Transcript
 

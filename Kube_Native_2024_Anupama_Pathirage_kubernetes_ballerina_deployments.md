@@ -1,12 +1,16 @@
 # From Code to Cloud: Mastering Kubernetes Deployments with Ballerina
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Anupama Pathirage](https://www.conf42.com/speaker_Anupama_Pathirage) (Director Of Engineering @ WSO2). Page: https://www.conf42.com/Kube_Native_2024_Anupama_Pathirage_kubernetes_ballerina_deployments
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Anupama Pathirage](https://www.conf42.com/speaker_Anupama_Pathirage) (Director Of Engineering @ WSO2), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Anupama_Pathirage_kubernetes_ballerina_deployments
 
 Video: https://www.youtube.com/watch?v=AAef0XFLQHE
 
 ## Abstract
 
 Discover how Ballerina, an open-source language, simplifies cloud-native development by integrating deployment support directly into your code. With built-in Kubernetes capabilities, Ballerina automates the creation of Dockerfiles and Kubernetes YAMLs, streamlining your journey from code to cloud.
+
+## How to cite this talk
+
+Anupama Pathirage, "From Code to Cloud: Mastering Kubernetes Deployments with Ballerina", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Anupama_Pathirage_kubernetes_ballerina_deployments
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Peernet - an open p2p network standard/implementation
 
-A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Akilan Selvacoumar](https://www.conf42.com/speaker_Akilan_Selvacoumar) (Core Developer @ Peernet). Page: https://www.conf42.com/Golang_2022_Akilan_Selvacoumar_peernet_open_p2p
+A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Akilan Selvacoumar](https://www.conf42.com/speaker_Akilan_Selvacoumar) (Core Developer @ Peernet), March 31 2022. Page: https://www.conf42.com/Golang_2022_Akilan_Selvacoumar_peernet_open_p2p
 
 Video: https://www.youtube.com/watch?v=kwAwfkh4vOA
 
@@ -43,6 +43,10 @@ More information on the project:
 - The peony browser uses the punt protocol itself. If you hover over your peer, you can find out from which country it's been uploaded from. Eventually it's going to be great for streaming videos as well.
 
 - Peernet is a completely decentralized network with no intermediaries. How do you contribute to Peernet? You can join our Discord channel or forums on our website. You can also create a pr at our GitHub repository. We love to see the ideas you like us to implement next.
+
+## How to cite this talk
+
+Akilan Selvacoumar, "Peernet - an open p2p network standard/implementation", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Akilan_Selvacoumar_peernet_open_p2p
 
 ## Transcript
 

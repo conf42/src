@@ -1,12 +1,16 @@
 # Designing Data Science Careers Through A/B Testing and Experimentation Mastery
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Bhavana Reddy Chadagonda](https://www.conf42.com/speaker_Bhavana_Reddy_Chadagonda) (Staff Data Scientist @ Independent Researcher). Page: https://www.conf42.com/Prompt_Engineering_2025_Bhavana_Reddy_Chadagonda_science_testing_experimentation
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Bhavana Reddy Chadagonda](https://www.conf42.com/speaker_Bhavana_Reddy_Chadagonda) (Staff Data Scientist @ Independent Researcher), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Bhavana_Reddy_Chadagonda_science_testing_experimentation
 
 Video: https://www.youtube.com/watch?v=uvS2gARo31k
 
 ## Abstract
 
 Master the art of A/B testing to supercharge your data science career! Learn how top-tier experimentation, statistical precision, and real-world impact can set you apart in AI-driven roles—from optimizing products to fine-tuning LLMs. Don’t just analyze—experiment!
+
+## How to cite this talk
+
+Bhavana Reddy Chadagonda, "Designing Data Science Careers Through A/B Testing and Experimentation Mastery", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Bhavana_Reddy_Chadagonda_science_testing_experimentation
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Chasing the Grail
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Dmitry Chuyko](https://www.conf42.com/speaker_Dmitry_Chuyko) (Senior Performance Engineer @ BellSoft). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Dmitry_Chuyko_chasing_the_grail
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Dmitry Chuyko](https://www.conf42.com/speaker_Dmitry_Chuyko) (Senior Performance Engineer @ BellSoft), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Dmitry_Chuyko_chasing_the_grail
 
 Video: https://www.youtube.com/watch?v=Tqxiq50Fb_w
 
@@ -20,6 +20,10 @@ The future is now. Don't miss it!
 - JDk eleven and JDK eight are still actively maintained long term supported releases. Few vendors provide ports of alpine muscle support to that older releases. Bellsoft also put some custom builds and container images for customers there.
 
 - There is an interface to plug in a special kind of dynamic compiler that helps to produce native images. The interface is called JVMCi that's an interface for Java based compilers. To support Alpine we had to support both GraalVM native image tool and also support for generated native images to work again in the alpine environment.
+
+## How to cite this talk
+
+Dmitry Chuyko, "Chasing the Grail", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Dmitry_Chuyko_chasing_the_grail
 
 ## Transcript
 

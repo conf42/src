@@ -1,6 +1,6 @@
 # Testing Agents for Permission Leaks: Authorization Evals in the Delivery Pipeline
 
-A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Ajay Munjuluru](https://www.conf42.com/speaker_Ajay_Munjuluru) (Sr. Lead Software Engineer @ JPMorgan Chase). Page: https://www.conf42.com/MLOps_2026_Ajay_Munjuluru_permission_authorization_evals
+A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Ajay Munjuluru](https://www.conf42.com/speaker_Ajay_Munjuluru) (Sr. Lead Software Engineer @ JPMorgan Chase), November 19 2026. Page: https://www.conf42.com/MLOps_2026_Ajay_Munjuluru_permission_authorization_evals
 
 Video: https://www.youtube.com/watch?v=qvm-4gyQKx8
 
@@ -17,6 +17,10 @@ This talk shows how to treat authorization as a testable property of an agent sy
 - Making failures debuggable by linking each leak to the tool call and context that caused it
 
 Attendees will leave with a blueprint for adding authorization evals to their agent release process.
+
+## How to cite this talk
+
+Ajay Munjuluru, "Testing Agents for Permission Leaks: Authorization Evals in the Delivery Pipeline", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Ajay_Munjuluru_permission_authorization_evals
 
 ## Transcript
 

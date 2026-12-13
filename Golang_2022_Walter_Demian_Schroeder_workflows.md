@@ -1,6 +1,6 @@
 # Go with Workflows
 
-A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Walter Demian Schroeder](https://www.conf42.com/speaker_Walter_Demian_Schroeder) (Go Developer Architect @ Globant). Page: https://www.conf42.com/Golang_2022_Walter_Demian_Schroeder_workflows
+A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Walter Demian Schroeder](https://www.conf42.com/speaker_Walter_Demian_Schroeder) (Go Developer Architect @ Globant), March 31 2022. Page: https://www.conf42.com/Golang_2022_Walter_Demian_Schroeder_workflows
 
 Video: https://www.youtube.com/watch?v=inPkJkPBfas
 
@@ -21,6 +21,10 @@ Workflows with Go allow you to have all core functionality in Go and delegate th
 - Using a workflows tool we can create a flow of the business process using existing microservices. It is possible to define each step of the process, have full visibility of what is happening and change it at any moment. Some workflows also allow the direct integration with other types of objects.
 
 - I hope this talk makes it more clear what a workflow is, why we are using this technology, and what is the potential of having in your solutions. If you have any questions here, my contact information. Thank you for joining and have a nice day.
+
+## How to cite this talk
+
+Walter Demian Schroeder, "Go with Workflows", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Walter_Demian_Schroeder_workflows
 
 ## Transcript
 

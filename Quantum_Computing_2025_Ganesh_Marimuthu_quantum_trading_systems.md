@@ -1,12 +1,16 @@
 # Quantum-Accelerated Trading Systems: Revolutionizing Financial Markets Through Computational Advantage
 
-A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Ganesh Marimuthu](https://www.conf42.com/speaker_Ganesh_Marimuthu). Page: https://www.conf42.com/Quantum_Computing_2025_Ganesh_Marimuthu_quantum_trading_systems
+A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Ganesh Marimuthu](https://www.conf42.com/speaker_Ganesh_Marimuthu), June 19 2025. Page: https://www.conf42.com/Quantum_Computing_2025_Ganesh_Marimuthu_quantum_trading_systems
 
 Video: https://www.youtube.com/watch?v=1RYM42ZJzkg
 
 ## Abstract
 
 Discover how quantum computing is revolutionizing financial markets! Learn how our breakthrough algorithms slash calculation time by 78%, process 3.2x more complex portfolios, and respond to market signals 5x faster than classical systems.
+
+## How to cite this talk
+
+Ganesh Marimuthu, "Quantum-Accelerated Trading Systems: Revolutionizing Financial Markets Through Computational Advantage", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Ganesh_Marimuthu_quantum_trading_systems
 
 ## Transcript
 

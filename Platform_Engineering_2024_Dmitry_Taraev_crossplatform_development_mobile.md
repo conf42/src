@@ -1,12 +1,16 @@
 # Cross-Platform Development from the Perspective of the Native Mobile Developer
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Dmitry Taraev](https://www.conf42.com/speaker_Dmitry_Taraev) (Flutter Developer @ Quadcode). Page: https://www.conf42.com/Platform_Engineering_2024_Dmitry_Taraev_crossplatform_development_mobile
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Dmitry Taraev](https://www.conf42.com/speaker_Dmitry_Taraev) (Flutter Developer @ Quadcode), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Dmitry_Taraev_crossplatform_development_mobile
 
 Video: https://www.youtube.com/watch?v=anxo4yYWSeM
 
 ## Abstract
 
 Join Dmitry, a seasoned iOS developer, as he shares his thrilling journey into cross-platform development with Yandex. Discover the challenges, advantages, and real-world insights of using Flutter, and explore other cross-platform options.
+
+## How to cite this talk
+
+Dmitry Taraev, "Cross-Platform Development from the Perspective of the Native Mobile Developer", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Dmitry_Taraev_crossplatform_development_mobile
 
 ## Transcript
 

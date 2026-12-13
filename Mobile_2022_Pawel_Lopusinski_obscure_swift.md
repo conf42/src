@@ -1,6 +1,6 @@
 # Obscure Swift
 
-A talk at [Conf42 Mobile 2022](https://www.conf42.com/mobile2022) by [Pawel Lopusinski](https://www.conf42.com/speaker_Pawel_Lopusinski) (iOS Developer @ Glovo). Page: https://www.conf42.com/Mobile_2022_Pawel_Lopusinski_obscure_swift
+A talk at [Conf42 Mobile 2022](https://www.conf42.com/mobile2022) by [Pawel Lopusinski](https://www.conf42.com/speaker_Pawel_Lopusinski) (iOS Developer @ Glovo), February 17 2022. Page: https://www.conf42.com/Mobile_2022_Pawel_Lopusinski_obscure_swift
 
 Video: https://www.youtube.com/watch?v=I0zjYWjfPkg
 
@@ -33,6 +33,10 @@ Pawel believes that developers of all levels can benefit from this - newcomers w
 - Pure Swift doesn't allow us to make protocol requirements optional in the same sense as objective seeded. But we can still create an extension that will provide a default implementation of a requirement. We'll look at how the default property is synthesized and accessed.
 
 - I hope you found these cases at least half as interesting as they were for me to investigate and research. If you'd have any questions, feel free to reach out and chat. Enjoy the rest of the conference.
+
+## How to cite this talk
+
+Pawel Lopusinski, "Obscure Swift", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Pawel_Lopusinski_obscure_swift
 
 ## Transcript
 

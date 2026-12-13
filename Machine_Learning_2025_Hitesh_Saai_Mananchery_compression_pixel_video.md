@@ -1,12 +1,16 @@
 # Optimal Video Compression Using Pixel Shift Tracking
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Hitesh Saai Mananchery](https://www.conf42.com/speaker_Hitesh_Saai_Mananchery) (Senior Machine Learning Engineer @ Expedia Group). Page: https://www.conf42.com/Machine_Learning_2025_Hitesh_Saai_Mananchery_compression_pixel_video
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Hitesh Saai Mananchery](https://www.conf42.com/speaker_Hitesh_Saai_Mananchery) (Senior Machine Learning Engineer @ Expedia Group), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Hitesh_Saai_Mananchery_compression_pixel_video
 
 Video: https://www.youtube.com/watch?v=PUdtZnEgdkM
 
 ## Abstract
 
 Revolutionize video compression in my talk! Video drives 85% of internet traffic, yet traditional methods hit limits. I’ll introduce R2S—Redundancy Removal using Shift—an ML-powered approach that slashes frame redundancy, competes legacy codecs, in optimizes storage. Discover its adaptability now
+
+## How to cite this talk
+
+Hitesh Saai Mananchery, "Optimal Video Compression Using Pixel Shift Tracking", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Hitesh_Saai_Mananchery_compression_pixel_video
 
 ## Transcript
 

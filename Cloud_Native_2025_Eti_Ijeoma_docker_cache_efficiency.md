@@ -1,12 +1,16 @@
 # Optimizing Cache Usage in Docker Builds
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Eti Ijeoma](https://www.conf42.com/speaker_Eti_Ijeoma) (Backend Engineer @ Manufactured). Page: https://www.conf42.com/Cloud_Native_2025_Eti_Ijeoma_docker_cache_efficiency
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Eti Ijeoma](https://www.conf42.com/speaker_Eti_Ijeoma) (Backend Engineer @ Manufactured), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Eti_Ijeoma_docker_cache_efficiency
 
 Video: https://www.youtube.com/watch?v=cAHhYjCViE8
 
 ## Abstract
 
 Discover practical ways to speed up your Docker builds by optimizing cache usage. This talk covers simple techniques like organizing layers, using bind mounts, and working with cache mounts. Ideal for developers who want to save time and improve their build process.
+
+## How to cite this talk
+
+Eti Ijeoma, "Optimizing Cache Usage in Docker Builds", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Eti_Ijeoma_docker_cache_efficiency
 
 ## Transcript
 

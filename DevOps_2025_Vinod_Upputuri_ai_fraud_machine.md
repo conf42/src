@@ -1,12 +1,16 @@
 # AI-Powered Fraud Detection: Revolutionizing Financial Security with Advanced Machine Learning Techniques
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Vinod Upputuri](https://www.conf42.com/speaker_Vinod_Upputuri) (Senior Software Engineer @ Mastercard). Page: https://www.conf42.com/DevOps_2025_Vinod_Upputuri_ai_fraud_machine
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Vinod Upputuri](https://www.conf42.com/speaker_Vinod_Upputuri) (Senior Software Engineer @ Mastercard), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Vinod_Upputuri_ai_fraud_machine
 
 Video: https://www.youtube.com/watch?v=nrYea0jegoo
 
 ## Abstract
 
 Discover how AI-powered fraud detection is revolutionizing financial security, achieving 97% accuracy in real-time threat detection while slashing false positives by 63%. Learn how our cutting-edge systems process 100k transactions per second, block 98% of phishing attempts
+
+## How to cite this talk
+
+Vinod Upputuri, "AI-Powered Fraud Detection: Revolutionizing Financial Security with Advanced Machine Learning Techniques", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Vinod_Upputuri_ai_fraud_machine
 
 ## Transcript
 

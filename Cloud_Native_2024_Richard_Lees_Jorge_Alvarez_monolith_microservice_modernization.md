@@ -1,6 +1,6 @@
 # Monolith to Microservices - Accelerate your Modernization with AWS App2Container and Amazon Q
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Richard Lees](https://www.conf42.com/speaker_Richard_Lees) (GTM Strategy @ AWS) and [Jorge Alvarez](https://www.conf42.com/speaker_Jorge_Alvarez) (Senior Specialist Modernization Architect @ AWS). Page: https://www.conf42.com/Cloud_Native_2024_Richard_Lees_Jorge_Alvarez_monolith_microservice_modernization
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Richard Lees](https://www.conf42.com/speaker_Richard_Lees) (GTM Strategy @ AWS) and [Jorge Alvarez](https://www.conf42.com/speaker_Jorge_Alvarez) (Senior Specialist Modernization Architect @ AWS), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Richard_Lees_Jorge_Alvarez_monolith_microservice_modernization
 
 Video: https://www.youtube.com/watch?v=RGBemy3cs6A
 
@@ -31,6 +31,10 @@ We’ll cover the Strangler Fig pattern - an industry-standard modernization app
 - Amazon Q has transformed the application from Java eleven to Java 17. Now that application team can really go on that modernization journey and use Amazon Q to start refactoring code.
 
 - If app to container is something that you think can benefit your business and your customers and Amazon Q is something you're looking to explore, then we have a couple of recommended next steps for you. Just keep going and keep trying these different solutions that help you to modernize.
+
+## How to cite this talk
+
+Richard Lees and Jorge Alvarez, "Monolith to Microservices - Accelerate your Modernization with AWS App2Container and Amazon Q", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Richard_Lees_Jorge_Alvarez_monolith_microservice_modernization
 
 ## Transcript
 

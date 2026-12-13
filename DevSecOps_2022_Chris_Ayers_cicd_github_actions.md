@@ -1,6 +1,6 @@
 # CI/CD with Github Actions
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Chris Ayers](https://www.conf42.com/speaker_Chris_Ayers) (Senior Customer Engineer @ Microsoft). Page: https://www.conf42.com/DevSecOps_2022_Chris_Ayers_cicd_github_actions
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Chris Ayers](https://www.conf42.com/speaker_Chris_Ayers) (Senior Customer Engineer @ Microsoft), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Chris_Ayers_cicd_github_actions
 
 Video: https://www.youtube.com/watch?v=dZrberU3FEQ
 
@@ -26,6 +26,10 @@ After this session you'll be able to build and deploy your software from GitHub.
 - Like net, I do similar patterns to what I've done in other pipeline CI CD platforms. I'm a big fan of separating out my build and my deploy jobs stages. These are cool actions that you can look at on GitHub.
 
 - In GitHub actions, you can log into Docker Hub or ACR for Azure, the Azure container registry. GitHub also provides a superlinter, which looks at all of your code base in pretty much every language you can think of. How do these actions work?
+
+## How to cite this talk
+
+Chris Ayers, "CI/CD with Github Actions", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Chris_Ayers_cicd_github_actions
 
 ## Transcript
 

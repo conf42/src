@@ -1,6 +1,6 @@
 # JSDocs: It's like TypeScript but without all that TypeScript
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Austin Gil](https://www.conf42.com/speaker_Austin_Gil) (Senior Developer Advocate @ Akamai Technologies). Page: https://www.conf42.com/JavaScript_2022_Austin_Gil_jsdocs_typescript
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Austin Gil](https://www.conf42.com/speaker_Austin_Gil) (Senior Developer Advocate @ Akamai Technologies), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Austin_Gil_jsdocs_typescript
 
 Video: https://www.youtube.com/watch?v=o8sQOJ5wHQs
 
@@ -22,6 +22,10 @@ If you're a JavaScript developer, chances are, you've heard about TypeScript. In
 - JS Doc is a markup language used to annotate JavaScript. The only tool that we're going to begin with is vs code. It's an editor that most JavaScript developers today are using. The first step is enabling typescript checking more strict on individual files.
 
 - Next phase is as part of a CI CD pipeline. We can now include type checking into generating types for our libraries. I like this approach because you can do incrementally and rewrite your whole code base all at once.
+
+## How to cite this talk
+
+Austin Gil, "JSDocs: It's like TypeScript but without all that TypeScript", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Austin_Gil_jsdocs_typescript
 
 ## Transcript
 

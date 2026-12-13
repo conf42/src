@@ -1,6 +1,6 @@
 # DevOps automation with Go
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Oliver Fuerst](https://www.conf42.com/speaker_Oliver_Fuerst) (Lead Developer @ Restorepoint). Page: https://www.conf42.com/Golang_2021_Oliver_Fuerst_devops_automation
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Oliver Fuerst](https://www.conf42.com/speaker_Oliver_Fuerst) (Lead Developer @ Restorepoint), June 24 2021. Page: https://www.conf42.com/Golang_2021_Oliver_Fuerst_devops_automation
 
 Video: https://www.youtube.com/watch?v=KaIbgrYIPQk
 
@@ -13,6 +13,10 @@ In his talk, Oliver will show the many ways his team is using Go to automate eve
 - Oliver is the lead developer at Restorepoint, a network automation device backup and restore solution. The company has 120,000 lines of go, plus roughly 2.8 million from external libraries. We use GitLab for our whole development lifecycle. How does our DevOps look like?
 
 - Restorepoint is hiring software engineers in either remote UK or EU. We're looking for driven and analytical software engineers, ideally with go experience. We can also consider you if you are really experienced in another language. Please come and talk to either me or hit our careers page.
+
+## How to cite this talk
+
+Oliver Fuerst, "DevOps automation with Go", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Oliver_Fuerst_devops_automation
 
 ## Transcript
 

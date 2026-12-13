@@ -1,6 +1,6 @@
 # Scaling Microservices Observability with Agentic LLMs
 
-A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Nishanth Vepachedu](https://www.conf42.com/speaker_Nishanth_Vepachedu) (NIT Warangal, India @ stealth). Page: https://www.conf42.com/MLOps_2026_Nishanth_Vepachedu_microservices_observability_llms
+A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Nishanth Vepachedu](https://www.conf42.com/speaker_Nishanth_Vepachedu) (NIT Warangal, India @ stealth), November 19 2026. Page: https://www.conf42.com/MLOps_2026_Nishanth_Vepachedu_microservices_observability_llms
 
 Video: https://www.youtube.com/watch?v=q6fERFZAFRA
 
@@ -13,6 +13,10 @@ This session explores how Agentic Large Language Models (LLMs) can enhance cloud
 Focusing on architecture and operational practices, the presentation examines approaches to integrating LLM-driven analysis into existing observability workflows. Drawing on published research and industry findings, it discusses improvements in event correlation, service dependency mapping, alert accuracy, and incident response, including reductions in Mean Time to Detection (MTTD) and Mean Time to Resolution (MTTR).
 
 Attendees will gain insights into scalability, performance optimization, debugging, security, data privacy, and governance considerations. The session highlights practical approaches to improving observability, automating incident response, and maintaining resilient distributed systems at scale.
+
+## How to cite this talk
+
+Nishanth Vepachedu, "Scaling Microservices Observability with Agentic LLMs", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Nishanth_Vepachedu_microservices_observability_llms
 
 ## Transcript
 

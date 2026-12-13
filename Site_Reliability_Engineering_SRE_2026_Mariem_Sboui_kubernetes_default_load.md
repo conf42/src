@@ -1,6 +1,6 @@
 # Why Kubernetes Default Load Balancing Doesn’t Work for HTTP/2 Traffic
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Mariem Sboui](https://www.conf42.com/speaker_Mariem_Sboui) (Senior Site Reliability Engineer @ gridX). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Mariem_Sboui_kubernetes_default_load
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Mariem Sboui](https://www.conf42.com/speaker_Mariem_Sboui) (Senior Site Reliability Engineer @ gridX), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Mariem_Sboui_kubernetes_default_load
 
 Video: https://www.youtube.com/watch?v=bxwisgR2XHQ
 
@@ -11,6 +11,10 @@ When we introduced HTTP/2 traffic into our Kubernetes environment, we observed a
 The root cause was a misunderstanding of how Kubernetes Services and kube-proxy handle traffic. By default, Kubernetes performs Layer-4 (TCP) load balancing at the connection level. While this works well for HTTP/1.x with short-lived connections, HTTP/2 multiplexing allows many requests over a single connection — causing all traffic to be routed to one pod.
 
 In this talk, I’ll break down what happened, why traditional assumptions about load balancing failed, and how introducing Layer-7 routing through a service mesh resolved the issue. Attendees will gain practical insights into HTTP/2 behavior, kube-proxy limitations, and real-world traffic engineering lessons.
+
+## How to cite this talk
+
+Mariem Sboui, "Why Kubernetes Default Load Balancing Doesn’t Work for HTTP/2 Traffic", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Mariem_Sboui_kubernetes_default_load
 
 ## Transcript
 

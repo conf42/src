@@ -1,12 +1,16 @@
 # Meta-Search in Real Estate: Streamlining Property Search Across Multiple Platforms with Machine Learning
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Kirill Mozheykin](https://www.conf42.com/speaker_Kirill_Mozheykin) (Private Broker/Ex-CPO @ Kalinka Group). Page: https://www.conf42.com/Prompt_Engineering_2024_Kirill_Mozheykin_metasearch_realestate_property
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Kirill Mozheykin](https://www.conf42.com/speaker_Kirill_Mozheykin) (Private Broker/Ex-CPO @ Kalinka Group), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Kirill_Mozheykin_metasearch_realestate_property
 
 Video: https://www.youtube.com/watch?v=Kyrcuzm7zQw
 
 ## Abstract
 
 Discover how a meta-search platform, enhanced with machine learning, consolidates real estate listings from multiple sources into a single, accurate feed. It eliminates duplicate entries, personalizes searches, and provides full market visibility for consumers and businesses alike.
+
+## How to cite this talk
+
+Kirill Mozheykin, "Meta-Search in Real Estate: Streamlining Property Search Across Multiple Platforms with Machine Learning", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Kirill_Mozheykin_metasearch_realestate_property
 
 ## Transcript
 

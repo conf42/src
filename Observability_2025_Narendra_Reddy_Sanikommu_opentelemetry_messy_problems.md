@@ -1,12 +1,16 @@
 # OpenTelemetry or OpenTeleMessy? Solving Observability Problems While Creating New Ones
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Narendra Reddy Sanikommu](https://www.conf42.com/speaker_Narendra_Reddy_Sanikommu) (Senior Software Engineer @ NVIDIA). Page: https://www.conf42.com/Observability_2025_Narendra_Reddy_Sanikommu_opentelemetry_messy_problems
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Narendra Reddy Sanikommu](https://www.conf42.com/speaker_Narendra_Reddy_Sanikommu) (Senior Software Engineer @ NVIDIA), June 5 2025. Page: https://www.conf42.com/Observability_2025_Narendra_Reddy_Sanikommu_opentelemetry_messy_problems
 
 Video: https://www.youtube.com/watch?v=EMHkJQLDuwk
 
 ## Abstract
 
 OpenTelemetry promises unified observability, but often delivers chaos. This talk explores real-world lessons in taming OTel’s complexity—highlighting hidden pitfalls, what works, what doesn’t, and how to avoid turning your telemetry into a Telemessy nightmare.
+
+## How to cite this talk
+
+Narendra Reddy Sanikommu, "OpenTelemetry or OpenTeleMessy? Solving Observability Problems While Creating New Ones", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Narendra_Reddy_Sanikommu_opentelemetry_messy_problems
 
 ## Transcript
 

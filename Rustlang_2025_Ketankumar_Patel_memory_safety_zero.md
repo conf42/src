@@ -1,12 +1,16 @@
 # Building Ethical AI in Rust: A Framework for Trust and Performance
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Ketankumar Patel](https://www.conf42.com/speaker_Ketankumar_Patel) (Senior Architect : Business Applications @ Wind River Systems). Page: https://www.conf42.com/Rustlang_2025_Ketankumar_Patel_memory_safety_zero
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Ketankumar Patel](https://www.conf42.com/speaker_Ketankumar_Patel) (Senior Architect : Business Applications @ Wind River Systems), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Ketankumar_Patel_memory_safety_zero
 
 Video: https://www.youtube.com/watch?v=mdnELawhXaM
 
 ## Abstract
 
 Discover how Rust's memory safety prevents AI bias at compile-time! Learn to build ethical AI systems that are 70% more compliant with privacy laws. From zero-cost abstractions to fairness guarantees—see how Rust revolutionizes responsible AI. Code demos included
+
+## How to cite this talk
+
+Ketankumar Patel, "Building Ethical AI in Rust: A Framework for Trust and Performance", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Ketankumar_Patel_memory_safety_zero
 
 ## Transcript
 

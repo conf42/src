@@ -1,6 +1,6 @@
 # The Power of AWS Tags (Advanced IAM Session)
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Yoav Yanilov](https://www.conf42.com/speaker_Yoav_Yanilov) (Production Engineer @ Axiom Security) and [Itamar Bareket](https://www.conf42.com/speaker_Itamar_Bareket) (CTO @ MobiMatter). Page: https://www.conf42.com/DevSecOps_2022_Yoav_Yanilov_Itamar_Bareket_aws_tags_advanced_iam
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Yoav Yanilov](https://www.conf42.com/speaker_Yoav_Yanilov) (Production Engineer @ Axiom Security) and [Itamar Bareket](https://www.conf42.com/speaker_Itamar_Bareket) (CTO @ MobiMatter), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Yoav_Yanilov_Itamar_Bareket_aws_tags_advanced_iam
 
 Video: https://www.youtube.com/watch?v=_BgGdrGo3Z8
 
@@ -15,6 +15,10 @@ While AWS IAM is packed with ABAC features, enforcing who-can-tag-what at scale 
 - We don't want anyone to be able to delete RDS resources or s three buckets or even vpcs without an admin's approval. In summary, it's an admin only feature. It provides us with identity integrity, anti reflexive integrity and anti forgery integrity.
 
 - Two PA seals are useful against privilege escalations. You cannot change the seal or delete it without a two PA ticket. Using that trust relay pattern we just saw, we can extend the process of approval to other systems like AWS eks.
+
+## How to cite this talk
+
+Yoav Yanilov and Itamar Bareket, "The Power of AWS Tags (Advanced IAM Session)", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Yoav_Yanilov_Itamar_Bareket_aws_tags_advanced_iam
 
 ## Transcript
 

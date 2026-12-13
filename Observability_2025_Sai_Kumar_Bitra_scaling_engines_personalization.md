@@ -1,12 +1,16 @@
 # Scaling Observability for Real-Time Personalization Engines
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Sai Kumar Bitra](https://www.conf42.com/speaker_Sai_Kumar_Bitra) (Principal Software Engineer @ AT&T). Page: https://www.conf42.com/Observability_2025_Sai_Kumar_Bitra_scaling_engines_personalization
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Sai Kumar Bitra](https://www.conf42.com/speaker_Sai_Kumar_Bitra) (Principal Software Engineer @ AT&T), June 5 2025. Page: https://www.conf42.com/Observability_2025_Sai_Kumar_Bitra_scaling_engines_personalization
 
 Video: https://www.youtube.com/watch?v=kwgnuGUnzrg
 
 ## Abstract
 
 Is your personalization engine working for you—or hiding its flaws? Dive into the high-stakes world of real-time AI at scale. Learn how we made the invisible visible with next-gen observability—tracing decisions, exposing failures, and unlocking true performance.
+
+## How to cite this talk
+
+Sai Kumar Bitra, "Scaling Observability for Real-Time Personalization Engines", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Sai_Kumar_Bitra_scaling_engines_personalization
 
 ## Transcript
 

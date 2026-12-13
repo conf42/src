@@ -1,12 +1,16 @@
 # Building Scalable, Resilient Predictive Analytics Data Warehouses in Healthcare: SRE Focus
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Vishal Jaiswal](https://www.conf42.com/speaker_Vishal_Jaiswal) (Senior Manager Technology @ Optum). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vishal_Jaiswal_building_scalable_resilient
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Vishal Jaiswal](https://www.conf42.com/speaker_Vishal_Jaiswal) (Senior Manager Technology @ Optum), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vishal_Jaiswal_building_scalable_resilient
 
 Video: https://www.youtube.com/watch?v=Xe2Yc-CH2Js
 
 ## Abstract
 
 Unlock predictive analytics in healthcare with scalable, resilient data warehouses! Discover how SRE principles boost operational efficiency, enhance patient care, and ensure high availability. Learn to optimize performance, security, and integration for the future of healthcare data.
+
+## How to cite this talk
+
+Vishal Jaiswal, "Building Scalable, Resilient Predictive Analytics Data Warehouses in Healthcare: SRE Focus", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vishal_Jaiswal_building_scalable_resilient
 
 ## Transcript
 

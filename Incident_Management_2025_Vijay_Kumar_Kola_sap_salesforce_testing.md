@@ -1,12 +1,16 @@
 # AI-Powered Testing: Preventing SAP & Salesforce Incidents Before They Happen
 
-A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Vijay Kumar Kola](https://www.conf42.com/speaker_Vijay_Kumar_Kola) (Senior Analyst - IT @ Intuitive). Page: https://www.conf42.com/Incident_Management_2025_Vijay_Kumar_Kola_sap_salesforce_testing
+A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Vijay Kumar Kola](https://www.conf42.com/speaker_Vijay_Kumar_Kola) (Senior Analyst - IT @ Intuitive), October 2 2025. Page: https://www.conf42.com/Incident_Management_2025_Vijay_Kumar_Kola_sap_salesforce_testing
 
 Video: https://www.youtube.com/watch?v=OZzch6Gm8LQ
 
 ## Abstract
 
 Transform incident management from reactive to proactive using AI-powered testing. Learn how predictive analytics and intelligent automation prevent SAP/Salesforce failures before they impact production, reducing incidents by 68%.
+
+## How to cite this talk
+
+Vijay Kumar Kola, "AI-Powered Testing: Preventing SAP & Salesforce Incidents Before They Happen", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Vijay_Kumar_Kola_sap_salesforce_testing
 
 ## Transcript
 

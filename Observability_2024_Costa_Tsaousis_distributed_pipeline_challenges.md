@@ -1,6 +1,6 @@
 # Netdata: Open Source, Distributed Observability Pipeline - Journey and Challenges
 
-A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Costa Tsaousis](https://www.conf42.com/speaker_Costa_Tsaousis) (Founder & CEO @ Netdata). Page: https://www.conf42.com/Observability_2024_Costa_Tsaousis_distributed_pipeline_challenges
+A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Costa Tsaousis](https://www.conf42.com/speaker_Costa_Tsaousis) (Founder & CEO @ Netdata), June 13 2024. Page: https://www.conf42.com/Observability_2024_Costa_Tsaousis_distributed_pipeline_challenges
 
 Video: https://www.youtube.com/watch?v=6mvPvqvLUYw
 
@@ -25,6 +25,10 @@ Netdata: open-source, distributed observability pipeline. Higher fidelity, easie
 - The next challenge is about going beyond metrics, logs and traces. We want metadata to be a console for any kind of information. Open source, but we monetize it through a SaaS through Netata cloud.
 
 - I am very sorry for my microphone problem. I hope I will see you again and I hope you enjoyed it. Of course. Bye.
+
+## How to cite this talk
+
+Costa Tsaousis, "Netdata: Open Source, Distributed Observability Pipeline - Journey and Challenges", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Costa_Tsaousis_distributed_pipeline_challenges
 
 ## Transcript
 

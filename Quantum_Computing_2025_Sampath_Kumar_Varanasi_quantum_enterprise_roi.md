@@ -1,12 +1,16 @@
 # Quantum Computing's Impact on Enterprise Data: Achieving 198% ROI
 
-A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Sampath Kumar Varanasi](https://www.conf42.com/speaker_Sampath_Kumar_Varanasi). Page: https://www.conf42.com/Quantum_Computing_2025_Sampath_Kumar_Varanasi_quantum_enterprise_roi
+A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Sampath Kumar Varanasi](https://www.conf42.com/speaker_Sampath_Kumar_Varanasi), June 19 2025. Page: https://www.conf42.com/Quantum_Computing_2025_Sampath_Kumar_Varanasi_quantum_enterprise_roi
 
 Video: https://www.youtube.com/watch?v=FLAJhq04H54
 
 ## Abstract
 
 Unlock 198% ROI with quantum-enhanced data solutions! Learn how quantum computing transforms enterprise data management with error reduction, consistency, and efficiency gains that deliver immediate business value.
+
+## How to cite this talk
+
+Sampath Kumar Varanasi, "Quantum Computing's Impact on Enterprise Data: Achieving 198% ROI", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Sampath_Kumar_Varanasi_quantum_enterprise_roi
 
 ## Transcript
 

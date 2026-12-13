@@ -1,12 +1,16 @@
 # GenAI in Healthcare Claims: Accelerating Processing and Detecting Fraud
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Amala Umakanth](https://www.conf42.com/speaker_Amala_Umakanth) (Senior Data Engineer @ McKinsey & Company). Page: https://www.conf42.com/Kube_Native_2025_Amala_Umakanth_genai_healthcare_fraud
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Amala Umakanth](https://www.conf42.com/speaker_Amala_Umakanth) (Senior Data Engineer @ McKinsey & Company), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Amala_Umakanth_genai_healthcare_fraud
 
 Video: https://www.youtube.com/watch?v=1mxcELRm-7k
 
 ## Abstract
 
 Discover how GenAI is redefining healthcare claims by slashing processing times, detecting hidden fraud, and boosting accuracy all through a scalable, cloud-native architecture built for modern insurance. Learn how to future-proof claims ops with AI.
+
+## How to cite this talk
+
+Amala Umakanth, "GenAI in Healthcare Claims: Accelerating Processing and Detecting Fraud", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Amala_Umakanth_genai_healthcare_fraud
 
 ## Transcript
 

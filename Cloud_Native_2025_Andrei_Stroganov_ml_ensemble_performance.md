@@ -1,12 +1,16 @@
 # Tree Ensemble Classifiers on heterogeneous platforms: Performance & Scalability Challenges
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Andrei Stroganov](https://www.conf42.com/speaker_Andrei_Stroganov) (Lead Software Engineer @ Samsung Research). Page: https://www.conf42.com/Cloud_Native_2025_Andrei_Stroganov_ml_ensemble_performance
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Andrei Stroganov](https://www.conf42.com/speaker_Andrei_Stroganov) (Lead Software Engineer @ Samsung Research), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Andrei_Stroganov_ml_ensemble_performance
 
 Video: https://www.youtube.com/watch?v=_oY0IcgLDTI
 
 ## Abstract
 
 Tree ensemble methods (Random Forest, Gradient Boosting) are widely used in ML but can be inefficient in cloud-based, multi-threaded environments due to uneven workload distribution across heterogeneous CPU cores. This talk analyzes performance trade-offs in existing ONNX-based implementations, introduces a custom C++ wrapper for optimized task scheduling, and demonstrates a 4x speedup in cloud-based inference workloads.
+
+## How to cite this talk
+
+Andrei Stroganov, "Tree Ensemble Classifiers on heterogeneous platforms: Performance & Scalability Challenges", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Andrei_Stroganov_ml_ensemble_performance
 
 ## Transcript
 

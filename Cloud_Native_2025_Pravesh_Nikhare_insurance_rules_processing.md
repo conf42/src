@@ -1,12 +1,16 @@
 # From Manual to Magical: How Rule-Based AI is Transforming Dental Insurance Claims
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Pravesh Nikhare](https://www.conf42.com/speaker_Pravesh_Nikhare) (Senior Configuration Systems Analyst @ Delta Dental of California). Page: https://www.conf42.com/Cloud_Native_2025_Pravesh_Nikhare_insurance_rules_processing
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Pravesh Nikhare](https://www.conf42.com/speaker_Pravesh_Nikhare) (Senior Configuration Systems Analyst @ Delta Dental of California), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Pravesh_Nikhare_insurance_rules_processing
 
 Video: https://www.youtube.com/watch?v=mK5Ryxxxrag
 
 ## Abstract
 
 Discover how rule-based AI is transforming dental insurance from a paperwork nightmare into a seamless digital experience. Learn how leading insurers cut processing time by 60%, slash costs by 30%, and boost accuracy to 90%+ using intelligent automation. Real case studies, practical insights.
+
+## How to cite this talk
+
+Pravesh Nikhare, "From Manual to Magical: How Rule-Based AI is Transforming Dental Insurance Claims", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Pravesh_Nikhare_insurance_rules_processing
 
 ## Transcript
 

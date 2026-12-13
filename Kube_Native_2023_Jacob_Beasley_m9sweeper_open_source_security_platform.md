@@ -1,6 +1,6 @@
 # M9sweeper, the Open Source Kubernetes Security Platform
 
-A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Jacob Beasley](https://www.conf42.com/speaker_Jacob_Beasley) (Project Maintainer @ M9sweeper). Page: https://www.conf42.com/Kube_Native_2023_Jacob_Beasley_m9sweeper_open_source_security_platform
+A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Jacob Beasley](https://www.conf42.com/speaker_Jacob_Beasley) (Project Maintainer @ M9sweeper), September 28 2023. Page: https://www.conf42.com/Kube_Native_2023_Jacob_Beasley_m9sweeper_open_source_security_platform
 
 Video: https://www.youtube.com/watch?v=XIboatGV9TY
 
@@ -43,6 +43,10 @@ In this lightning talk, I will show you what the m9sweeper security platform can
 - Project Falco is a rules engine for monitoring Kubernetes API logs or just Linux kernel calls with an EBPF filter so it can monitor for suspicious behavior. This allows you to configure alerts so that you're notified whenever something suspicious happens.
 
 - We have an easy install guide on the left here. You can spin up a cluster and install all the tools in 2030 minutes. If you have any issues, if you go to GitHub. com msweeper our GitHub repository is where you'll see all the activity happening. We'd love to hear from you.
+
+## How to cite this talk
+
+Jacob Beasley, "M9sweeper, the Open Source Kubernetes Security Platform", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Jacob_Beasley_m9sweeper_open_source_security_platform
 
 ## Transcript
 

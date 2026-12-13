@@ -1,6 +1,6 @@
 # Chaos engineering for serverless with AWS Fault Injection Simulator
 
-A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Gunnar Grosch](https://www.conf42.com/speaker_Gunnar_Grosch) (Senior Developer Advocate @ AWS). Page: https://www.conf42.com/Chaos_Engineering_2022_Gunnar_Grosch_serverless_aws_fault_injection_simulator
+A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Gunnar Grosch](https://www.conf42.com/speaker_Gunnar_Grosch) (Senior Developer Advocate @ AWS), March 10 2022. Page: https://www.conf42.com/Chaos_Engineering_2022_Gunnar_Grosch_serverless_aws_fault_injection_simulator
 
 Video: https://www.youtube.com/watch?v=xNhWZkBslUQ
 
@@ -27,6 +27,10 @@ This session looks at forming hypotheses to fit serverless, what the experiments
 -  AWS FIS can first off do these experiments updating a parameter. What if an alarm sets off? We can use the CLI to set the alarm state for my specific alarm. About 50% of invocations seems to work. The experiment and demo site should now be back to normal.
 
 - Gunnar Grosch: To find the hypothesis for your serverless application, use those what ifs. Make use of both configuration network and code manipulation. If you want to have more chaos engineering for serverless, just scan the QR code shown on screen.
+
+## How to cite this talk
+
+Gunnar Grosch, "Chaos engineering for serverless with AWS Fault Injection Simulator", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Gunnar_Grosch_serverless_aws_fault_injection_simulator
 
 ## Transcript
 

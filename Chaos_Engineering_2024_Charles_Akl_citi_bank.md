@@ -1,6 +1,6 @@
 # Chaos Engineering at Citi Bank
 
-A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Charles Akl](https://www.conf42.com/speaker_Charles_Akl) (Head of NA SRE & NAM Core Production Management @ Citi Bank). Page: https://www.conf42.com/Chaos_Engineering_2024_Charles_Akl_citi_bank
+A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Charles Akl](https://www.conf42.com/speaker_Charles_Akl) (Head of NA SRE & NAM Core Production Management @ Citi Bank), February 15 2024. Page: https://www.conf42.com/Chaos_Engineering_2024_Charles_Akl_citi_bank
 
 Video: https://www.youtube.com/watch?v=WdpWdyGtLdY
 
@@ -11,6 +11,10 @@ This topic will cover Citi's journey to adopting Chaos Engineering and the benef
 ## Key takeaways
 
 - Charles Acol: Chaos engineering really is a discipline of experimenting on a system in order to build confidence in the system's capability to withstand turbulent conditions in production. It's a common practice in the industry across tech giants like Google, LinkedIn, also the banking industry across.
+
+## How to cite this talk
+
+Charles Akl, "Chaos Engineering at Citi Bank", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Charles_Akl_citi_bank
 
 ## Transcript
 

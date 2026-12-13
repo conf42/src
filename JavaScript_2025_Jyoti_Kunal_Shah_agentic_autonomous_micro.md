@@ -1,12 +1,16 @@
 # Agentic AI for Autonomous Micro-Frontend User Interfaces and Microservices Evolution in Cloud Platforms
 
-A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Jyoti Kunal Shah](https://www.conf42.com/speaker_Jyoti_Kunal_Shah) (Director of Application Development @ ADP). Page: https://www.conf42.com/JavaScript_2025_Jyoti_Kunal_Shah_agentic_autonomous_micro
+A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Jyoti Kunal Shah](https://www.conf42.com/speaker_Jyoti_Kunal_Shah) (Director of Application Development @ ADP), October 30 2025. Page: https://www.conf42.com/JavaScript_2025_Jyoti_Kunal_Shah_agentic_autonomous_micro
 
 Video: https://www.youtube.com/watch?v=vOEoAdjY5NM
 
 ## Abstract
 
 Cloud-native org. rely on microservices for backend modularity and micro-frontends for scalable user interface delivery. Yet, real-world systems still struggle to evolve. I will talk on a unified Agentic AI framework that autonomously coordinates the co-evolution of micro-frontend UIs using ReactJS.
+
+## How to cite this talk
+
+Jyoti Kunal Shah, "Agentic AI for Autonomous Micro-Frontend User Interfaces and Microservices Evolution in Cloud Platforms", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Jyoti_Kunal_Shah_agentic_autonomous_micro
 
 ## Transcript
 

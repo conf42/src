@@ -1,6 +1,6 @@
 # Stop being a YAML engineer, be a software engineer with CDK8s
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Robert Hoffman](https://www.conf42.com/speaker_Robert_Hoffman) (Senior Solutions Architect @ Amazon Web Services). Page: https://www.conf42.com/JavaScript_2022_Robert_Hoffman_stop_being_yaml_engineer_cdk8s
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Robert Hoffman](https://www.conf42.com/speaker_Robert_Hoffman) (Senior Solutions Architect @ Amazon Web Services), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Robert_Hoffman_stop_being_yaml_engineer_cdk8s
 
 Video: https://www.youtube.com/watch?v=kQEYUtpDWjQ
 
@@ -25,6 +25,10 @@ This talk gives an overview of this alternative approach to IaC and answers some
 - CDks just creates vanilla Kubernetes manifests. You can mix and match existing tools. There are multiple ways to interact with the community. CDK day is a community event where you can learn all about the whole CDKs ecosystem.
 
 - Using programming languages to define your Kubernetes deployments. Let me know what experience you had with that when you tried it out. You can reach me on Twitter and you can find me on LinkedIn. Thanks a lot and have a great day.
+
+## How to cite this talk
+
+Robert Hoffman, "Stop being a YAML engineer, be a software engineer with CDK8s", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Robert_Hoffman_stop_being_yaml_engineer_cdk8s
 
 ## Transcript
 

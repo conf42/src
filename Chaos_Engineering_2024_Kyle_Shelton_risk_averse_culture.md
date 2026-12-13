@@ -1,6 +1,6 @@
 # Implementing Chaos Engineering in a Risk Averse Culture
 
-A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Kyle Shelton](https://www.conf42.com/speaker_Kyle_Shelton) (Senior Devops Engineer @ Toyota). Page: https://www.conf42.com/Chaos_Engineering_2024_Kyle_Shelton_risk_averse_culture
+A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Kyle Shelton](https://www.conf42.com/speaker_Kyle_Shelton) (Senior Devops Engineer @ Toyota), February 15 2024. Page: https://www.conf42.com/Chaos_Engineering_2024_Kyle_Shelton_risk_averse_culture
 
 Video: https://www.youtube.com/watch?v=Y4REVW5Zw6Y
 
@@ -19,6 +19,10 @@ This presentation delves into the art of advocating for Chaos Engineering in env
 - How do we sell chaos engineering? One of the biggest things is total cost ownership. Being able to put a number on reliability is key in settings chaos engineering. Another way to gain buy in is just ask for small pilot programs.
 
 - When you're dealing with big data systems, it's very difficult to predict things that are going to happen, especially in the cloud. The only way to do that is practice. I highly suggest asking for this and asking to be able to test and to run your red team exercises and to practice your incidents.
+
+## How to cite this talk
+
+Kyle Shelton, "Implementing Chaos Engineering in a Risk Averse Culture", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Kyle_Shelton_risk_averse_culture
 
 ## Transcript
 

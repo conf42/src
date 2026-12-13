@@ -1,12 +1,16 @@
 # Mastering Automation and Monitoring for Optimized IT Operations
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Jugnu Misal](https://www.conf42.com/speaker_Jugnu_Misal) (Incident Management Engineer). Page: https://www.conf42.com/Golang_2025_Jugnu_Misal_automation_monitoring_operations
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Jugnu Misal](https://www.conf42.com/speaker_Jugnu_Misal) (Incident Management Engineer), April 3 2025. Page: https://www.conf42.com/Golang_2025_Jugnu_Misal_automation_monitoring_operations
 
 Video: https://www.youtube.com/watch?v=mSuiG_ybg_8
 
 ## Abstract
 
 Learn how Prometheus, Nagios, Datadog, and AIOps can cut incident response time by 67%, reduce manual interventions by 78%, and achieve 99.999% uptime. Discover proven strategies to optimize your systems and drive operational excellence!
+
+## How to cite this talk
+
+Jugnu Misal, "Mastering Automation and Monitoring for Optimized IT Operations", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Jugnu_Misal_automation_monitoring_operations
 
 ## Transcript
 

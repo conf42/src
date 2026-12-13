@@ -1,6 +1,6 @@
 # Secure your Go APIs with Decentralised Identity Tokens
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Mohammad Shahbaz Alam](https://www.conf42.com/speaker_Mohammad_Shahbaz_Alam) (Developer Advocate @ Magic). Page: https://www.conf42.com/Golang_2021_Mohammad_Shahbaz_Alam_API_authorization
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Mohammad Shahbaz Alam](https://www.conf42.com/speaker_Mohammad_Shahbaz_Alam) (Developer Advocate @ Magic), June 24 2021. Page: https://www.conf42.com/Golang_2021_Mohammad_Shahbaz_Alam_API_authorization
 
 Video: https://www.youtube.com/watch?v=6JtctR2C0Ww
 
@@ -25,6 +25,10 @@ In this talk, we’ll look at proper ways to secure our Go APIs with Decentralis
 - You can build a full fledged rest API which has its cred application, everything around that. It's called securing a go back scrappy twitter API with magic. Get a single tweet and then save user info and multiple things you can learn about.
 
 - With magic you just need to run NPX make magic and select from that. There is one server side application express APIs and go API. You are always welcome to join the authentication community where we share and learn from each other. Once again thank you for having me and enjoy the rest of the conference.
+
+## How to cite this talk
+
+Mohammad Shahbaz Alam, "Secure your Go APIs with Decentralised Identity Tokens", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Mohammad_Shahbaz_Alam_API_authorization
 
 ## Transcript
 

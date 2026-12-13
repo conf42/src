@@ -1,6 +1,6 @@
 # History meets AI: Unveiling the secrets of ancient coins
 
-A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Nicolas Metallo](https://www.conf42.com/speaker_Nicolas_Metallo) (Senior Data Scientist @ AWS). Page: https://www.conf42.com/Machine_Learning_2021_Nicolas_Metallo_History_meets_AI_ancient_coins
+A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Nicolas Metallo](https://www.conf42.com/speaker_Nicolas_Metallo) (Senior Data Scientist @ AWS), July 29 2021. Page: https://www.conf42.com/Machine_Learning_2021_Nicolas_Metallo_History_meets_AI_ancient_coins
 
 Video: https://www.youtube.com/watch?v=5uJdBnY-zcE
 
@@ -29,6 +29,10 @@ This talk will show recent work related to the new AWS Case Study titled “Univ
 - With only three lines of code you can save maybe from 60% to 90% of the cost. The task that we want to solve for is saliency detection. We use custom library that is called Ice vision. It uses both things for training. Think about spot as a way for going into an auction for unused compute capacity.
 
 - Building a visual search application with Amazon, sagemaker and elasticsearch. Using an open source data set from clothes fashion. Running a convolutional neural network against these images. Once we tested that, this actually works.
+
+## How to cite this talk
+
+Nicolas Metallo, "History meets AI: Unveiling the secrets of ancient coins", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Nicolas_Metallo_History_meets_AI_ancient_coins
 
 ## Transcript
 

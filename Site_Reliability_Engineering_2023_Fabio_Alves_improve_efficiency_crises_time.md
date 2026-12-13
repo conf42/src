@@ -1,6 +1,6 @@
 # Why SRE is the best way to improve efficiency in crises time like these?
 
-A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Fabio Alves](https://www.conf42.com/speaker_Fabio_Alves) (MBA Professor @ FIAP). Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Fabio_Alves_improve_efficiency_crises_time
+A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Fabio Alves](https://www.conf42.com/speaker_Fabio_Alves) (MBA Professor @ FIAP), May 4 2023. Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Fabio_Alves_improve_efficiency_crises_time
 
 Video: https://www.youtube.com/watch?v=qp8K-ZS7E5U
 
@@ -29,6 +29,10 @@ After Covid 19 pandemics we expect to have some peace, but on the contrary a war
 - SRE increased the commitment and morale of the team. Besides the obvious qualitative benefits, SRE generates quantitative results. You should work well in defining the slos. That will be the most important thing in these SRE adoption.
 
 - Fabio: Let's embrace SRE and make this world better. It was a huge pleasure to be here. Thank you and have a nice year for every one of you. Bye.
+
+## How to cite this talk
+
+Fabio Alves, "Why SRE is the best way to improve efficiency in crises time like these?", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Fabio_Alves_improve_efficiency_crises_time
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # The art of programmatic videos with rust
 
-A talk at [Conf42 Rustlang 2022](https://www.conf42.com/rustlang2022) by [Dmitriy Kovalenko](https://www.conf42.com/speaker_Dmitriy_Kovalenko) (Lead Software Engineer @ Lightsource). Page: https://www.conf42.com/Rustlang_2022_Dmitriy_Kovalenko_programmatic_videos
+A talk at [Conf42 Rustlang 2022](https://www.conf42.com/rustlang2022) by [Dmitriy Kovalenko](https://www.conf42.com/speaker_Dmitriy_Kovalenko) (Lead Software Engineer @ Lightsource), September 1 2022. Page: https://www.conf42.com/Rustlang_2022_Dmitriy_Kovalenko_programmatic_videos
 
 Video: https://www.youtube.com/watch?v=1m9bZ8ztl6s
 
@@ -29,6 +29,10 @@ And also you will have everything to start making videos programatically with Ru
 - Today, surprisingly, browser is still the most popular way to render any kind of static content. We are trying like ive been trying to find a way to make the frames and the image rendering more efficient. To do this, we need a format that is dived.
 
 - You can render SVG in rust directly without any kind of problems. The most amazing part of this project is a completely from scratch created GPU renderer. It's still not 100% working, but it's amazingly fast.
+
+## How to cite this talk
+
+Dmitriy Kovalenko, "The art of programmatic videos with rust", Conf42 Rustlang 2022, September 1 2022. https://www.conf42.com/Rustlang_2022_Dmitriy_Kovalenko_programmatic_videos
 
 ## Transcript
 

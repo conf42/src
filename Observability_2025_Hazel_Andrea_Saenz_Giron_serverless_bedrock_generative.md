@@ -1,12 +1,16 @@
 # Measuring the Performance of Serverless Applications with Generative Models in Amazon Bedrock
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Hazel Andrea Saenz Giron](https://www.conf42.com/speaker_Hazel_Andrea_Saenz_Giron) (Cloud Software Architect @ Caylent). Page: https://www.conf42.com/Observability_2025_Hazel_Andrea_Saenz_Giron_serverless_bedrock_generative
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Hazel Andrea Saenz Giron](https://www.conf42.com/speaker_Hazel_Andrea_Saenz_Giron) (Cloud Software Architect @ Caylent), June 5 2025. Page: https://www.conf42.com/Observability_2025_Hazel_Andrea_Saenz_Giron_serverless_bedrock_generative
 
 Video: https://www.youtube.com/watch?v=rX8yI3FRGYs
 
 ## Abstract
 
 Unlock full observability for serverless apps using generative models in Amazon Bedrock. Learn to collect logs, visualize key metrics in CloudWatch, implement OpenTelemetry traces, and track model response performance to optimize reliability, efficiency, and costs.
+
+## How to cite this talk
+
+Hazel Andrea Saenz Giron, "Measuring the Performance of Serverless Applications with Generative Models in Amazon Bedrock", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Hazel_Andrea_Saenz_Giron_serverless_bedrock_generative
 
 ## Transcript
 

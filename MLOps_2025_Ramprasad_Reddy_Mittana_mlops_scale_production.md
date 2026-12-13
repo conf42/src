@@ -1,12 +1,16 @@
 # MLOps at Scale: Production-Ready AI Systems for HR Transformation in Enterprise Shared Service Centers
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Ramprasad Reddy Mittana](https://www.conf42.com/speaker_Ramprasad_Reddy_Mittana) (Senior Manager HRIS @ NSF). Page: https://www.conf42.com/MLOps_2025_Ramprasad_Reddy_Mittana_mlops_scale_production
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Ramprasad Reddy Mittana](https://www.conf42.com/speaker_Ramprasad_Reddy_Mittana) (Senior Manager HRIS @ NSF), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Ramprasad_Reddy_Mittana_mlops_scale_production
 
 Video: https://www.youtube.com/watch?v=u7lk2zrXZhs
 
 ## Abstract
 
 Build bulletproof AI systems handling 10M+ HR interactions! Learn battle-tested MLOps patterns, zero-downtime deployments & drift detection that saved enterprises millions. Real architectures, real code, real impact. Transform your ML from prototype to production powerhouse!
+
+## How to cite this talk
+
+Ramprasad Reddy Mittana, "MLOps at Scale: Production-Ready AI Systems for HR Transformation in Enterprise Shared Service Centers", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Ramprasad_Reddy_Mittana_mlops_scale_production
 
 ## Transcript
 

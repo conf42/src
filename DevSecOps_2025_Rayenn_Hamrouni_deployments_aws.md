@@ -1,6 +1,6 @@
 # From Blue to Green Without Seeing Red: Mastering Deployments on AWS
 
-A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Rayenn Hamrouni](https://www.conf42.com/speaker_Rayenn_Hamrouni) (DevOps Engineer @ Lenstra). Page: https://www.conf42.com/DevSecOps_2025_Rayenn_Hamrouni_deployments_aws
+A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Rayenn Hamrouni](https://www.conf42.com/speaker_Rayenn_Hamrouni) (DevOps Engineer @ Lenstra), December 4 2025. Page: https://www.conf42.com/DevSecOps_2025_Rayenn_Hamrouni_deployments_aws
 
 Video: https://www.youtube.com/watch?v=5e2GLJX8IQ8
 
@@ -11,6 +11,10 @@ How can you implement a Blue/Green deployment strategy on AWS? What are the bene
 We’ll explore how Lambda@Edge can be used to meet this need for a web application delivered via CloudFront, and how to adapt this implementation when caching comes into play. Expect discussions around architecture, optimization, and performance.
 
 This is a hands-on field experience, illustrated by the technical decisions made and the challenges encountered along the way.
+
+## How to cite this talk
+
+Rayenn Hamrouni, "From Blue to Green Without Seeing Red: Mastering Deployments on AWS", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Rayenn_Hamrouni_deployments_aws
 
 ## Transcript
 

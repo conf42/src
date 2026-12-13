@@ -1,6 +1,6 @@
 # Chaos Engineering for SRE Enablement
 
-A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Chandra Dixit](https://www.conf42.com/speaker_Chandra_Dixit) (SRE Architect @ HCL Cloud Native Labs). Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Chandra_Dixit_chaos_engineering_enablement
+A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Chandra Dixit](https://www.conf42.com/speaker_Chandra_Dixit) (SRE Architect @ HCL Cloud Native Labs), May 4 2023. Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Chandra_Dixit_chaos_engineering_enablement
 
 Video: https://www.youtube.com/watch?v=822IC_tptqE
 
@@ -19,6 +19,10 @@ Chaos Engineering is the "new kid on the block" in SRE.This talk explains how we
 - An example of how chaos workflow works in a cloud native kind of environment. Can contain multiple experiments and then drive value, make decisions on the basis of that. How this is how chaos engineering can make your service more reliable.
 
 - There is a rich selection of tools, chaos engineering tools now available. These are quite cloud native, all of these tools are compatible with almost all the versions of kubernetes. There are enterprise versions available for multiple of them. The chaos engineering practice has been a wonderful enabler in that journey.
+
+## How to cite this talk
+
+Chandra Dixit, "Chaos Engineering for SRE Enablement", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Chandra_Dixit_chaos_engineering_enablement
 
 ## Transcript
 

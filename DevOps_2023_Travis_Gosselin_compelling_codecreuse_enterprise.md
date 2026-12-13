@@ -1,6 +1,6 @@
 # Compelling Code Reuse in the Enterprise
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Travis Gosselin](https://www.conf42.com/speaker_Travis_Gosselin) (Principal Software Engineer, Developer Experience @ SPS Commerce). Page: https://www.conf42.com/DevOps_2023_Travis_Gosselin_compelling_codecreuse_enterprise
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Travis Gosselin](https://www.conf42.com/speaker_Travis_Gosselin) (Principal Software Engineer, Developer Experience @ SPS Commerce), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Travis_Gosselin_compelling_codecreuse_enterprise
 
 Video: https://www.youtube.com/watch?v=s3SHHKMgRWc
 
@@ -46,6 +46,10 @@ In this talk, we will explore the architectural myth in microservices that you s
 - In some cases, achieving a full service template might be a mile high order. Instead of developing grand designs for an internal code framework, it's often best to start small. There is a path forward for effective code reuse for distributed microservices.
 
 - Code reuse is the holy grail of software engineering. I'll let you decide on which definition is appropriate. Keep thinking about appropriate coupling for your decisions. Take a look at some of those service templates and chassis that you can build internally.
+
+## How to cite this talk
+
+Travis Gosselin, "Compelling Code Reuse in the Enterprise", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Travis_Gosselin_compelling_codecreuse_enterprise
 
 ## Transcript
 

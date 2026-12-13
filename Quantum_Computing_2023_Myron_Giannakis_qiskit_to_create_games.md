@@ -1,6 +1,6 @@
 # Using Qiskit to create Quantum Games
 
-A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Myron Giannakis](https://www.conf42.com/speaker_Myron_Giannakis) (Quantum Computing SG Coordinator @ IEEE Branch of University of Patras). Page: https://www.conf42.com/Quantum_Computing_2023_Myron_Giannakis_qiskit_to_create_games
+A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Myron Giannakis](https://www.conf42.com/speaker_Myron_Giannakis) (Quantum Computing SG Coordinator @ IEEE Branch of University of Patras), June 29 2023. Page: https://www.conf42.com/Quantum_Computing_2023_Myron_Giannakis_qiskit_to_create_games
 
 Video: https://www.youtube.com/watch?v=dy_y89Zflmk
 
@@ -15,6 +15,10 @@ What is the most effective way to introduce a revolutionary advancement to the w
 - QKD aims at the creating of a secret key shared between authorized partners connected via both a quantum channel and a classical authenticated channel. No cloning theorem states that unlike classical computing in quantum, it is impossible to copy a quantum state. My idea was to use Qiskit to implement the protocol.
 
 - I implemented a variant of the BB 84 protocol in a game that engaged many of my fellow undergraduate students in quantum computing. This whole thing was done in the form of a competitive game where winner would be the first person to manage to decrypt my initial message. If you are interested in more about this and other projects, please check out my team's GitHub repository.
+
+## How to cite this talk
+
+Myron Giannakis, "Using Qiskit to create Quantum Games", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Myron_Giannakis_qiskit_to_create_games
 
 ## Transcript
 

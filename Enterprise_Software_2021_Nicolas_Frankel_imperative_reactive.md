@@ -1,6 +1,6 @@
 # Migrating from Imperative to Reactive
 
-A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Nicolas Frankel](https://www.conf42.com/speaker_Nicolas_Frankel) (Developer Advocate @ Hazelcast). Page: https://www.conf42.com/Enterprise_Software_2021_Nicolas_Frankel_imperative_reactive
+A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Nicolas Frankel](https://www.conf42.com/speaker_Nicolas_Frankel) (Developer Advocate @ Hazelcast), March 25 2021. Page: https://www.conf42.com/Enterprise_Software_2021_Nicolas_Frankel_imperative_reactive
 
 Video: https://www.youtube.com/watch?v=EgSt47s8tFo
 
@@ -23,6 +23,10 @@ While Reactive Programming is very different from the usual Imperative way, ther
 - Instead of using the repository directly, my person handler will be using the caching service. What we want to do is to have everything asynchronous, nothing blocking. And as you can see, it might be a bit hard to get used to a reactive API.
 
 - If you need to migrate your spring boot application, I would advise you to migrating to functional APIs. Don't use reactive annotations with reactive engine. Use blockhound to migrate to reactive. If you are using Kotlin, really really advise to look at coroutines.
+
+## How to cite this talk
+
+Nicolas Frankel, "Migrating from Imperative to Reactive", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Nicolas_Frankel_imperative_reactive
 
 ## Transcript
 

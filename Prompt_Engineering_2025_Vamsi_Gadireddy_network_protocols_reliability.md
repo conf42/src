@@ -1,12 +1,16 @@
 # The AI-Driven Future of Network Engineering: Scaling Protocols, Reliability, and Intelligence
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Vamsi Gadireddy](https://www.conf42.com/speaker_Vamsi_Gadireddy) (Sr Network Engineer, Azure @ Microsoft). Page: https://www.conf42.com/Prompt_Engineering_2025_Vamsi_Gadireddy_network_protocols_reliability
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Vamsi Gadireddy](https://www.conf42.com/speaker_Vamsi_Gadireddy) (Sr Network Engineer, Azure @ Microsoft), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Vamsi_Gadireddy_network_protocols_reliability
 
 Video: https://www.youtube.com/watch?v=Q55GIEy-p4g
 
 ## Abstract
 
 Discover how AI is transforming network engineering from static infrastructure to intelligent, adaptive systems. Learn the skills, strategies, and tools needed to design scalable, resilient networks built for the future.
+
+## How to cite this talk
+
+Vamsi Gadireddy, "The AI-Driven Future of Network Engineering: Scaling Protocols, Reliability, and Intelligence", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Vamsi_Gadireddy_network_protocols_reliability
 
 ## Transcript
 

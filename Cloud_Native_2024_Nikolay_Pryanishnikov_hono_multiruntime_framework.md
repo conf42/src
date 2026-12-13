@@ -1,6 +1,6 @@
 # Hono: Multi-Runtime Web Framework for the Edges
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Nikolay Pryanishnikov](https://www.conf42.com/speaker_Nikolay_Pryanishnikov) (Full Stack TypeScript Developer @ Station Labs). Page: https://www.conf42.com/Cloud_Native_2024_Nikolay_Pryanishnikov_hono_multiruntime_framework
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Nikolay Pryanishnikov](https://www.conf42.com/speaker_Nikolay_Pryanishnikov) (Full Stack TypeScript Developer @ Station Labs), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Nikolay_Pryanishnikov_hono_multiruntime_framework
 
 Video: https://www.youtube.com/watch?v=ihgSwKq2OXY
 
@@ -21,6 +21,10 @@ Meet Hono, a web framework making it possible to run the same code on different 
 - Hono has a very simple API for middleware. Includes everything you want to do with authentication, caching course headers, logging and so on. You can get even very complex middleware done with Hono in a very easy way.
 
 - Another one of the most important features of API libraries is validation. Hono provides a zod validator for you. It's very easy to get going or even migrate your existing projects. Because API is so simple, it's easily extendable.
+
+## How to cite this talk
+
+Nikolay Pryanishnikov, "Hono: Multi-Runtime Web Framework for the Edges", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Nikolay_Pryanishnikov_hono_multiruntime_framework
 
 ## Transcript
 

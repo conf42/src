@@ -1,12 +1,16 @@
 # Using Azure AI Foundry to manage all your Large Language Models
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Peter De Tender](https://www.conf42.com/speaker_Peter_De_Tender) (Business Program Manager - Azure Technical Trainer @ Microsoft). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Peter_De_Tender_azure_models_management
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Peter De Tender](https://www.conf42.com/speaker_Peter_De_Tender) (Business Program Manager - Azure Technical Trainer @ Microsoft), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Peter_De_Tender_azure_models_management
 
 Video: https://www.youtube.com/watch?v=39HKmrC3AHI
 
 ## Abstract
 
 Microsoft embraced OpenAI for their Copilot and Azure AI solutions early 2024. But did you know, now more than a year later, you can deploy several other LLMs from different vendors, using your trusted Azure environment? Thanks to Azure AI Foundry.
+
+## How to cite this talk
+
+Peter De Tender, "Using Azure AI Foundry to manage all your Large Language Models", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Peter_De_Tender_azure_models_management
 
 ## Transcript
 

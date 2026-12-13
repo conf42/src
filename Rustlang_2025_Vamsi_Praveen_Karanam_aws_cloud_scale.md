@@ -1,6 +1,6 @@
 # Rust in the Cloud: Building AWS Applications That Scale
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Vamsi Praveen Karanam](https://www.conf42.com/speaker_Vamsi_Praveen_Karanam) (Software Development Engineer @ Amazon). Page: https://www.conf42.com/Rustlang_2025_Vamsi_Praveen_Karanam_aws_cloud_scale
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Vamsi Praveen Karanam](https://www.conf42.com/speaker_Vamsi_Praveen_Karanam) (Software Development Engineer @ Amazon), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Vamsi_Praveen_Karanam_aws_cloud_scale
 
 Video: https://www.youtube.com/watch?v=V1UIcChW4Ow
 
@@ -17,6 +17,10 @@ Key takeaways: Understanding when to choose which AWS service, how Rust's compil
 
 
 You'll leave equipped to build scalable, reliable AWS applications in Rust, focusing on cloud architecture patterns.
+
+## How to cite this talk
+
+Vamsi Praveen Karanam, "Rust in the Cloud: Building AWS Applications That Scale", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Vamsi_Praveen_Karanam_aws_cloud_scale
 
 ## Transcript
 

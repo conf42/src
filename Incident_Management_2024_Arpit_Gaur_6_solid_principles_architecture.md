@@ -1,12 +1,16 @@
 # Implementing SOLID Principles for Effective Code Architecture
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Arpit Gaur](https://www.conf42.com/speaker_Arpit_Gaur) (Principal Engineer @ Microsoft). Page: https://www.conf42.com/Incident_Management_2024_Arpit_Gaur_6_solid_principles_architecture
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Arpit Gaur](https://www.conf42.com/speaker_Arpit_Gaur) (Principal Engineer @ Microsoft), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Arpit_Gaur_6_solid_principles_architecture
 
 Video: https://www.youtube.com/watch?v=CubcodsKgSo
 
 ## Abstract
 
 SOLID principles are the foundation of clean, maintainable code. My talk shows you how to apply them in real-world projects, creating software that's adaptable, scalable, and easy to work with.
+
+## How to cite this talk
+
+Arpit Gaur, "Implementing SOLID Principles for Effective Code Architecture", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Arpit_Gaur_6_solid_principles_architecture
 
 ## Transcript
 

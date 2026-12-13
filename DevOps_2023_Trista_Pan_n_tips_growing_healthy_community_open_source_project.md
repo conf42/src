@@ -1,6 +1,6 @@
 # N tips for growing a healthy and active community around your open source project
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Trista Pan](https://www.conf42.com/speaker_Trista_Pan) (Co-Founder & CTO @ SphereEx). Page: https://www.conf42.com/DevOps_2023_Trista_Pan_n_tips_growing_healthy_community_open_source_project
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Trista Pan](https://www.conf42.com/speaker_Trista_Pan) (Co-Founder & CTO @ SphereEx), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Trista_Pan_n_tips_growing_healthy_community_open_source_project
 
 Video: https://www.youtube.com/watch?v=M_apOzweCgg
 
@@ -27,6 +27,10 @@ Takeaways:
 - Make your communication open. If you can make a community become open, that means people can have the chance to know more about it. Create a path for the people, the growing path. That will encourage you to put more efforts to maintain this community.
 
 - So how to join here or how to become the communities from the contributor. Be patient with the progress, you know that everything small from the small. And I believe if you really love open source women like the tech, technology or stem, I just want to share my experience.
+
+## How to cite this talk
+
+Trista Pan, "N tips for growing a healthy and active community around your open source project", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Trista_Pan_n_tips_growing_healthy_community_open_source_project
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # AI-Augmented Platform Engineering
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Ajay Chankramath](https://www.conf42.com/speaker_Ajay_Chankramath) (CTO @ Brillio). Page: https://www.conf42.com/Platform_Engineering_2024_Ajay_Chankramath_aiaugmented_platform_engineering
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Ajay Chankramath](https://www.conf42.com/speaker_Ajay_Chankramath) (CTO @ Brillio), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Ajay_Chankramath_aiaugmented_platform_engineering
 
 Video: https://www.youtube.com/watch?v=NTLmY4UdCa8
 
 ## Abstract
 
 AI-augmented platform engineering is transforming software delivery in 2024. By integrating predictive and generative AI, platforms are improving developer experience, efficiency, and infrastructure optimization.
+
+## How to cite this talk
+
+Ajay Chankramath, "AI-Augmented Platform Engineering", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Ajay_Chankramath_aiaugmented_platform_engineering
 
 ## Transcript
 

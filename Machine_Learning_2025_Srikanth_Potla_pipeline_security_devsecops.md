@@ -1,12 +1,16 @@
 # Machine Learning in the DevSecOps Pipeline: Revolutionizing Predictive Security for Cloud-Native Applications
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Srikanth Potla](https://www.conf42.com/speaker_Srikanth_Potla) (Senior Product Security Engineer @ Sofi). Page: https://www.conf42.com/Machine_Learning_2025_Srikanth_Potla_pipeline_security_devsecops
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Srikanth Potla](https://www.conf42.com/speaker_Srikanth_Potla) (Senior Product Security Engineer @ Sofi), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Srikanth_Potla_pipeline_security_devsecops
 
 Video: https://www.youtube.com/watch?v=NYhDGMUrPLI
 
 ## Abstract
 
 Discover how ML is revolutionizing cloud security—cutting incidents by 71% while tripling deployment speed. Learn battle-tested techniques from 500+ enterprises that reduced remediation time from 38 to 4.2 days. Transform your security posture overnight!
+
+## How to cite this talk
+
+Srikanth Potla, "Machine Learning in the DevSecOps Pipeline: Revolutionizing Predictive Security for Cloud-Native Applications", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Srikanth_Potla_pipeline_security_devsecops
 
 ## Transcript
 

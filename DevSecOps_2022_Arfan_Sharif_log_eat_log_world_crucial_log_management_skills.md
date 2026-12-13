@@ -1,6 +1,6 @@
 # It’s a log eat log world. Crucial Log Management Skills for DevSecOps
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Arfan Sharif](https://www.conf42.com/speaker_Arfan_Sharif) (Lead Technical Marketing Engineer @ CrowdStrike). Page: https://www.conf42.com/DevSecOps_2022_Arfan_Sharif_log_eat_log_world_crucial_log_management_skills
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Arfan Sharif](https://www.conf42.com/speaker_Arfan_Sharif) (Lead Technical Marketing Engineer @ CrowdStrike), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Arfan_Sharif_log_eat_log_world_crucial_log_management_skills
 
 Video: https://www.youtube.com/watch?v=f67kscTQrYY
 
@@ -27,6 +27,10 @@ The coupling of security operations and software delivery offers a wonderful use
 - Logs provide excellent visibility into potential security considerations. Logs from production environments can help in the detection of security issues. You can't practice devsecops if your developers, IT engineers and security engineers lack shared visibility into the state of each application release.
 
 - CrowdStrike's log management solution allows you to bring in data from your entire estate. It helps across use cases such as DevOps, it operations, security and compliance, as well as business analytics. Crowdstrike also offers an all in one cloud native platform.
+
+## How to cite this talk
+
+Arfan Sharif, "It’s a log eat log world. Crucial Log Management Skills for DevSecOps", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Arfan_Sharif_log_eat_log_world_crucial_log_management_skills
 
 ## Transcript
 

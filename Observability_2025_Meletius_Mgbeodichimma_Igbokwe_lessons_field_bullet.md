@@ -1,12 +1,16 @@
 # OpenTelemetry Is Not a Silver Bullet: Lessons from the Field
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Meletius Mgbeodichimma Igbokwe](https://www.conf42.com/speaker_Meletius_Mgbeodichimma_Igbokwe) (Senior Modern Workplace Engineer). Page: https://www.conf42.com/Observability_2025_Meletius_Mgbeodichimma_Igbokwe_lessons_field_bullet
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Meletius Mgbeodichimma Igbokwe](https://www.conf42.com/speaker_Meletius_Mgbeodichimma_Igbokwe) (Senior Modern Workplace Engineer), June 5 2025. Page: https://www.conf42.com/Observability_2025_Meletius_Mgbeodichimma_Igbokwe_lessons_field_bullet
 
 Video: https://www.youtube.com/watch?v=fAuhNeJA1zE
 
 ## Abstract
 
 OpenTelemetry is changing the way teams think about observability, but it is not always smooth sailing. In this talk, we share hard-earned lessons from real teams who tried to make OpenTelemetry work in production. Hear about unexpected challenges, mistakes that resources,and solutions that worked
+
+## How to cite this talk
+
+Meletius Mgbeodichimma Igbokwe, "OpenTelemetry Is Not a Silver Bullet: Lessons from the Field", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Meletius_Mgbeodichimma_Igbokwe_lessons_field_bullet
 
 ## Transcript
 

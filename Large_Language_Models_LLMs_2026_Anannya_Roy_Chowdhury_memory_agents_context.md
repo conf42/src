@@ -1,6 +1,6 @@
 # Make Agents Remember the Right Context at the Right Time
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Anannya Roy Chowdhury](https://www.conf42.com/speaker_Anannya_Roy_Chowdhury) (GenAI Developer/Advocate @ AWS). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Anannya_Roy_Chowdhury_memory_agents_context
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Anannya Roy Chowdhury](https://www.conf42.com/speaker_Anannya_Roy_Chowdhury) (GenAI Developer/Advocate @ AWS), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Anannya_Roy_Chowdhury_memory_agents_context
 
 Video: https://www.youtube.com/watch?v=TVvo_Atx8lk
 
@@ -16,6 +16,10 @@ We’ll explore:
 - Hybrid retrieval strategies combining semantic, structured signals
 
 We’ll also present a reference architecture and real-world failure scenarios, showing how poor memory design leads to hallucinations, cascading agent errors, and cost blowups—and how to fix them.
+
+## How to cite this talk
+
+Anannya Roy Chowdhury, "Make Agents Remember the Right Context at the Right Time", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Anannya_Roy_Chowdhury_memory_agents_context
 
 ## Transcript
 

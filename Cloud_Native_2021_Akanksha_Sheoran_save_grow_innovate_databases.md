@@ -1,6 +1,6 @@
 # Save, Grow and Innovate using AWS Databases
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Akanksha Sheoran](https://www.conf42.com/speaker_Akanksha_Sheoran) (EMEA Business Development Manager @ AWS). Page: https://www.conf42.com/Cloud_Native_2021_Akanksha_Sheoran_save_grow_innovate_databases
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Akanksha Sheoran](https://www.conf42.com/speaker_Akanksha_Sheoran) (EMEA Business Development Manager @ AWS), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Akanksha_Sheoran_save_grow_innovate_databases
 
 Video: https://www.youtube.com/watch?v=TbVJD1qUtQk
 
@@ -23,6 +23,10 @@ In this session, you will learn how AWS databases help you save cost, increase a
 - DocumentDB is compatible with MongoDB 3640 drivers and tools. Customers can easily migrate their MongoDB databases on premises or from on premises to either EC two or to document DB. Now database Freedom is an AWS database and analytics modernization incentive focused on accelerating enterprise migrations.
 
 - So in combination of playbook dms, it is very easy to migrate your databases to AWS. We recommend looking into our partners that can help you to do any proof of concept or actually can do migrations for you as well. More information, contact us.
+
+## How to cite this talk
+
+Akanksha Sheoran, "Save, Grow and Innovate using AWS Databases", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Akanksha_Sheoran_save_grow_innovate_databases
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Technical deep dive of Mobile Payment Systems and its Rise
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Likhit Mada](https://www.conf42.com/speaker_Likhit_Mada) (Software Engineer Co-op @ Intuit). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Likhit_Mada_evolution_mobile_payment
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Likhit Mada](https://www.conf42.com/speaker_Likhit_Mada) (Software Engineer Co-op @ Intuit), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Likhit_Mada_evolution_mobile_payment
 
 Video: https://www.youtube.com/watch?v=SvF9KxT0C4c
 
 ## Abstract
 
 Unlock the future of mobile payments! Explore the breakthroughs in security, scalability, and reliability driving global adoption. Learn how platforms like Apple Pay and UPI are reshaping commerce, and discover the challenges and innovations shaping the future of FinTech on a global scale.
+
+## How to cite this talk
+
+Likhit Mada, "Technical deep dive of Mobile Payment Systems and its Rise", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Likhit_Mada_evolution_mobile_payment
 
 ## Transcript
 

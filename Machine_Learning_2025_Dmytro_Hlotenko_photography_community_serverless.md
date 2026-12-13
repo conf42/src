@@ -1,12 +1,16 @@
 # Reinventing Event Photography: How AWS AI and Serverless Transform Community Moments
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Dmytro Hlotenko](https://www.conf42.com/speaker_Dmytro_Hlotenko) (Cloud Engineer - Architect - CloudOps @ APA-IT Informations Technologie GmbH). Page: https://www.conf42.com/Machine_Learning_2025_Dmytro_Hlotenko_photography_community_serverless
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Dmytro Hlotenko](https://www.conf42.com/speaker_Dmytro_Hlotenko) (Cloud Engineer - Architect - CloudOps @ APA-IT Informations Technologie GmbH), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Dmytro_Hlotenko_photography_community_serverless
 
 Video: https://www.youtube.com/watch?v=fcFS2Z7UEis
 
 ## Abstract
 
 Imagine processing 8000 photos real-time in the way no one else ever did. I combined a puzzle of diverse technical opportunities into the technical miracle powered by AWS that worked together to sort photos, maintain socials, and deliver moments to the community during the Community Day DACH 2024.
+
+## How to cite this talk
+
+Dmytro Hlotenko, "Reinventing Event Photography: How AWS AI and Serverless Transform Community Moments", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Dmytro_Hlotenko_photography_community_serverless
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # You Can't Debug What You Can't See: Observability for AI Agents
 
-A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Sabith K Soopy](https://www.conf42.com/speaker_Sabith_K_Soopy) (Principal Software Engineer @ Stackgen). Page: https://www.conf42.com/Observability_2026_Sabith_K_Soopy_agents_debugging_tracing
+A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Sabith K Soopy](https://www.conf42.com/speaker_Sabith_K_Soopy) (Principal Software Engineer @ Stackgen), September 10 2026. Page: https://www.conf42.com/Observability_2026_Sabith_K_Soopy_agents_debugging_tracing
 
 Video: https://www.youtube.com/watch?v=JT9mhxn8SgY
 
 ## Abstract
 
 Traditional APM tells you a request was slow. It won't tell you an agent burned 40k tokens narrating a wrong answer. Observability for AI agents needs new primitives: session traces across multi-step reasoning, tool attribution (which call cost what), and token budgets as first-class signals. This talk covers what we instrument at StackGen — spans that follow an agent through plan/gather/present, per-tool cost and latency, and evidence checks that show whether output was grounded — plus how we debug a bad session after the fact. You'll leave with an observability starter set that goes beyond dashboards into "why did this agent do that."
+
+## How to cite this talk
+
+Sabith K Soopy, "You Can't Debug What You Can't See: Observability for AI Agents", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Sabith_K_Soopy_agents_debugging_tracing
 
 ## Transcript
 

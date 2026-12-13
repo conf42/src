@@ -1,6 +1,6 @@
 # Evangelizing the SRE mindset: Building a culture of reliability and ownership
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Cristina Buenahora Bustamante](https://www.conf42.com/speaker_Cristina_Buenahora_Bustamante) (Founding Engineer @ Cortex). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Cristina_Buenahora_Bustamante_evangelizing_culture_ownership
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Cristina Buenahora Bustamante](https://www.conf42.com/speaker_Cristina_Buenahora_Bustamante) (Founding Engineer @ Cortex), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Cristina_Buenahora_Bustamante_evangelizing_culture_ownership
 
 Video: https://www.youtube.com/watch?v=S-JZL1j-X2c
 
@@ -33,6 +33,10 @@ This talk will take a deep dive into the core principles of SRE thinking and how
 - What does it mean to foster a culture of reliability and ownership? The first and most important thing is ownership. People should worry about letting their customers down, not about getting yelled at by their boss. At the end of the day, it's all about the customers and your users.
 
 - Average developer spends more than 17 hours a week dealing with maintenance issues. Bad code is debt, and debt is something that all engineering, all leaders, understand. There are three ways to pay down the debt slowly over time.
+
+## How to cite this talk
+
+Cristina Buenahora Bustamante, "Evangelizing the SRE mindset: Building a culture of reliability and ownership", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Cristina_Buenahora_Bustamante_evangelizing_culture_ownership
 
 ## Transcript
 

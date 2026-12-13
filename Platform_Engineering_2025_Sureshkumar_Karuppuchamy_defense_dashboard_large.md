@@ -1,12 +1,16 @@
 # From Dashboard to Defense: Automating Resilience at Large Scale
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Sureshkumar Karuppuchamy](https://www.conf42.com/speaker_Sureshkumar_Karuppuchamy) (Engineering Lead @ eBay). Page: https://www.conf42.com/Platform_Engineering_2025_Sureshkumar_Karuppuchamy_defense_dashboard_large
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Sureshkumar Karuppuchamy](https://www.conf42.com/speaker_Sureshkumar_Karuppuchamy) (Engineering Lead @ eBay), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Sureshkumar_Karuppuchamy_defense_dashboard_large
 
 Video: https://www.youtube.com/watch?v=L5Y4Wt3yP4o
 
 ## Abstract
 
 Go beyond dashboards: see how we engineered adaptive rate limiting, auto-rollbacks, circuit breakers, and closed-loop pipelines to build a self-healing, high-scale listing platform that keeps billions of transactions resilient — with zero manual firefighting.
+
+## How to cite this talk
+
+Sureshkumar Karuppuchamy, "From Dashboard to Defense: Automating Resilience at Large Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Sureshkumar_Karuppuchamy_defense_dashboard_large
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Go to the Edge
 
-A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Liam Hampton](https://www.conf42.com/speaker_Liam_Hampton) (Cloud Advocate @ Microsoft). Page: https://www.conf42.com/Golang_2022_Liam_Hampton_to_the_edge
+A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Liam Hampton](https://www.conf42.com/speaker_Liam_Hampton) (Cloud Advocate @ Microsoft), March 31 2022. Page: https://www.conf42.com/Golang_2022_Liam_Hampton_to_the_edge
 
 Video: https://www.youtube.com/watch?v=xM8myEOM2yQ
 
@@ -21,6 +21,10 @@ With IoT devices now forming a fundamental part of this world and fuelling the m
 - Now, another one is a post notification. I want a notification where the postie comes, drops the post off, lands in the letterbox. This would then trigger the Arduino to do something for me. I'm using visual studio code and the Tinygo vs code plugin. The syntax is no different to go code.
 
 - The next one is a Lego wheel for GitHub notifications. The third is a dashboard with some youre home sensors. And if you want to give tinygo a go, you can. There is a tinygo playground much like the go playground.
+
+## How to cite this talk
+
+Liam Hampton, "Go to the Edge", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Liam_Hampton_to_the_edge
 
 ## Transcript
 

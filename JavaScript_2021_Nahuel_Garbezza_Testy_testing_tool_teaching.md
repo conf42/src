@@ -1,6 +1,6 @@
 # Testy: a minimal testing tool designed for teaching
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Nahuel Garbezza](https://www.conf42.com/speaker_Nahuel_Garbezza) (Software Craftsman @ 10Pines). Page: https://www.conf42.com/JavaScript_2021_Nahuel_Garbezza_Testy_testing_tool_teaching
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Nahuel Garbezza](https://www.conf42.com/speaker_Nahuel_Garbezza) (Software Craftsman @ 10Pines), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Nahuel_Garbezza_Testy_testing_tool_teaching
 
 Video: https://www.youtube.com/watch?v=iDPyFa6HV4o
 
@@ -23,6 +23,10 @@ In the presentation, I'll give an overview of the tool, and a little demonstrati
 - Once you keep adding features and keep adding code, eventually tool might become complex. One visual hint that helped me to control the complexity is this idea of module chart. This is just to have an idea of like a visual idea of how complex your software is.
 
 - Writing test is as easy as calling a test function that gets imported from our testing module. If there are failures, we will see them here. Unique feature is undetermination if both things are undefined. This is to prevent false positives when writing tests.
+
+## How to cite this talk
+
+Nahuel Garbezza, "Testy: a minimal testing tool designed for teaching", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Nahuel_Garbezza_Testy_testing_tool_teaching
 
 ## Transcript
 

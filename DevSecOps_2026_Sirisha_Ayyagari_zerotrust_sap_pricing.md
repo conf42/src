@@ -1,6 +1,6 @@
 # Securing the AI Perimeter: Building Zero-Trust Integration Patterns for AI-Driven Pricing in SAP
 
-A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Sirisha Ayyagari](https://www.conf42.com/speaker_Sirisha_Ayyagari) (Software Developer @ Software Developer). Page: https://www.conf42.com/DevSecOps_2026_Sirisha_Ayyagari_zerotrust_sap_pricing
+A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Sirisha Ayyagari](https://www.conf42.com/speaker_Sirisha_Ayyagari) (Software Developer @ Software Developer), October 1 2026. Page: https://www.conf42.com/DevSecOps_2026_Sirisha_Ayyagari_zerotrust_sap_pricing
 
 Video: https://www.youtube.com/watch?v=K2-KFfvy9cY
 
@@ -13,6 +13,10 @@ This session presents a production-tested architecture for securely integrating 
 We walk through the DevSecOps practices that made this deployment safe to ship: securing and rate-limiting the AI-to-SAP API boundary, validating and sanitizing every model output before it touches a financial transaction, enforcing least-privilege access between the AI layer and SAP, and building in circuit breakers and rollback paths so a misbehaving model can never directly alter pricing, discounting, or revenue data. We also cover the governance layer: logging and traceability for every AI-influenced pricing decision, to satisfy internal audit and regulatory review.
 
 Attendees will leave with a concrete blueprint for threat-modeling AI integrations into core ERP systems, practical ABAP-side guardrail patterns, and a replicable security architecture for teams under pressure to adopt AI without compromising the financial controls their business depends on.
+
+## How to cite this talk
+
+Sirisha Ayyagari, "Securing the AI Perimeter: Building Zero-Trust Integration Patterns for AI-Driven Pricing in SAP", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Sirisha_Ayyagari_zerotrust_sap_pricing
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # APIOps Amplified: Harnessing AI for Rapid API Delivery
 
-A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Rick Spurgeon](https://www.conf42.com/speaker_Rick_Spurgeon) (Developer Advocate @ Kong). Page: https://www.conf42.com/Platform_Engineering_2023_Rick_Spurgeon_apiops_amplified_ai_rapid_api_delivery
+A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Rick Spurgeon](https://www.conf42.com/speaker_Rick_Spurgeon) (Developer Advocate @ Kong), September 7 2023. Page: https://www.conf42.com/Platform_Engineering_2023_Rick_Spurgeon_apiops_amplified_ai_rapid_api_delivery
 
 Video: https://www.youtube.com/watch?v=rDtTWuSqZrs
 
@@ -21,6 +21,10 @@ APIOps is the process of applying the proven principles of DevOps and GitOps to 
 - Kong Connect provides a suite of APIs and all of that is available to you on developer comhq. com. This is where we're building out our API ops capabilities for Dec. If you want to contribute or help us build out these capabilities, we would love that.
 
 - Kong Connect chat GBT. GitHub GitHub actions in the GitHub Cli. And again, I would like to go back to the front, and if you'd like to reach out to me, discuss this or any of the other topics about Kong or APIs API gateways.
+
+## How to cite this talk
+
+Rick Spurgeon, "APIOps Amplified: Harnessing AI for Rapid API Delivery", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Rick_Spurgeon_apiops_amplified_ai_rapid_api_delivery
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # DevSecOps Supply Chain Defense: Proactive Strategies Against Modern Cyber Threats
 
-A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Gresshma Atluri](https://www.conf42.com/speaker_Gresshma_Atluri) (Cybersecurity Risk Analyst @ Chevron). Page: https://www.conf42.com/DevSecOps_2025_Gresshma_Atluri_supply_chain_threats
+A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Gresshma Atluri](https://www.conf42.com/speaker_Gresshma_Atluri) (Cybersecurity Risk Analyst @ Chevron), December 4 2025. Page: https://www.conf42.com/DevSecOps_2025_Gresshma_Atluri_supply_chain_threats
 
 Video: https://www.youtube.com/watch?v=KK3CEw2BKQ0
 
 ## Abstract
 
 Transform your DevSecOps pipeline security with proven strategies that reduce supply chain attacks by 57%. Learn actionable frameworks from real-world incidents to build resilient, proactive defense systems that protect your entire software delivery lifecycle.
+
+## How to cite this talk
+
+Gresshma Atluri, "DevSecOps Supply Chain Defense: Proactive Strategies Against Modern Cyber Threats", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Gresshma_Atluri_supply_chain_threats
 
 ## Transcript
 

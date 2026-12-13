@@ -1,6 +1,6 @@
 # Disaster Recovery preparedness using Chaos Engineering
 
-A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Kyle Shelton](https://www.conf42.com/speaker_Kyle_Shelton) (Chaos & Reliability Engineering & Builder @ AWS). Page: https://www.conf42.com/Chaos_Engineering_2022_Kyle_Shelton_disaster_recovery_preparedness
+A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Kyle Shelton](https://www.conf42.com/speaker_Kyle_Shelton) (Chaos & Reliability Engineering & Builder @ AWS), March 10 2022. Page: https://www.conf42.com/Chaos_Engineering_2022_Kyle_Shelton_disaster_recovery_preparedness
 
 Video: https://www.youtube.com/watch?v=9den8fe82ck
 
@@ -23,6 +23,10 @@ Fire drills and DR plan Confidence
 - Using chaos engineering to prepare better your resiliency posture. Testing in a non production environment should always be performed regularly. Always assess your risk for appetite and make sure to isolate failures at all times. Having a blameless culture is something that really needs to be in place.
 
 - You can run recurring experiments, right? Machine led processes like unit tests, regression tests, integration tests, and load tests. It's important to consider the scope and the duration of the recurrent fault injection experiments. Make sure you put them in the later stages of your CI CD pipeline.
+
+## How to cite this talk
+
+Kyle Shelton, "Disaster Recovery preparedness using Chaos Engineering", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Kyle_Shelton_disaster_recovery_preparedness
 
 ## Transcript
 

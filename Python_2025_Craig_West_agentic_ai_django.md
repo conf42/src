@@ -1,12 +1,16 @@
 # Implementing Agentic AI Solutions in Python from scratch
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Craig West](https://www.conf42.com/speaker_Craig_West) (Backend Pythonista). Page: https://www.conf42.com/Python_2025_Craig_West_agentic_ai_django
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Craig West](https://www.conf42.com/speaker_Craig_West) (Backend Pythonista), February 6 2025. Page: https://www.conf42.com/Python_2025_Craig_West_agentic_ai_django
 
 Video: https://www.youtube.com/watch?v=BaWTWtKP7nE
 
 ## Abstract
 
 The use of AI and AI Agents in everyday Django can be viewed as `AI as API` where we can create on the Django side powerful agentic APIs.
+
+## How to cite this talk
+
+Craig West, "Implementing Agentic AI Solutions in Python from scratch", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Craig_West_agentic_ai_django
 
 ## Transcript
 

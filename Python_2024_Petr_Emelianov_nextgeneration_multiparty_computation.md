@@ -1,6 +1,6 @@
 # Next-Generation PeT: Exploring the Future of Multi-Party Computation Software
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Petr Emelianov](https://www.conf42.com/speaker_Petr_Emelianov) (CEO @ Bloomtech). Page: https://www.conf42.com/Python_2024_Petr_Emelianov_nextgeneration_multiparty_computation
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Petr Emelianov](https://www.conf42.com/speaker_Petr_Emelianov) (CEO @ Bloomtech), February 29 2024. Page: https://www.conf42.com/Python_2024_Petr_Emelianov_nextgeneration_multiparty_computation
 
 Video: https://www.youtube.com/watch?v=_h4IhB6KCHs
 
@@ -19,6 +19,10 @@ Dive into the future of privacy-enhancing technologies! Join me on a thrilling e
 - Secure multiparty computation is a great technology. But as always, there are some limitations. It requires infrastructure that can cost more than the one you need for commodity computations. The truly secure and efficient protocols you can use in the real world are way harder.
 
 - Security considerations include randomness, modular arithmetic and maliciousness. Modern MPC protocols are more practical and efficient than other previously preserving methods. I hope my talk encourage you to investigate with topic on your own contributing to a more secure digital world.
+
+## How to cite this talk
+
+Petr Emelianov, "Next-Generation PeT: Exploring the Future of Multi-Party Computation Software", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Petr_Emelianov_nextgeneration_multiparty_computation
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Regress to Progress: A Child’s Mindset for Growth
 
-A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Rain Leander](https://www.conf42.com/speaker_Rain_Leander) (Developer Advocate @ Cockroach Labs). Page: https://www.conf42.com/Python_2022_Rain_Leander_regress_progress_childs_mindset_growth
+A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Rain Leander](https://www.conf42.com/speaker_Rain_Leander) (Developer Advocate @ Cockroach Labs), January 27 2022. Page: https://www.conf42.com/Python_2022_Rain_Leander_regress_progress_childs_mindset_growth
 
 Video: https://www.youtube.com/watch?v=WvQMG0oQYQk
 
@@ -17,6 +17,10 @@ Most recently I'm diving into two new technologies - distributed databases and j
 - You on the road to conquering the world. You need to get in touch with your inner child to make progress. Being brave is not a lack of fear. It's moving forward despite that fear. Here are some baby steps.
 
 - National Institution for Play gathers research from diverse play scientists and practitioners to prove that play is good for your physical and mental health. The key to exploration is to stay curious. Follow these steps and you will conquer the world.
+
+## How to cite this talk
+
+Rain Leander, "Regress to Progress: A Child’s Mindset for Growth", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Rain_Leander_regress_progress_childs_mindset_growth
 
 ## Transcript
 

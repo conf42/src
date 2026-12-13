@@ -1,6 +1,6 @@
 # Your trusty Python package: TTPs of attacks on OSS in Python
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Leonid Akinin](https://www.conf42.com/speaker_Leonid_Akinin) (Security Architect @ EPAM Systems). Page: https://www.conf42.com/DevSecOps_2023_Leonid_Akinin_trusty_package_ttps_oss_python
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Leonid Akinin](https://www.conf42.com/speaker_Leonid_Akinin) (Security Architect @ EPAM Systems), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Leonid_Akinin_trusty_package_ttps_oss_python
 
 Video: https://www.youtube.com/watch?v=2QhVf5JAXfM
 
@@ -33,6 +33,10 @@ What can be better than another talk on supply chain attacks? A talk with a live
 - You can use individual development sandboxes. Review project details and reputations so as we demonstrated earlier. Avoid projects that are not published in PYPI. Restrict direct downloads of dependencies. Use proxies. And now we are moving into defenses.
 
 - Thanks to Bunny Road CTF team and flat icon. com for the graphics. Please use one of these two QR codes. I will release all these samples of the code so you can go through them and play with them on your own. With this, I will wrap up this talk.
+
+## How to cite this talk
+
+Leonid Akinin, "Your trusty Python package: TTPs of attacks on OSS in Python", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Leonid_Akinin_trusty_package_ttps_oss_python
 
 ## Transcript
 

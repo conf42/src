@@ -1,12 +1,16 @@
 # Billions of Records in MySQL: Lessons Learned
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Lukas Vileikis](https://www.conf42.com/speaker_Lukas_Vileikis) (Author, Database Wrangler, Security Engineer). Page: https://www.conf42.com/Platform_Engineering_2024_Lukas_Vileikis_mysql_records_lessons
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Lukas Vileikis](https://www.conf42.com/speaker_Lukas_Vileikis) (Author, Database Wrangler, Security Engineer), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Lukas_Vileikis_mysql_records_lessons
 
 Video: https://www.youtube.com/watch?v=BK23mqbgGG4
 
 ## Abstract
 
 Database performance issues are always a concern. If you're asking, "How do I optimize MySQL for big data?" or struggling to achieve and maintain high performance on your MySQL instances, this talk is for you. We will also cover bugs in MySQL discovered by the Lukas.
+
+## How to cite this talk
+
+Lukas Vileikis, "Billions of Records in MySQL: Lessons Learned", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Lukas_Vileikis_mysql_records_lessons
 
 ## Transcript
 

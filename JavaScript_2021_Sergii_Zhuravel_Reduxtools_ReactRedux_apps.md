@@ -1,6 +1,6 @@
 # Ducks, Re-ducks, Redux-tools - modular approaches for structuring React/Redux apps
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Sergii Zhuravel](https://www.conf42.com/speaker_Sergii_Zhuravel) (Lead Software Engineer @ Absio). Page: https://www.conf42.com/JavaScript_2021_Sergii_Zhuravel_Reduxtools_ReactRedux_apps
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Sergii Zhuravel](https://www.conf42.com/speaker_Sergii_Zhuravel) (Lead Software Engineer @ Absio), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Sergii_Zhuravel_Reduxtools_ReactRedux_apps
 
 Video: https://www.youtube.com/watch?v=8T_oB4KgsA4
 
@@ -25,6 +25,10 @@ Plan:
 - Dax was the first attempt, as for me, to change the rules of the game. After that redux appeared. The difference between DaX and Redux is that Dax's modular approach is nice, but it doesn't work. With Redux, we can easily add tests directly in the DAX folder.
 
 - Redux toolkit is a logical continuation of this saga with Daxis. They use the same pattern or approaches for improving the structure of the redux application. How do you structure your Redux app? Please share by the way.
+
+## How to cite this talk
+
+Sergii Zhuravel, "Ducks, Re-ducks, Redux-tools - modular approaches for structuring React/Redux apps", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Sergii_Zhuravel_Reduxtools_ReactRedux_apps
 
 ## Transcript
 

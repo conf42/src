@@ -1,12 +1,16 @@
 # Bridging Legacy and Cloud-Native Systems: Middleware Strategies for Scalable, Secure, and Resilient Enterprise Integration
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Suman Neela](https://www.conf42.com/speaker_Suman_Neela) (Integration Developer @ AppsTek). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Suman_Neela_bridging_legacy_cloud
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Suman Neela](https://www.conf42.com/speaker_Suman_Neela) (Integration Developer @ AppsTek), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Suman_Neela_bridging_legacy_cloud
 
 Video: https://www.youtube.com/watch?v=dS64XZX3Rck
 
 ## Abstract
 
 Struggling to integrate legacy systems with cloud-native architectures? Middleware is the key! Discover how top enterprises boost reliability by 75%, cut manual processing by 48%, and secure hybrid environments. Join us to unlock seamless, scalable, and future-proof integration strategies!
+
+## How to cite this talk
+
+Suman Neela, "Bridging Legacy and Cloud-Native Systems: Middleware Strategies for Scalable, Secure, and Resilient Enterprise Integration", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Suman_Neela_bridging_legacy_cloud
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Self-hosted LLMs across all your devices and GPUs
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Michael Yuan](https://www.conf42.com/speaker_Michael_Yuan) (Co-founder @ Second State & WasmEdge). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Michael_Yuan_Selfhost_LLMs_on_Macacross_devices_Fast_and_Efficient
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Michael Yuan](https://www.conf42.com/speaker_Michael_Yuan) (Co-founder @ Second State & WasmEdge), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Michael_Yuan_Selfhost_LLMs_on_Macacross_devices_Fast_and_Efficient
 
 Video: https://www.youtube.com/watch?v=O0TRkjrDh78
 
@@ -21,6 +21,10 @@ Fast and Portable Llama2 Inference on the Heterogeneous Edge: An alternative to 
 - Lama Edge is a developer platform for Python. It allows applications to talk to a large language model using a knowledge base. Here's a demo showing the easiest way to run an API server for such a model.
 
 - All right, so that brings the end to our talk. We have done three different demos, from the easy to the most sophisticated. And I hope you would have time to at least install Lama edge on your own computer and install large language models so you can play with it. There are a lot more that we can get into.
+
+## How to cite this talk
+
+Michael Yuan, "Self-hosted LLMs across all your devices and GPUs", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Michael_Yuan_Selfhost_LLMs_on_Macacross_devices_Fast_and_Efficient
 
 ## Transcript
 

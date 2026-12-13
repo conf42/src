@@ -1,12 +1,16 @@
 # AI-Driven Testing for Conversational AI: LLM-as-Judge, Generative QA, and Scalable Automation
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Yash Panjari](https://www.conf42.com/speaker_Yash_Panjari) (Senior Software Development Engineer @ Apple). Page: https://www.conf42.com/Prompt_Engineering_2025_Yash_Panjari_testing_conversational_automation
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Yash Panjari](https://www.conf42.com/speaker_Yash_Panjari) (Senior Software Development Engineer @ Apple), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Yash_Panjari_testing_conversational_automation
 
 Video: https://www.youtube.com/watch?v=TnLH2P2BEDU
 
 ## Abstract
 
 Testing conversational AI is hard—human dialogue is unpredictable and diverse. This talk reveals how LLM-as-Judge and generative AI redefine QA with automated evaluation and intelligent test data, enabling scalable, reliable, and cost-efficient testing of voice and chat systems.
+
+## How to cite this talk
+
+Yash Panjari, "AI-Driven Testing for Conversational AI: LLM-as-Judge, Generative QA, and Scalable Automation", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Yash_Panjari_testing_conversational_automation
 
 ## Transcript
 

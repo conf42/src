@@ -1,6 +1,6 @@
 # Using Arch-Go to continuously test the quality of our architecture
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Francisco Daines](https://www.conf42.com/speaker_Francisco_Daines) (Senior Software Developer @ Walmart). Page: https://www.conf42.com/Golang_2021_Francisco_Daines_archgo_architecture_tooling_test_guidelines_automation
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Francisco Daines](https://www.conf42.com/speaker_Francisco_Daines) (Senior Software Developer @ Walmart), June 24 2021. Page: https://www.conf42.com/Golang_2021_Francisco_Daines_archgo_architecture_tooling_test_guidelines_automation
 
 Video: https://www.youtube.com/watch?v=LAWdzqBtxL8
 
@@ -25,6 +25,10 @@ This talk is about Arch-Go, a testing tool which provides a simple way to docume
 - Archgo generates a simple verification report that shows the result of the verification process. Architecture tests are supported by Archgo. Do you want to contribute with Archgo? You just need to download these tool, use it, and create some pull requests.
 
 - This is the ideas backlog. There are many ideas in the backlog. I'm very interested to know what do you think about them? And of course, if you have new ideas, you are welcome. I invite you to participate in the rest of the sessions of this conference.
+
+## How to cite this talk
+
+Francisco Daines, "Using Arch-Go to continuously test the quality of our architecture", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Francisco_Daines_archgo_architecture_tooling_test_guidelines_automation
 
 ## Transcript
 

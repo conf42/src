@@ -1,12 +1,16 @@
 # Enhancing Cloud Computing Security with Multi-Layered Protection and Advanced Threat Detection
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Venukumar Chirlawar](https://www.conf42.com/speaker_Venukumar_Chirlawar) (Senior Software Development Engineer @ Amazon). Page: https://www.conf42.com/Platform_Engineering_2024_Venukumar_Chirlawar_cloud_security_protection
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Venukumar Chirlawar](https://www.conf42.com/speaker_Venukumar_Chirlawar) (Senior Software Development Engineer @ Amazon), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Venukumar_Chirlawar_cloud_security_protection
 
 Video: https://www.youtube.com/watch?v=sZlDzAXI5Mg
 
 ## Abstract
 
 As cloud computing spending soars to $1.3 trillion by 2025, securing cloud environments is crucial. Discover cutting-edge cloud security strategies, multilayered protection, and advanced threat detection. Learn from real-world case studies and proactive measures to safeguard data and reduce breach times.
+
+## How to cite this talk
+
+Venukumar Chirlawar, "Enhancing Cloud Computing Security with Multi-Layered Protection and Advanced Threat Detection", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Venukumar_Chirlawar_cloud_security_protection
 
 ## Transcript
 

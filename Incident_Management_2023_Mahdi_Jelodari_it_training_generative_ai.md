@@ -1,6 +1,6 @@
 # IT incident management training and assessment using generative AI
 
-A talk at [Conf42 Incident Management 2023](https://www.conf42.com/im2023) by [Mahdi Jelodari](https://www.conf42.com/speaker_Mahdi_Jelodari) (ML / IoT Specialist @ Uptime Labs). Page: https://www.conf42.com/Incident_Management_2023_Mahdi_Jelodari_it_training_generative_ai
+A talk at [Conf42 Incident Management 2023](https://www.conf42.com/im2023) by [Mahdi Jelodari](https://www.conf42.com/speaker_Mahdi_Jelodari) (ML / IoT Specialist @ Uptime Labs), October 19 2023. Page: https://www.conf42.com/Incident_Management_2023_Mahdi_Jelodari_it_training_generative_ai
 
 Video: https://www.youtube.com/watch?v=RQejDeQdj60
 
@@ -14,6 +14,10 @@ engineers and managers to respond eﬀectively to incidents. In this talk you wi
 - Matty from Uptime Labs leads generative AI projects in the space of instant management. Matty: The main components that all we know related to people management is missing in this definition. There is more people managers elements to instant management elements.
 
 -  uptime Labs is an immersive environment to enable people to practice people skills along with technical skills such as time management. In a gamified environment you can practice and hone your skills and improve them. We believe this will help to hone incident responsive skills over time.
+
+## How to cite this talk
+
+Mahdi Jelodari, "IT incident management training and assessment using generative AI", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Mahdi_Jelodari_it_training_generative_ai
 
 ## Transcript
 

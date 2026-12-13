@@ -1,6 +1,6 @@
 # Gentle Introduction to LLM Security
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Eugene Neelou](https://www.conf42.com/speaker_Eugene_Neelou) (LLM Security @ OWASP Foundation). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Eugene_Neelou_gentle_introduction_llm_security
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Eugene Neelou](https://www.conf42.com/speaker_Eugene_Neelou) (LLM Security @ OWASP Foundation), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Eugene_Neelou_gentle_introduction_llm_security
 
 Video: https://www.youtube.com/watch?v=4-6vspDuyMI
 
@@ -15,6 +15,10 @@ Large language models (LLMs) present new opportunities for software while also i
 - Developers of LLM based chat applications implement safety measures and content filters. But malicious prompts can still bypass these safeguards. This vulnerability in LLM guardrails opens the door for an attack known as jailbreaking. Such vulnerabilities can lead to severe consequences.
 
 - With the proliferation of open source ecosystems, LLM developers heavily rely on public models, datasets, and libraries. Vulnerable software packages of machine learning frameworks or standard libraries can introduce new vulnerabilities and enable attacker control. My primary advice here is to consider the security of the entire system.
+
+## How to cite this talk
+
+Eugene Neelou, "Gentle Introduction to LLM Security", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Eugene_Neelou_gentle_introduction_llm_security
 
 ## Transcript
 

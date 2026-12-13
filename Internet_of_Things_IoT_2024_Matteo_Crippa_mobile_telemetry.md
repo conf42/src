@@ -1,12 +1,16 @@
 # Unveiling the Vital Link between IoT and Mobile: The Power of Telemetry
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Matteo Crippa](https://www.conf42.com/speaker_Matteo_Crippa) (Mobile Team Leader @ Intent). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Matteo_Crippa_mobile_telemetry
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Matteo Crippa](https://www.conf42.com/speaker_Matteo_Crippa) (Mobile Team Leader @ Intent), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Matteo_Crippa_mobile_telemetry
 
 Video: https://www.youtube.com/watch?v=rViaR9NaYFw
 
 ## Abstract
 
 IoT is a frenetic world, where often the location/context is crucial. Now, imagine having to develop a mobile app for a device used for mountain climbing or diving. Debug, it's a challenge. This is where Telemetry comes into play, and I want to talk to you about it based on my experience.
+
+## How to cite this talk
+
+Matteo Crippa, "Unveiling the Vital Link between IoT and Mobile: The Power of Telemetry", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Matteo_Crippa_mobile_telemetry
 
 ## Transcript
 

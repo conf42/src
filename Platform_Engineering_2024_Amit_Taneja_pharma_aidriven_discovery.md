@@ -1,12 +1,16 @@
 # Engineering the Future of Pharma: AI-Driven Platforms for Drug Discovery
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Amit Taneja](https://www.conf42.com/speaker_Amit_Taneja) (Engineering Lead @ UMB Bank). Page: https://www.conf42.com/Platform_Engineering_2024_Amit_Taneja_pharma_aidriven_discovery
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Amit Taneja](https://www.conf42.com/speaker_Amit_Taneja) (Engineering Lead @ UMB Bank), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Amit_Taneja_pharma_aidriven_discovery
 
 Video: https://www.youtube.com/watch?v=fhU-skCt8FE
 
 ## Abstract
 
 Dive into how AI-driven platform engineering is transforming pharma! Discover how leveraging AI slashes drug development costs by 70% and speeds up market entry, revolutionizing treatment delivery and response to health crises. Join us for a glimpse into the future of healthcare.
+
+## How to cite this talk
+
+Amit Taneja, "Engineering the Future of Pharma: AI-Driven Platforms for Drug Discovery", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Amit_Taneja_pharma_aidriven_discovery
 
 ## Transcript
 

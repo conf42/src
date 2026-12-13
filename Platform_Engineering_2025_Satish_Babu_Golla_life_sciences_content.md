@@ -1,12 +1,16 @@
 # Engineering Velocity in Life Sciences: Scaling Global Access with Intelligent Content Platforms
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Satish Babu Golla](https://www.conf42.com/speaker_Satish_Babu_Golla). Page: https://www.conf42.com/Platform_Engineering_2025_Satish_Babu_Golla_life_sciences_content
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Satish Babu Golla](https://www.conf42.com/speaker_Satish_Babu_Golla), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Satish_Babu_Golla_life_sciences_content
 
 Video: https://www.youtube.com/watch?v=XxgpFTN0YP4
 
 ## Abstract
 
 Discover how intelligent content platforms are slashing therapy development timelines, cutting global launch delays by 40%, and transforming compliance with AI. This talk reveals the tech behind faster, safer, and smarter drug delivery—at global scale.
+
+## How to cite this talk
+
+Satish Babu Golla, "Engineering Velocity in Life Sciences: Scaling Global Access with Intelligent Content Platforms", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Satish_Babu_Golla_life_sciences_content
 
 ## Transcript
 

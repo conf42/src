@@ -1,6 +1,6 @@
 # Edge-to-Core Machine Learning and Data Pipeline on Kubernetes for Smart City use case
 
-A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Karan Singh](https://www.conf42.com/speaker_Karan_Singh) (Senior Principal Architect & Developer Evangelist @ Red Hat). Page: https://www.conf42.com/Machine_Learning_2022_Karan_Singh_edgetocore_data_pipeline_kubernetes_smart_city
+A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Karan Singh](https://www.conf42.com/speaker_Karan_Singh) (Senior Principal Architect & Developer Evangelist @ Red Hat), May 19 2022. Page: https://www.conf42.com/Machine_Learning_2022_Karan_Singh_edgetocore_data_pipeline_kubernetes_smart_city
 
 Video: https://www.youtube.com/watch?v=GoY8XV_FSPI
 
@@ -25,6 +25,10 @@ We will walk you through the approach we took to deploy the ML model on K8s, mov
 - So ansible is completed. It has taken 15 minutes to deploy the entire setup that we have shown. The only thing I want to show you here is if I go to network and see routes. ODF is pretty cool.
 
 - The topic name is LPR license plate decode recognition. We are doing inferencing at the edge, detecting the vehicle, capturing the license plates in real time. And then once the data is in the core we are doing analysis on top of the data.
+
+## How to cite this talk
+
+Karan Singh, "Edge-to-Core Machine Learning and Data Pipeline on Kubernetes for Smart City use case", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Karan_Singh_edgetocore_data_pipeline_kubernetes_smart_city
 
 ## Transcript
 

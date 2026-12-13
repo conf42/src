@@ -1,6 +1,6 @@
 # K8s Troubleshooting Demystified: Five Best Practices to level up your troubleshooting workflow
 
-A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Maria Ashby](https://www.conf42.com/speaker_Maria_Ashby) (Developer Advocate @ Kubeshop). Page: https://www.conf42.com/Kube_Native_2023_Maria_Ashby_troubleshooting_demystified_workflow
+A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Maria Ashby](https://www.conf42.com/speaker_Maria_Ashby) (Developer Advocate @ Kubeshop), September 28 2023. Page: https://www.conf42.com/Kube_Native_2023_Maria_Ashby_troubleshooting_demystified_workflow
 
 Video: https://www.youtube.com/watch?v=oSSLtK6BLHY
 
@@ -22,6 +22,10 @@ Maria showcases Botkube's features via live demo and tutorial
 - How to get started with Bachube it's very easy. You can either install Bachube via the web hosted app, or you can go to our GitHub and install the manual way in your cluster with helm. I will show you how to get configured with Botkube and teams and aks in a moment.
 
 - Bachube allows you to build out commands using buttons instead of having to manually type them out. You can add or remove functionalities like this in the Botkube cloud web hosted app. Here's the demo, and you can scan the QR code to get started with Bachube.
+
+## How to cite this talk
+
+Maria Ashby, "K8s Troubleshooting Demystified: Five Best Practices to level up your troubleshooting workflow", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Maria_Ashby_troubleshooting_demystified_workflow
 
 ## Transcript
 

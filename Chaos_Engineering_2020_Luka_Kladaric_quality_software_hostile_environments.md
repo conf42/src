@@ -1,6 +1,6 @@
 # Shipping Quality Software in Hostile Environments
 
-A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [Luka Kladaric](https://www.conf42.com/speaker_Luka_Kladaric) (Founder & Chaos Management @ Sekura). Page: https://www.conf42.com/Chaos_Engineering_2020_Luka_Kladaric_quality_software_hostile_environments
+A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [Luka Kladaric](https://www.conf42.com/speaker_Luka_Kladaric) (Founder & Chaos Management @ Sekura), January 23 2020. Page: https://www.conf42.com/Chaos_Engineering_2020_Luka_Kladaric_quality_software_hostile_environments
 
 Video: https://www.youtube.com/watch?v=nApPLgPfPYM
 
@@ -17,6 +17,10 @@ Everyone loves features, right? Product loves features. Management loves feature
 - There's no concept of stable. Touching anything triggers a rollout of everything. One commit takes an hour and a half to deploy. Rollbacks take just as long because there's no rollbacks. Outages become a daily occurrence.
 
 - Tech debt is a pain index with no upper bound, and it can double by the next time you check your balance. It's incredibly difficult to schedule work to address tech type because nobody explicitly asked for it. A new approach suggests that software development is neither a sprint nor a marathon.
+
+## How to cite this talk
+
+Luka Kladaric, "Shipping Quality Software in Hostile Environments", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Luka_Kladaric_quality_software_hostile_environments
 
 ## Transcript
 

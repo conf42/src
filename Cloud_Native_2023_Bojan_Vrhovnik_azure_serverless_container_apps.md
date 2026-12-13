@@ -1,6 +1,6 @@
 # Azure Container Apps – serverless container apps in action
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Bojan Vrhovnik](https://www.conf42.com/speaker_Bojan_Vrhovnik) (Senior Cloud Solution Architect @ Microsoft Azure). Page: https://www.conf42.com/Cloud_Native_2023_Bojan_Vrhovnik_azure_serverless_container_apps
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Bojan Vrhovnik](https://www.conf42.com/speaker_Bojan_Vrhovnik) (Senior Cloud Solution Architect @ Microsoft Azure), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Bojan_Vrhovnik_azure_serverless_container_apps
 
 Video: https://www.youtube.com/watch?v=-oyzSJKXlfU
 
@@ -25,6 +25,10 @@ In this session we will explore how to deploy and configure Kubernetes-style app
 - Dapper is portable, event driven, non time that makes it easy for any developer to build resilient, stateless and stateful applications that run on the cloud and the edge. It provides best practices for common capabilities when building microservices application the developer can use in a standard way and deploy to any environment.
 
 - When this will be saved, let's go to the revision management. Now check if the application is up and running. If you want, we can also define continuous deployment. To recap, what we saw is just a glimpse of what is possible with Azure container apps.
+
+## How to cite this talk
+
+Bojan Vrhovnik, "Azure Container Apps – serverless container apps in action", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Bojan_Vrhovnik_azure_serverless_container_apps
 
 ## Transcript
 

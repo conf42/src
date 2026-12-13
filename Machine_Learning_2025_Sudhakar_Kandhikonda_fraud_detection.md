@@ -1,6 +1,6 @@
 # AI-Enhanced Fraud Detection: Transforming Financial Services with Real-Time Analytics and Machine Learning
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sudhakar Kandhikonda](https://www.conf42.com/speaker_Sudhakar_Kandhikonda) (Senior Software Engineer @ Lord Abbett). Page: https://www.conf42.com/Machine_Learning_2025_Sudhakar_Kandhikonda_fraud_detection
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sudhakar Kandhikonda](https://www.conf42.com/speaker_Sudhakar_Kandhikonda) (Senior Software Engineer @ Lord Abbett), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Sudhakar_Kandhikonda_fraud_detection
 
 Video: https://www.youtube.com/watch?v=1hQbvub2FvA
 
@@ -20,6 +20,10 @@ Several advanced AI techniques powered this transformation:
 These innovations enabled the institution to detect previously invisible fraudulent behaviors and protect substantial financial assets from loss.
 ## Conclusion
 This case study highlights how **AI-driven fraud detection** can revolutionize financial security, reduce operational costs, and improve customer satisfaction. With continuous advancements in **machine learning** and **real-time analytics**, such solutions are well-positioned to stay ahead of evolving fraud tactics and threats in the financial sector.
+
+## How to cite this talk
+
+Sudhakar Kandhikonda, "AI-Enhanced Fraud Detection: Transforming Financial Services with Real-Time Analytics and Machine Learning", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sudhakar_Kandhikonda_fraud_detection
 
 ## Transcript
 

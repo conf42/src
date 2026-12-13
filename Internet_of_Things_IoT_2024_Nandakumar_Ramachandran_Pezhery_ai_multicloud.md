@@ -1,12 +1,16 @@
 # IoT and AI-Powered Real-Time Optimization Across Multi-Cloud
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Nandakumar Ramachandran Pezhery](https://www.conf42.com/speaker_Nandakumar_Ramachandran_Pezhery) (Vice President - Cloud Solutions @ Xoriant). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Nandakumar_Ramachandran_Pezhery_ai_multicloud
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Nandakumar Ramachandran Pezhery](https://www.conf42.com/speaker_Nandakumar_Ramachandran_Pezhery) (Vice President - Cloud Solutions @ Xoriant), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Nandakumar_Ramachandran_Pezhery_ai_multicloud
 
 Video: https://www.youtube.com/watch?v=OjhJ7Ox_W_s
 
 ## Abstract
 
 Multi-cloud requires optimizations in real-time. In this session in 15 minutes, let's see how IoT data and AI meet to drive effective, efficient, low-cost cloud infrastructure management.
+
+## How to cite this talk
+
+Nandakumar Ramachandran Pezhery, "IoT and AI-Powered Real-Time Optimization Across Multi-Cloud", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Nandakumar_Ramachandran_Pezhery_ai_multicloud
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Python Side-Cars
 
-A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Moshe Zadka](https://www.conf42.com/speaker_Moshe_Zadka) (Principal Engineer @ Palo Alto Networks). Page: https://www.conf42.com/Python_2022_Moshe_Zadka_side_cars
+A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Moshe Zadka](https://www.conf42.com/speaker_Moshe_Zadka) (Principal Engineer @ Palo Alto Networks), January 27 2022. Page: https://www.conf42.com/Python_2022_Moshe_Zadka_side_cars
 
 Video: https://www.youtube.com/watch?v=-vNSfodp8tg
 
@@ -21,6 +21,10 @@ How do you do this? How do you integrate into your container management system? 
 - The challenge I gave to myself is to feed a sidecar on a slide. That does mean that the code is optimized for the slides, not best practices. In practice it's mostly to show what bits and pieces would make a sidecars work.
 
 - The more sidecars you have, the better your packaging architecture is. You can build the container to be more sidecar friendly. You don't want to mush around with a container. The simpler the container is, the easier it is to manage.
+
+## How to cite this talk
+
+Moshe Zadka, "Python Side-Cars", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Moshe_Zadka_side_cars
 
 ## Transcript
 

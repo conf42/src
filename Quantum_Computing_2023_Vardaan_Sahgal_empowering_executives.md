@@ -1,6 +1,6 @@
 # Empowering Executives to Embrace Quantum Computing
 
-A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Vardaan Sahgal](https://www.conf42.com/speaker_Vardaan_Sahgal) (Quantum Solutions Launchpad @ Womanium). Page: https://www.conf42.com/Quantum_Computing_2023_Vardaan_Sahgal_empowering_executives
+A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Vardaan Sahgal](https://www.conf42.com/speaker_Vardaan_Sahgal) (Quantum Solutions Launchpad @ Womanium), June 29 2023. Page: https://www.conf42.com/Quantum_Computing_2023_Vardaan_Sahgal_empowering_executives
 
 Video: https://www.youtube.com/watch?v=vXViHRz1seo
 
@@ -28,6 +28,10 @@ By attending this talk, you will become part of a forward-thinking community of 
 - Financial institutions could also use quantum computing to optimize their portfolio management systems and manage their risk analysis. But this comes with the risk of disrupting the existing communication and encryption protocols. Womanium offers an executive education course to make you industry ready for the quantum revolutionizing.
 
 - The quantum solutions launchpad provides full stack quantum solutions to get you started on building your first quantum project. With the launchpad, you get access to a truly global remote quantum workforce. If you're interested in any of these programs, get in touch with me ASAP.
+
+## How to cite this talk
+
+Vardaan Sahgal, "Empowering Executives to Embrace Quantum Computing", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Vardaan_Sahgal_empowering_executives
 
 ## Transcript
 

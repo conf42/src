@@ -1,6 +1,6 @@
 # Prompting Is Not the System: Engineering Context, Contracts and Reliable Agent Behavior
 
-A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Emerson Braun](https://www.conf42.com/speaker_Emerson_Braun) (Staff Engineer / Regional Director @ Plan A Technologies). Page: https://www.conf42.com/Prompt_Engineering_2026_Emerson_Braun_contracts_context_agent
+A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Emerson Braun](https://www.conf42.com/speaker_Emerson_Braun) (Staff Engineer / Regional Director @ Plan A Technologies), October 29 2026. Page: https://www.conf42.com/Prompt_Engineering_2026_Emerson_Braun_contracts_context_agent
 
 Video: https://www.youtube.com/watch?v=xriFNqUxZlM
 
@@ -23,6 +23,10 @@ The session presents a practical model for reliable agent behavior:
 Using AgentsKit as a concrete example, we will compare a prompt-only implementation with a bounded workflow that combines deterministic logic and model reasoning. The goal is not to eliminate prompts, but to put them in their proper place: one layer in a larger system of context, contracts, tools, evaluation, and operational feedback.
 
 Attendees will leave with a practical checklist for diagnosing whether an agent needs a better prompt, better context, a stronger tool contract, or a different system design altogether.
+
+## How to cite this talk
+
+Emerson Braun, "Prompting Is Not the System: Engineering Context, Contracts and Reliable Agent Behavior", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Emerson_Braun_contracts_context_agent
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # The Journey From DevOps to Cloud Engineering
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Matty Stratton](https://www.conf42.com/speaker_Matty_Stratton) (Staff Developer Advocate @ Pulumi). Page: https://www.conf42.com/DevSecOps_2021_Matty_Stratton_From_DevOps_to_Cloud_Engineering
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Matty Stratton](https://www.conf42.com/speaker_Matty_Stratton) (Staff Developer Advocate @ Pulumi), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Matty_Stratton_From_DevOps_to_Cloud_Engineering
 
 Video: https://www.youtube.com/watch?v=rqQdFKMYa8Y
 
@@ -35,6 +35,10 @@ Cloud Engineering isn’t “the new DevOps”. It’s the evolution of everythi
 - Using common code, common principles around this really enables collaboration across your organization. This increases a common understanding across disciplines. It helps us see when our policy and value collide. And finally, the sharing just comes from that shared vocabulary.
 
 - Matt Stratton: Let's take DevOps back. Let's make it what it's always supposed to have been about. All these slides and supporting resources are available at speaking Matty stratton. com. Go ahead and hit me up on Twitter if you've got any questions.
+
+## How to cite this talk
+
+Matty Stratton, "The Journey From DevOps to Cloud Engineering", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Matty_Stratton_From_DevOps_to_Cloud_Engineering
 
 ## Transcript
 

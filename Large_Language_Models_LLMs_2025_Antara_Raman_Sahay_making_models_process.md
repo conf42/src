@@ -1,12 +1,16 @@
 # What goes into the making of LLMs
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Antara Raman Sahay](https://www.conf42.com/speaker_Antara_Raman_Sahay) (SWE-T @ Helmerich and Payne). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Antara_Raman_Sahay_making_models_process
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Antara Raman Sahay](https://www.conf42.com/speaker_Antara_Raman_Sahay) (SWE-T @ Helmerich and Payne), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Antara_Raman_Sahay_making_models_process
 
 Video: https://www.youtube.com/watch?v=8myEkqEs_iU
 
 ## Abstract
 
 4 robots are being trained by different parents, but whose training method is like THE BEST. One learns only human language, another tackles code, a third mixes both, and the fourth taps into multilingual insights. Which robot outsmarts them all? Cohere’s research reveals that the secret sauce.
+
+## How to cite this talk
+
+Antara Raman Sahay, "What goes into the making of LLMs", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Antara_Raman_Sahay_making_models_process
 
 ## Transcript
 

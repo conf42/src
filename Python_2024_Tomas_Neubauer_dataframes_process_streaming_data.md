@@ -1,6 +1,6 @@
 # Streaming DataFrames: A New Way to Process Streaming Data in Python
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Tomas Neubauer](https://www.conf42.com/speaker_Tomas_Neubauer) (Founder & CTO @ Quix). Page: https://www.conf42.com/Python_2024_Tomas_Neubauer_dataframes_process_streaming_data
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Tomas Neubauer](https://www.conf42.com/speaker_Tomas_Neubauer) (Founder & CTO @ Quix), February 29 2024. Page: https://www.conf42.com/Python_2024_Tomas_Neubauer_dataframes_process_streaming_data
 
 Video: https://www.youtube.com/watch?v=u0HmjJZe8jk
 
@@ -15,6 +15,10 @@ Introducing an open-source library in Python: Quix Streams. It solves all the co
 - You want to use streams processing if you're either getting lets of data or you want to react to that data fast, seconds, not minutes, hours or days. There are two options to choose from: using client libraries or full fledged stream processing framework like fling or spark.
 
 - Using Quickstream's library to process real time data in a broker. Here are the QR codes for GitHub. If you want to try to build a whole pipeline in the cloud, you can sign up for a free tier. I hope you enjoyed this talk.
+
+## How to cite this talk
+
+Tomas Neubauer, "Streaming DataFrames: A New Way to Process Streaming Data in Python", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Tomas_Neubauer_dataframes_process_streaming_data
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # I've finished, it's working... only tests left..!?
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Tal Doron](https://www.conf42.com/speaker_Tal_Doron) (Principal Software Engineer @ NICE). Page: https://www.conf42.com/JavaScript_2021_Tal_Doron_only_tests_left
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Tal Doron](https://www.conf42.com/speaker_Tal_Doron) (Principal Software Engineer @ NICE), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Tal_Doron_only_tests_left
 
 Video: https://www.youtube.com/watch?v=bmZGbXNftGg
 
@@ -39,6 +39,10 @@ I'll be live coding the famous Bowling Kata while letting the tests(use cases) d
 - I think it's very concise. It's very, very expressive. And very readable. So when the number of possibilities is closed, so we're actually good. But I would say that the bowling game has never changed, at least not that I know of.
 
 - I highly recommend on practicing on code cutters such as the one that I've just did. The effect of muscle memory actually works when you go later on to production. Try to go for business flows instead of unit test. Feel free to contact me on any platform.
+
+## How to cite this talk
+
+Tal Doron, "I've finished, it's working... only tests left..!?", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Tal_Doron_only_tests_left
 
 ## Transcript
 

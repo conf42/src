@@ -1,6 +1,6 @@
 # From XML to Compose, my journey of transforming an existing large app to Jetpack Compose
 
-A talk at [Conf42 Mobile 2022](https://www.conf42.com/mobile2022) by [Ahmed Tikiwa](https://www.conf42.com/speaker_Ahmed_Tikiwa) (Senior Software Engineer - Android @ Luno). Page: https://www.conf42.com/Mobile_2022_Ahmed_Tikiwa_xml_transforming_large_app_jetpack_compose
+A talk at [Conf42 Mobile 2022](https://www.conf42.com/mobile2022) by [Ahmed Tikiwa](https://www.conf42.com/speaker_Ahmed_Tikiwa) (Senior Software Engineer - Android @ Luno), February 17 2022. Page: https://www.conf42.com/Mobile_2022_Ahmed_Tikiwa_xml_transforming_large_app_jetpack_compose
 
 Video: https://www.youtube.com/watch?v=EF317oTdrnM
 
@@ -23,6 +23,10 @@ This talk will highlight that journey, Ahmed's learnings and advice for develope
 - Up next, tv series manager is now available as an open source project. You can view the code I mentioned within this entire presentation and more. If you'd like to contribute to this open Source project, please feel free to do so.
 
 - Ahmed Tekua is a senior software engineer specializing in Android at Luno. He shows you how to create composables in your apps. Remember to take things step by step. The community is available for any questions or queries that you might have.
+
+## How to cite this talk
+
+Ahmed Tikiwa, "From XML to Compose, my journey of transforming an existing large app to Jetpack Compose", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Ahmed_Tikiwa_xml_transforming_large_app_jetpack_compose
 
 ## Transcript
 

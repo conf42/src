@@ -1,12 +1,16 @@
 # Quantum-Accelerated Storage Systems: Revolutionizing Enterprise Data Architectures Through Quantum Computing
 
-A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Gopinath Govindarajan](https://www.conf42.com/speaker_Gopinath_Govindarajan) (Senior Solutions Specialist, Cloud Managed Services (AWS/Azure) @ Deloitte Consulting). Page: https://www.conf42.com/Quantum_Computing_2025_Gopinath_Govindarajan_quantum_storage_systems
+A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Gopinath Govindarajan](https://www.conf42.com/speaker_Gopinath_Govindarajan) (Senior Solutions Specialist, Cloud Managed Services (AWS/Azure) @ Deloitte Consulting), June 19 2025. Page: https://www.conf42.com/Quantum_Computing_2025_Gopinath_Govindarajan_quantum_storage_systems
 
 Video: https://www.youtube.com/watch?v=KNMTfPKawIQ
 
 ## Abstract
 
 Discover how quantum computing is revolutionizing data storage! Learn how our breakthrough algorithms slash optimization time by 78%, handle 3.2x larger datasets, and cut costs by 41%.
+
+## How to cite this talk
+
+Gopinath Govindarajan, "Quantum-Accelerated Storage Systems: Revolutionizing Enterprise Data Architectures Through Quantum Computing", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Gopinath_Govindarajan_quantum_storage_systems
 
 ## Transcript
 

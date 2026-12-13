@@ -1,6 +1,6 @@
 # No WAFs: Don’t use a Web Application Firewall, and when you should, anyway
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Joshua Fox](https://www.conf42.com/speaker_Joshua_Fox) (Senior Cloud Architect @ DoiT International). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Joshua_Fox_wafs_web_application
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Joshua Fox](https://www.conf42.com/speaker_Joshua_Fox) (Senior Cloud Architect @ DoiT International), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Joshua_Fox_wafs_web_application
 
 Video: https://www.youtube.com/watch?v=XQywClfDEJw
 
@@ -21,6 +21,10 @@ Web Application Firewalls give a false sense of security and add new costs and r
 - You can create your own rules. But the WAF is not just imperfect, it may make things worse. The more rules to run, the more of a risk to performance. The biggest risk though is complacency as the temporary becomes permanent.
 
 - You pay for each rule you define, each policy you add, or for a very, very large number of requests. When you go big, you can get an enterprise system in which you pay a monthly fee and not pay on demand. The minuses of of are first and foremost complacency.
+
+## How to cite this talk
+
+Joshua Fox, "No WAFs: Don’t use a Web Application Firewall, and when you should, anyway", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Joshua_Fox_wafs_web_application
 
 ## Transcript
 

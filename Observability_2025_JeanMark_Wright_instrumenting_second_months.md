@@ -1,12 +1,16 @@
 # Instrumenting at 10 years per second
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Jean-Mark Wright](https://www.conf42.com/speaker_JeanMark_Wright) (Staff Engineer, Observability Team @ Wave HQ). Page: https://www.conf42.com/Observability_2025_JeanMark_Wright_instrumenting_second_months
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Jean-Mark Wright](https://www.conf42.com/speaker_JeanMark_Wright) (Staff Engineer, Observability Team @ Wave HQ), June 5 2025. Page: https://www.conf42.com/Observability_2025_JeanMark_Wright_instrumenting_second_months
 
 Video: https://www.youtube.com/watch?v=9FOAaGyQX1c
 
 ## Abstract
 
 Using automation we automatically instrumented service which would normally have taken months. Using Config-Accelerated Custom Instrumentation (CACI), we enabled auto-capture of telemetry from function inputs using simple configuration. The talks covers the process, implementation and learnings.
+
+## How to cite this talk
+
+Jean-Mark Wright, "Instrumenting at 10 years per second", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_JeanMark_Wright_instrumenting_second_months
 
 ## Transcript
 

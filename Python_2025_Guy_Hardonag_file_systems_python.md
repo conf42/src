@@ -1,12 +1,16 @@
 # Distributed File Systems Made Easy with Python's fsspec
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Guy Hardonag](https://www.conf42.com/speaker_Guy_Hardonag) (Software Engineer @ Treeverse). Page: https://www.conf42.com/Python_2025_Guy_Hardonag_file_systems_python
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Guy Hardonag](https://www.conf42.com/speaker_Guy_Hardonag) (Software Engineer @ Treeverse), February 6 2025. Page: https://www.conf42.com/Python_2025_Guy_Hardonag_file_systems_python
 
 Video: https://www.youtube.com/watch?v=7yZ8KVknLZw
 
 ## Abstract
 
 One of the ongoing challenges in the data engineering world remains the local and distributed cloud native storage. In this talk we’ll show hands-on examples of working with fsspec with some of the most popular data tools in the Python community: Pandas, Tensorflow and PyArrow.
+
+## How to cite this talk
+
+Guy Hardonag, "Distributed File Systems Made Easy with Python's fsspec", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Guy_Hardonag_file_systems_python
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Machine Learning–Driven Compliance Engines for Zero Trust Security
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Sudheer Kumar Aluvala](https://www.conf42.com/speaker_Sudheer_Kumar_Aluvala) (Client Delivery Director - Engineering @ HCL America). Page: https://www.conf42.com/Machine_Learning_2026_Sudheer_Kumar_Aluvala_optimization_hyperparameters_tuning
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Sudheer Kumar Aluvala](https://www.conf42.com/speaker_Sudheer_Kumar_Aluvala) (Client Delivery Director - Engineering @ HCL America), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Sudheer_Kumar_Aluvala_optimization_hyperparameters_tuning
 
 Video: https://www.youtube.com/watch?v=8pQx3Wqj4cs
 
 ## Abstract
 
 Static compliance policies can’t keep up with Zero Trust. Learn how machine learning enables real-time, adaptive compliance by continuously learning from user behavior, endpoint telemetry, and threat intelligence, turning compliance into an intelligent security control.
+
+## How to cite this talk
+
+Sudheer Kumar Aluvala, "Machine Learning–Driven Compliance Engines for Zero Trust Security", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Sudheer_Kumar_Aluvala_optimization_hyperparameters_tuning
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # One Platform, Many Workloads: Powering AI Applications with OceanBase on Kubernetes
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Peng Wang](https://www.conf42.com/speaker_Peng_Wang) (Global Technical Evangelist @ OceanBase). Page: https://www.conf42.com/Remix_2026_Peng_Wang_workloads_oceanbase_powering
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Peng Wang](https://www.conf42.com/speaker_Peng_Wang) (Global Technical Evangelist @ OceanBase), August 20 2026. Page: https://www.conf42.com/Remix_2026_Peng_Wang_workloads_oceanbase_powering
 
 Video: https://www.youtube.com/watch?v=k3tw9GeTgiM
 
 ## Abstract
 
 From RAG to intelligent Q&A, semantic search, and log analytics — see how OceanBase brings native vector search and AI capabilities to Kubernetes platforms, combining multi-tenancy, strong consistency, and full SQL access in a single, production-ready database.
+
+## How to cite this talk
+
+Peng Wang, "One Platform, Many Workloads: Powering AI Applications with OceanBase on Kubernetes", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Peng_Wang_workloads_oceanbase_powering
 
 ## Transcript
 

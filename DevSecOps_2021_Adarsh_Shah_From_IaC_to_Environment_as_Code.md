@@ -1,6 +1,6 @@
 # From Infrastructure as Code to Environment as Code: Challenges scaling IaC and how to resolve them
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Adarsh Shah](https://www.conf42.com/speaker_Adarsh_Shah) (CEO @ CompuZest). Page: https://www.conf42.com/DevSecOps_2021_Adarsh_Shah_From_IaC_to_Environment_as_Code
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Adarsh Shah](https://www.conf42.com/speaker_Adarsh_Shah) (CEO @ CompuZest), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Adarsh_Shah_From_IaC_to_Environment_as_Code
 
 Video: https://www.youtube.com/watch?v=EAPe0r_yJgU
 
@@ -29,6 +29,10 @@ This talk digs into these challenges to try to better understand them and then l
 - Code manages the state of the entire environment, including any dependencies between various components. These are infrastructure as code pieces that have their own state. terraform is responsible for provisioning resources in your cloud provider. For the tear down, it reverses the logic and starts from the leaf node.
 
 - Code environments code manages an entire environment. It should support defining that entire environment with various infrastructure components. Item potency and immutability are key principles for infrastructure as code. This simplifies the provisioning of infrastructure and reduces the chances of inconsistent results.
+
+## How to cite this talk
+
+Adarsh Shah, "From Infrastructure as Code to Environment as Code: Challenges scaling IaC and how to resolve them", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Adarsh_Shah_From_IaC_to_Environment_as_Code
 
 ## Transcript
 

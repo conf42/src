@@ -1,6 +1,6 @@
 # Building an engineering platform from the trenches
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Geert-Hinke Addink](https://www.conf42.com/speaker_GeertHinke_Addink) (Product Owner @ Qxperts) and [Hylke Stapersma](https://www.conf42.com/speaker_Hylke_Stapersma) (Product owner CDaaS @ Nationale-Nederlanden). Page: https://www.conf42.com/DevSecOps_2022_GeertHinke_Addink_Hylke_Stapersma_building_engineering_platform_trenches
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Geert-Hinke Addink](https://www.conf42.com/speaker_GeertHinke_Addink) (Product Owner @ Qxperts) and [Hylke Stapersma](https://www.conf42.com/speaker_Hylke_Stapersma) (Product owner CDaaS @ Nationale-Nederlanden), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_GeertHinke_Addink_Hylke_Stapersma_building_engineering_platform_trenches
 
 Video: https://www.youtube.com/watch?v=BjVIyVr3fVY
 
@@ -29,6 +29,10 @@ Engineering Platforms provide a great way to promote secure & compliant software
 - Keep improving the collaboration with your customers, helps them to make those technical decisions together. Of course, we really need to measure when we are successful. Goal is to accelerate the delivery of business value. Dora metrics are an excellent way to do this.
 
 - If you have any questions or want to discuss further, we're delighted to have the conversation with us with you. We'll be of available in the Discord channel of the conference and you can also always look us up on LinkedIn and just drop us a message and we'll discuss.
+
+## How to cite this talk
+
+Geert-Hinke Addink and Hylke Stapersma, "Building an engineering platform from the trenches", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_GeertHinke_Addink_Hylke_Stapersma_building_engineering_platform_trenches
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # SRE-Driven Automation of FLEX2 Analytics in AMBR250 Upstream Biologics Workflows
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Amogha Tenneti](https://www.conf42.com/speaker_Amogha_Tenneti) (Senior Associate Scientist @ Eurofins PSS). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Amogha_Tenneti_driven_automation_flex
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Amogha Tenneti](https://www.conf42.com/speaker_Amogha_Tenneti) (Senior Associate Scientist @ Eurofins PSS), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Amogha_Tenneti_driven_automation_flex
 
 Video: https://www.youtube.com/watch?v=fPrFV5qi9U4
 
@@ -15,6 +15,10 @@ To ensure controlled adoption and maintain data integrity, four structured equiv
 Scalability was supported through structured enablement: 8 super users were trained at the Malvern, Pennsylvania site and 4 super users at the Spring House, Pennsylvania site, enabling independent operation and troubleshooting across multiple Janssen locations. Qualification and validation protocols were authored and executed for both AMBR systems and the FLEX2 analyzer as part of advanced manufacturing technology initiatives.
 
 This case study provides a practical example of how automation, validation, and standardized operational ownership can improve reliability and scalability in high-throughput biologics development analytics.
+
+## How to cite this talk
+
+Amogha Tenneti, "SRE-Driven Automation of FLEX2 Analytics in AMBR250 Upstream Biologics Workflows", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Amogha_Tenneti_driven_automation_flex
 
 ## Transcript
 

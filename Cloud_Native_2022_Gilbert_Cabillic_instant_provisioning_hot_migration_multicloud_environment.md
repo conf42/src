@@ -1,6 +1,6 @@
 # Instant provisioning and hot migration in a multi-cloud environment
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Gilbert Cabillic](https://www.conf42.com/speaker_Gilbert_Cabillic) (Founder & CEO @ ScaleDynamics). Page: https://www.conf42.com/Cloud_Native_2022_Gilbert_Cabillic_instant_provisioning_hot_migration_multicloud_environment
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Gilbert Cabillic](https://www.conf42.com/speaker_Gilbert_Cabillic) (Founder & CEO @ ScaleDynamics), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Gilbert_Cabillic_instant_provisioning_hot_migration_multicloud_environment
 
 Video: https://www.youtube.com/watch?v=BVtSM68B6Vk
 
@@ -17,6 +17,10 @@ The multi-cloud is the new standard of the cloud. You will learn how to do compr
 - The move button is able to move across multicloud, multi cloud regions and is very flexible internally. According to the metrics of your container running on top of the resource, you can decide what to do. The other metric we provide is carbon footprint estimation in real time.
 
 - So thank you for having, let's say following this talk. As you can see, I show you how we can really do multicloud and workflow container management. Using our platform scale, Dynamicsmix. Feel free to visit our website or send me an email if you want more information.
+
+## How to cite this talk
+
+Gilbert Cabillic, "Instant provisioning and hot migration in a multi-cloud environment", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Gilbert_Cabillic_instant_provisioning_hot_migration_multicloud_environment
 
 ## Transcript
 

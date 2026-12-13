@@ -1,6 +1,6 @@
 # SBB - Secure Building Blocks
 
-A talk at [Conf42 Rustlang 2023](https://www.conf42.com/rustlang2023) by [Yashwanth Singh M](https://www.conf42.com/speaker_Yashwanth_Singh_M) (Firmware Security Engineer @ Bosch Global Software Technologies). Page: https://www.conf42.com/Rustlang_2023_Yashwanth_Singh_M_sbb_secure_building_blocks
+A talk at [Conf42 Rustlang 2023](https://www.conf42.com/rustlang2023) by [Yashwanth Singh M](https://www.conf42.com/speaker_Yashwanth_Singh_M) (Firmware Security Engineer @ Bosch Global Software Technologies), August 24 2023. Page: https://www.conf42.com/Rustlang_2023_Yashwanth_Singh_M_sbb_secure_building_blocks
 
 Video: https://www.youtube.com/watch?v=2Wr3n7lnre8
 
@@ -23,6 +23,10 @@ SBB is an open-source initiative by Bosch, consisting of modular blocks that ena
 - How do you make a signed firmware? This is a technique, so you have your firmware. The next is rust crypto. So basically optional software based crypto library. In post handover stage you're going to have the firmware complete control. Rust boot provides a tiny API to trigger updates.
 
 - Yashwanth Singh: Today's talk is mainly focused on rust boot and how do you sign the firmware and from where do yousign it and how the execution goes. You can always reach out to me via my LinkedIn. This SBB is can open source project.
+
+## How to cite this talk
+
+Yashwanth Singh M, "SBB - Secure Building Blocks", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Yashwanth_Singh_M_sbb_secure_building_blocks
 
 ## Transcript
 

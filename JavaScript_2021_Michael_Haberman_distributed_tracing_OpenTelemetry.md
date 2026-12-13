@@ -1,6 +1,6 @@
 # Distributed tracing for Node.js using OpenTelemetry
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Michael Haberman](https://www.conf42.com/speaker_Michael_Haberman) (CTO @ Aspecto). Page: https://www.conf42.com/JavaScript_2021_Michael_Haberman_distributed_tracing_OpenTelemetry
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Michael Haberman](https://www.conf42.com/speaker_Michael_Haberman) (CTO @ Aspecto), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Michael_Haberman_distributed_tracing_OpenTelemetry
 
 Video: https://www.youtube.com/watch?v=yqHxcm0soTU
 
@@ -17,6 +17,10 @@ In this talk, we will review the concept of tracing by examining the opensource 
 - When it comes to open telemetry, you just need CTo have a single file. It's an Opensource tool that can visualize traces. We use it mostly when we have production issues. We can use it in other places as well.
 
 - You can tie together the logs with the traces so we'll be able to jump from one another. The code examples are available right here. In GitHub aspecto IO opentelemetry bootcamp, you can grab the first episode of the bootcamp.
+
+## How to cite this talk
+
+Michael Haberman, "Distributed tracing for Node.js using OpenTelemetry", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Michael_Haberman_distributed_tracing_OpenTelemetry
 
 ## Transcript
 

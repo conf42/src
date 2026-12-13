@@ -1,12 +1,16 @@
 # Want to Run Containers on AWS? Here’s How!
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Chakkree Tipsupa](https://www.conf42.com/speaker_Chakkree_Tipsupa) (Solutions Architect @ AWS). Page: https://www.conf42.com/Platform_Engineering_2024_Chakkree_Tipsupa_containers_aws_run
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Chakkree Tipsupa](https://www.conf42.com/speaker_Chakkree_Tipsupa) (Solutions Architect @ AWS), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Chakkree_Tipsupa_containers_aws_run
 
 Video: https://www.youtube.com/watch?v=JE_8rjDRwwA
 
 ## Abstract
 
 Discover the game-changing differences in AWS container services! Learn how to navigate ECS, EKS, Fargate, and App Runner efficiently. Join me to unlock the secrets of service selection!
+
+## How to cite this talk
+
+Chakkree Tipsupa, "Want to Run Containers on AWS? Here’s How!", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Chakkree_Tipsupa_containers_aws_run
 
 ## Transcript
 

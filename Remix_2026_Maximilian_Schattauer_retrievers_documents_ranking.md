@@ -1,12 +1,16 @@
 # Beyond semantic retrievers: leveraging LLMs for question-based document ranking
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Maximilian Schattauer](https://www.conf42.com/speaker_Maximilian_Schattauer) (Technical Consultant | Data & AI @ Perelyn GmbH). Page: https://www.conf42.com/Remix_2026_Maximilian_Schattauer_retrievers_documents_ranking
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Maximilian Schattauer](https://www.conf42.com/speaker_Maximilian_Schattauer) (Technical Consultant | Data & AI @ Perelyn GmbH), August 20 2026. Page: https://www.conf42.com/Remix_2026_Maximilian_Schattauer_retrievers_documents_ranking
 
 Video: https://www.youtube.com/watch?v=KqEQGHFoxXI
 
 ## Abstract
 
 We improved complex document retrieval by using an LLM-driven pairwise ranking approach, prompting the model to judge which document better answers a question. This method outperformed traditional retrievers, boosting recall@k in special retrieval scenarios.
+
+## How to cite this talk
+
+Maximilian Schattauer, "Beyond semantic retrievers: leveraging LLMs for question-based document ranking", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Maximilian_Schattauer_retrievers_documents_ranking
 
 ## Transcript
 

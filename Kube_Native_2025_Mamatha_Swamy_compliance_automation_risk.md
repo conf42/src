@@ -1,12 +1,16 @@
 # Hyperautomating Compliance and Risk Intelligence in Cloud-Native Finance
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Mamatha Swamy](https://www.conf42.com/speaker_Mamatha_Swamy) (Microsoft). Page: https://www.conf42.com/Kube_Native_2025_Mamatha_Swamy_compliance_automation_risk
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Mamatha Swamy](https://www.conf42.com/speaker_Mamatha_Swamy) (Microsoft), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Mamatha_Swamy_compliance_automation_risk
 
 Video: https://www.youtube.com/watch?v=78cgsLmBzv4
 
 ## Abstract
 
 Discover how hyperautomation meets Kubernetes in financial services like think AI-driven fraud detection, regulatory automation, and real-time risk scoring all containerized, scalable, and production-ready. Learn how to bring intelligence to your Kube-native pipelines.
+
+## How to cite this talk
+
+Mamatha Swamy, "Hyperautomating Compliance and Risk Intelligence in Cloud-Native Finance", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Mamatha_Swamy_compliance_automation_risk
 
 ## Transcript
 

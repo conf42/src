@@ -1,12 +1,16 @@
 # Harness the power of Karpenter to scale, optimize & upgrade Kubernetes
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Chakkree Tipsupa](https://www.conf42.com/speaker_Chakkree_Tipsupa) (Solutions Architect @ AWS). Page: https://www.conf42.com/Kube_Native_2024_Chakkree_Tipsupa_karpenter_kubernetes_scaling
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Chakkree Tipsupa](https://www.conf42.com/speaker_Chakkree_Tipsupa) (Solutions Architect @ AWS), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Chakkree_Tipsupa_karpenter_kubernetes_scaling
 
 Video: https://www.youtube.com/watch?v=el97ZjbT0m4
 
 ## Abstract
 
 Unlock the full potential of Kubernetes with Karpenter! Scale effortlessly, optimize efficiently, and upgrade seamlessly. Join my talk to revolutionize your cloud infrastructure journey in just minutes! Don't miss out on this game-changing solution!
+
+## How to cite this talk
+
+Chakkree Tipsupa, "Harness the power of Karpenter to scale, optimize & upgrade Kubernetes", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Chakkree_Tipsupa_karpenter_kubernetes_scaling
 
 ## Transcript
 

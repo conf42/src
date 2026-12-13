@@ -1,6 +1,6 @@
 # From Data to Discovery: Unveiling Clustering in BERTopic Topic Modeling
 
-A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Abhiram Ravikumar](https://www.conf42.com/speaker_Abhiram_Ravikumar) (Cloud Machine Learning Engineer @ Collinson) and [Jaspal Singh Jhass](https://www.conf42.com/speaker_Jaspal_Singh_Jhass) (Lead Data Scientist @ Collinson). Page: https://www.conf42.com/Machine_Learning_2023_Abhiram_Ravikumar_Jaspal_Singh_Jhass_data_to_discovery_clustering_bertopic_top
+A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Abhiram Ravikumar](https://www.conf42.com/speaker_Abhiram_Ravikumar) (Cloud Machine Learning Engineer @ Collinson) and [Jaspal Singh Jhass](https://www.conf42.com/speaker_Jaspal_Singh_Jhass) (Lead Data Scientist @ Collinson), May 18 2023. Page: https://www.conf42.com/Machine_Learning_2023_Abhiram_Ravikumar_Jaspal_Singh_Jhass_data_to_discovery_clustering_bertopic_top
 
 Video: https://www.youtube.com/watch?v=_a-mtDSpRYo
 
@@ -21,6 +21,10 @@ Want to learn how you can process huge amounts of open data available on website
 - HDB scan is a hierarchical density based spatial clustering of applications with noise. It helps us to find high density regions inside a data set. Distance between two clusters is defined by another distance called mutual reachability distance. This helps to identify the dense regions.
 
 - The assumption here is basically every document contains one topic. There are a lot of cloud vendors that provides this build topic and you can do it using really simple architecture. Hope you took some of the material with you, which might be useful for you in the future for your further research.
+
+## How to cite this talk
+
+Abhiram Ravikumar and Jaspal Singh Jhass, "From Data to Discovery: Unveiling Clustering in BERTopic Topic Modeling", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Abhiram_Ravikumar_Jaspal_Singh_Jhass_data_to_discovery_clustering_bertopic_top
 
 ## Transcript
 

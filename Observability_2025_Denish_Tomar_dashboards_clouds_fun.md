@@ -1,12 +1,16 @@
 # Dashboards, Not Drama: How Fixed-Cost Clouds Made Observability Fun Again
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Denish Tomar](https://www.conf42.com/speaker_Denish_Tomar) (Developer Relations Engineer @ Qumulus). Page: https://www.conf42.com/Observability_2025_Denish_Tomar_dashboards_clouds_fun
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Denish Tomar](https://www.conf42.com/speaker_Denish_Tomar) (Developer Relations Engineer @ Qumulus), June 5 2025. Page: https://www.conf42.com/Observability_2025_Denish_Tomar_dashboards_clouds_fun
 
 Video: https://www.youtube.com/watch?v=tj7QhAu4-3k
 
 ## Abstract
 
 Observability shouldn’t feel like defusing a bomb every billing cycle. Let’s explore how adopting a fixed-cost mindset and a simpler monitoring model can make dashboards joyful again, without surprise costs or hidden complexity.
+
+## How to cite this talk
+
+Denish Tomar, "Dashboards, Not Drama: How Fixed-Cost Clouds Made Observability Fun Again", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Denish_Tomar_dashboards_clouds_fun
 
 ## Transcript
 

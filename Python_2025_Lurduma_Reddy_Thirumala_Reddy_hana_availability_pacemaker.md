@@ -1,12 +1,16 @@
 # Achieving Zero-Downtime SAP HANA: High Availability with Python and Pacemaker Clusters
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Lurduma Reddy Thirumala Reddy](https://www.conf42.com/speaker_Lurduma_Reddy_Thirumala_Reddy) (Senior SAP Consultant @ Intone Networks Inc.). Page: https://www.conf42.com/Python_2025_Lurduma_Reddy_Thirumala_Reddy_hana_availability_pacemaker
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Lurduma Reddy Thirumala Reddy](https://www.conf42.com/speaker_Lurduma_Reddy_Thirumala_Reddy) (Senior SAP Consultant @ Intone Networks Inc.), February 6 2025. Page: https://www.conf42.com/Python_2025_Lurduma_Reddy_Thirumala_Reddy_hana_availability_pacemaker
 
 Video: https://www.youtube.com/watch?v=HF1vhSnmJV8
 
 ## Abstract
 
 Discover how to achieve zero-downtime SAP HANA with Python and Pacemaker clusters! From sub-minute failovers to doubling resource utilization with Active/Active setups, learn real-world strategies, automation hacks, and foolproof testing frameworks to build resilient, 99.999% uptime systems.
+
+## How to cite this talk
+
+Lurduma Reddy Thirumala Reddy, "Achieving Zero-Downtime SAP HANA: High Availability with Python and Pacemaker Clusters", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Lurduma_Reddy_Thirumala_Reddy_hana_availability_pacemaker
 
 ## Transcript
 

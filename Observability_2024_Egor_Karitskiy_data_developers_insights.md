@@ -1,6 +1,6 @@
 # Understanding Data Center Engineering Systems: A Concise Guide for Developers. Key Insights to Consider
 
-A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Egor Karitskiy](https://www.conf42.com/speaker_Egor_Karitskiy) (Head of IT infrastructure @ Wildberries). Page: https://www.conf42.com/Observability_2024_Egor_Karitskiy_data_developers_insights
+A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Egor Karitskiy](https://www.conf42.com/speaker_Egor_Karitskiy) (Head of IT infrastructure @ Wildberries), June 13 2024. Page: https://www.conf42.com/Observability_2024_Egor_Karitskiy_data_developers_insights
 
 Video: https://www.youtube.com/watch?v=CkXgKuPtHZI
 
@@ -21,6 +21,10 @@ Unlock the secrets of data center engineering! Join me at Observality to demysti
 - Freecooling is one of the most efficient cooling technologies. It provides the highest power usage effectiveness, or pue value. Pue is a ratio that describes how efficiently a data center uses energy. Ideally it equals one, but achieving this perfect scenario is impossible in real world.
 
 - The three pillars of any data centers are electricity, cooling and connectivity. Today we have a virtual tour of the data center electricity infrastructure. We also shortly covered data center servers including GPU's. The more critical your system is, the deeper your infrastructure awareness should be.
+
+## How to cite this talk
+
+Egor Karitskiy, "Understanding Data Center Engineering Systems: A Concise Guide for Developers. Key Insights to Consider", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Egor_Karitskiy_data_developers_insights
 
 ## Transcript
 

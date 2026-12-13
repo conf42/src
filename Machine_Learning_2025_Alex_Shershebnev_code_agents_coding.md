@@ -1,12 +1,16 @@
 # AI Coding Agents and how to code them
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Alex Shershebnev](https://www.conf42.com/speaker_Alex_Shershebnev) (ML / DevOps Lead @ Zencoder). Page: https://www.conf42.com/Machine_Learning_2025_Alex_Shershebnev_code_agents_coding
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Alex Shershebnev](https://www.conf42.com/speaker_Alex_Shershebnev) (ML / DevOps Lead @ Zencoder), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Alex_Shershebnev_code_agents_coding
 
 Video: https://www.youtube.com/watch?v=Pste7lY3oCI
 
 ## Abstract
 
 AI Agents are the next big thing everyone is talking about. They are expected to revolutionize various industries by automating routine tasks, mission critical business workflows, enhancing productivity, and enabling humans to focus on creative and strategic work
+
+## How to cite this talk
+
+Alex Shershebnev, "AI Coding Agents and how to code them", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Alex_Shershebnev_code_agents_coding
 
 ## Transcript
 

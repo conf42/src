@@ -1,12 +1,16 @@
 # ML-Powered IoT: From Warehouse Data to Production Intelligence in Real Time
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Dinesh Garg](https://www.conf42.com/speaker_Dinesh_Garg) (Senior Information Technology Manager @ Honeywell). Page: https://www.conf42.com/Machine_Learning_2026_Dinesh_Garg_evaluation_benchmarks_metrics
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Dinesh Garg](https://www.conf42.com/speaker_Dinesh_Garg) (Senior Information Technology Manager @ Honeywell), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Dinesh_Garg_evaluation_benchmarks_metrics
 
 Video: https://www.youtube.com/watch?v=v6am64xyEeA
 
 ## Abstract
 
 Discover how to deploy production ML models that turn messy IoT warehouse data into real-time intelligence. Learn the MLOps, feature engineering, and deployment strategies that actually work at scale.
+
+## How to cite this talk
+
+Dinesh Garg, "ML-Powered IoT: From Warehouse Data to Production Intelligence in Real Time", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Dinesh_Garg_evaluation_benchmarks_metrics
 
 ## Transcript
 

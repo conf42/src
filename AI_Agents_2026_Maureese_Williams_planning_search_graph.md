@@ -1,6 +1,6 @@
 # Your Agent Doesn't Need an LLM to Plan
 
-A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Maureese Williams](https://www.conf42.com/speaker_Maureese_Williams) (AI Engineer @ Disney). Page: https://www.conf42.com/AI_Agents_2026_Maureese_Williams_planning_search_graph
+A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Maureese Williams](https://www.conf42.com/speaker_Maureese_Williams) (AI Engineer @ Disney), September 24 2026. Page: https://www.conf42.com/AI_Agents_2026_Maureese_Williams_planning_search_graph
 
 Video: https://www.youtube.com/watch?v=10MCcG6fLYo
 
@@ -21,6 +21,10 @@ That escalation ladder is the core idea:
 Episode one pays. Episode two is free. On a 100-task suite: **100% success, 100% optimal plans, zero model calls at plan time, zero variance across runs.**
 
 Then the result I didn't expect. Swap the simulated backend for a real local Llama 3.2 and run the same benchmark: the tree-search baseline collapses from 87% to under 1%, ReAct falls to 36%, and GATS doesn't move, because GATS wasn't calling the model at plan time to begin with. Planning quality stopped being a function of model quality.
+
+## How to cite this talk
+
+Maureese Williams, "Your Agent Doesn't Need an LLM to Plan", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Maureese_Williams_planning_search_graph
 
 ## Transcript
 

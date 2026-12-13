@@ -1,6 +1,6 @@
 # Observability Standardization: the elephant is still in the room!
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Costa Tsaousis](https://www.conf42.com/speaker_Costa_Tsaousis) (Founder & CEO @ Netdata). Page: https://www.conf42.com/DevOps_2024_Costa_Tsaousis_observability_standardization
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Costa Tsaousis](https://www.conf42.com/speaker_Costa_Tsaousis) (Founder & CEO @ Netdata), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Costa_Tsaousis_observability_standardization
 
 Video: https://www.youtube.com/watch?v=LpW4uhFGPEI
 
@@ -25,6 +25,10 @@ Observability standardization: Everyone is talking about open standards and prot
 - Anomaly advisor is a tool that we developed in order to find the needle in the haystack. It will score all the metrics and figure out what's the anomaly rate for each chart within them. This allows you to quickly spot anomalies.
 
 - Spare data on a single node requires just 5% of a single nodes utilization and about 100 megabytes of ram. We want this to be extremely thin compared to the whole thing, so that it can be affordable for everyone.
+
+## How to cite this talk
+
+Costa Tsaousis, "Observability Standardization: the elephant is still in the room!", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Costa_Tsaousis_observability_standardization
 
 ## Transcript
 

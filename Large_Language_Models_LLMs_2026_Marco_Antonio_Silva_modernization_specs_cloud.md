@@ -1,6 +1,6 @@
 # Spec Driven Modernization: Modernize your Repository using Spec2Cloud and the GHCP Modernization CLI
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Marco Antonio Silva](https://www.conf42.com/speaker_Marco_Antonio_Silva) (Senior Global Black Belt @ Microsoft). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Marco_Antonio_Silva_modernization_specs_cloud
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Marco Antonio Silva](https://www.conf42.com/speaker_Marco_Antonio_Silva) (Senior Global Black Belt @ Microsoft), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Marco_Antonio_Silva_modernization_specs_cloud
 
 Video: https://www.youtube.com/watch?v=nhz-9_B3Ls0
 
@@ -20,6 +20,10 @@ We'll cover:
 - What worked, what broke, and what we'd do differently
 
 This isn't a vendor demo — it's a practitioner's honest account of taking LLMs into production on a mission-critical modernization programme. You'll leave with a realistic picture of where agentic AI genuinely accelerates modernization work, and where you still need human engineers in the loop.
+
+## How to cite this talk
+
+Marco Antonio Silva, "Spec Driven Modernization: Modernize your Repository using Spec2Cloud and the GHCP Modernization CLI", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Marco_Antonio_Silva_modernization_specs_cloud
 
 ## Transcript
 

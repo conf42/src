@@ -1,6 +1,6 @@
 # Optimise your Platform Cost
 
-A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Vaibhav Chopra](https://www.conf42.com/speaker_Vaibhav_Chopra) (Engineering Leader @ Expedia Group). Page: https://www.conf42.com/Platform_Engineering_2023_Vaibhav_Chopra_optimise_your_platform_cost
+A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Vaibhav Chopra](https://www.conf42.com/speaker_Vaibhav_Chopra) (Engineering Leader @ Expedia Group), September 7 2023. Page: https://www.conf42.com/Platform_Engineering_2023_Vaibhav_Chopra_optimise_your_platform_cost
 
 Video: https://www.youtube.com/watch?v=otivU4xTjXA
 
@@ -18,6 +18,10 @@ Where we don't do quarterly or month cost optimise exercise rather we embed cost
 - First target always should be the cost transparency. Then only we should think about what is cost optimization. Then think comes about how to analyze and predict as well. And at the end, everything needs a good visualization to see.
 
 -  compute optimization is going to be your first bet. Then you can always do a balancing of your spot instances and on demand instances. Long term strategic wins, which is quite important for building the coast culture.
+
+## How to cite this talk
+
+Vaibhav Chopra, "Optimise your Platform Cost", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Vaibhav_Chopra_optimise_your_platform_cost
 
 ## Transcript
 

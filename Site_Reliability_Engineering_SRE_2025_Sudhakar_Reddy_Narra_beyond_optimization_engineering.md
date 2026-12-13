@@ -1,12 +1,16 @@
 # Beyond Optimization: Engineering Resilient Cloud Microservices with SRE Principles at Scale
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sudhakar Reddy Narra](https://www.conf42.com/speaker_Sudhakar_Reddy_Narra) (Senior Staff Performance Engineer @ ServiceNow). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sudhakar_Reddy_Narra_beyond_optimization_engineering
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sudhakar Reddy Narra](https://www.conf42.com/speaker_Sudhakar_Reddy_Narra) (Senior Staff Performance Engineer @ ServiceNow), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sudhakar_Reddy_Narra_beyond_optimization_engineering
 
 Video: https://www.youtube.com/watch?v=8AonvzPWEng
 
 ## Abstract
 
 Discover how SRE principles transform cloud microservices performance at scale. I'll share battle-tested strategies that slashed response times, optimized resources, and strengthened resilience. Learn practical techniques that deliver both technical excellence and measurable business value.
+
+## How to cite this talk
+
+Sudhakar Reddy Narra, "Beyond Optimization: Engineering Resilient Cloud Microservices with SRE Principles at Scale", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sudhakar_Reddy_Narra_beyond_optimization_engineering
 
 ## Transcript
 

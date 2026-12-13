@@ -1,6 +1,6 @@
 # From Code Correctness to Behavior Validation: Detecting Defects Early in Embedded Automotive Software
 
-A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Sana Fatima](https://www.conf42.com/speaker_Sana_Fatima) (Software System Test Engineer @ General Motors). Page: https://www.conf42.com/Golang_2026_Sana_Fatima_from_code_correctness
+A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Sana Fatima](https://www.conf42.com/speaker_Sana_Fatima) (Software System Test Engineer @ General Motors), May 21 2026. Page: https://www.conf42.com/Golang_2026_Sana_Fatima_from_code_correctness
 
 Video: https://www.youtube.com/watch?v=8pL1nBOSjtw
 
@@ -13,6 +13,10 @@ As chassis and powertrain platforms become increasingly software-defined and int
 This session introduces a behavior-driven validation approach that shifts validation earlier in the development lifecycle. By explicitly defining expected system behavior and continuously validating it throughout design and implementation, teams can identify defects sooner, improve traceability between intent and execution, and reduce the risk of late-stage surprises.
 
 Drawing from safety-critical automotive software contexts, this talk will show how behavior-driven validation frameworks help engineering teams detect integration defects earlier, align actual system behavior with design intent, and build greater confidence in complex embedded software systems.
+
+## How to cite this talk
+
+Sana Fatima, "From Code Correctness to Behavior Validation: Detecting Defects Early in Embedded Automotive Software", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Sana_Fatima_from_code_correctness
 
 ## Transcript
 

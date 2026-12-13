@@ -1,6 +1,6 @@
 # Addressing Cloud Security with Open Policy Agent (OPA)
 
-A talk at [Conf42 Open Source Showcase 2020](https://www.conf42.com/oss2020) by [Josh Stella](https://www.conf42.com/speaker_Josh_Stella) (CTO @ Fugue). Page: https://www.conf42.com/Open_Source_Showcase_2020_Josh_Stella_cloud_security__open_policy_agent_opa
+A talk at [Conf42 Open Source Showcase 2020](https://www.conf42.com/oss2020) by [Josh Stella](https://www.conf42.com/speaker_Josh_Stella) (CTO @ Fugue), June 25 2020. Page: https://www.conf42.com/Open_Source_Showcase_2020_Josh_Stella_cloud_security__open_policy_agent_opa
 
 Video: https://www.youtube.com/watch?v=A-39YWIXyag
 
@@ -33,6 +33,10 @@ The challenges of building and modifying at-scale cloud infrastructure environme
 - OPA is a language and then it's an evaluation of that language in the runtime. You can use it in two modes, those same implementation. Goldman Sachs, Intuit, Netflix, Pinterest, SAP are all using OPA. When you adopt a policy as code tool, you're making an investment that's going to last a long time.
 
 - Fugue is an open source toolset for OPA and terraform. Frego is a super fast evaluator of OPA policies on large data sets. It's written in Haskell. You can run it locally with a GitHub action.
+
+## How to cite this talk
+
+Josh Stella, "Addressing Cloud Security with Open Policy Agent (OPA)", Conf42 Open Source Showcase 2020, June 25 2020. https://www.conf42.com/Open_Source_Showcase_2020_Josh_Stella_cloud_security__open_policy_agent_opa
 
 ## Transcript
 

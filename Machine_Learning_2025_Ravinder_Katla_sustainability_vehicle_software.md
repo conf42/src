@@ -1,12 +1,16 @@
 # Driving Sustainability: Environmental Benefits of Efficient Power Moding in Vehicle Software
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Ravinder Katla](https://www.conf42.com/speaker_Ravinder_Katla) (General Motors @ Advanced infotainment systems integration engineer). Page: https://www.conf42.com/Machine_Learning_2025_Ravinder_Katla_sustainability_vehicle_software
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Ravinder Katla](https://www.conf42.com/speaker_Ravinder_Katla) (General Motors @ Advanced infotainment systems integration engineer), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Ravinder_Katla_sustainability_vehicle_software
 
 Video: https://www.youtube.com/watch?v=X42hfggfHx4
 
 ## Abstract
 
 Unlock the future of sustainable transportation! Discover how intelligent power moding in vehicle software can reduce energy consumption, cut emissions, and extend battery life. Learn how cutting-edge algorithms are transforming the automotive industry, driving efficiency
+
+## How to cite this talk
+
+Ravinder Katla, "Driving Sustainability: Environmental Benefits of Efficient Power Moding in Vehicle Software", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Ravinder_Katla_sustainability_vehicle_software
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Python-Powered Performance: Mobile App Optimization at Scale
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Jaspreet Kumar](https://www.conf42.com/speaker_Jaspreet_Kumar) (Lead Software Engineer @ Microsoft). Page: https://www.conf42.com/Python_2025_Jaspreet_Kumar_python_performance_optimization
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Jaspreet Kumar](https://www.conf42.com/speaker_Jaspreet_Kumar) (Lead Software Engineer @ Microsoft), February 6 2025. Page: https://www.conf42.com/Python_2025_Jaspreet_Kumar_python_performance_optimization
 
 Video: https://www.youtube.com/watch?v=oB_5a_LSFCg
 
 ## Abstract
 
 Discover how to leverage Python's power to transform mobile app performance using AI-driven optimization, predictive analytics, and real-time monitoring. Learn battle-tested strategies that cut load times by 50%, reduce crashes by 15%, and boost user retention by 7%.
+
+## How to cite this talk
+
+Jaspreet Kumar, "Python-Powered Performance: Mobile App Optimization at Scale", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Jaspreet_Kumar_python_performance_optimization
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Humans are hard, code is easy
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Tom Henricksen](https://www.conf42.com/speaker_Tom_Henricksen) (Human Skill Enabler @ Code is Easy). Page: https://www.conf42.com/DevSecOps_2022_Tom_Henricksen_humans_hard_code_easy
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Tom Henricksen](https://www.conf42.com/speaker_Tom_Henricksen) (Human Skill Enabler @ Code is Easy), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Tom_Henricksen_humans_hard_code_easy
 
 Video: https://www.youtube.com/watch?v=QJqS0k1h6Dk
 
@@ -19,6 +19,10 @@ Are you a frustrated developer who feels like they know enough. However, the suc
 - Getting fired gives us good chance to reflect. What did we do wrong? How could this have been avoided? The second lesson I learned was the importance of relationship management. Even in something as trying as getting fired can be a moment for learning.
 
 - Communication, relationships, and influence are the three core soft skills. L-U-C and K listen, understand their interest, connect and apply the knowledge. With luck you can find influence. They can change your career.
+
+## How to cite this talk
+
+Tom Henricksen, "Humans are hard, code is easy", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Tom_Henricksen_humans_hard_code_easy
 
 ## Transcript
 

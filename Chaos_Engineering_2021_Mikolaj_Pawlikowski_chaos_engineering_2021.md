@@ -1,6 +1,6 @@
 # Chaos Engineering in 2021
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Mikolaj Pawlikowski](https://www.conf42.com/speaker_Mikolaj_Pawlikowski) (Engineering Lead @ Bloomberg). Page: https://www.conf42.com/Chaos_Engineering_2021_Mikolaj_Pawlikowski_chaos_engineering_2021
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Mikolaj Pawlikowski](https://www.conf42.com/speaker_Mikolaj_Pawlikowski) (Engineering Lead @ Bloomberg), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Mikolaj_Pawlikowski_chaos_engineering_2021
 
 Video: https://www.youtube.com/watch?v=g01ObyU3aEU
 
@@ -27,6 +27,10 @@ Oh, and we'll see whether sharks are really more dangerous than hamburgers.
 - The myths that still kind of float around chaos engineering are one of the top contributors to why generating buy in for chaos engineering is still a little bit tricky in 2021. One myth is that it's only for massively distributed systems. The fact that we have this entire spectrum means that adoption is possible for different companies.
 
 - The selling point of curse engineering is that you can do it during working hours. But the more complicated conversation typically is with your manager. How likely are you to die of a shark attack? How scared should you be? Using chaos engineering can be fun and easy.
+
+## How to cite this talk
+
+Mikolaj Pawlikowski, "Chaos Engineering in 2021", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Mikolaj_Pawlikowski_chaos_engineering_2021
 
 ## Transcript
 

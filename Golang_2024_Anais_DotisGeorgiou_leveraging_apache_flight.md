@@ -1,6 +1,6 @@
 # Leveraging the Apache Flight Go Client and InfluxDB
 
-A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Anais Dotis-Georgiou](https://www.conf42.com/speaker_Anais_DotisGeorgiou) (Developer Advocate @ InfluxData). Page: https://www.conf42.com/Golang_2024_Anais_DotisGeorgiou_leveraging_apache_flight
+A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Anais Dotis-Georgiou](https://www.conf42.com/speaker_Anais_DotisGeorgiou) (Developer Advocate @ InfluxData), April 25 2024. Page: https://www.conf42.com/Golang_2024_Anais_DotisGeorgiou_leveraging_apache_flight
 
 Video: https://www.youtube.com/watch?v=CgZ_vvhj6LU
 
@@ -21,6 +21,10 @@ In this talk, we will learn about the advantages of Apache Arrow and Arrow Fligh
 - Line protocol is just the ingest format for influxdB. It consists of the following components, measurements, tags, fields, and timestamps. The only difference between tags and fields is that tags are used to store metadata and fields are where you contain your actual time series data.
 
 - The influx community on GitHub contains a variety of examples for how to use influxdb with a bunch of projects. Also our go client library documentation at Docs dot in fluxdata. com. Last but not least, I want to encourage you to try the free trial and get started for yourself.
+
+## How to cite this talk
+
+Anais Dotis-Georgiou, "Leveraging the Apache Flight Go Client and InfluxDB", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Anais_DotisGeorgiou_leveraging_apache_flight
 
 ## Transcript
 

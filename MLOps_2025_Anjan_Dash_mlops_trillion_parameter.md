@@ -1,12 +1,16 @@
 # MLOps at Trillion-Parameter Scale: Operationalizing Large Language Model Training Pipelines
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Anjan Dash](https://www.conf42.com/speaker_Anjan_Dash) (Software Engineer @ Meta). Page: https://www.conf42.com/MLOps_2025_Anjan_Dash_mlops_trillion_parameter
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Anjan Dash](https://www.conf42.com/speaker_Anjan_Dash) (Software Engineer @ Meta), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Anjan_Dash_mlops_trillion_parameter
 
 Video: https://www.youtube.com/watch?v=OlnfHi9EBSE
 
 ## Abstract
 
 Master MLOps for trillion-parameter LLMs: automated training pipelines, failure recovery, cost optimization, and production deployment strategies from real-world large-scale AI systems.
+
+## How to cite this talk
+
+Anjan Dash, "MLOps at Trillion-Parameter Scale: Operationalizing Large Language Model Training Pipelines", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Anjan_Dash_mlops_trillion_parameter
 
 ## Transcript
 

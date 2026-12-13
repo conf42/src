@@ -1,6 +1,6 @@
 # Securing Your Pipes with a TACO
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Peter Maddison](https://www.conf42.com/speaker_Peter_Maddison) (Managing Partner @ Xodiac). Page: https://www.conf42.com/DevSecOps_2021_Peter_Maddison_securing_your_pipes_TACO
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Peter Maddison](https://www.conf42.com/speaker_Peter_Maddison) (Managing Partner @ Xodiac), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Peter_Maddison_securing_your_pipes_TACO
 
 Video: https://www.youtube.com/watch?v=fAZy8Y5z1ec
 
@@ -29,6 +29,10 @@ During the talk, I’ll run through the different categories of controls, how th
 - The elements of taco are traceability, like identifying what happens in the pipeline. This is critical both from an operational perspective and from a security perspective and a compliance perspective. This works very well with other compliance frameworks and allows us to create a straw man that we could then marry into the organization.
 
 - There's only one question required on the survey, which is, hey, did you like this? And if you want to, you can leave your email there and it will send you a copy of the taco spreadsheet and some useful links. With that, I'll sign off and say thank you very much.
+
+## How to cite this talk
+
+Peter Maddison, "Securing Your Pipes with a TACO", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Peter_Maddison_securing_your_pipes_TACO
 
 ## Transcript
 

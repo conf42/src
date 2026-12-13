@@ -1,12 +1,16 @@
 # Building Security Into Your DevOps Pipeline: How NGFWs Protect AI Workloads Without Slowing You Down
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Gurdeep Gill](https://www.conf42.com/speaker_Gurdeep_Gill) (Software Engineering Technical Leader @ Cisco Systems). Page: https://www.conf42.com/DevOps_2026_Gurdeep_Gill_firewalls_ai_protection
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Gurdeep Gill](https://www.conf42.com/speaker_Gurdeep_Gill) (Software Engineering Technical Leader @ Cisco Systems), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Gurdeep_Gill_firewalls_ai_protection
 
 Video: https://www.youtube.com/watch?v=yOMiadE7LtQ
 
 ## Abstract
 
 Tired of security slowing down your AI deployments? Learn how teams use NGFWs to protect ML workloads without blocking releases. Real production stories, automation strategies, and solutions for quantum encryption challenges. No theory, just what actually works in DevOps pipelines.
+
+## How to cite this talk
+
+Gurdeep Gill, "Building Security Into Your DevOps Pipeline: How NGFWs Protect AI Workloads Without Slowing You Down", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Gurdeep_Gill_firewalls_ai_protection
 
 ## Transcript
 

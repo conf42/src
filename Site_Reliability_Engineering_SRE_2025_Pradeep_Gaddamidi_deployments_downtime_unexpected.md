@@ -1,12 +1,16 @@
 # Deployments, Downtime, and Unexpected Fires: An SRE Survival Story
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Pradeep Gaddamidi](https://www.conf42.com/speaker_Pradeep_Gaddamidi) (DevOps Engineer @ RADAR). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Pradeep_Gaddamidi_deployments_downtime_unexpected
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Pradeep Gaddamidi](https://www.conf42.com/speaker_Pradeep_Gaddamidi) (DevOps Engineer @ RADAR), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Pradeep_Gaddamidi_deployments_downtime_unexpected
 
 Video: https://www.youtube.com/watch?v=VHlNNDyGC7k
 
 ## Abstract
 
 Unlock real-world SRE lessons from enterprise banking to startups! Learn to tackle deployment challenges, avoid cloud misconfigurations, and cut costs. This talk blends engaging stories with technical insights, offering practical takeaways for engineers managing infrastructure efficiently.
+
+## How to cite this talk
+
+Pradeep Gaddamidi, "Deployments, Downtime, and Unexpected Fires: An SRE Survival Story", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Pradeep_Gaddamidi_deployments_downtime_unexpected
 
 ## Transcript
 

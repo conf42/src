@@ -1,12 +1,16 @@
 # Using the activity logs to predict user behaviour and improve experience
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Alexandru Hang](https://www.conf42.com/speaker_Alexandru_Hang) (Software Engineer @ ING Tech Romania). Page: https://www.conf42.com/Observability_2025_Alexandru_Hang_logs_behaviour_experience
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Alexandru Hang](https://www.conf42.com/speaker_Alexandru_Hang) (Software Engineer @ ING Tech Romania), June 5 2025. Page: https://www.conf42.com/Observability_2025_Alexandru_Hang_logs_behaviour_experience
 
 Video: https://www.youtube.com/watch?v=PqyERbLOWWs
 
 ## Abstract
 
 Web apps are growing more and more complex, loading many assets per page. We'll build a tool to optimize this by analyzing past user activity to predict future actions. Based on these predictions, the app will prefetch needed assets in real time, improving performance through predictive prefetching.
+
+## How to cite this talk
+
+Alexandru Hang, "Using the activity logs to predict user behaviour and improve experience", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Alexandru_Hang_logs_behaviour_experience
 
 ## Transcript
 

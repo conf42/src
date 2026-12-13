@@ -1,6 +1,6 @@
 # What Happens When DNS Stops Working? Breaking Kubernetes on Purpose.
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Mostafa Aboelnaga](https://www.conf42.com/speaker_Mostafa_Aboelnaga) (Engineering Manager @ SolarWinds). Page: https://www.conf42.com/Chaos_Engineering_2026_Mostafa_Aboelnaga_dns_kubernetes_breaking
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Mostafa Aboelnaga](https://www.conf42.com/speaker_Mostafa_Aboelnaga) (Engineering Manager @ SolarWinds), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Mostafa_Aboelnaga_dns_kubernetes_breaking
 
 Video: https://www.youtube.com/watch?v=3F7KB0PfH3c
 
@@ -13,6 +13,10 @@ In this session, we'll deliberately introduce DNS failures into a running Kubern
 Using a live demo with a small microservices application, we'll inject DNS resolution failures, examine their impact on service-to-service communication, and investigate how retry policies, connection pooling, DNS caching, and readiness probes influence application behavior.
 
 We'll then experiment with different recovery strategies and compare their effectiveness under failure.
+
+## How to cite this talk
+
+Mostafa Aboelnaga, "What Happens When DNS Stops Working? Breaking Kubernetes on Purpose.", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Mostafa_Aboelnaga_dns_kubernetes_breaking
 
 ## Transcript
 

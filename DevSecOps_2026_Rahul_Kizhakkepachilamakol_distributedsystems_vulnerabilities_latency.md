@@ -1,6 +1,6 @@
 # Anti-Entropy Mechanisms for Single-Digit Minute Latency in Cloud-Scale Security Platforms
 
-A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Rahul Kizhakkepachilamakol](https://www.conf42.com/speaker_Rahul_Kizhakkepachilamakol) (Principal Software Engineer @ Amazon Web Services). Page: https://www.conf42.com/DevSecOps_2026_Rahul_Kizhakkepachilamakol_distributedsystems_vulnerabilities_latency
+A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Rahul Kizhakkepachilamakol](https://www.conf42.com/speaker_Rahul_Kizhakkepachilamakol) (Principal Software Engineer @ Amazon Web Services), October 1 2026. Page: https://www.conf42.com/DevSecOps_2026_Rahul_Kizhakkepachilamakol_distributedsystems_vulnerabilities_latency
 
 Video: https://www.youtube.com/watch?v=faGGNQfMS2g
 
@@ -11,6 +11,10 @@ Cloud providers now generate continuous streams of vulnerability findings across
 This talk presents an architecture that resolves that tension by adapting anti-entropy patterns from distributed database research, including Merkle-tree comparison, read-repair, and hinted handoff, into a security-specific reconciliation layer. Findings are enriched with severity and asset context, then reconciled through priority-aware, attribute-level hashing that captures not just missing data but silent corruption of existing findings. Paired with a streaming-first ingestion layer, this anti-entropy backstop delivers the vast majority of findings within seconds and closes the remaining gap within single-digit minutes, all while preserving an audit-compliant record of every repair.
 
 Attendees, including platform architects, security engineers, and engineering leaders, will leave with concrete, transferable patterns for designing distributed systems that must reconcile speed, correctness, and scale under real-world failure conditions.
+
+## How to cite this talk
+
+Rahul Kizhakkepachilamakol, "Anti-Entropy Mechanisms for Single-Digit Minute Latency in Cloud-Scale Security Platforms", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Rahul_Kizhakkepachilamakol_distributedsystems_vulnerabilities_latency
 
 ## Transcript
 

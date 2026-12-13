@@ -1,6 +1,6 @@
 # Enjoy Typesafe Web Development with Eta
 
-A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Abdu Códigos](https://www.conf42.com/speaker_Abdu_Cdigos) (Founder @ Kulkul Technology). Page: https://www.conf42.com/Enterprise_Software_2021_Abdu_Cdigos_typesafe_web_development_eta
+A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Abdu Códigos](https://www.conf42.com/speaker_Abdu_Cdigos) (Founder @ Kulkul Technology), March 25 2021. Page: https://www.conf42.com/Enterprise_Software_2021_Abdu_Cdigos_typesafe_web_development_eta
 
 Video: https://www.youtube.com/watch?v=xGcQK0VCngI
 
@@ -21,6 +21,10 @@ This talk is a journey finding best way to write software, and how it can be one
 - Ada is basically Haskell for the JVM. EDA is there because it has a very robust interrupt. It offers wide range of strategy for handling and currency. The downside is Ada is not really actively maintained. But I think it is interesting idea to have Haskell with the interact of Java.
 
 - Ada is not that maintained anymore. Please think about it when choosing Ada in your production and managing compatibility with Haskell ecosystem is hard. I hope that you can be a better John by maybe learning more about FP languages.
+
+## How to cite this talk
+
+Abdu Códigos, "Enjoy Typesafe Web Development with Eta", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Abdu_Cdigos_typesafe_web_development_eta
 
 ## Transcript
 

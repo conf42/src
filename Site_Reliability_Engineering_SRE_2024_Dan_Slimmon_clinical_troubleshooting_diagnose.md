@@ -1,6 +1,6 @@
 # Clinical troubleshooting: diagnose production issues with scientific precision
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Dan Slimmon](https://www.conf42.com/speaker_Dan_Slimmon) (Managing Partner, SRE @ D2E). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Dan_Slimmon_clinical_troubleshooting_diagnose
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Dan Slimmon](https://www.conf42.com/speaker_Dan_Slimmon) (Managing Partner, SRE @ D2E), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Dan_Slimmon_clinical_troubleshooting_diagnose
 
 Video: https://www.youtube.com/watch?v=ImMph1w04ho
 
@@ -21,6 +21,10 @@ When diagnosing an illness, a team of doctors will iteratively catalog symptoms,
 - You want your hypotheses to be explanatory, meaning that they explain one or more of the symptoms. And you want them to be falsifiable, which is a little tricky concept, but essentially means testable. It's really all about ruling things out, not proving things.
 
 - You can take rule out actions which rule out one or more of the hypotheses. You can also take research actions which don't rule anything out precisely. Finally, you should try wherever possible to use diagnostic interventions. If you practice clinical troubleshooting, you'll have shorter incidents.
+
+## How to cite this talk
+
+Dan Slimmon, "Clinical troubleshooting: diagnose production issues with scientific precision", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Dan_Slimmon_clinical_troubleshooting_diagnose
 
 ## Transcript
 

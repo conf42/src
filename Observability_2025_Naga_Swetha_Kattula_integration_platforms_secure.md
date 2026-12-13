@@ -1,12 +1,16 @@
 # Next-Gen Cloud: Enabling Secure and Seamless Cross-Platform Integration for Enterprise Transformation
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Naga Swetha Kattula](https://www.conf42.com/speaker_Naga_Swetha_Kattula) (Senior Member @ IEEE). Page: https://www.conf42.com/Observability_2025_Naga_Swetha_Kattula_integration_platforms_secure
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Naga Swetha Kattula](https://www.conf42.com/speaker_Naga_Swetha_Kattula) (Senior Member @ IEEE), June 5 2025. Page: https://www.conf42.com/Observability_2025_Naga_Swetha_Kattula_integration_platforms_secure
 
 Video: https://www.youtube.com/watch?v=jXW32mGnU0k
 
 ## Abstract
 
 Discover how AI-driven platforms, confidential computing, zero trust, and event-driven architectures are revolutionizing multi-cloud security—reducing attacks by 85% while boosting integration efficiency by 42%. Real solutions for real results
+
+## How to cite this talk
+
+Naga Swetha Kattula, "Next-Gen Cloud: Enabling Secure and Seamless Cross-Platform Integration for Enterprise Transformation", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Naga_Swetha_Kattula_integration_platforms_secure
 
 ## Transcript
 

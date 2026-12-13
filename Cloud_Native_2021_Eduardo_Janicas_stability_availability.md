@@ -1,6 +1,6 @@
 # Static stability using availability zones
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Eduardo Janicas](https://www.conf42.com/speaker_Eduardo_Janicas) (Solutions Architect @ AWS). Page: https://www.conf42.com/Cloud_Native_2021_Eduardo_Janicas_stability_availability
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Eduardo Janicas](https://www.conf42.com/speaker_Eduardo_Janicas) (Solutions Architect @ AWS), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Eduardo_Janicas_stability_availability
 
 Video: https://www.youtube.com/watch?v=dlIYKB8GUuA
 
@@ -15,6 +15,10 @@ In this session, we’ll define a pattern that we use called static stability to
 - Each AWS region has multiple availability zones. Amazon EC two service consists of a control plane and a data plane. When building systems on top of availability zones, one lesson is to be ready for impairments before they happen.
 
 - We follow availability zone independence principle in EC two in our deployment practices. All packet flows are designed to stay within the availability zone rather than crossing boundaries. Understanding some of this concept is helpful when we build a service that not only needs to be highly available itself, but also provides infrastructure on which others can behighly available.
+
+## How to cite this talk
+
+Eduardo Janicas, "Static stability using availability zones", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Eduardo_Janicas_stability_availability
 
 ## Transcript
 

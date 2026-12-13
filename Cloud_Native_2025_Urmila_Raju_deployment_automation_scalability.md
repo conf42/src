@@ -1,12 +1,16 @@
 # Streamline your Cloud Native Application Deployment using AWS SAM
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Urmila Raju](https://www.conf42.com/speaker_Urmila_Raju) (Senior Solutions Architect @ AWS). Page: https://www.conf42.com/Cloud_Native_2025_Urmila_Raju_deployment_automation_scalability
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Urmila Raju](https://www.conf42.com/speaker_Urmila_Raju) (Senior Solutions Architect @ AWS), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Urmila_Raju_deployment_automation_scalability
 
 Video: https://www.youtube.com/watch?v=7OejCRpNfI0
 
 ## Abstract
 
 When applications grow big and distributed, having control over the app-code and infrastructure is challenging; especially with tightly coupled app code in Cloud native services (Example: AWS Lambda). In this session, learn to optimize deploying and running Cloud native applications, using AWS SAM.
+
+## How to cite this talk
+
+Urmila Raju, "Streamline your Cloud Native Application Deployment using AWS SAM", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Urmila_Raju_deployment_automation_scalability
 
 ## Transcript
 

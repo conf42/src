@@ -1,6 +1,6 @@
 # An Advanced Validation Pipeline for Summary Evaluation in High-Stakes Environments
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Liliya Imasheva](https://www.conf42.com/speaker_Liliya_Imasheva) (LLM Engineer @ Perelyn GmbH) and [Michael Banf](https://www.conf42.com/speaker_Michael_Banf) (Chief AI Architect @ Perelyn GmbH). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Liliya_Imasheva_Michael_Banf_validation_summaries_evaluation
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Liliya Imasheva](https://www.conf42.com/speaker_Liliya_Imasheva) (LLM Engineer @ Perelyn GmbH) and [Michael Banf](https://www.conf42.com/speaker_Michael_Banf) (Chief AI Architect @ Perelyn GmbH), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Liliya_Imasheva_Michael_Banf_validation_summaries_evaluation
 
 Video: https://www.youtube.com/watch?v=t5BWGvhytuE
 
@@ -11,6 +11,10 @@ In this lightning talk, we delve into the technical intricacies of our comprehen
 We will discuss the meticulous validation process, including the use of synthetic summaries evaluated by experts and the incorporation of negative control summaries to test robustness. Attendees will gain insights into the technical details of our approach, including the criteria for each evaluation dimension and the scoring system.
 
 Furthermore, we will share techniques that led to significant performance improvements, such as reiterating on initial human evaluations and the strategic use of LLMs. We will demonstrate how we measure an agreement between human feedback and the pipeline's assessments, underscoring its reliability and potential for application in high-stakes environments.
+
+## How to cite this talk
+
+Liliya Imasheva and Michael Banf, "An Advanced Validation Pipeline for Summary Evaluation in High-Stakes Environments", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Liliya_Imasheva_Michael_Banf_validation_summaries_evaluation
 
 ## Transcript
 

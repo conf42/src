@@ -1,6 +1,6 @@
 # Plan CI/CD on the Enterprise level!
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Pawel Piwosz](https://www.conf42.com/speaker_Pawel_Piwosz) (Lead Systems Engineer @ EPAM Systems). Page: https://www.conf42.com/DevOps_2023_Pawel_Piwosz_cicd_enterprise_level
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Pawel Piwosz](https://www.conf42.com/speaker_Pawel_Piwosz) (Lead Systems Engineer @ EPAM Systems), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Pawel_Piwosz_cicd_enterprise_level
 
 Video: https://www.youtube.com/watch?v=Iv4QJCGDCRA
 
@@ -26,6 +26,10 @@ Let's think about the design CI/CD processes for the project, team, even the who
 - So your business type can be constraint. Your CI CD probably will look a little bit differently than just new part of the code. What prepares us to act quickly and effectively, let's say this way releases. Here we talk about composition of the DevOps part.
 
 - Security is really important, right? And we can use this mind map to talk about the CI CD on the organization level and to see all elements which are needed to be taken into consideration. This is not about ordering all teams to use Jenkins. It is about to think how we can improve the collaboration in terms of tooling.
+
+## How to cite this talk
+
+Pawel Piwosz, "Plan CI/CD on the Enterprise level!", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Pawel_Piwosz_cicd_enterprise_level
 
 ## Transcript
 

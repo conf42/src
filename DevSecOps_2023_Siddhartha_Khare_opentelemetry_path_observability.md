@@ -1,6 +1,6 @@
 # The Road Ahead: OpenTelemetry's Path to Observability's Future
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Siddhartha Khare](https://www.conf42.com/speaker_Siddhartha_Khare) (Technical Account Manager @ New Relic). Page: https://www.conf42.com/DevSecOps_2023_Siddhartha_Khare_opentelemetry_path_observability
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Siddhartha Khare](https://www.conf42.com/speaker_Siddhartha_Khare) (Technical Account Manager @ New Relic), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Siddhartha_Khare_opentelemetry_path_observability
 
 Video: https://www.youtube.com/watch?v=oN5SkGPmMwc
 
@@ -17,6 +17,10 @@ In our tech-driven world, engineers often deal with alert overload due to comple
 - Open telemetry collector is perhaps one of the most exciting tools in opentelemetry. It's meant to be running as a standalone process, providing a central place to receive, process and export the data which we are collecting. It is completely vendor agnostic and support many common open formats for telemetry data.
 
 - Let's talk about how the industry is adopting opentelemetry. All the major cloud providers are adopting and contributing to the project. Only collecting the telemetry data is not useful. The instrumentation should be including the contextual data to make more sense.
+
+## How to cite this talk
+
+Siddhartha Khare, "The Road Ahead: OpenTelemetry's Path to Observability's Future", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Siddhartha_Khare_opentelemetry_path_observability
 
 ## Transcript
 

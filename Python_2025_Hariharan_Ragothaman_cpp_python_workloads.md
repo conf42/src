@@ -1,12 +1,16 @@
 # C++ and Python: Building Robust Applications by Offloading Compute-Heavy Workloads
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Hariharan Ragothaman](https://www.conf42.com/speaker_Hariharan_Ragothaman) (Lead Software Engineer @ athenahealth). Page: https://www.conf42.com/Python_2025_Hariharan_Ragothaman_cpp_python_workloads
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Hariharan Ragothaman](https://www.conf42.com/speaker_Hariharan_Ragothaman) (Lead Software Engineer @ athenahealth), February 6 2025. Page: https://www.conf42.com/Python_2025_Hariharan_Ragothaman_cpp_python_workloads
 
 Video: https://www.youtube.com/watch?v=DlQQCvHFiho
 
 ## Abstract
 
 Are you ready to take your development skills to the next level by combining the best of Python and C++? This strategy ensures you’re using the right tool for the right job, resulting in a robust and scalable architecture. It's not just about theory we'll cover the practical aspects. Don't miss it!
+
+## How to cite this talk
+
+Hariharan Ragothaman, "C++ and Python: Building Robust Applications by Offloading Compute-Heavy Workloads", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Hariharan_Ragothaman_cpp_python_workloads
 
 ## Transcript
 

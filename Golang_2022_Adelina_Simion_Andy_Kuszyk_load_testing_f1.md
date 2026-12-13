@@ -1,6 +1,6 @@
 # Load testing with F1
 
-A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Adelina Simion](https://www.conf42.com/speaker_Adelina_Simion) (Tech Evangelist @ Form3) and [Andy Kuszyk](https://www.conf42.com/speaker_Andy_Kuszyk) (Head of International Engineering @ Form3). Page: https://www.conf42.com/Golang_2022_Adelina_Simion_Andy_Kuszyk_load_testing_f1
+A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Adelina Simion](https://www.conf42.com/speaker_Adelina_Simion) (Tech Evangelist @ Form3) and [Andy Kuszyk](https://www.conf42.com/speaker_Andy_Kuszyk) (Head of International Engineering @ Form3), March 31 2022. Page: https://www.conf42.com/Golang_2022_Adelina_Simion_Andy_Kuszyk_load_testing_f1
 
 Video: https://www.youtube.com/watch?v=yKJ_h0K6liM
 
@@ -25,6 +25,10 @@ The key points of discussion in our talk are:
 -  f one is our own internal load testing tool. It natively supports writing test scenarios in go. It does also support a variety of other modes of injecting load. Here's a 15 minute demo to show you how to use f one.
 
 - Use go to write load test scenarios from the command line. Use an SQS client to receive messages in the background of your test scenarios. Stitch together these messages to see what happens when a test fails.
+
+## How to cite this talk
+
+Adelina Simion and Andy Kuszyk, "Load testing with F1", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Adelina_Simion_Andy_Kuszyk_load_testing_f1
 
 ## Transcript
 

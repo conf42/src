@@ -1,12 +1,16 @@
 # Mastering Network Resilience and Scalability: Routing & Switching Foundations for Incident Management
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Ravi Theja Kambhampati](https://www.conf42.com/speaker_Ravi_Theja_Kambhampati) (Engineering Manager @ Texas A&M University). Page: https://www.conf42.com/Incident_Management_2024_Ravi_Theja_Kambhampati_38_network_resilience_scalability
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Ravi Theja Kambhampati](https://www.conf42.com/speaker_Ravi_Theja_Kambhampati) (Engineering Manager @ Texas A&M University), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Ravi_Theja_Kambhampati_38_network_resilience_scalability
 
 Video: https://www.youtube.com/watch?v=rqug0pLPw0Q
 
 ## Abstract
 
 Learn how routing, switching, VLANs, and protocols like OSPF and BGP power network resilience during incidents. Join Ravi Theja Kambhampati to explore real-world techniques for safeguarding infrastructure, enhancing QoS, and managing complex networks in enterprise, IoT, and 5G environments!
+
+## How to cite this talk
+
+Ravi Theja Kambhampati, "Mastering Network Resilience and Scalability: Routing & Switching Foundations for Incident Management", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Ravi_Theja_Kambhampati_38_network_resilience_scalability
 
 ## Transcript
 

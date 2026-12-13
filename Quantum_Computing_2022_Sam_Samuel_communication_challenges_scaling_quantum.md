@@ -1,6 +1,6 @@
 # Quantum communication challenges in scaling quantum computers
 
-A talk at [Conf42 Quantum Computing 2022](https://www.conf42.com/quantum2022) by [Sam Samuel](https://www.conf42.com/speaker_Sam_Samuel) (CTO @ Mobility Business Group, Cisco). Page: https://www.conf42.com/Quantum_Computing_2022_Sam_Samuel_communication_challenges_scaling_quantum
+A talk at [Conf42 Quantum Computing 2022](https://www.conf42.com/quantum2022) by [Sam Samuel](https://www.conf42.com/speaker_Sam_Samuel) (CTO @ Mobility Business Group, Cisco), June 30 2022. Page: https://www.conf42.com/Quantum_Computing_2022_Sam_Samuel_communication_challenges_scaling_quantum
 
 Video: https://www.youtube.com/watch?v=lgUv1CYVT6M
 
@@ -27,6 +27,10 @@ In this session, we will explore the role of quantum communication in getting qu
 - In order for us to do communications, we have to have qubits that have high fidelity and high purity. We also want techniques available to us that allow us to compensate for loss and decoherence. Network synchronization is also another problem. But the community, the academic community, and also the startup community are starting to address these problems.
 
 - How can I universally interpret programs for classical quantum communication? How can quantum data centers be virtualized in terms of resource and the management of those resources? And how can I find a cost effective way extending the rate and range of a which quantum communication can take place?
+
+## How to cite this talk
+
+Sam Samuel, "Quantum communication challenges in scaling quantum computers", Conf42 Quantum Computing 2022, June 30 2022. https://www.conf42.com/Quantum_Computing_2022_Sam_Samuel_communication_challenges_scaling_quantum
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # A journey of Journey Programming Language written in Rust by Tester
 
-A talk at [Conf42 Rustlang 2023](https://www.conf42.com/rustlang2023) by [Atmaram Naik](https://www.conf42.com/speaker_Atmaram_Naik) (Test Manager @ Sedin Technologies). Page: https://www.conf42.com/Rustlang_2023_Atmaram_Naik_journey_programming_tester
+A talk at [Conf42 Rustlang 2023](https://www.conf42.com/rustlang2023) by [Atmaram Naik](https://www.conf42.com/speaker_Atmaram_Naik) (Test Manager @ Sedin Technologies), August 24 2023. Page: https://www.conf42.com/Rustlang_2023_Atmaram_Naik_journey_programming_tester
 
 Video: https://www.youtube.com/watch?v=BdD8RcNayps
 
@@ -19,6 +19,10 @@ There are so many programming languages out there, yet i felt need for writing a
 - I added CI CD pipeline to automatically create platform specific installables like Homebu, formula, windows installers and debian installers. Throughout this all writing journey of this tool I had really good experiences with Rust. Writing unit integration and end to end test provided necessary safety net to modify features regularly.
 
 - Writing a programming language in rust was a very rewarding experience. The tool created has been used by my past employers and present for service virtualization test data creation load testing. The whole rust ecosystem is a great place for experiments, tools and projects like this.
+
+## How to cite this talk
+
+Atmaram Naik, "A journey of Journey Programming Language written in Rust by Tester", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Atmaram_Naik_journey_programming_tester
 
 ## Transcript
 

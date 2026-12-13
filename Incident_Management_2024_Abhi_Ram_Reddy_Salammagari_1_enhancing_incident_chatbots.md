@@ -1,12 +1,16 @@
 # Enhancing Incident Management with Adaptive Chatbots: Innovations in Real-Time Response and Learning
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Abhi Ram Reddy Salammagari](https://www.conf42.com/speaker_Abhi_Ram_Reddy_Salammagari) (Senior Software Engineer @ [24]7.ai). Page: https://www.conf42.com/Incident_Management_2024_Abhi_Ram_Reddy_Salammagari_1_enhancing_incident_chatbots
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Abhi Ram Reddy Salammagari](https://www.conf42.com/speaker_Abhi_Ram_Reddy_Salammagari) (Senior Software Engineer @ [24]7.ai), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Abhi_Ram_Reddy_Salammagari_1_enhancing_incident_chatbots
 
 Video: https://www.youtube.com/watch?v=wwyHt64g-dE
 
 ## Abstract
 
 Unlock the future of incident management with adaptive chatbots! Discover how cutting-edge AI boosts real-time response, accuracy, and user satisfaction. Learn about breakthrough technologies that reduce response times by 30% and enhance interactions by 25%. Don't miss this innovation-packed talk!
+
+## How to cite this talk
+
+Abhi Ram Reddy Salammagari, "Enhancing Incident Management with Adaptive Chatbots: Innovations in Real-Time Response and Learning", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Abhi_Ram_Reddy_Salammagari_1_enhancing_incident_chatbots
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Beyond the Dashboard: Building End-to-End Observability for Commerce and Payment Systems
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Ashwin Das Gururaja](https://www.conf42.com/speaker_Ashwin_Das_Gururaja) (Senior Engineering Manager @ Adobe) and [Devang Gaur](https://www.conf42.com/speaker_Devang_Gaur) (Product Manager, Payments @ Adobe). Page: https://www.conf42.com/Observability_2025_Ashwin_Das_Gururaja_Devang_Gaur_dashboard_payment_commerce
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Ashwin Das Gururaja](https://www.conf42.com/speaker_Ashwin_Das_Gururaja) (Senior Engineering Manager @ Adobe) and [Devang Gaur](https://www.conf42.com/speaker_Devang_Gaur) (Product Manager, Payments @ Adobe), June 5 2025. Page: https://www.conf42.com/Observability_2025_Ashwin_Das_Gururaja_Devang_Gaur_dashboard_payment_commerce
 
 Video: https://www.youtube.com/watch?v=VcD_I0i3Ndg
 
 ## Abstract
 
 Unlock the secrets to resilient commerce systems! Learn how end-to-end observability transforms checkout, payments, and risk detection for massive-scale merchants — and why it’s your greatest defense against downtime and revenue loss.
+
+## How to cite this talk
+
+Ashwin Das Gururaja and Devang Gaur, "Beyond the Dashboard: Building End-to-End Observability for Commerce and Payment Systems", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Ashwin_Das_Gururaja_Devang_Gaur_dashboard_payment_commerce
 
 ## Transcript
 

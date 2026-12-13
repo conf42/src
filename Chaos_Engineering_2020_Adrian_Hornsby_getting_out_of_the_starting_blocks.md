@@ -1,6 +1,6 @@
 # Chaos Engineering: Getting out of the Starting Blocks
 
-A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [Adrian Hornsby](https://www.conf42.com/speaker_Adrian_Hornsby) (Principal Technologist, Architecture @ Amazon Web Services (AWS)). Page: https://www.conf42.com/Chaos_Engineering_2020_Adrian_Hornsby_getting_out_of_the_starting_blocks
+A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [Adrian Hornsby](https://www.conf42.com/speaker_Adrian_Hornsby) (Principal Technologist, Architecture @ Amazon Web Services (AWS)), January 23 2020. Page: https://www.conf42.com/Chaos_Engineering_2020_Adrian_Hornsby_getting_out_of_the_starting_blocks
 
 Video: https://www.youtube.com/watch?v=WGAogib0NZw
 
@@ -27,6 +27,10 @@ Whilst interest is growing, few have managed to build sustainable chaos engineer
 - People assume work and that goes with managed services. On AWS you have a region, you have three aws to have your application to be fault tolerant. People assume an AZ just never has problem. But it does. Even though they're isolated, sometimes they do.
 
 - Chaos engineering is a set of an intersection between culture, tools and processes. The only thing I can tell is try to make these tools uniform for the entire company. Focus on few and these are the ones that are going to give you most gains.
+
+## How to cite this talk
+
+Adrian Hornsby, "Chaos Engineering: Getting out of the Starting Blocks", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Adrian_Hornsby_getting_out_of_the_starting_blocks
 
 ## Transcript
 

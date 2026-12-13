@@ -1,12 +1,16 @@
 # Revolutionizing eLicensing and ePermitting with AI: Enhancing Compliance, Efficiency, and User Experience
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Sneha Kalagarla](https://www.conf42.com/speaker_Sneha_Kalagarla) (Cleveland State University). Page: https://www.conf42.com/Golang_2025_Sneha_Kalagarla_elicensing_ai_compliance
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Sneha Kalagarla](https://www.conf42.com/speaker_Sneha_Kalagarla) (Cleveland State University), April 3 2025. Page: https://www.conf42.com/Golang_2025_Sneha_Kalagarla_elicensing_ai_compliance
 
 Video: https://www.youtube.com/watch?v=90M7Zs2rDwk
 
 ## Abstract
 
 Unlock the future of government services with AI-powered eLicensing & ePermitting! AI automates case management, reducing processing times by 76%, improving accuracy by 89%, & boosting user satisfaction by 47%. Revolutionize compliance, cut costs, and streamline operations!
+
+## How to cite this talk
+
+Sneha Kalagarla, "Revolutionizing eLicensing and ePermitting with AI: Enhancing Compliance, Efficiency, and User Experience", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Sneha_Kalagarla_elicensing_ai_compliance
 
 ## Transcript
 

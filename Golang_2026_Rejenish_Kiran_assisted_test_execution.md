@@ -1,6 +1,6 @@
 # AI-Assisted Test Execution for Scalable Go Quality Engineering
 
-A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Rejenish Kiran](https://www.conf42.com/speaker_Rejenish_Kiran) (Manager - Software QA Engineering at Citizens @ Property Insurance Corporation). Page: https://www.conf42.com/Golang_2026_Rejenish_Kiran_assisted_test_execution
+A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Rejenish Kiran](https://www.conf42.com/speaker_Rejenish_Kiran) (Manager - Software QA Engineering at Citizens @ Property Insurance Corporation), May 21 2026. Page: https://www.conf42.com/Golang_2026_Rejenish_Kiran_assisted_test_execution
 
 Video: https://www.youtube.com/watch?v=c2aDCAePVvE
 
@@ -13,6 +13,10 @@ AI test agents combine perception capabilities, learning-based decision engines,
 Unlike deterministic automation common in many Go testing pipelines, AI-driven systems operate probabilistically. This requires defined accuracy thresholds, governance controls, and structured human oversight. Research on autonomous systems testing shows that many approaches lack rigorous quantitative validation, making explainability, confidence-based escalation, and fallback strategies essential for enterprise adoption—particularly in regulated environments demanding traceability and auditability.
 
 The session also explores how adaptive execution and learning-based defect prediction can reduce maintenance overhead while improving test effectiveness. Attendees will gain a research-grounded, practical framework for responsibly introducing AI-assisted execution into modern Go-centric engineering ecosystems—balancing efficiency, scalability, and trust.
+
+## How to cite this talk
+
+Rejenish Kiran, "AI-Assisted Test Execution for Scalable Go Quality Engineering", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Rejenish_Kiran_assisted_test_execution
 
 ## Transcript
 

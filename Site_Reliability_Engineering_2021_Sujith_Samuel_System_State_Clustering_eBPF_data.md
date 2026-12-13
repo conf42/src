@@ -1,6 +1,6 @@
 # System State Clustering using eBPF data
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Sujith Samuel](https://www.conf42.com/speaker_Sujith_Samuel) (Principal Software Engineer @ Ericsson). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Sujith_Samuel_System_State_Clustering_eBPF_data
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Sujith Samuel](https://www.conf42.com/speaker_Sujith_Samuel) (Principal Software Engineer @ Ericsson), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Sujith_Samuel_System_State_Clustering_eBPF_data
 
 Video: https://www.youtube.com/watch?v=TDI_TiqBgRc
 
@@ -25,6 +25,10 @@ The amalgamation of machine learning and system data generation in real-time wou
 - XDP is the earliest in the system that an interception of a network packet can happen. If you're able to filter your traffic at that point itself, that means you are going to save a lot of load on your system later in allocating socket power. This is one of those use cases that we are trying to explore a lot more in almost all our systems.
 
 - So that brings us to the end of this particular session. I hope it has triggered some sort of thinking as to how EPPF machine learning and SRE can work together. Now I'm open for questions.
+
+## How to cite this talk
+
+Sujith Samuel, "System State Clustering using eBPF data", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Sujith_Samuel_System_State_Clustering_eBPF_data
 
 ## Transcript
 

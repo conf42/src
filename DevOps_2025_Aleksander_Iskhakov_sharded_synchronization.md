@@ -1,6 +1,6 @@
 # Unlocking Efficiency: Sharded Synchronization in High-Frequency Write-Heavy Systems
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Aleksander Iskhakov](https://www.conf42.com/speaker_Aleksander_Iskhakov) (CTO @ Tools for Brokers). Page: https://www.conf42.com/DevOps_2025_Aleksander_Iskhakov_sharded_synchronization
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Aleksander Iskhakov](https://www.conf42.com/speaker_Aleksander_Iskhakov) (CTO @ Tools for Brokers), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Aleksander_Iskhakov_sharded_synchronization
 
 Video: https://www.youtube.com/watch?v=oAI6VCUxy_A
 
@@ -17,6 +17,10 @@ The presentation will cover:
 By the end of the session, participants will gain a clear understanding of when and how to use sharding to optimize performance in write-heavy, multi-threaded systems.
 
 Aleksander’s expertise in designing scalable, high-performance systems makes him uniquely qualified to discuss this topic. His ability to translate complex technical ideas into actionable insights ensures that the audience will leave with valuable takeaways applicable to their work in DevOps.
+
+## How to cite this talk
+
+Aleksander Iskhakov, "Unlocking Efficiency: Sharded Synchronization in High-Frequency Write-Heavy Systems", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Aleksander_Iskhakov_sharded_synchronization
 
 ## Transcript
 

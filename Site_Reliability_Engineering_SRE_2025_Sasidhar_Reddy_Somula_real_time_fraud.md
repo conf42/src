@@ -1,12 +1,16 @@
 # Real-Time Fraud Prevention at Scale: SRE + Advanced ML for MCCA Reimbursement Protection ​​
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sasidhar Reddy Somula](https://www.conf42.com/speaker_Sasidhar_Reddy_Somula) (Sri Revana Siddeshwara Institute of Technology). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sasidhar_Reddy_Somula_real_time_fraud
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sasidhar Reddy Somula](https://www.conf42.com/speaker_Sasidhar_Reddy_Somula) (Sri Revana Siddeshwara Institute of Technology), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sasidhar_Reddy_Somula_real_time_fraud
 
 Video: https://www.youtube.com/watch?v=IxNdPmSBDYc
 
 ## Abstract
 
 Revolutionize your fraud defenses with lightning-fast, real-time detection powered by Advanced Machine Learning and SRE principles. Learn how to slash losses by over 50%, cut investigation times by 70%, and ensure bulletproof reliability—transforming MCCA reimbursements from risk to reward! ​​
+
+## How to cite this talk
+
+Sasidhar Reddy Somula, "Real-Time Fraud Prevention at Scale: SRE + Advanced ML for MCCA Reimbursement Protection ​​", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sasidhar_Reddy_Somula_real_time_fraud
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Reduce AI Agents Costs and Mistakes with Semantic tool Selection
 
-A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Elizabeth Fuentes Leone](https://www.conf42.com/speaker_Elizabeth_Fuentes_Leone) (Developer Advocate @ AWS). Page: https://www.conf42.com/Cloud_Native_2026_Elizabeth_Fuentes_Leone_ai_llm_applications
+A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Elizabeth Fuentes Leone](https://www.conf42.com/speaker_Elizabeth_Fuentes_Leone) (Developer Advocate @ AWS), April 23 2026. Page: https://www.conf42.com/Cloud_Native_2026_Elizabeth_Fuentes_Leone_ai_llm_applications
 
 Video: https://www.youtube.com/watch?v=PvWSg2Rz-gE
 
 ## Abstract
 
 AI agents with many tools face a dual problem: they pick the wrong tool and waste tokens because tool descriptions get serialized into the context on every call. As agents scale to 50+ tools, errors increase and costs explode. Semantic tool selection filters tools before they reach the LLM context using vector search, reducing errors and token costs. This talk walks you through building TWO versions of the same travel agent to prove semantic tool selection works. By comparing the agents side-by-side on identical queries, you'll see dramatic improvements in both accuracy and cost and learn how to implement dynamic tool filtering that preserves conversation memory across multi-turn sessions. You'll leave with working Python code and production patterns you can deploy immediately.
+
+## How to cite this talk
+
+Elizabeth Fuentes Leone, "Reduce AI Agents Costs and Mistakes with Semantic tool Selection", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Elizabeth_Fuentes_Leone_ai_llm_applications
 
 ## Transcript
 

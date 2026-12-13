@@ -1,6 +1,6 @@
 # Unleashing the Power of Retrieval Augmented Generation to enhance AI-powered Applications
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs) and [Sophie Soliven](https://www.conf42.com/speaker_Sophie_Soliven) (Director of Operations @ Edamama). Page: https://www.conf42.com/Python_2024_Joshua_Arvin_Lat_Sophie_Soliven_power_augmented_generation_ai
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs) and [Sophie Soliven](https://www.conf42.com/speaker_Sophie_Soliven) (Director of Operations @ Edamama), February 29 2024. Page: https://www.conf42.com/Python_2024_Joshua_Arvin_Lat_Sophie_Soliven_power_augmented_generation_ai
 
 Video: https://www.youtube.com/watch?v=A-CVWM4P8Sw
 
@@ -19,6 +19,10 @@ More companies globally have started to utilize Retrieval Augmented Generation (
 - RAG is about retrieving relevant context from external knowledge bases and then augmenting it with your original query. There are three different types of rag. Advanced rag was created to solve some of the shortcomings of naive rag. Moderal rag provides greater versatility and flexibility.
 
 - The Sagemaker Python SDK can be used to deploy a self hosted large language model in its own inference endpoint. Can we build a generative aipowered application in 24 hours? Definitely yes. But once we have to implement a rag powered generative AI application, it may take a bit more time.
+
+## How to cite this talk
+
+Joshua Arvin Lat and Sophie Soliven, "Unleashing the Power of Retrieval Augmented Generation to enhance AI-powered Applications", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Joshua_Arvin_Lat_Sophie_Soliven_power_augmented_generation_ai
 
 ## Transcript
 

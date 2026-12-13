@@ -1,6 +1,6 @@
 # AI Demos Are Easy. Enterprise AI Is Not
 
-A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Shubham Jindal](https://www.conf42.com/speaker_Shubham_Jindal) (Director of AI @ Harness). Page: https://www.conf42.com/AI_Agents_2026_Shubham_Jindal_ai_demo_enterprise
+A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Shubham Jindal](https://www.conf42.com/speaker_Shubham_Jindal) (Director of AI @ Harness), September 24 2026. Page: https://www.conf42.com/AI_Agents_2026_Shubham_Jindal_ai_demo_enterprise
 
 Video: https://www.youtube.com/watch?v=sYmfZfIvFbM
 
@@ -13,6 +13,10 @@ This session explores four core pillars of production-grade AI systems: context 
 Designed for engineering teams building beyond prototypes, this talk provides a practical framework for creating AI systems that are reliable, measurable, secure, and ready for real-world use at scale.
 
 **[Create a free Harness AI Account](https://app.harness.io/auth/#/signup?utm_campaign=conf42&utm_source=youtube)**
+
+## How to cite this talk
+
+Shubham Jindal, "AI Demos Are Easy. Enterprise AI Is Not", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Shubham_Jindal_ai_demo_enterprise
 
 ## Transcript
 

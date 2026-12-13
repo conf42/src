@@ -1,12 +1,16 @@
 # Generative AI for Claims and Fraud: Reshaping Healthcare Insurance Workflows
 
-A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Amala Arul Malar Umakanth](https://www.conf42.com/speaker_Amala_Arul_Malar_Umakanth) (Senior Data Engineer @ McKinsey & Company). Page: https://www.conf42.com/JavaScript_2025_Amala_Arul_Malar_Umakanth_clamis_fraud_healthcare
+A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Amala Arul Malar Umakanth](https://www.conf42.com/speaker_Amala_Arul_Malar_Umakanth) (Senior Data Engineer @ McKinsey & Company), October 30 2025. Page: https://www.conf42.com/JavaScript_2025_Amala_Arul_Malar_Umakanth_clamis_fraud_healthcare
 
 Video: https://www.youtube.com/watch?v=xX9mWwYbKP0
 
 ## Abstract
 
 Unlock the power of Generative AI to revolutionize healthcare claims and fraud detection. Discover how a multi-layered AI architecture boosts speed, accuracy, and fraud prevention while tackling real-world challenges in compliance, scalability, and intelligent automation.
+
+## How to cite this talk
+
+Amala Arul Malar Umakanth, "Generative AI for Claims and Fraud: Reshaping Healthcare Insurance Workflows", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Amala_Arul_Malar_Umakanth_clamis_fraud_healthcare
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Optimizing Test Orchestration in ERP Systems with Golang, AI, and Cloud-Native Architectures
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Sridhar Dachepelly](https://www.conf42.com/speaker_Sridhar_Dachepelly) (Senior Principal Software Engineer @ Dell Technologies). Page: https://www.conf42.com/Golang_2025_Sridhar_Dachepelly_testing_erp_orchestration
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Sridhar Dachepelly](https://www.conf42.com/speaker_Sridhar_Dachepelly) (Senior Principal Software Engineer @ Dell Technologies), April 3 2025. Page: https://www.conf42.com/Golang_2025_Sridhar_Dachepelly_testing_erp_orchestration
 
 Video: https://www.youtube.com/watch?v=wU1hVXTv1rI
 
 ## Abstract
 
 Unlock the future of ERP testing with Golang, AI, and cloud-native solutions! Learn how test orchestration can slash execution times by 70%, boost test accuracy by 90%, and deliver results 74% faster. Discover how to scale testing, optimize resources, and achieve unmatched efficiency in ERP systems
+
+## How to cite this talk
+
+Sridhar Dachepelly, "Optimizing Test Orchestration in ERP Systems with Golang, AI, and Cloud-Native Architectures", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Sridhar_Dachepelly_testing_erp_orchestration
 
 ## Transcript
 

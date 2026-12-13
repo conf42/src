@@ -1,6 +1,6 @@
 # Operating Predictive Analytics at Scale: Reliability Engineering for Data-Driven Education Finance
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Prajakta Talathi](https://www.conf42.com/speaker_Prajakta_Talathi) (Marketing Analytics Manager @ College Ave). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Prajakta_Talathi_operating_predictive_analytics
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Prajakta Talathi](https://www.conf42.com/speaker_Prajakta_Talathi) (Marketing Analytics Manager @ College Ave), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Prajakta_Talathi_operating_predictive_analytics
 
 Video: https://www.youtube.com/watch?v=Rqr37iSZtc4
 
@@ -15,6 +15,10 @@ A central focus is the operationalization of predictive models for risk assessme
 The session also highlights how automation and AI-enabled workflows improve operational reliability across finance processes such as loan processing, grant disbursement, and compliance tracking. By reducing manual intervention and increasing observability, teams can detect anomalies earlier, prevent cascading failures, and scale systems without sacrificing correctness or transparency.
 
 Looking ahead, the talk demonstrates how combining predictive intelligence with SRE discipline enables a shift from reactive incident response to proactive, resilient operations. Attendees will gain practical insights into running data-driven financial systems as reliable production services where real-time analytics, automation, and reliability engineering work together to support long-term sustainability and student success.
+
+## How to cite this talk
+
+Prajakta Talathi, "Operating Predictive Analytics at Scale: Reliability Engineering for Data-Driven Education Finance", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Prajakta_Talathi_operating_predictive_analytics
 
 ## Transcript
 

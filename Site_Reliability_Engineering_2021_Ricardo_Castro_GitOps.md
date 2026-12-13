@@ -1,6 +1,6 @@
 # GitOps: yea or nay?
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Ricardo Castro](https://www.conf42.com/speaker_Ricardo_Castro) (Senior SRE @ FARFETCH). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Ricardo_Castro_GitOps
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Ricardo Castro](https://www.conf42.com/speaker_Ricardo_Castro) (Senior SRE @ FARFETCH), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Ricardo_Castro_GitOps
 
 Video: https://www.youtube.com/watch?v=F8D5GfDU_gA
 
@@ -23,6 +23,10 @@ This talk will include a demo of ArgoCD/Flux/Jenkins X on how to configure and u
 - So here we're going to bootstrap flux. So flux is connecting to GitLab, it has already cloned the repository, it's installing components in flux namespace. We can see that it's already trying to apply front end and front end application. Just by pointing flux at a particular cluster, we actually deployed namespaces inside a Kubernetes cluster.
 
 - A question that usually arises is about secrets. Another question is Gitops versus infrastructure s code. While infrastructure as code is usually used to manage only infrastructure, it doesn't manage the whole cloud native stack Gitops. I hope this tasks was informative for all of you.
+
+## How to cite this talk
+
+Ricardo Castro, "GitOps: yea or nay?", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Ricardo_Castro_GitOps
 
 ## Transcript
 

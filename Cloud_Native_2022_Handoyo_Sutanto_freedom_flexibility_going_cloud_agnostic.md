@@ -1,6 +1,6 @@
 # The Power of Freedom & Flexibility: 4 Keys To Going Cloud Agnostic
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Handoyo Sutanto](https://www.conf42.com/speaker_Handoyo_Sutanto) (CEO & CTO @ Lyrid). Page: https://www.conf42.com/Cloud_Native_2022_Handoyo_Sutanto_freedom_flexibility_going_cloud_agnostic
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Handoyo Sutanto](https://www.conf42.com/speaker_Handoyo_Sutanto) (CEO & CTO @ Lyrid), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Handoyo_Sutanto_freedom_flexibility_going_cloud_agnostic
 
 Video: https://www.youtube.com/watch?v=2H_2tEfZeeY
 
@@ -25,6 +25,10 @@ It’s true, nothing in the world of technology is perfect or might even meet yo
 - Use abstraction library as much as possible for cloud solution deployment. Can this same code or API run on another cloud platform? If not, why is that? And for the last keys engineering decision that we made to be a cloud agnostic company is to build and keep up with your migration plan.
 
 - Cloud agnostic is seen by many as the future for cloud computing. While there are benefits, you should also consider these drawbacks. By gaining flexibility and features, your solution can become more complex and require more management. There is a slightly higher upfront cost that youll may incur in your development.
+
+## How to cite this talk
+
+Handoyo Sutanto, "The Power of Freedom & Flexibility: 4 Keys To Going Cloud Agnostic", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Handoyo_Sutanto_freedom_flexibility_going_cloud_agnostic
 
 ## Transcript
 

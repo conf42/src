@@ -1,12 +1,16 @@
 # Beyond Barriers: AI-Powered Cognitive Support Systems Reshaping Digital Accessibility
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Vignesh Kuppa Amarnath](https://www.conf42.com/speaker_Vignesh_Kuppa_Amarnath) (Software Engineer @ MSRcosmos). Page: https://www.conf42.com/Machine_Learning_2025_Vignesh_Kuppa_Amarnath_accessibility_support_cognitive
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Vignesh Kuppa Amarnath](https://www.conf42.com/speaker_Vignesh_Kuppa_Amarnath) (Software Engineer @ MSRcosmos), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Vignesh_Kuppa_Amarnath_accessibility_support_cognitive
 
 Video: https://www.youtube.com/watch?v=gIUjuZdgDj8
 
 ## Abstract
 
 Discover how AI is revolutionizing accessibility through adaptive voice, color, and screen technologies. See real implementations that slash support requests while boosting task completion for users with cognitive disabilities. The future of inclusive tech is here—where AI bridges gaps humans can't.
+
+## How to cite this talk
+
+Vignesh Kuppa Amarnath, "Beyond Barriers: AI-Powered Cognitive Support Systems Reshaping Digital Accessibility", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Vignesh_Kuppa_Amarnath_accessibility_support_cognitive
 
 ## Transcript
 

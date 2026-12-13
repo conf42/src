@@ -1,12 +1,16 @@
 # Building Resilient Network Infrastructure for Modern Platform Engineering: From Legacy Systems to AI-Scale Architecture
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Bhaskararao Vakamullu](https://www.conf42.com/speaker_Bhaskararao_Vakamullu) (Senior Network Software Engineer @ Hewlett Packard Enterprise). Page: https://www.conf42.com/Platform_Engineering_2025_Bhaskararao_Vakamullu_legacy_network_modern
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Bhaskararao Vakamullu](https://www.conf42.com/speaker_Bhaskararao_Vakamullu) (Senior Network Software Engineer @ Hewlett Packard Enterprise), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Bhaskararao_Vakamullu_legacy_network_modern
 
 Video: https://www.youtube.com/watch?v=bCylzkDFljI
 
 ## Abstract
 
 Your network is either your platform's superpower or its Achilles' heel. Discover how to architect infrastructure that scales from web apps to AI workloads without breaking—featuring real tactics that prevent the cascading failures keeping platform engineers awake at night.
+
+## How to cite this talk
+
+Bhaskararao Vakamullu, "Building Resilient Network Infrastructure for Modern Platform Engineering: From Legacy Systems to AI-Scale Architecture", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Bhaskararao_Vakamullu_legacy_network_modern
 
 ## Transcript
 

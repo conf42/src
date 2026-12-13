@@ -1,6 +1,6 @@
 # Reimagining Application Networking and Security
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Tim Szigeti](https://www.conf42.com/speaker_Tim_Szigeti) (Principal Technical Marketing Engineer / Director of Technical Marketing @ Cisco). Page: https://www.conf42.com/Cloud_Native_2022_Tim_Szigeti_application_networking_security
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Tim Szigeti](https://www.conf42.com/speaker_Tim_Szigeti) (Principal Technical Marketing Engineer / Director of Technical Marketing @ Cisco), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Tim_Szigeti_application_networking_security
 
 Video: https://www.youtube.com/watch?v=VeOKV87jafw
 
@@ -27,6 +27,10 @@ Similarly too, when it comes to security, it's not enough to secure an interconn
 - Cisco application cloud allows users to see top security risks from pods or APIs or vulnerabilities or permissions. The software is available for free. We want everyone to take it for a test drive to see containers, serverless, API and service mesh security in action.
 
 - Cisco service mesh manager and Cisco secure application cloud are free to try. These solutions come from cloud native application networking and cloud application security. We really want people to try and adopt and then see the value.
+
+## How to cite this talk
+
+Tim Szigeti, "Reimagining Application Networking and Security", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Tim_Szigeti_application_networking_security
 
 ## Transcript
 

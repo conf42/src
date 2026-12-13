@@ -1,12 +1,16 @@
 # From Data to Decisions: Leveraging AI & Digital Twins for Financial Risk & Asset Optimization
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Nikhil Kassetty](https://www.conf42.com/speaker_Nikhil_Kassetty) (Software Engineer @ Intuit). Page: https://www.conf42.com/Machine_Learning_2025_Nikhil_Kassetty_optimization_twins_decisions
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Nikhil Kassetty](https://www.conf42.com/speaker_Nikhil_Kassetty) (Software Engineer @ Intuit), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Nikhil_Kassetty_optimization_twins_decisions
 
 Video: https://www.youtube.com/watch?v=MNN40iAQ9Jw
 
 ## Abstract
 
 Can we predict equipment failures before they happen? With AI-driven Digital Twins, businesses use real-time IoT data and ML models to optimize asset management, reduce downtime, and improve decisions. This talk explores how predictive maintenance transforms industries with AI and anomaly detection.
+
+## How to cite this talk
+
+Nikhil Kassetty, "From Data to Decisions: Leveraging AI & Digital Twins for Financial Risk & Asset Optimization", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Nikhil_Kassetty_optimization_twins_decisions
 
 ## Transcript
 

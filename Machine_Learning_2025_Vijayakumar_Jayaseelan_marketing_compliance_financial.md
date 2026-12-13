@@ -1,12 +1,16 @@
 # Leveraging AI in Financial Marketing Compliance: Boosting Content Creation and Risk Management
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Vijayakumar Jayaseelan](https://www.conf42.com/speaker_Vijayakumar_Jayaseelan) (Senior Manager - Principal Architect @ Cognizant). Page: https://www.conf42.com/Machine_Learning_2025_Vijayakumar_Jayaseelan_marketing_compliance_financial
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Vijayakumar Jayaseelan](https://www.conf42.com/speaker_Vijayakumar_Jayaseelan) (Senior Manager - Principal Architect @ Cognizant), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Vijayakumar_Jayaseelan_marketing_compliance_financial
 
 Video: https://www.youtube.com/watch?v=c2hs517cJjI
 
 ## Abstract
 
 AI is transforming financial marketing compliance! AI solutions cut review times by 73%, reduce regulatory violations by 67%, and boost content production by 42%. Learn strategies to improve efficiency, reduce costs, and enhance customer engagement—all while staying compliant!
+
+## How to cite this talk
+
+Vijayakumar Jayaseelan, "Leveraging AI in Financial Marketing Compliance: Boosting Content Creation and Risk Management", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Vijayakumar_Jayaseelan_marketing_compliance_financial
 
 ## Transcript
 

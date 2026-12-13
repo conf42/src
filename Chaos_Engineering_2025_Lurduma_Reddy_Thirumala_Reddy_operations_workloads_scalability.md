@@ -1,12 +1,16 @@
 # Transforming Enterprise Operations: Optimizing Mission-Critical SAP Workloads on Microsoft Azure for Scalability and Efficiency
 
-A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Lurduma Reddy Thirumala Reddy](https://www.conf42.com/speaker_Lurduma_Reddy_Thirumala_Reddy) (Senior SAP Consultant @ Intone Networks Inc.). Page: https://www.conf42.com/Chaos_Engineering_2025_Lurduma_Reddy_Thirumala_Reddy_operations_workloads_scalability
+A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Lurduma Reddy Thirumala Reddy](https://www.conf42.com/speaker_Lurduma_Reddy_Thirumala_Reddy) (Senior SAP Consultant @ Intone Networks Inc.), February 20 2025. Page: https://www.conf42.com/Chaos_Engineering_2025_Lurduma_Reddy_Thirumala_Reddy_operations_workloads_scalability
 
 Video: https://www.youtube.com/watch?v=BdgYKCJg2gQ
 
 ## Abstract
 
 Unlock the power of SAP on Microsoft Azure! Learn how to slash costs by 60%, boost performance by 75%, and achieve 99.99% uptime for mission-critical workloads. Gain proven strategies, real-world insights, and best practices to transform your SAP infrastructure, drive enterprise innovation at scale!
+
+## How to cite this talk
+
+Lurduma Reddy Thirumala Reddy, "Transforming Enterprise Operations: Optimizing Mission-Critical SAP Workloads on Microsoft Azure for Scalability and Efficiency", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Lurduma_Reddy_Thirumala_Reddy_operations_workloads_scalability
 
 ## Transcript
 

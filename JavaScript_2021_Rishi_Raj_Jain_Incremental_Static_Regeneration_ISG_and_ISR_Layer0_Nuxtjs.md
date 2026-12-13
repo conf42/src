@@ -1,6 +1,6 @@
 # Generate pages on demand: Incremental Static Generation (ISG) With Layer0 and Nuxt.js
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Rishi Raj Jain](https://www.conf42.com/speaker_Rishi_Raj_Jain) (Solutions Engineer @ Layer0 by Limelight Networks). Page: https://www.conf42.com/JavaScript_2021_Rishi_Raj_Jain_Incremental_Static_Regeneration_ISG_and_ISR_Layer0_Nuxtjs
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Rishi Raj Jain](https://www.conf42.com/speaker_Rishi_Raj_Jain) (Solutions Engineer @ Layer0 by Limelight Networks), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Rishi_Raj_Jain_Incremental_Static_Regeneration_ISG_and_ISR_Layer0_Nuxtjs
 
 Video: https://www.youtube.com/watch?v=miMm7qGMqLw
 
@@ -13,6 +13,10 @@ In this talk, I want to explore what is Incremental Static Generation (ISG), the
 ## Key takeaways
 
 - Rishi will talk about incremental incremental static regeneration, ISG and ISR layer zero. With ISG you can create pages on demand, and that's pretty much ISD. With layer zero you can choose into opt but of preserving the cache between deployments.
+
+## How to cite this talk
+
+Rishi Raj Jain, "Generate pages on demand: Incremental Static Generation (ISG) With Layer0 and Nuxt.js", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Rishi_Raj_Jain_Incremental_Static_Regeneration_ISG_and_ISR_Layer0_Nuxtjs
 
 ## Transcript
 

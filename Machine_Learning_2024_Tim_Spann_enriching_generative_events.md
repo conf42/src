@@ -1,6 +1,6 @@
 # Enriching Generative AI as Events in Real-Time Streaming Pipelines
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Principal Developer Advocate @ Cloudera). Page: https://www.conf42.com/Machine_Learning_2024_Tim_Spann_enriching_generative_events
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Principal Developer Advocate @ Cloudera), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Tim_Spann_enriching_generative_events
 
 Video: https://www.youtube.com/watch?v=ktVVdJB306U
 
@@ -17,6 +17,10 @@ Let's build streaming pipelines that convert streaming events into prompts and c
 - So I have a medium and I have some data there and very fortunately they'll give you an RSS feed of your latest couple of articles. Then I convert that into a format to be parsed because it's HTML and then from there parse it out into small chunks. Optimizing those chunks is always a fun exercise.
 
 - We've got a universal slack listener tied to my slack group here, which is open to all. If you want to ask questions of my bots, one of these is me. There are plugins and things you could add to chat, GBT and other things.
+
+## How to cite this talk
+
+Tim Spann, "Enriching Generative AI as Events in Real-Time Streaming Pipelines", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Tim_Spann_enriching_generative_events
 
 ## Transcript
 

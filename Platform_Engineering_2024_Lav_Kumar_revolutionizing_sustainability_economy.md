@@ -1,12 +1,16 @@
 # AI Disassembly for a Sustainable Circular Economy
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Lav Kumar](https://www.conf42.com/speaker_Lav_Kumar) (Lead Member Of Technical Staff @ Salesforce). Page: https://www.conf42.com/Platform_Engineering_2024_Lav_Kumar_revolutionizing_sustainability_economy
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Lav Kumar](https://www.conf42.com/speaker_Lav_Kumar) (Lead Member Of Technical Staff @ Salesforce), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Lav_Kumar_revolutionizing_sustainability_economy
 
 Video: https://www.youtube.com/watch?v=zW-SXHxCgXk
 
 ## Abstract
 
 Unlock the future of sustainable manufacturing with our talk on AI-driven product disassembly! Learn how integrating AI, advanced sensors, and robotics transforms recycling, boosts material recovery by 50%, cuts waste, and fosters a circular economy. Join us to lead the charge in eco-innovation
+
+## How to cite this talk
+
+Lav Kumar, "AI Disassembly for a Sustainable Circular Economy", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Lav_Kumar_revolutionizing_sustainability_economy
 
 ## Transcript
 

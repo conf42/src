@@ -1,12 +1,16 @@
 # Scaling PLM Systems with Go: Building High-Performance AI Pipelines for 40% Faster Product Launches
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Krishna Baride](https://www.conf42.com/speaker_Krishna_Baride) (Senior IT Leader PLM / Product Owner @ Cummins). Page: https://www.conf42.com/Golang_2025_Krishna_Baride_plm_ai_scaling
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Krishna Baride](https://www.conf42.com/speaker_Krishna_Baride) (Senior IT Leader PLM / Product Owner @ Cummins), April 3 2025. Page: https://www.conf42.com/Golang_2025_Krishna_Baride_plm_ai_scaling
 
 Video: https://www.youtube.com/watch?v=OYMxKxU0bHU
 
 ## Abstract
 
 Discover how we turbocharged PLM systems using Go's concurrency magic! We'll dive into building lightning-fast AI pipelines that slashed product launch times by 40%. Learn battle-tested patterns for scaling microservices with real code and solutions.
+
+## How to cite this talk
+
+Krishna Baride, "Scaling PLM Systems with Go: Building High-Performance AI Pipelines for 40% Faster Product Launches", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Krishna_Baride_plm_ai_scaling
 
 ## Transcript
 

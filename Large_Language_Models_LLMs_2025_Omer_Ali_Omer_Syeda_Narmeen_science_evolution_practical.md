@@ -1,12 +1,16 @@
 # Beyond Hype: The Practical Evolution of Data Science with Generative AI
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Omer Ali Omer](https://www.conf42.com/speaker_Omer_Ali_Omer) (Technology Degree Apprentice @ IBM) and [Syeda Narmeen](https://www.conf42.com/speaker_Syeda_Narmeen) (Data Scientist @ IBM). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Omer_Ali_Omer_Syeda_Narmeen_science_evolution_practical
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Omer Ali Omer](https://www.conf42.com/speaker_Omer_Ali_Omer) (Technology Degree Apprentice @ IBM) and [Syeda Narmeen](https://www.conf42.com/speaker_Syeda_Narmeen) (Data Scientist @ IBM), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Omer_Ali_Omer_Syeda_Narmeen_science_evolution_practical
 
 Video: https://www.youtube.com/watch?v=aDRS_2oIj9A
 
 ## Abstract
 
 Data science has always embraced innovation, but the emergence of generative AI presents a truly transformative shift. This talk goes beyond the hype to explore how generative AI is changing the day-to-day work of data scientists.
+
+## How to cite this talk
+
+Omer Ali Omer and Syeda Narmeen, "Beyond Hype: The Practical Evolution of Data Science with Generative AI", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Omer_Ali_Omer_Syeda_Narmeen_science_evolution_practical
 
 ## Transcript
 

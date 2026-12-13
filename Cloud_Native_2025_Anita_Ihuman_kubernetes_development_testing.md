@@ -1,6 +1,6 @@
 # Cloud Testing Without the Wait: Transforming the Kubernetes development experience
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Anita Ihuman](https://www.conf42.com/speaker_Anita_Ihuman) (Developer Advocate @ MetalBear). Page: https://www.conf42.com/Cloud_Native_2025_Anita_Ihuman_kubernetes_development_testing
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Anita Ihuman](https://www.conf42.com/speaker_Anita_Ihuman) (Developer Advocate @ MetalBear), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Anita_Ihuman_kubernetes_development_testing
 
 Video: https://www.youtube.com/watch?v=K8Zk7jiOU4I
 
@@ -8,6 +8,10 @@ Video: https://www.youtube.com/watch?v=K8Zk7jiOU4I
 
 Imagine if you could shift left on your cloud testing and shorten the development loop from hours to seconds.
 In this session,We’ll explore how remocal development can create realistic testing scenarios, enabling teams to uncover critical issues before they impact production.
+
+## How to cite this talk
+
+Anita Ihuman, "Cloud Testing Without the Wait: Transforming the Kubernetes development experience", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Anita_Ihuman_kubernetes_development_testing
 
 ## Transcript
 

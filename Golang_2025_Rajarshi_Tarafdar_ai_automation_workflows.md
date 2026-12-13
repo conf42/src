@@ -1,12 +1,16 @@
 # Optimizing Collaborative Workflows with AI and Golang: A Scalable Framework for Automation-Heavy Industries
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Rajarshi Tarafdar](https://www.conf42.com/speaker_Rajarshi_Tarafdar) (JP Morgan Chase). Page: https://www.conf42.com/Golang_2025_Rajarshi_Tarafdar_ai_automation_workflows
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Rajarshi Tarafdar](https://www.conf42.com/speaker_Rajarshi_Tarafdar) (JP Morgan Chase), April 3 2025. Page: https://www.conf42.com/Golang_2025_Rajarshi_Tarafdar_ai_automation_workflows
 
 Video: https://www.youtube.com/watch?v=--_J98nRWpo
 
 ## Abstract
 
 Unlock the future of work with AI and Golang! Learn how the Collaborative Workflow Intelligence Framework (CWIF) combines human expertise and AI to revolutionize industries like manufacturing, logistics, and finance. Discover real-time optimizations, scalable automation,
+
+## How to cite this talk
+
+Rajarshi Tarafdar, "Optimizing Collaborative Workflows with AI and Golang: A Scalable Framework for Automation-Heavy Industries", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Rajarshi_Tarafdar_ai_automation_workflows
 
 ## Transcript
 

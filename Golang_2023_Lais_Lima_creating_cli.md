@@ -1,6 +1,6 @@
 # What I learned creating a CLI with Go
 
-A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Lais Lima](https://www.conf42.com/speaker_Lais_Lima) (Software Engineer @ Globo). Page: https://www.conf42.com/Golang_2023_Lais_Lima_creating_cli
+A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Lais Lima](https://www.conf42.com/speaker_Lais_Lima) (Software Engineer @ Globo), April 20 2023. Page: https://www.conf42.com/Golang_2023_Lais_Lima_creating_cli
 
 Video: https://www.youtube.com/watch?v=peSUrYj8bhs
 
@@ -15,6 +15,10 @@ For the last few months I've been contributing to a project on Github called Gol
 - Golings project is a CLi command line interface with exercise that will teach you how to program in go the project. Today I'm a fully backend developer in video streaming platform here in Brazil. Working with video streaming was my biggest dream the last year.
 
 - Open source can help you understand of how technology works. Get feedback as soon as faster. Show your code and ask what they think. Understand the go flow to the bug and how channels works. If you can contribute to open source projects, I believe that will help you a lot.
+
+## How to cite this talk
+
+Lais Lima, "What I learned creating a CLI with Go", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Lais_Lima_creating_cli
 
 ## Transcript
 

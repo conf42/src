@@ -1,12 +1,16 @@
 # SRE vs DevOps: What’s the Difference and Why It Matters
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Tajudeen Oyindamola Tajudeen](https://www.conf42.com/speaker_Tajudeen_Oyindamola_Tajudeen) (Software Engineer @ JP Morgan Chase & Co.). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Tajudeen_Oyindamola_Tajudeen_sre_vs_devops
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Tajudeen Oyindamola Tajudeen](https://www.conf42.com/speaker_Tajudeen_Oyindamola_Tajudeen) (Software Engineer @ JP Morgan Chase & Co.), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Tajudeen_Oyindamola_Tajudeen_sre_vs_devops
 
 Video: https://www.youtube.com/watch?v=zjg9BdK20qE
 
 ## Abstract
 
 I’ll break down the key differences between SRE and DevOps, how they overlap, and why it matters for building reliable systems. Whether you're in DevOps or SRE, you'll leave with a clear understanding of both roles and how to bridge the gap for better collaboration.
+
+## How to cite this talk
+
+Tajudeen Oyindamola Tajudeen, "SRE vs DevOps: What’s the Difference and Why It Matters", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Tajudeen_Oyindamola_Tajudeen_sre_vs_devops
 
 ## Transcript
 

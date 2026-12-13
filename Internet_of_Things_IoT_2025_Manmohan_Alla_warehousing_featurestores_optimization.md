@@ -1,12 +1,16 @@
 # IoT Data Warehousing with Snowflake Feature Stores: 40% Cost Reduction Strategy
 
-A talk at [Conf42 Internet of Things (IoT) 2025](https://www.conf42.com/iot2025) by [Manmohan Alla](https://www.conf42.com/speaker_Manmohan_Alla) (Technical Staff @ Apple). Page: https://www.conf42.com/Internet_of_Things_IoT_2025_Manmohan_Alla_warehousing_featurestores_optimization
+A talk at [Conf42 Internet of Things (IoT) 2025](https://www.conf42.com/iot2025) by [Manmohan Alla](https://www.conf42.com/speaker_Manmohan_Alla) (Technical Staff @ Apple), December 18 2025. Page: https://www.conf42.com/Internet_of_Things_IoT_2025_Manmohan_Alla_warehousing_featurestores_optimization
 
 Video: https://www.youtube.com/watch?v=lPkXf4MKRL0
 
 ## Abstract
 
 Transform IoT data chaos into ML-ready features using Snowflake. Learn proven patterns that cut costs 40% while scaling from edge sensors to cloud analytics. Real case studies show how unified architecture eliminates data silos and accelerates IoT model deployment.
+
+## How to cite this talk
+
+Manmohan Alla, "IoT Data Warehousing with Snowflake Feature Stores: 40% Cost Reduction Strategy", Conf42 Internet of Things (IoT) 2025, December 18 2025. https://www.conf42.com/Internet_of_Things_IoT_2025_Manmohan_Alla_warehousing_featurestores_optimization
 
 ## Transcript
 

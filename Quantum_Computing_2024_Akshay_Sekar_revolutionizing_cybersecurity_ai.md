@@ -1,6 +1,6 @@
 # Security Risks in GenAI from Revolutionizing Cybersecurity: The Role of Gen AI in Governance, Risk and Compliance
 
-A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Akshay Sekar](https://www.conf42.com/speaker_Akshay_Sekar) (Senior Technical Compliance Manager @ Intuit). Page: https://www.conf42.com/Quantum_Computing_2024_Akshay_Sekar_revolutionizing_cybersecurity_ai
+A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Akshay Sekar](https://www.conf42.com/speaker_Akshay_Sekar) (Senior Technical Compliance Manager @ Intuit), June 27 2024. Page: https://www.conf42.com/Quantum_Computing_2024_Akshay_Sekar_revolutionizing_cybersecurity_ai
 
 Video: https://www.youtube.com/watch?v=vmWAqw5Fw7U
 
@@ -27,6 +27,10 @@ Discover how Generative AI is transforming cybersecurity in our talk on its inte
 - With AI systems, if AI systems are being compliant with different regular frameworks, they are still being challenged. Challenges include regular audits and data management strategies. As technology keeps evolving, there's going to be the challenge of continuous education and awareness.
 
 - Security of generative AI is not a technical issue, but rather a broad concern that impacts public trust and ethical deployment of technology. One must be proactive, embedding security at every stage of AI development and deployment. This requires vigilance, continuous innovation, and the commitment to ethical practices.
+
+## How to cite this talk
+
+Akshay Sekar, "Security Risks in GenAI from Revolutionizing Cybersecurity: The Role of Gen AI in Governance, Risk and Compliance", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Akshay_Sekar_revolutionizing_cybersecurity_ai
 
 ## Transcript
 

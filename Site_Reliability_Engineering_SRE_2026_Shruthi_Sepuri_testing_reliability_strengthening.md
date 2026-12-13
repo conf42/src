@@ -1,6 +1,6 @@
 # From Testing to Reliability: Strengthening Regulated Production Systems
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Shruthi Sepuri](https://www.conf42.com/speaker_Shruthi_Sepuri) (Software Developer Engineer @ TATA Consultancy Services(TCS)). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Shruthi_Sepuri_testing_reliability_strengthening
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Shruthi Sepuri](https://www.conf42.com/speaker_Shruthi_Sepuri) (Software Developer Engineer @ TATA Consultancy Services(TCS)), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Shruthi_Sepuri_testing_reliability_strengthening
 
 Video: https://www.youtube.com/watch?v=AlsOfI1yxzQ
 
@@ -19,6 +19,10 @@ The presentation outlines practical methods to:
 - Establish feedback loops between testing, monitoring, and operational support
 
 Using real-world enterprise scenarios, this talk provides a structured yet accessible approach for engineers and QA professionals seeking to extend testing practices into sustained production reliability. Attendees will gain a foundational understanding of how reliability engineering can enhance governance, reduce compliance exposure, and support resilient operations in regulated systems.
+
+## How to cite this talk
+
+Shruthi Sepuri, "From Testing to Reliability: Strengthening Regulated Production Systems", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Shruthi_Sepuri_testing_reliability_strengthening
 
 ## Transcript
 

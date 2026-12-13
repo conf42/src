@@ -1,6 +1,6 @@
 # Building Awesome UI Applications With Vue
 
-A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Ahmed Bankole](https://www.conf42.com/speaker_Ahmed_Bankole) (Software Engineer @ Ambiantic AI). Page: https://www.conf42.com/JavaScript_2020_Ahmed_Bankole_ui_applications_vue
+A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Ahmed Bankole](https://www.conf42.com/speaker_Ahmed_Bankole) (Software Engineer @ Ambiantic AI), September 30 2020. Page: https://www.conf42.com/JavaScript_2020_Ahmed_Bankole_ui_applications_vue
 
 Video: https://www.youtube.com/watch?v=M0OZgqtI51c
 
@@ -21,6 +21,10 @@ This talk is aimed at how developers can build better and awesome UI web applica
 - Lazy loading is an optimization technique that delays the loading time of objects aligned. It is one of the things that caused imposter syndrome among frontend developers. It's going to make your experience with UI and Ux more easy to understand.
 
 - Lazy loading in route in view js in view JS you could do lots of techniques to lazy loading. load the component first before loading the entire application. Rather than making your application load all at once, you make your application loading bit by bit.
+
+## How to cite this talk
+
+Ahmed Bankole, "Building Awesome UI Applications With Vue", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Ahmed_Bankole_ui_applications_vue
 
 ## Transcript
 

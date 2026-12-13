@@ -1,6 +1,6 @@
 # Quality Assurance as a DevOps Touchstone
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Mesut Durukal](https://www.conf42.com/speaker_Mesut_Durukal) (QA Lead @ Indeed). Page: https://www.conf42.com/DevOps_2024_Mesut_Durukal_quality_assurance_touchstone
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Mesut Durukal](https://www.conf42.com/speaker_Mesut_Durukal) (QA Lead @ Indeed), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Mesut_Durukal_quality_assurance_touchstone
 
 Video: https://www.youtube.com/watch?v=RsGZudfRbio
 
@@ -23,6 +23,10 @@ Quality assurance is a crucial pillar of DevOps. It is essential to understand i
 - Lets discuss the quality assurance improvements that we can do to contribute or bring value to the product perspective. One of the first metrics set from the quality perspective is the issues or the bugs that we have. We can transform them into some visual graphs or charts and monitoring dashboards.
 
 - So to sum up, we tried to discuss the role or the importance of quality assurance in DevOps practices. We discussed how we can support fast delivery in terms of the execution speed. And eventually, we discussed importance of continuous monitoring to continuously get some insights about potential improvements.
+
+## How to cite this talk
+
+Mesut Durukal, "Quality Assurance as a DevOps Touchstone", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Mesut_Durukal_quality_assurance_touchstone
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # The (too) Many Faces Of Architecture
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Mihaela-Roxana Ghidersa](https://www.conf42.com/speaker_MihaelaRoxana_Ghidersa) (Technical Lead @ Strongbytes). Page: https://www.conf42.com/JavaScript_2021_MihaelaRoxana_Ghidersa_many_faces_architecture
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Mihaela-Roxana Ghidersa](https://www.conf42.com/speaker_MihaelaRoxana_Ghidersa) (Technical Lead @ Strongbytes), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_MihaelaRoxana_Ghidersa_many_faces_architecture
 
 Video: https://www.youtube.com/watch?v=aidldOBxnJY
 
@@ -33,6 +33,10 @@ This session revolves around finding the right ways of intertwining up-front arc
 -  becoming a software architect is not something that you become automatically. Architecture is a part of the development process, part that later is taken over and implemented. In the end, software architecture is all about understanding how the system works. Can actually every developer be an architect?
 
 - As an architect, you need to understand the concept of the application from a developer's perspective. Stay close to the team and collaborate with the team from time to time. Architecture is not an esoteric concept, but it's not an easy road either.
+
+## How to cite this talk
+
+Mihaela-Roxana Ghidersa, "The (too) Many Faces Of Architecture", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_MihaelaRoxana_Ghidersa_many_faces_architecture
 
 ## Transcript
 

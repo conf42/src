@@ -1,6 +1,6 @@
 # Make Agents Observable: Tracing Decisions, Tool Calls and Recovery
 
-A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Emerson Braun](https://www.conf42.com/speaker_Emerson_Braun) (Staff Engineer / Regional Director @ Plan A Technologies). Page: https://www.conf42.com/Observability_2026_Emerson_Braun_agents_llms_observability
+A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Emerson Braun](https://www.conf42.com/speaker_Emerson_Braun) (Staff Engineer / Regional Director @ Plan A Technologies), September 10 2026. Page: https://www.conf42.com/Observability_2026_Emerson_Braun_agents_llms_observability
 
 Video: https://www.youtube.com/watch?v=ZKqDNqO-anM
 
@@ -24,6 +24,10 @@ Using an AgentsKit example, we will compare a deterministic path with an agentic
 We will also discuss privacy-aware telemetry: what to record, what to redact, and how to preserve useful evidence without collecting unnecessary secrets or personal data.
 
 The session closes with practical metrics and debugging patterns for production agents: task success rate, tool error rate, retry loops, escalation rate, cost per successful task, and time to diagnose a failed execution. Attendees will leave with a concrete checklist for instrumenting agent workflows and answering the question every production team eventually faces: did the agent fail, did a tool fail, or did we give the system the wrong context in the first place?
+
+## How to cite this talk
+
+Emerson Braun, "Make Agents Observable: Tracing Decisions, Tool Calls and Recovery", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Emerson_Braun_agents_llms_observability
 
 ## Transcript
 

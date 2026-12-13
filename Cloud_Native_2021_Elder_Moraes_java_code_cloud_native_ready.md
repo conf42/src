@@ -1,6 +1,6 @@
 # Your Java code Cloud Native ready: a live experience
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Elder Moraes](https://www.conf42.com/speaker_Elder_Moraes) (Developer Advocate @ Red Hat). Page: https://www.conf42.com/Cloud_Native_2021_Elder_Moraes_java_code_cloud_native_ready
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Elder Moraes](https://www.conf42.com/speaker_Elder_Moraes) (Developer Advocate @ Red Hat), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Elder_Moraes_java_code_cloud_native_ready
 
 Video: https://www.youtube.com/watch?v=uTX_rsBCNys
 
@@ -33,6 +33,10 @@ This is the best time ever for cloud-native with Java! And this 100% practical s
 - We will work with fruits, then with beer, now with wine. We will keep doing reactive approach, but right now using reactive streams with Kafka. If everything is working, we should be able right now to call our application. If not, we will sometimes took some time to connect to the revolt application.
 
 - This was our call time so I would like to end just sharing with you those QR code and this URL from developers Redhead. com. We share a lot of content about Java containers, microservice, kubernetes. All free, all open source. See you next time.
+
+## How to cite this talk
+
+Elder Moraes, "Your Java code Cloud Native ready: a live experience", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Elder_Moraes_java_code_cloud_native_ready
 
 ## Transcript
 

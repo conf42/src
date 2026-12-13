@@ -1,12 +1,16 @@
 # GitLab & Amazon Q Developer for a next-level developer experience
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Mohamed Najaaf](https://www.conf42.com/speaker_Mohamed_Najaaf) (Solutions Architect @ AWS). Page: https://www.conf42.com/Platform_Engineering_2025_Mohamed_Najaaf_developer_gitlab_level
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Mohamed Najaaf](https://www.conf42.com/speaker_Mohamed_Najaaf) (Solutions Architect @ AWS), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Mohamed_Najaaf_developer_gitlab_level
 
 Video: https://www.youtube.com/watch?v=3wNlz6Z4UI4
 
 ## Abstract
 
 Discover how GitLab and Amazon Q Developer are revolutionizing DevSecOps with AI-driven automation! From modernizing legacy Java to generating merge requests and code reviews, see how to supercharge productivity, security, and delivery—from idea to production.
+
+## How to cite this talk
+
+Mohamed Najaaf, "GitLab & Amazon Q Developer for a next-level developer experience", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Mohamed_Najaaf_developer_gitlab_level
 
 ## Transcript
 

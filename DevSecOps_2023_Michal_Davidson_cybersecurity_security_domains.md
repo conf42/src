@@ -1,6 +1,6 @@
 # CyberSecurity is too general: Why we need Security Domains
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Michal Davidson](https://www.conf42.com/speaker_Michal_Davidson) (Software & Security Architect @ Dell Technologies). Page: https://www.conf42.com/DevSecOps_2023_Michal_Davidson_cybersecurity_security_domains
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Michal Davidson](https://www.conf42.com/speaker_Michal_Davidson) (Software & Security Architect @ Dell Technologies), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Michal_Davidson_cybersecurity_security_domains
 
 Video: https://www.youtube.com/watch?v=5v35b-JrVxM
 
@@ -21,6 +21,10 @@ Using Security Domains will increase diversity & cure imposter syndrome for thos
 - Cryptography is what initially kind of drew me into security. If you have a math background, it's a great way to work in the field of security. Within cryptography, there are niche fields like embedded security. There are a lot of courses available online for free.
 
 - I'm going to provide now some resources. Like I mentioned, cryptography. There's a great introduction to cryptography course on Coursera available for free. Cyber is a great resource if you are interested in ethical white hat hacking and penetration testing. I just love if you follow my blog on Medium is Architect.
+
+## How to cite this talk
+
+Michal Davidson, "CyberSecurity is too general: Why we need Security Domains", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Michal_Davidson_cybersecurity_security_domains
 
 ## Transcript
 

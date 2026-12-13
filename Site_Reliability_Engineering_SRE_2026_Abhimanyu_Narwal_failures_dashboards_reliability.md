@@ -1,6 +1,6 @@
 # The Failures You Don’t See on Dashboards - A reliability case study in workflow latency and response time
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Abhimanyu Narwal](https://www.conf42.com/speaker_Abhimanyu_Narwal) (Engineering Team Lead @ Bloomberg LP). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Abhimanyu_Narwal_failures_dashboards_reliability
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Abhimanyu Narwal](https://www.conf42.com/speaker_Abhimanyu_Narwal) (Engineering Team Lead @ Bloomberg LP), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Abhimanyu_Narwal_failures_dashboards_reliability
 
 Video: https://www.youtube.com/watch?v=Tog5I_8nPFg
 
@@ -11,6 +11,10 @@ Site Reliability Engineering teams often rely on service-level metrics, tracing,
 Using anonymized examples, we revisit familiar SRE practices and show how they apply (and can sometimes fall short) in environments where workflows span multiple products and involve human decision-making. We explore measuring health in terms of workflow latency, tracing at a workflow level, and recognizing operational patterns driven by user behavior as key indicators of friction.
 
 Attendees will gain practical strategies for defining meaningful SLIs and SLOs, understanding 'silent' failure modes, and designing systems that fail visibly and explain themselves under pressure.
+
+## How to cite this talk
+
+Abhimanyu Narwal, "The Failures You Don’t See on Dashboards - A reliability case study in workflow latency and response time", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Abhimanyu_Narwal_failures_dashboards_reliability
 
 ## Transcript
 

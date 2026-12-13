@@ -1,12 +1,16 @@
 # Optimizing Salesforce Integration for Scalable, Real-Time Performance: APIs, Middleware, & Event-Driven Architectures
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Balaji Bodicherla](https://www.conf42.com/speaker_Balaji_Bodicherla) (Salesforce Solution Architect @ T-Mobile). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Balaji_Bodicherla_optimizing_salesforce_integration
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Balaji Bodicherla](https://www.conf42.com/speaker_Balaji_Bodicherla) (Salesforce Solution Architect @ T-Mobile), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Balaji_Bodicherla_optimizing_salesforce_integration
 
 Video: https://www.youtube.com/watch?v=oHLAdOatdp0
 
 ## Abstract
 
 Unlock the power of Salesforce integration with a deep dive into APIs, middleware (MuleSoft), and real-time data synchronization. Learn how to optimize performance, scalability, and security while leveraging event-driven architectures for seamless, high-performance enterprise solutions
+
+## How to cite this talk
+
+Balaji Bodicherla, "Optimizing Salesforce Integration for Scalable, Real-Time Performance: APIs, Middleware, & Event-Driven Architectures", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Balaji_Bodicherla_optimizing_salesforce_integration
 
 ## Transcript
 

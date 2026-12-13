@@ -1,12 +1,16 @@
 # Beyond Pre-training: Scaling Cloud-Native LLMs with Contextual Data for Real-Time AI
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Ankit Awasthi](https://www.conf42.com/speaker_Ankit_Awasthi) (Director of Engineering @ Twilio). Page: https://www.conf42.com/Cloud_Native_2025_Ankit_Awasthi_llm_data_performance
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Ankit Awasthi](https://www.conf42.com/speaker_Ankit_Awasthi) (Director of Engineering @ Twilio), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Ankit_Awasthi_llm_data_performance
 
 Video: https://www.youtube.com/watch?v=xoLrWzStlE8
 
 ## Abstract
 
 Static LLMs are outdated the moment they're trained. Want AI that’s real-time, relevant, and enterprise-ready? Learn how RAG, CDPs, and cloud-native architectures unlock hyper-personalized AI, boost engagement by 3x, and solve data fragmentation at scale.
+
+## How to cite this talk
+
+Ankit Awasthi, "Beyond Pre-training: Scaling Cloud-Native LLMs with Contextual Data for Real-Time AI", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Ankit_Awasthi_llm_data_performance
 
 ## Transcript
 

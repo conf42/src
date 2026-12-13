@@ -1,12 +1,16 @@
 # Beyond Perimeters: Implementing Zero Trust at Enterprise Scale
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Naveen Kumar Birru](https://www.conf42.com/speaker_Naveen_Kumar_Birru) (Senior Principal Software Engineer @ Palo Alto Networks). Page: https://www.conf42.com/Platform_Engineering_2025_Naveen_Kumar_Birru_perimeters_zero_trust
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Naveen Kumar Birru](https://www.conf42.com/speaker_Naveen_Kumar_Birru) (Senior Principal Software Engineer @ Palo Alto Networks), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Naveen_Kumar_Birru_perimeters_zero_trust
 
 Video: https://www.youtube.com/watch?v=3f62DUCVQCc
 
 ## Abstract
 
 Transform your platform from security liability to fortress! Learn battle-tested Zero Trust patterns that integrate seamlessly with K8s, service mesh, and IaC. Real implementations, zero fluff—secure distributed systems without breaking developer experience.
+
+## How to cite this talk
+
+Naveen Kumar Birru, "Beyond Perimeters: Implementing Zero Trust at Enterprise Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Naveen_Kumar_Birru_perimeters_zero_trust
 
 ## Transcript
 

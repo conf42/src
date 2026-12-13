@@ -1,6 +1,6 @@
 # Attacking/Defending Mobile Apps Training
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Romansh Yadav](https://www.conf42.com/speaker_Romansh_Yadav) (Senior Security Consultant @ Aptiva Corp). Page: https://www.conf42.com/Chaos_Engineering_2021_Romansh_Yadav_mobile_apps_attack_defend
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Romansh Yadav](https://www.conf42.com/speaker_Romansh_Yadav) (Senior Security Consultant @ Aptiva Corp), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Romansh_Yadav_mobile_apps_attack_defend
 
 Video: https://www.youtube.com/watch?v=4WdMWhGrIeQ
 
@@ -25,6 +25,10 @@ I will cover architecture, file system, security model, application components, 
 - Frida is a world class dynamic distribution toolkit. You can do so many things with frida even if your device is not rooted. Without even rooted your device you can use the Freeda gadgets library and then you can do runtime manipulation.
 
 - So I will show you how to intercept the traffic. And I can found access controlled vulnerability, idol token related vulnerability. So guys, try each and every vulnerability, try to understand and try to replicate these. If you face any problem, then you guys can reach out to me anytime.
+
+## How to cite this talk
+
+Romansh Yadav, "Attacking/Defending Mobile Apps Training", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Romansh_Yadav_mobile_apps_attack_defend
 
 ## Transcript
 

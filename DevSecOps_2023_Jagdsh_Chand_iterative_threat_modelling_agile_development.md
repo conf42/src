@@ -1,6 +1,6 @@
 # Iterative Threat Modelling: Enhancing Security in Agile Development
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Jagdsh Chand](https://www.conf42.com/speaker_Jagdsh_Chand) (Lead Consultant @ Thoughtworks). Page: https://www.conf42.com/DevSecOps_2023_Jagdsh_Chand_iterative_threat_modelling_agile_development
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Jagdsh Chand](https://www.conf42.com/speaker_Jagdsh_Chand) (Lead Consultant @ Thoughtworks), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Jagdsh_Chand_iterative_threat_modelling_agile_development
 
 Video: https://www.youtube.com/watch?v=3s1dMZDzQVM
 
@@ -17,6 +17,10 @@ Injecting Threat Modeling into the agile software development lifecycle brings a
 - Evil brainstorming is where we wear attackers hat in coming up with ways to attack, break or frustrate a particular bit of software. The key principle is to be aware of the time and never go into rabbit hole discussion. There are multiple ways or methodologies to implement the evil brainstorming.
 
 - Using the threats model and security objective, we prioritize the cards. DDoS is prioritized top because it affects the availability and damages the reputation of the application. After identifying the threat, we are going to mitigate it. Feedback and continuous improvement is essential to managing risk.
+
+## How to cite this talk
+
+Jagdsh Chand, "Iterative Threat Modelling: Enhancing Security in Agile Development", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Jagdsh_Chand_iterative_threat_modelling_agile_development
 
 ## Transcript
 

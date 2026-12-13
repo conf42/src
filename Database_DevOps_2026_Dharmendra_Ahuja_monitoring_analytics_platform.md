@@ -1,6 +1,6 @@
 # Ethical DevOps for AI Data Pipelines: 286% Deployment Efficiency Gains
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Dharmendra Ahuja](https://www.conf42.com/speaker_Dharmendra_Ahuja) (DevOps Lead @ IBM). Page: https://www.conf42.com/Database_DevOps_2026_Dharmendra_Ahuja_monitoring_analytics_platform
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Dharmendra Ahuja](https://www.conf42.com/speaker_Dharmendra_Ahuja) (DevOps Lead @ IBM), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Dharmendra_Ahuja_monitoring_analytics_platform
 
 Video: https://www.youtube.com/watch?v=324YKpcQIpU
 
@@ -13,6 +13,10 @@ We walk through practical implementations where automated ethical checks are emb
 The talk highlights architecture and tooling decisions behind cloud-scale observability systems processing over 100,000 events per second, reducing incident response time by 78% and improving early issue detection by 91%. A healthcare data platform case study shows how these practices reduced patient data privacy incidents by 67% and increased clinician trust by 79%.
 
 Attendees will learn how to design ethical validation into database DevOps pipelines, implement governance and monitoring workflows with measurable impact, and apply automation patterns that improved deployment efficiency by 286% and overall project success rates by 75%. The session emphasizes lessons learned, trade-offs, and practical approaches that teams can adopt in their own data systems.
+
+## How to cite this talk
+
+Dharmendra Ahuja, "Ethical DevOps for AI Data Pipelines: 286% Deployment Efficiency Gains", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Dharmendra_Ahuja_monitoring_analytics_platform
 
 ## Transcript
 

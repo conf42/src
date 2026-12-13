@@ -1,12 +1,16 @@
 # Scaling Reliability: SRE Principles in AI-Driven Retail Logistics Platforms
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Srinivas Ankam](https://www.conf42.com/speaker_Srinivas_Ankam) (Cloud5 Solutions, USA). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srinivas_Ankam_scaling_reliability_sre
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Srinivas Ankam](https://www.conf42.com/speaker_Srinivas_Ankam) (Cloud5 Solutions, USA), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srinivas_Ankam_scaling_reliability_sre
 
 Video: https://www.youtube.com/watch?v=lKJEj_E_348
 
 ## Abstract
 
 Discover how we applied SRE principles to build resilient retail logistics platforms handling 10x traffic spikes while powering AI innovation. Learn practical strategies for observability, chaos engineering, and incident management that keep systems reliable even when delivery robots go rogue.
+
+## How to cite this talk
+
+Srinivas Ankam, "Scaling Reliability: SRE Principles in AI-Driven Retail Logistics Platforms", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srinivas_Ankam_scaling_reliability_sre
 
 ## Transcript
 

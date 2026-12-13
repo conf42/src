@@ -1,12 +1,16 @@
 # Writing Custom eBPF Programs for Observability: What You Need to Know
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Sooter Saalu](https://www.conf42.com/speaker_Sooter_Saalu) (Technical Writer @ Draft.dev). Page: https://www.conf42.com/Observability_2025_Sooter_Saalu_writing_programs_ebpf
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Sooter Saalu](https://www.conf42.com/speaker_Sooter_Saalu) (Technical Writer @ Draft.dev), June 5 2025. Page: https://www.conf42.com/Observability_2025_Sooter_Saalu_writing_programs_ebpf
 
 Video: https://www.youtube.com/watch?v=2BphcNlG4XY
 
 ## Abstract
 
 Is your observability deep enough? Getting critical insights too late or not at all? You need eBPF! Gain privileged, real-time visibility into system operations without code changes or heavy overhead. From tracing syscalls to profiling latency, learn to harness eBPF like a pro!
+
+## How to cite this talk
+
+Sooter Saalu, "Writing Custom eBPF Programs for Observability: What You Need to Know", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Sooter_Saalu_writing_programs_ebpf
 
 ## Transcript
 

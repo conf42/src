@@ -1,12 +1,16 @@
 # AI-Driven Platform Engineering: Transforming Developer Experience Through Intelligent Infrastructure Automation
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Manoj Kumar Vunnava](https://www.conf42.com/speaker_Manoj_Kumar_Vunnava) (Senior Telecom Engineer @ Godaddy). Page: https://www.conf42.com/Platform_Engineering_2025_Manoj_Kumar_Vunnava_transforming_intelligent_experience
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Manoj Kumar Vunnava](https://www.conf42.com/speaker_Manoj_Kumar_Vunnava) (Senior Telecom Engineer @ Godaddy), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Manoj_Kumar_Vunnava_transforming_intelligent_experience
 
 Video: https://www.youtube.com/watch?v=zn5pzTTs9As
 
 ## Abstract
 
 Discover how AI is revolutionizing platform engineering! Learn practical strategies to automate infrastructure, boost developer productivity, and build self-managing platforms. Real case studies, actionable frameworks, and the future of intelligent DevOps.
+
+## How to cite this talk
+
+Manoj Kumar Vunnava, "AI-Driven Platform Engineering: Transforming Developer Experience Through Intelligent Infrastructure Automation", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Manoj_Kumar_Vunnava_transforming_intelligent_experience
 
 ## Transcript
 

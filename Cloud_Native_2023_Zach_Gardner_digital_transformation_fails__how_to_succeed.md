@@ -1,6 +1,6 @@
 # 4 Reasons why a "Digital Transformation" Fails, and How to Succeed
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Zach Gardner](https://www.conf42.com/speaker_Zach_Gardner) (Chief Architect @ Keyhole Software). Page: https://www.conf42.com/Cloud_Native_2023_Zach_Gardner_digital_transformation_fails__how_to_succeed
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Zach Gardner](https://www.conf42.com/speaker_Zach_Gardner) (Chief Architect @ Keyhole Software), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Zach_Gardner_digital_transformation_fails__how_to_succeed
 
 Video: https://www.youtube.com/watch?v=Hy0YhKr9TOE
 
@@ -21,6 +21,10 @@ Digital Transformation has become the theme for 2023. Every CIO/CTO is already i
 - Software development team is responsible for delivering the digital transformation. We have to understand that a user is at the heart of everything that we do. The earlier you can have product owners and architects involved in the process, the better the project will be.
 
 - Zach Gardner: I want to help solve people's process through software. Software is one of those unique fields that allows us to do things that we thought potentially were impossible. We owe it to our customers to stop thinking about things in the way that we used to.
+
+## How to cite this talk
+
+Zach Gardner, "4 Reasons why a "Digital Transformation" Fails, and How to Succeed", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Zach_Gardner_digital_transformation_fails__how_to_succeed
 
 ## Transcript
 

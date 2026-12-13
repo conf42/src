@@ -1,6 +1,6 @@
 # Designing for Defensibility: Evidence-Centric Compliance Architecture in Customer-Facing Financial Platforms
 
-A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Manasa Uppula](https://www.conf42.com/speaker_Manasa_Uppula) (Developer @ Virtusa). Page: https://www.conf42.com/Golang_2026_Manasa_Uppula_designing_defensibility_evidence
+A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Manasa Uppula](https://www.conf42.com/speaker_Manasa_Uppula) (Developer @ Virtusa), May 21 2026. Page: https://www.conf42.com/Golang_2026_Manasa_Uppula_designing_defensibility_evidence
 
 Video: https://www.youtube.com/watch?v=2Tps70QDe2o
 
@@ -15,6 +15,10 @@ The presentation examines how platforms can be designed to consistently produce 
 The session further explores auditability and traceability as first-class architectural qualities. Auditability enables confident, reliable reconstruction of critical events; traceability establishes clear links between regulatory expectations, specific design controls, and observable system behaviour. Together, these capabilities reduce interpretive ambiguity and support predictable compliance outcomes as platforms scale and evolve.
 
 The talk concludes by addressing governance and change-control practices that preserve compliance integrity over time. By identifying compliance-critical components early and applying risk-based review and release strategies, teams can modernise and innovate without eroding existing controls.
+
+## How to cite this talk
+
+Manasa Uppula, "Designing for Defensibility: Evidence-Centric Compliance Architecture in Customer-Facing Financial Platforms", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Manasa_Uppula_designing_defensibility_evidence
 
 ## Transcript
 

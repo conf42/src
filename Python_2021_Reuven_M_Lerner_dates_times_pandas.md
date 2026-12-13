@@ -1,6 +1,6 @@
 # Working with dates and times in Pandas
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Reuven M. Lerner](https://www.conf42.com/speaker_Reuven_M_Lerner) (Python Trainer @ Lerner Consulting). Page: https://www.conf42.com/Python_2021_Reuven_M_Lerner_dates_times_pandas
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Reuven M. Lerner](https://www.conf42.com/speaker_Reuven_M_Lerner) (Python Trainer @ Lerner Consulting), May 27 2021. Page: https://www.conf42.com/Python_2021_Reuven_M_Lerner_dates_times_pandas
 
 Video: https://www.youtube.com/watch?v=r66vRCWpWoM
 
@@ -25,6 +25,10 @@ But it also offers a powerful set of tools for working with time and dates. Usin
 - We can retrieve things based on an index. This might sound weird, but it means I can pull out all of the trips that took place on the 2 June 2015 at 1119 and 29 seconds. This allows me to really sort of find stuff based on those dates and times with a lot of flexibility.
 
 - Reuven Lerner: I hope that you enjoyed this talk. If you have comments or questions about this talk, I can also send you a copy of the Jupiter notebook. My newsletter, better developers, goes out every week to about 20,000 developers. Enjoy the rest of the conference.
+
+## How to cite this talk
+
+Reuven M. Lerner, "Working with dates and times in Pandas", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Reuven_M_Lerner_dates_times_pandas
 
 ## Transcript
 

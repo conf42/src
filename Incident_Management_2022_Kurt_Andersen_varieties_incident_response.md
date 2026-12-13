@@ -1,6 +1,6 @@
 # Varieties of Incident Response
 
-A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Kurt Andersen](https://www.conf42.com/speaker_Kurt_Andersen) (SRE Architect @ Blameless). Page: https://www.conf42.com/Incident_Management_2022_Kurt_Andersen_varieties_incident_response
+A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Kurt Andersen](https://www.conf42.com/speaker_Kurt_Andersen) (SRE Architect @ Blameless), September 29 2022. Page: https://www.conf42.com/Incident_Management_2022_Kurt_Andersen_varieties_incident_response
 
 Video: https://www.youtube.com/watch?v=sWby8vdc7gk
 
@@ -19,6 +19,10 @@ The talk will also look at incident response from a more abstract, task/intent-f
 - There's another model that has come into the tech industry maybe about ten years ago, adapted from emergency response. The incident commander and the communications lead end up being a wrapper or a protection for the technical teams. This doesn't really fit well with an agile, everybody takes responsibility, engineering culture.
 
 - OodA loop: Observe, orient, decide and act. This is the functional side of incident response. No one size or structure is correct all the time. All hands on deck can be the right scenario, depending on or the right approach in particular scenarios.
+
+## How to cite this talk
+
+Kurt Andersen, "Varieties of Incident Response", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Kurt_Andersen_varieties_incident_response
 
 ## Transcript
 

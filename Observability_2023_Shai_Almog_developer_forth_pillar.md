@@ -1,6 +1,6 @@
 # Developer Observability - the Forth Pillar
 
-A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Shai Almog](https://www.conf42.com/speaker_Shai_Almog) (Founder @ debugagent.com). Page: https://www.conf42.com/Observability_2023_Shai_Almog_developer_forth_pillar
+A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Shai Almog](https://www.conf42.com/speaker_Shai_Almog) (Founder @ debugagent.com), June 8 2023. Page: https://www.conf42.com/Observability_2023_Shai_Almog_developer_forth_pillar
 
 Video: https://www.youtube.com/watch?v=GMMlSgerzwA
 
@@ -16,6 +16,10 @@ But it also has negative implications and Developer Observability is here to fix
 - Most of us know the three pillars of observability. They are logs, which are mostly written by the developer but ingested and managed by Ops traces. But they all have a few drawbacks. Logging seriously impacts application performance. Another limitation is the heavy focus of these tools on DevOps.
 
 - As developers we don't access production. The developer observability backend is accessible to the developers like any other observability server. The most important feature for security is block lists. With these tools we can block a developer from logging or adding metrics to sensitive files.
+
+## How to cite this talk
+
+Shai Almog, "Developer Observability - the Forth Pillar", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Shai_Almog_developer_forth_pillar
 
 ## Transcript
 

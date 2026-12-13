@@ -1,6 +1,6 @@
 # Green DevOps: Building Sustainable Software
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Neel Shah](https://www.conf42.com/speaker_Neel_Shah) (Product Manager @ Internauts Infotech). Page: https://www.conf42.com/DevOps_2024_Neel_Shah_green_sustainable_software
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Neel Shah](https://www.conf42.com/speaker_Neel_Shah) (Product Manager @ Internauts Infotech), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Neel_Shah_green_sustainable_software
 
 Video: https://www.youtube.com/watch?v=I5hhTJoNHbk
 
@@ -15,6 +15,10 @@ It would help the environment and also assist people in understanding more about
 - Carbon footprint is measured on a water scale. Different scopes. First is direct emission, indirect emissions. Major cloud providers are also working to help people to reuse the carbon footprint. Here comes a real green DevOps.
 
 - So what are cloud awareness? So temporal shifting. When the carbon intensity in our region is very high, then we can shift over some work. Next is demand shaping. Is it a phenops plus green ops in green DevOps? Eventually.
+
+## How to cite this talk
+
+Neel Shah, "Green DevOps: Building Sustainable Software", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Neel_Shah_green_sustainable_software
 
 ## Transcript
 

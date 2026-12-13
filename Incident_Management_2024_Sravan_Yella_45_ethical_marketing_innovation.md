@@ -1,12 +1,16 @@
 # Ethical AI in Marketing: Balancing Innovation and Integrity in Incident Management
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Sravan Yella](https://www.conf42.com/speaker_Sravan_Yella) (CRM Engineering Leader @ Hewlett Packard). Page: https://www.conf42.com/Incident_Management_2024_Sravan_Yella_45_ethical_marketing_innovation
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Sravan Yella](https://www.conf42.com/speaker_Sravan_Yella) (CRM Engineering Leader @ Hewlett Packard), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Sravan_Yella_45_ethical_marketing_innovation
 
 Video: https://www.youtube.com/watch?v=9udzTIuzZ4c
 
 ## Abstract
 
 Unlock the potential of AI in marketing while mastering ethical practices! Discover how to balance innovation with integrity, address privacy concerns, and combat algorithmic bias. Learn actionable strategies to enhance customer trust and compliance. Transform your marketing approach responsibly!
+
+## How to cite this talk
+
+Sravan Yella, "Ethical AI in Marketing: Balancing Innovation and Integrity in Incident Management", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Sravan_Yella_45_ethical_marketing_innovation
 
 ## Transcript
 

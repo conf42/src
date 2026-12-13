@@ -1,6 +1,6 @@
 # Test Driven Development & Golang
 
-A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Mohammad Quanit](https://www.conf42.com/speaker_Mohammad_Quanit) (Product Engineering Manager @ timegram). Page: https://www.conf42.com/Golang_2023_Mohammad_Quanit_test_driven_development
+A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Mohammad Quanit](https://www.conf42.com/speaker_Mohammad_Quanit) (Product Engineering Manager @ timegram), April 20 2023. Page: https://www.conf42.com/Golang_2023_Mohammad_Quanit_test_driven_development
 
 Video: https://www.youtube.com/watch?v=mLuqyFSyBaU
 
@@ -21,6 +21,10 @@ Test Driven Development is a process to convert software requirements into test 
 - Table driven testing allows you to test your features or function with multiple inputs and expected outputs. There are some testing frameworks already provided by Go community. The main thing to follow is whenever you are working with TDD.
 
 - All right guys, so thank you very much. You can follow me on Twitter at mkhan, GitHub, LinkedIn where I'm mostly active on. Let me know if you have any questions. And thank you.
+
+## How to cite this talk
+
+Mohammad Quanit, "Test Driven Development & Golang", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Mohammad_Quanit_test_driven_development
 
 ## Transcript
 

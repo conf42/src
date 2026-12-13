@@ -1,6 +1,6 @@
 # AI-Powered CRM in Policing: Innovation and Surveillance
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Chiranjeevi Dubaguntla](https://www.conf42.com/speaker_Chiranjeevi_Dubaguntla) (Saleasforce developer @ PruTech Solutions). Page: https://www.conf42.com/Machine_Learning_2025_Chiranjeevi_Dubaguntla_crm_policing
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Chiranjeevi Dubaguntla](https://www.conf42.com/speaker_Chiranjeevi_Dubaguntla) (Saleasforce developer @ PruTech Solutions), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Chiranjeevi_Dubaguntla_crm_policing
 
 Video: https://www.youtube.com/watch?v=Z41ycCBg0CA
 
@@ -11,6 +11,10 @@ Drawing from field data and implementation outcomes across several metropolitan 
 Yet, the same systems often exacerbate structural issues. Our findings show that algorithmic bias continues to disproportionately affect minority communities, and most predictive policing tools lack meaningful auditability. Public understanding remains limited—few jurisdictions offer citizens insight into how their data is used to inform law enforcement decisions.
 To address this, we present the Community Algorithmic Transparency Framework—a set of practices including citizen-accessible engagement logs, public-facing dashboards, and quarterly third-party algorithm reviews. Tested in pilot cities, the framework has helped build trust and accountability in civic tech applications within policing.
 Attendees will leave with practical tools to implement transparent AI solutions that serve both innovation and equity, tailored for civic technologists, reform advocates, and CRM professionals navigating this complex space.
+
+## How to cite this talk
+
+Chiranjeevi Dubaguntla, "AI-Powered CRM in Policing: Innovation and Surveillance", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Chiranjeevi_Dubaguntla_crm_policing
 
 ## Transcript
 

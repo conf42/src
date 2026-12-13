@@ -1,12 +1,16 @@
 # AI-Powered Clinical Trials: Transforming Statistical Programming for Speed, Compliance, and Precision
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Vamsi Upputuri](https://www.conf42.com/speaker_Vamsi_Upputuri) (Senior Statistical Programmer @ Gilead Sciences). Page: https://www.conf42.com/Cloud_Native_2025_Vamsi_Upputuri_biotech_analysis_compliance
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Vamsi Upputuri](https://www.conf42.com/speaker_Vamsi_Upputuri) (Senior Statistical Programmer @ Gilead Sciences), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Vamsi_Upputuri_biotech_analysis_compliance
 
 Video: https://www.youtube.com/watch?v=n1hF5E7RFMM
 
 ## Abstract
 
 AI is revolutionizing clinical trials—cutting timelines by 45%, improving safety predictions by 83%, and automating compliance with 94% accuracy. Learn how AI/ML accelerates insights, streamlines execution, and transforms statistical programming in the cloud.
+
+## How to cite this talk
+
+Vamsi Upputuri, "AI-Powered Clinical Trials: Transforming Statistical Programming for Speed, Compliance, and Precision", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Vamsi_Upputuri_biotech_analysis_compliance
 
 ## Transcript
 

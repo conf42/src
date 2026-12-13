@@ -1,6 +1,6 @@
 # Common Mistakes in Golang and How to Avoid Them
 
-A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Dmitry Korolev](https://www.conf42.com/speaker_Dmitry_Korolev) (Senior Software Engineer @ Avito). Page: https://www.conf42.com/Golang_2024_Dmitry_Korolev_common_mistakes
+A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Dmitry Korolev](https://www.conf42.com/speaker_Dmitry_Korolev) (Senior Software Engineer @ Avito), April 25 2024. Page: https://www.conf42.com/Golang_2024_Dmitry_Korolev_common_mistakes
 
 Video: https://www.youtube.com/watch?v=DMOFOIRZ42g
 
@@ -25,6 +25,10 @@ Go, unlike many other low-level languages, is a fairly developer-friendly langua
 - Defer allows you to defer execution of a block of codes until the end of the function in which it was called. It is typically used to ensure that resources such as closing a file or unlocking a mutex are freed.
 
 - Interfaces in Go provide code flexibility by allowing you to write generic functions. However, not everything is smooth with them. Next we will talk about rendering peculiarities. We have taken a close look at several common mistakes when programming.
+
+## How to cite this talk
+
+Dmitry Korolev, "Common Mistakes in Golang and How to Avoid Them", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Dmitry_Korolev_common_mistakes
 
 ## Transcript
 

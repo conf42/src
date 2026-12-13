@@ -1,6 +1,6 @@
 # A Unified Readiness Framework for Mission-Critical AI Agents and Autonomous Platforms
 
-A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Shubham Sharma](https://www.conf42.com/speaker_Shubham_Sharma) (Senior Technical Program Manager @ Microsoft). Page: https://www.conf42.com/AI_Agents_2026_Shubham_Sharma_readiness_platform_enterprise
+A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Shubham Sharma](https://www.conf42.com/speaker_Shubham_Sharma) (Senior Technical Program Manager @ Microsoft), September 24 2026. Page: https://www.conf42.com/AI_Agents_2026_Shubham_Sharma_readiness_platform_enterprise
 
 Video: https://www.youtube.com/watch?v=7tiVZtzSOoI
 
@@ -11,6 +11,10 @@ Enterprise AI agent platforms increasingly integrate foundation models, retrieva
 This paper presents the Mission-Critical Readiness Framework (MCRF) as a unified governance model for AI agent ecosystems, integrating technical, operational, infrastructure, security, organizational, and AI-specific readiness into a comprehensive lifecycle framework. MCRF establishes standardized readiness principles, measurable governance mechanisms, and structured assessment processes that evaluate agent reliability, model governance, tool connectivity, workflow resilience, observability, compliance, and operational preparedness before production deployment.
 
 By providing a common readiness model across engineering, AI, platform, security, and operations teams, the framework improves collaboration, strengthens governance, and enables evidence-based decisions throughout the AI agent lifecycle. As organizations deploy increasingly autonomous and interconnected intelligent systems, MCRF offers a practical, scalable, and repeatable methodology for achieving predictable, measurable, and trustworthy readiness across mission-critical AI agent platforms while improving delivery confidence, operational resilience, and long-term system reliability.
+
+## How to cite this talk
+
+Shubham Sharma, "A Unified Readiness Framework for Mission-Critical AI Agents and Autonomous Platforms", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Shubham_Sharma_readiness_platform_enterprise
 
 ## Transcript
 

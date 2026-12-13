@@ -1,12 +1,16 @@
 # Building High-Performance Financial Data Pipelines: Architecture for the Modern Market
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Anandan Dhanaraj](https://www.conf42.com/speaker_Anandan_Dhanaraj) (Vice President, Back-End Engineer I @ BNY). Page: https://www.conf42.com/Machine_Learning_2025_Anandan_Dhanaraj_financial_architecture_market
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Anandan Dhanaraj](https://www.conf42.com/speaker_Anandan_Dhanaraj) (Vice President, Back-End Engineer I @ BNY), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Anandan_Dhanaraj_financial_architecture_market
 
 Video: https://www.youtube.com/watch?v=8tdE4LCQQIE
 
 ## Abstract
 
 Financial markets wait for no one—but most data pipelines can't keep up. Learn how we built a system processing 100K+ transactions per second with near-zero downtime, slashing costs while handling extreme market volatility. Real architecture, real results, real impact on the bottom line
+
+## How to cite this talk
+
+Anandan Dhanaraj, "Building High-Performance Financial Data Pipelines: Architecture for the Modern Market", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Anandan_Dhanaraj_financial_architecture_market
 
 ## Transcript
 

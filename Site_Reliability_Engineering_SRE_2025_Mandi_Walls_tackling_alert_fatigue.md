@@ -1,12 +1,16 @@
 # Tackling Alert Fatigue with SLOs
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Mandi Walls](https://www.conf42.com/speaker_Mandi_Walls) (DevOps Advocate @ PagerDuty). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Mandi_Walls_tackling_alert_fatigue
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Mandi Walls](https://www.conf42.com/speaker_Mandi_Walls) (DevOps Advocate @ PagerDuty), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Mandi_Walls_tackling_alert_fatigue
 
 Video: https://www.youtube.com/watch?v=zhtMiZUKDQ8
 
 ## Abstract
 
 SLOs allow teams to prioritize the more impactful or important aspects of their services. Metrics that center the user experience gives teams focus and goals. Highlighting the metrics that matter most gives teams space to disable alerts that contribute nothing to over all customer happiness.
+
+## How to cite this talk
+
+Mandi Walls, "Tackling Alert Fatigue with SLOs", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Mandi_Walls_tackling_alert_fatigue
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Supercharged production stacktraces with local variables
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Abhijeet Prasad](https://www.conf42.com/speaker_Abhijeet_Prasad) (Software Engineer @ sentry.io). Page: https://www.conf42.com/JavaScript_2024_Abhijeet_Prasad_1_superchargedproduction_stacktraces_localvariables
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Abhijeet Prasad](https://www.conf42.com/speaker_Abhijeet_Prasad) (Software Engineer @ sentry.io), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Abhijeet_Prasad_1_superchargedproduction_stacktraces_localvariables
 
 Video: https://www.youtube.com/watch?v=sA1wPo-GTzU
 
 ## Abstract
 
 Via the Node.js inspector API, we can attach local variables, state of variables, at the time of an error to a stacktrace, so you can get a debugger-like experience with your error monitoring tools. This talk walks through how we built this for Sentry SDKs, and some of the challenges we encountered.
+
+## How to cite this talk
+
+Abhijeet Prasad, "Supercharged production stacktraces with local variables", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Abhijeet_Prasad_1_superchargedproduction_stacktraces_localvariables
 
 ## Transcript
 

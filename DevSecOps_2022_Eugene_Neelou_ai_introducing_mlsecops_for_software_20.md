@@ -1,6 +1,6 @@
 # DevSecOps for AI: Introducing MLSecOps for Software 2.0
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Eugene Neelou](https://www.conf42.com/speaker_Eugene_Neelou) (Co-Founder & CTO @ Adversa). Page: https://www.conf42.com/DevSecOps_2022_Eugene_Neelou_ai_introducing_mlsecops_for_software_20
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Eugene Neelou](https://www.conf42.com/speaker_Eugene_Neelou) (Co-Founder & CTO @ Adversa), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Eugene_Neelou_ai_introducing_mlsecops_for_software_20
 
 Video: https://www.youtube.com/watch?v=JHc2An3a0Ws
 
@@ -19,6 +19,10 @@ AI algorithms are vulnerable by design and companies are catastrophically unprep
 - Most common problems here are lack of monitoring in the first place. What you should start with is activity login with some usable and actionable dashboards. Finally, the most advanced step is automated detection and one possible automated response.
 
 - Every AI system is vulnerable by design and it expands the attack surface of software. Traditional security solutions cannot protect AI systems. You should think about securing the entire AI system, not just an AI algorithm. Start building this internal infrastructure and best practices sooner.
+
+## How to cite this talk
+
+Eugene Neelou, "DevSecOps for AI: Introducing MLSecOps for Software 2.0", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Eugene_Neelou_ai_introducing_mlsecops_for_software_20
 
 ## Transcript
 

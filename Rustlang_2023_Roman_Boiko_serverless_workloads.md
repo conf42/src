@@ -1,6 +1,6 @@
 # Why should you use Rust for Serverless workloads?
 
-A talk at [Conf42 Rustlang 2023](https://www.conf42.com/rustlang2023) by [Roman Boiko](https://www.conf42.com/speaker_Roman_Boiko) (Senior Specialist Solutions Architect - Serverless @ AWS). Page: https://www.conf42.com/Rustlang_2023_Roman_Boiko_serverless_workloads
+A talk at [Conf42 Rustlang 2023](https://www.conf42.com/rustlang2023) by [Roman Boiko](https://www.conf42.com/speaker_Roman_Boiko) (Senior Specialist Solutions Architect - Serverless @ AWS), August 24 2023. Page: https://www.conf42.com/Rustlang_2023_Roman_Boiko_serverless_workloads
 
 Video: https://www.youtube.com/watch?v=CAnNj-cBGxY
 
@@ -19,6 +19,10 @@ Rust has won Stack Overflow’s most loved programming language award in its ann
 - Another interesting application for rust is so called lambda extensions. It is additional process which runs alongside you with your main function and your main code. These extensions can impact the performance of the main function because the resources are shared. A lot of extensions are being created with rust.
 
 - Hopefully I encouraged you enough to start and to try build some lambda functions with rust. In case you will have any questions and want to communicate, feel free to reach out and ping me on Twitter with that. Thank you very much.
+
+## How to cite this talk
+
+Roman Boiko, "Why should you use Rust for Serverless workloads?", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Roman_Boiko_serverless_workloads
 
 ## Transcript
 

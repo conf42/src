@@ -1,6 +1,6 @@
 # Kubernetes for the Virtualization Admin
 
-A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Julia Furst Morgado](https://www.conf42.com/speaker_Julia_Furst_Morgado) (Global Technologist @ Veeam). Page: https://www.conf42.com/Kube_Native_2023_Julia_Furst_Morgado_kubernetes_virtualization_admin
+A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Julia Furst Morgado](https://www.conf42.com/speaker_Julia_Furst_Morgado) (Global Technologist @ Veeam), September 28 2023. Page: https://www.conf42.com/Kube_Native_2023_Julia_Furst_Morgado_kubernetes_virtualization_admin
 
 Video: https://www.youtube.com/watch?v=KsJcjfU5NTc
 
@@ -19,6 +19,10 @@ Embark on a guided journey into Kubernetes! Picture this session as your compreh
 - Stateful sets empower Kubernetes to orchestrate stateful workloads with efficiency and reliability. Each pod maintains a steadfast and predictable identity, irrespective of whether it's terminated or rescheduled. This feature proves indispensable for stateful applications that require both high availability and data consistency.
 
 - Kubernetes services play a crucial role in managing communication and ensuring the availability of containerized applications. Network policies in Kubernetes are application centric rules that determine how pods can communicate with different network entities. As all organizations seek future ready infrastructure solutions, there will be an integration between Kubernets and virtualization in hybrid environments.
+
+## How to cite this talk
+
+Julia Furst Morgado, "Kubernetes for the Virtualization Admin", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Julia_Furst_Morgado_kubernetes_virtualization_admin
 
 ## Transcript
 

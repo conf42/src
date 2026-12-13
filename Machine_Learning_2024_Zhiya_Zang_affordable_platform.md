@@ -1,6 +1,6 @@
 # Affordable ML Platform
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Zhiya Zang](https://www.conf42.com/speaker_Zhiya_Zang) (Senior Software Engineer @ TikTok). Page: https://www.conf42.com/Machine_Learning_2024_Zhiya_Zang_affordable_platform
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Zhiya Zang](https://www.conf42.com/speaker_Zhiya_Zang) (Senior Software Engineer @ TikTok), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Zhiya_Zang_affordable_platform
 
 Video: https://www.youtube.com/watch?v=-d0ekeOv7sU
 
@@ -25,6 +25,10 @@ Building an end-to-end ML platform requires vision, strategy, and execution. Fro
 - Machine learning tasks use Nvidia GPU's. MIG allows two parallelism for multiply multiple tasks on the same GPU. NP's merges multiple tasks into a single GPU contest. Cost of using MnG can be very high as only Nvidia's high performance professional GPU support this technology.
 
 -  GPU type sharing immediate time slashing is a feature that allows a single GPU to be shared by multiple processes or users. Many third party vendors have proposed their own GPU sharing solution. I believe that GPU sharing and scalable container environments are among the most critical packs.
+
+## How to cite this talk
+
+Zhiya Zang, "Affordable ML Platform", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Zhiya_Zang_affordable_platform
 
 ## Transcript
 

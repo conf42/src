@@ -1,6 +1,6 @@
 # Responsible AI Product Management for Production LLM Lifecycles
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Vijayalakshmi Narasimhan](https://www.conf42.com/speaker_Vijayalakshmi_Narasimhan) (Independent Researcher). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Vijayalakshmi_Narasimhan_governance_lifecycle_products
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Vijayalakshmi Narasimhan](https://www.conf42.com/speaker_Vijayalakshmi_Narasimhan) (Independent Researcher), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Vijayalakshmi_Narasimhan_governance_lifecycle_products
 
 Video: https://www.youtube.com/watch?v=ULJkX-0Vo9I
 
@@ -15,6 +15,10 @@ The session covers how product managers can translate frameworks such as the OEC
 Attendees will also learn practical approaches for extending validation beyond traditional QA through bias testing, robustness evaluation, scenario-based validation, and continuous monitoring strategies that help detect model drift and changing user behavior after deployment. The talk highlights lessons learned from managing AI systems where reliability, governance, and user trust must evolve alongside the model itself.
 
 This session is designed for product managers, AI practitioners, and engineering leaders looking for practical methods to operationalize Responsible AI in production LLM systems while balancing business goals, regulatory expectations, and long-term system reliability.
+
+## How to cite this talk
+
+Vijayalakshmi Narasimhan, "Responsible AI Product Management for Production LLM Lifecycles", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Vijayalakshmi_Narasimhan_governance_lifecycle_products
 
 ## Transcript
 

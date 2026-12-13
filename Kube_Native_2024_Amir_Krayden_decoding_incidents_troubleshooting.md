@@ -1,6 +1,6 @@
 # Decoding Kubernetes incidents: How to make logs work for you in real-world troubleshooting
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Amir Krayden](https://www.conf42.com/speaker_Amir_Krayden) (Co-founder & CEO @ Senser). Page: https://www.conf42.com/Kube_Native_2024_Amir_Krayden_decoding_incidents_troubleshooting
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Amir Krayden](https://www.conf42.com/speaker_Amir_Krayden) (Co-founder & CEO @ Senser), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Amir_Krayden_decoding_incidents_troubleshooting
 
 Video: https://www.youtube.com/watch?v=kVoJwOUWQuY
 
@@ -11,6 +11,10 @@ context. This session will dissect a real-world Kubernetes failure, demonstratin
 combining logs with application and infrastructure metrics reveals the true root cause and
 enhances troubleshooting accuracy. Learn how to make your logs work smarter for you in
 complex cloud-native environments.
+
+## How to cite this talk
+
+Amir Krayden, "Decoding Kubernetes incidents: How to make logs work for you in real-world troubleshooting", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Amir_Krayden_decoding_incidents_troubleshooting
 
 ## Transcript
 

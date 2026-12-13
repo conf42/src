@@ -1,12 +1,16 @@
 # AI, Edge & Serverless: Reshaping Insurance Incident Response in the Cloud Era
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Chandra Prakash Kathroju](https://www.conf42.com/speaker_Chandra_Prakash_Kathroju) (Software Engineer @ Citizens Property Insurance Corporation). Page: https://www.conf42.com/Remix_2026_Chandra_Prakash_Kathroju_edge_serverless_insurance
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Chandra Prakash Kathroju](https://www.conf42.com/speaker_Chandra_Prakash_Kathroju) (Software Engineer @ Citizens Property Insurance Corporation), August 20 2026. Page: https://www.conf42.com/Remix_2026_Chandra_Prakash_Kathroju_edge_serverless_insurance
 
 Video: https://www.youtube.com/watch?v=GnMB8RUR640
 
 ## Abstract
 
 Discover how AI, edge, and serverless technologies are revolutionizing incident response in insurance, slashing downtime, boosting agility, and transforming claims handling. Learn strategies to modernize, automate, and secure cloud-first operations at scale.
+
+## How to cite this talk
+
+Chandra Prakash Kathroju, "AI, Edge & Serverless: Reshaping Insurance Incident Response in the Cloud Era", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Chandra_Prakash_Kathroju_edge_serverless_insurance
 
 ## Transcript
 

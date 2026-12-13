@@ -1,12 +1,16 @@
 # Prompt Injection Attacks: Understanding and Mitigating Risks in LLM-Powered Web Apps
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Jorrik Kiijnsma](https://www.conf42.com/speaker_Jorrik_Kiijnsma) (Senior Front-end Engineer @ Sopra Steria). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Jorrik_Kiijnsma_attacks_risks_security
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Jorrik Kiijnsma](https://www.conf42.com/speaker_Jorrik_Kiijnsma) (Senior Front-end Engineer @ Sopra Steria), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Jorrik_Kiijnsma_attacks_risks_security
 
 Video: https://www.youtube.com/watch?v=GaJQZFBM4LI
 
 ## Abstract
 
 AI assistants are everywhere and are a potential security nightmare. That's the reality we're facing with prompt injection attacks. With live coding, my talk will arm developers with the knowledge to defend against these AI-era vulnerabilities. It's a must-see for any dev working with AI.
+
+## How to cite this talk
+
+Jorrik Kiijnsma, "Prompt Injection Attacks: Understanding and Mitigating Risks in LLM-Powered Web Apps", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Jorrik_Kiijnsma_attacks_risks_security
 
 ## Transcript
 

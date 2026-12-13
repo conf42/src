@@ -1,12 +1,16 @@
 # The Secret to Handling Dynamic Secrets
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Rosemary Wang](https://www.conf42.com/speaker_Rosemary_Wang) (Principal Developer Advocate @ HashiCorp). Page: https://www.conf42.com/Cloud_Native_2025_Rosemary_Wang_secrets_handling_security
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Rosemary Wang](https://www.conf42.com/speaker_Rosemary_Wang) (Principal Developer Advocate @ HashiCorp), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Rosemary_Wang_secrets_handling_security
 
 Video: https://www.youtube.com/watch?v=3EUfAsySEtw
 
 ## Abstract
 
 You want to rotate secrets used by applications every two weeks without manually restarting applications. In this session, discover the cloud-native secret to handling dynamic secrets that frequently rotate - automation! Learn about application-agnostic and -aware methods for secrets injection.
+
+## How to cite this talk
+
+Rosemary Wang, "The Secret to Handling Dynamic Secrets", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Rosemary_Wang_secrets_handling_security
 
 ## Transcript
 

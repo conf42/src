@@ -1,6 +1,6 @@
 # Reliability-First Architectures for AI Analytics in Mission-Critical Platforms
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Ajay Srinivas Kiran Gemidi](https://www.conf42.com/speaker_Ajay_Srinivas_Kiran_Gemidi) (Sr Systems Engineer @ Valuguard Solutions LLC). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Ajay_Srinivas_Kiran_Gemidi_reliability_first_architectures
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Ajay Srinivas Kiran Gemidi](https://www.conf42.com/speaker_Ajay_Srinivas_Kiran_Gemidi) (Sr Systems Engineer @ Valuguard Solutions LLC), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Ajay_Srinivas_Kiran_Gemidi_reliability_first_architectures
 
 Video: https://www.youtube.com/watch?v=vm92JbUOJ1U
 
@@ -13,6 +13,10 @@ This session presents a reliability-first, architecture-driven approach to runni
 The session also explores decision traceability and execution lineage as operational tools, enabling post-incident analysis, auditability, and faster root-cause investigation. Security, access control, and monitoring are examined as inherited reliability properties rather than afterthoughts. Finally, the talk addresses long-term operability, including managing model drift, controlled rollout strategies, and preserving human oversight in automated decision systems.
 
 Attendees will gain practical architectural patterns and SRE-aligned strategies for supporting AI analytics at scale without sacrificing availability, predictability, or trust in mission-critical systems.
+
+## How to cite this talk
+
+Ajay Srinivas Kiran Gemidi, "Reliability-First Architectures for AI Analytics in Mission-Critical Platforms", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Ajay_Srinivas_Kiran_Gemidi_reliability_first_architectures
 
 ## Transcript
 

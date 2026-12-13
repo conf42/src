@@ -1,6 +1,6 @@
 # Decoding Algorithmic Artistry: Navigating the Technical Landscape of Visual Generative AI
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Jayram Palamadai](https://www.conf42.com/speaker_Jayram_Palamadai) (University of Chicago). Page: https://www.conf42.com/Python_2024_Jayram_Palamadai_visual_generative_AI
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Jayram Palamadai](https://www.conf42.com/speaker_Jayram_Palamadai) (University of Chicago), February 29 2024. Page: https://www.conf42.com/Python_2024_Jayram_Palamadai_visual_generative_AI
 
 Video: https://www.youtube.com/watch?v=zHdHgcOugGk
 
@@ -23,6 +23,10 @@ My research focuses on text-to-3D scene generation via voxel grid optimization. 
 - C two PA is a proposed media specification that would be able to verify the origin and edit history of any media. This would ensure that every pixel edited would leave a footprint. OpenAI has pledged it here to the C two PA standard once sora is formally released to the public.
 
 - TikTok is one of the first platforms that requires users to tag AI generated content. Quick summary diffusion models are a type of generative AI that are highly effective in creating realistic media. Within the next decade, this will likely have far creating implications in nearly every industry that relies on digital media.
+
+## How to cite this talk
+
+Jayram Palamadai, "Decoding Algorithmic Artistry: Navigating the Technical Landscape of Visual Generative AI", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Jayram_Palamadai_visual_generative_AI
 
 ## Transcript
 

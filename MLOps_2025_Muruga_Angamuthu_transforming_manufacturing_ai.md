@@ -1,12 +1,16 @@
 # Transforming Manufacturing Through AI-Driven Predictive Maintenance: From Reactive Crisis to Proactive Excellence
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Muruga Angamuthu](https://www.conf42.com/speaker_Muruga_Angamuthu) (BI Manager / Architect III - Data & Analytics @ Techtronic Industries - TTI). Page: https://www.conf42.com/MLOps_2025_Muruga_Angamuthu_transforming_manufacturing_ai
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Muruga Angamuthu](https://www.conf42.com/speaker_Muruga_Angamuthu) (BI Manager / Architect III - Data & Analytics @ Techtronic Industries - TTI), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Muruga_Angamuthu_transforming_manufacturing_ai
 
 Video: https://www.youtube.com/watch?v=ADZwH-lsc2c
 
 ## Abstract
 
 AI predictive maintenance cuts downtime 50%, costs 31%, delivers 385% ROI. Yet 60% fail. My talk reveals why and how to succeed based on 143 facilities. Transform maintenance from crisis to advantage.
+
+## How to cite this talk
+
+Muruga Angamuthu, "Transforming Manufacturing Through AI-Driven Predictive Maintenance: From Reactive Crisis to Proactive Excellence", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Muruga_Angamuthu_transforming_manufacturing_ai
 
 ## Transcript
 

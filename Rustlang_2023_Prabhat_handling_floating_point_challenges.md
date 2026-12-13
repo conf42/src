@@ -1,6 +1,6 @@
 # Handling floating point challenges with rust
 
-A talk at [Conf42 Rustlang 2023](https://www.conf42.com/rustlang2023) by [Prabhat](https://www.conf42.com/speaker_Prabhat) (Rust Software Developer). Page: https://www.conf42.com/Rustlang_2023_Prabhat_handling_floating_point_challenges
+A talk at [Conf42 Rustlang 2023](https://www.conf42.com/rustlang2023) by [Prabhat](https://www.conf42.com/speaker_Prabhat) (Rust Software Developer), August 24 2023. Page: https://www.conf42.com/Rustlang_2023_Prabhat_handling_floating_point_challenges
 
 Video: https://www.youtube.com/watch?v=uXieRNrVqdg
 
@@ -31,6 +31,10 @@ Dive into Rust's numeric might: Conquer floating-point challenges! Learn precisi
 - Rust provides you with attributes that lets you control the behavior of the floating point operations. Fast math is basically something that allows you to overcome the calculations that are arising from the compilers optimization. Another thing you can use is use compiler flags directly in the phase of compilation.
 
 - Use techniques like Cahan summation to minimize accumulated errors in iterative algorithms. Use arbitrary precision libraries for critical computation of your code. thoroughly test numerical codes with diverse sets of inputs to identify adverse inaccuracies.
+
+## How to cite this talk
+
+Prabhat, "Handling floating point challenges with rust", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Prabhat_handling_floating_point_challenges
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Correlation Over Collection: A Layered Observability Framework for SREs
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Khushboo Nigam](https://www.conf42.com/speaker_Khushboo_Nigam) (Principal Cloud Architect @ Oracle). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Khushboo_Nigam_correlation_over_collection
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Khushboo Nigam](https://www.conf42.com/speaker_Khushboo_Nigam) (Principal Cloud Architect @ Oracle), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Khushboo_Nigam_correlation_over_collection
 
 Video: https://www.youtube.com/watch?v=0VC_JuqimbY
 
@@ -21,6 +21,10 @@ This session demonstrates how structuring telemetry across these three layers cr
 The session also clarifies the shared responsibility model in managed Kubernetes—helping SRE teams understand what they can fix directly versus when to escalate to the platform provider.
 
 Attendees will leave with a reusable platform-agnostic three-layer framework for structuring observability data so alerts support understanding, not confusion, during incidents.
+
+## How to cite this talk
+
+Khushboo Nigam, "Correlation Over Collection: A Layered Observability Framework for SREs", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Khushboo_Nigam_correlation_over_collection
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Testing Network Resilience in Amazon ECS: Fault Injection Experiments on Fargate
 
-A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Sunil Govindankutty](https://www.conf42.com/speaker_Sunil_Govindankutty) (Enterprise Support Lead @ AWS). Page: https://www.conf42.com/Chaos_Engineering_2025_Sunil_Govindankutty_network_resilience_experiments
+A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Sunil Govindankutty](https://www.conf42.com/speaker_Sunil_Govindankutty) (Enterprise Support Lead @ AWS), February 20 2025. Page: https://www.conf42.com/Chaos_Engineering_2025_Sunil_Govindankutty_network_resilience_experiments
 
 Video: https://www.youtube.com/watch?v=L7tAN8bGqRo
 
 ## Abstract
 
 Amazon ECS now supports network fault injection experiments for Fargate workloads through AWS FIS. Teams can simulate network latency, packet loss, and blackhole conditions. In this session, learn how to implement network fault testing patterns for resilient containerized applications.
+
+## How to cite this talk
+
+Sunil Govindankutty, "Testing Network Resilience in Amazon ECS: Fault Injection Experiments on Fargate", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Sunil_Govindankutty_network_resilience_experiments
 
 ## Transcript
 

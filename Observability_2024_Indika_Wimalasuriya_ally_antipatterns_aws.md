@@ -1,6 +1,6 @@
 # AWS: Your Ally Against Observability Anti-Patterns
 
-A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Indika Wimalasuriya](https://www.conf42.com/speaker_Indika_Wimalasuriya) (Associate Director, Senior Systems Engineering Manager @ Virtusa). Page: https://www.conf42.com/Observability_2024_Indika_Wimalasuriya_ally_antipatterns_aws
+A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Indika Wimalasuriya](https://www.conf42.com/speaker_Indika_Wimalasuriya) (Associate Director, Senior Systems Engineering Manager @ Virtusa), June 13 2024. Page: https://www.conf42.com/Observability_2024_Indika_Wimalasuriya_ally_antipatterns_aws
 
 Video: https://www.youtube.com/watch?v=Mn4eqXiZoHI
 
@@ -29,6 +29,10 @@ Unlock the power of AWS in conquering observability challenges. Learn how tools 
 - One big anti pattern I have seen is in observable implementation, is not having a plan. Having a plan means having an observability maturity model. So you are able to take your observability from reactive to proactive and predictive to autonomous.
 
 - With this I thank you for taking time to listen. I hope you found this session useful. If you have any questions, send a note in LinkedIn there are lot of nice thought provoking videos presentations happening. Part of observability 2024.
+
+## How to cite this talk
+
+Indika Wimalasuriya, "AWS: Your Ally Against Observability Anti-Patterns", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Indika_Wimalasuriya_ally_antipatterns_aws
 
 ## Transcript
 

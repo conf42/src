@@ -1,6 +1,6 @@
 # Vector Databases 101 - How do they work?
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Stephen Batifol](https://www.conf42.com/speaker_Stephen_Batifol) (Developer Advocate @ Zilliz). Page: https://www.conf42.com/Machine_Learning_2024_Stephen_Batifol_vector_databases_work
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Stephen Batifol](https://www.conf42.com/speaker_Stephen_Batifol) (Developer Advocate @ Zilliz), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Stephen_Batifol_vector_databases_work
 
 Video: https://www.youtube.com/watch?v=x0rVU3DnZcc
 
@@ -21,6 +21,10 @@ Discover how Vector DB work behind the scene and how they are powered. Lot of pe
 - The flat index is a bit more elementary similarity search. Then you have inverted file flat, which is also called IVF flat. To address memory constraints, we can combine with IVF and product quantization. This addresses the limits of the square concentration.
 
 - Milvis combines skip list and navigable small world or otherwise NSW. It can really bring some speeds to your search process. There's no like good or bad index. It really depends on your application requirements.
+
+## How to cite this talk
+
+Stephen Batifol, "Vector Databases 101 - How do they work?", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Stephen_Batifol_vector_databases_work
 
 ## Transcript
 

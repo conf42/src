@@ -1,6 +1,6 @@
 # Hail Hydrate! From Stream to Lake
 
-A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Developer Advocate @ StreamNative). Page: https://www.conf42.com/Machine_Learning_2021_Tim_Spann_From_Stream_to_Lake
+A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Developer Advocate @ StreamNative), July 29 2021. Page: https://www.conf42.com/Machine_Learning_2021_Tim_Spann_From_Stream_to_Lake
 
 Video: https://www.youtube.com/watch?v=CfCp_xPvxCg
 
@@ -33,6 +33,10 @@ I will teach you how to fish in the deep end of the lake and return a data engin
 - Flink SQl is going to be pretty familiar. Uses Apache Calcite which is used in many open source projects like Phoenix. Can be used to do data analysis on different data streams. Shows some of the results of my continuous SQL.
 
 - Pazdev: I'm always interested in talking about streaming and getting data to a data lake. He says it's easy, even if it's for machine learning or deep learning. If you're looking to learn a little more, definitely follow me.
+
+## How to cite this talk
+
+Tim Spann, "Hail Hydrate! From Stream to Lake", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Tim_Spann_From_Stream_to_Lake
 
 ## Transcript
 

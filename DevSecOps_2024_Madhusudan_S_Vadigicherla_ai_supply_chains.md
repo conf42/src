@@ -1,12 +1,16 @@
 # Leveraging AI for Resilient Supply Chains: Navigating Complexity and Disruptions with DevSecOps
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Madhusudan S Vadigicherla](https://www.conf42.com/speaker_Madhusudan_S_Vadigicherla) (Director, Supply Chain Systems @ Integra Lifesciences). Page: https://www.conf42.com/DevSecOps_2024_Madhusudan_S_Vadigicherla_ai_supply_chains
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Madhusudan S Vadigicherla](https://www.conf42.com/speaker_Madhusudan_S_Vadigicherla) (Director, Supply Chain Systems @ Integra Lifesciences), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Madhusudan_S_Vadigicherla_ai_supply_chains
 
 Video: https://www.youtube.com/watch?v=2UP_KHnKfbs
 
 ## Abstract
 
 Discover how AI and DevSecOps are revolutionizing supply chains to tackle disruptions head-on! Learn how combining predictive analytics, automation, and secure development practices can boost resilience, slash response times, and optimize resources. Get ready to future-proof your supply chain!
+
+## How to cite this talk
+
+Madhusudan S Vadigicherla, "Leveraging AI for Resilient Supply Chains: Navigating Complexity and Disruptions with DevSecOps", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Madhusudan_S_Vadigicherla_ai_supply_chains
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Feedback and the REPL
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [James Diacono](https://www.conf42.com/speaker_James_Diacono) (Software Engineer @ Equimaps). Page: https://www.conf42.com/JavaScript_2022_James_Diacono_feedback_repl
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [James Diacono](https://www.conf42.com/speaker_James_Diacono) (Software Engineer @ Equimaps), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_James_Diacono_feedback_repl
 
 Video: https://www.youtube.com/watch?v=7WztZrcCjqI
 
@@ -17,6 +17,10 @@ There will be something in this talk for programmers of any language or skill le
 - John McCarthy came up with Lisp, which is a much higher level language. It has a whole bunch of features that we totally take for granted. A language missing any of these features is pretty handicapped these days. Anything that's true for Lisp is essentially true for JavaScript.
 
 - Use the repl to write a module. For every component I write, I write a demo. This is called RePL driven development. It gives you better portability. Another thing that's neat is that you get better feedback loops.
+
+## How to cite this talk
+
+James Diacono, "Feedback and the REPL", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_James_Diacono_feedback_repl
 
 ## Transcript
 

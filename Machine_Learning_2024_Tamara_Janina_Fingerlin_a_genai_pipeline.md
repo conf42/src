@@ -1,6 +1,6 @@
 # A GenAI Pipeline for Content Generation with Apache Airflow
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Tamara Janina Fingerlin](https://www.conf42.com/speaker_Tamara_Janina_Fingerlin) (Developer Advocate @ Astronomer). Page: https://www.conf42.com/Machine_Learning_2024_Tamara_Janina_Fingerlin_a_genai_pipeline
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Tamara Janina Fingerlin](https://www.conf42.com/speaker_Tamara_Janina_Fingerlin) (Developer Advocate @ Astronomer), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Tamara_Janina_Fingerlin_a_genai_pipeline
 
 Video: https://www.youtube.com/watch?v=aDnp0eaes08
 
@@ -43,6 +43,10 @@ Get a tour through the code of an end-to-end GenAI Airflow pipeline, using custo
 - Even if you've never run airflow on your computer, you can do this today. Use OpenAI both for your call to create the inference. And also in your vv eight connection in order to create embeddings. Once all of the dags have run you can start creating your own blog posts about airflow.
 
 - Both your data and your orchestration with airflow sets you apart from your competitors when creating any genai applications. I hope you fork the repository and have fun with it, create amazing things with it.
+
+## How to cite this talk
+
+Tamara Janina Fingerlin, "A GenAI Pipeline for Content Generation with Apache Airflow", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Tamara_Janina_Fingerlin_a_genai_pipeline
 
 ## Transcript
 

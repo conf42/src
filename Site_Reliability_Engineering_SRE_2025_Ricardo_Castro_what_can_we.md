@@ -1,12 +1,16 @@
 # What Can We Learn from Formula 1 Incident Management
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Ricardo Castro](https://www.conf42.com/speaker_Ricardo_Castro) (Principal Engineer, SRE @ FanDuel / Blip.pt). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Ricardo_Castro_what_can_we
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Ricardo Castro](https://www.conf42.com/speaker_Ricardo_Castro) (Principal Engineer, SRE @ FanDuel / Blip.pt), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Ricardo_Castro_what_can_we
 
 Video: https://www.youtube.com/watch?v=s2O-zbLan9w
 
 ## Abstract
 
 How can software and SRE teams learn about incident management from Formula 1? This talk will discuss the key takeaways from a real-life incident where Red Bull Racing performed a miraculous repair on Max Verstappen’s car in Hungary,  turning a potential disaster into a podium finish.
+
+## How to cite this talk
+
+Ricardo Castro, "What Can We Learn from Formula 1 Incident Management", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Ricardo_Castro_what_can_we
 
 ## Transcript
 

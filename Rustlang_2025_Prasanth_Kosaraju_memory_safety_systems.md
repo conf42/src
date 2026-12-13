@@ -1,12 +1,16 @@
 # Rust-Powered Network Infrastructure: Performance & Safety in Critical Systems
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Prasanth Kosaraju](https://www.conf42.com/speaker_Prasanth_Kosaraju) (Network Engineer @ Dataquest Corp). Page: https://www.conf42.com/Rustlang_2025_Prasanth_Kosaraju_memory_safety_systems
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Prasanth Kosaraju](https://www.conf42.com/speaker_Prasanth_Kosaraju) (Network Engineer @ Dataquest Corp), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Prasanth_Kosaraju_memory_safety_systems
 
 Video: https://www.youtube.com/watch?v=SjA4_hOKYQQ
 
 ## Abstract
 
 Discover how Rust transforms network infrastructure with memory safety and performance. Learn real-world implementations in educational and industrial environments, featuring async networking, zero-cost abstractions, and secure systems.
+
+## How to cite this talk
+
+Prasanth Kosaraju, "Rust-Powered Network Infrastructure: Performance & Safety in Critical Systems", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Prasanth_Kosaraju_memory_safety_systems
 
 ## Transcript
 

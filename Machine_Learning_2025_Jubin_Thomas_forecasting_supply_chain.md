@@ -1,12 +1,16 @@
 # Demand Forecasting in Supply Chain Using Artificial Intelligence Basis Machine Learning
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Jubin Thomas](https://www.conf42.com/speaker_Jubin_Thomas) (Technical Architect @ Signet Jewelers). Page: https://www.conf42.com/Machine_Learning_2025_Jubin_Thomas_forecasting_supply_chain
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Jubin Thomas](https://www.conf42.com/speaker_Jubin_Thomas) (Technical Architect @ Signet Jewelers), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Jubin_Thomas_forecasting_supply_chain
 
 Video: https://www.youtube.com/watch?v=140wdsfUDcQ
 
 ## Abstract
 
 There is a lot of rivalry among stores in this day and age of technology. Predicting future demand or sales is one of their biggest obstacles. The aim of this work is to forecast department-wide sales for Walmart stores using machine learning models, specifically focusing on improving forecast accuracy. This study sought to evaluate an XGBoost ML model's ability to estimate supply chain demand. The researchers used sales data from several departments at 45 Walmart outlets in the United States. Making the data ready for ML by dealing with missing values and converting the categorical features. Data was then splitted into training and testing sets for performance evaluation. The XGBoost model produced promising results .When comparing the results of XGBoost with other models, such as decision tree regression or linear regression, XGBoost was found to provide better results by a noticeable margin in all three metrics (MAE, MSE, and RMSE). Thus, it can be concluded that XGBoost is an effective approach for enhancing the precision of demand prediction in a supply chain.
+
+## How to cite this talk
+
+Jubin Thomas, "Demand Forecasting in Supply Chain Using Artificial Intelligence Basis Machine Learning", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Jubin_Thomas_forecasting_supply_chain
 
 ## Transcript
 

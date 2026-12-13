@@ -1,6 +1,6 @@
 # Feature Flags for Safer Machine Learning Credit Decisions and Controlled Model Rollouts
 
-A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Pavan Rupanguntla](https://www.conf42.com/speaker_Pavan_Rupanguntla) (Bank of America @ Bank of America). Page: https://www.conf42.com/Feature_Flags_2026_Pavan_Rupanguntla_credit_model_rollouts
+A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Pavan Rupanguntla](https://www.conf42.com/speaker_Pavan_Rupanguntla) (Bank of America @ Bank of America), October 15 2026. Page: https://www.conf42.com/Feature_Flags_2026_Pavan_Rupanguntla_credit_model_rollouts
 
 Video: https://www.youtube.com/watch?v=sRHM3uemo4g
 
@@ -15,6 +15,10 @@ The presentation will cover progressive rollouts, cohort-based activation, champ
 Attendees will learn how to connect feature-flag decisions with monitoring for model performance, approval rates, credit exposure, fairness, drift, and unexpected customer outcomes. The session will also discuss governance considerations, including audit trails, approval workflows, flag ownership, expiration policies, and emergency rollback procedures.
 
 By combining feature flags with machine learning observability and model governance, teams can introduce credit decisioning changes incrementally, reduce deployment risk, and respond quickly when results deviate from expectations. This session is especially relevant for professionals working in financial technology, credit risk, data science, MLOps, platform engineering, feature management, and regulated software delivery.
+
+## How to cite this talk
+
+Pavan Rupanguntla, "Feature Flags for Safer Machine Learning Credit Decisions and Controlled Model Rollouts", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Pavan_Rupanguntla_credit_model_rollouts
 
 ## Transcript
 

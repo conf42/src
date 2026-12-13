@@ -1,12 +1,16 @@
 # From Reactive to Resilient: How Agentic AI is Transforming Enterprise Integration Systems
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Balaprabunath Coimbatore Ramalingam](https://www.conf42.com/speaker_Balaprabunath_Coimbatore_Ramalingam) (Lead Analyst @ Pfizer). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Balaprabunath_Coimbatore_Ramalingam_reactive_resilient_how
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Balaprabunath Coimbatore Ramalingam](https://www.conf42.com/speaker_Balaprabunath_Coimbatore_Ramalingam) (Lead Analyst @ Pfizer), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Balaprabunath_Coimbatore_Ramalingam_reactive_resilient_how
 
 Video: https://www.youtube.com/watch?v=Nnkh0UuVmWs
 
 ## Abstract
 
 Discover how Agentic AI transforms brittle enterprise integrations into self-healing systems. Learn how AI-orchestrated networks detect failures before they cascade, slashing recovery times while maintaining near-perfect uptime. The future of resilient integration is here—and it's autonomous.
+
+## How to cite this talk
+
+Balaprabunath Coimbatore Ramalingam, "From Reactive to Resilient: How Agentic AI is Transforming Enterprise Integration Systems", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Balaprabunath_Coimbatore_Ramalingam_reactive_resilient_how
 
 ## Transcript
 

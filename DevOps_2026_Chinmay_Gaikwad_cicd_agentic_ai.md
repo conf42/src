@@ -1,12 +1,16 @@
 # Building Enterprise-ready CI/CD Pipelines using Agentic AI
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Chinmay Gaikwad](https://www.conf42.com/speaker_Chinmay_Gaikwad) (Director of Product Marketing @ Harness). Page: https://www.conf42.com/DevOps_2026_Chinmay_Gaikwad_cicd_agentic_ai
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Chinmay Gaikwad](https://www.conf42.com/speaker_Chinmay_Gaikwad) (Director of Product Marketing @ Harness), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Chinmay_Gaikwad_cicd_agentic_ai
 
 Video: https://www.youtube.com/watch?v=EtYzkNFOBqI
 
 ## Abstract
 
 This talk explores how agentic AI can be applied to build enterprise-ready CI/CD pipelines that are faster, safer, and easier to operate at scale. Chinmay will walk through how autonomous agents can make decisions across build, test, and deployment workflows, reducing manual intervention while improving reliability and governance. Attendees will gain a practical view of how AI-driven automation fits into modern CI/CD platforms and what it takes to move from experimental pipelines to production-grade delivery systems.
+
+## How to cite this talk
+
+Chinmay Gaikwad, "Building Enterprise-ready CI/CD Pipelines using Agentic AI", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Chinmay_Gaikwad_cicd_agentic_ai
 
 ## Transcript
 

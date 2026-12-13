@@ -1,12 +1,16 @@
 # Agentic AI & Blockchain: Autonomous Systems for Next-Generation Innovations
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Shubham Gupta](https://www.conf42.com/speaker_Shubham_Gupta) (AI & Innovations @ Noblesoft Solutions). Page: https://www.conf42.com/Cloud_Native_2025_Shubham_Gupta_agentic_ai_blockchain
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Shubham Gupta](https://www.conf42.com/speaker_Shubham_Gupta) (AI & Innovations @ Noblesoft Solutions), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Shubham_Gupta_agentic_ai_blockchain
 
 Video: https://www.youtube.com/watch?v=ifwyWHFeUf4
 
 ## Abstract
 
 Explore how self-directed AI agents and secure, transparent blockchain infrastructures combine to create trustworthy, autonomous solutions for next-generation innovation.
+
+## How to cite this talk
+
+Shubham Gupta, "Agentic AI & Blockchain: Autonomous Systems for Next-Generation Innovations", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Shubham_Gupta_agentic_ai_blockchain
 
 ## Transcript
 

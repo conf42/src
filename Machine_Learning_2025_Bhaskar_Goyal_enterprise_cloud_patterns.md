@@ -1,12 +1,16 @@
 # Cloud-Native AI at Scale: Architectural Patterns for Enterprise Success
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Bhaskar Goyal](https://www.conf42.com/speaker_Bhaskar_Goyal) (Software Engineer @ Google). Page: https://www.conf42.com/Machine_Learning_2025_Bhaskar_Goyal_enterprise_cloud_patterns
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Bhaskar Goyal](https://www.conf42.com/speaker_Bhaskar_Goyal) (Software Engineer @ Google), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Bhaskar_Goyal_enterprise_cloud_patterns
 
 Video: https://www.youtube.com/watch?v=kK_Bh2hDEoo
 
 ## Abstract
 
 Discover how cloud-native patterns transform enterprise AI! Learn proven strategies for containerization, Kubernetes orchestration, and MLOps that slash deployment times, cut costs, and scale effortlessly. Your blueprint for production AI excellence!
+
+## How to cite this talk
+
+Bhaskar Goyal, "Cloud-Native AI at Scale: Architectural Patterns for Enterprise Success", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Bhaskar_Goyal_enterprise_cloud_patterns
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Securing Kubernetes: Best Practices and Strategies for the Modern Era
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Manpreet Singh Sachdeva](https://www.conf42.com/speaker_Manpreet_Singh_Sachdeva) (Staff Software Engineer @ Walmart Global Tech). Page: https://www.conf42.com/Incident_Management_2024_Manpreet_Singh_Sachdeva_26_kubernetes_security_practices
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Manpreet Singh Sachdeva](https://www.conf42.com/speaker_Manpreet_Singh_Sachdeva) (Staff Software Engineer @ Walmart Global Tech), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Manpreet_Singh_Sachdeva_26_kubernetes_security_practices
 
 Video: https://www.youtube.com/watch?v=OUDfmsQCQFE
 
 ## Abstract
 
 Unlock the secrets to securing Kubernetes clusters in a rapidly evolving threat landscape! Discover cutting-edge strategies for protecting control planes, nodes, and workloads with real-world insights into RBAC, encryption, and runtime protections. Elevate your Kubernetes security game
+
+## How to cite this talk
+
+Manpreet Singh Sachdeva, "Securing Kubernetes: Best Practices and Strategies for the Modern Era", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Manpreet_Singh_Sachdeva_26_kubernetes_security_practices
 
 ## Transcript
 

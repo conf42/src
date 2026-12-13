@@ -1,12 +1,16 @@
 # The Convergence of AI and IoT in Fintech: Revolutionizing Security, Personalization, and Compliance
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Sudeep Meduri](https://www.conf42.com/speaker_Sudeep_Meduri) (Senior Software Engineer @ Google). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Sudeep_Meduri_ai_fintech
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Sudeep Meduri](https://www.conf42.com/speaker_Sudeep_Meduri) (Senior Software Engineer @ Google), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Sudeep_Meduri_ai_fintech
 
 Video: https://www.youtube.com/watch?v=F0gPR6grbFQ
 
 ## Abstract
 
 Discover how the fusion of AI and IoT is reshaping fintech! From real-time fraud detection to smarter investments and automated compliance, explore cutting-edge innovations driving security, personalization, and efficiency. Learn how AI and IoT are unlocking the future of finance—don’t miss it!
+
+## How to cite this talk
+
+Sudeep Meduri, "The Convergence of AI and IoT in Fintech: Revolutionizing Security, Personalization, and Compliance", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Sudeep_Meduri_ai_fintech
 
 ## Transcript
 

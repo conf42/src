@@ -1,12 +1,16 @@
 # Transforming Digital Identity with AI: Enabling Secure, Inclusive, Scalable Verification
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Venkata Krishna Ramesh Kumar Koppireddy](https://www.conf42.com/speaker_Venkata_Krishna_Ramesh_Kumar_Koppireddy) (Principle Architect @ UV Cyber). Page: https://www.conf42.com/Machine_Learning_2025_Venkata_Krishna_Ramesh_Kumar_Koppireddy_identity_verification_scalable
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Venkata Krishna Ramesh Kumar Koppireddy](https://www.conf42.com/speaker_Venkata_Krishna_Ramesh_Kumar_Koppireddy) (Principle Architect @ UV Cyber), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Venkata_Krishna_Ramesh_Kumar_Koppireddy_identity_verification_scalable
 
 Video: https://www.youtube.com/watch?v=GS0B1i-x8bg
 
 ## Abstract
 
 AI is transforming digital identity solutions, boosting security and opening new opportunities across industries. From biometric authentication to fraud detection, AI is shaping a secure, inclusive future for identity verification. Embrace the future of seamless, global service
+
+## How to cite this talk
+
+Venkata Krishna Ramesh Kumar Koppireddy, "Transforming Digital Identity with AI: Enabling Secure, Inclusive, Scalable Verification", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Venkata_Krishna_Ramesh_Kumar_Koppireddy_identity_verification_scalable
 
 ## Transcript
 

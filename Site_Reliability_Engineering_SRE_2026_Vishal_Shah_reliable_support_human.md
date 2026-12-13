@@ -1,6 +1,6 @@
 # Reliable API Support: Human-in-the-Loop Agentic RAG for SRE
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Vishal Shah](https://www.conf42.com/speaker_Vishal_Shah) (Staff Software engineer - 2 @ Visa). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Vishal_Shah_reliable_support_human
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Vishal Shah](https://www.conf42.com/speaker_Vishal_Shah) (Staff Software engineer - 2 @ Visa), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Vishal_Shah_reliable_support_human
 
 Video: https://www.youtube.com/watch?v=i4Hn2umVFtM
 
@@ -13,6 +13,10 @@ At the core of the architecture is an Agentic Knowledge Orchestrator that combin
 The framework incorporates explicit reliability feedback loops. Expert corrections captured during approval are reintegrated into the knowledge base, strengthening supervised learning grounded in domain authority. Post-release signals from user acceptance provide downstream validation, enabling controlled self-improvement over time. This approach reduces hallucination risk, enforces accountability, and aligns AI-assisted support with SRE principles of observability, feedback, and continuous improvement.
 
 Attendees will gain architectural insights into designing AI-driven support systems that scale across enterprise environments while maintaining operational integrity, governance, and trust.
+
+## How to cite this talk
+
+Vishal Shah, "Reliable API Support: Human-in-the-Loop Agentic RAG for SRE", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Vishal_Shah_reliable_support_human
 
 ## Transcript
 

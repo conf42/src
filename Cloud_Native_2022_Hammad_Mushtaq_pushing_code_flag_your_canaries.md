@@ -1,6 +1,6 @@
 # Pushing Code: Don't Forget to Flag Your Canaries?
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Hammad Mushtaq](https://www.conf42.com/speaker_Hammad_Mushtaq) (Engineering Manager @ Blameless). Page: https://www.conf42.com/Cloud_Native_2022_Hammad_Mushtaq_pushing_code_flag_your_canaries
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Hammad Mushtaq](https://www.conf42.com/speaker_Hammad_Mushtaq) (Engineering Manager @ Blameless), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Hammad_Mushtaq_pushing_code_flag_your_canaries
 
 Video: https://www.youtube.com/watch?v=efsa0DsZKLM
 
@@ -33,6 +33,10 @@ Your reliability plan should comprise these parts. Learn the agile way.
 -  feature flags allow us to inform timing, stability and the go forward strategy. You can proactively monitor what got pushed because you can see when the feature flag was enabled and then who it got pushed to. Once everything is stable and you fix the any issues you've identified, you roll out to other users.
 
 - The best group to target is the ones that are already using youll product area or have specifically asked for a feature set. A Canary deployment is the lowest risk prone compared to all these deployment strategies because of the level of control.
+
+## How to cite this talk
+
+Hammad Mushtaq, "Pushing Code: Don't Forget to Flag Your Canaries?", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Hammad_Mushtaq_pushing_code_flag_your_canaries
 
 ## Transcript
 

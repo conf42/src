@@ -1,12 +1,16 @@
 # Resilient Cross-Cloud Analytics Pipelines with Azure Databricks: A 10TB+ Scale Reliability Engineering Case Study
 
-A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Sruthi Erra Hareram](https://www.conf42.com/speaker_Sruthi_Erra_Hareram) (Data Engineer). Page: https://www.conf42.com/Incident_Management_2025_Sruthi_Erra_Hareram_databricks_analytics_reliability
+A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Sruthi Erra Hareram](https://www.conf42.com/speaker_Sruthi_Erra_Hareram) (Data Engineer), October 2 2025. Page: https://www.conf42.com/Incident_Management_2025_Sruthi_Erra_Hareram_databricks_analytics_reliability
 
 Video: https://www.youtube.com/watch?v=abO2XM3KzlM
 
 ## Abstract
 
 Discover how we engineered a resilient 10TB+/day analytics pipeline across Azure and AWS with 99.95% uptime, robust failure handling, and incident-aware orchestration ideal for reliability engineers managing critical data platforms at scale.
+
+## How to cite this talk
+
+Sruthi Erra Hareram, "Resilient Cross-Cloud Analytics Pipelines with Azure Databricks: A 10TB+ Scale Reliability Engineering Case Study", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Sruthi_Erra_Hareram_databricks_analytics_reliability
 
 ## Transcript
 

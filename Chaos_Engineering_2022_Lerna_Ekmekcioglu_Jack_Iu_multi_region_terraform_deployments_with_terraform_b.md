@@ -1,6 +1,6 @@
 # Multi Region Terraform Deployments with Terraform Built CI/CD on AWS
 
-A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Lerna Ekmekcioglu](https://www.conf42.com/speaker_Lerna_Ekmekcioglu) (Senior Solutions Architect @ AWS) and [Jack Iu](https://www.conf42.com/speaker_Jack_Iu) (Solutions Architect @ AWS). Page: https://www.conf42.com/Chaos_Engineering_2022_Lerna_Ekmekcioglu_Jack_Iu_multi_region_terraform_deployments_with_terraform_b
+A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Lerna Ekmekcioglu](https://www.conf42.com/speaker_Lerna_Ekmekcioglu) (Senior Solutions Architect @ AWS) and [Jack Iu](https://www.conf42.com/speaker_Jack_Iu) (Solutions Architect @ AWS), March 10 2022. Page: https://www.conf42.com/Chaos_Engineering_2022_Lerna_Ekmekcioglu_Jack_Iu_multi_region_terraform_deployments_with_terraform_b
 
 Video: https://www.youtube.com/watch?v=l3gvFLi-4FA
 
@@ -31,6 +31,10 @@ The session is targeted for cloud teams who provision resources using Terraform 
 - All right, so let's take a look at the resources in our accounts. Here you're seeing the code repository. Inside the build stage we have a terraform plan action that generates the plan. The next stage is a Tf lint of the terraforming code. And that report will be presented in a manual approval action.
 
 - The most important takeaway about multi region deployments is that we should be consistent with our deployments. It helps to structure our infrastructure as code and architect our pipelines such that we maximize code reuse. Thanks for joining us.
+
+## How to cite this talk
+
+Lerna Ekmekcioglu and Jack Iu, "Multi Region Terraform Deployments with Terraform Built CI/CD on AWS", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Lerna_Ekmekcioglu_Jack_Iu_multi_region_terraform_deployments_with_terraform_b
 
 ## Transcript
 

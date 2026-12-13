@@ -1,6 +1,6 @@
 # The Hidden Cost of Instrumentation
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Prathamesh Sonpatki](https://www.conf42.com/speaker_Prathamesh_Sonpatki) (Community & Dev Evangelist @ last9.io). Page: https://www.conf42.com/DevOps_2023_Prathamesh_Sonpatki_cost_instrumentation
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Prathamesh Sonpatki](https://www.conf42.com/speaker_Prathamesh_Sonpatki) (Community & Dev Evangelist @ last9.io), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Prathamesh_Sonpatki_cost_instrumentation
 
 Video: https://www.youtube.com/watch?v=bgF9cO750_A
 
@@ -17,6 +17,10 @@ In order to determine the best way of instrumentation for the observability of s
 - The most important point that generally happens in case of instrumentation is the explosion of cardinality or the churn of the metrics and logs information. This results into constant tuning of monitoring data, instrumentation data and results into a lot of engineering toil. What is the most hidden cost? It is actually the distraction.
 
 - Prathamesh Sonpatki is a software engineer at lastio end IO. We also have a discord where we hang out with other SRE and DevOps folks. I would highly encourage to check it out and join if you're interested.
+
+## How to cite this talk
+
+Prathamesh Sonpatki, "The Hidden Cost of Instrumentation", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Prathamesh_Sonpatki_cost_instrumentation
 
 ## Transcript
 

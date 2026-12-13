@@ -1,6 +1,6 @@
 # Platform SLOs Beyond Uptime: Measuring the Journey from Request to Value
 
-A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Amith Reddy Ravuru](https://www.conf42.com/speaker_Amith_Reddy_Ravuru) (Staff Platform Architect @ Reltio, An SAP Company). Page: https://www.conf42.com/Platform_Engineering_2026_Amith_Reddy_Ravuru_slos_uptime_journey
+A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Amith Reddy Ravuru](https://www.conf42.com/speaker_Amith_Reddy_Ravuru) (Staff Platform Architect @ Reltio, An SAP Company), November 5 2026. Page: https://www.conf42.com/Platform_Engineering_2026_Amith_Reddy_Ravuru_slos_uptime_journey
 
 Video: https://www.youtube.com/watch?v=ciQKpu_JmN4
 
@@ -11,6 +11,10 @@ Platform teams frequently measure availability, latency and infrastructure utili
 This presentation introduces journey-based platform SLOs that measure the complete path from a developer’s request to a usable, policy-compliant capability. Examples include time to first environment, self-service completion rate, failed-workflow recovery time, support dependency, rework rate and time to operational readiness.
 
 Using a multi-cloud tenant-provisioning journey as a practical example, the session shows how platform teams can combine technical telemetry with developer-experience outcomes. Attendees will leave with a framework for selecting platform indicators that demonstrate whether a golden path is genuinely faster, safer and easier—not merely available.
+
+## How to cite this talk
+
+Amith Reddy Ravuru, "Platform SLOs Beyond Uptime: Measuring the Journey from Request to Value", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Amith_Reddy_Ravuru_slos_uptime_journey
 
 ## Transcript
 

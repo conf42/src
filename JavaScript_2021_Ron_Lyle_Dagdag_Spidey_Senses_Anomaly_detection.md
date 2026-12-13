@@ -1,6 +1,6 @@
 # Developing Spidey Senses: Anomaly detection for Javascript apps
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Ron Lyle Dagdag](https://www.conf42.com/speaker_Ron_Lyle_Dagdag) (Lead Software Engineer @ Spacee). Page: https://www.conf42.com/JavaScript_2021_Ron_Lyle_Dagdag_Spidey_Senses_Anomaly_detection
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Ron Lyle Dagdag](https://www.conf42.com/speaker_Ron_Lyle_Dagdag) (Lead Software Engineer @ Spacee), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Ron_Lyle_Dagdag_Spidey_Senses_Anomaly_detection
 
 Video: https://www.youtube.com/watch?v=0SwoPWehkSo
 
@@ -25,6 +25,10 @@ Anomaly detection is the process of identifying unexpected items or events in da
 - It has C sharp JavaScript or Python SDK clients. There's docker containers. You can actually integrate it with power Bi or Azure databricks if you want streaming data. There is also another Azure cognitive service called Metrics Advisor. It can diagnose anomalies and help with root cause analysis.
 
 - Ron Dagdag: The best superpower that you can give to your project is anomaly detecting. Can API to detect anomalies automatically adapts and learn from new data sets without needing training data. Feel free to test out your new superpowers that you just learned today.
+
+## How to cite this talk
+
+Ron Lyle Dagdag, "Developing Spidey Senses: Anomaly detection for Javascript apps", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Ron_Lyle_Dagdag_Spidey_Senses_Anomaly_detection
 
 ## Transcript
 

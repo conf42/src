@@ -1,12 +1,16 @@
 # AI as a Strategic Asset: Building Competitive Advantage in Financial Services and Enterprises
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Jitender Jain](https://www.conf42.com/speaker_Jitender_Jain) (Former Principal Software Engineer @ Capital One). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Jitender_Jain_strategic_asset_advantage
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Jitender Jain](https://www.conf42.com/speaker_Jitender_Jain) (Former Principal Software Engineer @ Capital One), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Jitender_Jain_strategic_asset_advantage
 
 Video: https://www.youtube.com/watch?v=wPoS3mWD6fo
 
 ## Abstract
 
 AI is a strategic asset that drives competitive advantage. This talk explores how financial services and enterprises can leverage AI to enhance decision-making, optimize operations, and unlock new revenue streams. Gain insights into real-world strategies and best practices for AI adoption at scale.
+
+## How to cite this talk
+
+Jitender Jain, "AI as a Strategic Asset: Building Competitive Advantage in Financial Services and Enterprises", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Jitender_Jain_strategic_asset_advantage
 
 ## Transcript
 

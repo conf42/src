@@ -1,6 +1,6 @@
 # What Your Agents Need to Know About Software Delivery
 
-A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Sunil Gattupalle](https://www.conf42.com/speaker_Sunil_Gattupalle) (Engineering Architect @ Harness). Page: https://www.conf42.com/MLOps_2026_Sunil_Gattupalle_agents_software_delivery
+A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Sunil Gattupalle](https://www.conf42.com/speaker_Sunil_Gattupalle) (Engineering Architect @ Harness), November 19 2026. Page: https://www.conf42.com/MLOps_2026_Sunil_Gattupalle_agents_software_delivery
 
 Video: https://www.youtube.com/watch?v=xNfalEBNZZ4
 
@@ -15,6 +15,10 @@ We’ll show how Harness models those relationships in a software delivery knowl
 In the demo, we’ll ask a coding agent the same question with and without the graph. You’ll see which details it can establish from the repository alone and what it can verify once it can follow a change into production.
 
 Thanks!
+
+## How to cite this talk
+
+Sunil Gattupalle, "What Your Agents Need to Know About Software Delivery", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Sunil_Gattupalle_agents_software_delivery
 
 ## Transcript
 

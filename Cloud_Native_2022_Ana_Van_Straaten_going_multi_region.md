@@ -1,6 +1,6 @@
 # Preparing for disaster: going Multi-Region
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Ana Van Straaten](https://www.conf42.com/speaker_Ana_Van_Straaten) (DevOps Engineer @ Globant). Page: https://www.conf42.com/Cloud_Native_2022_Ana_Van_Straaten_going_multi_region
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Ana Van Straaten](https://www.conf42.com/speaker_Ana_Van_Straaten) (DevOps Engineer @ Globant), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Ana_Van_Straaten_going_multi_region
 
 Video: https://www.youtube.com/watch?v=T4yw0Unc-wQ
 
@@ -17,6 +17,10 @@ What steps must we take to get to a real 99.99% uptime?
 - S three has multiregion replication. For non relational databases like DynamoDB, it has a global structure. Third, but not last, we have application management. This means that that bigger part side of the service that has to be taken into account.
 
 - Each cloud has similar resources and alternatives to build a fault tolerant multiregion service. It's hard, but it's possible. The outcome of the peace of mind it brings when disaster happens is something to take into consideration when designing or updating a service or an application.
+
+## How to cite this talk
+
+Ana Van Straaten, "Preparing for disaster: going Multi-Region", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Ana_Van_Straaten_going_multi_region
 
 ## Transcript
 

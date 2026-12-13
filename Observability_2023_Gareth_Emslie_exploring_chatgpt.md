@@ -1,6 +1,6 @@
 # Exploring ChatGPT for Improved Observability
 
-A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Gareth Emslie](https://www.conf42.com/speaker_Gareth_Emslie) (Cloud strategist @ Dynatrace). Page: https://www.conf42.com/Observability_2023_Gareth_Emslie_exploring_chatgpt
+A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Gareth Emslie](https://www.conf42.com/speaker_Gareth_Emslie) (Cloud strategist @ Dynatrace), June 8 2023. Page: https://www.conf42.com/Observability_2023_Gareth_Emslie_exploring_chatgpt
 
 Video: https://www.youtube.com/watch?v=EGxcQB92Zo0
 
@@ -17,6 +17,10 @@ In today's fast-paced and complex landscape, observability has become a critical
 - Large language models are a type of AI that can process and understand human language. They are trained on massive amounts of text data, such as books, articles, and websites. These models have been used to create chat bots that can hold conversations with humans. There are some concerns around the ethical implications of large language models.
 
 -  Prompt engineering is a new discipline. Be specific. Leave as little to the imagination as possible. Use analogies. Provide samples, double down. Make sure the order of the prompts prioritize what you actually want. Do I think large language models are a panacea? No, I don't.
+
+## How to cite this talk
+
+Gareth Emslie, "Exploring ChatGPT for Improved Observability", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Gareth_Emslie_exploring_chatgpt
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Harnessing Advanced Analytics and AI to Transform Clinical Robotics and Healthcare
 
-A talk at [Conf42 Robotics 2025](https://www.conf42.com/robotics2025) by [Srinivasa SKN Ambati](https://www.conf42.com/speaker_Srinivasa_SKN_Ambati) (Engineer Lead @ Anthem, Inc). Page: https://www.conf42.com/Robotics_2025_Srinivasa_SKN_Ambati_healthcare_analytics_ai
+A talk at [Conf42 Robotics 2025](https://www.conf42.com/robotics2025) by [Srinivasa SKN Ambati](https://www.conf42.com/speaker_Srinivasa_SKN_Ambati) (Engineer Lead @ Anthem, Inc), November 20 2025. Page: https://www.conf42.com/Robotics_2025_Srinivasa_SKN_Ambati_healthcare_analytics_ai
 
 Video: https://www.youtube.com/watch?v=iC1E6RKvQK0
 
 ## Abstract
 
 Discover how advanced analytics, AI, and robotics are transforming healthcare. From real-time insights to future-ready innovations, this session reveals how to build scalable, compliant systems that improve patient outcomes and redefine clinical care.
+
+## How to cite this talk
+
+Srinivasa SKN Ambati, "Harnessing Advanced Analytics and AI to Transform Clinical Robotics and Healthcare", Conf42 Robotics 2025, November 20 2025. https://www.conf42.com/Robotics_2025_Srinivasa_SKN_Ambati_healthcare_analytics_ai
 
 ## Transcript
 

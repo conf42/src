@@ -1,6 +1,6 @@
 # AI Meets Node js With Crafting a Custom Sports Activity Service
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Anton Kalik](https://www.conf42.com/speaker_Anton_Kalik) (Senior Software Engineer @ Amenitiz). Page: https://www.conf42.com/JavaScript_2023_Anton_Kalik_ai_nodejs_custom_sports_activity
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Anton Kalik](https://www.conf42.com/speaker_Anton_Kalik) (Senior Software Engineer @ Amenitiz), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Anton_Kalik_ai_nodejs_custom_sports_activity
 
 Video: https://www.youtube.com/watch?v=mRSTh1Oaisc
 
@@ -15,6 +15,10 @@ Unravel the intriguing combination of AI and Node.js in creating a personalized 
 - So all of this methods is actually leveraging these indicators through this model. So activity model, absolutely the same. We just have to find the activity by using this method. Now slowly we can arrive to the initial point where our application is starting.
 
 - Communication between back and the client and how it can work on the application itself with this timers. When we send a message to the completion, we dealing with the different roles. Messages is the context of conversation with the eye. If the temperature is higher, the AI is more likely to give unique responses.
+
+## How to cite this talk
+
+Anton Kalik, "AI Meets Node js With Crafting a Custom Sports Activity Service", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Anton_Kalik_ai_nodejs_custom_sports_activity
 
 ## Transcript
 

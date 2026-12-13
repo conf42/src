@@ -1,6 +1,6 @@
 # How I built a serverless first SaaS startup in 30 days
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Sam Williams](https://www.conf42.com/speaker_Sam_Williams) (Founder @ Complete Coding). Page: https://www.conf42.com/Cloud_Native_2023_Sam_Williams_serverless_first_saas_startup_in_30_days
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Sam Williams](https://www.conf42.com/speaker_Sam_Williams) (Founder @ Complete Coding), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Sam_Williams_serverless_first_saas_startup_in_30_days
 
 Video: https://www.youtube.com/watch?v=sRUcT0avoww
 
@@ -22,6 +22,10 @@ I show how I used Serverless to minimise the time to launch and got revenue afte
 - Marketing is the one issue with a 30 day challenge, and that is marketing. For the next couple of months, do a marketing month challenge, spend 30 days trying to find scalable marketing strategies. Find your unfair advantages and make the most of them.
 
 - I've managed to do this just using the serverless framework and serverless architecture on AWS. If you want to learn more about serverless and how it can help you build systems insanely fast, then maybe subscribe to the complete coding YouTube channel. And finally, if you do use LinkedIn and you're serious about growing an audience there, then you can try out LinkedIn power tools.
+
+## How to cite this talk
+
+Sam Williams, "How I built a serverless first SaaS startup in 30 days", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Sam_Williams_serverless_first_saas_startup_in_30_days
 
 ## Transcript
 

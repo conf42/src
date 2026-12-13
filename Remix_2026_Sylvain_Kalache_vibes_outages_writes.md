@@ -1,6 +1,6 @@
 # From Vibes to Outages: When AI Writes the Code You Debug
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Sylvain Kalache](https://www.conf42.com/speaker_Sylvain_Kalache) (Head of AI Labs @ Rootly). Page: https://www.conf42.com/Remix_2026_Sylvain_Kalache_vibes_outages_writes
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Sylvain Kalache](https://www.conf42.com/speaker_Sylvain_Kalache) (Head of AI Labs @ Rootly), August 20 2026. Page: https://www.conf42.com/Remix_2026_Sylvain_Kalache_vibes_outages_writes
 
 Video: https://www.youtube.com/watch?v=RBtq7WjYOdg
 
@@ -11,6 +11,10 @@ AI-assisted coding is exploding. But this acceleration doesn't translate into re
 This talk dives into the quirks of LLM-assisted development with real-world examples: hard-to-trace bugs, AI-generated tests that mirror flawed logic, and hallucinated dependencies that open security gaps. We'll examine the operational fallout: skyrocketing code churn, higher incident rates, and large batch deployments that make debugging harder.
 
 As developers become less familiar with their own code, leaner SRE teams deal with the consequences. We'll explore actionable strategies, from AI-powered incident tools to "incident vibing."
+
+## How to cite this talk
+
+Sylvain Kalache, "From Vibes to Outages: When AI Writes the Code You Debug", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Sylvain_Kalache_vibes_outages_writes
 
 ## Transcript
 

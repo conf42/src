@@ -1,12 +1,16 @@
 # Platform Engineering for Advanced Flexible Endoscopy: Scaling Medical Imaging Infrastructure
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Santosh Suresh](https://www.conf42.com/speaker_Santosh_Suresh) (Principal Engineer @ Johnson & Johnson). Page: https://www.conf42.com/Platform_Engineering_2025_Santosh_Suresh_flexible_advanced_imaging
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Santosh Suresh](https://www.conf42.com/speaker_Santosh_Suresh) (Principal Engineer @ Johnson & Johnson), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Santosh_Suresh_flexible_advanced_imaging
 
 Video: https://www.youtube.com/watch?v=uOpzfCw0azU
 
 ## Abstract
 
 Build the platforms powering life-saving endoscopy systems! Learn how to architect resilient infrastructure for real-time medical imaging, handle high-def video streams, and achieve 99.99% uptime when patient lives depend on your platform reliability.
+
+## How to cite this talk
+
+Santosh Suresh, "Platform Engineering for Advanced Flexible Endoscopy: Scaling Medical Imaging Infrastructure", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Santosh_Suresh_flexible_advanced_imaging
 
 ## Transcript
 

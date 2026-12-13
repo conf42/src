@@ -1,6 +1,6 @@
 # Detecting 70 Kinds of Bias with a Model You Own: Replacing LLM API Calls in a Real-Time News Pipeline
 
-A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Aleem Khan](https://www.conf42.com/speaker_Aleem_Khan) (AI Enthusiast and Serial Entrepreneur @ Independent). Page: https://www.conf42.com/Prompt_Engineering_2026_Aleem_Khan_bias_news_llm
+A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Aleem Khan](https://www.conf42.com/speaker_Aleem_Khan) (AI Enthusiast and Serial Entrepreneur @ Independent), October 29 2026. Page: https://www.conf42.com/Prompt_Engineering_2026_Aleem_Khan_bias_news_llm
 
 Video: https://www.youtube.com/watch?v=HCMY0dxbkA0
 
@@ -15,6 +15,10 @@ You'll see how we designed the taxonomy, how we kept the dataset balanced, where
 1. A practical path from prompt prototype to labelled dataset to an owned model
 2. Designing and balancing a multi-label bias taxonomy
 3. Where to keep humans in the loop, and how to measure fairness
+
+## How to cite this talk
+
+Aleem Khan, "Detecting 70 Kinds of Bias with a Model You Own: Replacing LLM API Calls in a Real-Time News Pipeline", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Aleem_Khan_bias_news_llm
 
 ## Transcript
 

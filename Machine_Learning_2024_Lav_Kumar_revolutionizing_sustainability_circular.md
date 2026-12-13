@@ -1,6 +1,6 @@
 # Revolutionizing Sustainability: AI-Driven Disassembly for a Circular Economy
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Lav Kumar](https://www.conf42.com/speaker_Lav_Kumar) (Lead Member Of Technical Staff @ Salesforce). Page: https://www.conf42.com/Machine_Learning_2024_Lav_Kumar_revolutionizing_sustainability_circular
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Lav Kumar](https://www.conf42.com/speaker_Lav_Kumar) (Lead Member Of Technical Staff @ Salesforce), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Lav_Kumar_revolutionizing_sustainability_circular
 
 Video: https://www.youtube.com/watch?v=_xL-j9jPpQY
 
@@ -15,6 +15,10 @@ Discover how AI and robotics revolutionize product disassembly, boosting materia
 - Traditional methods of disassembly in recycling are often inefficient. By automating the disembly process and using AI to guide robots, we can overcome many of the limitations of traditional methods. These technologies allow for more precise and efficient disassembly, reducing waste and improving material recovery.
 
 -  AI enhanced disembly is poised to become a cornerstone in achieving sustainability as we look to the future. By continuing to innovate and integrate these technologies, we can create a more sustainable future. Imagine a world where every product can be disassembled and cycled efficiently.
+
+## How to cite this talk
+
+Lav Kumar, "Revolutionizing Sustainability: AI-Driven Disassembly for a Circular Economy", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Lav_Kumar_revolutionizing_sustainability_circular
 
 ## Transcript
 

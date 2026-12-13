@@ -1,6 +1,6 @@
 # Make your app its own sandbox
 
-A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Leanid Piliptsevich](https://www.conf42.com/speaker_Leanid_Piliptsevich) (Java developer @ EPAM). Page: https://www.conf42.com/Platform_Engineering_2026_Leanid_Piliptsevich_sandbox_app_make
+A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Leanid Piliptsevich](https://www.conf42.com/speaker_Leanid_Piliptsevich) (Java developer @ EPAM), November 5 2026. Page: https://www.conf42.com/Platform_Engineering_2026_Leanid_Piliptsevich_sandbox_app_make
 
 Video: https://www.youtube.com/watch?v=Qi7BeKM3NRw
 
@@ -13,6 +13,10 @@ This talk introduces MazeWall, an experimental open-source toolkit that lets Jav
 Practical examples will show how runtime profiling helps generate policy candidates, how kernel-enforced restrictions can limit the impact of malicious inputs, and when separate worker processes are needed for stronger isolation.
 
 The presentation examines how application-aware sandboxing complements containers, its performance and deployment trade-offs, and its security limitations. Attendees will learn how to give application components fewer privileges—and why restricting a thread is not the same as isolating arbitrary hostile code.
+
+## How to cite this talk
+
+Leanid Piliptsevich, "Make your app its own sandbox", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Leanid_Piliptsevich_sandbox_app_make
 
 ## Transcript
 

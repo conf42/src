@@ -1,6 +1,6 @@
 # When "go build" is not enough: Introduction to Bazel
 
-A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Eugene Khabarov](https://www.conf42.com/speaker_Eugene_Khabarov) (Lead Developer & DevX @ Arctic Wolf). Page: https://www.conf42.com/Golang_2024_Eugene_Khabarov_build_enough_bazel
+A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Eugene Khabarov](https://www.conf42.com/speaker_Eugene_Khabarov) (Lead Developer & DevX @ Arctic Wolf), April 25 2024. Page: https://www.conf42.com/Golang_2024_Eugene_Khabarov_build_enough_bazel
 
 Video: https://www.youtube.com/watch?v=XFFvwcKvByo
 
@@ -13,6 +13,10 @@ Building software is a complex process in which compilation is one of many steps
 - Yershi Khabarov: Today we will be talking about build process and dependencies. Then we will talk about Bazel open source build and test tool. Let's talk about what Bazel can do in parallel.
 
 - With Bazel, we'll have just one invocation Bazel run followed by the label. Label is a unique name for a build target. Let's look at another demo. I'm going to build all the binaries, container images and kubernetes manifests with one command and deploy them into Kubernetes cluster.
+
+## How to cite this talk
+
+Eugene Khabarov, "When "go build" is not enough: Introduction to Bazel", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Eugene_Khabarov_build_enough_bazel
 
 ## Transcript
 

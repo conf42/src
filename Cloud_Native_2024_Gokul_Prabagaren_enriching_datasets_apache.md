@@ -1,6 +1,6 @@
 # Enriching the data vs Filtering in Spark
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Gokul Prabagaren](https://www.conf42.com/speaker_Gokul_Prabagaren) (Software Engineering Manager @ CapitalOne). Page: https://www.conf42.com/Cloud_Native_2024_Gokul_Prabagaren_enriching_datasets_apache
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Gokul Prabagaren](https://www.conf42.com/speaker_Gokul_Prabagaren) (Software Engineering Manager @ CapitalOne), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Gokul_Prabagaren_enriching_datasets_apache
 
 Video: https://www.youtube.com/watch?v=3FzZGpZyZCc
 
@@ -19,6 +19,10 @@ Spark is known for its in-memory computation. But in-memory computation, particu
 -  filtering the data approach is done using Spark's inner join. What happens is the non matching ones naturally get filtered out at each stage and only the ones which are eligible or which are matching is what really makes it to the end. When we put this in production, there has been some challenges we really faced.
 
 - Hope you all had some details about me. I'm a capital engineering manager. As Apache Spark I regularly give presentations based on big data NoSQL. Hope you all have great conference.
+
+## How to cite this talk
+
+Gokul Prabagaren, "Enriching the data vs Filtering in Spark", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Gokul_Prabagaren_enriching_datasets_apache
 
 ## Transcript
 

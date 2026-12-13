@@ -1,12 +1,16 @@
 # Observability 2.0 - Much more than just logs,metrics and traces
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Neel Shah](https://www.conf42.com/speaker_Neel_Shah) (Developer Advocate @ Middleware). Page: https://www.conf42.com/Observability_2025_Neel_Shah_logs_metrics_traces
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Neel Shah](https://www.conf42.com/speaker_Neel_Shah) (Developer Advocate @ Middleware), June 5 2025. Page: https://www.conf42.com/Observability_2025_Neel_Shah_logs_metrics_traces
 
 Video: https://www.youtube.com/watch?v=FYfEZ9302P0
 
 ## Abstract
 
 Observability is changing drastically with wide use of Opentelemetry in modern applications. Now it helps to direclty derive predictions using ML algorithms, finding anomalous logs, using LLM observability and many such things.
+
+## How to cite this talk
+
+Neel Shah, "Observability 2.0 - Much more than just logs,metrics and traces", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Neel_Shah_logs_metrics_traces
 
 ## Transcript
 

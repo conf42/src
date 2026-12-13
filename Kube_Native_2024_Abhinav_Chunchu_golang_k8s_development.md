@@ -1,12 +1,16 @@
 # Golang and Native Kubernetes: A Symbiotic Relationship in Cloud-Native Application Development
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Abhinav Chunchu](https://www.conf42.com/speaker_Abhinav_Chunchu) (Senior Software Engineer @ Lowes). Page: https://www.conf42.com/Kube_Native_2024_Abhinav_Chunchu_golang_k8s_development
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Abhinav Chunchu](https://www.conf42.com/speaker_Abhinav_Chunchu) (Senior Software Engineer @ Lowes), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Abhinav_Chunchu_golang_k8s_development
 
 Video: https://www.youtube.com/watch?v=SnPhwkv7jKo
 
 ## Abstract
 
 As cloud-native development continues to transform modern software architecture, Kubernetes has emerged as a de facto standard for container orchestration. Golang (Go), the language in which Kubernetes itself is built, has become increasingly significant for developing Kubernetes-native applications. This paper explores the relationship between Go and Kubernetes, analyzing their complementary roles in cloud-native development, the architecture of Kubernetes, the advantages of Go in containerized environments, and how Go’s concurrency model makes it well-suited for scalable distributed systems.
+
+## How to cite this talk
+
+Abhinav Chunchu, "Golang and Native Kubernetes: A Symbiotic Relationship in Cloud-Native Application Development", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Abhinav_Chunchu_golang_k8s_development
 
 ## Transcript
 

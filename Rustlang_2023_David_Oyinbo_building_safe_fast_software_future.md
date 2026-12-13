@@ -1,6 +1,6 @@
 # Unlocking the Power of Rust: Building Safe and Fast Software for the Future
 
-A talk at [Conf42 Rustlang 2023](https://www.conf42.com/rustlang2023) by [David Oyinbo](https://www.conf42.com/speaker_David_Oyinbo) (Senior Frontend Developer @ HeySummit). Page: https://www.conf42.com/Rustlang_2023_David_Oyinbo_building_safe_fast_software_future
+A talk at [Conf42 Rustlang 2023](https://www.conf42.com/rustlang2023) by [David Oyinbo](https://www.conf42.com/speaker_David_Oyinbo) (Senior Frontend Developer @ HeySummit), August 24 2023. Page: https://www.conf42.com/Rustlang_2023_David_Oyinbo_building_safe_fast_software_future
 
 Video: https://www.youtube.com/watch?v=BE4hjv5IgvI
 
@@ -26,6 +26,10 @@ By the end of this talk, you will have a good understanding of the key features 
 - ROS can propagate constant expression in a number of ways. For example, if an expression contains a variable that has been assigned a constant value, the compiler can replace the variable with its value. By utilizing constant and static variable rusts compiler can perform various optimization, including constant propagation.
 
 - There are some notable projects that are already using roast for the operating system. Other applications of rusts something like in databases, game development, embedded system blockchain and cryptocurrency. Most of the optimization I want to do in rusts has already been done by the developers.
+
+## How to cite this talk
+
+David Oyinbo, "Unlocking the Power of Rust: Building Safe and Fast Software for the Future", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_David_Oyinbo_building_safe_fast_software_future
 
 ## Transcript
 

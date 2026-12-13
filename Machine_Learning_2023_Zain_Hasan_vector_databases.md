@@ -1,6 +1,6 @@
 # A gentle introduction to Vector Databases
 
-A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Zain Hasan](https://www.conf42.com/speaker_Zain_Hasan) (Senior Developer Advocate @ Weaviate). Page: https://www.conf42.com/Machine_Learning_2023_Zain_Hasan_vector_databases
+A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Zain Hasan](https://www.conf42.com/speaker_Zain_Hasan) (Senior Developer Advocate @ Weaviate), May 18 2023. Page: https://www.conf42.com/Machine_Learning_2023_Zain_Hasan_vector_databases
 
 Video: https://www.youtube.com/watch?v=h4yC0MGWrHQ
 
@@ -21,6 +21,10 @@ Today, we've gotten used to natural language search and recommendation systems. 
 - The power of vector databases is that they can search over your data. Instead of searching for a value string or a keyword search, we want to search for a concept. With semantic search, you can really remedy this problem really quickly.
 
 - This is the idea of generative search, searching over your vector database and then piping those to a large language model. providing those results as context to the large language models so that it can answer a query or a prompt using those documents as context.
+
+## How to cite this talk
+
+Zain Hasan, "A gentle introduction to Vector Databases", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Zain_Hasan_vector_databases
 
 ## Transcript
 

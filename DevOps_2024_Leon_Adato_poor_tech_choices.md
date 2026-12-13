@@ -1,6 +1,6 @@
 # Looking Back at a Lifetime of Poor Tech Choices
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Leon Adato](https://www.conf42.com/speaker_Leon_Adato) (Principal Technical Evangelist @ Kentik). Page: https://www.conf42.com/DevOps_2024_Leon_Adato_poor_tech_choices
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Leon Adato](https://www.conf42.com/speaker_Leon_Adato) (Principal Technical Evangelist @ Kentik), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Leon_Adato_poor_tech_choices
 
 Video: https://www.youtube.com/watch?v=pP9yZZrHqUI
 
@@ -17,6 +17,10 @@ Watching your technology choice go down the drain—because of broken promises, 
 - Borland got his start in tech as a classroom instructor teaching adults how to use things like Wordstar Lotus. When he was out of work, he learned HTML and started building websites for people on the side. His leap into the world of monitoring started with a tool called Tivoli.
 
 - The sheer number of choices and possible negative outcomes can be paralyzing. Do not try to hide your mistakes. It's always worth working with what you have now compared with waiting for the next thing.
+
+## How to cite this talk
+
+Leon Adato, "Looking Back at a Lifetime of Poor Tech Choices", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Leon_Adato_poor_tech_choices
 
 ## Transcript
 

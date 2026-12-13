@@ -1,6 +1,6 @@
 # Mapping the Minefield of Open Source Software Risks
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Kyle Kelly](https://www.conf42.com/speaker_Kyle_Kelly) (Security Researcher @ Semgrep). Page: https://www.conf42.com/DevOps_2024_Kyle_Kelly_minefield_opensource_software
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Kyle Kelly](https://www.conf42.com/speaker_Kyle_Kelly) (Security Researcher @ Semgrep), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Kyle_Kelly_minefield_opensource_software
 
 Video: https://www.youtube.com/watch?v=02AQKHY9smY
 
@@ -25,6 +25,10 @@ Discover how to identify and navigate the hidden risks in open source software (
 - A manifest file contains all direct dependencies used by your project and what is used to generate a project's lock file. NPM looks at your manifest file, your version ranges, and then assigning specific versions to these dependencies. The potential ROI when you keep a manifest file up to date.
 
 - Transitive vones are basically the dependency vones impacting your project's dependencies. More than 90% of your vulnerabilities are caused by transitive dependencies. There's not much you can do about them anyway.
+
+## How to cite this talk
+
+Kyle Kelly, "Mapping the Minefield of Open Source Software Risks", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Kyle_Kelly_minefield_opensource_software
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # DevSecOps as an approach to building and deploying secure applications by “shifting left”
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Peter De Tender](https://www.conf42.com/speaker_Peter_De_Tender) (Business Program Manager - Azure Technical Trainer @ Microsoft). Page: https://www.conf42.com/DevSecOps_2024_Peter_De_Tender_devsecops_applications_shifting
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Peter De Tender](https://www.conf42.com/speaker_Peter_De_Tender) (Business Program Manager - Azure Technical Trainer @ Microsoft), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Peter_De_Tender_devsecops_applications_shifting
 
 Video: https://www.youtube.com/watch?v=pH2x4IlISSo
 
 ## Abstract
 
 Security is crucial in today's DevOps world, but it often only kicks in when the data center is already burning. I'll walk you through a massive amount of tools, easy to deploy and integrate into your existing Azure DevOps and GitHub Actions streams, to optimize security from the start.
+
+## How to cite this talk
+
+Peter De Tender, "DevSecOps as an approach to building and deploying secure applications by “shifting left”", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Peter_De_Tender_devsecops_applications_shifting
 
 ## Transcript
 

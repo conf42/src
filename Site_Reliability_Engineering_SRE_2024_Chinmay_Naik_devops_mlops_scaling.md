@@ -1,6 +1,6 @@
 # From DevOps to MLOps: Scaling Machine Learning Models to 2 Million+ Requests per Day
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Chinmay Naik](https://www.conf42.com/speaker_Chinmay_Naik) (Founder @ One2N). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Chinmay_Naik_devops_mlops_scaling
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Chinmay Naik](https://www.conf42.com/speaker_Chinmay_Naik) (Founder @ One2N), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Chinmay_Naik_devops_mlops_scaling
 
 Video: https://www.youtube.com/watch?v=Au73jDVCoNg
 
@@ -27,6 +27,10 @@ Learn how to deploy and scale Machine Learning models to 2 Million+ requests/day
 - One of the issues that we encountered was GPU utilization in Nomad. Another issue was high latency on the API side. One workaround was using raw exec driver instead of docker. That allowed us to run not one, but four workers. It straight away brought our cost down by four x.
 
 - Data quality and training the model is super important. I would highly recommend to use cloud agnostic architecture to build scalable systems. Treat production, maintenance and operations as a first class citizen in software building and delivery process.
+
+## How to cite this talk
+
+Chinmay Naik, "From DevOps to MLOps: Scaling Machine Learning Models to 2 Million+ Requests per Day", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Chinmay_Naik_devops_mlops_scaling
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # 10x Scalability & 99.99% Uptime: Kubernetes for Industrial Ecosystems
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Gayathri Jeganmohan](https://www.conf42.com/speaker_Gayathri_Jeganmohan) (Software Engineer @ Microsoft). Page: https://www.conf42.com/Cloud_Native_2025_Gayathri_Jeganmohan_kubernetes_uptime_reliability
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Gayathri Jeganmohan](https://www.conf42.com/speaker_Gayathri_Jeganmohan) (Software Engineer @ Microsoft), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Gayathri_Jeganmohan_kubernetes_uptime_reliability
 
 Video: https://www.youtube.com/watch?v=3a7ztQ4timU
 
 ## Abstract
 
 Legacy monolithic industrial systems face scalability and flexibility challenges. Migrating to Kubernetes-powered microservices enables 40% faster deployments, 99.9% uptime, 30% cost reduction and 3x better fault isolation. This talk presents case studies & insights to modernize the IIoT ecosystems.
+
+## How to cite this talk
+
+Gayathri Jeganmohan, "10x Scalability & 99.99% Uptime: Kubernetes for Industrial Ecosystems", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Gayathri_Jeganmohan_kubernetes_uptime_reliability
 
 ## Transcript
 

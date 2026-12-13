@@ -1,6 +1,6 @@
 # Machine Learning 2.0 with Hugging Face
 
-A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Julien Simon](https://www.conf42.com/speaker_Julien_Simon) (Chief Evangelist @ Hugging Face). Page: https://www.conf42.com/Machine_Learning_2022_Julien_Simon_hugging_face
+A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Julien Simon](https://www.conf42.com/speaker_Julien_Simon) (Chief Evangelist @ Hugging Face), May 19 2022. Page: https://www.conf42.com/Machine_Learning_2022_Julien_Simon_hugging_face
 
 Video: https://www.youtube.com/watch?v=BiJWFHL7u_Y
 
@@ -27,6 +27,10 @@ In this session, we'll introduce you to Transformer models and what business pro
 - Find a pretrained model that fits the task and the business problem we're trying to solve. Identify a business KPI that will show success. For many workloads, you need to pay attention to prediction latency. If you're new to transformers, join our community at Huggingface Co.
 
 - Okay, hope this was useful. Hope you has a good time too. And I hope to see you maybe on the road at some point. All right, have a great day.
+
+## How to cite this talk
+
+Julien Simon, "Machine Learning 2.0 with Hugging Face", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Julien_Simon_hugging_face
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Selling your Company on Chaos Engineering
 
-A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Andrew Benoit](https://www.conf42.com/speaker_Andrew_Benoit) (Sales Leader & G2M Advisor). Page: https://www.conf42.com/Chaos_Engineering_2024_Andrew_Benoit_selling_company
+A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Andrew Benoit](https://www.conf42.com/speaker_Andrew_Benoit) (Sales Leader & G2M Advisor), February 15 2024. Page: https://www.conf42.com/Chaos_Engineering_2024_Andrew_Benoit_selling_company
 
 Video: https://www.youtube.com/watch?v=OWcOrD6JFRE
 
@@ -33,6 +33,10 @@ Andrew has focused over a decade of his career selling software the keeps the in
 - This slide shows a fairly easy way to show value by quantifying how much adding another nine can have on your bottom line. The next thing I really want to emphasize is the importance of coming up with an implementation plan. Your leaders are going to want to seen that you've put serious thought in this.
 
 - Remember your sales rep when used correctly. You'll likely find their help valuable when navigating through your company's internal politics. Most importantly, stick to business value and kill the chaos buzz.
+
+## How to cite this talk
+
+Andrew Benoit, "Selling your Company on Chaos Engineering", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Andrew_Benoit_selling_company
 
 ## Transcript
 

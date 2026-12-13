@@ -1,12 +1,16 @@
 # Harnessing AI for Autonomous Threat Defense in Multi-Cloud Security
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Pradeep Kurra](https://www.conf42.com/speaker_Pradeep_Kurra) (Principal Architect @ Trace3). Page: https://www.conf42.com/Machine_Learning_2025_Pradeep_Kurra_threat_defense_autonomous
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Pradeep Kurra](https://www.conf42.com/speaker_Pradeep_Kurra) (Principal Architect @ Trace3), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Pradeep_Kurra_threat_defense_autonomous
 
 Video: https://www.youtube.com/watch?v=B_qojxbuYSg
 
 ## Abstract
 
 Learn how AI-driven threat detection, autonomous defense systems, and Zero Trust frameworks are transforming multi-cloud environments. Join us for insights into real-world use cases, cutting-edge tools, and the future of self-healing, predictive security!
+
+## How to cite this talk
+
+Pradeep Kurra, "Harnessing AI for Autonomous Threat Defense in Multi-Cloud Security", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Pradeep_Kurra_threat_defense_autonomous
 
 ## Transcript
 

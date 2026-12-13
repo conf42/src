@@ -1,12 +1,16 @@
 # Revolutionizing Physical Design: Unlocking the Potential of FinFET to Gate-All-Around Technologies for Next-Gen Chips
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Ramalinga Reddy Kotapati](https://www.conf42.com/speaker_Ramalinga_Reddy_Kotapati) (Infineon Technologies). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Ramalinga_Reddy_Kotapati_chip_technology
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Ramalinga Reddy Kotapati](https://www.conf42.com/speaker_Ramalinga_Reddy_Kotapati) (Infineon Technologies), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Ramalinga_Reddy_Kotapati_chip_technology
 
 Video: https://www.youtube.com/watch?v=fs3lNnFNrS0
 
 ## Abstract
 
 Explore the game-changing transition from FinFET to Gate-All-Around (GAA) technology! Discover how GAA unlocks transformative gains in power, performance, and chip density, revolutionizing AI, IoT, and HPC. Dive into cutting-edge EDA tools, AI-driven workflows
+
+## How to cite this talk
+
+Ramalinga Reddy Kotapati, "Revolutionizing Physical Design: Unlocking the Potential of FinFET to Gate-All-Around Technologies for Next-Gen Chips", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Ramalinga_Reddy_Kotapati_chip_technology
 
 ## Transcript
 

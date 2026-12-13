@@ -1,12 +1,16 @@
 # Streamlining AI Infrastructure for Enterprises: Virtualized GPUs for Scalable, Cost-Efficient AI Solutions
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Venkatachala Nivas Chainuru](https://www.conf42.com/speaker_Venkatachala_Nivas_Chainuru) (California State University Northridge). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Venkatachala_Nivas_Chainuru_streamlining_ai_infrastructure
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Venkatachala Nivas Chainuru](https://www.conf42.com/speaker_Venkatachala_Nivas_Chainuru) (California State University Northridge), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Venkatachala_Nivas_Chainuru_streamlining_ai_infrastructure
 
 Video: https://www.youtube.com/watch?v=OA0VyIVwCDg
 
 ## Abstract
 
 Unlock AI's full potential with virtualized GPU tech! Dell, VMware, and NVIDIA are transforming enterprise AI, delivering 3.9x better performance, cutting costs by 40%, and speeding up deployment, empowering organizations to scale AI solutions efficiently.
+
+## How to cite this talk
+
+Venkatachala Nivas Chainuru, "Streamlining AI Infrastructure for Enterprises: Virtualized GPUs for Scalable, Cost-Efficient AI Solutions", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Venkatachala_Nivas_Chainuru_streamlining_ai_infrastructure
 
 ## Transcript
 

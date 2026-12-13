@@ -1,12 +1,16 @@
 # Network Incidents: What to Know Before the Chaos Strikes!
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Maksim Kupriianov](https://www.conf42.com/speaker_Maksim_Kupriianov) (Production Engineer @ Meta). Page: https://www.conf42.com/Incident_Management_2024_Maksim_Kupriianov_solving_network_incidents
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Maksim Kupriianov](https://www.conf42.com/speaker_Maksim_Kupriianov) (Production Engineer @ Meta), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Maksim_Kupriianov_solving_network_incidents
 
 Video: https://www.youtube.com/watch?v=sOQPuBzefIU
 
 ## Abstract
 
 I’d like to share some insights on how to better prepare for and manage incidents arising from network infrastructure issues. Network-related disruptions often trigger a cascade of service outages, making them challenging to troubleshoot and resolve. These situations can be confusing and time-consuming, especially when you lose access to critical monitoring and diagnostic tools, or even to all services simultaneously. While there's no one-size-fits-all solution, there are several key strategies that can help minimize the impact of such incidents, both in preparation and during the event itself.
+
+## How to cite this talk
+
+Maksim Kupriianov, "Network Incidents: What to Know Before the Chaos Strikes!", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Maksim_Kupriianov_solving_network_incidents
 
 ## Transcript
 

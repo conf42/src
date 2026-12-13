@@ -1,6 +1,6 @@
 # Navigating SRE/Incident Management
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Shaalmali Raychaudhury](https://www.conf42.com/speaker_Shaalmali_Raychaudhury) (SRE @ PayPal). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Shaalmali_Raychaudhury_navigating_sre_incident
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Shaalmali Raychaudhury](https://www.conf42.com/speaker_Shaalmali_Raychaudhury) (SRE @ PayPal), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Shaalmali_Raychaudhury_navigating_sre_incident
 
 Video: https://www.youtube.com/watch?v=RcHb1TkmPBk
 
@@ -11,6 +11,10 @@ Handling critical incident bridges
 Managing difficult clients in stressed situations
 Understanding how SRE roles vary across organizations,how to adapt
 Bringing awareness to what SRE encompasses in various environments
+
+## How to cite this talk
+
+Shaalmali Raychaudhury, "Navigating SRE/Incident Management", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Shaalmali_Raychaudhury_navigating_sre_incident
 
 ## Transcript
 

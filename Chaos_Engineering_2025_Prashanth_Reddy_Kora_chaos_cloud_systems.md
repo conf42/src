@@ -1,12 +1,16 @@
 # Harnessing Chaos Engineering for Scalable, Cost-Efficient, and Secure Cloud Database Systems
 
-A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Prashanth Reddy Kora](https://www.conf42.com/speaker_Prashanth_Reddy_Kora) (Cloud Database Engineer @ Centene Corporation). Page: https://www.conf42.com/Chaos_Engineering_2025_Prashanth_Reddy_Kora_chaos_cloud_systems
+A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Prashanth Reddy Kora](https://www.conf42.com/speaker_Prashanth_Reddy_Kora) (Cloud Database Engineer @ Centene Corporation), February 20 2025. Page: https://www.conf42.com/Chaos_Engineering_2025_Prashanth_Reddy_Kora_chaos_cloud_systems
 
 Video: https://www.youtube.com/watch?v=l_GiRFT_aD0
 
 ## Abstract
 
 Discover how chaos engineering can supercharge cloud database systems! Learn to build scalable and secure solutions by simulating failures and stress testing in real-time. Uncover key strategies for optimizing performance, reducing downtime, and mastering cloud DBMS resilience for the future.
+
+## How to cite this talk
+
+Prashanth Reddy Kora, "Harnessing Chaos Engineering for Scalable, Cost-Efficient, and Secure Cloud Database Systems", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Prashanth_Reddy_Kora_chaos_cloud_systems
 
 ## Transcript
 

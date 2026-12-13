@@ -1,6 +1,6 @@
 # Ephemeral Environments 101
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Natalie Lunbeck](https://www.conf42.com/speaker_Natalie_Lunbeck) (Software Engineer @ Shipyard). Page: https://www.conf42.com/Cloud_Native_2024_Natalie_Lunbeck_ephemeral_environments
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Natalie Lunbeck](https://www.conf42.com/speaker_Natalie_Lunbeck) (Software Engineer @ Shipyard), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Natalie_Lunbeck_ephemeral_environments
 
 Video: https://www.youtube.com/watch?v=um4Vh8DPhKM
 
@@ -17,6 +17,10 @@ Ephemeral environments are becoming a necessity in the SDLC. Here's the gist: yo
 - In a perfect world, ephemeral environments should integrate into your dev workflow pretty seamlessly with no overhead. They should promote collaboration, especially across teams that don't normally get to work together this easily. One of their biggest use cases is for testing, both user and automated testing.
 
 - Well, thank you again and I hope you enjoy the rest of comp 42 cloud native. There are some great talks coming up and I know you won't be disappointed. All right, have a wonderful rest of your day. Bye.
+
+## How to cite this talk
+
+Natalie Lunbeck, "Ephemeral Environments 101", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Natalie_Lunbeck_ephemeral_environments
 
 ## Transcript
 

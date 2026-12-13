@@ -1,6 +1,6 @@
 # When the Fixer Breaks: Failure-Mode Thinking for Autonomous IT Operations Agents
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Madhu Chenna](https://www.conf42.com/speaker_Madhu_Chenna) (Senior Manager @ Electronic Arts). Page: https://www.conf42.com/Chaos_Engineering_2026_Madhu_Chenna_agents_autonomous_operations
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Madhu Chenna](https://www.conf42.com/speaker_Madhu_Chenna) (Senior Manager @ Electronic Arts), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Madhu_Chenna_agents_autonomous_operations
 
 Video: https://www.youtube.com/watch?v=xwi3fZvN5GA
 
@@ -16,6 +16,10 @@ This talk uses the Autonomous Digital Operations Framework (ADOF), a conceptual 
 - How a five-level maturity model limits the impact radius of agent errors while autonomy grows
 
 ADOF is proposed for future validation. Viewers will leave with a practical checklist of failure modes to test before giving AI agents operational authority.
+
+## How to cite this talk
+
+Madhu Chenna, "When the Fixer Breaks: Failure-Mode Thinking for Autonomous IT Operations Agents", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Madhu_Chenna_agents_autonomous_operations
 
 ## Transcript
 

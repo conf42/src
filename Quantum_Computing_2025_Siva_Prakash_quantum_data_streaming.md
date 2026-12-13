@@ -1,12 +1,16 @@
 # Quantum-Enhanced Real-Time Data Streaming and Feature Stores for Ultra-Low-Latency Financial Applications
 
-A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Siva Prakash](https://www.conf42.com/speaker_Siva_Prakash) (Bharathidasan University). Page: https://www.conf42.com/Quantum_Computing_2025_Siva_Prakash_quantum_data_streaming
+A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Siva Prakash](https://www.conf42.com/speaker_Siva_Prakash) (Bharathidasan University), June 19 2025. Page: https://www.conf42.com/Quantum_Computing_2025_Siva_Prakash_quantum_data_streaming
 
 Video: https://www.youtube.com/watch?v=uA_MHXsupt4
 
 ## Abstract
 
 Discover how quantum computing is revolutionizing financial technology through ultra-low-latency data streams and feature stores. Learn practical techniques to achieve quantum advantage in trading, fraud detection, and personalized recommendations—potentially saving millions per microsecond.
+
+## How to cite this talk
+
+Siva Prakash, "Quantum-Enhanced Real-Time Data Streaming and Feature Stores for Ultra-Low-Latency Financial Applications", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Siva_Prakash_quantum_data_streaming
 
 ## Transcript
 

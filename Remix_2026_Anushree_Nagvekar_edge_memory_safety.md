@@ -1,12 +1,16 @@
 # Building the Edge AI Revolution with Rust: Zero-Cost Abstractions Meet Real-World Performance
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Anushree Nagvekar](https://www.conf42.com/speaker_Anushree_Nagvekar) (Anushree Nagvekar @ AEye Inc). Page: https://www.conf42.com/Remix_2026_Anushree_Nagvekar_edge_memory_safety
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Anushree Nagvekar](https://www.conf42.com/speaker_Anushree_Nagvekar) (Anushree Nagvekar @ AEye Inc), August 20 2026. Page: https://www.conf42.com/Remix_2026_Anushree_Nagvekar_edge_memory_safety
 
 Video: https://www.youtube.com/watch?v=2DiY2pVybmo
 
 ## Abstract
 
 Rust + Edge AI = Game Changer! See how zero-cost abstractions deliver 92% faster inference, 99.997% uptime, and memory safety that C++ can't match. Real autonomous vehicle code, live benchmarks, and the crates powering tomorrow's intelligent devices. The future runs on Rust!
+
+## How to cite this talk
+
+Anushree Nagvekar, "Building the Edge AI Revolution with Rust: Zero-Cost Abstractions Meet Real-World Performance", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Anushree_Nagvekar_edge_memory_safety
 
 ## Transcript
 

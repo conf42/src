@@ -1,12 +1,16 @@
 # Prompt-Ready Data: Optimizing SQL Infrastructure for LLM Workloads in Hybrid Environments
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Siva Kumar Raju Bhupathiraju](https://www.conf42.com/speaker_Siva_Kumar_Raju_Bhupathiraju) (Principal Database Administrator @ Paycor). Page: https://www.conf42.com/Prompt_Engineering_2025_Siva_Kumar_Raju_Bhupathiraju_sql_infrastructure_hybrid
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Siva Kumar Raju Bhupathiraju](https://www.conf42.com/speaker_Siva_Kumar_Raju_Bhupathiraju) (Principal Database Administrator @ Paycor), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Siva_Kumar_Raju_Bhupathiraju_sql_infrastructure_hybrid
 
 Video: https://www.youtube.com/watch?v=8Xk9igDeQuk
 
 ## Abstract
 
 Learn how to modernize your SQL backend to power AI and LLM-driven apps. Discover how Azure SQL MI and MI Link deliver scalable, observable, prompt-ready infrastructure for hybrid environments with optimized performance and real-time data flow.
+
+## How to cite this talk
+
+Siva Kumar Raju Bhupathiraju, "Prompt-Ready Data: Optimizing SQL Infrastructure for LLM Workloads in Hybrid Environments", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Siva_Kumar_Raju_Bhupathiraju_sql_infrastructure_hybrid
 
 ## Transcript
 

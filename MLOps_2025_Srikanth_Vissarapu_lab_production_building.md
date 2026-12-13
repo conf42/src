@@ -1,12 +1,16 @@
 # From Lab to Production: Building Scalable MLOps Pipelines That Actually Work - A Data-Driven Blueprint for ML Success
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Srikanth Vissarapu](https://www.conf42.com/speaker_Srikanth_Vissarapu) (Meta US). Page: https://www.conf42.com/MLOps_2025_Srikanth_Vissarapu_lab_production_building
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Srikanth Vissarapu](https://www.conf42.com/speaker_Srikanth_Vissarapu) (Meta US), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Srikanth_Vissarapu_lab_production_building
 
 Video: https://www.youtube.com/watch?v=uP_yiHTPOL8
 
 ## Abstract
 
 87% of ML projects fail to reach production. Discover proven frameworks that help Fortune 500 companies deploy models 5x faster with 60% higher performance. Get actionable MLOps pipelines and governance templates you can implement today. Transform your ML experiments into production winners
+
+## How to cite this talk
+
+Srikanth Vissarapu, "From Lab to Production: Building Scalable MLOps Pipelines That Actually Work - A Data-Driven Blueprint for ML Success", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Srikanth_Vissarapu_lab_production_building
 
 ## Transcript
 

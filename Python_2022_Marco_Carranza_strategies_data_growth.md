@@ -1,6 +1,6 @@
 # Strategies for working with data as it grows
 
-A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Marco Carranza](https://www.conf42.com/speaker_Marco_Carranza) (Co-founder @ Teamcore Tech). Page: https://www.conf42.com/Python_2022_Marco_Carranza_strategies_data_growth
+A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Marco Carranza](https://www.conf42.com/speaker_Marco_Carranza) (Co-founder @ Teamcore Tech), January 27 2022. Page: https://www.conf42.com/Python_2022_Marco_Carranza_strategies_data_growth
 
 Video: https://www.youtube.com/watch?v=f4xMh2gWY-g
 
@@ -29,6 +29,10 @@ Outline
 - Data is getting bigger and bigger, making it almost impossible to process it in regular desktop machines. In this talk, we will show you multiple strategies to process data locally and review some alternative tools that could help us to process large data sets using a distributed environment.
 
 - Vertical scaling is the ability to increase the capacity of existing hardware or software. horizontal scaling involves adding machines to the pool of existing resources. Speeding up pandas with Modin is a multi process data frame library with an identical API to pandas.
+
+## How to cite this talk
+
+Marco Carranza, "Strategies for working with data as it grows", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Marco_Carranza_strategies_data_growth
 
 ## Transcript
 

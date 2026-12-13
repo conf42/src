@@ -1,6 +1,6 @@
 # The Evolution of Microservices Architecture in Cloud-Native Systems
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Muhammad Rizwan](https://www.conf42.com/speaker_Muhammad_Rizwan) (Software Engineer @ Procode). Page: https://www.conf42.com/Cloud_Native_2025_Muhammad_Rizwan_eventdriven_architecture_resilience
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Muhammad Rizwan](https://www.conf42.com/speaker_Muhammad_Rizwan) (Software Engineer @ Procode), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Muhammad_Rizwan_eventdriven_architecture_resilience
 
 Video: https://www.youtube.com/watch?v=yEpiiUrOUSU
 
@@ -9,6 +9,10 @@ Video: https://www.youtube.com/watch?v=yEpiiUrOUSU
 A deep dive into designing, deploying, and managing microservices in cloud-native environments.
 
 This session will cover the journey from monolithic to microservices, best practices in cloud-native deployments, key architectural principles, and real-world case studies—offering a fresh and highly relevant perspective for the conference audience.
+
+## How to cite this talk
+
+Muhammad Rizwan, "The Evolution of Microservices Architecture in Cloud-Native Systems", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Muhammad_Rizwan_eventdriven_architecture_resilience
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Encrypting Your Way to Safety: Data Security in Kubernetes
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Victor Onyenagubom](https://www.conf42.com/speaker_Victor_Onyenagubom) (Lecturer in Cybersecurity @ Teesside University). Page: https://www.conf42.com/Kube_Native_2024_Victor_Onyenagubom_data_security_encryption_kubernetes
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Victor Onyenagubom](https://www.conf42.com/speaker_Victor_Onyenagubom) (Lecturer in Cybersecurity @ Teesside University), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Victor_Onyenagubom_data_security_encryption_kubernetes
 
 Video: https://www.youtube.com/watch?v=5AkZBFEsAnI
 
 ## Abstract
 
 Unlock the secrets to safeguarding your data in Kubernetes! Join me for an exhilarating dive into encryption techniques, secure storage solutions, and cutting-edge practices to protect data at rest and in transit. Discover how to fortify your Kubernetes clusters against breaches.
+
+## How to cite this talk
+
+Victor Onyenagubom, "Encrypting Your Way to Safety: Data Security in Kubernetes", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Victor_Onyenagubom_data_security_encryption_kubernetes
 
 ## Transcript
 

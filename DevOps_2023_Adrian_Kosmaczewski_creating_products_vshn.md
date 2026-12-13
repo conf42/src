@@ -1,6 +1,6 @@
 # Creating Products through DevOps: The Story of VSHN
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Adrian Kosmaczewski](https://www.conf42.com/speaker_Adrian_Kosmaczewski) (Developer Relations @ VSHN AG). Page: https://www.conf42.com/DevOps_2023_Adrian_Kosmaczewski_creating_products_vshn
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Adrian Kosmaczewski](https://www.conf42.com/speaker_Adrian_Kosmaczewski) (Developer Relations @ VSHN AG), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Adrian_Kosmaczewski_creating_products_vshn
 
 Video: https://www.youtube.com/watch?v=k62u_Adl0jE
 
@@ -21,6 +21,10 @@ Since 2014, our slogan at VSHN has been _The DevOps Company_. Following that eth
 - Abu cloud is not and will never be finished right? It is a product that changes continuously, sometimes in small ways and sometimes in bigger ones. We realized that in our preparation we have not designed our cpu request pricing properly. We rectified our policies openly and communicated clearly with our customers.
 
 - Team that built Appuio Cloud is called Aldebaran. Trust is the key ingredient for an asynchronous work culture. Can other organizations use a similar process to create a product? Yes, but with a few caveats.
+
+## How to cite this talk
+
+Adrian Kosmaczewski, "Creating Products through DevOps: The Story of VSHN", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Adrian_Kosmaczewski_creating_products_vshn
 
 ## Transcript
 

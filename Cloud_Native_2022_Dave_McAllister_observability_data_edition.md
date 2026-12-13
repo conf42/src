@@ -1,6 +1,6 @@
 # Rules of Observability: The Data Edition
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Dave McAllister](https://www.conf42.com/speaker_Dave_McAllister) (Senior OSS Technical Evangelist @ NGINX). Page: https://www.conf42.com/Cloud_Native_2022_Dave_McAllister_observability_data_edition
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Dave McAllister](https://www.conf42.com/speaker_Dave_McAllister) (Senior OSS Technical Evangelist @ NGINX), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Dave_McAllister_observability_data_edition
 
 Video: https://www.youtube.com/watch?v=rltT5BiKyP8
 
@@ -31,6 +31,10 @@ Join us to learn the rules you should understand with your approach to observabi
 - Aggregation and analysis can actually skew our precision and accuracy categories. There's a trade off between granularity, data resolution, porting resolution that you need to consider. The finer your granularity is, the more you can have potential precision.
 
 - Most of what we do for the observability and monitoring space is be predictive on alerts, safety too. But predictions are data intensive. Precision and accuracy. Can you trust the data? And is the data telling you the truth?
+
+## How to cite this talk
+
+Dave McAllister, "Rules of Observability: The Data Edition", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Dave_McAllister_observability_data_edition
 
 ## Transcript
 

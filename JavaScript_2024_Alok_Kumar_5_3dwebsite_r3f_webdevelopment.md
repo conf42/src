@@ -1,12 +1,16 @@
 # 3D-fying Your Website Using R3F
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Alok Kumar](https://www.conf42.com/speaker_Alok_Kumar) (Software Engineer @ UtkalLabs). Page: https://www.conf42.com/JavaScript_2024_Alok_Kumar_5_3dwebsite_r3f_webdevelopment
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Alok Kumar](https://www.conf42.com/speaker_Alok_Kumar) (Software Engineer @ UtkalLabs), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Alok_Kumar_5_3dwebsite_r3f_webdevelopment
 
 Video: https://www.youtube.com/watch?v=WpLtUz5Mqz8
 
 ## Abstract
 
 Transform your website with dazzling 3D visuals using React Three Fiber (R3F)! Discover how to effortlessly blend Three.js with React to create immersive web experiences. From setup to deployment, this talk will guide you through building stunning 3D scenes that captivate and engage users.
+
+## How to cite this talk
+
+Alok Kumar, "3D-fying Your Website Using R3F", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Alok_Kumar_5_3dwebsite_r3f_webdevelopment
 
 ## Transcript
 

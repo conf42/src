@@ -1,12 +1,16 @@
 # AI Meets ML: Transforming Financial Decision Intelligence Through Advanced Neural Networks
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Swapna Anugu](https://www.conf42.com/speaker_Swapna_Anugu) (AI-Driven Cloud Data Lead | Data Scientist | AI/ML @ Manasi Information Technologies). Page: https://www.conf42.com/Machine_Learning_2025_Swapna_Anugu_networks_intelligence_financial
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Swapna Anugu](https://www.conf42.com/speaker_Swapna_Anugu) (AI-Driven Cloud Data Lead | Data Scientist | AI/ML @ Manasi Information Technologies), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Swapna_Anugu_networks_intelligence_financial
 
 Video: https://www.youtube.com/watch?v=rnXoYXEqHbA
 
 ## Abstract
 
 Discover how AI/ML fusion is revolutionizing finance with 300% faster risk detection and billions saved in fraud prevention. Learn to deploy these technologies for superior returns and competitive advantage in today's volatile markets.
+
+## How to cite this talk
+
+Swapna Anugu, "AI Meets ML: Transforming Financial Decision Intelligence Through Advanced Neural Networks", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Swapna_Anugu_networks_intelligence_financial
 
 ## Transcript
 

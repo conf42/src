@@ -1,6 +1,6 @@
 # How to move fast without breaking things!
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Sinan Kucukkoseler](https://www.conf42.com/speaker_Sinan_Kucukkoseler) (Senior Software Engineer @ Shopify). Page: https://www.conf42.com/DevOps_2023_Sinan_Kucukkoseler_move_fast_without_breaking_things
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Sinan Kucukkoseler](https://www.conf42.com/speaker_Sinan_Kucukkoseler) (Senior Software Engineer @ Shopify), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Sinan_Kucukkoseler_move_fast_without_breaking_things
 
 Video: https://www.youtube.com/watch?v=7vR1PkEUtfg
 
@@ -40,6 +40,10 @@ You will take away techniques and concepts to apply on your next big challenge. 
 -  edit while you build. We should have observability from day one and alerting as well included into this. Performance testing is great for this. Put your system under high load, high stress. If the performance is something critical for you, start testing early.
 
 - You can apply to your day to day job. Reach out to me in my email or via LinkedIn. I hope you enjoyed it. Really happy for the chance and hope to hear from you.
+
+## How to cite this talk
+
+Sinan Kucukkoseler, "How to move fast without breaking things!", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Sinan_Kucukkoseler_move_fast_without_breaking_things
 
 ## Transcript
 

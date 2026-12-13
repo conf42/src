@@ -1,6 +1,6 @@
 # Leveraging AI-Powered Predictive Analytics to Optimize Enterprise Database Performance
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Solomon Chigurupati](https://www.conf42.com/speaker_Solomon_Chigurupati) (Senior Oracle Database Administrator). Page: https://www.conf42.com/Machine_Learning_2025_Solomon_Chigurupati_analytics_database_performance
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Solomon Chigurupati](https://www.conf42.com/speaker_Solomon_Chigurupati) (Senior Oracle Database Administrator), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Solomon_Chigurupati_analytics_database_performance
 
 Video: https://www.youtube.com/watch?v=HwsF4gI5B3o
 
@@ -13,6 +13,10 @@ The AI framework integrates explainable AI (XAI) techniques to provide database 
 Furthermore, predictive models provide 97% accuracy in resource allocation forecasting, which proactively addresses potential bottlenecks, reducing incidents before they affect business operations.
 The synergy between AI and DBAs fosters a collaborative approach, where AI automates routine tasks while humans focus on strategic decisions. This framework has demonstrated a 45% reduction in total cost of ownership for database infrastructure, enabling businesses to achieve operational resilience and improved performance, even during periods of high demand.
 This presentation will explore the integration of AI into database optimization and its transformative impact on enterprise performance management, highlighting the business value, enhanced decision-making, and cost-efficiency it offers to organizations.
+
+## How to cite this talk
+
+Solomon Chigurupati, "Leveraging AI-Powered Predictive Analytics to Optimize Enterprise Database Performance", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Solomon_Chigurupati_analytics_database_performance
 
 ## Transcript
 

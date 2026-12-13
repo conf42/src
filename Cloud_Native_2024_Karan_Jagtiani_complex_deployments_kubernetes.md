@@ -1,6 +1,6 @@
 # The Art of Complex Deployments in Kubernetes Using Argo Rollouts
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Karan Jagtiani](https://www.conf42.com/speaker_Karan_Jagtiani) (Software Engineer @ Storylane). Page: https://www.conf42.com/Cloud_Native_2024_Karan_Jagtiani_complex_deployments_kubernetes
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Karan Jagtiani](https://www.conf42.com/speaker_Karan_Jagtiani) (Software Engineer @ Storylane), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Karan_Jagtiani_complex_deployments_kubernetes
 
 Video: https://www.youtube.com/watch?v=toViG9WCtSE
 
@@ -29,6 +29,10 @@ Dive into the world of Kubernetes as we unravel the secrets of complex deploymen
 - Your deployments strategy should allow you to rigorously test your applications in a live environment. Here are some of the common challenges and pitfalls while implementing zero downtime deployment strategies. Be mindful of all of these common pitfalls and challenges so that your entire process and your life is a lot smoother.
 
 - So we are done with the session. If you want to connect with me you can find all of my links present on the screen right now. And also I have made the project that we used in the demo part of this session available on GitHub for you to access and use. I hope that you enjoyed this session.
+
+## How to cite this talk
+
+Karan Jagtiani, "The Art of Complex Deployments in Kubernetes Using Argo Rollouts", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Karan_Jagtiani_complex_deployments_kubernetes
 
 ## Transcript
 

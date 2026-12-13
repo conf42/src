@@ -1,6 +1,6 @@
 # A/B testing platform at scale
 
-A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Riteek Srivastava](https://www.conf42.com/speaker_Riteek_Srivastava) (Lead Software Engineer @ Gojek Tech). Page: https://www.conf42.com/Chaos_Engineering_2023_Riteek_Srivastava_ab_testing_platform_at_scale
+A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Riteek Srivastava](https://www.conf42.com/speaker_Riteek_Srivastava) (Lead Software Engineer @ Gojek Tech), February 16 2023. Page: https://www.conf42.com/Chaos_Engineering_2023_Riteek_Srivastava_ab_testing_platform_at_scale
 
 Video: https://www.youtube.com/watch?v=PqhRGgZMgn0
 
@@ -34,6 +34,10 @@ Learning for audiences:
 - Every year Litmus is receiving a new scale. We adopted a sidecar pattern to optimize the latency. By doing sidecar, if you are running the sidecars on the client server, you are distributing the resources. It is designed with the availability and consistency.
 
 - So this brings us to the last section of the talk. Basically how the throughput and response times look like right now. Currently we are focusing mostly on the building analytics systems. Please reach out to me on Twitter or LinkedIn for any questions you have.
+
+## How to cite this talk
+
+Riteek Srivastava, "A/B testing platform at scale", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Riteek_Srivastava_ab_testing_platform_at_scale
 
 ## Transcript
 

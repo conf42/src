@@ -1,6 +1,6 @@
 # Accessibility Testing 101
 
-A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Erissa Duvall](https://www.conf42.com/speaker_Erissa_Duvall) (Accessibility Engineer @ CVS Health). Page: https://www.conf42.com/Kube_Native_2023_Erissa_Duvall_accessibility_testing_101
+A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Erissa Duvall](https://www.conf42.com/speaker_Erissa_Duvall) (Accessibility Engineer @ CVS Health), September 28 2023. Page: https://www.conf42.com/Kube_Native_2023_Erissa_Duvall_accessibility_testing_101
 
 Video: https://www.youtube.com/watch?v=ZTxBUi5YBX4
 
@@ -33,6 +33,10 @@ Accessibility is important to better ensure your content is accessible and welco
 - Lighthouse is the automated testing tool that is available within Chromium based browsers like Google Chrome or the new Microsoft soft edge. It gives you options to highlight, do color contrast checks, tab stops, landmarks. And we also have accessibility insights. Can be helpful for developers who may not have as much accessibility testing experience.
 
 - Andy was developed by the Social Security Administration and is used for section 508 compliance testing. You can find all kinds of these bookmarklets. There are all the different desktop applications, bookmarklets and more that I covered during this presentation today.
+
+## How to cite this talk
+
+Erissa Duvall, "Accessibility Testing 101", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Erissa_Duvall_accessibility_testing_101
 
 ## Transcript
 

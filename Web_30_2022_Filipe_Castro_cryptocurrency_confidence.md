@@ -1,6 +1,6 @@
 # Accepting cryptocurrency with confidence today
 
-A talk at [Conf42 Web 3.0 2022](https://www.conf42.com/web2022) by [Filipe Castro](https://www.conf42.com/speaker_Filipe_Castro) (Founder & Special Projects Director @ Utrust). Page: https://www.conf42.com/Web_30_2022_Filipe_Castro_cryptocurrency_confidence
+A talk at [Conf42 Web 3.0 2022](https://www.conf42.com/web2022) by [Filipe Castro](https://www.conf42.com/speaker_Filipe_Castro) (Founder & Special Projects Director @ Utrust), December 15 2022. Page: https://www.conf42.com/Web_30_2022_Filipe_Castro_cryptocurrency_confidence
 
 Video: https://www.youtube.com/watch?v=EQyN5URz7ak
 
@@ -13,6 +13,10 @@ With blockchain technology and cryptocurrencies increasing in adoption and matur
 - UTrust's mission is to democratize access to new digital money, making it easy for any business to access and accept. With blockchain technology, it is possible for users to have direct custody of their own assets. Philippe explains how businesses can start in cryptocurrency with confidence.
 
 - While digital assets are based upon blockchain technology, there are different types of assets with varying degrees of openness, different use cases, value and properties. Almost 32% of SMEs in the US accept cryptocurrency and this number is trending. UTrust is the gateway to this market.
+
+## How to cite this talk
+
+Filipe Castro, "Accepting cryptocurrency with confidence today", Conf42 Web 3.0 2022, December 15 2022. https://www.conf42.com/Web_30_2022_Filipe_Castro_cryptocurrency_confidence
 
 ## Transcript
 

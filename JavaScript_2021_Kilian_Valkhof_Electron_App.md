@@ -1,6 +1,6 @@
 # Make Your Electron App Feel at Home Everywhere
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Kilian Valkhof](https://www.conf42.com/speaker_Kilian_Valkhof) (Author @ Polypane). Page: https://www.conf42.com/JavaScript_2021_Kilian_Valkhof_Electron_App
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Kilian Valkhof](https://www.conf42.com/speaker_Kilian_Valkhof) (Author @ Polypane), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Kilian_Valkhof_Electron_App
 
 Video: https://www.youtube.com/watch?v=p4PyzDzppiY
 
@@ -19,6 +19,10 @@ Kilian takes you through the process of making your app feel at home on all thre
 - On Windows and Linux the window is the application. On Mac, however, you need to keep your app running even if there is no main window. Two important things are remembering window positions and remembering last opened folders.
 
 - Building a crossplatform app that feels great everywhere doesn't require conforming to the platform UI. Use the right keyboard, shortcuts command for Mac and control for Windows and Linux. Keep your memory leaks under control. These are all the ingredients to make app field at home on all platforms.
+
+## How to cite this talk
+
+Kilian Valkhof, "Make Your Electron App Feel at Home Everywhere", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Kilian_Valkhof_Electron_App
 
 ## Transcript
 

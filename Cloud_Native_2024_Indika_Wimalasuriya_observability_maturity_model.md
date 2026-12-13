@@ -1,6 +1,6 @@
 # Observability Maturity Model for AWS – From Reactive to Autonomous
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Indika Wimalasuriya](https://www.conf42.com/speaker_Indika_Wimalasuriya) (Senior Systems Engineering Manager @ Virtusa). Page: https://www.conf42.com/Cloud_Native_2024_Indika_Wimalasuriya_observability_maturity_model
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Indika Wimalasuriya](https://www.conf42.com/speaker_Indika_Wimalasuriya) (Senior Systems Engineering Manager @ Virtusa), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Indika_Wimalasuriya_observability_maturity_model
 
 Video: https://www.youtube.com/watch?v=rmdzhO9paZ4
 
@@ -27,6 +27,10 @@ Embark on a transformative journey from Reactive to Autonomous Observability in 
 - It's very important you clearly define your goals, how to measure your customer experience. The more you are going from reactive to autonomous, you should be able to achieve your service level objectives. Ensure that all your data observability telemetry data are centralized. And finally, so where the cloud native observability is heading.
 
 - And finally, my prediction for this year. Dynatrace, Datadoc, new relic are the top three. And we have Amazon Web services, also a leading contender and in the challengers category. There's a great line of speakers who are going to speak part of Cloud Native 2024.
+
+## How to cite this talk
+
+Indika Wimalasuriya, "Observability Maturity Model for AWS – From Reactive to Autonomous", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Indika_Wimalasuriya_observability_maturity_model
 
 ## Transcript
 

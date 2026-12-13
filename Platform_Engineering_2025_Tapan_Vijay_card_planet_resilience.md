@@ -1,12 +1,16 @@
 # Building Planet-Scale Payment Platforms: Engineering Resilience in Global Card Processing Infrastructure
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Tapan Vijay](https://www.conf42.com/speaker_Tapan_Vijay) (Head of Payment Engine & Gateway @ Meta). Page: https://www.conf42.com/Platform_Engineering_2025_Tapan_Vijay_card_planet_resilience
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Tapan Vijay](https://www.conf42.com/speaker_Tapan_Vijay) (Head of Payment Engine & Gateway @ Meta), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Tapan_Vijay_card_planet_resilience
 
 Video: https://www.youtube.com/watch?v=vIxzY2LSj6Q
 
 ## Abstract
 
 Discover the distributed systems, real-time ML, and zero-downtime strategies that power global payment platforms. Learn battle-tested patterns for building planet-scale infrastructure that processes money at light speed.
+
+## How to cite this talk
+
+Tapan Vijay, "Building Planet-Scale Payment Platforms: Engineering Resilience in Global Card Processing Infrastructure", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Tapan_Vijay_card_planet_resilience
 
 ## Transcript
 

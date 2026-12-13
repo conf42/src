@@ -1,12 +1,16 @@
 # Security and auditing tools in Large Language Models (LLM)
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Jose Manuel Ortega](https://www.conf42.com/speaker_Jose_Manuel_Ortega) (Freelance Backend Developer). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Jose_Manuel_Ortega_security_auditing_tools
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Jose Manuel Ortega](https://www.conf42.com/speaker_Jose_Manuel_Ortega) (Freelance Backend Developer), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Jose_Manuel_Ortega_security_auditing_tools
 
 Video: https://www.youtube.com/watch?v=TA7vN_AvIuM
 
 ## Abstract
 
 LLMs (Large Language Models) are a class of artificial intelligence (AI) models that have revolutionized the way machines interpret and generate human language. Security and auditing are critical issues when dealing with applications based on large language models.
+
+## How to cite this talk
+
+Jose Manuel Ortega, "Security and auditing tools in Large Language Models (LLM)", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Jose_Manuel_Ortega_security_auditing_tools
 
 ## Transcript
 

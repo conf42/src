@@ -1,6 +1,6 @@
 # Cyber Chaos Engineering: How to Implement Security without a Blindfold
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Aaron Rinehart](https://www.conf42.com/speaker_Aaron_Rinehart) (CTO @ Verica) and [David Lavezzo](https://www.conf42.com/speaker_David_Lavezzo) (Director of Cyber Chaos Engineering @ Capital One). Page: https://www.conf42.com/Chaos_Engineering_2021_Aaron_Rinehart_David_Lavezzo_cyber_chaos_engineering
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Aaron Rinehart](https://www.conf42.com/speaker_Aaron_Rinehart) (CTO @ Verica) and [David Lavezzo](https://www.conf42.com/speaker_David_Lavezzo) (Director of Cyber Chaos Engineering @ Capital One), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Aaron_Rinehart_David_Lavezzo_cyber_chaos_engineering
 
 Video: https://www.youtube.com/watch?v=5-nlCxeQUF4
 
@@ -33,6 +33,10 @@ The speed, scale, and complex operations within modern systems make them tremend
 - Gap hunting leads to discovering gaps in understanding like what was missed. Can we go from detection only to prevention, too? Measurement is going to help. Audits become a lot easier when metrics are constantly being generated.
 
 - So here's the link to the security chaos engineering book. Free copy, compliments of Verica. And if you're also interested in chaos engineering, here's a link to both books. Great.
+
+## How to cite this talk
+
+Aaron Rinehart and David Lavezzo, "Cyber Chaos Engineering: How to Implement Security without a Blindfold", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Aaron_Rinehart_David_Lavezzo_cyber_chaos_engineering
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Observability as the Backbone: Building Resilient Distributed Healthcare Systems Through Advanced Monitoring
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Brahmanand Reddy Bhavanam](https://www.conf42.com/speaker_Brahmanand_Reddy_Bhavanam) (Info Way Solutions LLC, USA). Page: https://www.conf42.com/Observability_2025_Brahmanand_Reddy_Bhavanam_healthcare_monitoring_distributed
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Brahmanand Reddy Bhavanam](https://www.conf42.com/speaker_Brahmanand_Reddy_Bhavanam) (Info Way Solutions LLC, USA), June 5 2025. Page: https://www.conf42.com/Observability_2025_Brahmanand_Reddy_Bhavanam_healthcare_monitoring_distributed
 
 Video: https://www.youtube.com/watch?v=G64AInKD8SY
 
 ## Abstract
 
 Discover how next-gen observability transforms healthcare reliability! Learn how cutting-edge techniques reduced troubleshooting time by 67% while maintaining regulatory compliance. I'll reveal practical strategies that correlate system performance with patient outcomes .
+
+## How to cite this talk
+
+Brahmanand Reddy Bhavanam, "Observability as the Backbone: Building Resilient Distributed Healthcare Systems Through Advanced Monitoring", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Brahmanand_Reddy_Bhavanam_healthcare_monitoring_distributed
 
 ## Transcript
 

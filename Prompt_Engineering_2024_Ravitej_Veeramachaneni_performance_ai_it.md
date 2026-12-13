@@ -1,12 +1,16 @@
 # Optimizing IT Performance in Complex Systems: The Role of AI and Prompt Engineering
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Ravitej Veeramachaneni](https://www.conf42.com/speaker_Ravitej_Veeramachaneni) (Principal Software Engineer @ Oracle). Page: https://www.conf42.com/Prompt_Engineering_2024_Ravitej_Veeramachaneni_performance_ai_it
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Ravitej Veeramachaneni](https://www.conf42.com/speaker_Ravitej_Veeramachaneni) (Principal Software Engineer @ Oracle), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Ravitej_Veeramachaneni_performance_ai_it
 
 Video: https://www.youtube.com/watch?v=BSUVXqIM-Hw
 
 ## Abstract
 
 Unlock the power of AI-driven prompt engineering to solve IT's most persistent challenge: performance optimization. Learn how to overcome bottlenecks in complex systems, from cloud to IoT, with cutting-edge AI techniques that accelerate diagnostics and boost efficiency.
+
+## How to cite this talk
+
+Ravitej Veeramachaneni, "Optimizing IT Performance in Complex Systems: The Role of AI and Prompt Engineering", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Ravitej_Veeramachaneni_performance_ai_it
 
 ## Transcript
 

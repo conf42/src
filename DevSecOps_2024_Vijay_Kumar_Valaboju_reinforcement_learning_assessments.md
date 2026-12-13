@@ -1,12 +1,16 @@
 # Leveraging Reinforcement Learning for Adaptive, AI-Driven Security Assessments in DevSecOps
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Vijay Kumar Valaboju](https://www.conf42.com/speaker_Vijay_Kumar_Valaboju) (Senior Software Engineer @ Microsoft). Page: https://www.conf42.com/DevSecOps_2024_Vijay_Kumar_Valaboju_reinforcement_learning_assessments
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Vijay Kumar Valaboju](https://www.conf42.com/speaker_Vijay_Kumar_Valaboju) (Senior Software Engineer @ Microsoft), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Vijay_Kumar_Valaboju_reinforcement_learning_assessments
 
 Video: https://www.youtube.com/watch?v=MPu-kywAhqs
 
 ## Abstract
 
 Discover how Reinforcement Learning is transforming security assessments in DevSecOps! Learn how AI-driven, adaptive assessments boost engagement, enhance skills retention, and strengthen your team’s defense against emerging threats.
+
+## How to cite this talk
+
+Vijay Kumar Valaboju, "Leveraging Reinforcement Learning for Adaptive, AI-Driven Security Assessments in DevSecOps", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Vijay_Kumar_Valaboju_reinforcement_learning_assessments
 
 ## Transcript
 

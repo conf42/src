@@ -1,12 +1,16 @@
 # Advanced Test Harness Infrastructure for Validating ARM and FPGA-based Systems
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Stefan Raus](https://www.conf42.com/speaker_Stefan_Raus) (DevOps Engineer @ Analog Devices). Page: https://www.conf42.com/DevOps_2025_Stefan_Raus_arm_fpga_testing
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Stefan Raus](https://www.conf42.com/speaker_Stefan_Raus) (DevOps Engineer @ Analog Devices), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Stefan_Raus_arm_fpga_testing
 
 Video: https://www.youtube.com/watch?v=Ic-dToqBe_8
 
 ## Abstract
 
 Delivering quality in the fast-evolving landscape of software and hardware integration requires automated, rigorous, and continuous testing - this is where our innovative test harness comes in. Let's learn how to enhance QA and streamline testing by using both general and custom-built technologies.
+
+## How to cite this talk
+
+Stefan Raus, "Advanced Test Harness Infrastructure for Validating ARM and FPGA-based Systems", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Stefan_Raus_arm_fpga_testing
 
 ## Transcript
 

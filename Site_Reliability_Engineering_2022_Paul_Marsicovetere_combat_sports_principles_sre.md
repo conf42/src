@@ -1,6 +1,6 @@
 # Combat sports principles that apply to Site Reliability Engineering
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Paul Marsicovetere](https://www.conf42.com/speaker_Paul_Marsicovetere) (Senior Cloud Infrastructure Engineer @ Formidable). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Paul_Marsicovetere_combat_sports_principles_sre
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Paul Marsicovetere](https://www.conf42.com/speaker_Paul_Marsicovetere) (Senior Cloud Infrastructure Engineer @ Formidable), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Paul_Marsicovetere_combat_sports_principles_sre
 
 Video: https://www.youtube.com/watch?v=ufTSA8r0LRY
 
@@ -21,6 +21,10 @@ While there are not a lot of obvious overlaps on paper between being in combat s
 - A fight is won or lost based on preparation. For SRE, this translates to preparing for as many possible outcomes as is feasible. Practice game day exercises for disaster recovery so that when an actual outage occurs. Being prepared can also take shape by practicing deployments in lower environments before releasing directly to production.
 
 - The best laid plans for launching a service or product can quickly go awry. Failing tests, incorrect size scaling groups, even expired SSL certificates can all cause incidents. SRE teams need to stay on their toes and stay focused for when they too are metaphorically punched in the face.
+
+## How to cite this talk
+
+Paul Marsicovetere, "Combat sports principles that apply to Site Reliability Engineering", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Paul_Marsicovetere_combat_sports_principles_sre
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Deploying ML solutions with low latency in Python
 
-A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Aditya Lohia](https://www.conf42.com/speaker_Aditya_Lohia) (Machine Learning Engineer @ Tod'Aers). Page: https://www.conf42.com/Machine_Learning_2021_Aditya_Lohia_Deploying_ML_solutions_low_latency
+A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Aditya Lohia](https://www.conf42.com/speaker_Aditya_Lohia) (Machine Learning Engineer @ Tod'Aers), July 29 2021. Page: https://www.conf42.com/Machine_Learning_2021_Aditya_Lohia_Deploying_ML_solutions_low_latency
 
 Video: https://www.youtube.com/watch?v=ovLKssNavS4
 
@@ -22,6 +22,10 @@ The main focus of this talk will be to demonstrate why, where, and how to use Te
 - Tensorrt can process multiple input streams in parallel. It fuses several layers or tensors together. This avoids memory allocation overhead for fast and efficient execution. Here are some of the metrics that I ran using tensorrt.
 
 - Deepstream is a pipeline provided by Nvidia specifically for deep learning solutions and deploying ML solutions. It is a multi scaled framework, multiplatform, scalable framework with TLS security. Can deploy on edge as well as on any cloud.
+
+## How to cite this talk
+
+Aditya Lohia, "Deploying ML solutions with low latency in Python", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Aditya_Lohia_Deploying_ML_solutions_low_latency
 
 ## Transcript
 

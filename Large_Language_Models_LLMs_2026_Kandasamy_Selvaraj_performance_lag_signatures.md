@@ -1,6 +1,6 @@
 # Shift-Left Performance Engineering for RAG and LLM Platforms with CI/CD Performance Signatures
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Kandasamy Selvaraj](https://www.conf42.com/speaker_Kandasamy_Selvaraj) (PRINCIPAL ARCHITECT @ ADP). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Kandasamy_Selvaraj_performance_lag_signatures
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Kandasamy Selvaraj](https://www.conf42.com/speaker_Kandasamy_Selvaraj) (PRINCIPAL ARCHITECT @ ADP), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Kandasamy_Selvaraj_performance_lag_signatures
 
 Video: https://www.youtube.com/watch?v=VUCevl9qYd8
 
@@ -13,6 +13,10 @@ This session presents a practical shift-left performance engineering framework f
 The talk focuses on real implementation patterns: self-service Jenkins pipeline templates for developers, automated quality gates for every commit, live Grafana dashboards for test visibility, and Dynatrace Davis AI for root-cause identification across application, API, database, and infrastructure layers. These practices are especially relevant for LLM and AI platforms, where performance regressions may emerge from orchestration logic, downstream services, vector retrieval layers, or infrastructure contention rather than model inference alone.
 
 A case study from an enterprise microservices environment demonstrates measurable outcomes, including reduced production performance incidents, faster response times, increased automated test frequency, and significantly improved mean time to detect. Attendees will leave with practical guidance for embedding repeatable, data-driven performance validation into CI/CD pipelines and building performance-first engineering practices for AI-era systems.
+
+## How to cite this talk
+
+Kandasamy Selvaraj, "Shift-Left Performance Engineering for RAG and LLM Platforms with CI/CD Performance Signatures", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Kandasamy_Selvaraj_performance_lag_signatures
 
 ## Transcript
 

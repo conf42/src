@@ -1,6 +1,6 @@
 # When Gremlins Play with Cockroaches: A Chaos Experiment
 
-A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Rain Leander](https://www.conf42.com/speaker_Rain_Leander) (Developer Advocate @ Cockroach Labs). Page: https://www.conf42.com/Chaos_Engineering_2022_Rain_Leander_when_gremlins_play_with_cockroaches_a_chaos_experiment
+A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Rain Leander](https://www.conf42.com/speaker_Rain_Leander) (Developer Advocate @ Cockroach Labs), March 10 2022. Page: https://www.conf42.com/Chaos_Engineering_2022_Rain_Leander_when_gremlins_play_with_cockroaches_a_chaos_experiment
 
 Video: https://www.youtube.com/watch?v=8H7fI7RF-3M
 
@@ -15,6 +15,10 @@ Using Chaos Engineering to improve system resilience, Gremlin’s “Failure as 
 - Rain Leander is a developer advocate with chaos engineering. He wanted to see how chaos engineering could be applied to his own projects. He decided to try out Gremlin, a tool that gives real time feedback into distributed systems. Leander wanted to replicate this experiment as cheaply and simply as possible.
 
 - So let's talk about the next steps. I'd like to try those original platforms that I had in mind, Netlify, Bracel, heroku. And then ultimately, ultimately, the next step is to present at Comp 42 chaos Engineering and ask for help.
+
+## How to cite this talk
+
+Rain Leander, "When Gremlins Play with Cockroaches: A Chaos Experiment", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Rain_Leander_when_gremlins_play_with_cockroaches_a_chaos_experiment
 
 ## Transcript
 

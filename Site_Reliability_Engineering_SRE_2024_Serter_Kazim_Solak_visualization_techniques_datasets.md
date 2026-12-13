@@ -1,6 +1,6 @@
 # Advanced Visualization Techniques for Complex Data Sets
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Serter Kazim Solak](https://www.conf42.com/speaker_Serter_Kazim_Solak) (Head of Data Warehouse and Data Mining Development @ Yapı Kredi). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Serter_Kazim_Solak_visualization_techniques_datasets
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Serter Kazim Solak](https://www.conf42.com/speaker_Serter_Kazim_Solak) (Head of Data Warehouse and Data Mining Development @ Yapı Kredi), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Serter_Kazim_Solak_visualization_techniques_datasets
 
 Video: https://www.youtube.com/watch?v=Exx3BOZz8MM
 
@@ -21,6 +21,10 @@ Join Serter Kazım Solak as he unveils how bridging data science and engineering
 - There are various sampling techniques suited to different type of data and analyze scores. Once we have our sample, we can use aggregation technique to summarize the data and extract meaningful esis. Another common approach to data reduction is using data clustering and dimensional reduction.
 
 - Data visualization best practices first is your audience. Tailor them to their level of expertise. Right visualization technique is much more important after the audience. Keep your visualization simple and focused avoiding a cluster and unnecessary elements.
+
+## How to cite this talk
+
+Serter Kazim Solak, "Advanced Visualization Techniques for Complex Data Sets", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Serter_Kazim_Solak_visualization_techniques_datasets
 
 ## Transcript
 

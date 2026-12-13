@@ -1,12 +1,16 @@
 # Blockchain-Cloud Integration: Revolutionizing Incident Response in Payment Networks
 
-A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Sai Krishna Gurram](https://www.conf42.com/speaker_Sai_Krishna_Gurram) (Site Reliability Engineer Sr. Consultant Level @ Visa). Page: https://www.conf42.com/Incident_Management_2025_Sai_Krishna_Gurram_blockchain_payments_cloud
+A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Sai Krishna Gurram](https://www.conf42.com/speaker_Sai_Krishna_Gurram) (Site Reliability Engineer Sr. Consultant Level @ Visa), October 2 2025. Page: https://www.conf42.com/Incident_Management_2025_Sai_Krishna_Gurram_blockchain_payments_cloud
 
 Video: https://www.youtube.com/watch?v=e-6DoPUGhfg
 
 ## Abstract
 
 Discover how blockchain transforms incident management in payment systems. Learn proven strategies that reduced our MTTR by 80% and automated response workflows. Real-world insights from processing millions of daily transactions at enterprise scale.
+
+## How to cite this talk
+
+Sai Krishna Gurram, "Blockchain-Cloud Integration: Revolutionizing Incident Response in Payment Networks", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Sai_Krishna_Gurram_blockchain_payments_cloud
 
 ## Transcript
 

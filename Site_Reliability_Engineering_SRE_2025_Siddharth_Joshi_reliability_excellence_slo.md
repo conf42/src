@@ -1,12 +1,16 @@
 # Reliability Excellence with SLO Management Products
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Siddharth Joshi](https://www.conf42.com/speaker_Siddharth_Joshi) (Senior Staff Engineer/Senior DevOps Tech Lead @ Nagarro). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Siddharth_Joshi_reliability_excellence_slo
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Siddharth Joshi](https://www.conf42.com/speaker_Siddharth_Joshi) (Senior Staff Engineer/Senior DevOps Tech Lead @ Nagarro), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Siddharth_Joshi_reliability_excellence_slo
 
 Video: https://www.youtube.com/watch?v=0ctN3zcZN5w
 
 ## Abstract
 
 Reliability Excellence with SLO Management Products which focuses on ensuring system reliability by setting, measuring, and optimizing Service Level Objectives (SLOs). These products help teams proactively monitor performance, reduce downtime, and align reliability with business goals.
+
+## How to cite this talk
+
+Siddharth Joshi, "Reliability Excellence with SLO Management Products", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Siddharth_Joshi_reliability_excellence_slo
 
 ## Transcript
 

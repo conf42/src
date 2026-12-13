@@ -1,6 +1,6 @@
 # When Working JavaScript Breaks: Browser Security Policies in Practice
 
-A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Elena Darevskaya](https://www.conf42.com/speaker_Elena_Darevskaya) (Senior Platform Engineer @ SAP). Page: https://www.conf42.com/DevSecOps_2026_Elena_Darevskaya_csp_browser_javascript
+A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Elena Darevskaya](https://www.conf42.com/speaker_Elena_Darevskaya) (Senior Platform Engineer @ SAP), October 1 2026. Page: https://www.conf42.com/DevSecOps_2026_Elena_Darevskaya_csp_browser_javascript
 
 Video: https://www.youtube.com/watch?v=OD1T6D9jhqo
 
@@ -15,6 +15,10 @@ We’ll look at demos of how browser security policies block eval and blob-based
 Once we've seen how these policies break things, we'll look at how to catch these issues earlier in development. Checking source code and build output can help us find capabilities that will be blocked by security headers, automated testing - demonstrate how our code actually works under browser constraints, and report-only policies - try out security headers without breaking our sites.
 
 The goal is to help developers treat security policies as part of the development process and catch possible issues earlier.
+
+## How to cite this talk
+
+Elena Darevskaya, "When Working JavaScript Breaks: Browser Security Policies in Practice", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Elena_Darevskaya_csp_browser_javascript
 
 ## Transcript
 

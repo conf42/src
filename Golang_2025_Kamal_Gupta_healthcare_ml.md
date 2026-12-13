@@ -1,6 +1,6 @@
 # Building High-Performance Healthcare ML Systems with Go: A Journey from Development to Deployment
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Kamal Gupta](https://www.conf42.com/speaker_Kamal_Gupta) (Software Development Engineer @ Amazon). Page: https://www.conf42.com/Golang_2025_Kamal_Gupta_healthcare_ml
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Kamal Gupta](https://www.conf42.com/speaker_Kamal_Gupta) (Software Development Engineer @ Amazon), April 3 2025. Page: https://www.conf42.com/Golang_2025_Kamal_Gupta_healthcare_ml
 
 Video: https://www.youtube.com/watch?v=dAyWQVTmR2g
 
@@ -15,6 +15,10 @@ The presentation addresses critical implementation challenges, including how we 
 We'll discuss how our Go-based architecture delivered significant economic impact, with our AI-driven clinical decision support systems reducing annual operating costs per facility and decreasing diagnosis time. The results show improved patient outcomes, with medication compliance rates increasing dramatically and hospital readmission rates decreasing substantially for chronic condition patients.
 
 Join us to learn how Go's simplicity, performance, and concurrency model make it an ideal language for building machine learning systems that transform healthcare delivery through quantifiable improvements in diagnostic accuracy, treatment optimization, and operational efficiency.
+
+## How to cite this talk
+
+Kamal Gupta, "Building High-Performance Healthcare ML Systems with Go: A Journey from Development to Deployment", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Kamal_Gupta_healthcare_ml
 
 ## Transcript
 

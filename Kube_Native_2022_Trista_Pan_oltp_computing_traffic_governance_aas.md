@@ -1,6 +1,6 @@
 # Online OLTP computing and traffic governance as a service for true digital transformation
 
-A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Trista Pan](https://www.conf42.com/speaker_Trista_Pan) (Co-Founder & CTO @ SphereEx). Page: https://www.conf42.com/Kube_Native_2022_Trista_Pan_oltp_computing_traffic_governance_aas
+A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Trista Pan](https://www.conf42.com/speaker_Trista_Pan) (Co-Founder & CTO @ SphereEx), October 20 2022. Page: https://www.conf42.com/Kube_Native_2022_Trista_Pan_oltp_computing_traffic_governance_aas
 
 Video: https://www.youtube.com/watch?v=mv3I9V9I2Ls
 
@@ -19,6 +19,10 @@ This talk will focus on providing you with a solution for elastic and secure OLT
 - Sharding Sophia is an ecosystem to transfer any databases into distributed databases. Can enhance it with a sharding feature, elastic skilling feature, data encryption feature or more. More than 17,000 search and released for nearly 15 times on GitHub.
 
 - Shorting Sophia allows you to deploy insurancefia cluster in Kubernetes. Sharding Sophia proxy will help us to do short data sharding or rewrite. Sharing Sophia could be aware of the different roles of the databases. It can also route or reroute traffic to different postgresql instance.
+
+## How to cite this talk
+
+Trista Pan, "Online OLTP computing and traffic governance as a service for true digital transformation", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Trista_Pan_oltp_computing_traffic_governance_aas
 
 ## Transcript
 

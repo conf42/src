@@ -1,12 +1,16 @@
 # Overcoming Interconnect Bottlenecks in GPU-Accelerated HPC Clusters for Scalable Exascale Performance
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Murali Krishna Reddy Mandalapu](https://www.conf42.com/speaker_Murali_Krishna_Reddy_Mandalapu) (Senior Director, Hardware Engineering @ Renesas Electronics). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Murali_Krishna_Reddy_Mandalapu_overcoming_interconnect_bottlen
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Murali Krishna Reddy Mandalapu](https://www.conf42.com/speaker_Murali_Krishna_Reddy_Mandalapu) (Senior Director, Hardware Engineering @ Renesas Electronics), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Murali_Krishna_Reddy_Mandalapu_overcoming_interconnect_bottlen
 
 Video: https://www.youtube.com/watch?v=32JsOcwb-mY
 
 ## Abstract
 
 Unlock GPU-accelerated HPC systems' full potential! Tackle interconnect bottlenecks with RDMA & advanced topologies. Explore how hardware & software innovations drive exascale performance and the future of ultra-low-latency, high-bandwidth interconnects.
+
+## How to cite this talk
+
+Murali Krishna Reddy Mandalapu, "Overcoming Interconnect Bottlenecks in GPU-Accelerated HPC Clusters for Scalable Exascale Performance", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Murali_Krishna_Reddy_Mandalapu_overcoming_interconnect_bottlen
 
 ## Transcript
 

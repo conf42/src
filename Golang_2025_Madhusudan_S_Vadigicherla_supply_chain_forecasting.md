@@ -1,12 +1,16 @@
 # Strengthening Supply Chains: Harnessing Information Visibility and Standardized Collaborative Forecasting
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Madhusudan S Vadigicherla](https://www.conf42.com/speaker_Madhusudan_S_Vadigicherla) (Integra Lifesciences). Page: https://www.conf42.com/Golang_2025_Madhusudan_S_Vadigicherla_supply_chain_forecasting
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Madhusudan S Vadigicherla](https://www.conf42.com/speaker_Madhusudan_S_Vadigicherla) (Integra Lifesciences), April 3 2025. Page: https://www.conf42.com/Golang_2025_Madhusudan_S_Vadigicherla_supply_chain_forecasting
 
 Video: https://www.youtube.com/watch?v=rrMx-GE93b0
 
 ## Abstract
 
 Discover how information visibility and collaborative forecasting can transform supply chain resilience! A global case study shows how standardizing production forecasts cut lead times by 30%, boosted efficiency by 15%, and enhanced risk management, making supply chains faster and more agile.
+
+## How to cite this talk
+
+Madhusudan S Vadigicherla, "Strengthening Supply Chains: Harnessing Information Visibility and Standardized Collaborative Forecasting", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Madhusudan_S_Vadigicherla_supply_chain_forecasting
 
 ## Transcript
 

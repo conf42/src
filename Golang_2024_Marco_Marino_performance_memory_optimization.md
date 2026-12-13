@@ -1,6 +1,6 @@
 # Go Performance Unleashed - Memory Model, Profiling and Optimization for your Go apps
 
-A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Marco Marino](https://www.conf42.com/speaker_Marco_Marino) (Software Engineer - Core Automation @ ION). Page: https://www.conf42.com/Golang_2024_Marco_Marino_performance_memory_optimization
+A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Marco Marino](https://www.conf42.com/speaker_Marco_Marino) (Software Engineer - Core Automation @ ION), April 25 2024. Page: https://www.conf42.com/Golang_2024_Marco_Marino_performance_memory_optimization
 
 Video: https://www.youtube.com/watch?v=KRX3pr5iR2E
 
@@ -17,6 +17,10 @@ Have you ever asked yourself why Go is fast and how to squeeze more speed from y
 - How can you measure the performance of your go application applications in a systematic way? How to write a benchmark? It's totally up to the go runtime to decide how many times to iterate your benchmark. To compare benchmarks, the benchmark function must be the same.
 
 - Profiling is the process of keeping track of all the inner functions that your main function runs. It allows you to track the cpu and the memory of all instructions. Any benchmark should be careful to avoid any kind of optimization optimizations. Always keep track of memory usage as it can actually cause garbage collection.
+
+## How to cite this talk
+
+Marco Marino, "Go Performance Unleashed - Memory Model, Profiling and Optimization for your Go apps", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Marco_Marino_performance_memory_optimization
 
 ## Transcript
 

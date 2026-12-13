@@ -1,6 +1,6 @@
 # Modularizing a 10-Year Monolith: The Architecture, The People, and the Pain
 
-A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Victor Lyuboslavsky](https://www.conf42.com/speaker_Victor_Lyuboslavsky) (Principal Software Engineer @ Fleet Device Management). Page: https://www.conf42.com/Golang_2026_Victor_Lyuboslavsky_modularizing_year_monolith
+A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Victor Lyuboslavsky](https://www.conf42.com/speaker_Victor_Lyuboslavsky) (Principal Software Engineer @ Fleet Device Management), May 21 2026. Page: https://www.conf42.com/Golang_2026_Victor_Lyuboslavsky_modularizing_year_monolith
 
 Video: https://www.youtube.com/watch?v=RHrPkuTbIVw
 
@@ -13,6 +13,10 @@ This talk presents a major open source Go project in the middle of that evolutio
 What began as an investigation into slow build and test times exposed deeper problems: oversized packages, uncontrolled dependencies, unclear boundaries, and an architecture that no longer matched how engineers actually reasoned about the system. We walk through familiar pain points in large Go monoliths, including tight coupling, long feedback cycles, and frequent merge conflicts, and explain why these problems persist even in well-intentioned codebases. You’ll see where our early attempts stalled, how architectural changes regressed quietly over time, why good ideas alone were not enough, and how steady, incremental refactoring helped us regain control without freezing development. Architecture only works when people agree to carry it together.
 
 Whether you are working on a fast-growing Go project or maintaining a mature production system, this talk will give you concrete techniques and mental models for evolving your architecture safely. You’ll leave with a clearer understanding of how to introduce boundaries that hold, align ownership with code, and make a large system feel smaller, safer, and easier to change, so teams can move faster without needing to hold the entire system in their heads.
+
+## How to cite this talk
+
+Victor Lyuboslavsky, "Modularizing a 10-Year Monolith: The Architecture, The People, and the Pain", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Victor_Lyuboslavsky_modularizing_year_monolith
 
 ## Transcript
 

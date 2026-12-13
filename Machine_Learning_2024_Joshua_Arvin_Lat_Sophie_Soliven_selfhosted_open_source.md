@@ -1,6 +1,6 @@
 # Self-Hosted Open Source LLMs: Best Practices and Strategies
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs) and [Sophie Soliven](https://www.conf42.com/speaker_Sophie_Soliven) (Director of Operations @ edamama). Page: https://www.conf42.com/Machine_Learning_2024_Joshua_Arvin_Lat_Sophie_Soliven_selfhosted_open_source
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs) and [Sophie Soliven](https://www.conf42.com/speaker_Sophie_Soliven) (Director of Operations @ edamama), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Joshua_Arvin_Lat_Sophie_Soliven_selfhosted_open_source
 
 Video: https://www.youtube.com/watch?v=_8TFfBBHiY4
 
@@ -23,6 +23,10 @@ While a lot of organizations utilize 3rd-party APIs and services to build genera
 - Next would be model monitoring. If you're not able to save or capture the request and response, then it would be tricky for you to analyze and review whether the responses are actually acceptable. Versioning is critical because we're all pretty sure that your system is going to evolve.
 
 - Then finally, automation. Automation is critical because given the number of tasks and the types of duties that you'll have to worry about, you have to find ways to improve the workflow. While it's not a good idea to automate all the steps all in one go.
+
+## How to cite this talk
+
+Joshua Arvin Lat and Sophie Soliven, "Self-Hosted Open Source LLMs: Best Practices and Strategies", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Joshua_Arvin_Lat_Sophie_Soliven_selfhosted_open_source
 
 ## Transcript
 

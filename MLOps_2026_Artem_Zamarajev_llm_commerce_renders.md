@@ -1,6 +1,6 @@
 # From Prototype to Millions of Daily Renders: Shipping LLM-Powered Features Reliably at E-commerce Scale
 
-A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Artem Zamarajev](https://www.conf42.com/speaker_Artem_Zamarajev) (Senior Software Engineer @ Amazon). Page: https://www.conf42.com/MLOps_2026_Artem_Zamarajev_llm_commerce_renders
+A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Artem Zamarajev](https://www.conf42.com/speaker_Artem_Zamarajev) (Senior Software Engineer @ Amazon), November 19 2026. Page: https://www.conf42.com/MLOps_2026_Artem_Zamarajev_llm_commerce_renders
 
 Video: https://www.youtube.com/watch?v=jXDT1iRqvno
 
@@ -17,6 +17,10 @@ Drawing on shipping AI shopping features at Amazon that reached millions of dail
 - Launching safely: gradual dial-ups, kill switches and the metrics that matter
 
 Attendees leave with a practical checklist for taking an LLM feature from prototype to production traffic.
+
+## How to cite this talk
+
+Artem Zamarajev, "From Prototype to Millions of Daily Renders: Shipping LLM-Powered Features Reliably at E-commerce Scale", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Artem_Zamarajev_llm_commerce_renders
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Manage the blocks of your app with BLoC - Flutter
 
-A talk at [Conf42 Mobile 2022](https://www.conf42.com/mobile2022) by [Abhishek Doshi](https://www.conf42.com/speaker_Abhishek_Doshi) (Senior Flutter Engineer @ Somnio Software). Page: https://www.conf42.com/Mobile_2022_Abhishek_Doshi_Manage_blocks_of_your_app_bloc__flutter
+A talk at [Conf42 Mobile 2022](https://www.conf42.com/mobile2022) by [Abhishek Doshi](https://www.conf42.com/speaker_Abhishek_Doshi) (Senior Flutter Engineer @ Somnio Software), February 17 2022. Page: https://www.conf42.com/Mobile_2022_Abhishek_Doshi_Manage_blocks_of_your_app_bloc__flutter
 
 Video: https://www.youtube.com/watch?v=oaPyPrO6d80
 
@@ -21,6 +21,10 @@ Let's get the answers of these questions from Abishek's talk!
 - Block stands for business logic components. Any state management package that you check will use inherited widget concept. Event, state block provider, block builder, blocks listener and block consumer. When you need to process data on the UI part as well as rebuild your UI, it is preferable to use Block consumer.
 
 - So basically whenever we create an application, our first. app that we have is counter application. What counterblock does is it maps the event to state. When your application goes in bigger size it is possible that you would get confused with all the blocks, elements, event, state. I hope you learned something and maybe migrate to flutter as well.
+
+## How to cite this talk
+
+Abhishek Doshi, "Manage the blocks of your app with BLoC - Flutter", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Abhishek_Doshi_Manage_blocks_of_your_app_bloc__flutter
 
 ## Transcript
 

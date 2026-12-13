@@ -1,12 +1,16 @@
 # Introduction to ARIA: A Developer's Guide
 
-A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Anisat Ahmed](https://www.conf42.com/speaker_Anisat_Ahmed) (Frontend Engineer). Page: https://www.conf42.com/JavaScript_2025_Anisat_Ahmed_introduction_aria_guide
+A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Anisat Ahmed](https://www.conf42.com/speaker_Anisat_Ahmed) (Frontend Engineer), October 30 2025. Page: https://www.conf42.com/JavaScript_2025_Anisat_Ahmed_introduction_aria_guide
 
 Video: https://www.youtube.com/watch?v=zXF8g0TkugI
 
 ## Abstract
 
 ARIA (Accessible Rich Internet Applications) is a set of attributes that makes web content more accessible for people with disabilities, but it can be confusing for developers. This session will simplify ARIA, showing how to use it effectively to make web applications more inclusive for everyone.
+
+## How to cite this talk
+
+Anisat Ahmed, "Introduction to ARIA: A Developer's Guide", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Anisat_Ahmed_introduction_aria_guide
 
 ## Transcript
 

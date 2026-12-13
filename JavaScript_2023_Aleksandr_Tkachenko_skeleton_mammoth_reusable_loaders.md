@@ -1,6 +1,6 @@
 # Skeleton Mammoth - or how I've been solving the problem of reusable Skeleton Loaders
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Aleksandr Tkachenko](https://www.conf42.com/speaker_Aleksandr_Tkachenko) (Senior Software Engineer @ Playtech). Page: https://www.conf42.com/JavaScript_2023_Aleksandr_Tkachenko_skeleton_mammoth_reusable_loaders
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Aleksandr Tkachenko](https://www.conf42.com/speaker_Aleksandr_Tkachenko) (Senior Software Engineer @ Playtech), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Aleksandr_Tkachenko_skeleton_mammoth_reusable_loaders
 
 Video: https://www.youtube.com/watch?v=OFuPyFoiD9o
 
@@ -20,6 +20,10 @@ In this speech, I will describe the process and approach of creating this soluti
 - Using an attribute selection, we match elements that have an explicitly specified attribute and its values. This allow us to apply different style depending on the given attribute values. Most of the animation settings could be overridden with the same approach. Advanced usage each project and case is unique.
 
 - I have created a library called skeleton mammoth. It starts a GitHub repository. You can introduce new users to the library by sharing information about its unending platform. I warmly welcome new contributors and any suggestions for improvement.
+
+## How to cite this talk
+
+Aleksandr Tkachenko, "Skeleton Mammoth - or how I've been solving the problem of reusable Skeleton Loaders", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Aleksandr_Tkachenko_skeleton_mammoth_reusable_loaders
 
 ## Transcript
 

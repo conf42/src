@@ -1,6 +1,6 @@
 # Building Machine Learning-powered Applications with JavaScript
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs). Page: https://www.conf42.com/JavaScript_2022_Joshua_Arvin_Lat_mlpowered_applications
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Joshua_Arvin_Lat_mlpowered_applications
 
 Video: https://www.youtube.com/watch?v=QbuKBiMjS-c
 
@@ -27,6 +27,10 @@ In this talk, we will discuss how to use different techniques to build machine l
 - There is of course an SDK available for JavaScript. Using JavaScript, we can load the trained model and use it for inference. Some services also allow us to utilize docker containers. Choosing the right solution starts by knowing what's possible.
 
 - CTO: It is crucial that we always start first with the business requirements. Depending on the resources needed for training, training may be performed in the server or closer to the user. But everything that you do will always be a function of time.
+
+## How to cite this talk
+
+Joshua Arvin Lat, "Building Machine Learning-powered Applications with JavaScript", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Joshua_Arvin_Lat_mlpowered_applications
 
 ## Transcript
 

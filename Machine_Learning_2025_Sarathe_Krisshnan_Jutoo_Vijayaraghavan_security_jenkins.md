@@ -1,6 +1,6 @@
 # AI-Driven Security as Code in Jenkins: Pioneering DevSecOps for 2025
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sarathe Krisshnan Jutoo Vijayaraghavan](https://www.conf42.com/speaker_Sarathe_Krisshnan_Jutoo_Vijayaraghavan) (Senior Consultant @ CGI Technologies). Page: https://www.conf42.com/Machine_Learning_2025_Sarathe_Krisshnan_Jutoo_Vijayaraghavan_security_jenkins
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sarathe Krisshnan Jutoo Vijayaraghavan](https://www.conf42.com/speaker_Sarathe_Krisshnan_Jutoo_Vijayaraghavan) (Senior Consultant @ CGI Technologies), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Sarathe_Krisshnan_Jutoo_Vijayaraghavan_security_jenkins
 
 Video: https://www.youtube.com/watch?v=F4VNRCGLpCM
 
@@ -23,6 +23,10 @@ Through real-world examples, we'll demonstrate how integrating Jenkins and AI-po
 - Foster collaboration between **development, security, and operations teams**
 ## Looking Ahead: Intelligent and Scalable DevSecOps
 This talk offers a forward-looking perspective on building **resilient, scalable, and intelligent DevSecOps** practices. By embracing Security as Code in an AI-first environment, organizations can empower teams to deliver secure software faster—without compromising agility or innovation.
+
+## How to cite this talk
+
+Sarathe Krisshnan Jutoo Vijayaraghavan, "AI-Driven Security as Code in Jenkins: Pioneering DevSecOps for 2025", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sarathe_Krisshnan_Jutoo_Vijayaraghavan_security_jenkins
 
 ## Transcript
 

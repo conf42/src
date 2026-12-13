@@ -1,12 +1,16 @@
 # Revolutionizing Cloud Security with Python: AI-Driven Threat Detection and Multi-Layered Defense
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Chakradhar Sunkesula](https://www.conf42.com/speaker_Chakradhar_Sunkesula) (Engineering Manager @ Compass). Page: https://www.conf42.com/Python_2025_Chakradhar_Sunkesula_cloud_security_defense
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Chakradhar Sunkesula](https://www.conf42.com/speaker_Chakradhar_Sunkesula) (Engineering Manager @ Compass), February 6 2025. Page: https://www.conf42.com/Python_2025_Chakradhar_Sunkesula_cloud_security_defense
 
 Video: https://www.youtube.com/watch?v=on88-QZzLE0
 
 ## Abstract
 
 Discover how Python transforms cloud security with AI-driven threat detection and prevention! In this talk, I unveil a cutting-edge, multi-layered defense framework that enhances agility, reduces threats by 60%, and empowers you to safeguard cloud systems against evolving cyber risks. Don’t miss it!
+
+## How to cite this talk
+
+Chakradhar Sunkesula, "Revolutionizing Cloud Security with Python: AI-Driven Threat Detection and Multi-Layered Defense", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Chakradhar_Sunkesula_cloud_security_defense
 
 ## Transcript
 

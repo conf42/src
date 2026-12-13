@@ -1,12 +1,16 @@
 # RAG Agents in Finance: Prompt Engineering for 40% Efficiency Gains
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Swamy Biru](https://www.conf42.com/speaker_Swamy_Biru) (JPMorgan Chase & Co. @ Vice President Software Engineering at JPMorganChase & Co). Page: https://www.conf42.com/Prompt_Engineering_2025_Swamy_Biru_finance_efficiency_agents
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Swamy Biru](https://www.conf42.com/speaker_Swamy_Biru) (JPMorgan Chase & Co. @ Vice President Software Engineering at JPMorganChase & Co), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Swamy_Biru_finance_efficiency_agents
 
 Video: https://www.youtube.com/watch?v=IEc3URt5fIg
 
 ## Abstract
 
 Showcasing how strategic prompt engineering transforms financial operations through RAG-enhanced AI agents, delivering 40% efficiency gains and 95% accuracy in processing 50M+ daily transactions at major investment banks.
+
+## How to cite this talk
+
+Swamy Biru, "RAG Agents in Finance: Prompt Engineering for 40% Efficiency Gains", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Swamy_Biru_finance_efficiency_agents
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Rust-Powered Security Pipelines: Building Memory-Safe DevSecOps at Enterprise Scale
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Naresh Yelkoti](https://www.conf42.com/speaker_Naresh_Yelkoti) (Senior Information Security engineer @ U.S. Bank). Page: https://www.conf42.com/Rustlang_2025_Naresh_Yelkoti_memory_security_cloud
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Naresh Yelkoti](https://www.conf42.com/speaker_Naresh_Yelkoti) (Senior Information Security engineer @ U.S. Bank), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Naresh_Yelkoti_memory_security_cloud
 
 Video: https://www.youtube.com/watch?v=16Tc0QrLz-I
 
 ## Abstract
 
 Watch Rust eliminate ENTIRE vulnerability classes! See live demos of security scanners 10x faster than Python, processing 1000+ containers/min. Learn how Discord & Cloudflare use Rust to catch bugs others miss. Zero crashes, maximum speed, bulletproof security.
+
+## How to cite this talk
+
+Naresh Yelkoti, "Rust-Powered Security Pipelines: Building Memory-Safe DevSecOps at Enterprise Scale", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Naresh_Yelkoti_memory_security_cloud
 
 ## Transcript
 

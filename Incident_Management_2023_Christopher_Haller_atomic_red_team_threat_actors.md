@@ -1,6 +1,6 @@
 # Atomic Red Team - Closing the Gap with Threat Actors
 
-A talk at [Conf42 Incident Management 2023](https://www.conf42.com/im2023) by [Christopher Haller](https://www.conf42.com/speaker_Christopher_Haller) (Offensive Security Practice Lead @ Strong Crypto Innovations). Page: https://www.conf42.com/Incident_Management_2023_Christopher_Haller_atomic_red_team_threat_actors
+A talk at [Conf42 Incident Management 2023](https://www.conf42.com/im2023) by [Christopher Haller](https://www.conf42.com/speaker_Christopher_Haller) (Offensive Security Practice Lead @ Strong Crypto Innovations), October 19 2023. Page: https://www.conf42.com/Incident_Management_2023_Christopher_Haller_atomic_red_team_threat_actors
 
 Video: https://www.youtube.com/watch?v=Cazu31PAxBs
 
@@ -21,6 +21,10 @@ Do you know if your expensive MDR tools will actually work when you need them to
 - The atomic red team has created individual tests for each of the 750 miter attack ids. It is an open source project so anyone is able to contribute or modify any of the tests. There are over 1500 tests available right now.
 
 - A lot of organizations may not have either the expertise, the time or the funding to be able to pay for a full red team and penetration testing assessment. What we can do is use the atomic Red team and read intelligence reports and find out where these things map up with each other. And then we can identify the gaps inside our own organization.
+
+## How to cite this talk
+
+Christopher Haller, "Atomic Red Team - Closing the Gap with Threat Actors", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Christopher_Haller_atomic_red_team_threat_actors
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Blazing fast serverless with Rust
 
-A talk at [Conf42 Rustlang 2022](https://www.conf42.com/rustlang2022) by [Luca Bianchi](https://www.conf42.com/speaker_Luca_Bianchi) (CTO @ Neosperience). Page: https://www.conf42.com/Rustlang_2022_Luca_Bianchi_blazing_fast_serverless
+A talk at [Conf42 Rustlang 2022](https://www.conf42.com/rustlang2022) by [Luca Bianchi](https://www.conf42.com/speaker_Luca_Bianchi) (CTO @ Neosperience), September 1 2022. Page: https://www.conf42.com/Rustlang_2022_Luca_Bianchi_blazing_fast_serverless
 
 Video: https://www.youtube.com/watch?v=HS-BSZcyZIA
 
@@ -13,6 +13,10 @@ In this talk a brief introduction to Rust language will be provided, with a focu
 - Luca Bianchi is chief technology officer at Neosperience and AWS Hero. He explains how to use rust to build super fast serverless functions. Says serverless is serviceful because you can focus directly on what is providing added value for your customers.
 
 - AWS released a template for the serverless application model, SAm for short. SaM is a CLI tool that can help you to get started configuring your first project. In the best case scenario rust is more than 1000% faster than node.
+
+## How to cite this talk
+
+Luca Bianchi, "Blazing fast serverless with Rust", Conf42 Rustlang 2022, September 1 2022. https://www.conf42.com/Rustlang_2022_Luca_Bianchi_blazing_fast_serverless
 
 ## Transcript
 

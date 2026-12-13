@@ -1,12 +1,16 @@
 # Building High-Performance Financial APIs with Rust: Claims Management at Scale
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Nageswara Rao Nelloru](https://www.conf42.com/speaker_Nageswara_Rao_Nelloru) (Marquee Technology Solutions, Inc., USA). Page: https://www.conf42.com/Rustlang_2025_Nageswara_Rao_Nelloru_memory_ai_zero
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Nageswara Rao Nelloru](https://www.conf42.com/speaker_Nageswara_Rao_Nelloru) (Marquee Technology Solutions, Inc., USA), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Nageswara_Rao_Nelloru_memory_ai_zero
 
 Video: https://www.youtube.com/watch?v=Ek_cKBF771w
 
 ## Abstract
 
 See how Rust powers $350B in financial claims with 85% faster processing, sub-90ms response times, and 99.91% uptime. Discover memory-safe APIs handling 26M daily requests, zero-cost abstractions eliminating GC pauses, and fearless concurrency patterns transforming fintech
+
+## How to cite this talk
+
+Nageswara Rao Nelloru, "Building High-Performance Financial APIs with Rust: Claims Management at Scale", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Nageswara_Rao_Nelloru_memory_ai_zero
 
 ## Transcript
 

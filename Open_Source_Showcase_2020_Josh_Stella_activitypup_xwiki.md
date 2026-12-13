@@ -1,6 +1,6 @@
 # Chaos Engineering For Cloud Security: Think like a hacker
 
-A talk at [Conf42 Open Source Showcase 2020](https://www.conf42.com/oss2020) by [Josh Stella](https://www.conf42.com/speaker_Josh_Stella) (CTO @ Fugue). Page: https://www.conf42.com/Open_Source_Showcase_2020_Josh_Stella_activitypup_xwiki
+A talk at [Conf42 Open Source Showcase 2020](https://www.conf42.com/oss2020) by [Josh Stella](https://www.conf42.com/speaker_Josh_Stella) (CTO @ Fugue), June 25 2020. Page: https://www.conf42.com/Open_Source_Showcase_2020_Josh_Stella_activitypup_xwiki
 
 Video: https://www.youtube.com/watch?v=AtqFi-f9r54
 
@@ -31,6 +31,10 @@ The cloud changed the way hackers operate: Rather than targeting an organization
 - CTo: Include cloud misconfiguration and pen testing. Don't use star in IAM ever. Get rid of unused cloud resources, especially EC two instances s three buckets. Use automation remediation again.
 
 - All right, we're not going to do live Q A, but here's our web address. That's my personal email address. Feel free to reach out. I love talking to folks about this stuff.
+
+## How to cite this talk
+
+Josh Stella, "Chaos Engineering For Cloud Security: Think like a hacker", Conf42 Open Source Showcase 2020, June 25 2020. https://www.conf42.com/Open_Source_Showcase_2020_Josh_Stella_activitypup_xwiki
 
 ## Transcript
 

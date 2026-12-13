@@ -1,6 +1,6 @@
 # Why you should never use static shared secrets in GitHub Actions
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Kenneth DuMez](https://www.conf42.com/speaker_Kenneth_DuMez) (Developer Relations Engineer @ Teleport). Page: https://www.conf42.com/DevOps_2023_Kenneth_DuMez_static_shared_secrets_github_actions
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Kenneth DuMez](https://www.conf42.com/speaker_Kenneth_DuMez) (Developer Relations Engineer @ Teleport), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Kenneth_DuMez_static_shared_secrets_github_actions
 
 Video: https://www.youtube.com/watch?v=R8Y-dvN9enw
 
@@ -16,6 +16,10 @@ The talk will include an overview of existing vulnerabilities, how Teleport Mach
 - Using a solution like teleport machine id for GitHub actions. Instead of managing your access using long live credentials, you can instead use automated short lived certificates. This will make sure that you don't have to use any static credentials in your CI CD workflows.
 
 -  teleport machineid can integrate with your GitHub actions workflows. It can reduce the risk of a hack through a leaked credential. Check us out on Slack at teleport slack. com. We have an open source and an enterprise version.
+
+## How to cite this talk
+
+Kenneth DuMez, "Why you should never use static shared secrets in GitHub Actions", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Kenneth_DuMez_static_shared_secrets_github_actions
 
 ## Transcript
 

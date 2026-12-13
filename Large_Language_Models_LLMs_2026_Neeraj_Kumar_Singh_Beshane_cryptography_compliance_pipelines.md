@@ -1,12 +1,16 @@
 # RuntimeGuard-AI: Cryptographic Compliance for High-Risk AI Pipelines
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Neeraj Kumar Singh Beshane](https://www.conf42.com/speaker_Neeraj_Kumar_Singh_Beshane) (Staff Software Engineer @ Meta). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Neeraj_Kumar_Singh_Beshane_cryptography_compliance_pipelines
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Neeraj Kumar Singh Beshane](https://www.conf42.com/speaker_Neeraj_Kumar_Singh_Beshane) (Staff Software Engineer @ Meta), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Neeraj_Kumar_Singh_Beshane_cryptography_compliance_pipelines
 
 Video: https://www.youtube.com/watch?v=EelEvPhQLDk
 
 ## Abstract
 
 RuntimeGuard-AI enables provable EU AI Act compliance for high-risk AI systems in production environments. It instruments the full inference pipeline—from prompt intake to output validation—generating tamper-evident, hash-chained records per request. Each record captures executed controls, decision paths, and overseer verification using digital signatures and Zero-Knowledge Proofs (ZKPs), allowing regulators to validate compliance without exposing proprietary data. The system supports low-latency operation across NLP, vision, and multi-agent systems, with real-time bias detection and human-in-the-loop escalation. Cryptographic attestations and chain-of-custody tracking ensure verifiable oversight across distributed agents, aligning compliance with modern DevOps observability and auditability practices.
+
+## How to cite this talk
+
+Neeraj Kumar Singh Beshane, "RuntimeGuard-AI: Cryptographic Compliance for High-Risk AI Pipelines", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Neeraj_Kumar_Singh_Beshane_cryptography_compliance_pipelines
 
 ## Transcript
 

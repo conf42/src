@@ -1,6 +1,6 @@
 # On Call Like a King - How we utilize Chaos Engineering to improve incident response
 
-A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Eran Levy](https://www.conf42.com/speaker_Eran_Levy) (Director Of Engineering @ Cyren). Page: https://www.conf42.com/Incident_Management_2022_Eran_Levy_chaos_engineering_cloud_native
+A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Eran Levy](https://www.conf42.com/speaker_Eran_Levy) (Director Of Engineering @ Cyren), September 29 2022. Page: https://www.conf42.com/Incident_Management_2022_Eran_Levy_chaos_engineering_cloud_native
 
 Video: https://www.youtube.com/watch?v=22YGq-lw2rg
 
@@ -23,6 +23,10 @@ In this talk I will share how we got there, what we are doing and how it improve
 -  workshop sessions are composed into three parts. We have the production and the goal setting. You should try keep the people focused and concentrated. Overall session time shouldn't be longer than 60 minutes. If you walk hybrid it's better to do these session when you are in the same workspace.
 
 - Our Nkolaki King workshops sessions are usually trying to be as close to real life production scenarios as possible. Such real life scenarios enable engineers to build confidence while taking care of real production incidents. The discussions around the incidents is a great place for knowledge sharing.
+
+## How to cite this talk
+
+Eran Levy, "On Call Like a King - How we utilize Chaos Engineering to improve incident response", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Eran_Levy_chaos_engineering_cloud_native
 
 ## Transcript
 

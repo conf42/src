@@ -1,12 +1,16 @@
 # Quantum-Resistant Kubernetes: Securing Cloud Native Infrastructure for the Post-Quantum Era
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Derek Asir Muthurajan Caleb](https://www.conf42.com/speaker_Derek_Asir_Muthurajan_Caleb) (Principal R&D Engineer @ Broadcom). Page: https://www.conf42.com/Kube_Native_2025_Derek_Asir_Muthurajan_Caleb_quantum_security_infrastructure
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Derek Asir Muthurajan Caleb](https://www.conf42.com/speaker_Derek_Asir_Muthurajan_Caleb) (Principal R&D Engineer @ Broadcom), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Derek_Asir_Muthurajan_Caleb_quantum_security_infrastructure
 
 Video: https://www.youtube.com/watch?v=NYO2ROtL_nA
 
 ## Abstract
 
 Quantum computers will break RSA encryption within 10 years, threatening every Kubernetes cluster. Learn how to implement quantum-resistant cryptography in your K8s infrastructure, secure service meshes with post-quantum algorithms, and future-proof your cloud native workloads today!
+
+## How to cite this talk
+
+Derek Asir Muthurajan Caleb, "Quantum-Resistant Kubernetes: Securing Cloud Native Infrastructure for the Post-Quantum Era", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Derek_Asir_Muthurajan_Caleb_quantum_security_infrastructure
 
 ## Transcript
 

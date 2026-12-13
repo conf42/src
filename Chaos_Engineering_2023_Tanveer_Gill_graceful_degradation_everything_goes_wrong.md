@@ -1,6 +1,6 @@
 # Graceful Degradation: Keeping The Lights On When Everything Goes Wrong
 
-A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Tanveer Gill](https://www.conf42.com/speaker_Tanveer_Gill) (CTO @ FluxNinja). Page: https://www.conf42.com/Chaos_Engineering_2023_Tanveer_Gill_graceful_degradation_everything_goes_wrong
+A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Tanveer Gill](https://www.conf42.com/speaker_Tanveer_Gill) (CTO @ FluxNinja), February 16 2023. Page: https://www.conf42.com/Chaos_Engineering_2023_Tanveer_Gill_graceful_degradation_everything_goes_wrong
 
 Video: https://www.youtube.com/watch?v=nm62d2gYqNk
 
@@ -19,6 +19,10 @@ Graceful degradation has been a buzzword in the reliability space for many years
 - Autoscaling is a popular solution for managing load in microservices. But it's not without its limitations. One of the main limitations is that auto enabling can be slow to respond. By setting a concurrency limit, we can ensure that the service remains performant even under high traffic.
 
 - Aperture is a platform for reliability automation. It brings rate limits and concurrency limits to any service and even performs load based auto scaling. With its integration with Prometheus and the ability to perform continuous signal processing on matrix, Aperture offers a comprehensive solution for controlling and automating microservices.
+
+## How to cite this talk
+
+Tanveer Gill, "Graceful Degradation: Keeping The Lights On When Everything Goes Wrong", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Tanveer_Gill_graceful_degradation_everything_goes_wrong
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Revolutionizing IoT Ecosystems with AI-Driven Cloud Architectures: A Blueprint for Operational Excellence
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Babita Kumari](https://www.conf42.com/speaker_Babita_Kumari) (Senior Software Engineer @ Microsoft). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Babita_Kumari_cloud_ai
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Babita Kumari](https://www.conf42.com/speaker_Babita_Kumari) (Senior Software Engineer @ Microsoft), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Babita_Kumari_cloud_ai
 
 Video: https://www.youtube.com/watch?v=cAWqLKmgR3Y
 
 ## Abstract
 
 Discover how AI is transforming IoT ecosystems! Learn to cut costs by 42%, boost efficiency by 53%, and secure networks with 99.7% accuracy. Real-world case studies, hybrid cloud strategies, and cutting-edge innovations await. Unlock the future of IoT with actionable insights and a proven blueprint!
+
+## How to cite this talk
+
+Babita Kumari, "Revolutionizing IoT Ecosystems with AI-Driven Cloud Architectures: A Blueprint for Operational Excellence", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Babita_Kumari_cloud_ai
 
 ## Transcript
 

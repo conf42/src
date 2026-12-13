@@ -1,6 +1,6 @@
 # Contract Driven Development - Deploying your MicroServices independently without integration testing
 
-A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Hari Krishnan](https://www.conf42.com/speaker_Hari_Krishnan) (Founder & CEO @ Polarizer Technologies). Page: https://www.conf42.com/Incident_Management_2022_Hari_Krishnan_contract_driven_development_microservices
+A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Hari Krishnan](https://www.conf42.com/speaker_Hari_Krishnan) (Founder & CEO @ Polarizer Technologies), September 29 2022. Page: https://www.conf42.com/Incident_Management_2022_Hari_Krishnan_contract_driven_development_microservices
 
 Video: https://www.youtube.com/watch?v=vBwzEpnQ7To
 
@@ -38,6 +38,10 @@ Pre-requisites - API Design Basics, Backward Compatibility, Service Virtualisati
 - Open API or any other API specification standards should reside in a central contract repository which is a version control system. What we want is to have the API specification as a single source of truth. How do we treat code practically?
 
 - Contract driven development can help you identify compatibility issues early in your development cycle without depending on integration testing. It allows you to confidently deploy your applications independently to production. With that, I'll open up for the Q A on the discord server.
+
+## How to cite this talk
+
+Hari Krishnan, "Contract Driven Development - Deploying your MicroServices independently without integration testing", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Hari_Krishnan_contract_driven_development_microservices
 
 ## Transcript
 

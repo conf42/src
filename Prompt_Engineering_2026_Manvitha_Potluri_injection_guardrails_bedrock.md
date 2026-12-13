@@ -1,6 +1,6 @@
 # Why Single-Layer LLM Guardrails Fail: Lessons from Testing 390 Prompt Injection Attacks on AWS Bedrock
 
-A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Manvitha Potluri](https://www.conf42.com/speaker_Manvitha_Potluri) (DevOps Cloud Solutions Architect @ 24x7 Systems INC). Page: https://www.conf42.com/Prompt_Engineering_2026_Manvitha_Potluri_injection_guardrails_bedrock
+A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Manvitha Potluri](https://www.conf42.com/speaker_Manvitha_Potluri) (DevOps Cloud Solutions Architect @ 24x7 Systems INC), October 29 2026. Page: https://www.conf42.com/Prompt_Engineering_2026_Manvitha_Potluri_injection_guardrails_bedrock
 
 Video: https://www.youtube.com/watch?v=V457YVRfwGo
 
@@ -17,6 +17,10 @@ We'll cover:
 - How to extend that into a layered architecture for AI agents, where catching a harmful action before it executes matters more than catching bad text
 - The tradeoff between false positives and false negatives, and why blocking too much is a real production failure too
 - An honest evaluation lesson: my first results file looked clean, but it turned out to contain only API throttling errors, not real model responses. How I caught it, and how to build an evaluation harness that won't fool you the same way.
+
+## How to cite this talk
+
+Manvitha Potluri, "Why Single-Layer LLM Guardrails Fail: Lessons from Testing 390 Prompt Injection Attacks on AWS Bedrock", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Manvitha_Potluri_injection_guardrails_bedrock
 
 ## Transcript
 

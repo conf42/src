@@ -1,12 +1,16 @@
 # Enhancing Cloud Security with IaC and AI-Driven Threat Detection: A Golang Perspective
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Santosh Bompally](https://www.conf42.com/speaker_Santosh_Bompally) (Cloud Security Engineering Team Lead @ Humana). Page: https://www.conf42.com/Golang_2025_Santosh_Bompally_security_iac_threat
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Santosh Bompally](https://www.conf42.com/speaker_Santosh_Bompally) (Cloud Security Engineering Team Lead @ Humana), April 3 2025. Page: https://www.conf42.com/Golang_2025_Santosh_Bompally_security_iac_threat
 
 Video: https://www.youtube.com/watch?v=zMkj97tq2Hk
 
 ## Abstract
 
 Learn how to automate IaC security, leverage AI-driven threat detection, and enforce cloud-native policies for continuous compliance. Discover how to build a proactive, resilient security posture that minimizes risks and ensures real-time response to emerging threats
+
+## How to cite this talk
+
+Santosh Bompally, "Enhancing Cloud Security with IaC and AI-Driven Threat Detection: A Golang Perspective", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Santosh_Bompally_security_iac_threat
 
 ## Transcript
 

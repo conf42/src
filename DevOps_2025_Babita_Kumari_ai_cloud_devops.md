@@ -1,12 +1,16 @@
 # AI-Powered Cloud Architectures: Redefining Cost Optimization and Operational Excellence in DevOps
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Babita Kumari](https://www.conf42.com/speaker_Babita_Kumari) (Senior Software Engineer @ Microsoft). Page: https://www.conf42.com/DevOps_2025_Babita_Kumari_ai_cloud_devops
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Babita Kumari](https://www.conf42.com/speaker_Babita_Kumari) (Senior Software Engineer @ Microsoft), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Babita_Kumari_ai_cloud_devops
 
 Video: https://www.youtube.com/watch?v=ouzteg95NoI
 
 ## Abstract
 
 Discover how AI is transforming cloud architectures! Learn to slash costs by 42%, boost efficiency by 53%, and secure your infrastructure with 99.7% threat detection. Packed with real-world case studies and actionable insights, this session is your roadmap to revolutionizing DevOps.
+
+## How to cite this talk
+
+Babita Kumari, "AI-Powered Cloud Architectures: Redefining Cost Optimization and Operational Excellence in DevOps", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Babita_Kumari_ai_cloud_devops
 
 ## Transcript
 

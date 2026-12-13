@@ -1,6 +1,6 @@
 # Offline web apps don't exist anymore!
 
-A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Francesco Leardini](https://www.conf42.com/speaker_Francesco_Leardini) (Senior Software Engineer, Angular Trainer @ Trivadis). Page: https://www.conf42.com/JavaScript_2020_Francesco_Leardini_offline_web_apps
+A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Francesco Leardini](https://www.conf42.com/speaker_Francesco_Leardini) (Senior Software Engineer, Angular Trainer @ Trivadis), September 30 2020. Page: https://www.conf42.com/JavaScript_2020_Francesco_Leardini_offline_web_apps
 
 Video: https://www.youtube.com/watch?v=lGba-z0yxqw
 
@@ -21,6 +21,10 @@ In an increasingly mobile first world, optimising the time to load of web pages 
 - Cloud Firestore is a NoSQL database that provides also offline storage. All requests that we ship will be cached by cloud firestore and will be saved locally. Not only it's possible to access this data while offline, but also to interact with it.
 
 - Before concluding, I would like to give you some links that might stimulate further your interest for progressive web apps. PWA Rocks and Upscope is a kind of media or application gallery where you can find a lot of samples of progressive apps. If you have questions please contact me in Twitter or just follow me if you are interested to get updates.
+
+## How to cite this talk
+
+Francesco Leardini, "Offline web apps don't exist anymore!", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Francesco_Leardini_offline_web_apps
 
 ## Transcript
 

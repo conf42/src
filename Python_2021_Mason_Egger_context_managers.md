@@ -1,6 +1,6 @@
 # The Enters and Exits of Context Managers
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Mason Egger](https://www.conf42.com/speaker_Mason_Egger) (Developer Advocate @ DigitalOcean). Page: https://www.conf42.com/Python_2021_Mason_Egger_context_managers
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Mason Egger](https://www.conf42.com/speaker_Mason_Egger) (Developer Advocate @ DigitalOcean), May 27 2021. Page: https://www.conf42.com/Python_2021_Mason_Egger_context_managers
 
 Video: https://www.youtube.com/watch?v=py7GXsgycUs
 
@@ -25,6 +25,10 @@ This talk will cover all things Context Manager, from what they are, how to buil
 - So let's talk about context managers that take parameters. If you don't want to use a class, you can implement them using context lib as functions. These can be created by using generators, by using the yield function and decorators.
 
 - Mason Egger: This is an overview of context managers. Every example that's on this presentation is on GitHub. I hope that you'll start to incorporate them into your python code. Thank you very much for attending my talk and I hope you enjoy the rest of the conference.
+
+## How to cite this talk
+
+Mason Egger, "The Enters and Exits of Context Managers", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Mason_Egger_context_managers
 
 ## Transcript
 

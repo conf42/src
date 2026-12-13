@@ -1,6 +1,6 @@
 # Building Resilient Systems with Serverless Web Development
 
-A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Olumide Akinremi](https://www.conf42.com/speaker_Olumide_Akinremi) (Technical Team Lead @ Sabi). Page: https://www.conf42.com/Chaos_Engineering_2024_Olumide_Akinremi_resilient_systems_serverless_web_development
+A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Olumide Akinremi](https://www.conf42.com/speaker_Olumide_Akinremi) (Technical Team Lead @ Sabi), February 15 2024. Page: https://www.conf42.com/Chaos_Engineering_2024_Olumide_Akinremi_resilient_systems_serverless_web_development
 
 Video: https://www.youtube.com/watch?v=IqKFTe4U-u0
 
@@ -17,6 +17,10 @@ Embark on a journey through the serverless frontier! Join my talk to uncover the
 - So let's talk about handling failures and building resilient systems in a serverless web development. If your authentication service goes down, for example, you need to think about how your system is going to work. We will talk about some tools that can be used to implement this chaos engineering.
 
 - Next, let's take a deep dive into a LinkedIn use case. The most important part of this application is this user profile. Focus on what to fail and how it should fail. These are tools that we can use to create chaos.
+
+## How to cite this talk
+
+Olumide Akinremi, "Building Resilient Systems with Serverless Web Development", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Olumide_Akinremi_resilient_systems_serverless_web_development
 
 ## Transcript
 

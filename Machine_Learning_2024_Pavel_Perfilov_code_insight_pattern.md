@@ -1,6 +1,6 @@
 # From Code to Insight: Using NLP and Pattern Analysis in Git History
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Pavel Perfilov](https://www.conf42.com/speaker_Pavel_Perfilov). Page: https://www.conf42.com/Machine_Learning_2024_Pavel_Perfilov_code_insight_pattern
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Pavel Perfilov](https://www.conf42.com/speaker_Pavel_Perfilov), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Pavel_Perfilov_code_insight_pattern
 
 Video: https://www.youtube.com/watch?v=c7pWif_qx9E
 
@@ -17,6 +17,10 @@ Discover how NLP and pattern analysis can transform raw Git history into valuabl
 - Let's look at the deep learning models and let's try to get some emotions out of our git commit messages. Let's take just 2000 and try to enrich the messages by emotions with a pre trained dataset. And we can see how the dynamics of these emotions.
 
 - The next thing that I wanted to show you is summarization. The idea here is to reduce amount of text that we would need to read. Let's try to use the chat Jpt API. It's quite fun. NLP programming is very iterative so be ready.
+
+## How to cite this talk
+
+Pavel Perfilov, "From Code to Insight: Using NLP and Pattern Analysis in Git History", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Pavel_Perfilov_code_insight_pattern
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Breaking the Monolith: A Comprehensive Guide to Code Splitting Techniques
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Aleksandr Guzenko](https://www.conf42.com/speaker_Aleksandr_Guzenko) (Tech lead @ IT_ONE). Page: https://www.conf42.com/JavaScript_2023_Aleksandr_Guzenko_breaking_monolith_code_splitting_techniques
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Aleksandr Guzenko](https://www.conf42.com/speaker_Aleksandr_Guzenko) (Tech lead @ IT_ONE), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Aleksandr_Guzenko_breaking_monolith_code_splitting_techniques
 
 Video: https://www.youtube.com/watch?v=kiL0mpjHiXE
 
@@ -17,6 +17,10 @@ One of the most effective ways to solve these problems is to break the monolith.
 - When you use monoliths architecture, you are using a single module that works autonomously independent of other application. As application grows, the benefits of microservices architecture become apparent in terms of both development and maintenance cost. How to recognize when microservices will be cost effective.
 
 - Next way to split your monolith is using NPM, not package manager. This approach is ideal as a first step before using micro frontends. Last method is using code federation in webpack five.
+
+## How to cite this talk
+
+Aleksandr Guzenko, "Breaking the Monolith: A Comprehensive Guide to Code Splitting Techniques", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Aleksandr_Guzenko_breaking_monolith_code_splitting_techniques
 
 ## Transcript
 

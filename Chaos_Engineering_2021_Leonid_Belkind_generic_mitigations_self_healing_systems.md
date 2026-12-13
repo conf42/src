@@ -1,6 +1,6 @@
 # Chaos Engineering + Generic Mitigations: The Path to Self-Healing Systems
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Leonid Belkind](https://www.conf42.com/speaker_Leonid_Belkind) (CTO @ Stackpulse). Page: https://www.conf42.com/Chaos_Engineering_2021_Leonid_Belkind_generic_mitigations_self_healing_systems
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Leonid Belkind](https://www.conf42.com/speaker_Leonid_Belkind) (CTO @ Stackpulse), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Leonid_Belkind_generic_mitigations_self_healing_systems
 
 Video: https://www.youtube.com/watch?v=Zl0q_JJzCUQ
 
@@ -27,6 +27,10 @@ In this talk, Leonid Belkind, StackPulse CTO and Co-Founder, discusses how to us
 - Kaus: Engineering on one end, engineering mitigations on another end. calcium engineering can recreate unexpected, irregular, turbulent conditions. Using them, we prepare ourselves for keeping these service operational under unexpected conditions. Together it really helps us manage our investment.
 
 - What do you need to develop and use generic mitigations? First, you need a platform for developing these logical flows. It is very important that the infrastructure for orchestrating them is separate from your production infrastructure. Picking the right platform here again is extremely critical to success.
+
+## How to cite this talk
+
+Leonid Belkind, "Chaos Engineering + Generic Mitigations: The Path to Self-Healing Systems", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Leonid_Belkind_generic_mitigations_self_healing_systems
 
 ## Transcript
 

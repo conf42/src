@@ -1,6 +1,6 @@
 # Get ready to spend more on Cloud Native than you expect and be happy about it
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Marco Coulter](https://www.conf42.com/speaker_Marco_Coulter) (Technical Evangelist @ Tech-Whisperer.com). Page: https://www.conf42.com/Cloud_Native_2021_Marco_Coulter_spend_more_on_cloud_native
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Marco Coulter](https://www.conf42.com/speaker_Marco_Coulter) (Technical Evangelist @ Tech-Whisperer.com), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Marco_Coulter_spend_more_on_cloud_native
 
 Video: https://www.youtube.com/watch?v=mjzqcW5w-eI
 
@@ -23,6 +23,10 @@ By stepping through IT's history of sprawl and consolidation cycles and weaving 
 - Microservices are ephemeral. They only run when they're needed. The nature of microservice sprawl is different. Service mesh offerings seem the best approach here. Think of a service mesh as a specialized layer seven network for microservice APIs.
 
 - From controlled sprawl comes happiness about cost. Leading a happy life is not about avoiding hard times. It's about being able to respond to adversity in a way that allows us to grow from the experience.
+
+## How to cite this talk
+
+Marco Coulter, "Get ready to spend more on Cloud Native than you expect and be happy about it", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Marco_Coulter_spend_more_on_cloud_native
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # AI and Disability: Inclusion or Exclusion?
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Emmanuelle Aboaf](https://www.conf42.com/speaker_Emmanuelle_Aboaf) (Software Engineer - .NET development @ SHODO) and [Thanh Lan Doublier](https://www.conf42.com/speaker_Thanh_Lan_Doublier) (Machine Learning Engineer). Page: https://www.conf42.com/Machine_Learning_2024_Emmanuelle_Aboaf_Thanh_Lan_Doublier_ai_inclusion_exclusion
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Emmanuelle Aboaf](https://www.conf42.com/speaker_Emmanuelle_Aboaf) (Software Engineer - .NET development @ SHODO) and [Thanh Lan Doublier](https://www.conf42.com/speaker_Thanh_Lan_Doublier) (Machine Learning Engineer), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Emmanuelle_Aboaf_Thanh_Lan_Doublier_ai_inclusion_exclusion
 
 Video: https://www.youtube.com/watch?v=Ei_5jaoohWc
 
@@ -19,6 +19,10 @@ Artificial Intelligence (AI) is making a lot of noise with the emergence of mult
 - This year we are seeing more and more automated emission and transcription in video and video platform. There are tremendous opportunities to improve the lives of disabled people like seniors. There is plenty of innovation in progress in beta that can be useful.
 
 - More diversity in tech to combat bias in the design of model and products. Diversity is not just disabilities, but also by gender, ethnicity and religions. Your users are varied, so it's important that the diversity exists.
+
+## How to cite this talk
+
+Emmanuelle Aboaf and Thanh Lan Doublier, "AI and Disability: Inclusion or Exclusion?", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Emmanuelle_Aboaf_Thanh_Lan_Doublier_ai_inclusion_exclusion
 
 ## Transcript
 

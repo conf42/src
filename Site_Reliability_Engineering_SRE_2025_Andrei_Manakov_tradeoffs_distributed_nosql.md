@@ -1,12 +1,16 @@
 # Modern Database Architectures: From SQL to NoSQL and Distributed SQL
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Andrei Manakov](https://www.conf42.com/speaker_Andrei_Manakov) (Senior Staff Software Engineer @ ShareChat). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Andrei_Manakov_tradeoffs_distributed_nosql
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Andrei Manakov](https://www.conf42.com/speaker_Andrei_Manakov) (Senior Staff Software Engineer @ ShareChat), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Andrei_Manakov_tradeoffs_distributed_nosql
 
 Video: https://www.youtube.com/watch?v=rFjNVK4wvmM
 
 ## Abstract
 
 Explore the real-world trade-offs in distributed NoSQL database design and how to apply the CAP Theorem to build highly available, scalable, and fault-tolerant systems. Learn key strategies for balancing consistency and partition tolerance in distributed environments with practical insights.
+
+## How to cite this talk
+
+Andrei Manakov, "Modern Database Architectures: From SQL to NoSQL and Distributed SQL", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Andrei_Manakov_tradeoffs_distributed_nosql
 
 ## Transcript
 

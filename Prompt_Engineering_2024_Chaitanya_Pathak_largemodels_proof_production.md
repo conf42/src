@@ -1,12 +1,16 @@
 # From Proof of Concept to Production: Practical Strategies for Implementing Domain-Specific LLMs
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Chaitanya Pathak](https://www.conf42.com/speaker_Chaitanya_Pathak) (Chief Product and Technology Officer @ LEAPS by Analyttica). Page: https://www.conf42.com/Prompt_Engineering_2024_Chaitanya_Pathak_largemodels_proof_production
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Chaitanya Pathak](https://www.conf42.com/speaker_Chaitanya_Pathak) (Chief Product and Technology Officer @ LEAPS by Analyttica), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Chaitanya_Pathak_largemodels_proof_production
 
 Video: https://www.youtube.com/watch?v=0Ou_92y8ESE
 
 ## Abstract
 
 Unlock the power of Large Language Models! I'll share insights on fine-tuning vs. Retrieval-Augmented Generation (RAG), reveal best practices, and discuss key lessons from real-world use cases. Learn how to take models like LLaMA 2 and GPT-4 from POC to production for real impact.
+
+## How to cite this talk
+
+Chaitanya Pathak, "From Proof of Concept to Production: Practical Strategies for Implementing Domain-Specific LLMs", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Chaitanya_Pathak_largemodels_proof_production
 
 ## Transcript
 

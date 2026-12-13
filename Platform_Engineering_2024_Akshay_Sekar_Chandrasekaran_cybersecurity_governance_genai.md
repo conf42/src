@@ -1,12 +1,16 @@
 # Transforming Cybersecurity Governance with GenAI: New Paradigms in Risk and Compliance
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Akshay Sekar Chandrasekaran](https://www.conf42.com/speaker_Akshay_Sekar_Chandrasekaran) (Senior Technical Compliance Manager @ Intuit). Page: https://www.conf42.com/Platform_Engineering_2024_Akshay_Sekar_Chandrasekaran_cybersecurity_governance_genai
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Akshay Sekar Chandrasekaran](https://www.conf42.com/speaker_Akshay_Sekar_Chandrasekaran) (Senior Technical Compliance Manager @ Intuit), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Akshay_Sekar_Chandrasekaran_cybersecurity_governance_genai
 
 Video: https://www.youtube.com/watch?v=UQTo4VgF1qo
 
 ## Abstract
 
 Explore how Generative AI revolutionizes cybersecurity in our session! Learn about its impact on GRC, enhancing policy enforcement, improving threat prediction by 30%, and cutting compliance issues by 25%. Elevate your cybersecurity to new heights with GenAI.
+
+## How to cite this talk
+
+Akshay Sekar Chandrasekaran, "Transforming Cybersecurity Governance with GenAI: New Paradigms in Risk and Compliance", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Akshay_Sekar_Chandrasekaran_cybersecurity_governance_genai
 
 ## Transcript
 

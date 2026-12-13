@@ -1,12 +1,16 @@
 # Accelerating Cloud Datacenter Buildouts: Strategies for Faster Deployment
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Vamsi Gadireddy](https://www.conf42.com/speaker_Vamsi_Gadireddy) (Senior Network Engineer, Azure @ Microsoft). Page: https://www.conf42.com/Kube_Native_2025_Vamsi_Gadireddy_datacenter_deployment_acceleration
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Vamsi Gadireddy](https://www.conf42.com/speaker_Vamsi_Gadireddy) (Senior Network Engineer, Azure @ Microsoft), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Vamsi_Gadireddy_datacenter_deployment_acceleration
 
 Video: https://www.youtube.com/watch?v=L9veK1-EKZY
 
 ## Abstract
 
 Learn how to slash datacenter deployment timelines without compromising reliability. This session reveals proven strategies for parallel workflows, proactive network planning, and pre-staging compute, transforming months-long buildouts into efficient, accelerated rollouts.
+
+## How to cite this talk
+
+Vamsi Gadireddy, "Accelerating Cloud Datacenter Buildouts: Strategies for Faster Deployment", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Vamsi_Gadireddy_datacenter_deployment_acceleration
 
 ## Transcript
 

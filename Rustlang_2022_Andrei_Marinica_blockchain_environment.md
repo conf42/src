@@ -1,6 +1,6 @@
 # Pushing Rust to the limit in a Blockchain Environment
 
-A talk at [Conf42 Rustlang 2022](https://www.conf42.com/rustlang2022) by [Andrei Marinica](https://www.conf42.com/speaker_Andrei_Marinica) (Core Team Software Developer @ Elrond). Page: https://www.conf42.com/Rustlang_2022_Andrei_Marinica_blockchain_environment
+A talk at [Conf42 Rustlang 2022](https://www.conf42.com/rustlang2022) by [Andrei Marinica](https://www.conf42.com/speaker_Andrei_Marinica) (Core Team Software Developer @ Elrond), September 1 2022. Page: https://www.conf42.com/Rustlang_2022_Andrei_Marinica_blockchain_environment
 
 Video: https://www.youtube.com/watch?v=GRX3OAWtLfo
 
@@ -27,6 +27,10 @@ Rust's greatest strength is arguably its support for zero-overhead abstractions.
 - In rust, you just use a result. Results are super cool. There's a problem, though. We didn't want the result at all, actually. We wanted to have something that replaces the result completely. And we cut 20% of some of the smart contracts with this.
 
 - There's a lot more to be talked about, but of course I had to keep it within reasonable bounds. You can find me on telegram, you can email me. Just email me directly and I hope to see you soon. Have a nice day.
+
+## How to cite this talk
+
+Andrei Marinica, "Pushing Rust to the limit in a Blockchain Environment", Conf42 Rustlang 2022, September 1 2022. https://www.conf42.com/Rustlang_2022_Andrei_Marinica_blockchain_environment
 
 ## Transcript
 

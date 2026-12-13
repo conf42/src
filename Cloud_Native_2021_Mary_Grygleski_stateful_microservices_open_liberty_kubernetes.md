@@ -1,6 +1,6 @@
 # Exploring Stateful Microservices built with Open Liberty in Kubernetes
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Mary Grygleski](https://www.conf42.com/speaker_Mary_Grygleski) (Developer Advocate @ IBM). Page: https://www.conf42.com/Cloud_Native_2021_Mary_Grygleski_stateful_microservices_open_liberty_kubernetes
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Mary Grygleski](https://www.conf42.com/speaker_Mary_Grygleski) (Developer Advocate @ IBM), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Mary_Grygleski_stateful_microservices_open_liberty_kubernetes
 
 Video: https://www.youtube.com/watch?v=6uQ_TzC1Vbk
 
@@ -55,6 +55,10 @@ We will examine and demonstrate the fundamentals of such a system that’s built
 - Open Liberty session persistence using JCash. Demo will illustrate to you to running this in a true Kubernetes environment. Feel free to contact me, follow me on my discord and talk to me about what you think of it too.
 
 - IBM has a lot of resources for not just microservices but for other things like the cloud DevOps, cloud native, you name it. Join our expert tv and meetups for free training on many topics. Please consider joining my Twitch stream IBM developer every Wednesday.
+
+## How to cite this talk
+
+Mary Grygleski, "Exploring Stateful Microservices built with Open Liberty in Kubernetes", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Mary_Grygleski_stateful_microservices_open_liberty_kubernetes
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Python and the New MySQL Shell
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Dave Stokes](https://www.conf42.com/speaker_Dave_Stokes) (MySQL Community Manager @ Oracle). Page: https://www.conf42.com/Python_2021_Dave_Stokes_MySQL_shell_sql_nosql_JSON
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Dave Stokes](https://www.conf42.com/speaker_Dave_Stokes) (MySQL Community Manager @ Oracle), May 27 2021. Page: https://www.conf42.com/Python_2021_Dave_Stokes_MySQL_shell_sql_nosql_JSON
 
 Video: https://www.youtube.com/watch?v=ET7aLG_Rfkw
 
@@ -17,6 +17,10 @@ The Python mode allows you to use your favorite libraries directly with your dat
 - If you write functions or programs in either JavaScript or Python, you can run them under different sessions. Also, something we can offer for you is JSON schema validation. Our new API is very straightforward, very easy to use, very similar between all three languages.
 
 - Also we can have utilities for importing tables. By the way, if you're using a lot of JSON with MySQL, please buy a copy of my book. If you want to run the MySQL shell under our new MySQL database service, you can get $300 in credits. This is a great thing if you are a startup.
+
+## How to cite this talk
+
+Dave Stokes, "Python and the New MySQL Shell", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Dave_Stokes_MySQL_shell_sql_nosql_JSON
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Open Source Observability with OpenTelemetry
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Nocnica Mellifera](https://www.conf42.com/speaker_Nocnica_Mellifera) (Head of Developer Relations @ TelemetryHub). Page: https://www.conf42.com/DevOps_2023_Nocnica_Mellifera_open_source_observability_opentelemetry
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Nocnica Mellifera](https://www.conf42.com/speaker_Nocnica_Mellifera) (Head of Developer Relations @ TelemetryHub), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Nocnica_Mellifera_open_source_observability_opentelemetry
 
 Video: https://www.youtube.com/watch?v=wApKJJVnSIk
 
@@ -29,6 +29,10 @@ We'll also cover justifying the deploy time, what's supported out of the box, an
 - Open telemetry is a standard for the communication of metrics, trace and logging data. The collector is where a lot of this magic happens. It can do things like filtering, batching, attributing, and so on. Support for open telemetry in Ruby is a lot better than you think.
 
 - Go check out telemetryhub. com for a really nice, cheap, efficient way to go ahead and report up open telemetry data. I want to thank you so much for joining me again. Have a great conference.
+
+## How to cite this talk
+
+Nocnica Mellifera, "Open Source Observability with OpenTelemetry", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Nocnica_Mellifera_open_source_observability_opentelemetry
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Reading is the New Writing: Why the AI Era Demands Absolute Mastery of the Basics
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Petras Bazdaras](https://www.conf42.com/speaker_Petras_Bazdaras) (Aspiring Cloud Engineer). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Petras_Bazdaras_reading_new_writing
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Petras Bazdaras](https://www.conf42.com/speaker_Petras_Bazdaras) (Aspiring Cloud Engineer), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Petras_Bazdaras_reading_new_writing
 
 Video: https://www.youtube.com/watch?v=RHsgnNjkiLE
 
 ## Abstract
 
 In 2026, Large Language Models have commoditized raw code syntax, transforming hours of boilerplate writing into seconds of prompt execution. However, this rapid generation has introduced a dangerous industry-wide delusion: mistaking "compiled and working" for "good engineering." As software engineers shift from code typists to system reviewers, reading and critically auditing code has officially become the primary engineering act. This talk explores why the explosion of AI-generated output demands an absolute, uncompromising return to Computer Science fundamentals. Attendees will discover the dangers of cognitive muscle atrophy, confront the production-born "Autopsy Problem," and learn how to transition from a passive consumer of AI output to a rigorous "Managing Editor" capable of securing and scaling modern software architectures.
+
+## How to cite this talk
+
+Petras Bazdaras, "Reading is the New Writing: Why the AI Era Demands Absolute Mastery of the Basics", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Petras_Bazdaras_reading_new_writing
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Observability: one of the strongest muscles for SRE
 
-A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Jhonnatan Gil Chaves](https://www.conf42.com/speaker_Jhonnatan_Gil_Chaves) (DevOps Engineer @ Globant). Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Jhonnatan_Gil_Chaves_observability_strongest_muscle
+A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Jhonnatan Gil Chaves](https://www.conf42.com/speaker_Jhonnatan_Gil_Chaves) (DevOps Engineer @ Globant), May 4 2023. Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Jhonnatan_Gil_Chaves_observability_strongest_muscle
 
 Video: https://www.youtube.com/watch?v=lbT9aA0aLBo
 
@@ -37,6 +37,10 @@ All literature about SRE mentions about, what is the most important thing around
 - Observability is a hidden muscle for SiD success. We need to enable observability for our companies. Include investing in the right tools, prioritizing data quality and embracing collaborative and data drive approach.
 
 - That is all for this session. Please feel free for drop in the comments or contact me here with jtan 24 for GitHub or YouTube or or Twitter. I hope you have enjoyed this session and see you.
+
+## How to cite this talk
+
+Jhonnatan Gil Chaves, "Observability: one of the strongest muscles for SRE", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Jhonnatan_Gil_Chaves_observability_strongest_muscle
 
 ## Transcript
 

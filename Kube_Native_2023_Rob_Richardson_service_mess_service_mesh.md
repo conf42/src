@@ -1,6 +1,6 @@
 # Service Mess to Service Mesh
 
-A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Rob Richardson](https://www.conf42.com/speaker_Rob_Richardson) (Portfolio Architect @ The Church of Jesus Christ of Latter-day Saints). Page: https://www.conf42.com/Kube_Native_2023_Rob_Richardson_service_mess_service_mesh
+A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Rob Richardson](https://www.conf42.com/speaker_Rob_Richardson) (Portfolio Architect @ The Church of Jesus Christ of Latter-day Saints), September 28 2023. Page: https://www.conf42.com/Kube_Native_2023_Rob_Richardson_service_mess_service_mesh
 
 Video: https://www.youtube.com/watch?v=Op4682Q4ibI
 
@@ -27,6 +27,10 @@ In our quest to secure all the things, do we jump in too quickly? We'll use Isti
 - Next, let's take a look at istio's virtual routing. We have three different review services. It has this virtual service that routes traffic evenly between them. Let's see an upgrade cycle of how we might use Istio to route traffic without downtime.
 
 - Yeager is really great for open telemetry. Kiali is great for visualizing who calls what. Service mesh is a really elegant tool. Is it worth the investment to have that level of observability and security?
+
+## How to cite this talk
+
+Rob Richardson, "Service Mess to Service Mesh", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Rob_Richardson_service_mess_service_mesh
 
 ## Transcript
 

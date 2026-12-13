@@ -1,6 +1,6 @@
 # Demystifying Event-Driven Architectures with Apache Kafka
 
-A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Bogdan Sucaciu](https://www.conf42.com/speaker_Bogdan_Sucaciu) (Tech Lead @ Deloitte Digital). Page: https://www.conf42.com/Enterprise_Software_2021_Bogdan_Sucaciu_event_driven_architectures_apache_kafka
+A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Bogdan Sucaciu](https://www.conf42.com/speaker_Bogdan_Sucaciu) (Tech Lead @ Deloitte Digital), March 25 2021. Page: https://www.conf42.com/Enterprise_Software_2021_Bogdan_Sucaciu_event_driven_architectures_apache_kafka
 
 Video: https://www.youtube.com/watch?v=xi6q2FLL2S8
 
@@ -25,6 +25,10 @@ What makes a system an "Event-Driven" one? Adding a Message Broker ?! Using FaaS
 - Event sourcing works by always appending new records to the log instead of updating an existing row in a relational database. Kafka consumers also have the ability to rewind and consume events from the past. That's why it is such a powerful option when it comes to event driven architectures.
 
 - Step of all of this I would like to thank you for joining this session. Feel free to connect with me on Twitter or LinkedIn. I'm always open for interesting discussion. Have fun.
+
+## How to cite this talk
+
+Bogdan Sucaciu, "Demystifying Event-Driven Architectures with Apache Kafka", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Bogdan_Sucaciu_event_driven_architectures_apache_kafka
 
 ## Transcript
 

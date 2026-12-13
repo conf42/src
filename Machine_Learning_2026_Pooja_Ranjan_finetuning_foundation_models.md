@@ -1,12 +1,16 @@
 # Stop Failures Before They Happen: Gradient Boosting for Perfect Flows
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Pooja Ranjan](https://www.conf42.com/speaker_Pooja_Ranjan) (Engineering Manager @ Oracle). Page: https://www.conf42.com/Machine_Learning_2026_Pooja_Ranjan_finetuning_foundation_models
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Pooja Ranjan](https://www.conf42.com/speaker_Pooja_Ranjan) (Engineering Manager @ Oracle), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Pooja_Ranjan_finetuning_foundation_models
 
 Video: https://www.youtube.com/watch?v=fCJIA2VX6P0
 
 ## Abstract
 
 Learn how automation transforms compliance from a bottleneck into a strategic advantage for ML-driven SaaS. This talk reveals practical, data-backed methods to scale securely, reduce engineering overhead, and build sustainable, high-trust platforms powered by continuous compliance.
+
+## How to cite this talk
+
+Pooja Ranjan, "Stop Failures Before They Happen: Gradient Boosting for Perfect Flows", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Pooja_Ranjan_finetuning_foundation_models
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # When Infrastructure as Code Ends - The practical guide to creating Terraform Providers
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Harel Safra](https://www.conf42.com/speaker_Harel_Safra) (Data Platform Engineering Team Lead @ Riskified). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Harel_Safra_infrastructure_ends_practical
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Harel Safra](https://www.conf42.com/speaker_Harel_Safra) (Data Platform Engineering Team Lead @ Riskified), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Harel_Safra_infrastructure_ends_practical
 
 Video: https://www.youtube.com/watch?v=oWSn7EQRWqM
 
@@ -15,6 +15,10 @@ Adding new functionality to Terraform can be daunting: it’s written only in Go
 - Schemas and attributes are used to map between terraform configuration files and the code itself. These descriptions are later on grabbed by the plugin by the documentation framework to create these lovely documentation files. You probably want to run it locally and debug it in case there are errors.
 
 - So to wrap it up by journey with the provider started with no provider. I started by learning go and terraform framework. I then created code for the provider and released more features. People appear to be using it. If you have any questions, feel free to reach out to me.
+
+## How to cite this talk
+
+Harel Safra, "When Infrastructure as Code Ends - The practical guide to creating Terraform Providers", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Harel_Safra_infrastructure_ends_practical
 
 ## Transcript
 

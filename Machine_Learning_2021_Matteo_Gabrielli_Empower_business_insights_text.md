@@ -1,6 +1,6 @@
 # Empower your business use cases by getting insights from text
 
-A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Matteo Gabrielli](https://www.conf42.com/speaker_Matteo_Gabrielli) (Solutions Architect @ AWS). Page: https://www.conf42.com/Machine_Learning_2021_Matteo_Gabrielli_Empower_business_insights_text
+A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Matteo Gabrielli](https://www.conf42.com/speaker_Matteo_Gabrielli) (Solutions Architect @ AWS), July 29 2021. Page: https://www.conf42.com/Machine_Learning_2021_Matteo_Gabrielli_Empower_business_insights_text
 
 Video: https://www.youtube.com/watch?v=mIX_TU-7kP4
 
@@ -21,6 +21,10 @@ AWS AI services are putting Machine Learning in the hands of every builder. In t
 - The document understanding demo solution was deployed inside my AWS account. It includes OCR form extraction, intelligent search table extraction, entity detection, medical entity detection and reduction controls. Later on I will tell you more about how and where you can find this cloudformation template just to launch and to deploy it.
 
 - The document understanding solution is also really nice to demonstrate the value of intelligent search. The code is open source so you can find the solution and also tweak it and maybe adapt it to your specific use case. If you want to explore more about machine learning on AWS, just click on your URL bar.
+
+## How to cite this talk
+
+Matteo Gabrielli, "Empower your business use cases by getting insights from text", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Matteo_Gabrielli_Empower_business_insights_text
 
 ## Transcript
 

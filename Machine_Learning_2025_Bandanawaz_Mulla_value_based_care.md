@@ -1,6 +1,6 @@
 # Overcoming Key Challenges in Value-Based Care through Cloud Solutions
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Bandanawaz Mulla](https://www.conf42.com/speaker_Bandanawaz_Mulla) (Senior Manager Platform Strategy @ Health Care Service Corporation). Page: https://www.conf42.com/Machine_Learning_2025_Bandanawaz_Mulla_value_based_care
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Bandanawaz Mulla](https://www.conf42.com/speaker_Bandanawaz_Mulla) (Senior Manager Platform Strategy @ Health Care Service Corporation), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Bandanawaz_Mulla_value_based_care
 
 Video: https://www.youtube.com/watch?v=96iCOppiWTk
 
@@ -19,6 +19,10 @@ Moreover, AI and machine learning applications on the cloud facilitate predictiv
 Additionally, cloud tools improve patient engagement by enabling automated communication and integration with wearable devices, resulting in better adherence to care plans.
 With built-in HIPAA, HITRUST, and SOC 2 compliance, cloud platforms ensure robust data security, reducing the risk of breaches and simplifying audit processes.
 Through these innovations, cloud technology can empower healthcare providers to navigate the challenges of VBC, driving improved patient outcomes at lower costs.
+
+## How to cite this talk
+
+Bandanawaz Mulla, "Overcoming Key Challenges in Value-Based Care through Cloud Solutions", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Bandanawaz_Mulla_value_based_care
 
 ## Transcript
 

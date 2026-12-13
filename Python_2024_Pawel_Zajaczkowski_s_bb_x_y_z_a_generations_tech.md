@@ -1,6 +1,6 @@
 # S, BB, X, Y, Z, a - a plethora of generations in Tech
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Pawel Zajaczkowski](https://www.conf42.com/speaker_Pawel_Zajaczkowski) (Software Development Manager @ Xebia). Page: https://www.conf42.com/Python_2024_Pawel_Zajaczkowski_s_bb_x_y_z_a_generations_tech
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Pawel Zajaczkowski](https://www.conf42.com/speaker_Pawel_Zajaczkowski) (Software Development Manager @ Xebia), February 29 2024. Page: https://www.conf42.com/Python_2024_Pawel_Zajaczkowski_s_bb_x_y_z_a_generations_tech
 
 Video: https://www.youtube.com/watch?v=YQGurqQWkSw
 
@@ -29,6 +29,10 @@ A slightly sentimental take on the topic of generational differences in the work
 - Experiment with different generations. How different generations would approach being told to roll the boat. All of us need some kind of stability in the company. Different generations put emphasis on different things.
 
 - All right, so we are nearing to an end, so called those last slide. QR code actually leads to my LinkedIn profile. You're very welcome to join my network. If you'd like to reach me in private, ask some questions, you are very welcome.
+
+## How to cite this talk
+
+Pawel Zajaczkowski, "S, BB, X, Y, Z, a - a plethora of generations in Tech", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Pawel_Zajaczkowski_s_bb_x_y_z_a_generations_tech
 
 ## Transcript
 

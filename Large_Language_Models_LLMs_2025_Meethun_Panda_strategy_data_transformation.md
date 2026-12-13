@@ -1,12 +1,16 @@
 # Digital & Data/AI Strategy and Transformation
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Meethun Panda](https://www.conf42.com/speaker_Meethun_Panda) (Associate Partner @ Bain & Company). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Meethun_Panda_strategy_data_transformation
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Meethun Panda](https://www.conf42.com/speaker_Meethun_Panda) (Associate Partner @ Bain & Company), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Meethun_Panda_strategy_data_transformation
 
 Video: https://www.youtube.com/watch?v=QtjASbdAmAw
 
 ## Abstract
 
 Digital & Data/AI strategy and transformation with a focus on Large Language Models (LLMs) like GPT can be transformative for businesses, industries, and society.
+
+## How to cite this talk
+
+Meethun Panda, "Digital & Data/AI Strategy and Transformation", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Meethun_Panda_strategy_data_transformation
 
 ## Transcript
 

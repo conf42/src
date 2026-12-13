@@ -1,6 +1,6 @@
 # Cloud-Native ML Infrastructure: Building Resilient Apache Spark Clusters on Kubernetes for AI Workloads
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Anant Kumar](https://www.conf42.com/speaker_Anant_Kumar) (Tech Lead @ Salesforce). Page: https://www.conf42.com/Cloud_Native_2025_Anant_Kumar_apache_spark_clusters
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Anant Kumar](https://www.conf42.com/speaker_Anant_Kumar) (Tech Lead @ Salesforce), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Anant_Kumar_apache_spark_clusters
 
 Video: https://www.youtube.com/watch?v=h3tRcHW5g3Y
 
@@ -18,6 +18,10 @@ Key Topics
 - Monitoring and observability solutions for distributed ML training  
 
 Attendees will gain practical insights into building cloud-native data infrastructure that scales effectively for AI/ML workloads, with real-world examples of Kubernetes configurations, deployment patterns, and operational best practices.
+
+## How to cite this talk
+
+Anant Kumar, "Cloud-Native ML Infrastructure: Building Resilient Apache Spark Clusters on Kubernetes for AI Workloads", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Anant_Kumar_apache_spark_clusters
 
 ## Transcript
 

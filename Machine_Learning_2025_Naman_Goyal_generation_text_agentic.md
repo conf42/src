@@ -1,12 +1,16 @@
 # Beyond Text Generation: The Rise of Agentic AI and Its Transformative Potential
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Naman Goyal](https://www.conf42.com/speaker_Naman_Goyal) (Machine Learning Engineer @ Google DeepMind). Page: https://www.conf42.com/Machine_Learning_2025_Naman_Goyal_generation_text_agentic
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Naman Goyal](https://www.conf42.com/speaker_Naman_Goyal) (Machine Learning Engineer @ Google DeepMind), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Naman_Goyal_generation_text_agentic
 
 Video: https://www.youtube.com/watch?v=JX-AgMgs1GQ
 
 ## Abstract
 
 Discover how AI is evolving from passive text generators to autonomous agents capable of making decisions, interacting with environments, and pursuing goals. Learn the technical foundations reshaping industries today and how this revolution will transform human-AI collaboration forever.
+
+## How to cite this talk
+
+Naman Goyal, "Beyond Text Generation: The Rise of Agentic AI and Its Transformative Potential", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Naman_Goyal_generation_text_agentic
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Beyond Monitoring: The Rise of Observability Platform
 
-A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Sameer Paradkar](https://www.conf42.com/speaker_Sameer_Paradkar) (IT Architect, Author, Speaker @ Eviden, an AtoS Business). Page: https://www.conf42.com/Observability_2023_Sameer_Paradkar_beyond_monitoring
+A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Sameer Paradkar](https://www.conf42.com/speaker_Sameer_Paradkar) (IT Architect, Author, Speaker @ Eviden, an AtoS Business), June 8 2023. Page: https://www.conf42.com/Observability_2023_Sameer_Paradkar_beyond_monitoring
 
 Video: https://www.youtube.com/watch?v=Muj_xY3So28
 
@@ -27,6 +27,10 @@ In a complex, multi-layered, distributed computing environment with so many inte
 - The more concrete and focused solutions you have, there's more capability and features in it. But definitely I think that's something that needs to be analyzed on a case to case basis. This is the open source stacks that are typically leveraged for various tiers.
 
 - Aiops is the next stage of your solutioning or your platform. It includes your itsm and automation around that. And it also includes the things that you will basically leverage to have a kind have an autonomous architecture. I hope you have found this presentation insightful and informative.
+
+## How to cite this talk
+
+Sameer Paradkar, "Beyond Monitoring: The Rise of Observability Platform", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Sameer_Paradkar_beyond_monitoring
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Enhancing Banking Security: Leveraging AI and Data Engineering for Effective Fraud Detection and Prevention
 
-A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Giriprasad Manoharan](https://www.conf42.com/speaker_Giriprasad_Manoharan) (Senior Data Engineer @ Atyeti). Page: https://www.conf42.com/Observability_2024_Giriprasad_Manoharan_ai_fraud_detection
+A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Giriprasad Manoharan](https://www.conf42.com/speaker_Giriprasad_Manoharan) (Senior Data Engineer @ Atyeti), June 13 2024. Page: https://www.conf42.com/Observability_2024_Giriprasad_Manoharan_ai_fraud_detection
 
 Video: https://www.youtube.com/watch?v=xd_P5BsHwGk
 
@@ -11,6 +11,10 @@ Discover how AI and advanced data engineering revolutionize fraud detection in b
 ## Key takeaways
 
 -  AI and data engineering is setting new standards in fraud management. Leading financial institutions have seen remarkable success with the integration of our AI driven systems. Integration of AI into banking security is not just a trend, but a necessity in today's digital age.
+
+## How to cite this talk
+
+Giriprasad Manoharan, "Enhancing Banking Security: Leveraging AI and Data Engineering for Effective Fraud Detection and Prevention", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Giriprasad_Manoharan_ai_fraud_detection
 
 ## Transcript
 

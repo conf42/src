@@ -1,12 +1,16 @@
 # AI-Powered Anomaly Detection in Cloud Data Pipelines: Revolutionizing Data Quality Management
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Santosh Kumar Sana](https://www.conf42.com/speaker_Santosh_Kumar_Sana) (Senior Database administrator @ Insightglobal LLC). Page: https://www.conf42.com/Machine_Learning_2025_Santosh_Kumar_Sana_pipelines_quality_anomaly
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Santosh Kumar Sana](https://www.conf42.com/speaker_Santosh_Kumar_Sana) (Senior Database administrator @ Insightglobal LLC), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Santosh_Kumar_Sana_pipelines_quality_anomaly
 
 Video: https://www.youtube.com/watch?v=cgYT0k5LnOc
 
 ## Abstract
 
 Unlock the future of cloud data management with AI-driven anomaly detection! Machine learning transforms data quality by identifying issues faster, reducing latency, and boosting efficiency. Learn how AI revolutionizes cloud pipelines and drives smarter, faster decision-making!
+
+## How to cite this talk
+
+Santosh Kumar Sana, "AI-Powered Anomaly Detection in Cloud Data Pipelines: Revolutionizing Data Quality Management", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Santosh_Kumar_Sana_pipelines_quality_anomaly
 
 ## Transcript
 

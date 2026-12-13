@@ -1,6 +1,6 @@
 # Fall in LOVE with Unit Testing!
 
-A talk at [Conf42 Rustlang 2023](https://www.conf42.com/rustlang2023) by [Joe Skeen](https://www.conf42.com/speaker_Joe_Skeen) (Developer & Mentor @ World-Class Engineers). Page: https://www.conf42.com/Rustlang_2023_Joe_Skeen_love_unit_testing
+A talk at [Conf42 Rustlang 2023](https://www.conf42.com/rustlang2023) by [Joe Skeen](https://www.conf42.com/speaker_Joe_Skeen) (Developer & Mentor @ World-Class Engineers), August 24 2023. Page: https://www.conf42.com/Rustlang_2023_Joe_Skeen_love_unit_testing
 
 Video: https://www.youtube.com/watch?v=-fDIPnG6xJc
 
@@ -17,6 +17,10 @@ Most developers I have worked with throughout my career have two things in commo
 - Every automated test case is made up of three stages in order of execution. Structure your unit test implementation using aaa. Create nested modules for each level of nesting of our use cases.
 
 - There are so many more topics in unit testing I'd love two cover, such as mocking external dependencies testing, asynchronous code testing, multithreaded code. If you would like to learn more about unit testing and how to apply it to your own code, please reach out to me.
+
+## How to cite this talk
+
+Joe Skeen, "Fall in LOVE with Unit Testing!", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Joe_Skeen_love_unit_testing
 
 ## Transcript
 

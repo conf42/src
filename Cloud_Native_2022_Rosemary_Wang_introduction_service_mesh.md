@@ -1,6 +1,6 @@
 # A Developer’s Introduction to Service Mesh
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Rosemary Wang](https://www.conf42.com/speaker_Rosemary_Wang) (Developer Advocate @ HashiCorp). Page: https://www.conf42.com/Cloud_Native_2022_Rosemary_Wang_introduction_service_mesh
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Rosemary Wang](https://www.conf42.com/speaker_Rosemary_Wang) (Developer Advocate @ HashiCorp), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Rosemary_Wang_introduction_service_mesh
 
 Video: https://www.youtube.com/watch?v=slyuCb4HgH4
 
@@ -21,6 +21,10 @@ In this session, you dive into why and how a service mesh can alleviate the mana
 - There's two sources of telemetry, and that's for metrics and for traces. You must have both application and service mesh. Not all the information in the service mesh metrics and traces will help unless you have the application side set up to do that.
 
 - Service discovery, balance, cloud balancing, security, traffic management, and telemetry. You can do this within an application, but you can also abstract some of these functionalities away into a service mesh. If you have any questions about what the appropriate configurations are, you're more than welcome to reach out to me.
+
+## How to cite this talk
+
+Rosemary Wang, "A Developer’s Introduction to Service Mesh", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Rosemary_Wang_introduction_service_mesh
 
 ## Transcript
 

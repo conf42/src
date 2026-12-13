@@ -1,6 +1,6 @@
 # Migrating a monolith to Cloud-Native and the stumbling blocks that you don’t know about
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [JJ Asghar](https://www.conf42.com/speaker_JJ_Asghar) (Developer Advocate @ IBM). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_JJ_Asghar_migrating_monolith_cloudnative_stumbling_blocks
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [JJ Asghar](https://www.conf42.com/speaker_JJ_Asghar) (Developer Advocate @ IBM), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_JJ_Asghar_migrating_monolith_cloudnative_stumbling_blocks
 
 Video: https://www.youtube.com/watch?v=619imFuw7gw
 
@@ -52,6 +52,10 @@ Introductions
 - When moving to the cloud native ecosystem, be sure you're choosing the right tool, the right job. Look for optimizations instead of features. You pay up front, you'll be able to get dividends for that later on.
 
 - Thank you. And again at jjasgar on Twitter and awesome@ibm. com. I look forward to hopefully seeing you in real life soon. Things so much. Bye.
+
+## How to cite this talk
+
+JJ Asghar, "Migrating a monolith to Cloud-Native and the stumbling blocks that you don’t know about", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_JJ_Asghar_migrating_monolith_cloudnative_stumbling_blocks
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Supply Chain Security for OpenSource Projects - it's time to prepare!
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Sven Ruppert](https://www.conf42.com/speaker_Sven_Ruppert) (Developer Advocate @ JFrog). Page: https://www.conf42.com/Cloud_Native_2023_Sven_Ruppert_supply_chain_security_opensource_projects
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Sven Ruppert](https://www.conf42.com/speaker_Sven_Ruppert) (Developer Advocate @ JFrog), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Sven_Ruppert_supply_chain_security_opensource_projects
 
 Video: https://www.youtube.com/watch?v=fkCu75rn85E
 
@@ -27,6 +27,10 @@ Attacks on the OS supply chain are becoming more sophisticated. What are the ess
 - Inside the JFrog platform you will find not only the CBSS values, CBS two, three one. You will find the basic metrics as well. And there you can see if this is important for you. Have a look if there's a CVE number to get more information and decide if this vulnerability is critical.
 
 - Okay. Finally, I found my place for tonight. Perfect. If you want to contact me, use Twitter, LinkedIn. Otherwise, go to webinars workshops. Have a nice day, have the rest of your day. Relax.
+
+## How to cite this talk
+
+Sven Ruppert, "Supply Chain Security for OpenSource Projects - it's time to prepare!", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Sven_Ruppert_supply_chain_security_opensource_projects
 
 ## Transcript
 

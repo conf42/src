@@ -1,12 +1,16 @@
 # Prompt Engineering for E-commerce AI: Transforming Seller Tools by 2030
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Sureshkumar Karuppuchamy](https://www.conf42.com/speaker_Sureshkumar_Karuppuchamy) (Engineering Lead - eBay Listing Platform and APIs @ eBay). Page: https://www.conf42.com/Prompt_Engineering_2025_Sureshkumar_Karuppuchamy_ecommerce_tools_ai
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Sureshkumar Karuppuchamy](https://www.conf42.com/speaker_Sureshkumar_Karuppuchamy) (Engineering Lead - eBay Listing Platform and APIs @ eBay), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Sureshkumar_Karuppuchamy_ecommerce_tools_ai
 
 Video: https://www.youtube.com/watch?v=qEPNReNZRhM
 
 ## Abstract
 
 Learn proven prompt engineering strategies that transform e-commerce AI tools. Discover frameworks for personalization, inventory, content, and conversational commerce that deliver measurable ROI and competitive advantage.
+
+## How to cite this talk
+
+Sureshkumar Karuppuchamy, "Prompt Engineering for E-commerce AI: Transforming Seller Tools by 2030", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Sureshkumar_Karuppuchamy_ecommerce_tools_ai
 
 ## Transcript
 

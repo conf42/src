@@ -1,6 +1,6 @@
 # Local Microservice Development with Remote Kubernetes Assist
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Zachary Conger](https://www.conf42.com/speaker_Zachary_Conger) (Senior DevOps Engineer @ StackHawk). Page: https://www.conf42.com/Cloud_Native_2022_Zachary_Conger_local_microservice_development_remote_kubernetes_assist
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Zachary Conger](https://www.conf42.com/speaker_Zachary_Conger) (Senior DevOps Engineer @ StackHawk), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Zachary_Conger_local_microservice_development_remote_kubernetes_assist
 
 Video: https://www.youtube.com/watch?v=WDFJ0zGlsSs
 
@@ -23,6 +23,10 @@ This talk will look at the tradeoffs of these different tools and the iterations
 - New Biodome command gives access to common build functions that we've abstracted out into libraries in ArI. It works directly against the Kubernetes and AWS APIs. It's opinionated, super simple to use for newcomers, and it's flexible and extensible.
 
 - Were also thought about other functions that we can use to provision other kinds of resources for developers. We ended up building an IDP that really helps our developers get on board fast. I want to take a moment to thank all of the developers at Stackhawk. Everybody really took part in this project.
+
+## How to cite this talk
+
+Zachary Conger, "Local Microservice Development with Remote Kubernetes Assist", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Zachary_Conger_local_microservice_development_remote_kubernetes_assist
 
 ## Transcript
 

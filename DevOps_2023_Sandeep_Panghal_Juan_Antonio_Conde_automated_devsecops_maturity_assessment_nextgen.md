@@ -1,6 +1,6 @@
 # Automated DevSecOps maturity Assessment using Next-gen Technologies
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Sandeep Panghal](https://www.conf42.com/speaker_Sandeep_Panghal) (Senior Engagement Manager @ Tata Consultancy Services) and [Juan Antonio Conde](https://www.conf42.com/speaker_Juan_Antonio_Conde) (Head of Application Portfolio Composition @ Zurich Insurance Group). Page: https://www.conf42.com/DevOps_2023_Sandeep_Panghal_Juan_Antonio_Conde_automated_devsecops_maturity_assessment_nextgen
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Sandeep Panghal](https://www.conf42.com/speaker_Sandeep_Panghal) (Senior Engagement Manager @ Tata Consultancy Services) and [Juan Antonio Conde](https://www.conf42.com/speaker_Juan_Antonio_Conde) (Head of Application Portfolio Composition @ Zurich Insurance Group), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Sandeep_Panghal_Juan_Antonio_Conde_automated_devsecops_maturity_assessment_nextgen
 
 Video: https://www.youtube.com/watch?v=RAeeqF9q11I
 
@@ -28,6 +28,10 @@ Juan and Sandeep will explain the challenges, opportunities, and benefits identi
 - More than 200 applications from twelve business units has been assessed. Monthly onboarding ratio is about 20% plus 20%. Lead time to market KPIs decreased by 9% over the last nine months. More to come within the next months and years.
 
 - Thank you very much for listening us and if you are interested to know a bit more about data hook. Here you have our email address. Feel free to reach out. I will be more than happy to get in contact with you.
+
+## How to cite this talk
+
+Sandeep Panghal and Juan Antonio Conde, "Automated DevSecOps maturity Assessment using Next-gen Technologies", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Sandeep_Panghal_Juan_Antonio_Conde_automated_devsecops_maturity_assessment_nextgen
 
 ## Transcript
 

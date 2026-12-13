@@ -1,12 +1,16 @@
 # High-Performance Fraud Detection with Python: Architecting a Cloud-Native Solution for 1.5M Transactions per Second
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Narendra Bhargav Boggarapu](https://www.conf42.com/speaker_Narendra_Bhargav_Boggarapu) (Lead Software Engineer @ Wellsfargo). Page: https://www.conf42.com/Python_2025_Narendra_Bhargav_Boggarapu_fraud_python_transactions
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Narendra Bhargav Boggarapu](https://www.conf42.com/speaker_Narendra_Bhargav_Boggarapu) (Lead Software Engineer @ Wellsfargo), February 6 2025. Page: https://www.conf42.com/Python_2025_Narendra_Bhargav_Boggarapu_fraud_python_transactions
 
 Video: https://www.youtube.com/watch?v=21_u_XDBnTo
 
 ## Abstract
 
 Learn how Python powers a fraud detection system processing 1.5M transactions/second across 1,000+ nodes! Discover the architecture behind 97% detection accuracy using FastAPI, Ray, and MLflow. See how async processing and distributed ML saved a Fortune 100 company $2.3B in fraud losses.
+
+## How to cite this talk
+
+Narendra Bhargav Boggarapu, "High-Performance Fraud Detection with Python: Architecting a Cloud-Native Solution for 1.5M Transactions per Second", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Narendra_Bhargav_Boggarapu_fraud_python_transactions
 
 ## Transcript
 

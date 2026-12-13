@@ -1,6 +1,6 @@
 # Orchestrating Agentic State Machines with LangGraph: Learnings from Automating clinical documentation
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Rajeshwari Sah](https://www.conf42.com/speaker_Rajeshwari_Sah) (Machine Learning Engineer @ Apple). Page: https://www.conf42.com/Machine_Learning_2026_Rajeshwari_Sah_labeling_annotation_quality
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Rajeshwari Sah](https://www.conf42.com/speaker_Rajeshwari_Sah) (Machine Learning Engineer @ Apple), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Rajeshwari_Sah_labeling_annotation_quality
 
 Video: https://www.youtube.com/watch?v=JKyT_8Def2c
 
@@ -19,6 +19,10 @@ Summarization Agent - generates structured SOAP notes and validates internal con
 Attendees will see how LangGraph enables state-aware orchestration and real-time coordination between these agents, how to integrate retrieval grounding using clinical ontologies (ICD-10, SNOMED), and how to measure performance with F1, ROUGE-L, and readability metrics.
 
 By the end, participants will deploy a lightweight, production-ready prototype that demonstrates how agentic workflows can automate time-consuming documentation tasks, while remaining transparent, auditable, and compliant.
+
+## How to cite this talk
+
+Rajeshwari Sah, "Orchestrating Agentic State Machines with LangGraph: Learnings from Automating clinical documentation", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Rajeshwari_Sah_labeling_annotation_quality
 
 ## Transcript
 

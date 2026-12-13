@@ -1,6 +1,6 @@
 # How to TDD in legacy code
 
-A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Gil Zilberfeld](https://www.conf42.com/speaker_Gil_Zilberfeld) (Wizard of Testing @ TestinGil). Page: https://www.conf42.com/Python_2022_Gil_Zilberfeld_TDD_legacy_code
+A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Gil Zilberfeld](https://www.conf42.com/speaker_Gil_Zilberfeld) (Wizard of Testing @ TestinGil), January 27 2022. Page: https://www.conf42.com/Python_2022_Gil_Zilberfeld_TDD_legacy_code
 
 Video: https://www.youtube.com/watch?v=kxWvP-y49sw
 
@@ -33,6 +33,10 @@ Key points
 - So we currently have a behavior that if you press a number and then the operation. But we don't have minus yet. So I'm going to take a couple of refactoring patterns that make things simpler. How do you make an arrow less of an arrow?
 
 - So I want to summarize what we did and the principles behind them. You don't want to break whatever else worked until now. Second thing is like you focus on what you want to do, where you want it. Final thing, the refactoring. Write a test, fix a bug, do it over and over.
+
+## How to cite this talk
+
+Gil Zilberfeld, "How to TDD in legacy code", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Gil_Zilberfeld_TDD_legacy_code
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Revolutionizing Life and Annuities: The Impact of AI and ML on Claims Processing and Consumer Behavior Analysis
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Praveen Kumar](https://www.conf42.com/speaker_Praveen_Kumar) (Practice Lead @ AllianzLife). Page: https://www.conf42.com/Incident_Management_2024_Praveen_Kumar_34_life_annuities_ai
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Praveen Kumar](https://www.conf42.com/speaker_Praveen_Kumar) (Practice Lead @ AllianzLife), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Praveen_Kumar_34_life_annuities_ai
 
 Video: https://www.youtube.com/watch?v=M_bS7c2a2n8
 
 ## Abstract
 
 Discover how AI and ML are revolutionizing the Life and Annuities industry! Learn how automated claims processing slashes costs by 40% and boosts accuracy to 80%, while predictive analytics drive 30% higher customer retention. Unveil actionable insights to transform your insurance strategy!
+
+## How to cite this talk
+
+Praveen Kumar, "Revolutionizing Life and Annuities: The Impact of AI and ML on Claims Processing and Consumer Behavior Analysis", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Praveen_Kumar_34_life_annuities_ai
 
 ## Transcript
 

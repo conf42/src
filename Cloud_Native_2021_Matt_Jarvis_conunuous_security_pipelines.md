@@ -1,6 +1,6 @@
 # Continuous Security - Building Security into your Pipelines
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Matt Jarvis](https://www.conf42.com/speaker_Matt_Jarvis) (Senior Developer Advocate @ Snyk). Page: https://www.conf42.com/Cloud_Native_2021_Matt_Jarvis_conunuous_security_pipelines
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Matt Jarvis](https://www.conf42.com/speaker_Matt_Jarvis) (Senior Developer Advocate @ Snyk), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Matt_Jarvis_conunuous_security_pipelines
 
 Video: https://www.youtube.com/watch?v=VhUYRuhm5pA
 
@@ -17,6 +17,10 @@ I will talk through the problem space, look at the kinds of security issues we n
 - The boundaries of what's an application and what constitutes infrastructure are becoming increasingly blurred. Over 70% of all security vulnerabilities are found in indirect dependencies. How do we make sure our applications and our infrastructure are secure when our working practices are evolving into super fast delivery pipelines?
 
 - Inside containers is also a risk point. If that container is then exploited, it allows an attacker to download new software. We need to embed security into our development pipeline. This is really all about the human aspect, making sure that our processes are correct.
+
+## How to cite this talk
+
+Matt Jarvis, "Continuous Security - Building Security into your Pipelines", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Matt_Jarvis_conunuous_security_pipelines
 
 ## Transcript
 

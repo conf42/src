@@ -1,12 +1,16 @@
 # Environment as a service: unlock innovation and speed up products development
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Caio Medeiros Pinto](https://www.conf42.com/speaker_Caio_Medeiros_Pinto) (DevOps Human & Evangelist @ Citi). Page: https://www.conf42.com/DevOps_2025_Caio_Medeiros_Pinto_environment_products_innovation
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Caio Medeiros Pinto](https://www.conf42.com/speaker_Caio_Medeiros_Pinto) (DevOps Human & Evangelist @ Citi), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Caio_Medeiros_Pinto_environment_products_innovation
 
 Video: https://www.youtube.com/watch?v=KzYuZFfvtwQ
 
 ## Abstract
 
 At your organization, how easy is for any product team ask for a new environment or either scale an existing one? It should be as fast as possible to not disturb fast flow to production.
+
+## How to cite this talk
+
+Caio Medeiros Pinto, "Environment as a service: unlock innovation and speed up products development", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Caio_Medeiros_Pinto_environment_products_innovation
 
 ## Transcript
 

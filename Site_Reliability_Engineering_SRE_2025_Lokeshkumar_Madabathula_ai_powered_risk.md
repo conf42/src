@@ -1,12 +1,16 @@
 # AI-Powered Risk Management: Leveraging Predictive Models for Financial Stability Amid Market Uncertainty
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Lokeshkumar Madabathula](https://www.conf42.com/speaker_Lokeshkumar_Madabathula). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Lokeshkumar_Madabathula_ai_powered_risk
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Lokeshkumar Madabathula](https://www.conf42.com/speaker_Lokeshkumar_Madabathula), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Lokeshkumar_Madabathula_ai_powered_risk
 
 Video: https://www.youtube.com/watch?v=q1PZfJU4u3I
 
 ## Abstract
 
 Unlock the future of finance with AI-driven risk management! See how predictive models are transforming market volatility, enabling smarter decisions, and saving millions. Explore cutting-edge techniques and real-world case studies reshaping financial stability for tomorrow's markets.
+
+## How to cite this talk
+
+Lokeshkumar Madabathula, "AI-Powered Risk Management: Leveraging Predictive Models for Financial Stability Amid Market Uncertainty", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Lokeshkumar_Madabathula_ai_powered_risk
 
 ## Transcript
 

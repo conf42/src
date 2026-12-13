@@ -1,6 +1,6 @@
 # 🚀 Supercharge your Node.JS with Rust
 
-A talk at [Conf42 Rustlang 2022](https://www.conf42.com/rustlang2022) by [Dmitry Kudryavtsev](https://www.conf42.com/speaker_Dmitry_Kudryavtsev) (Senior Software Engineer @ Forter). Page: https://www.conf42.com/Rustlang_2022_Dmitry_Kudryavtsev_supercharge_nodejs
+A talk at [Conf42 Rustlang 2022](https://www.conf42.com/rustlang2022) by [Dmitry Kudryavtsev](https://www.conf42.com/speaker_Dmitry_Kudryavtsev) (Senior Software Engineer @ Forter), September 1 2022. Page: https://www.conf42.com/Rustlang_2022_Dmitry_Kudryavtsev_supercharge_nodejs
 
 Video: https://www.youtube.com/watch?v=yoNoEKZXgMY
 
@@ -29,6 +29,10 @@ But there are two solutions to introduce high performance into JavaScript and No
 - You can't access files from webassembly because Webassembly does not have access. If you need to have access to the standard library, your only solution today is to use native modules. For native models it's always important to recompile to the target architecture.
 
 - Native modules can't be used in the browser because JavaScript has no support for foreign function interface. Webassembly is meant to replace non performant Javascript code. I hope you learned something.
+
+## How to cite this talk
+
+Dmitry Kudryavtsev, "🚀 Supercharge your Node.JS with Rust", Conf42 Rustlang 2022, September 1 2022. https://www.conf42.com/Rustlang_2022_Dmitry_Kudryavtsev_supercharge_nodejs
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # To build a production-ready distributed task queue system with celery
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Vishrut Kohli](https://www.conf42.com/speaker_Vishrut_Kohli) (Software Engineer @ Grofers). Page: https://www.conf42.com/Python_2021_Vishrut_Kohli_productionready_distributed_task_queue_system_celery_django_queing
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Vishrut Kohli](https://www.conf42.com/speaker_Vishrut_Kohli) (Software Engineer @ Grofers), May 27 2021. Page: https://www.conf42.com/Python_2021_Vishrut_Kohli_productionready_distributed_task_queue_system_celery_django_queing
 
 Video: https://www.youtube.com/watch?v=-Xgv4ZVWORg
 
@@ -21,6 +21,10 @@ In this talk, we will see how we can take advantage of Celery to build a Highly 
 - The most basic version of resiliency is to enable autoretries in times of failure. You can also add circuit breaking elements. To make it more resilient, we can add exponential backup.
 
 - Celery provides two thresholds, max memory per child and max task per child. With the help of these commands, you can set thresholds either on the number of tasks executed by a process or the amount of memory being used by the process. When you're running something in production, you should always have the capability to keep an eye on it.
+
+## How to cite this talk
+
+Vishrut Kohli, "To build a production-ready distributed task queue system with celery", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Vishrut_Kohli_productionready_distributed_task_queue_system_celery_django_queing
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Building, Deploying and Observing SDKs as a Service
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [DeveloperSteve Coochin](https://www.conf42.com/speaker_DeveloperSteve_Coochin) (Senior Developer Advocate @ Lumigo). Page: https://www.conf42.com/DevOps_2023_DeveloperSteve_Coochin_building__deploying_observing_sdks_aas
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [DeveloperSteve Coochin](https://www.conf42.com/speaker_DeveloperSteve_Coochin) (Senior Developer Advocate @ Lumigo), January 26 2023. Page: https://www.conf42.com/DevOps_2023_DeveloperSteve_Coochin_building__deploying_observing_sdks_aas
 
 Video: https://www.youtube.com/watch?v=vxrSWGAt-r8
 
@@ -17,6 +17,10 @@ Maintaining and developing SDKs for a multiple of lang can be time consuming. Th
 - Distributed tracing is an industry standard method to monitor and observe different aspects to internal microservice infrastructure. Being able to make sense from that multitude of microservice deployments across multiple or all those different regions helps keeps things all nice and organized for errors.
 
 - Always remember to keep your end users in mind as much aas you can. Work out what works and continually look at ways to refine the end to end process. Remember to monitor and trace everything you possibly can. And remember to be excellent to each other.
+
+## How to cite this talk
+
+DeveloperSteve Coochin, "Building, Deploying and Observing SDKs as a Service", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_DeveloperSteve_Coochin_building__deploying_observing_sdks_aas
 
 ## Transcript
 

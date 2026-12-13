@@ -1,6 +1,6 @@
 # Quantum Computing career: start and grow in the Quantum Market
 
-A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Alberto Garcia Garcia](https://www.conf42.com/speaker_Alberto_Garcia_Garcia) (Quantum Computing Iberia Lead @ Accenture). Page: https://www.conf42.com/Quantum_Computing_2023_Alberto_Garcia_Garcia_start_grow_market
+A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Alberto Garcia Garcia](https://www.conf42.com/speaker_Alberto_Garcia_Garcia) (Quantum Computing Iberia Lead @ Accenture), June 29 2023. Page: https://www.conf42.com/Quantum_Computing_2023_Alberto_Garcia_Garcia_start_grow_market
 
 Video: https://www.youtube.com/watch?v=CWiSUO-ymp4
 
@@ -18,6 +18,10 @@ Come and see a clear example on how to grow in the Quantum Market till become a 
 - Since 2022, I moved to the global quantum computing department. My dream became really, I'm now spending 100% of my time working on quantum technologies. I really want to specialize on life science for problems like drug discovery or protein folding. For quantum technologies, talent is going to be a must.
 
 - Quantum computing is going to be the following continuous technology that will disrupt at all the business. All businesses needs to know how this technology will impact their business. Understanding the technology is not only training and reading papers, it's also experimenting with it.
+
+## How to cite this talk
+
+Alberto Garcia Garcia, "Quantum Computing career: start and grow in the Quantum Market", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Alberto_Garcia_Garcia_start_grow_market
 
 ## Transcript
 

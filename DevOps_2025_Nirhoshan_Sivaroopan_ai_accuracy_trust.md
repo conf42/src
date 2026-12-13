@@ -1,12 +1,16 @@
 # Building Trust in Generative AI: Accuracy Evaluation and Automation
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Nirhoshan Sivaroopan](https://www.conf42.com/speaker_Nirhoshan_Sivaroopan) (Software Engineer @ WSO2). Page: https://www.conf42.com/DevOps_2025_Nirhoshan_Sivaroopan_ai_accuracy_trust
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Nirhoshan Sivaroopan](https://www.conf42.com/speaker_Nirhoshan_Sivaroopan) (Software Engineer @ WSO2), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Nirhoshan_Sivaroopan_ai_accuracy_trust
 
 Video: https://www.youtube.com/watch?v=-c2P-9X80VY
 
 ## Abstract
 
 Generative AI meets precision with Retrieval-Augmented Generation (RAG), combining retrieval and generation for accurate, context-aware responses. This talk unveils a framework for automated RAG evaluation, integrated into CI/CD pipelines, ensuring continuous improvement and reliable AI solutions.
+
+## How to cite this talk
+
+Nirhoshan Sivaroopan, "Building Trust in Generative AI: Accuracy Evaluation and Automation", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Nirhoshan_Sivaroopan_ai_accuracy_trust
 
 ## Transcript
 

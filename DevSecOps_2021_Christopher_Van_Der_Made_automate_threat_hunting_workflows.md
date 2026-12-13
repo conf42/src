@@ -1,6 +1,6 @@
 # Stay ahead of the game: automate your threat hunting workflows
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Christopher Van Der Made](https://www.conf42.com/speaker_Christopher_Van_Der_Made) (Developer Advocate @ Cisco). Page: https://www.conf42.com/DevSecOps_2021_Christopher_Van_Der_Made_automate_threat_hunting_workflows
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Christopher Van Der Made](https://www.conf42.com/speaker_Christopher_Van_Der_Made) (Developer Advocate @ Cisco), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Christopher_Van_Der_Made_automate_threat_hunting_workflows
 
 Video: https://www.youtube.com/watch?v=NJOYKX4gAUg
 
@@ -33,6 +33,10 @@ During this session, you will learn how to hunt (and automate your hunt) for act
 - How can anyone keep track of and following certain hashtags and certain blog posts? How can you do that and also respond to alerts? I did a very similar script. I loop through RSS feeds and what I then do is I grab the body of a block and send that as raw text. There is a demo which you can watch.
 
 - With that, I would like to thank everyone for watching and listening. I hope you enjoyed the session and learned something new. If you do have any further questions, please feel free to reach out.
+
+## How to cite this talk
+
+Christopher Van Der Made, "Stay ahead of the game: automate your threat hunting workflows", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Christopher_Van_Der_Made_automate_threat_hunting_workflows
 
 ## Transcript
 

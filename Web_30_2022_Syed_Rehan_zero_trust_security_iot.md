@@ -1,6 +1,6 @@
 # Zero Trust Security with IoT
 
-A talk at [Conf42 Web 3.0 2022](https://www.conf42.com/web2022) by [Syed Rehan](https://www.conf42.com/speaker_Syed_Rehan) (Senior Global IoT Developer Evangelist @ AWS). Page: https://www.conf42.com/Web_30_2022_Syed_Rehan_zero_trust_security_iot
+A talk at [Conf42 Web 3.0 2022](https://www.conf42.com/web2022) by [Syed Rehan](https://www.conf42.com/speaker_Syed_Rehan) (Senior Global IoT Developer Evangelist @ AWS), December 15 2022. Page: https://www.conf42.com/Web_30_2022_Syed_Rehan_zero_trust_security_iot
 
 Video: https://www.youtube.com/watch?v=wdp1PSunTiw
 
@@ -27,6 +27,10 @@ The internet of things (IoT) covers billions of interconnected devices reachable
 -  AWS security hub allows you to create integrations to many, many different services. In here, you have chatbot card Iot, firewall, detective health. You can basically look at all of these in a single pane of glass to have a single security view.
 
 - On the right hand side, you will see a YouTube channel. There are three distinctive workshops which I wanted to mention. If you want to learn IoT, then we have security focused workshop, AWS Iot. And then finally we have Greengrass Workshop. Finally, thank you very much from me for listening to me and AWS.
+
+## How to cite this talk
+
+Syed Rehan, "Zero Trust Security with IoT", Conf42 Web 3.0 2022, December 15 2022. https://www.conf42.com/Web_30_2022_Syed_Rehan_zero_trust_security_iot
 
 ## Transcript
 

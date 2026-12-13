@@ -1,6 +1,6 @@
 # Player Piano - The World of ADW & ATP
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Rich Niemiec](https://www.conf42.com/speaker_Rich_Niemiec) (Chief Innovation Officer @ Viscosity North America). Page: https://www.conf42.com/DevOps_2024_Rich_Niemiec_player_piano_adw_atp
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Rich Niemiec](https://www.conf42.com/speaker_Rich_Niemiec) (Chief Innovation Officer @ Viscosity North America), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Rich_Niemiec_player_piano_adw_atp
 
 Video: https://www.youtube.com/watch?v=X77RbNjmTHo
 
@@ -29,6 +29,10 @@ Emerging information technology trends for the cloud have the power to transform
 - Now they have a vector database as well. Oracle's eight a stack. They have a digital assistant. But this generative AI is a big one. You want to look to build your foundation model for your company.
 
 - Gartner: The world is changing fast. Those who use things of the world should not become too attached. Things may come to those who wait, but only things left by those who hustle.
+
+## How to cite this talk
+
+Rich Niemiec, "Player Piano - The World of ADW & ATP", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Rich_Niemiec_player_piano_adw_atp
 
 ## Transcript
 

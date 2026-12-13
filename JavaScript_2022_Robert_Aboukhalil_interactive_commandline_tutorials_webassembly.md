@@ -1,6 +1,6 @@
 # Interactive command-line tutorials with WebAssembly
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Robert Aboukhalil](https://www.conf42.com/speaker_Robert_Aboukhalil) (Senior Software Engineer @ Chan Zuckerberg Initiative). Page: https://www.conf42.com/JavaScript_2022_Robert_Aboukhalil_interactive_commandline_tutorials_webassembly
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Robert Aboukhalil](https://www.conf42.com/speaker_Robert_Aboukhalil) (Senior Software Engineer @ Chan Zuckerberg Initiative), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Robert_Aboukhalil_interactive_commandline_tutorials_webassembly
 
 Video: https://www.youtube.com/watch?v=7mNesSk7p6A
 
@@ -17,6 +17,10 @@ Along the way, I'll discuss how to get started with WebAssembly, along with its 
 - Webassembly lets you run commands in the browser without reaching out to the server. It's also more secure to execute arbitrary commands within the sandbox of the browser. The advantages of using webassembly are cheaper and more responsive. But there are disadvantages.
 
 - Finally, I wanted to share some resources with you that I thought could be useful. sandboxbio is primarily focused on bioinformatics, but also has interesting command line tutorials. And this obviously also uses Webassembly, another resource. And finally, there's also my book levelupwasm. com.
+
+## How to cite this talk
+
+Robert Aboukhalil, "Interactive command-line tutorials with WebAssembly", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Robert_Aboukhalil_interactive_commandline_tutorials_webassembly
 
 ## Transcript
 

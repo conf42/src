@@ -1,6 +1,6 @@
 # From Slow to Go: Boosting your code with Profile-Guided Optimization
 
-A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Yashvardhan Kukreja](https://www.conf42.com/speaker_Yashvardhan_Kukreja) (Software Engineer (SRE) @ Red Hat). Page: https://www.conf42.com/Golang_2024_Yashvardhan_Kukreja_profileguided_optimization
+A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Yashvardhan Kukreja](https://www.conf42.com/speaker_Yashvardhan_Kukreja) (Software Engineer (SRE) @ Red Hat), April 25 2024. Page: https://www.conf42.com/Golang_2024_Yashvardhan_Kukreja_profileguided_optimization
 
 Video: https://www.youtube.com/watch?v=8yrhrtZOfgM
 
@@ -25,6 +25,10 @@ This talk would uncover the performance boosts PGO offers to Go apps, from strea
 - Let's play with profile guided optimization. Let's first build our code with nothing, with the, let's call it main. With, sorry, main, no pgo. And finally execute main with PGO. This time let's actually perform benchmarks.
 
 - So we explored the process of compilation, how compilation can be made more effective with feedback driven way. You can find all of these slides and all of the associated content at the link below in my GitHub under my GitHub profile and let me share the references. Finally, feel free to connect with me.
+
+## How to cite this talk
+
+Yashvardhan Kukreja, "From Slow to Go: Boosting your code with Profile-Guided Optimization", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Yashvardhan_Kukreja_profileguided_optimization
 
 ## Transcript
 

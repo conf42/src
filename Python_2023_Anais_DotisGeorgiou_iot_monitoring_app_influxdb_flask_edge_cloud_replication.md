@@ -1,6 +1,6 @@
 # Building an IoT Monitoring App with InfluxDB, Python, and Flask with Edge to cloud replication
 
-A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Anais Dotis-Georgiou](https://www.conf42.com/speaker_Anais_DotisGeorgiou) (Developer Advocate @ InfluxData). Page: https://www.conf42.com/Python_2023_Anais_DotisGeorgiou_iot_monitoring_app_influxdb_flask_edge_cloud_replication
+A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Anais Dotis-Georgiou](https://www.conf42.com/speaker_Anais_DotisGeorgiou) (Developer Advocate @ InfluxData), March 9 2023. Page: https://www.conf42.com/Python_2023_Anais_DotisGeorgiou_iot_monitoring_app_influxdb_flask_edge_cloud_replication
 
 Video: https://www.youtube.com/watch?v=KnOjmPHvwe4
 
@@ -27,6 +27,10 @@ The Internet of Things (IoT) is increasingly driven by sensor data, with devices
 - We recently launched influxDB cloud powered by our IoT storage engine. It will allow storage in parquet file format with unlimited cardinality. The new cloud version also supports SQL. The plan is eventually to roll iocs and SQL capabilities to our open source actions.
 
 - Edge data replication is the process of replicating data from an edge instance of oss to cloud using the edge data replication tool. Using a hybrid solution for our application provides the flexibility to move mundane tasks to the edge. This provides more scope for more interesting analysis and data storage to occur in the cloud.
+
+## How to cite this talk
+
+Anais Dotis-Georgiou, "Building an IoT Monitoring App with InfluxDB, Python, and Flask with Edge to cloud replication", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Anais_DotisGeorgiou_iot_monitoring_app_influxdb_flask_edge_cloud_replication
 
 ## Transcript
 

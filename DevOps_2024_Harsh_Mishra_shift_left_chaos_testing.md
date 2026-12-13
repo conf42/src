@@ -1,6 +1,6 @@
 # Shift Left Cloud Chaos Testing on Your Local Machine!
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Harsh Mishra](https://www.conf42.com/speaker_Harsh_Mishra) (Software Engineer @ LocalStack). Page: https://www.conf42.com/DevOps_2024_Harsh_Mishra_shift_left_chaos_testing
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Harsh Mishra](https://www.conf42.com/speaker_Harsh_Mishra) (Software Engineer @ LocalStack), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Harsh_Mishra_shift_left_chaos_testing
 
 Video: https://www.youtube.com/watch?v=A5QrrqWa1uQ
 
@@ -21,6 +21,10 @@ Chaos testing with the aid of Cloud emulators help increase dev-velocity while m
 - Before implementing any sort of chaos testing suite, always try to establish a system's steady state. Always try to design the experiments and put them in categories of knowns and unknowns. Use cloud emulators to cut down on the cost and the time to build a better developer and testing experience.
 
 - So that was all for today. And I do believe that you can look into shift left your chaos testing suite and enable your developers to leverage chaos as much as possible. Thanks to the Conf 42 team for having me today, and I'll see you next time.
+
+## How to cite this talk
+
+Harsh Mishra, "Shift Left Cloud Chaos Testing on Your Local Machine!", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Harsh_Mishra_shift_left_chaos_testing
 
 ## Transcript
 

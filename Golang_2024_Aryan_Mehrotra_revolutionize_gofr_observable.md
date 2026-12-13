@@ -1,6 +1,6 @@
 # Revolutionize Go Microservices with GoFr: Build Efficient, Scalable, and Observable Applications
 
-A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Aryan Mehrotra](https://www.conf42.com/speaker_Aryan_Mehrotra) (Software Developer @ GoFr.dev). Page: https://www.conf42.com/Golang_2024_Aryan_Mehrotra_revolutionize_gofr_observable
+A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Aryan Mehrotra](https://www.conf42.com/speaker_Aryan_Mehrotra) (Software Developer @ GoFr.dev), April 25 2024. Page: https://www.conf42.com/Golang_2024_Aryan_Mehrotra_revolutionize_gofr_observable
 
 Video: https://www.youtube.com/watch?v=ArHN3gGBtak
 
@@ -13,6 +13,10 @@ Upgrade your development journey with GoFr by seamless integration with multiple
 - Gopher is an opinionated web framework written in Go. It was built with the aim to extract the process of building robust and scalable applications. We will show you how you can build a sample API using Gopher with MySQL as a database.
 
 - Gopher allows developers to not worry about the other has such as managing a database connection or implementing tracing. This leads to less time production, easy to debug code and it increases the developer productivity. Do visit our repo on GitHub and give it a star if you like it.
+
+## How to cite this talk
+
+Aryan Mehrotra, "Revolutionize Go Microservices with GoFr: Build Efficient, Scalable, and Observable Applications", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Aryan_Mehrotra_revolutionize_gofr_observable
 
 ## Transcript
 

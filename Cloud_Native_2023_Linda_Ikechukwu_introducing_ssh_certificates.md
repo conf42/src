@@ -1,6 +1,6 @@
 # A better way to SSH: Introducing SSH certificates
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Linda Ikechukwu](https://www.conf42.com/speaker_Linda_Ikechukwu) (Developer Advocate @ Smallstep Labs). Page: https://www.conf42.com/Cloud_Native_2023_Linda_Ikechukwu_introducing_ssh_certificates
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Linda Ikechukwu](https://www.conf42.com/speaker_Linda_Ikechukwu) (Developer Advocate @ Smallstep Labs), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Linda_Ikechukwu_introducing_ssh_certificates
 
 Video: https://www.youtube.com/watch?v=taqYbT7szhI
 
@@ -27,6 +27,10 @@ SSH certificates are the most secure way of granting SSH access. However, they'r
 - Using SSH certificate authentication is far superior to traditional SSH key authentication. Both clients and hosts can be sure they are connecting to infrastructure that actually belongs to their organization. Another great thing about using SSH certificates is that they are easier to maintain and manage.
 
 - SSH certificates authentication also allows for extensibility. You can issue SSH certificates via a variety of authentication mechanisms to facilitate better usability. We're convinced that SSH certificates are the best way to do SSH. I really hope that you consider using SSH certificates in your infrastructure and in your organization.
+
+## How to cite this talk
+
+Linda Ikechukwu, "A better way to SSH: Introducing SSH certificates", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Linda_Ikechukwu_introducing_ssh_certificates
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Platform Engineering Security: Building Resilient Multi-Tenant Infrastructure for Financial Services
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Nageswara Rao Nelloru](https://www.conf42.com/speaker_Nageswara_Rao_Nelloru) (Marquee Technology Solutions, Inc., USA). Page: https://www.conf42.com/Platform_Engineering_2025_Nageswara_Rao_Nelloru_tenant_services_multi
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Nageswara Rao Nelloru](https://www.conf42.com/speaker_Nageswara_Rao_Nelloru) (Marquee Technology Solutions, Inc., USA), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Nageswara_Rao_Nelloru_tenant_services_multi
 
 Video: https://www.youtube.com/watch?v=WooIVOPbYfQ
 
 ## Abstract
 
 Learn how platform teams secure $155B in financial operations across 530+ orgs. Master Kubernetes hardening, GitOps security, and zero-trust architectures that cut incident detection from 21 days to 4 hours while achieving 99.91% uptime and 65% cost reduction
+
+## How to cite this talk
+
+Nageswara Rao Nelloru, "Platform Engineering Security: Building Resilient Multi-Tenant Infrastructure for Financial Services", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Nageswara_Rao_Nelloru_tenant_services_multi
 
 ## Transcript
 

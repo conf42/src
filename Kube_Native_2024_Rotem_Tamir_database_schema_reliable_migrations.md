@@ -1,12 +1,16 @@
 # Strategies for Reliable Database Schema Migrations
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Rotem Tamir](https://www.conf42.com/speaker_Rotem_Tamir) (Co-Founder & CTO @ Ariga). Page: https://www.conf42.com/Kube_Native_2024_Rotem_Tamir_database_schema_reliable_migrations
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Rotem Tamir](https://www.conf42.com/speaker_Rotem_Tamir) (Co-Founder & CTO @ Ariga), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Rotem_Tamir_database_schema_reliable_migrations
 
 Video: https://www.youtube.com/watch?v=utBgBSpKLVI
 
 ## Abstract
 
 Database schema migrations are a ubiquitous part of managing modern apps. But they can be complex and unreliable, making them dreadful for developers and operators. This talk explores strategies for detecting and mitigating migration risks using "Database Schema-as-Code" tools such as Atlas.
+
+## How to cite this talk
+
+Rotem Tamir, "Strategies for Reliable Database Schema Migrations", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Rotem_Tamir_database_schema_reliable_migrations
 
 ## Transcript
 

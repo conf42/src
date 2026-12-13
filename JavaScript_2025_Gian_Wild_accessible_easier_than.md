@@ -1,12 +1,16 @@
 # Accessible JavaScript: it's easier than you think!
 
-A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Gian Wild](https://www.conf42.com/speaker_Gian_Wild) (Founder, Owner and CEO @ AccessibilityOz). Page: https://www.conf42.com/JavaScript_2025_Gian_Wild_accessible_easier_than
+A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Gian Wild](https://www.conf42.com/speaker_Gian_Wild) (Founder, Owner and CEO @ AccessibilityOz), October 30 2025. Page: https://www.conf42.com/JavaScript_2025_Gian_Wild_accessible_easier_than
 
 Video: https://www.youtube.com/watch?v=6X7JtkEhRX8
 
 ## Abstract
 
 Twenty percent of the population has a disability: that means your users! It's easy enough to make your forms and JavaScript accessible, if you know how. Gian Wild gives concrete code examples and explains the three types of JavaScript functionality and the ten JavaScript and form principles.
+
+## How to cite this talk
+
+Gian Wild, "Accessible JavaScript: it's easier than you think!", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Gian_Wild_accessible_easier_than
 
 ## Transcript
 

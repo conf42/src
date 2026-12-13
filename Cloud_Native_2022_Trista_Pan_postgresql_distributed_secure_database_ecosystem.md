@@ -1,6 +1,6 @@
 # PostgreSQL Distributed & Secure Database Ecosystem Building
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Trista Pan](https://www.conf42.com/speaker_Trista_Pan) (CTO & Co-Founder @ SphereEx). Page: https://www.conf42.com/Cloud_Native_2022_Trista_Pan_postgresql_distributed_secure_database_ecosystem
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Trista Pan](https://www.conf42.com/speaker_Trista_Pan) (CTO & Co-Founder @ SphereEx), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Trista_Pan_postgresql_distributed_secure_database_ecosystem
 
 Video: https://www.youtube.com/watch?v=VplmXIbh6GU
 
@@ -32,6 +32,10 @@ ShardingSphere uses a pluggable kernel architecture for Database Plus. That mean
 - Sharding Sophia proxy helps you manage all of the sharding of this distributed system. Data encryption can help to decrypt or encrypt your privacy information automatically or internally. How to create this solution or how to create that cluster?
 
 - These next one that you need to learn and use distributed SQL. It can help you to communicate with sharding Sophia. That means distributed SQL advanced feature, advanced understanding capability. Here I give the complete test example or demo for you to create this architecture.
+
+## How to cite this talk
+
+Trista Pan, "PostgreSQL Distributed & Secure Database Ecosystem Building", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Trista_Pan_postgresql_distributed_secure_database_ecosystem
 
 ## Transcript
 

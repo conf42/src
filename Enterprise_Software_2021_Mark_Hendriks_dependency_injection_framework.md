@@ -1,6 +1,6 @@
 # Let's build our own Dependency Injection framework!
 
-A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Mark Hendriks](https://www.conf42.com/speaker_Mark_Hendriks) (Software Architect @ Ordina JTech). Page: https://www.conf42.com/Enterprise_Software_2021_Mark_Hendriks_dependency_injection_framework
+A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Mark Hendriks](https://www.conf42.com/speaker_Mark_Hendriks) (Software Architect @ Ordina JTech), March 25 2021. Page: https://www.conf42.com/Enterprise_Software_2021_Mark_Hendriks_dependency_injection_framework
 
 Video: https://www.youtube.com/watch?v=mdPIvdgFxMU
 
@@ -25,6 +25,10 @@ Allow me to demystify Dependency Injection.
 - There's one more place where we can implement dependency injection, and that is via setters or method injection. Be careful though. If something goes wrong with calling the setters for whatever reason, you might end up with an incomplete object.
 
 - Inject via setters. First of all, we want to store our singleton implementation. If after this talk you've got any questions, feel free to contact me. Have a look at my GitHub repository for a more complete version of the framework.
+
+## How to cite this talk
+
+Mark Hendriks, "Let's build our own Dependency Injection framework!", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Mark_Hendriks_dependency_injection_framework
 
 ## Transcript
 

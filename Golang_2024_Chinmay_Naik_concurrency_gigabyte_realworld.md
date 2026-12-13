@@ -1,6 +1,6 @@
 # Go Concurrency powering a Gigabyte scale real-world data pipeline
 
-A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Chinmay Naik](https://www.conf42.com/speaker_Chinmay_Naik) (Founder @ One2N). Page: https://www.conf42.com/Golang_2024_Chinmay_Naik_concurrency_gigabyte_realworld
+A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Chinmay Naik](https://www.conf42.com/speaker_Chinmay_Naik) (Founder @ One2N), April 25 2024. Page: https://www.conf42.com/Golang_2024_Chinmay_Naik_concurrency_gigabyte_realworld
 
 Video: https://www.youtube.com/watch?v=mV8LIhCz9D4
 
@@ -19,6 +19,10 @@ This talk is about how we built a real-world data pipeline in Go to migrate Giga
 - So essentially what we are doing is we are segregating per database. If we have n databases, we are typically going to have twice the number of Go routines. What if we create go routines per database collection combination? That will be a truly concurrent and massively parallelized solution.
 
 - So always like consider Amdahl's law, and also consider its sort of variant and even more broader law, which is universal scalability law. Keep things simple may be more valuable for the maintenance and runtime of the program. And then premature optimization. So finally we ended up with a performant concurrent implementation.
+
+## How to cite this talk
+
+Chinmay Naik, "Go Concurrency powering a Gigabyte scale real-world data pipeline", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Chinmay_Naik_concurrency_gigabyte_realworld
 
 ## Transcript
 

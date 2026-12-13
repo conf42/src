@@ -1,6 +1,6 @@
 # Proactive cluster autoscaling in Kubernetes
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Chris Nesbitt-Smith](https://www.conf42.com/speaker_Chris_NesbittSmith) (Consultant @ UK Government). Page: https://www.conf42.com/Cloud_Native_2023_Chris_NesbittSmith_proactive_cluster_autoscaling_kubernetes
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Chris Nesbitt-Smith](https://www.conf42.com/speaker_Chris_NesbittSmith) (Consultant @ UK Government), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Chris_NesbittSmith_proactive_cluster_autoscaling_kubernetes
 
 Video: https://www.youtube.com/watch?v=sVLGhZWDZ-k
 
@@ -25,6 +25,10 @@ TL;DR; Scaling nodes in a Kubernetes cluster could take several minutes with the
 - As the traffic builds up, we can see that that placeholder quickly becomes evicted. Your plan is to always have extra capacity ready and waiting for your workload to require it. You can tune your workload in order to make sure that you're not leaving gaps.
 
 - Chris Nesbittsmith: Like subscribe, whatever the kids do on LinkedIn, GitHub, whatever you can be. Questions are very welcome on this or pretty much anything else. Rest assured there'll be little to no spam since I'm much content.
+
+## How to cite this talk
+
+Chris Nesbitt-Smith, "Proactive cluster autoscaling in Kubernetes", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Chris_NesbittSmith_proactive_cluster_autoscaling_kubernetes
 
 ## Transcript
 

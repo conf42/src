@@ -1,6 +1,6 @@
 # Using the FLiPN Stack for Edge AI (Flink, NiFi, Pulsar)
 
-A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Principal Developer Advocate @ Cloudera) and [David Kjerrumgaard](https://www.conf42.com/speaker_David_Kjerrumgaard) (Developer Advocate @ StreamNative). Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Tim_Spann_David_Kjerrumgaard_flipn_stack_edge_ai_flink_nifi_pulsar
+A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Principal Developer Advocate @ Cloudera) and [David Kjerrumgaard](https://www.conf42.com/speaker_David_Kjerrumgaard) (Developer Advocate @ StreamNative), December 14 2023. Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Tim_Spann_David_Kjerrumgaard_flipn_stack_edge_ai_flink_nifi_pulsar
 
 Video: https://www.youtube.com/watch?v=iw_F0nGanL0
 
@@ -21,6 +21,10 @@ Introducing the FLiPN stack which combines Apache Flink, Apache NiFi, Apache Pul
 - Latest candidate release for Apache 9520 that runs on JDK 21. New processors that'll listen to slack. Can now take groups of processors and run them as stateless. A couple of new features in the new system are pretty cool flow analysis.
 
 - David: If you're interested in seeing more on Pulsar, on Nifi, on Flink, all these are very cool ways to write apps. Setting these things up is pretty easy, especially if you use the cloud managed services for them. Thanks everyone for attending.
+
+## How to cite this talk
+
+Tim Spann and David Kjerrumgaard, "Using the FLiPN Stack for Edge AI (Flink, NiFi, Pulsar)", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Tim_Spann_David_Kjerrumgaard_flipn_stack_edge_ai_flink_nifi_pulsar
 
 ## Transcript
 

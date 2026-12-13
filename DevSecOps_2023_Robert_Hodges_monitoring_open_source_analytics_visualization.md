@@ -1,6 +1,6 @@
 # Fast, Cheap, DIY Monitoring with Open Source Analytics and Visualization
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Robert Hodges](https://www.conf42.com/speaker_Robert_Hodges) (CEO @ Altinity). Page: https://www.conf42.com/DevSecOps_2023_Robert_Hodges_monitoring_open_source_analytics_visualization
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Robert Hodges](https://www.conf42.com/speaker_Robert_Hodges) (CEO @ Altinity), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Robert_Hodges_monitoring_open_source_analytics_visualization
 
 Video: https://www.youtube.com/watch?v=ItF7-ksHpJM
 
@@ -23,6 +23,10 @@ Learn how to build a fast, cost-effective monitoring system for any software ser
 - Using clickhouse. com's Grafana plugin, we can monitor the system at the ground level. We can create a simple display that shows me my cpu, and then a more detailed cpu usage graph. You can also turn this data into further displays.
 
 - You can build this system yourself and basically monitor anything you want and collect practically any kind of data you want. Clickhouse is a very popular project, certainly among the most popular analytic databases across all of GitHub. There's a huge number of libraries and software packages that work with it.
+
+## How to cite this talk
+
+Robert Hodges, "Fast, Cheap, DIY Monitoring with Open Source Analytics and Visualization", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Robert_Hodges_monitoring_open_source_analytics_visualization
 
 ## Transcript
 

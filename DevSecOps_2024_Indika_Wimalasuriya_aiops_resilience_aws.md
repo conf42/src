@@ -1,12 +1,16 @@
 # Securing the Future: How AIOps Drives Operational Resilience on AWS
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Indika Wimalasuriya](https://www.conf42.com/speaker_Indika_Wimalasuriya) (Associate Director / Senior Systems Engineering Manager @ Virtusa). Page: https://www.conf42.com/DevSecOps_2024_Indika_Wimalasuriya_aiops_resilience_aws
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Indika Wimalasuriya](https://www.conf42.com/speaker_Indika_Wimalasuriya) (Associate Director / Senior Systems Engineering Manager @ Virtusa), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Indika_Wimalasuriya_aiops_resilience_aws
 
 Video: https://www.youtube.com/watch?v=N-0zJKx0KhE
 
 ## Abstract
 
 Unlock the power of AIOps to enhance security in complex systems. Explore how AI and Generative AI automate real-time responses to security threats, transforming operational resilience. Discover strategies and real-world implementations that drive measurable impact across your organization.
+
+## How to cite this talk
+
+Indika Wimalasuriya, "Securing the Future: How AIOps Drives Operational Resilience on AWS", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Indika_Wimalasuriya_aiops_resilience_aws
 
 ## Transcript
 

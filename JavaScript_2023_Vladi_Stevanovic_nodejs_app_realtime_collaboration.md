@@ -1,6 +1,6 @@
 # Every Node.js app should have real-time collaboration features
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Vladi Stevanovic](https://www.conf42.com/speaker_Vladi_Stevanovic) (Director of Community @ Multiplayer). Page: https://www.conf42.com/JavaScript_2023_Vladi_Stevanovic_nodejs_app_realtime_collaboration
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Vladi Stevanovic](https://www.conf42.com/speaker_Vladi_Stevanovic) (Director of Community @ Multiplayer), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Vladi_Stevanovic_nodejs_app_realtime_collaboration
 
 Video: https://www.youtube.com/watch?v=2WpA3z0m3yE
 
@@ -19,6 +19,10 @@ Unlock the power of real-time collaboration in your JS apps. In this talk you wi
 - We chose a popular OSS CRDT implementation called js. It provides data structures like docs maps and arrays that map easily to regular JavaScript data types. We have opted to have our CRDT peer sessions managed by a central peer, the collaboration service. We didn't implement all of the possible real time collaboration features, only those that make sense for multiplayer.
 
 -  Multiplayer supports branches, chain sets and views of the platform architecture and API. Be selective on where and how we use real time collaborative features. JS can lift a lot of the overhead of implementing collaborative features, but it doesn't do everything for you.
+
+## How to cite this talk
+
+Vladi Stevanovic, "Every Node.js app should have real-time collaboration features", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Vladi_Stevanovic_nodejs_app_realtime_collaboration
 
 ## Transcript
 

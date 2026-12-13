@@ -1,6 +1,6 @@
 # From Acceleration to Assurance: Governing AI Code Assistants in SOX and ICFR Audit Analytics
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Karishma Velisetty](https://www.conf42.com/speaker_Karishma_Velisetty) (Independent Researcher). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Karishma_Velisetty_governance_audit_assistants
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Karishma Velisetty](https://www.conf42.com/speaker_Karishma_Velisetty) (Independent Researcher), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Karishma_Velisetty_governance_audit_assistants
 
 Video: https://www.youtube.com/watch?v=ogTyNTckfXw
 
@@ -15,6 +15,10 @@ More importantly, security and compliance risks are often underestimated. Studie
 To address this gap, the session introduces a practical governance framework tailored for compliance-driven environments. This includes integrating automated security scanning (Bandit, SonarQube, CodeQL) into CI/CD pipelines, establishing controlled prompt engineering standards for secure and compliant code generation, and applying test-driven development practices to validate AI-generated outputs before they are accepted as audit evidence.
 
 Attendees will gain a clear, actionable approach to leveraging LLM-powered development while preserving the rigor, traceability, and assurance standards required for SOX and ICFR testing.
+
+## How to cite this talk
+
+Karishma Velisetty, "From Acceleration to Assurance: Governing AI Code Assistants in SOX and ICFR Audit Analytics", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Karishma_Velisetty_governance_audit_assistants
 
 ## Transcript
 

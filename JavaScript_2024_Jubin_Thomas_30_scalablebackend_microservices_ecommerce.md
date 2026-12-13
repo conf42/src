@@ -1,12 +1,16 @@
 # Building Scalable E-Commerce Backend with Microservices (Node.js, Express, MongoDB, AMQP)
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Jubin Thomas](https://www.conf42.com/speaker_Jubin_Thomas) (Technical Architect @ Signet Jewelers). Page: https://www.conf42.com/JavaScript_2024_Jubin_Thomas_30_scalablebackend_microservices_ecommerce
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Jubin Thomas](https://www.conf42.com/speaker_Jubin_Thomas) (Technical Architect @ Signet Jewelers), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Jubin_Thomas_30_scalablebackend_microservices_ecommerce
 
 Video: https://www.youtube.com/watch?v=NCsNwmeNDs4
 
 ## Abstract
 
 The core of microservices architecture is idea of decoupling functionality into discrete services that can operate independently. Each microservice is responsible for a specific business capability and can be developed and deployed separately.
+
+## How to cite this talk
+
+Jubin Thomas, "Building Scalable E-Commerce Backend with Microservices (Node.js, Express, MongoDB, AMQP)", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Jubin_Thomas_30_scalablebackend_microservices_ecommerce
 
 ## Transcript
 

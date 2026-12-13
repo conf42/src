@@ -1,6 +1,6 @@
 # Creating videos... with React!
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Alfonso Graziano](https://www.conf42.com/speaker_Alfonso_Graziano) (Senior Software Developer @ NearForm). Page: https://www.conf42.com/JavaScript_2023_Alfonso_Graziano_videos_react
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Alfonso Graziano](https://www.conf42.com/speaker_Alfonso_Graziano) (Senior Software Developer @ NearForm), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Alfonso_Graziano_videos_react
 
 Video: https://www.youtube.com/watch?v=bbn7qJfOWLs
 
@@ -17,6 +17,10 @@ I bet you've always used React to build websites and applications, right? What i
 - Working with remotion means writing code to create our video. From here you can render your video to the composition. We can customize the render settings and when we are happy with the result, we will click on render videos. How can we render at scale?
 
 - Nearform is a services company. We are some of the major contributors to the Nodejs ecosystem. If you have any problem with your Nodejs application, just contact us. Thanks a lot for joining the session. It was really fun.
+
+## How to cite this talk
+
+Alfonso Graziano, "Creating videos... with React!", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Alfonso_Graziano_videos_react
 
 ## Transcript
 

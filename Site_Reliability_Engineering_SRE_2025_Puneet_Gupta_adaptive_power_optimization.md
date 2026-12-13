@@ -1,12 +1,16 @@
 # Adaptive Power Optimization: Enhancing Efficiency and Reliability in Battery-Operated Chip Design
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Puneet Gupta](https://www.conf42.com/speaker_Puneet_Gupta) (Principal ASIC Physical Design Engineer @ Block). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Puneet_Gupta_adaptive_power_optimization
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Puneet Gupta](https://www.conf42.com/speaker_Puneet_Gupta) (Principal ASIC Physical Design Engineer @ Block), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Puneet_Gupta_adaptive_power_optimization
 
 Video: https://www.youtube.com/watch?v=orlZ0ZybIXE
 
 ## Abstract
 
 Power inefficiencies can hinder battery-operated chip designs. What if power calculations adapted in real time for precision and reliability? This talk reveals a data-driven approach to optimize power distribution, cut failures, and enhance efficiency—automating smarter, scalable chip design!
+
+## How to cite this talk
+
+Puneet Gupta, "Adaptive Power Optimization: Enhancing Efficiency and Reliability in Battery-Operated Chip Design", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Puneet_Gupta_adaptive_power_optimization
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Engineering Cloud Infrastructure for Agentic AI: MLOps and Self-Healing Systems
 
-A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Amit Anand](https://www.conf42.com/speaker_Amit_Anand) (National Institute of Technology, Jamshedpur, India @ stealth). Page: https://www.conf42.com/MLOps_2026_Amit_Anand_agentic_cloud_healing
+A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Amit Anand](https://www.conf42.com/speaker_Amit_Anand) (National Institute of Technology, Jamshedpur, India @ stealth), November 19 2026. Page: https://www.conf42.com/MLOps_2026_Amit_Anand_agentic_cloud_healing
 
 Video: https://www.youtube.com/watch?v=Rz3dQ3E4MzQ
 
@@ -13,6 +13,10 @@ The talk examines how Kubernetes, multi-cloud environments, and orchestration fr
 A key focus is self-healing cloud operations, where collaborative AI agents can assist with incident detection, automated remediation, and system recovery. The session also explores observability and automation maturity gaps that affect reliability, performance, and service-level objectives.
 
 Attendees will gain insights into designing agentic AI infrastructure with security, governance, compliance, and cost optimization in mind, along with practical considerations for integrating autonomous operations into existing cloud environments.
+
+## How to cite this talk
+
+Amit Anand, "Engineering Cloud Infrastructure for Agentic AI: MLOps and Self-Healing Systems", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Amit_Anand_agentic_cloud_healing
 
 ## Transcript
 

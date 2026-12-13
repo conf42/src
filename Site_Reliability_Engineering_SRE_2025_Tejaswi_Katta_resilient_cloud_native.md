@@ -1,12 +1,16 @@
 # Resilient Cloud-Native Integration: An SRE Approach to Enterprise Digital Transformation
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Tejaswi Katta](https://www.conf42.com/speaker_Tejaswi_Katta) (Lead Software Engineer @ Logicgate Technologies Inc). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Tejaswi_Katta_resilient_cloud_native
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Tejaswi Katta](https://www.conf42.com/speaker_Tejaswi_Katta) (Lead Software Engineer @ Logicgate Technologies Inc), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Tejaswi_Katta_resilient_cloud_native
 
 Video: https://www.youtube.com/watch?v=No2-DKHt45A
 
 ## Abstract
 
 Discover how SRE principles transform cloud-native integration from a reliability risk to a competitive advantage. Learn battle-tested strategies for 99.99% uptime and effective observability across distributed systems. Make your integration platform both resilient and agile.
+
+## How to cite this talk
+
+Tejaswi Katta, "Resilient Cloud-Native Integration: An SRE Approach to Enterprise Digital Transformation", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Tejaswi_Katta_resilient_cloud_native
 
 ## Transcript
 

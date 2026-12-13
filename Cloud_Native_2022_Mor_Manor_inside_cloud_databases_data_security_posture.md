@@ -1,6 +1,6 @@
 # Inside your cloud databases – the truth about your data security posture
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Mor Manor](https://www.conf42.com/speaker_Mor_Manor) (Head of Innovation & Operations @ Imperva). Page: https://www.conf42.com/Cloud_Native_2022_Mor_Manor_inside_cloud_databases_data_security_posture
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Mor Manor](https://www.conf42.com/speaker_Mor_Manor) (Head of Innovation & Operations @ Imperva), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Mor_Manor_inside_cloud_databases_data_security_posture
 
 Video: https://www.youtube.com/watch?v=iYO_a-wLv44
 
@@ -32,6 +32,10 @@ We will present how we automate the process, what insights we accomplished from 
 - An Imperva snapshot scan reveals the current security posture of a selected database. Security admin or cloud tech operators can simply run the tool. This is a real game changer that can make your life easier. Here are some examples based on recent scanning.
 
 - Make the correlation between the security states of the databases, the misconfiguration that you have, and the sensitive data being reside on the databases. Based on that, you can come up with a game plan to address the security gaps and with priority and visibility to the content and data that you want to protect.
+
+## How to cite this talk
+
+Mor Manor, "Inside your cloud databases – the truth about your data security posture", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Mor_Manor_inside_cloud_databases_data_security_posture
 
 ## Transcript
 

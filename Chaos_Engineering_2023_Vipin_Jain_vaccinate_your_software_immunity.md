@@ -1,6 +1,6 @@
 # Vaccinate your Software, Build its Immunity
 
-A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Vipin Jain](https://www.conf42.com/speaker_Vipin_Jain) (QA Head & Product Delivery Manager @ Metacube Software). Page: https://www.conf42.com/Chaos_Engineering_2023_Vipin_Jain_vaccinate_your_software_immunity
+A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Vipin Jain](https://www.conf42.com/speaker_Vipin_Jain) (QA Head & Product Delivery Manager @ Metacube Software), February 16 2023. Page: https://www.conf42.com/Chaos_Engineering_2023_Vipin_Jain_vaccinate_your_software_immunity
 
 Video: https://www.youtube.com/watch?v=QtpeVicQy1Y
 
@@ -23,6 +23,10 @@ Testing on Production is always considered a challenge, and mostly it's a No. It
 -  chaos testing relies on the production identification of errors within a system. It has benefits for customers, technical people and for the business. There is an increased availability and durability of the service. The incident management system overall improves as much as possible.
 
 - There is something called as eight fallacies of distributed system. To give a user the experience of his life, a smooth network usage experience, these fallacies need to be tested continuously. These fallacies drive the design of chaos engineering experiments.
+
+## How to cite this talk
+
+Vipin Jain, "Vaccinate your Software, Build its Immunity", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Vipin_Jain_vaccinate_your_software_immunity
 
 ## Transcript
 

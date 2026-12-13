@@ -1,6 +1,6 @@
 # Advanced ensembling techniques for time series forecasting
 
-A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Pawel Skrzypek](https://www.conf42.com/speaker_Pawel_Skrzypek) (CEO @ Omphalos Fund) and [Anna Warno](https://www.conf42.com/speaker_Anna_Warno) (Data Scientist @ 7bulls.com). Page: https://www.conf42.com/Python_2022_Pawel_Skrzypek_Anna_Warno_ensembling_techniques_time_series_forecasting
+A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Pawel Skrzypek](https://www.conf42.com/speaker_Pawel_Skrzypek) (CEO @ Omphalos Fund) and [Anna Warno](https://www.conf42.com/speaker_Anna_Warno) (Data Scientist @ 7bulls.com), January 27 2022. Page: https://www.conf42.com/Python_2022_Pawel_Skrzypek_Anna_Warno_ensembling_techniques_time_series_forecasting
 
 Video: https://www.youtube.com/watch?v=qDqNyfCaiIU
 
@@ -21,6 +21,10 @@ The Temporal Fusion Transformer and N-Beats forecaster will be ensembled using v
 - Simple visualization shows how these simple methods work on our data set. To sum up, ensembling methods achieve usually better scores than the single forecasters. However, there is no it's hard to say which of the Nsemzik methods is the best.
 
 - We train neural networks with the given input predictions, historical real values and historical errors. The best methods were conclusion neural networks and convolutional neural networks. Even simple methods can produce satisfactory results.
+
+## How to cite this talk
+
+Pawel Skrzypek and Anna Warno, "Advanced ensembling techniques for time series forecasting", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Pawel_Skrzypek_Anna_Warno_ensembling_techniques_time_series_forecasting
 
 ## Transcript
 

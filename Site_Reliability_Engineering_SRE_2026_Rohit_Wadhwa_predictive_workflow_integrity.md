@@ -1,6 +1,6 @@
 # Predictive Workflow Integrity for SRE: Autonomous Triage at Global Scale
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Rohit Wadhwa](https://www.conf42.com/speaker_Rohit_Wadhwa) (Senior Software Engineer @ Walmart Inc). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Rohit_Wadhwa_predictive_workflow_integrity
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Rohit Wadhwa](https://www.conf42.com/speaker_Rohit_Wadhwa) (Senior Software Engineer @ Walmart Inc), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Rohit_Wadhwa_predictive_workflow_integrity
 
 Video: https://www.youtube.com/watch?v=uOm-lmrkIK0
 
@@ -13,6 +13,10 @@ This session presents Predictive Workflow Integrity (PWI), a reliability model t
 To operationalize PWI, the talk introduces an Autonomous Incident Triage mechanism that correlates logs, metrics, and traces into a unified, event-driven causal graph. This enables real-time impact assessment and supports automated remediation actions aligned with SRE objectives. The session also covers Ring-Based Geolocation Routing, a strategy that localizes event processing and decision-making to improve determinism during regional degradation. This routing model reduced edge-to-cloud latency from roughly 5 seconds to under 1 second for latency-sensitive workflows.
 
 Attendees will gain a practical, SRE-focused perspective on designing predictive, self-regulating resilience for large-scale, distributed systems.
+
+## How to cite this talk
+
+Rohit Wadhwa, "Predictive Workflow Integrity for SRE: Autonomous Triage at Global Scale", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Rohit_Wadhwa_predictive_workflow_integrity
 
 ## Transcript
 

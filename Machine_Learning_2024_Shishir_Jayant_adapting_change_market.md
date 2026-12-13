@@ -1,6 +1,6 @@
 # Adapting to Change: Navigating Market Shifts in the Tech Industry
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Shishir Jayant](https://www.conf42.com/speaker_Shishir_Jayant) (Director, Strategic Partnerships @ Remitly). Page: https://www.conf42.com/Machine_Learning_2024_Shishir_Jayant_adapting_change_market
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Shishir Jayant](https://www.conf42.com/speaker_Shishir_Jayant) (Director, Strategic Partnerships @ Remitly), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Shishir_Jayant_adapting_change_market
 
 Video: https://www.youtube.com/watch?v=ZoaT3XYHijM
 
@@ -17,6 +17,10 @@ Embark on a journey through tech's ever-changing landscapes! Join me to explore 
 - The third piece that I would talk about, which also is a critical foundation of this session, is to continue invest in continuous learning. Building a culture of innovation is the next piece of the puzzle. Having a culture in the organization which allows employees to actually fail and learn is very, very important.
 
 - Adapting to market trends isn't just about survival, it's about thriving in a competitive environment. A culture of continuous learning and exploration fosters a fertile ground for innovation. Businesses that can adapt quickly to market shifts are better equipped to weather unexpected disruptions.
+
+## How to cite this talk
+
+Shishir Jayant, "Adapting to Change: Navigating Market Shifts in the Tech Industry", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Shishir_Jayant_adapting_change_market
 
 ## Transcript
 

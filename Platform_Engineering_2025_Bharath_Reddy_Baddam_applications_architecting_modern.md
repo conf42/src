@@ -1,12 +1,16 @@
 # Architecting AI-Native Platforms: Engineering Scalable ML Infrastructure for Modern Applications
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Bharath Reddy Baddam](https://www.conf42.com/speaker_Bharath_Reddy_Baddam) (Senior Salesforce Developer @ New York Life Insurance Company). Page: https://www.conf42.com/Platform_Engineering_2025_Bharath_Reddy_Baddam_applications_architecting_modern
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Bharath Reddy Baddam](https://www.conf42.com/speaker_Bharath_Reddy_Baddam) (Senior Salesforce Developer @ New York Life Insurance Company), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Bharath_Reddy_Baddam_applications_architecting_modern
 
 Video: https://www.youtube.com/watch?v=Duev48SQ9fQ
 
 ## Abstract
 
 Turn your platform into an AI powerhouse! Learn battle-tested patterns for ML infrastructure that scales—from GPU orchestration to model monitoring. Real case studies reveal secrets of teams serving millions of AI predictions daily. Master the engineering behind tomorrow's intelligent applications.
+
+## How to cite this talk
+
+Bharath Reddy Baddam, "Architecting AI-Native Platforms: Engineering Scalable ML Infrastructure for Modern Applications", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Bharath_Reddy_Baddam_applications_architecting_modern
 
 ## Transcript
 

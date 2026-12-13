@@ -1,12 +1,16 @@
 # AI-Powered Mobile App Performance: From Data to Delightful User Experiences
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Jaspreet Kumar](https://www.conf42.com/speaker_Jaspreet_Kumar) (Lead Software Engineer @ Microsoft). Page: https://www.conf42.com/DevOps_2025_Jaspreet_Kumar_ai_mobile_performance
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Jaspreet Kumar](https://www.conf42.com/speaker_Jaspreet_Kumar) (Lead Software Engineer @ Microsoft), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Jaspreet_Kumar_ai_mobile_performance
 
 Video: https://www.youtube.com/watch?v=r57HiqyWCZU
 
 ## Abstract
 
 Discover how to revolutionize mobile app performance using AI-driven monitoring and predictive analytics. Learn practical strategies from real-world examples to automate optimization, prevent performance issues before they occur, and create delightful user experiences that drive revenue.
+
+## How to cite this talk
+
+Jaspreet Kumar, "AI-Powered Mobile App Performance: From Data to Delightful User Experiences", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Jaspreet_Kumar_ai_mobile_performance
 
 ## Transcript
 

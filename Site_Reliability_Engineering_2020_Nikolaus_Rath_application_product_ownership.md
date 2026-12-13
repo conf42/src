@@ -1,6 +1,6 @@
 # From application to product ownership: an SRE team's journey
 
-A talk at [Conf42 Site Reliability Engineering 2020](https://www.conf42.com/sre2020) by [Nikolaus Rath](https://www.conf42.com/speaker_Nikolaus_Rath) (Tech Lead @ Google (SRE) London). Page: https://www.conf42.com/Site_Reliability_Engineering_2020_Nikolaus_Rath_application_product_ownership
+A talk at [Conf42 Site Reliability Engineering 2020](https://www.conf42.com/sre2020) by [Nikolaus Rath](https://www.conf42.com/speaker_Nikolaus_Rath) (Tech Lead @ Google (SRE) London), August 27 2020. Page: https://www.conf42.com/Site_Reliability_Engineering_2020_Nikolaus_Rath_application_product_ownership
 
 Video: https://www.youtube.com/watch?v=mZfIHxkonxg
 
@@ -27,6 +27,10 @@ This number was the result of continuous growth over more than 10 years.
 - The real bottleneck for the products reliability is in the services that we currently don't support. We changed our engagement model and rescoping our support from individual services to products as a whole. We put developers in charge of running their services. Overall the changes have been a success.
 
 - This brings me to the end of my presentation. Normally I'd ask for questions. This being a recording, of course, makes that impossible. Still, if there is questions, you're welcome to send them by email. I hope this presentation was interesting and worth your time.
+
+## How to cite this talk
+
+Nikolaus Rath, "From application to product ownership: an SRE team's journey", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Nikolaus_Rath_application_product_ownership
 
 ## Transcript
 

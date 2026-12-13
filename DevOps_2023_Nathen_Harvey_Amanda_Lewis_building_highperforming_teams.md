@@ -1,6 +1,6 @@
 # The State of DevOps - Capabilities for Building High-performing Technology Teams
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Nathen Harvey](https://www.conf42.com/speaker_Nathen_Harvey) (Developer Advocate @ Google Cloud) and [Amanda Lewis](https://www.conf42.com/speaker_Amanda_Lewis) (Developer Advocate @ Google Cloud). Page: https://www.conf42.com/DevOps_2023_Nathen_Harvey_Amanda_Lewis_building_highperforming_teams
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Nathen Harvey](https://www.conf42.com/speaker_Nathen_Harvey) (Developer Advocate @ Google Cloud) and [Amanda Lewis](https://www.conf42.com/speaker_Amanda_Lewis) (Developer Advocate @ Google Cloud), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Nathen_Harvey_Amanda_Lewis_building_highperforming_teams
 
 Video: https://www.youtube.com/watch?v=SDaTIFjgbCE
 
@@ -36,6 +36,10 @@ Spoiler alert! The best teams focus on getting better at getting better. You can
 - The idea is that you start with the outcomes that you want to improve and then work backwards to find the capabilities where you need to get better. To really affect change in our team, we cannot change it overnight. We have to start out slow.
 
 - Amanda Lewis: I'm a developer advocate with Google Cloud, focused on the Dora research program. In September, we also launched a community of practice around Dora. We hope that all of you out there will come and join us. Before you go, make sure you grab your very own copy of the 2022 accelerate state of DevOps report.
+
+## How to cite this talk
+
+Nathen Harvey and Amanda Lewis, "The State of DevOps - Capabilities for Building High-performing Technology Teams", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Nathen_Harvey_Amanda_Lewis_building_highperforming_teams
 
 ## Transcript
 

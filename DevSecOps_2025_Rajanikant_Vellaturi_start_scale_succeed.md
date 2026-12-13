@@ -1,6 +1,6 @@
 # AI-Driven Customer Experience: How to Start, Scale, and Succeed in the Enterprise
 
-A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Rajanikant Vellaturi](https://www.conf42.com/speaker_Rajanikant_Vellaturi) (Senior Support Communications Manager @ Snowflake). Page: https://www.conf42.com/DevSecOps_2025_Rajanikant_Vellaturi_start_scale_succeed
+A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Rajanikant Vellaturi](https://www.conf42.com/speaker_Rajanikant_Vellaturi) (Senior Support Communications Manager @ Snowflake), December 4 2025. Page: https://www.conf42.com/DevSecOps_2025_Rajanikant_Vellaturi_start_scale_succeed
 
 Video: https://www.youtube.com/watch?v=Ry5i7ibI4MI
 
@@ -16,6 +16,10 @@ This session will highlight practical strategies for using AI to transform custo
 - Five actionable best practices for effective AI adoption
 
 The aim is to provide attendees with a practical blueprint for embedding AI into their workflows, balancing automation with the human touch, and driving measurable impact.
+
+## How to cite this talk
+
+Rajanikant Vellaturi, "AI-Driven Customer Experience: How to Start, Scale, and Succeed in the Enterprise", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Rajanikant_Vellaturi_start_scale_succeed
 
 ## Transcript
 

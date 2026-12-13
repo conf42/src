@@ -1,6 +1,6 @@
 # Live hacking: Breaking into your Java web app
 
-A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Brian Vermeer](https://www.conf42.com/speaker_Brian_Vermeer) (Developer Advocate @ Snyk). Page: https://www.conf42.com/Enterprise_Software_2021_Brian_Vermeer_live_hacking_breaking_java_app
+A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Brian Vermeer](https://www.conf42.com/speaker_Brian_Vermeer) (Developer Advocate @ Snyk), March 25 2021. Page: https://www.conf42.com/Enterprise_Software_2021_Brian_Vermeer_live_hacking_breaking_java_app
 
 Video: https://www.youtube.com/watch?v=xriZuPVyTZg
 
@@ -29,6 +29,10 @@ By exploiting them and showing you how you can be attacked, before showing you h
 - Just like children, we need to play along. Why not scan your stuff? Why not create tests that are security focused? Snyk wants to be developer first. We can create scanning tools for you. And we can do that in every single step of your pipeline.
 
 - Make sure that in every step of your development lifecycle you have security in place. If you want to have more best practices on how to create good Java applications, visit our sneak blog. We're currently asking you to do a Java survey.
+
+## How to cite this talk
+
+Brian Vermeer, "Live hacking: Breaking into your Java web app", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Brian_Vermeer_live_hacking_breaking_java_app
 
 ## Transcript
 

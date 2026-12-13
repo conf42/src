@@ -1,12 +1,16 @@
 # Anomaly Detection for Platform Logs using Embedded Context Agents
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Konstantin Berezin](https://www.conf42.com/speaker_Konstantin_Berezin) (Back End Developer @ Rapyd). Page: https://www.conf42.com/Platform_Engineering_2025_Konstantin_Berezin_context_agents
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Konstantin Berezin](https://www.conf42.com/speaker_Konstantin_Berezin) (Back End Developer @ Rapyd), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Konstantin_Berezin_context_agents
 
 Video: https://www.youtube.com/watch?v=MdqBaSDsA7Q
 
 ## Abstract
 
 This talk will explore how AI agents can be used to analyze logs and trace data, automatically tagging anomalies and alerting engineers only when critical outliers occur—making incident management much more efficient.
+
+## How to cite this talk
+
+Konstantin Berezin, "Anomaly Detection for Platform Logs using Embedded Context Agents", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Konstantin_Berezin_context_agents
 
 ## Transcript
 

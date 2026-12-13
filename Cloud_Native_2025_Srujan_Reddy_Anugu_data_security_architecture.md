@@ -1,12 +1,16 @@
 # Cloud-Native Data Integration: Architecting Scalable, Secure, and AI-Driven Solutions
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Srujan Reddy Anugu](https://www.conf42.com/speaker_Srujan_Reddy_Anugu) (SAP Basis Lead @ ADM). Page: https://www.conf42.com/Cloud_Native_2025_Srujan_Reddy_Anugu_data_security_architecture
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Srujan Reddy Anugu](https://www.conf42.com/speaker_Srujan_Reddy_Anugu) (SAP Basis Lead @ ADM), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Srujan_Reddy_Anugu_data_security_architecture
 
 Video: https://www.youtube.com/watch?v=yNSddSuIzd0
 
 ## Abstract
 
 Discover how top enterprises crush data silos, scale seamlessly, and secure pipelines with zero-trust, AI-driven automation, and real-time streaming. Learn battle-tested strategies to cut costs, boost agility, and power 1.5M events/sec with sub-10ms latency
+
+## How to cite this talk
+
+Srujan Reddy Anugu, "Cloud-Native Data Integration: Architecting Scalable, Secure, and AI-Driven Solutions", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Srujan_Reddy_Anugu_data_security_architecture
 
 ## Transcript
 

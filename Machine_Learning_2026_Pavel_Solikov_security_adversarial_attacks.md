@@ -1,12 +1,16 @@
 # Stop Failures Before They Happen: Gradient Boosting for Perfect Flows
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Pavel Solikov](https://www.conf42.com/speaker_Pavel_Solikov) (Software Engineer @ J.P. Morgan). Page: https://www.conf42.com/Machine_Learning_2026_Pavel_Solikov_security_adversarial_attacks
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Pavel Solikov](https://www.conf42.com/speaker_Pavel_Solikov) (Software Engineer @ J.P. Morgan), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Pavel_Solikov_security_adversarial_attacks
 
 Video: https://www.youtube.com/watch?v=rEBi0oQSLWE
 
 ## Abstract
 
 Predicting failures before they happen saves time and resources! Running Prefect workflows for JPMC’s X-Margin team is time- and resource-intensive, and failures can go unnoticed until after the calculation. Pavel will explain how training a gradient boosting (XGBoost) model on workflow metadata—inputs, run parameters, and code revisions—enables the system to predict failures in advance. Developers are then alerted instantly, allowing them to fix problems early, saving time, reducing costs, and improving reliability.
+
+## How to cite this talk
+
+Pavel Solikov, "Stop Failures Before They Happen: Gradient Boosting for Perfect Flows", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Pavel_Solikov_security_adversarial_attacks
 
 ## Transcript
 

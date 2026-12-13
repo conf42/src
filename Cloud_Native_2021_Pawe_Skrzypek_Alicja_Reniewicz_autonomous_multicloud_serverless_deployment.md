@@ -1,6 +1,6 @@
 # Autonomous Multi-Cloud serverless deployment and optimized management
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Paweł Skrzypek](https://www.conf42.com/speaker_Pawe_Skrzypek) (CTO @ 7bulls.com) and [Alicja Reniewicz](https://www.conf42.com/speaker_Alicja_Reniewicz) (Full Stack Engineer @ 7bulls.com). Page: https://www.conf42.com/Cloud_Native_2021_Pawe_Skrzypek_Alicja_Reniewicz_autonomous_multicloud_serverless_deployment
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Paweł Skrzypek](https://www.conf42.com/speaker_Pawe_Skrzypek) (CTO @ 7bulls.com) and [Alicja Reniewicz](https://www.conf42.com/speaker_Alicja_Reniewicz) (Full Stack Engineer @ 7bulls.com), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Pawe_Skrzypek_Alicja_Reniewicz_autonomous_multicloud_serverless_deployment
 
 Video: https://www.youtube.com/watch?v=VKKupHojptA
 
@@ -23,6 +23,10 @@ All stages of the cloud deployment planning and designing process will be shown.
 - Melodic creates proper instances, remains them or deletes. If you want to have more detailed view, it is possible to see the process view using Kamunda. Grafana is tool for monitoring displaying statistics and metrics. We can use them for monitoring performance of applications deployed by melodic.
 
 - Melodic is fully open source so you can download the melodic here. It is released under the Mozilla Public License 20 so it can be used and challenges. We are also looking for the volunteers developers, open source developers. If you want to work on the interesting process then please join us.
+
+## How to cite this talk
+
+Paweł Skrzypek and Alicja Reniewicz, "Autonomous Multi-Cloud serverless deployment and optimized management", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Pawe_Skrzypek_Alicja_Reniewicz_autonomous_multicloud_serverless_deployment
 
 ## Transcript
 

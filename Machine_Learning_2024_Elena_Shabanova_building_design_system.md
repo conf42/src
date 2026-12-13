@@ -1,6 +1,6 @@
 # Building a Design System in Limited Timeframes
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Elena Shabanova](https://www.conf42.com/speaker_Elena_Shabanova) (Senior Product Designer @ PolyAI). Page: https://www.conf42.com/Machine_Learning_2024_Elena_Shabanova_building_design_system
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Elena Shabanova](https://www.conf42.com/speaker_Elena_Shabanova) (Senior Product Designer @ PolyAI), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Elena_Shabanova_building_design_system
 
 Video: https://www.youtube.com/watch?v=Bh-XYmuHKNI
 
@@ -19,6 +19,10 @@ Gain insights on how designers in startups can efficiently create design systems
 - These three plugins are just recently showed up and they're in beta version. Currently they can create styles, color fonts and few simple design components. By prompting them, by adding few lines of text, you can create your own design system. Using dev mode is really beneficial for our team.
 
 - And since we already discussed components and where to place it and how to move it from design to engineering, we also should think about scalability. Collaboration is essential for building scalable design system. Everything should be documented and your design system should be flexible and modular. Next step is adoption.
+
+## How to cite this talk
+
+Elena Shabanova, "Building a Design System in Limited Timeframes", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Elena_Shabanova_building_design_system
 
 ## Transcript
 

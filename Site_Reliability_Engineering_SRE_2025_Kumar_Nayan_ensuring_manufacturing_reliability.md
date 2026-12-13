@@ -1,12 +1,16 @@
 # Ensuring Manufacturing Reliability: Strategic SRE Roadmaps for Digital Transformation
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Kumar Nayan](https://www.conf42.com/speaker_Kumar_Nayan) (University of Illinois, Urbana Champaign). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Kumar_Nayan_ensuring_manufacturing_reliability
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Kumar Nayan](https://www.conf42.com/speaker_Kumar_Nayan) (University of Illinois, Urbana Champaign), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Kumar_Nayan_ensuring_manufacturing_reliability
 
 Video: https://www.youtube.com/watch?v=d_pl7xtIzSQ
 
 ## Abstract
 
 Discover how manufacturing leaders revolutionize reliability through SRE principles. Learn proven strategies that slash downtime, accelerate incident response, and create resilient production systems. Get the roadmap that transformed operations from reactive firefighting to proactive excellence.
+
+## How to cite this talk
+
+Kumar Nayan, "Ensuring Manufacturing Reliability: Strategic SRE Roadmaps for Digital Transformation", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Kumar_Nayan_ensuring_manufacturing_reliability
 
 ## Transcript
 

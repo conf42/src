@@ -1,6 +1,6 @@
 # Kubernetes Security Jumpstart
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Mofizur Rahman](https://www.conf42.com/speaker_Mofizur_Rahman) (Developer Advocate @ IBM). Page: https://www.conf42.com/Cloud_Native_2021_Mofizur_Rahman_kubernetes_security_jumpstart
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Mofizur Rahman](https://www.conf42.com/speaker_Mofizur_Rahman) (Developer Advocate @ IBM), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Mofizur_Rahman_kubernetes_security_jumpstart
 
 Video: https://www.youtube.com/watch?v=FGfsf2pyF5Y
 
@@ -39,6 +39,10 @@ In this talk we will discuss some best practices for Kubernetes security. From c
 - Most of them are open source, but some are tied to some bigger commercial offering. Just because something has more capability, that doesn't necessarily mean they are better or worse than the other tools. I would implore you to kind of do your own exploration, try them out, use the trial and see which application here fits your need the most.
 
 - Service meshes control and monitor service traffic. They are invisible to dev team, which is a great thing. It also lets transparent monitoring of network traffic. Security is a spectrum. Nothing is like secure. It could be more secure or less secure. Go out there and secure your kubernetes and your applications.
+
+## How to cite this talk
+
+Mofizur Rahman, "Kubernetes Security Jumpstart", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Mofizur_Rahman_kubernetes_security_jumpstart
 
 ## Transcript
 

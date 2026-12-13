@@ -1,6 +1,6 @@
 # The Future is Cloud-native and Your Organization Should Be Too
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Ciara Carey](https://www.conf42.com/speaker_Ciara_Carey) (Developer Relations @ Cloudsmith). Page: https://www.conf42.com/Cloud_Native_2022_Ciara_Carey_future_is_cloudnative_your_organization
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Ciara Carey](https://www.conf42.com/speaker_Ciara_Carey) (Developer Relations @ Cloudsmith), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Ciara_Carey_future_is_cloudnative_your_organization
 
 Video: https://www.youtube.com/watch?v=88X5_tDnku0
 
@@ -31,6 +31,10 @@ In 2022, your entire tech stack is likely in the Cloud - so why aren’t your so
 - Cloud native engineering teams need a cloud native tech stack to help them build their software. It facilitates increased automation and stability. Here's what it can look like for building, testing, packaging, securing and monitoring. And then let's talk about what to look out for when adding a cloudnative tool.
 
 - Cloudsmith is a package management as a service. Can be part of your cloud native tech stack. Even highly regulated industries like banking are moving their core systems to the cloud. I think the journey is now worth the effort.
+
+## How to cite this talk
+
+Ciara Carey, "The Future is Cloud-native and Your Organization Should Be Too", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Ciara_Carey_future_is_cloudnative_your_organization
 
 ## Transcript
 

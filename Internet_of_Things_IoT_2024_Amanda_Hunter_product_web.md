@@ -1,12 +1,16 @@
 # Maximising IoT Product Adoption Through Targeted Web Experiences
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Amanda Hunter](https://www.conf42.com/speaker_Amanda_Hunter) (Global ABM Web Experience Manager @ Salesforce). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Amanda_Hunter_product_web
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Amanda Hunter](https://www.conf42.com/speaker_Amanda_Hunter) (Global ABM Web Experience Manager @ Salesforce), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Amanda_Hunter_product_web
 
 Video: https://www.youtube.com/watch?v=-hrgO3xPUac
 
 ## Abstract
 
 Drive IoT success with tailored web experiences! Discover how customizing online touchpoints for varied customer segments boosts product adoption and retention. Join me to uncover actionable insights that transform IoT launches into thriving ecosystems.
+
+## How to cite this talk
+
+Amanda Hunter, "Maximising IoT Product Adoption Through Targeted Web Experiences", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Amanda_Hunter_product_web
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Foundations of Routing and Switching: Designing Resilient and Scalable Network Infrastructures for the Digital Age
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Ravi Theja Kambhampati](https://www.conf42.com/speaker_Ravi_Theja_Kambhampati) (Engineering Manager @ Reailize, a B-Yond company). Page: https://www.conf42.com/Kube_Native_2024_Ravi_Theja_Kambhampati_routing_switching_network_infrastructures
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Ravi Theja Kambhampati](https://www.conf42.com/speaker_Ravi_Theja_Kambhampati) (Engineering Manager @ Reailize, a B-Yond company), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Ravi_Theja_Kambhampati_routing_switching_network_infrastructures
 
 Video: https://www.youtube.com/watch?v=cJjYo2CR0jg
 
 ## Abstract
 
 Discover how Layer 2 & Layer 3 networking, VLANs, OSPF, BGP, MPLS, and QoS optimize network performance and security. Join Ravi Theja Kambhampati to explore real-world applications of routing, switching, ACLs, and IPsec in building scalable, resilient networks for enterprise, IoT, and 5G.
+
+## How to cite this talk
+
+Ravi Theja Kambhampati, "Foundations of Routing and Switching: Designing Resilient and Scalable Network Infrastructures for the Digital Age", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Ravi_Theja_Kambhampati_routing_switching_network_infrastructures
 
 ## Transcript
 

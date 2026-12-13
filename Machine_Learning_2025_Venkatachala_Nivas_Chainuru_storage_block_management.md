@@ -1,12 +1,16 @@
 # Revolutionizing Data Management: The Role of AI-Optimized Block Storage in Exponential Growth
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Venkatachala Nivas Chainuru](https://www.conf42.com/speaker_Venkatachala_Nivas_Chainuru) (California State University Northridge). Page: https://www.conf42.com/Machine_Learning_2025_Venkatachala_Nivas_Chainuru_storage_block_management
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Venkatachala Nivas Chainuru](https://www.conf42.com/speaker_Venkatachala_Nivas_Chainuru) (California State University Northridge), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Venkatachala_Nivas_Chainuru_storage_block_management
 
 Video: https://www.youtube.com/watch?v=lWXHq3hze8A
 
 ## Abstract
 
 Unlock the future of data management! AI-optimized block storage revolutionizes enterprise storage, enhancing efficiency, cutting costs, and improving performance. Machine learning powers smarter, self-optimizing systems to manage explosive data growth and ensure operational excellence!
+
+## How to cite this talk
+
+Venkatachala Nivas Chainuru, "Revolutionizing Data Management: The Role of AI-Optimized Block Storage in Exponential Growth", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Venkatachala_Nivas_Chainuru_storage_block_management
 
 ## Transcript
 

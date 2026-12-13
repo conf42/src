@@ -1,6 +1,6 @@
 # How Did I Become Devops Engineer!
 
-A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Megha Kadur](https://www.conf42.com/speaker_Megha_Kadur) (Tech YouTuber @ TechWithMegha). Page: https://www.conf42.com/Kube_Native_2022_Megha_Kadur_become_devops_engineer
+A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Megha Kadur](https://www.conf42.com/speaker_Megha_Kadur) (Tech YouTuber @ TechWithMegha), October 20 2022. Page: https://www.conf42.com/Kube_Native_2022_Megha_Kadur_become_devops_engineer
 
 Video: https://www.youtube.com/watch?v=u-odNsW5qvI
 
@@ -17,6 +17,10 @@ A story about a girl, who moved to Bengaluru to explore her career. That landed 
 - Containers are packages of software with all its dependencies and libraries together to run in any environment. Kubernetes is popularly known as container orchestration tool. It manages the availability, scaling and networking of containers.
 
 - CI CD is the backbone of DevOps continuous integration and deployment. It helps in improving the developer efficiency, faster software build, easy to find bugs and improve collaboration. Here are some things I wish I knew before starting my DevOps career.
+
+## How to cite this talk
+
+Megha Kadur, "How Did I Become Devops Engineer!", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Megha_Kadur_become_devops_engineer
 
 ## Transcript
 

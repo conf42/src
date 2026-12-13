@@ -1,12 +1,16 @@
 # Scalable and Cost-Effective Machine Learning Framework for Intellectual Property Protection in the Cloud
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Hemang Shah](https://www.conf42.com/speaker_Hemang_Shah) (Software Development Engineer @ Amazon). Page: https://www.conf42.com/Golang_2025_Hemang_Shah_machine_learning_cloud
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Hemang Shah](https://www.conf42.com/speaker_Hemang_Shah) (Software Development Engineer @ Amazon), April 3 2025. Page: https://www.conf42.com/Golang_2025_Hemang_Shah_machine_learning_cloud
 
 Video: https://www.youtube.com/watch?v=gG1uvjB9ci0
 
 ## Abstract
 
 Explore how machine learning is transforming IP protection in the cloud! Learn scalable, cost-effective solutions to detect violations in real-time, reduce false positives by 65%, and cut manual review by 78%. Dive into AI-driven self-healing and quantum-resistant encryption technologies!
+
+## How to cite this talk
+
+Hemang Shah, "Scalable and Cost-Effective Machine Learning Framework for Intellectual Property Protection in the Cloud", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Hemang_Shah_machine_learning_cloud
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Who Is Calling Your Model? Identity and Authorization for AI Agents and ML Pipelines
 
-A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Bhavik Thakkar](https://www.conf42.com/speaker_Bhavik_Thakkar) (Senior Product Manager @ Okta). Page: https://www.conf42.com/MLOps_2026_Bhavik_Thakkar_identity_authorization_agents
+A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Bhavik Thakkar](https://www.conf42.com/speaker_Bhavik_Thakkar) (Senior Product Manager @ Okta), November 19 2026. Page: https://www.conf42.com/MLOps_2026_Bhavik_Thakkar_identity_authorization_agents
 
 Video: https://www.youtube.com/watch?v=N_ivMxIzy0Y
 
@@ -16,6 +16,10 @@ This talk walks through a practical identity architecture for ML and agent syste
 - What goes wrong – over-scoped tokens, confused-deputy calls between services, invisible agent-to-agent hops, and the missing kill switch, with fixes for each.
 
 You'll leave with a reference architecture and a checklist you can apply to your own ML platform and agent deployments.
+
+## How to cite this talk
+
+Bhavik Thakkar, "Who Is Calling Your Model? Identity and Authorization for AI Agents and ML Pipelines", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Bhavik_Thakkar_identity_authorization_agents
 
 ## Transcript
 

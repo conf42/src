@@ -1,6 +1,6 @@
 # Observe your API with API Gateway Plugins
 
-A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Bobur Umurzokov](https://www.conf42.com/speaker_Bobur_Umurzokov) (Developer Advocate @ Apache APISIX). Page: https://www.conf42.com/Observability_2023_Bobur_Umurzokov_api_gateway_plugins
+A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Bobur Umurzokov](https://www.conf42.com/speaker_Bobur_Umurzokov) (Developer Advocate @ Apache APISIX), June 8 2023. Page: https://www.conf42.com/Observability_2023_Bobur_Umurzokov_api_gateway_plugins
 
 Video: https://www.youtube.com/watch?v=V8x4R6z2bAM
 
@@ -23,6 +23,10 @@ Instead of spending time integrating your services with other many tools, SDKs, 
 -  Apache Ps six zipkin plugin can collect the trace information. You can run multiple plugins for the given role just by defining inside the plugins object all the plugins you would like to enable. Is it possible to use three plugins together?
 
 - On the top of observability plugins you can use some of the plugins API six provides. Feel free to check out other available plugins on the Apache API six official website. If you have any questions, feel free to ask. You can leave in the chat.
+
+## How to cite this talk
+
+Bobur Umurzokov, "Observe your API with API Gateway Plugins", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Bobur_Umurzokov_api_gateway_plugins
 
 ## Transcript
 

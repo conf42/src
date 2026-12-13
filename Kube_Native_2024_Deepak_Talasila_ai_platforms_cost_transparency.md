@@ -1,12 +1,16 @@
 # Revolutionizing U.S. Healthcare with AI-Driven Platforms: A Kube-Native Approach to Cost Transparency and Affordability
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Deepak Talasila](https://www.conf42.com/speaker_Deepak_Talasila) (Staff Software Engineer @ Google). Page: https://www.conf42.com/Kube_Native_2024_Deepak_Talasila_ai_platforms_cost_transparency
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Deepak Talasila](https://www.conf42.com/speaker_Deepak_Talasila) (Staff Software Engineer @ Google), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Deepak_Talasila_ai_platforms_cost_transparency
 
 Video: https://www.youtube.com/watch?v=XOqpQIsbwvM
 
 ## Abstract
 
 Discover how a Kube-native, AI-powered platform is transforming U.S. healthcare by delivering real-time, personalized cost estimates, driving transparency, and cutting medical bills by 18%! Learn how AI, big data, and Kubernetes can revolutionize healthcare affordability and access for millions.
+
+## How to cite this talk
+
+Deepak Talasila, "Revolutionizing U.S. Healthcare with AI-Driven Platforms: A Kube-Native Approach to Cost Transparency and Affordability", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Deepak_Talasila_ai_platforms_cost_transparency
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # SRE Driven Frontend Architecture for High Performance and Reliable Web Systems
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Murali Varma](https://www.conf42.com/speaker_Murali_Varma) (Senior Staff Software Engineer @ Galileo Financial Technologies LLC). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Murali_Varma_driven_frontend_architecture
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Murali Varma](https://www.conf42.com/speaker_Murali_Varma) (Senior Staff Software Engineer @ Galileo Financial Technologies LLC), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Murali_Varma_driven_frontend_architecture
 
 Video: https://www.youtube.com/watch?v=zgRrNSVfC0g
 
@@ -11,6 +11,10 @@ Frontend architecture has experienced a significant transformation over the past
 This presentation examines the evolution from Virtual DOM based rendering toward server centric architectures, including Server Components, streaming server side rendering, and hybrid rendering models. Reported results demonstrate up to 60 percent reductions in JavaScript bundle size, 45 percent faster initial page loads, and 42 percent improvements in Time to First Meaningful Paint when server driven rendering strategies are applied. Longitudinal production metrics further show server response times improving from 300 ms to 150 ms and cache hit rates increasing from 65 percent to 89 percent across multiple deployment cycles.
 
 The talk also explores innovations in build systems that support modern frontend architectures, highlighting Rust based tooling such as Turbopack, which achieves up to 10x faster cold starts and improved build stability. Enterprise adoption evidence indicates a 35 percent reduction in time to market and a 47 percent increase in developer productivity when these architectural patterns are combined with performance driven development practices.
+
+## How to cite this talk
+
+Murali Varma, "SRE Driven Frontend Architecture for High Performance and Reliable Web Systems", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Murali_Varma_driven_frontend_architecture
 
 ## Transcript
 

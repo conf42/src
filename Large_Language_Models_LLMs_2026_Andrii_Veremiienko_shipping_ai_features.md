@@ -1,6 +1,6 @@
 # Shipping AI Features That Don’t Break in Production
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Andrii Veremiienko](https://www.conf42.com/speaker_Andrii_Veremiienko) (Android Software Engineer @ Revolut). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Andrii_Veremiienko_shipping_ai_features
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Andrii Veremiienko](https://www.conf42.com/speaker_Andrii_Veremiienko) (Android Software Engineer @ Revolut), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Andrii_Veremiienko_shipping_ai_features
 
 Video: https://www.youtube.com/watch?v=WM_oOe5yMoA
 
@@ -15,6 +15,10 @@ The session focuses on the messy reality behind AI integrations in mobile apps: 
 Instead of focusing on ideal demo flows, the talk explores what happens when the model gives incomplete, wrong, delayed, or unusable responses, and how engineering teams can build proper safeguards, fallbacks, and user experiences around those failures.
 
 Attendees will leave with practical patterns, architectural decisions, and product lessons for making LLM-powered mobile features more stable, predictable, and usable in production environments.
+
+## How to cite this talk
+
+Andrii Veremiienko, "Shipping AI Features That Don’t Break in Production", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Andrii_Veremiienko_shipping_ai_features
 
 ## Transcript
 

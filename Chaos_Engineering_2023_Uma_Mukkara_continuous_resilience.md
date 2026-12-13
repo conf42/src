@@ -1,6 +1,6 @@
 # Continuous Resilience with Chaos Engineering
 
-A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Uma Mukkara](https://www.conf42.com/speaker_Uma_Mukkara) (Head of Chaos Engineering @ Harness). Page: https://www.conf42.com/Chaos_Engineering_2023_Uma_Mukkara_continuous_resilience
+A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Uma Mukkara](https://www.conf42.com/speaker_Uma_Mukkara) (Head of Chaos Engineering @ Harness), February 16 2023. Page: https://www.conf42.com/Chaos_Engineering_2023_Uma_Mukkara_continuous_resilience
 
 Video: https://www.youtube.com/watch?v=8bUiFaPqRj8
 
@@ -19,6 +19,10 @@ Chaos Engineering has been helping SREs in improving resilience for a while. The
 - In the traditional developer spectrum, resilience coverage is being applied for resilience and chaos experiments. But continuous resilience does not limit yourself just to pipelines. You can automate the chaos test on the production side as your maturity improves. This leads to greater adoption itself overall.
 
 - In continuous resilience, you are talking about multiple teams across different pipeline stages. These chaos hubs are generally a way to share the experiments across teams. How are you supposed to achieve continuous resilience during the deployment stage?
+
+## How to cite this talk
+
+Uma Mukkara, "Continuous Resilience with Chaos Engineering", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Uma_Mukkara_continuous_resilience
 
 ## Transcript
 

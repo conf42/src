@@ -1,6 +1,6 @@
 # Use of Python for Cutting edge Language Model research
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Boluwatife Ben-Adeola](https://www.conf42.com/speaker_Boluwatife_BenAdeola) (Independent AI Researcher). Page: https://www.conf42.com/Python_2024_Boluwatife_BenAdeola_python_cutting_edge_language_model_research
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Boluwatife Ben-Adeola](https://www.conf42.com/speaker_Boluwatife_BenAdeola) (Independent AI Researcher), February 29 2024. Page: https://www.conf42.com/Python_2024_Boluwatife_BenAdeola_python_cutting_edge_language_model_research
 
 Video: https://www.youtube.com/watch?v=uv8CnN9lcpc
 
@@ -21,6 +21,10 @@ Join me as I share insights - from Financial Technology at Bloomberg to leading 
 - We have to explicitly tell the model to save any value that we want to read outside of the context. This is just one of the examples where we have to remind ourselves of the difference between running the model locally and just simply using, building an intervention graph for a remote resource.
 
 - The paper decides to say beyond just averaging h. Can we drill specifically into what component in layer eight is contributing? If you're interested in learning more on doing mechanistic interpretability, I hope you've had as much fun going through this as I have.
+
+## How to cite this talk
+
+Boluwatife Ben-Adeola, "Use of Python for Cutting edge Language Model research", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Boluwatife_BenAdeola_python_cutting_edge_language_model_research
 
 ## Transcript
 

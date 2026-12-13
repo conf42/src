@@ -1,6 +1,6 @@
 # Too many people in the room?
 
-A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Nick Mason](https://www.conf42.com/speaker_Nick_Mason) (Solutions Engineer @ Blameless) and [Emily Arnott](https://www.conf42.com/speaker_Emily_Arnott) (Community Manager @ Blameless). Page: https://www.conf42.com/Incident_Management_2022_Nick_Mason_Emily_Arnott_too_many_people
+A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Nick Mason](https://www.conf42.com/speaker_Nick_Mason) (Solutions Engineer @ Blameless) and [Emily Arnott](https://www.conf42.com/speaker_Emily_Arnott) (Community Manager @ Blameless), September 29 2022. Page: https://www.conf42.com/Incident_Management_2022_Nick_Mason_Emily_Arnott_too_many_people
 
 Video: https://www.youtube.com/watch?v=6qBMikBwZ70
 
@@ -31,6 +31,10 @@ Blameless is drawing! Participate in a raffle to [win Beats Solo Wireless](https
 - You really do need a cultural foundation that's built around that trust. The idea of kind of psychological safety that you're not going to get punished for screwing up the process. The retrospective or the post incident analysis is a great way for your employees to feel heard.
 
 - Emily, is there anything else you'd like to add? We hope that we've convinced you that sometimes a lean, focused team can beat out a large all hands on deck scenario. Have a great day.
+
+## How to cite this talk
+
+Nick Mason and Emily Arnott, "Too many people in the room?", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Nick_Mason_Emily_Arnott_too_many_people
 
 ## Transcript
 

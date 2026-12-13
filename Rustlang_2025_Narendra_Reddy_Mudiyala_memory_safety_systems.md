@@ -1,12 +1,16 @@
 # Building High-Performance Data Mesh with Rust: From Monolithic Bottlenecks to Distributed Excellence
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Narendra Reddy Mudiyala](https://www.conf42.com/speaker_Narendra_Reddy_Mudiyala) (Accenture). Page: https://www.conf42.com/Rustlang_2025_Narendra_Reddy_Mudiyala_memory_safety_systems
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Narendra Reddy Mudiyala](https://www.conf42.com/speaker_Narendra_Reddy_Mudiyala) (Accenture), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Narendra_Reddy_Mudiyala_memory_safety_systems
 
 Video: https://www.youtube.com/watch?v=D3-xe2cxq4U
 
 ## Abstract
 
 Transform your data architecture with Rust! See real benchmarks: 10x faster processing, zero memory leaks, fearless concurrency. From terabyte datasets to million-transaction systems—Rust powers the future of Data Mesh. Performance meets safety!
+
+## How to cite this talk
+
+Narendra Reddy Mudiyala, "Building High-Performance Data Mesh with Rust: From Monolithic Bottlenecks to Distributed Excellence", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Narendra_Reddy_Mudiyala_memory_safety_systems
 
 ## Transcript
 

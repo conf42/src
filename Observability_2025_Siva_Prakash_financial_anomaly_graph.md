@@ -1,12 +1,16 @@
 # Cloud-Native Observability for Financial Systems: Implementing Graph-Based Monitoring and Behavioral Analytics for 99% Anomaly Detection Accuracy
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Siva Prakash](https://www.conf42.com/speaker_Siva_Prakash) (Bharathidasan University). Page: https://www.conf42.com/Observability_2025_Siva_Prakash_financial_anomaly_graph
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Siva Prakash](https://www.conf42.com/speaker_Siva_Prakash) (Bharathidasan University), June 5 2025. Page: https://www.conf42.com/Observability_2025_Siva_Prakash_financial_anomaly_graph
 
 Video: https://www.youtube.com/watch?v=JFh9g7y8g6o
 
 ## Abstract
 
 Discover how graph-based monitoring and behavioral analytics achieve 99.4% anomaly detection accuracy in financial systems. Learn to slash false alerts by 87%, detect hidden failure patterns, and reduce MTTR by 59%. Transform your observability practices with cloud-native solutions
+
+## How to cite this talk
+
+Siva Prakash, "Cloud-Native Observability for Financial Systems: Implementing Graph-Based Monitoring and Behavioral Analytics for 99% Anomaly Detection Accuracy", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Siva_Prakash_financial_anomaly_graph
 
 ## Transcript
 

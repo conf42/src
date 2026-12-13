@@ -1,12 +1,16 @@
 # Ensuring Sustainable Digital Inclusion for Elderly Users
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Rinku Mohan](https://www.conf42.com/speaker_Rinku_Mohan) (Senior Software Engineer @ Bettercoach). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Rinku_Mohan_ensuring_sustainable_digital
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Rinku Mohan](https://www.conf42.com/speaker_Rinku_Mohan) (Senior Software Engineer @ Bettercoach), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Rinku_Mohan_ensuring_sustainable_digital
 
 Video: https://www.youtube.com/watch?v=cRtnJMuCYy8
 
 ## Abstract
 
 Learn actionable strategies to bridge the digital divide, using tools like SSO and user-focused systems to ensure sustainable inclusion for elderly users.
+
+## How to cite this talk
+
+Rinku Mohan, "Ensuring Sustainable Digital Inclusion for Elderly Users", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Rinku_Mohan_ensuring_sustainable_digital
 
 ## Transcript
 

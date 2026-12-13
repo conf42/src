@@ -1,12 +1,16 @@
 # Enhancing Business Resilience with Azure Site Recovery: A Data-Driven Approach to Cloud-Based Disaster Recovery
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Somaning Turwale](https://www.conf42.com/speaker_Somaning_Turwale) (Senior Tech Support Engineer @ Microsoft). Page: https://www.conf42.com/Cloud_Native_2025_Somaning_Turwale_resilience_disaster_mitigation
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Somaning Turwale](https://www.conf42.com/speaker_Somaning_Turwale) (Senior Tech Support Engineer @ Microsoft), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Somaning_Turwale_resilience_disaster_mitigation
 
 Video: https://www.youtube.com/watch?v=mpmdEz3Fch4
 
 ## Abstract
 
 Downtime costs millions! Azure Site Recovery (ASR) cuts recovery time by 87.5%, disaster recovery costs by 60%, and ensures 99.9% data retention. Leverage AI-driven orchestration for fast, scalable, and cost-effective business continuity. Future-proof your operations today!
+
+## How to cite this talk
+
+Somaning Turwale, "Enhancing Business Resilience with Azure Site Recovery: A Data-Driven Approach to Cloud-Based Disaster Recovery", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Somaning_Turwale_resilience_disaster_mitigation
 
 ## Transcript
 

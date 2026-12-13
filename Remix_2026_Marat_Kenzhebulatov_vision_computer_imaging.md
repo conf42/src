@@ -1,12 +1,16 @@
 # Building Secure Backend Services with AI Agents
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Marat Kenzhebulatov](https://www.conf42.com/speaker_Marat_Kenzhebulatov) (Software Engineer @ Booking.com). Page: https://www.conf42.com/Remix_2026_Marat_Kenzhebulatov_vision_computer_imaging
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Marat Kenzhebulatov](https://www.conf42.com/speaker_Marat_Kenzhebulatov) (Software Engineer @ Booking.com), August 20 2026. Page: https://www.conf42.com/Remix_2026_Marat_Kenzhebulatov_vision_computer_imaging
 
 Video: https://www.youtube.com/watch?v=qYNGvp_ECsU
 
 ## Abstract
 
 As AI agents become part of everyday engineering, building secure backend systems is more critical than ever. Marat Kenzhebulatov will show how to integrate AI agents safely in security-critical workflows, from code review and threat modeling to automated checks, without exposing sensitive data. Attendees will leave with practical guidelines, lightweight patterns, and a checklist for leveraging AI agents while maintaining real-world security and compliance.
+
+## How to cite this talk
+
+Marat Kenzhebulatov, "Building Secure Backend Services with AI Agents", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Marat_Kenzhebulatov_vision_computer_imaging
 
 ## Transcript
 

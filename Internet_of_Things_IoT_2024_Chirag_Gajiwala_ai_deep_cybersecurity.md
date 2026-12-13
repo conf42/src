@@ -1,12 +1,16 @@
 # Pioneering AI Frontiers: Deep Learning's Transformative Impact on Reinforcement Learning, Generative Models, and Cybersecurity
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Chirag Gajiwala](https://www.conf42.com/speaker_Chirag_Gajiwala) (Member Of Technical Staff @ Nutanix). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Chirag_Gajiwala_ai_deep_cybersecurity
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Chirag Gajiwala](https://www.conf42.com/speaker_Chirag_Gajiwala) (Member Of Technical Staff @ Nutanix), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Chirag_Gajiwala_ai_deep_cybersecurity
 
 Video: https://www.youtube.com/watch?v=EodHWRSCbak
 
 ## Abstract
 
 Explore the cutting-edge of AI as we dive into how deep learning is revolutionizing industries! From AlphaGo's mastery in games to GANs crafting ultra-realistic images and AI-powered cybersecurity breakthroughs, discover innovations reshaping our future and driving advancements in tech
+
+## How to cite this talk
+
+Chirag Gajiwala, "Pioneering AI Frontiers: Deep Learning's Transformative Impact on Reinforcement Learning, Generative Models, and Cybersecurity", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Chirag_Gajiwala_ai_deep_cybersecurity
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Implementing GenAI in a banking context: A hands-on approach
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Denis Skokov](https://www.conf42.com/speaker_Denis_Skokov) (CPO @ Generative AI startup). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Denis_Skokov_genai_banking_implementing
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Denis Skokov](https://www.conf42.com/speaker_Denis_Skokov) (CPO @ Generative AI startup), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Denis_Skokov_genai_banking_implementing
 
 Video: https://www.youtube.com/watch?v=AIg1cvT9ahs
 
@@ -19,6 +19,10 @@ Unlock business potential with LLMs! Learn strategic use case selection, navigat
 - A few mission critical roles are necessary for the success of such product. Data scientists, QA engineer with prompt engineering experience and back end developer. If you need high quality environment for the banks, your infrastructure should be really great.
 
 - It is a huge use case for ginia in the banks and it is a great potential of implementation. The main pain for the banks is working with a large volume of different documents and different processes. Most of the banks do not fully understand the opportunities.
+
+## How to cite this talk
+
+Denis Skokov, "Implementing GenAI in a banking context: A hands-on approach", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Denis_Skokov_genai_banking_implementing
 
 ## Transcript
 

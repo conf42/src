@@ -1,6 +1,6 @@
 # Positive and Constructive Feedback - How You Had It All Wrong!
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Yasia Romanets](https://www.conf42.com/speaker_Yasia_Romanets) (Senior Manager, Cloud Engineering @ Pegasystems). Page: https://www.conf42.com/DevOps_2024_Yasia_Romanets_positive_constructive_feedback
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Yasia Romanets](https://www.conf42.com/speaker_Yasia_Romanets) (Senior Manager, Cloud Engineering @ Pegasystems), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Yasia_Romanets_positive_constructive_feedback
 
 Video: https://www.youtube.com/watch?v=jHJiHQ_STrQ
 
@@ -19,6 +19,10 @@ People struggle with giving feedback, both in positive and negative terms. In th
 - We're going to divide feedback into two categories. There's positive reinforcement and there's constructive advice. There is a specific ratio of these two between these two that is needed to make this successful. The ratio is five to one.
 
 - The first task is to find yourself on the standards devotion matrix. The second is to reveal your devotion. The third is to practice giving constructive advice. I hope you enjoy the rest of the talks at Con 42 DevOps 2024.
+
+## How to cite this talk
+
+Yasia Romanets, "Positive and Constructive Feedback - How You Had It All Wrong!", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Yasia_Romanets_positive_constructive_feedback
 
 ## Transcript
 

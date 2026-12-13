@@ -1,12 +1,16 @@
 # Building Production-Ready RAG Systems: Platform Engineering Strategies for Enterprise Knowledge Infrastructure
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Srinivas Chennupati](https://www.conf42.com/speaker_Srinivas_Chennupati) (FannieMae). Page: https://www.conf42.com/Platform_Engineering_2025_Srinivas_Chennupati_knowledge_rag_strategies
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Srinivas Chennupati](https://www.conf42.com/speaker_Srinivas_Chennupati) (FannieMae), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Srinivas_Chennupati_knowledge_rag_strategies
 
 Video: https://www.youtube.com/watch?v=ASBY-UrPFv8
 
 ## Abstract
 
 Learn how to slash RAG query times from 12s to <2s while serving 10K+ users! Discover battle-tested patterns from 50+ enterprise deployments that cut costs 60% and deliver 400% ROI. Platform engineers: master the infrastructure secrets behind production AI systems that actually work at scale!
+
+## How to cite this talk
+
+Srinivas Chennupati, "Building Production-Ready RAG Systems: Platform Engineering Strategies for Enterprise Knowledge Infrastructure", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Srinivas_Chennupati_knowledge_rag_strategies
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # AWS Networking Simplified: A Comprehensive Tour of Key Features
 
-A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Samuel Baruffi](https://www.conf42.com/speaker_Samuel_Baruffi) (Senior Solutions Architect @ AWS). Page: https://www.conf42.com/Platform_Engineering_2023_Samuel_Baruffi_aws_networking_simplified_a_comprehensive_tour_of_key_featu
+A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Samuel Baruffi](https://www.conf42.com/speaker_Samuel_Baruffi) (Senior Solutions Architect @ AWS), September 7 2023. Page: https://www.conf42.com/Platform_Engineering_2023_Samuel_Baruffi_aws_networking_simplified_a_comprehensive_tour_of_key_featu
 
 Video: https://www.youtube.com/watch?v=NcFms1dpLQ8
 
@@ -39,6 +39,10 @@ Eager to decipher AWS networking? Let's simplify! From VPC to Transit Gateway an
 - VPC flow logs. Provides all the VPC data like the traffic. If you enable the traffic that is going on, your VPC can be logged on a very specific format. Another interesting feature that you can enable on VPC is called the traffic mirroring. Can create a lot of specific security inspections in real time.
 
 - And that concludes my presentation. I hope you were able to learn some of the key components. If you have any questions, feel free to connect with me on LinkedIn. I appreciate your time and thank you so much.
+
+## How to cite this talk
+
+Samuel Baruffi, "AWS Networking Simplified: A Comprehensive Tour of Key Features", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Samuel_Baruffi_aws_networking_simplified_a_comprehensive_tour_of_key_featu
 
 ## Transcript
 

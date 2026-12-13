@@ -1,12 +1,16 @@
 # Chaos Engineering Meets AI: Exploring Resilience, Generative Models, and Security in a Rapidly Evolving Landscape
 
-A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Chirag Gajiwala](https://www.conf42.com/speaker_Chirag_Gajiwala) (Member of Technical Staff @ Nutanix). Page: https://www.conf42.com/Chaos_Engineering_2025_Chirag_Gajiwala_resilience_models_security
+A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Chirag Gajiwala](https://www.conf42.com/speaker_Chirag_Gajiwala) (Member of Technical Staff @ Nutanix), February 20 2025. Page: https://www.conf42.com/Chaos_Engineering_2025_Chirag_Gajiwala_resilience_models_security
 
 Video: https://www.youtube.com/watch?v=jnGKSVE97nU
 
 ## Abstract
 
 Discover how AI is revolutionizing chaos engineering! Learn to harness reinforcement learning for adaptive resilience, use GANs to simulate vulnerabilities, and apply Graph Neural Networks for advanced threat detection. Get actionable insights to build robust, secure, and future-proof systems!
+
+## How to cite this talk
+
+Chirag Gajiwala, "Chaos Engineering Meets AI: Exploring Resilience, Generative Models, and Security in a Rapidly Evolving Landscape", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Chirag_Gajiwala_resilience_models_security
 
 ## Transcript
 

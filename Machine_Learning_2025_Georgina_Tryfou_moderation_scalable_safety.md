@@ -1,12 +1,16 @@
 # Fighting Harmful Content with AI: Scalable Moderation for Real-World Safety
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Georgina Tryfou](https://www.conf42.com/speaker_Georgina_Tryfou) (ML Engineer @ Gcore). Page: https://www.conf42.com/Machine_Learning_2025_Georgina_Tryfou_moderation_scalable_safety
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Georgina Tryfou](https://www.conf42.com/speaker_Georgina_Tryfou) (ML Engineer @ Gcore), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Georgina_Tryfou_moderation_scalable_safety
 
 Video: https://www.youtube.com/watch?v=9WMzs4UCyyY
 
 ## Abstract
 
 Discover how we're building an AI-powered system to detect and moderate harmful content like CSAM in near real time. Learn how it works, how it can serve as a trust and safety tool for customers, and the vision for deploying scalable, privacy-conscious AI moderation.
+
+## How to cite this talk
+
+Georgina Tryfou, "Fighting Harmful Content with AI: Scalable Moderation for Real-World Safety", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Georgina_Tryfou_moderation_scalable_safety
 
 ## Transcript
 

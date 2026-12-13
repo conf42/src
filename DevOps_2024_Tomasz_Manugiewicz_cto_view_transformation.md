@@ -1,6 +1,6 @@
 # CTO View on DevOps Transformation
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Tomasz Manugiewicz](https://www.conf42.com/speaker_Tomasz_Manugiewicz) (General Manager @ Grand Parade / William Hill). Page: https://www.conf42.com/DevOps_2024_Tomasz_Manugiewicz_cto_view_transformation
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Tomasz Manugiewicz](https://www.conf42.com/speaker_Tomasz_Manugiewicz) (General Manager @ Grand Parade / William Hill), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Tomasz_Manugiewicz_cto_view_transformation
 
 Video: https://www.youtube.com/watch?v=vR3rtHkIX74
 
@@ -25,6 +25,10 @@ Going through a DevOps transformation, engineers seek CTOs' support. Working alo
 - Ask for meetings with your CTO and propose your solutions and drive a tagboat. Build trust between your team and CTO. Engineers need to look behind the horizon of the business side. Drive the group towards new destination.
 
 - I would like to leave you with this quotation. The wind and the waves are always on the same side of the ables navigator. Be brave and thank you very much. It was a pleasure to speaking with you today. Cheers.
+
+## How to cite this talk
+
+Tomasz Manugiewicz, "CTO View on DevOps Transformation", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Tomasz_Manugiewicz_cto_view_transformation
 
 ## Transcript
 

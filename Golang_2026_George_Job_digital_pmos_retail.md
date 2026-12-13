@@ -1,6 +1,6 @@
 # Digital PMOs in Retail with Jira and Confluence: Governance Through Transparency
 
-A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [George Job](https://www.conf42.com/speaker_George_Job) (Principal Technical Program Manager @ Walmart). Page: https://www.conf42.com/Golang_2026_George_Job_digital_pmos_retail
+A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [George Job](https://www.conf42.com/speaker_George_Job) (Principal Technical Program Manager @ Walmart), May 21 2026. Page: https://www.conf42.com/Golang_2026_George_Job_digital_pmos_retail
 
 Video: https://www.youtube.com/watch?v=Y08DRly0XTk
 
@@ -13,6 +13,10 @@ This session presents a Digital PMO framework that integrates Jira and Confluenc
 A retail case study demonstrates the framework’s application within an Automotive Care Center technology portfolio that involved more than 20 cross-functional teams and approximately 50 initiatives per quarter over a six-month period. Quantitative results included a 30 percent reduction in PMO operational effort within six months and an additional 30 percent reduction at 12 months, while program manager roles were reduced from eight to three. Stakeholders also reported improved transparency, faster trade-off decisions, and greater trust in portfolio reporting.
 
 Attendees will learn how integrated Jira and Confluence environments can support scalable governance, real-time portfolio visibility, and more efficient program management in complex retail technology ecosystems.
+
+## How to cite this talk
+
+George Job, "Digital PMOs in Retail with Jira and Confluence: Governance Through Transparency", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_George_Job_digital_pmos_retail
 
 ## Transcript
 

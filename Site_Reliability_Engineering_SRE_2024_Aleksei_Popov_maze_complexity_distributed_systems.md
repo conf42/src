@@ -1,6 +1,6 @@
 # Mastering the Maze: Practical Strategies for Navigating Complexity in Distributed Systems
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Aleksei Popov](https://www.conf42.com/speaker_Aleksei_Popov) (Software Engineering Manager @ Stenn Technologies). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Aleksei_Popov_maze_complexity_distributed_systems
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Aleksei Popov](https://www.conf42.com/speaker_Aleksei_Popov) (Software Engineering Manager @ Stenn Technologies), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Aleksei_Popov_maze_complexity_distributed_systems
 
 Video: https://www.youtube.com/watch?v=hm9Yt_dQ5jo
 
@@ -35,6 +35,10 @@ An overview of strategies for tackling complexity while building and evolving ar
 - Finally, I'd like to talk about simplicity and measuring complexity. A complex system that works is invariably found to have evolved from a simple system that worked. Another thing which is quite important to track is about time to train.
 
 - So in conclusion, I just want to say that I covered several techniques related to destroyed systems. We want to achieve highly available and scalable software, but it brings a lot of complexities. We need to understand the drawbacks and how to apply best practices to solve this problem.
+
+## How to cite this talk
+
+Aleksei Popov, "Mastering the Maze: Practical Strategies for Navigating Complexity in Distributed Systems", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Aleksei_Popov_maze_complexity_distributed_systems
 
 ## Transcript
 

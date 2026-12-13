@@ -1,12 +1,16 @@
 # Automating AI Ethics: MLOps-Native Data Governance for Production-Ready Generative AI Pipelines
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Bhanu Maryala](https://www.conf42.com/speaker_Bhanu_Maryala) (Senior Solution Architect @ Informatica). Page: https://www.conf42.com/MLOps_2025_Bhanu_Maryala_automating_ai_ethics
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Bhanu Maryala](https://www.conf42.com/speaker_Bhanu_Maryala) (Senior Solution Architect @ Informatica), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Bhanu_Maryala_automating_ai_ethics
 
 Video: https://www.youtube.com/watch?v=KBNSRrFcdZs
 
 ## Abstract
 
 Transform generative AI from legal liability to competitive advantage! Learn to automate data governance in MLOps pipelines, ensuring compliance without sacrificing deployment velocity through proven frameworks.
+
+## How to cite this talk
+
+Bhanu Maryala, "Automating AI Ethics: MLOps-Native Data Governance for Production-Ready Generative AI Pipelines", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Bhanu_Maryala_automating_ai_ethics
 
 ## Transcript
 

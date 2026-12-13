@@ -1,6 +1,6 @@
 # LLM-Powered Banking Modernization: A Human-Centric Approach to Legacy Code Transformation
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sandeep Gourneni](https://www.conf42.com/speaker_Sandeep_Gourneni) (Technical Program Manager @ Hitachi Digital Services). Page: https://www.conf42.com/Machine_Learning_2025_Sandeep_Gourneni_banking_optimization
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sandeep Gourneni](https://www.conf42.com/speaker_Sandeep_Gourneni) (Technical Program Manager @ Hitachi Digital Services), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Sandeep_Gourneni_banking_optimization
 
 Video: https://www.youtube.com/watch?v=7hxVn0xdtkQ
 
@@ -11,6 +11,10 @@ This talk introduces a cutting-edge framework that blends the power of Large Lan
 I’ll walk through a real-world-tested architecture that addresses the toughest challenges in banking modernization: behavioral equivalence, complex domain-specific code, and seamless integration with legacy infrastructure. The framework leverages LLMs with extended context windows, domain-specific fine-tuning, and a role-based human-in-the-loop system for oversight and compliance.
 Our case study—modernizing a major COBOL-based transaction system into containerized microservices—shows just how transformative this approach can be. The results? Dramatically reduced technical debt, faster feature delivery, and real, measurable ROI.
 This session is designed for tech leaders in financial services looking for an actionable blueprint to future-proof their core systems using AI—without compromising stability or compliance.
+
+## How to cite this talk
+
+Sandeep Gourneni, "LLM-Powered Banking Modernization: A Human-Centric Approach to Legacy Code Transformation", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sandeep_Gourneni_banking_optimization
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Platform Engineering with GitHub Actions: A Prometheus Deployment Example
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Karamveer Kaur Sangha](https://www.conf42.com/speaker_Karamveer_Kaur_Sangha) (DevOps Consultant @ Bitovi). Page: https://www.conf42.com/DevOps_2024_Karamveer_Kaur_Sangha_platform_engineering_github_actions_prometheus
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Karamveer Kaur Sangha](https://www.conf42.com/speaker_Karamveer_Kaur_Sangha) (DevOps Consultant @ Bitovi), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Karamveer_Kaur_Sangha_platform_engineering_github_actions_prometheus
 
 Video: https://www.youtube.com/watch?v=Nyj383NOXN0
 
@@ -11,6 +11,10 @@ Dive into Platform Engineering with GitHub as we explore the inner workings of B
 ## Key takeaways
 
 - We will explore Bitovi's open source deploy Prometheus GitHub action. We will also explore Bitovis' open source framework, referred as commons. Commons ensures seamless integration of IAC tools such as terraform and ansible. At the end of this session, you'll be able to leverage the power of GitHub actions as a platform engineering.
+
+## How to cite this talk
+
+Karamveer Kaur Sangha, "Platform Engineering with GitHub Actions: A Prometheus Deployment Example", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Karamveer_Kaur_Sangha_platform_engineering_github_actions_prometheus
 
 ## Transcript
 

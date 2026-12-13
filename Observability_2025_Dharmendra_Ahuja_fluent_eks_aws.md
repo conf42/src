@@ -1,12 +1,16 @@
 # Unveiling the Power of Observability using FLUENT BIT in AWS EKS environment
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Dharmendra Ahuja](https://www.conf42.com/speaker_Dharmendra_Ahuja) (DevOps Architect/ Data Engineer). Page: https://www.conf42.com/Observability_2025_Dharmendra_Ahuja_fluent_eks_aws
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Dharmendra Ahuja](https://www.conf42.com/speaker_Dharmendra_Ahuja) (DevOps Architect/ Data Engineer), June 5 2025. Page: https://www.conf42.com/Observability_2025_Dharmendra_Ahuja_fluent_eks_aws
 
 Video: https://www.youtube.com/watch?v=DM4IBQxJzOM
 
 ## Abstract
 
 Unlock powerful observability in AWS EKS using Fluent Bit—a fast, lightweight log processor. Learn how to efficiently collect, enrich, and route logs to services like CloudWatch and OpenSearch, enabling real-time insights and scalable, cost-effective monitoring.
+
+## How to cite this talk
+
+Dharmendra Ahuja, "Unveiling the Power of Observability using FLUENT BIT in AWS EKS environment", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Dharmendra_Ahuja_fluent_eks_aws
 
 ## Transcript
 

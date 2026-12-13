@@ -1,12 +1,16 @@
 # Harnessing Large Language Models for Enhanced Customer Experience: A Product Management Perspective
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Ed Fullman](https://www.conf42.com/speaker_Ed_Fullman) (CPO @ Veritas Automata). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Ed_Fullman_customer_experience_product
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Ed Fullman](https://www.conf42.com/speaker_Ed_Fullman) (CPO @ Veritas Automata), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Ed_Fullman_customer_experience_product
 
 Video: https://www.youtube.com/watch?v=Y7DZiAQ3hJY
 
 ## Abstract
 
 Drawing from 30+ years transitioning from live call centers to web self-help, and now AI-based solutions, this paper explores how Product Managers can leverage ML and LLMs to elevate customer experience. We'll focus on realistic, cost-effective changes to enhance CX without incurring high risk.
+
+## How to cite this talk
+
+Ed Fullman, "Harnessing Large Language Models for Enhanced Customer Experience: A Product Management Perspective", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Ed_Fullman_customer_experience_product
 
 ## Transcript
 

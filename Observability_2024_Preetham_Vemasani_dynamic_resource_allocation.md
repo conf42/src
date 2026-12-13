@@ -1,6 +1,6 @@
 # Dynamic Resource Allocation and Cost Efficiency in Cloud Computing: Empirical Insights and Future Directions
 
-A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Preetham Vemasani](https://www.conf42.com/speaker_Preetham_Vemasani) (Senior Software Engineer @ Uber). Page: https://www.conf42.com/Observability_2024_Preetham_Vemasani_dynamic_resource_allocation
+A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Preetham Vemasani](https://www.conf42.com/speaker_Preetham_Vemasani) (Senior Software Engineer @ Uber), June 13 2024. Page: https://www.conf42.com/Observability_2024_Preetham_Vemasani_dynamic_resource_allocation
 
 Video: https://www.youtube.com/watch?v=j_jpvkSjzhg
 
@@ -19,6 +19,10 @@ Explore how auto-scaling transforms cloud computing efficiency and performance! 
 - The biggest research opportunity, in my opinion, in this area of dynamic resource allocation and auto scaling is around these multi cloud or hybrid cloud initiatives. A great collaboration is required between the industry and academia to drive further innovation.
 
 - Auto scaling is going to be the fundamental feature or aspect of cloud computing going forward. This unlocks an unprecedented levels of efficiency and scalability. Thank you everyone for attending the talk and I hope you have a great day.
+
+## How to cite this talk
+
+Preetham Vemasani, "Dynamic Resource Allocation and Cost Efficiency in Cloud Computing: Empirical Insights and Future Directions", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Preetham_Vemasani_dynamic_resource_allocation
 
 ## Transcript
 

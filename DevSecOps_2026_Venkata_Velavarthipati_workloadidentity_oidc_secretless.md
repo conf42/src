@@ -1,6 +1,6 @@
 # Secretless Multi-Cloud Authentication with Workload Identity for DevSecOps Pipelines
 
-A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Venkata Velavarthipati](https://www.conf42.com/speaker_Venkata_Velavarthipati) (Independent Researcher). Page: https://www.conf42.com/DevSecOps_2026_Venkata_Velavarthipati_workloadidentity_oidc_secretless
+A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Venkata Velavarthipati](https://www.conf42.com/speaker_Venkata_Velavarthipati) (Independent Researcher), October 1 2026. Page: https://www.conf42.com/DevSecOps_2026_Venkata_Velavarthipati_workloadidentity_oidc_secretless
 
 Video: https://www.youtube.com/watch?v=gEToeVQD1wI
 
@@ -13,6 +13,10 @@ The session examines how federated workload identities can be incorporated into 
 A mathematical model is used to illustrate how reducing credential lifetime changes the persistent-key vulnerability surface as pipeline concurrency increases. The proposed framework removes persistent credential files from cross-cloud workflows and demonstrated more than a 90 percent reduction in persistent credential attack surface while supporting low-latency MLOps data ingestion.
 
 Attendees will learn practical patterns for designing secretless CI/CD and data pipelines, applying least-privilege workload identity, and integrating security controls directly into DevSecOps automation without sacrificing scalability, reliability, or developer productivity.
+
+## How to cite this talk
+
+Venkata Velavarthipati, "Secretless Multi-Cloud Authentication with Workload Identity for DevSecOps Pipelines", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Venkata_Velavarthipati_workloadidentity_oidc_secretless
 
 ## Transcript
 

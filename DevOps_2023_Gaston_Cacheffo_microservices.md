@@ -1,6 +1,6 @@
 # Microservices from a DevOps perspective
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Gaston Cacheffo](https://www.conf42.com/speaker_Gaston_Cacheffo) (Tech Manager @ Globant). Page: https://www.conf42.com/DevOps_2023_Gaston_Cacheffo_microservices
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Gaston Cacheffo](https://www.conf42.com/speaker_Gaston_Cacheffo) (Tech Manager @ Globant), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Gaston_Cacheffo_microservices
 
 Video: https://www.youtube.com/watch?v=cZCbfHBqzlQ
 
@@ -27,6 +27,10 @@ How to plan your CICD automation, what inputs, triggers and configuration practi
 - Distinguish between business detailed features validations over the need for code changes validation. Don't mix your roles during QA and UAT QA as near to developers and test automated as possible. Insert business traces into software like APM for executive business dashboards.
 
 - I want to again give the thanks to Luis for his collaboration. I also want to thanks conf fourty two and globant for this invitation and finally to all of you for attending. Hope this will help in some way to make your DevOps life easier.
+
+## How to cite this talk
+
+Gaston Cacheffo, "Microservices from a DevOps perspective", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Gaston_Cacheffo_microservices
 
 ## Transcript
 

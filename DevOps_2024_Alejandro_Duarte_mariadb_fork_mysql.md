@@ -1,6 +1,6 @@
 # The MariaDB Evolution: Just a Fork of MySQL?
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Alejandro Duarte](https://www.conf42.com/speaker_Alejandro_Duarte) (Developer Relations Engineer @ MariaDB). Page: https://www.conf42.com/DevOps_2024_Alejandro_Duarte_mariadb_fork_mysql
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Alejandro Duarte](https://www.conf42.com/speaker_Alejandro_Duarte) (Developer Relations Engineer @ MariaDB), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Alejandro_Duarte_mariadb_fork_mysql
 
 Video: https://www.youtube.com/watch?v=B7FGGACjoVI
 
@@ -25,6 +25,10 @@ MariaDB is MySQL with a different name... or is it? Learn the history of MySQL a
 - Today you can deploy MariadB anywhere. You can deploy in the cloud, obviously any cloud. Looking into the future, the teams are working a lot on kubernetes, deployments and orchestration and AI capabilities.
 
 - Migrating to MariaDB is actually very easy if you for example do it from MySQL. 75% of the Fortune 500 companies use MariaDB. More than 1 billion downloads on Docker hub. Mariadb is much more than a fork of MySQL. Try it out.
+
+## How to cite this talk
+
+Alejandro Duarte, "The MariaDB Evolution: Just a Fork of MySQL?", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Alejandro_Duarte_mariadb_fork_mysql
 
 ## Transcript
 

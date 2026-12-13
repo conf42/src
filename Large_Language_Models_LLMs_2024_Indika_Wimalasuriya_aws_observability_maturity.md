@@ -1,6 +1,6 @@
 # LLMs in AWS: Observability Maturity from Foundation to AIOps
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Indika Wimalasuriya](https://www.conf42.com/speaker_Indika_Wimalasuriya) (Senior Systems Engineering Manager @ Virtusa). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Indika_Wimalasuriya_aws_observability_maturity
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Indika Wimalasuriya](https://www.conf42.com/speaker_Indika_Wimalasuriya) (Senior Systems Engineering Manager @ Virtusa), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Indika_Wimalasuriya_aws_observability_maturity
 
 Video: https://www.youtube.com/watch?v=TeiLhP54hfU
 
@@ -25,6 +25,10 @@ Unleash Large Language Models in AWS! Join "AWS LLMs Observability: Foundation t
 - At level three we are looking at advanced LLM observability with AI Ops. The next step is, you know, taking system more proactive, like be proactive. So the AI kind of thing is, can give you a full control of predictability of your generative AI application.
 
 - So here I have taken AWS as example, especially AWS bedrock. From here we have look at what is a general architecture of workflow of generator application. And then we have looked at some of the best practices and the pitfalls and more importantly how we can look at this from ROI perspective. With this, thank you very much.
+
+## How to cite this talk
+
+Indika Wimalasuriya, "LLMs in AWS: Observability Maturity from Foundation to AIOps", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Indika_Wimalasuriya_aws_observability_maturity
 
 ## Transcript
 

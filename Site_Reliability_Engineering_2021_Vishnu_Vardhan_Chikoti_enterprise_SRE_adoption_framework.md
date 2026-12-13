@@ -1,6 +1,6 @@
 # Enterprise SRE adoption framework
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Vishnu Vardhan Chikoti](https://www.conf42.com/speaker_Vishnu_Vardhan_Chikoti) (Senior SRE Manager @ Fanatics). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Vishnu_Vardhan_Chikoti_enterprise_SRE_adoption_framework
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Vishnu Vardhan Chikoti](https://www.conf42.com/speaker_Vishnu_Vardhan_Chikoti) (Senior SRE Manager @ Fanatics), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Vishnu_Vardhan_Chikoti_enterprise_SRE_adoption_framework
 
 Video: https://www.youtube.com/watch?v=fab-dLCsNOQ
 
@@ -34,6 +34,10 @@ Currently, there is no standard framework for SRE adoption similar to the framew
 - There is an option to actually split SRE by function. Like have an infrastructure SRE who focuses on infrastructure. And then there's a concept of embedded SRE where there can be a central SRE embedded into the product engineering teams. The whole culture principles and the policies procedures need to be standardized.
 
 - SRE is a broad role which includes knowledge from engineering and operations. Framework is agile. Design thinking can be helpful. Various personality types are required for a successful SRE transformation.
+
+## How to cite this talk
+
+Vishnu Vardhan Chikoti, "Enterprise SRE adoption framework", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Vishnu_Vardhan_Chikoti_enterprise_SRE_adoption_framework
 
 ## Transcript
 

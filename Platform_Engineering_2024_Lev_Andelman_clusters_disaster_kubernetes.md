@@ -1,12 +1,16 @@
 # When Clusters Collide: The Misadventures of Disaster Recovery in Kubernetes
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Lev Andelman](https://www.conf42.com/speaker_Lev_Andelman) (CTO @ TeraSky). Page: https://www.conf42.com/Platform_Engineering_2024_Lev_Andelman_clusters_disaster_kubernetes
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Lev Andelman](https://www.conf42.com/speaker_Lev_Andelman) (CTO @ TeraSky), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Lev_Andelman_clusters_disaster_kubernetes
 
 Video: https://www.youtube.com/watch?v=5UdIn9EiyAQ
 
 ## Abstract
 
 Join us for an in-depth exploration of Kubernetes disaster recovery, going beyond the basic setup of twin EKS clusters and DNS switches. This talk covers practical strategies, common challenges, and solutions, making it ideal for those with intermediate knowledge of Kubernetes, DevOps, and the Cloud.
+
+## How to cite this talk
+
+Lev Andelman, "When Clusters Collide: The Misadventures of Disaster Recovery in Kubernetes", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Lev_Andelman_clusters_disaster_kubernetes
 
 ## Transcript
 

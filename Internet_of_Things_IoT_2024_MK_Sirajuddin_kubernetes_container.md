@@ -1,12 +1,16 @@
 # Revolutionizing IoT Deployment and Management with Containerization and Kubernetes
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [MK Sirajuddin](https://www.conf42.com/speaker_MK_Sirajuddin) (Senior Cloud Engineer @ Five9). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_MK_Sirajuddin_kubernetes_container
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [MK Sirajuddin](https://www.conf42.com/speaker_MK_Sirajuddin) (Senior Cloud Engineer @ Five9), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_MK_Sirajuddin_kubernetes_container
 
 Video: https://www.youtube.com/watch?v=KqbnP0-sgAw
 
 ## Abstract
 
 Discover how containerization and Kubernetes are revolutionizing IoT! Learn to scale IoT solutions seamlessly, optimize resources, and tackle edge-to-cloud challenges. Gain actionable insights to build resilient, cost-efficient IoT systems and lead the future of connected innovation. Don’t miss out!
+
+## How to cite this talk
+
+MK Sirajuddin, "Revolutionizing IoT Deployment and Management with Containerization and Kubernetes", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_MK_Sirajuddin_kubernetes_container
 
 ## Transcript
 

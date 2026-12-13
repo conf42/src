@@ -1,6 +1,6 @@
 # Forget Developer Platforms, Think Developer Productivity!
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Christian Denich](https://www.conf42.com/speaker_Christian_Denich) (Customer Solutions @ AWS) and [Robert Hoffmann](https://www.conf42.com/speaker_Robert_Hoffmann) (Senior Solutions Architect @ AWS). Page: https://www.conf42.com/Cloud_Native_2024_Christian_Denich_Robert_Hoffmann_developer_productivity_platforms
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Christian Denich](https://www.conf42.com/speaker_Christian_Denich) (Customer Solutions @ AWS) and [Robert Hoffmann](https://www.conf42.com/speaker_Robert_Hoffmann) (Senior Solutions Architect @ AWS), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Christian_Denich_Robert_Hoffmann_developer_productivity_platforms
 
 Video: https://www.youtube.com/watch?v=WbCvi0YWqa4
 
@@ -25,6 +25,10 @@ Developer platforms are getting a lot of hype right now. But that’s just somet
 - The next steps in development process would be to develop into review. A development companion could help you troubleshoot stuff to go faster back to developing instead of fixing bugs. Shorter feedback loops reduced cognitive load and improved the flow time.
 
 - The last part of the software development lifecycle is maintaining apps. To sum everything up, developer experience is likely the best proxy for developer productivity. Spend less time building the perfect abstraction and instead have a development companies explaining it to you.
+
+## How to cite this talk
+
+Christian Denich and Robert Hoffmann, "Forget Developer Platforms, Think Developer Productivity!", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Christian_Denich_Robert_Hoffmann_developer_productivity_platforms
 
 ## Transcript
 

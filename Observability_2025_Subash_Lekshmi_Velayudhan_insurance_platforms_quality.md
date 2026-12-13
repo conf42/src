@@ -1,12 +1,16 @@
 # Observability-Driven Quality Assurance for Health Insurance Platforms
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Subash Lekshmi Velayudhan](https://www.conf42.com/speaker_Subash_Lekshmi_Velayudhan). Page: https://www.conf42.com/Observability_2025_Subash_Lekshmi_Velayudhan_insurance_platforms_quality
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Subash Lekshmi Velayudhan](https://www.conf42.com/speaker_Subash_Lekshmi_Velayudhan), June 5 2025. Page: https://www.conf42.com/Observability_2025_Subash_Lekshmi_Velayudhan_insurance_platforms_quality
 
 Video: https://www.youtube.com/watch?v=Ul6aKdHKwKI
 
 ## Abstract
 
 Discover how cutting-edge observability transforms health insurance platforms from reactive to predictive! Learn proven strategies to implement telemetry that slashes MTTR, ensures compliance, and prevents costly outages.
+
+## How to cite this talk
+
+Subash Lekshmi Velayudhan, "Observability-Driven Quality Assurance for Health Insurance Platforms", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Subash_Lekshmi_Velayudhan_insurance_platforms_quality
 
 ## Transcript
 

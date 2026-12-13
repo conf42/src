@@ -1,12 +1,16 @@
 # Transforming Workflow Automation: Leveraging AI and Machine Learning for Enhanced Efficiency and Intelligent Decision-Making
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Kowsick Venkatachalapathi](https://www.conf42.com/speaker_Kowsick_Venkatachalapathi) (Vice President of Software Development @ BNY). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Kowsick_Venkatachalapathi_ai_ml_workflow
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Kowsick Venkatachalapathi](https://www.conf42.com/speaker_Kowsick_Venkatachalapathi) (Vice President of Software Development @ BNY), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Kowsick_Venkatachalapathi_ai_ml_workflow
 
 Video: https://www.youtube.com/watch?v=Q-Ex4z9T23s
 
 ## Abstract
 
 Unlock the future of efficiency with AI-driven workflow automation! Discover how AI/ML boosts productivity, slashes human intervention, and powers smarter decisions with predictive analytics, NLP, and dynamic adaptability. Learn actionable strategies to transform operations across industries!
+
+## How to cite this talk
+
+Kowsick Venkatachalapathi, "Transforming Workflow Automation: Leveraging AI and Machine Learning for Enhanced Efficiency and Intelligent Decision-Making", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Kowsick_Venkatachalapathi_ai_ml_workflow
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Writing Python Codemods for Fun and Profit
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Dan D'Avella](https://www.conf42.com/speaker_Dan_DAvella) (Principal Engineer @ Pixee). Page: https://www.conf42.com/Python_2024_Dan_DAvella_writing_python_codemods_fun_profit
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Dan D'Avella](https://www.conf42.com/speaker_Dan_DAvella) (Principal Engineer @ Pixee), February 29 2024. Page: https://www.conf42.com/Python_2024_Dan_DAvella_writing_python_codemods_fun_profit
 
 Video: https://www.youtube.com/watch?v=6FfBDsxIoCE
 
@@ -37,6 +37,10 @@ Do you want to automatically harden and improve your Python code? Are you strugg
 - A code mod can be used to make your code more secure. It uses a Semgrep detector to find locations in the code that look insecure. The results of that are then fed to a transformer. The new call is going to look like secrets system random random.
 
 - Pixie is an open source framework for code modders. Could we apply transformations to other kinds of code? Should we use large language models like llms? We'd love to hear your feedback from you.
+
+## How to cite this talk
+
+Dan D'Avella, "Writing Python Codemods for Fun and Profit", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Dan_DAvella_writing_python_codemods_fun_profit
 
 ## Transcript
 

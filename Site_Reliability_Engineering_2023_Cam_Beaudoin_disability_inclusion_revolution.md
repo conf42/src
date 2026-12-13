@@ -1,6 +1,6 @@
 # The Disability Inclusion Revolution - It’s a Smart Business Conversation
 
-A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Cam Beaudoin](https://www.conf42.com/speaker_Cam_Beaudoin) (Owner @ Accelerated Accessibility). Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Cam_Beaudoin_disability_inclusion_revolution
+A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Cam Beaudoin](https://www.conf42.com/speaker_Cam_Beaudoin) (Owner @ Accelerated Accessibility), May 4 2023. Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Cam_Beaudoin_disability_inclusion_revolution
 
 Video: https://www.youtube.com/watch?v=nVjl4Y0h03k
 
@@ -25,6 +25,10 @@ This conversation brings in the facts to tell companies and leaders who care abo
 - Microsoft president Brad Smith prioritized accessibility across all products. He funded the AI for Accessibility program as part of Microsoft's AI for good initiative. The world's best companies are already leveraging accessibility, and they care winning because of it. Three secrets to accessibility success.
 
 - That's where I do most of my posting. You can also come listen to my podcast. If you scan the QR code, all the information is there. Have a great day.
+
+## How to cite this talk
+
+Cam Beaudoin, "The Disability Inclusion Revolution - It’s a Smart Business Conversation", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Cam_Beaudoin_disability_inclusion_revolution
 
 ## Transcript
 

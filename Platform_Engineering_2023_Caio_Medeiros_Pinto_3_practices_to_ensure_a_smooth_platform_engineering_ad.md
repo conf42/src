@@ -1,6 +1,6 @@
 # 3 Practices to ensure a smooth Platform Engineering adoption
 
-A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Caio Medeiros Pinto](https://www.conf42.com/speaker_Caio_Medeiros_Pinto) (DevOps & EE Lead @ Citigroup). Page: https://www.conf42.com/Platform_Engineering_2023_Caio_Medeiros_Pinto_3_practices_to_ensure_a_smooth_platform_engineering_ad
+A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Caio Medeiros Pinto](https://www.conf42.com/speaker_Caio_Medeiros_Pinto) (DevOps & EE Lead @ Citigroup), September 7 2023. Page: https://www.conf42.com/Platform_Engineering_2023_Caio_Medeiros_Pinto_3_practices_to_ensure_a_smooth_platform_engineering_ad
 
 Video: https://www.youtube.com/watch?v=9AsrE_iAO7U
 
@@ -17,6 +17,10 @@ Increase your chances of success with just 3 proven practices that will help you
 -  Platform engineering is something for medium and big companies, it's not for small companies. The main challenges are lack of time and ways of working and thinking. Adoption is the second possibility of failure. How to keep people aware, keep people motivated is another problem.
 
 - The customer centric leadership. The other practice is form champions. Form experts by tool and delegate to them that they should lead that specific tool. Use metrics to measure how teams are using platforms. This will reinforce a community focused approach.
+
+## How to cite this talk
+
+Caio Medeiros Pinto, "3 Practices to ensure a smooth Platform Engineering adoption", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Caio_Medeiros_Pinto_3_practices_to_ensure_a_smooth_platform_engineering_ad
 
 ## Transcript
 

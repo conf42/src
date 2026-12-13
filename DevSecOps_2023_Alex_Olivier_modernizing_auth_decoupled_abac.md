@@ -1,6 +1,6 @@
 # Modernizing Authorization: From Basic Roles to Decoupled ABAC
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Alex Olivier](https://www.conf42.com/speaker_Alex_Olivier) (Founding Team, Product @ Cerbos). Page: https://www.conf42.com/DevSecOps_2023_Alex_Olivier_modernizing_auth_decoupled_abac
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Alex Olivier](https://www.conf42.com/speaker_Alex_Olivier) (Founding Team, Product @ Cerbos), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Alex_Olivier_modernizing_auth_decoupled_abac
 
 Video: https://www.youtube.com/watch?v=5mwmgCDmw-8
 
@@ -23,6 +23,10 @@ Authorization is a critical aspect of software development, and modernizing your
 - In a decoupled approach, you extract all that business logic out into an authorization service that's running alongside your app. It massively shrinks, simplifies the application code, but gives you the power of flexibility of policy.
 
 - Do not reinvent the wheel of authorization. It's going to be a never ending headache. There's projects out there now that can do it all for you. So you can forget about it and move on with your life and really focus on building that business value.
+
+## How to cite this talk
+
+Alex Olivier, "Modernizing Authorization: From Basic Roles to Decoupled ABAC", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Alex_Olivier_modernizing_auth_decoupled_abac
 
 ## Transcript
 

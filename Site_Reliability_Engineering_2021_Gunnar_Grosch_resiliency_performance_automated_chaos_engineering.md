@@ -1,6 +1,6 @@
 # Improve Resilience with automated chaos engineering
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Gunnar Grosch](https://www.conf42.com/speaker_Gunnar_Grosch) (Developer Advocate @ AWS). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Gunnar_Grosch_resiliency_performance_automated_chaos_engineering
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Gunnar Grosch](https://www.conf42.com/speaker_Gunnar_Grosch) (Developer Advocate @ AWS), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Gunnar_Grosch_resiliency_performance_automated_chaos_engineering
 
 Video: https://www.youtube.com/watch?v=7Q8P8FABF_k
 
@@ -19,6 +19,10 @@ In this session, we'll look at how automated chaos experiments help us cover a m
 -  automation helps us cover a larger set of experiments than what we can cover manually. Automated experiments verifies our assumptions over time as unknown parts of the system are changed. Three ways that we can automate our chaos engineering experiments.
 
 - Continuous integration and continuous delivery encourages frequent deployments. By adding chaos engineering experiments as part of our delivery pipelines, we can continuously verify the output or behavior of our system. Stop condition that watches your application behavior and then stops an experiment if an alarm is triggered.
+
+## How to cite this talk
+
+Gunnar Grosch, "Improve Resilience with automated chaos engineering", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Gunnar_Grosch_resiliency_performance_automated_chaos_engineering
 
 ## Transcript
 

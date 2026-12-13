@@ -1,6 +1,6 @@
 # Observability of Microservices using Open Source Solutions
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Shubham Srivastava](https://www.conf42.com/speaker_Shubham_Srivastava) (Leading Developer Relations @ Zenduty). Page: https://www.conf42.com/DevOps_2023_Shubham_Srivastava_observability_microservices_open_source
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Shubham Srivastava](https://www.conf42.com/speaker_Shubham_Srivastava) (Leading Developer Relations @ Zenduty), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Shubham_Srivastava_observability_microservices_open_source
 
 Video: https://www.youtube.com/watch?v=n9Q-LONGcec
 
@@ -20,6 +20,10 @@ Finding tooling that helps you bridge the correlation between logs, metrics and 
 - Audigo can now see and correlate metrics to traces to logs in order to dive deeply into how our application behaves. We can also generate traces, metrics and logs from an application within minutes. Most importantly we have all the data we need to quickly detect and fix production issues on target applications.
 
 - An appropriately observable system is definitely a must for quick resolution. But make sure that you don't lose the war against time due to human errors or miscommunication. Consider whether your organization could benefit from an incident response tooling like Zend.
+
+## How to cite this talk
+
+Shubham Srivastava, "Observability of Microservices using Open Source Solutions", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Shubham_Srivastava_observability_microservices_open_source
 
 ## Transcript
 

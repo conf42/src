@@ -1,12 +1,16 @@
 # Revolutionizing Incident Management with Zero Trust Architecture: A Data-Driven Approach to Mitigating Cyber Threats
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Samikya Reddy Balguri](https://www.conf42.com/speaker_Samikya_Reddy_Balguri) (Principal Application Security Engineer @ Caterpillar). Page: https://www.conf42.com/Incident_Management_2024_Samikya_Reddy_Balguri_41_zero_trust_cyber
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Samikya Reddy Balguri](https://www.conf42.com/speaker_Samikya_Reddy_Balguri) (Principal Application Security Engineer @ Caterpillar), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Samikya_Reddy_Balguri_41_zero_trust_cyber
 
 Video: https://www.youtube.com/watch?v=UXiDi6I-RJg
 
 ## Abstract
 
 Discover how Zero Trust Architecture is transforming incident management and reshaping cybersecurity! Learn how ZTA principles like "never trust, always verify" and cutting-edge technologies like AI and blockchain can slash threat response times and reduce breaches.
+
+## How to cite this talk
+
+Samikya Reddy Balguri, "Revolutionizing Incident Management with Zero Trust Architecture: A Data-Driven Approach to Mitigating Cyber Threats", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Samikya_Reddy_Balguri_41_zero_trust_cyber
 
 ## Transcript
 

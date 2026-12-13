@@ -1,12 +1,16 @@
 # Beyond REST: Exploring Modern API Paradigms for Enhanced Enterprise Integration
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Gokul Babu Kuttuva Ganesan](https://www.conf42.com/speaker_Gokul_Babu_Kuttuva_Ganesan) (ComTec information systems). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Gokul_Babu_Kuttuva_Ganesan_beyond_rest_exploring
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Gokul Babu Kuttuva Ganesan](https://www.conf42.com/speaker_Gokul_Babu_Kuttuva_Ganesan) (ComTec information systems), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Gokul_Babu_Kuttuva_Ganesan_beyond_rest_exploring
 
 Video: https://www.youtube.com/watch?v=j-ox6wDP0kk
 
 ## Abstract
 
 Discover how top organizations are revolutionizing integration by moving beyond REST APIs. Explore six cutting-edge approaches that slash development time, reduce costs, and boost scalability. Get a practical framework to select the right API technology for your specific challenges.
+
+## How to cite this talk
+
+Gokul Babu Kuttuva Ganesan, "Beyond REST: Exploring Modern API Paradigms for Enhanced Enterprise Integration", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Gokul_Babu_Kuttuva_Ganesan_beyond_rest_exploring
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Reimagining Healthcare Access with Data Integration and Microservices at Scale
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Geetha Sharanya Bolla](https://www.conf42.com/speaker_Geetha_Sharanya_Bolla) (Lead Engineer @ Apexon). Page: https://www.conf42.com/Kube_Native_2025_Geetha_Sharanya_Bolla_healthcare_integration_scalable
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Geetha Sharanya Bolla](https://www.conf42.com/speaker_Geetha_Sharanya_Bolla) (Lead Engineer @ Apexon), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Geetha_Sharanya_Bolla_healthcare_integration_scalable
 
 Video: https://www.youtube.com/watch?v=FnHdVzkEGKo
 
 ## Abstract
 
 Discover how Kubernetes-native microservices and modern data integration are revolutionizing healthcare for underserved communities. Learn to build scalable, interoperable systems that cut costs, boost outcomes, and transform access this is healthcare, reimagined for the cloud-native era.
+
+## How to cite this talk
+
+Geetha Sharanya Bolla, "Reimagining Healthcare Access with Data Integration and Microservices at Scale", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Geetha_Sharanya_Bolla_healthcare_integration_scalable
 
 ## Transcript
 

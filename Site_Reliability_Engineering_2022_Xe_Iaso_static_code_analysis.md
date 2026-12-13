@@ -1,6 +1,6 @@
 # How Static Code Analysis Prevents You From Waking Up at 3AM With Production on Fire
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Xe Iaso](https://www.conf42.com/speaker_Xe_Iaso) (Archmage of Infrastructure @ Tailscale). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Xe_Iaso_static_code_analysis
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Xe Iaso](https://www.conf42.com/speaker_Xe_Iaso) (Archmage of Infrastructure @ Tailscale), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Xe_Iaso_static_code_analysis
 
 Video: https://www.youtube.com/watch?v=dSug-XCD8S4
 
@@ -19,6 +19,10 @@ Waking up at 3 AM because of an obviously wrong bit of code is hitting a weird f
 - We have two different variables named x, and they are different types declared at different places. In a type assertion like this, the red variable is not an int, but the yellow variable is an int. The correct fix here is to rename the yellow x to xint.
 
 - Sometimes you need to write your own error types with go interfaces. This will help ensure that this kind of code never enters production. Adding static analysis to your continuous integration step can allow you to walk down a new middle path. Trivial errors will be blocked from going into production.
+
+## How to cite this talk
+
+Xe Iaso, "How Static Code Analysis Prevents You From Waking Up at 3AM With Production on Fire", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Xe_Iaso_static_code_analysis
 
 ## Transcript
 

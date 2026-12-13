@@ -1,12 +1,16 @@
 # Turning Data into Action: Front-End Analytics for Smarter Products and Engineering Growth
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Raju Dandigam](https://www.conf42.com/speaker_Raju_Dandigam) (Engineering Manager @ Navan). Page: https://www.conf42.com/Machine_Learning_2025_Raju_Dandigam_action_smarter_products
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Raju Dandigam](https://www.conf42.com/speaker_Raju_Dandigam) (Engineering Manager @ Navan), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Raju_Dandigam_action_smarter_products
 
 Video: https://www.youtube.com/watch?v=QGb2ropKcXo
 
 ## Abstract
 
 Building great front-end experiences is just the beginning — real success comes from understanding how users interact with them. In this talk, we’ll explore how front-end analytics with Amplitude can unlock smarter product decisions, faster debugging, and real growth. You'll learn how to set up meaningful event tracking, run experiments, and use real user behavior data to prioritize features, fix bottlenecks, and drive engineering efficiency. Through practical examples and actionable strategies, we’ll move beyond basic dashboards into a world where every click, scroll, and hesitation tells a story. Whether you’re a developer, product manager, or tech lead, you’ll leave with a clear playbook for turning Amplitude data into real-world impact — creating products that are not just used, but truly loved.
+
+## How to cite this talk
+
+Raju Dandigam, "Turning Data into Action: Front-End Analytics for Smarter Products and Engineering Growth", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Raju_Dandigam_action_smarter_products
 
 ## Transcript
 

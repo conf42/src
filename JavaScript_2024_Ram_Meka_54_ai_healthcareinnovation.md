@@ -1,12 +1,16 @@
 # Harnessing JavaScript and AI to Revolutionize Dialysis Healthcare: From Predictive Analytics to Personalized Treatment
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Ram Meka](https://www.conf42.com/speaker_Ram_Meka) (Principal Systems Developer). Page: https://www.conf42.com/JavaScript_2024_Ram_Meka_54_ai_healthcareinnovation
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Ram Meka](https://www.conf42.com/speaker_Ram_Meka) (Principal Systems Developer), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Ram_Meka_54_ai_healthcareinnovation
 
 Video: https://www.youtube.com/watch?v=U8wfdJbcHiU
 
 ## Abstract
 
 Discover how JavaScript is powering AI breakthroughs in dialysis healthcare From predictive analytics that cut hospitalizations to realtime wearables detecting complications, this talk dives into cutting-edge AI applications improving patient outcomes boosting clinic capacity, personalizing care.
+
+## How to cite this talk
+
+Ram Meka, "Harnessing JavaScript and AI to Revolutionize Dialysis Healthcare: From Predictive Analytics to Personalized Treatment", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Ram_Meka_54_ai_healthcareinnovation
 
 ## Transcript
 

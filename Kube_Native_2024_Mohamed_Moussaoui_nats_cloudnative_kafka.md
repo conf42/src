@@ -1,6 +1,6 @@
 # NATS: The Cloud-Native Challenger to Kafka's Messaging Throne
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Mohamed Moussaoui](https://www.conf42.com/speaker_Mohamed_Moussaoui) (Java Software Developer @ Amadeus). Page: https://www.conf42.com/Kube_Native_2024_Mohamed_Moussaoui_nats_cloudnative_kafka
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Mohamed Moussaoui](https://www.conf42.com/speaker_Mohamed_Moussaoui) (Java Software Developer @ Amadeus), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Mohamed_Moussaoui_nats_cloudnative_kafka
 
 Video: https://www.youtube.com/watch?v=5eBML5Djhr4
 
@@ -11,6 +11,10 @@ I'll present the future of cloud-native messaging in action. I'll :
 - Show the attendees how NATS is challenging Kafka with its scalability, simplicity and performance in cloud environment
 - Demonstrate how the NATS CLI can revolutionize the approach to distributed systems
 - How it compares to Kafka
+
+## How to cite this talk
+
+Mohamed Moussaoui, "NATS: The Cloud-Native Challenger to Kafka's Messaging Throne", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Mohamed_Moussaoui_nats_cloudnative_kafka
 
 ## Transcript
 

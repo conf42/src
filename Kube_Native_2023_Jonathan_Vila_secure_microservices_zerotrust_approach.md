@@ -1,6 +1,6 @@
 # Don't Trust anyone... Secure your Microservices with ZeroTrust approach
 
-A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Jonathan Vila](https://www.conf42.com/speaker_Jonathan_Vila) (Developer Advocate @ Sonar). Page: https://www.conf42.com/Kube_Native_2023_Jonathan_Vila_secure_microservices_zerotrust_approach
+A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Jonathan Vila](https://www.conf42.com/speaker_Jonathan_Vila) (Developer Advocate @ Sonar), September 28 2023. Page: https://www.conf42.com/Kube_Native_2023_Jonathan_Vila_secure_microservices_zerotrust_approach
 
 Video: https://www.youtube.com/watch?v=wfBsTbfuU28
 
@@ -25,6 +25,10 @@ Let's see how to secure K8s and VMs clusters following the ZeroTrust approach, c
 - Zero Trust is definitely the way to go in order to minimize security issues. It can be well costly to implement because you need to modify your applications. Using service mesh adds another layer of complexity to your system.
 
 - And that was it. If you are not already using zero trust approach and whatever question you have or if you want to comment anything about zero trust, definitely I will be more than glad to answer them. Use my Twitter handle, my email nil and you can see even some posts about this in my blog.
+
+## How to cite this talk
+
+Jonathan Vila, "Don't Trust anyone... Secure your Microservices with ZeroTrust approach", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Jonathan_Vila_secure_microservices_zerotrust_approach
 
 ## Transcript
 

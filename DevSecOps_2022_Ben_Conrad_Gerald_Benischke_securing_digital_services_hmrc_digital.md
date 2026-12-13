@@ -1,6 +1,6 @@
 # How HMRC Digital secures services at scale
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Ben Conrad](https://www.conf42.com/speaker_Ben_Conrad) (Head of Product @ HMRC) and [Gerald Benischke](https://www.conf42.com/speaker_Gerald_Benischke) (Equal Experts, AppSec Lead @ HMRC). Page: https://www.conf42.com/DevSecOps_2022_Ben_Conrad_Gerald_Benischke_securing_digital_services_hmrc_digital
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Ben Conrad](https://www.conf42.com/speaker_Ben_Conrad) (Head of Product @ HMRC) and [Gerald Benischke](https://www.conf42.com/speaker_Gerald_Benischke) (Equal Experts, AppSec Lead @ HMRC), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Ben_Conrad_Gerald_Benischke_securing_digital_services_hmrc_digital
 
 Video: https://www.youtube.com/watch?v=ocPx2pAaqbg
 
@@ -26,6 +26,10 @@ How we secure HMRC’s digital platform (AWS, 1000+ microservices, 100 teams, ~1
 - There are over 1000 microservices on the MDTP platform. This creates a challenge for HMRC as things are constantly changing. The number of changes is not in itself a security problem. How can HMRC protect itself? Trust, but verify.
 
 - A new vulnerability is found and the question is, how do we know whether we are vulnerabilities to it? One of my favorite tools that we've developed on the platform is called the dependency Explorer. It allows you to search through all the dependencies of all the services. It's just a set of spreadsheets that identify areas where risky code could live.
+
+## How to cite this talk
+
+Ben Conrad and Gerald Benischke, "How HMRC Digital secures services at scale", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Ben_Conrad_Gerald_Benischke_securing_digital_services_hmrc_digital
 
 ## Transcript
 

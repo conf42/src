@@ -1,6 +1,6 @@
 # Chaos Engineering for AI Agents: Breaking Permissions, Tools, and Context on Purpose
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Ajay Munjuluru](https://www.conf42.com/speaker_Ajay_Munjuluru) (Senior Lead Software Engineer @ JPMorgan Chase). Page: https://www.conf42.com/Chaos_Engineering_2026_Ajay_Munjuluru_agents_permissions_context
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Ajay Munjuluru](https://www.conf42.com/speaker_Ajay_Munjuluru) (Senior Lead Software Engineer @ JPMorgan Chase), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Ajay_Munjuluru_agents_permissions_context
 
 Video: https://www.youtube.com/watch?v=Aaia7clBZHI
 
@@ -17,6 +17,10 @@ This talk applies chaos engineering principles to multi-agent systems, drawing o
 - Running experiments safely with synthetic users and generalized data
 
 Attendees will leave with a starter set of agent chaos experiments and the hypotheses behind each one.
+
+## How to cite this talk
+
+Ajay Munjuluru, "Chaos Engineering for AI Agents: Breaking Permissions, Tools, and Context on Purpose", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Ajay_Munjuluru_agents_permissions_context
 
 ## Transcript
 

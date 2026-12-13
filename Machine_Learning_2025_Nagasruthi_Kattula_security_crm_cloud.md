@@ -1,12 +1,16 @@
 # AI-Powered Cloud Security: Lessons from Enterprise CRM Implementations
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Nagasruthi Kattula](https://www.conf42.com/speaker_Nagasruthi_Kattula) (Manager, Software Engineering @ Okta). Page: https://www.conf42.com/Machine_Learning_2025_Nagasruthi_Kattula_security_crm_cloud
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Nagasruthi Kattula](https://www.conf42.com/speaker_Nagasruthi_Kattula) (Manager, Software Engineering @ Okta), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Nagasruthi_Kattula_security_crm_cloud
 
 Video: https://www.youtube.com/watch?v=dXgTo2JrTbg
 
 ## Abstract
 
 Discover how industry giants leverage AI to revolutionize cloud security in CRM systems. Learn from both spectacular successes and devastating failures to implement ML strategies that protect data while driving innovation. Real-world frameworks you can apply tomorrow.
+
+## How to cite this talk
+
+Nagasruthi Kattula, "AI-Powered Cloud Security: Lessons from Enterprise CRM Implementations", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Nagasruthi_Kattula_security_crm_cloud
 
 ## Transcript
 

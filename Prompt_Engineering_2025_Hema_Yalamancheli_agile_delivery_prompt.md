@@ -1,12 +1,16 @@
 # AI as Your Agile Copilot: Predictable, Risk-Aware, and Human-Centric Delivery in the Age of Prompt Engineering
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Hema Yalamancheli](https://www.conf42.com/speaker_Hema_Yalamancheli) (Program Manager | Scrum Master @ Tyler Technologies Inc). Page: https://www.conf42.com/Prompt_Engineering_2025_Hema_Yalamancheli_agile_delivery_prompt
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Hema Yalamancheli](https://www.conf42.com/speaker_Hema_Yalamancheli) (Program Manager | Scrum Master @ Tyler Technologies Inc), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Hema_Yalamancheli_agile_delivery_prompt
 
 Video: https://www.youtube.com/watch?v=WvzGfNAnSys
 
 ## Abstract
 
 Learn how AI and prompt engineering can cut Agile delivery overruns, improve estimation accuracy, and detect risks before they derail projects while keeping your teams human-centric, ethical, and high-performing.
+
+## How to cite this talk
+
+Hema Yalamancheli, "AI as Your Agile Copilot: Predictable, Risk-Aware, and Human-Centric Delivery in the Age of Prompt Engineering", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Hema_Yalamancheli_agile_delivery_prompt
 
 ## Transcript
 

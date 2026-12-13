@@ -1,12 +1,16 @@
 # Taming IoT Data Streams: Lessons in Managing Scale, Complexity, and Trust
 
-A talk at [Conf42 Internet of Things (IoT) 2025](https://www.conf42.com/iot2025) by [Rehmat Kharal](https://www.conf42.com/speaker_Rehmat_Kharal) (Driving Strategic Growth for Global Customers @ Conduktor). Page: https://www.conf42.com/Internet_of_Things_IoT_2025_Rehmat_Kharal_streaming_scalability_governance
+A talk at [Conf42 Internet of Things (IoT) 2025](https://www.conf42.com/iot2025) by [Rehmat Kharal](https://www.conf42.com/speaker_Rehmat_Kharal) (Driving Strategic Growth for Global Customers @ Conduktor), December 18 2025. Page: https://www.conf42.com/Internet_of_Things_IoT_2025_Rehmat_Kharal_streaming_scalability_governance
 
 Video: https://www.youtube.com/watch?v=C1mQs9s88FA
 
 ## Abstract
 
 IoT devices generate massive streams of data, but the challenge is making that data reliable, secure, and usable at scale. Engineers face messy pipelines, outages, and governance needs. By improving how we manage streaming systems like Kafka, teamsfocus on building IoT apps that deliver real impact.
+
+## How to cite this talk
+
+Rehmat Kharal, "Taming IoT Data Streams: Lessons in Managing Scale, Complexity, and Trust", Conf42 Internet of Things (IoT) 2025, December 18 2025. https://www.conf42.com/Internet_of_Things_IoT_2025_Rehmat_Kharal_streaming_scalability_governance
 
 ## Transcript
 

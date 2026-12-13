@@ -1,6 +1,6 @@
 # AI-Driven Database DevOps: From Predictive Tuning to Autonomous Operations in Production
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Ellavarasan Asokan](https://www.conf42.com/speaker_Ellavarasan_Asokan) (Software Consultant @ Capital One Bank). Page: https://www.conf42.com/Database_DevOps_2026_Ellavarasan_Asokan_monitoring_reliability_platform
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Ellavarasan Asokan](https://www.conf42.com/speaker_Ellavarasan_Asokan) (Software Consultant @ Capital One Bank), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Ellavarasan_Asokan_monitoring_reliability_platform
 
 Video: https://www.youtube.com/watch?v=uhhQr4Kuf_I
 
@@ -15,6 +15,10 @@ The session also dives into AI-based anomaly detection integrated with observabi
 Beyond the successes, we provide an honest look at challenges encountered, including data quality issues, integration with legacy systems, and the effort required to operationalize AI models within existing DevOps toolchains. We outline the trade-offs between automation and control, and what we would approach differently in future implementations.
 
 Finally, we present a practical roadmap toward semi-autonomous database operations, where feedback loops continuously optimize performance with minimal human intervention. Attendees will leave with actionable insights, architecture patterns, and tooling strategies they can apply to improve database performance, scalability, and reliability in their own DevOps environments.
+
+## How to cite this talk
+
+Ellavarasan Asokan, "AI-Driven Database DevOps: From Predictive Tuning to Autonomous Operations in Production", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Ellavarasan_Asokan_monitoring_reliability_platform
 
 ## Transcript
 

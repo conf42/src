@@ -1,12 +1,16 @@
 # Delightful integration tests in Go applications
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Manuel de la Pena](https://www.conf42.com/speaker_Manuel_de_la_Pena) (Staff Software Engineer @ Docker). Page: https://www.conf42.com/Golang_2025_Manuel_de_la_Pena_testing_go_integration
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Manuel de la Pena](https://www.conf42.com/speaker_Manuel_de_la_Pena) (Staff Software Engineer @ Docker), April 3 2025. Page: https://www.conf42.com/Golang_2025_Manuel_de_la_Pena_testing_go_integration
 
 Video: https://www.youtube.com/watch?v=VsiaUdMes3k
 
 ## Abstract
 
 Streamline your integration tests with Dockerized services using Testcontainers. This session covers how to programmatically manage databases, queues and more directly from your test code. Ensure consistent environments in both local development and CI pipelines, all without manual config hassles.
+
+## How to cite this talk
+
+Manuel de la Pena, "Delightful integration tests in Go applications", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Manuel_de_la_Pena_testing_go_integration
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # From Analytics to Action: Re-Architecting MDM for Agentic Enterprise AI
 
-A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Vishwak Thatikonda](https://www.conf42.com/speaker_Vishwak_Thatikonda) (Lead Engineer / Senior Full-Stack Developer @ Starbucks). Page: https://www.conf42.com/AI_Agents_2026_Vishwak_Thatikonda_mdm_data_retail
+A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Vishwak Thatikonda](https://www.conf42.com/speaker_Vishwak_Thatikonda) (Lead Engineer / Senior Full-Stack Developer @ Starbucks), September 24 2026. Page: https://www.conf42.com/AI_Agents_2026_Vishwak_Thatikonda_mdm_data_retail
 
 Video: https://www.youtube.com/watch?v=44XjL_ncROc
 
@@ -15,6 +15,10 @@ Drawing on experience building enterprise master data hubs, including a global s
 The session will also cover idempotent workflow design, versioned data contracts, event-driven fan-out patterns, identity resolution strategies, and structural approaches for reducing data drift when autonomous agents interact with systems of record.
 
 Designed for enterprise architects, data leaders, AI platform teams, and technology decision-makers, this session provides a practical blueprint for re-architecting MDM for action-oriented AI environments where data quality, entity resolution, and real-time routing directly shape operational outcomes.
+
+## How to cite this talk
+
+Vishwak Thatikonda, "From Analytics to Action: Re-Architecting MDM for Agentic Enterprise AI", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Vishwak_Thatikonda_mdm_data_retail
 
 ## Transcript
 

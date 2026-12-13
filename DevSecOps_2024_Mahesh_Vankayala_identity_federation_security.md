@@ -1,12 +1,16 @@
 # Identity Federation: Enhancing Digital Security and Efficiency Through Single Sign-On in DevSecOps
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Mahesh Vankayala](https://www.conf42.com/speaker_Mahesh_Vankayala) (Principal Software Engineer @ Oracle). Page: https://www.conf42.com/DevSecOps_2024_Mahesh_Vankayala_identity_federation_security
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Mahesh Vankayala](https://www.conf42.com/speaker_Mahesh_Vankayala) (Principal Software Engineer @ Oracle), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Mahesh_Vankayala_identity_federation_security
 
 Video: https://www.youtube.com/watch?v=hk3MWTMEb6E
 
 ## Abstract
 
 Tired of password chaos and security gaps? Discover how Identity Federation revolutionizes digital security with seamless Single Sign-On, slashing password issues and fortifying defenses. Learn to harness protocols like OAuth 2.0 and overcome DevSecOps challenges.
+
+## How to cite this talk
+
+Mahesh Vankayala, "Identity Federation: Enhancing Digital Security and Efficiency Through Single Sign-On in DevSecOps", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Mahesh_Vankayala_identity_federation_security
 
 ## Transcript
 

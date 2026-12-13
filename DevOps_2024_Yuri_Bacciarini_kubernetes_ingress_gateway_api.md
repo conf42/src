@@ -1,6 +1,6 @@
 # Bye Kubernetes Ingress, Long Life to Gateway API
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Yuri Bacciarini](https://www.conf42.com/speaker_Yuri_Bacciarini) (Senior DevOps Engineer @ CRIF). Page: https://www.conf42.com/DevOps_2024_Yuri_Bacciarini_kubernetes_ingress_gateway_api
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Yuri Bacciarini](https://www.conf42.com/speaker_Yuri_Bacciarini) (Senior DevOps Engineer @ CRIF), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Yuri_Bacciarini_kubernetes_ingress_gateway_api
 
 Video: https://www.youtube.com/watch?v=JL7ZKM3wvcg
 
@@ -27,6 +27,10 @@ Thanks Ingress for your amazing job; let's welcome Gateway API!
 - Last one I'd like to show you is the blue green deploy which is basically the traffic splitting using a percentage. We are redirecting 50% of the traffic to the blue service and the other 50% to the green one. In this way we can do a sort of gradual release and reduce over the time the traffic.
 
 -  Gateway API is working on a service mesh standard solution. Will Gateway API replace the ingress API? In my opinion, yes. We are enriching basic services from Kubernetes with a lot of features that comes from API.
+
+## How to cite this talk
+
+Yuri Bacciarini, "Bye Kubernetes Ingress, Long Life to Gateway API", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Yuri_Bacciarini_kubernetes_ingress_gateway_api
 
 ## Transcript
 

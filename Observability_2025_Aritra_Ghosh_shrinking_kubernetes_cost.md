@@ -1,12 +1,16 @@
 # Shrinking the Observability Bill: Smart Strategies for Cost-Effective Kubernetes Monitoring
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Aritra Ghosh](https://www.conf42.com/speaker_Aritra_Ghosh) (Senior Product Manager @ Microsoft). Page: https://www.conf42.com/Observability_2025_Aritra_Ghosh_shrinking_kubernetes_cost
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Aritra Ghosh](https://www.conf42.com/speaker_Aritra_Ghosh) (Senior Product Manager @ Microsoft), June 5 2025. Page: https://www.conf42.com/Observability_2025_Aritra_Ghosh_shrinking_kubernetes_cost
 
 Video: https://www.youtube.com/watch?v=X--SntuCCTg
 
 ## Abstract
 
 In today's cloud-native landscape, comprehensive observability is critical—but it often comes with high price tag. This talk reveals practical techniques to significantly reduce Kubernetes monitoring costs without sacrificing visibility. You'll learn techniques that can slash your spend by 30-60%
+
+## How to cite this talk
+
+Aritra Ghosh, "Shrinking the Observability Bill: Smart Strategies for Cost-Effective Kubernetes Monitoring", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Aritra_Ghosh_shrinking_kubernetes_cost
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Securing Embedded Systems in IoT: A Practical DevOps Approach
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Victor Oriakhi](https://www.conf42.com/speaker_Victor_Oriakhi) (Design Engineer @ SONAE). Page: https://www.conf42.com/DevOps_2025_Victor_Oriakhi_iot_embedded_devops
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Victor Oriakhi](https://www.conf42.com/speaker_Victor_Oriakhi) (Design Engineer @ SONAE), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Victor_Oriakhi_iot_embedded_devops
 
 Video: https://www.youtube.com/watch?v=nrLOdajjKB0
 
 ## Abstract
 
 Explore practical strategies to secure embedded systems in IoT using a DevOps approach. Learn how to integrate security into every stage of development, from design to deployment, ensuring resilience against cyber threats without compromising innovation or performance.
+
+## How to cite this talk
+
+Victor Oriakhi, "Securing Embedded Systems in IoT: A Practical DevOps Approach", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Victor_Oriakhi_iot_embedded_devops
 
 ## Transcript
 

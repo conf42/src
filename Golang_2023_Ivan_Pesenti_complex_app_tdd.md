@@ -1,6 +1,6 @@
 # Build a complex app with TDD
 
-A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Ivan Pesenti](https://www.conf42.com/speaker_Ivan_Pesenti) (Ninja, Speaker & Trainer @ Sorint Lab). Page: https://www.conf42.com/Golang_2023_Ivan_Pesenti_complex_app_tdd
+A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Ivan Pesenti](https://www.conf42.com/speaker_Ivan_Pesenti) (Ninja, Speaker & Trainer @ Sorint Lab), April 20 2023. Page: https://www.conf42.com/Golang_2023_Ivan_Pesenti_complex_app_tdd
 
 Video: https://www.youtube.com/watch?v=-ngNReCPRLE
 
@@ -31,6 +31,10 @@ Are you tired of the tutorials out there that try to explain hard concepts by re
 - We are going to create a new package, this package, it will be called repo package. This logic will be executed only if the GormDB client will return an error. At the end we need to have something that actually run our application. Let's wire them up in a main file.
 
 - All right, now we can run some tests with Postman. One request for each scenario. In the code we can mock the database error. If you'd like, you can add me on each of them.
+
+## How to cite this talk
+
+Ivan Pesenti, "Build a complex app with TDD", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Ivan_Pesenti_complex_app_tdd
 
 ## Transcript
 

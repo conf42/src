@@ -1,6 +1,6 @@
 # Instant Self-contained Development Environments for Everyone
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Yshay Yaacobi](https://www.conf42.com/speaker_Yshay_Yaacobi) (CTO @ Livecycle). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Yshay_Yaacobi_Selfcontained_delelopment_environments
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Yshay Yaacobi](https://www.conf42.com/speaker_Yshay_Yaacobi) (CTO @ Livecycle), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Yshay_Yaacobi_Selfcontained_delelopment_environments
 
 Video: https://www.youtube.com/watch?v=_wzq6Dkv_xc
 
@@ -32,6 +32,10 @@ Live code examples will be showcased as part of this talk.
 - Using a single Kubernetes distro and version can make life easy. Using nested container with Docker compose, tilt is great for watching rebuilding on every code commit or doing code reloading or remote debugging.
 
 - The idea is that every repository will be self container. All the code, tools, knowledge and definition are in the repository git act. Time to build, run test code changes like 10 seconds time to onboard a new developer. There are some drawbacks, however, the initial setup can take some time to work.
+
+## How to cite this talk
+
+Yshay Yaacobi, "Instant Self-contained Development Environments for Everyone", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Yshay_Yaacobi_Selfcontained_delelopment_environments
 
 ## Transcript
 

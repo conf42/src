@@ -1,12 +1,16 @@
 # Architecting Cloud Success: Data-Driven Strategies for the AI Age
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Amlan Ghosh](https://www.conf42.com/speaker_Amlan_Ghosh). Page: https://www.conf42.com/Golang_2025_Amlan_Ghosh_cloud_ai_data
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Amlan Ghosh](https://www.conf42.com/speaker_Amlan_Ghosh), April 3 2025. Page: https://www.conf42.com/Golang_2025_Amlan_Ghosh_cloud_ai_data
 
 Video: https://www.youtube.com/watch?v=Edq7xfNQWHA
 
 ## Abstract
 
 From software engineer to Principal Cloud Architect - discover data-backed strategies for cloud success in the AI era. Learn how combining cloud architecture with AI led to 40% cost savings and 3x faster deployments, with real examples from healthcare and retail transformations.
+
+## How to cite this talk
+
+Amlan Ghosh, "Architecting Cloud Success: Data-Driven Strategies for the AI Age", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Amlan_Ghosh_cloud_ai_data
 
 ## Transcript
 

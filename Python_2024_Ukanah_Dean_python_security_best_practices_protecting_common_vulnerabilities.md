@@ -1,6 +1,6 @@
 # Python Security Best Practices: Protecting Against Common Vulnerabilities
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Ukanah Dean](https://www.conf42.com/speaker_Ukanah_Dean) (Fullstack Developer @ Khalide). Page: https://www.conf42.com/Python_2024_Ukanah_Dean_python_security_best_practices_protecting_common_vulnerabilities
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Ukanah Dean](https://www.conf42.com/speaker_Ukanah_Dean) (Fullstack Developer @ Khalide), February 29 2024. Page: https://www.conf42.com/Python_2024_Ukanah_Dean_python_security_best_practices_protecting_common_vulnerabilities
 
 Video: https://www.youtube.com/watch?v=vPEYy6BrIUw
 
@@ -35,6 +35,10 @@ In Python-powered software development, knowing and implementing robust security
 - With strict adherence to some of these best practices, you can ensure to build more rigid and secure web applications. One big encouragement is try not to get hacked. You save your company, you save your team a lot of money by implementing best practices.
 
 - So I have had an amazing time with you. I hope you had a lot to learn from and you enjoyed it as much as I did. Remember, my name is kanadin, you can contact me on LinkedIn. Thank you so much and goodbye.
+
+## How to cite this talk
+
+Ukanah Dean, "Python Security Best Practices: Protecting Against Common Vulnerabilities", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Ukanah_Dean_python_security_best_practices_protecting_common_vulnerabilities
 
 ## Transcript
 

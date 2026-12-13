@@ -1,6 +1,6 @@
 # The Observant Developer - OpenTelemetry from code to prod
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Roni Dover](https://www.conf42.com/speaker_Roni_Dover) (CTO and Co-Founder @ Digma). Page: https://www.conf42.com/DevSecOps_2022_Roni_Dover_observant_developer_opentelemetry_from_code_to_prod
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Roni Dover](https://www.conf42.com/speaker_Roni_Dover) (CTO and Co-Founder @ Digma), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Roni_Dover_observant_developer_opentelemetry_from_code_to_prod
 
 Video: https://www.youtube.com/watch?v=pD1Wl0LfB_g
 
@@ -19,6 +19,10 @@ Observability can be about more than pretty dashboards, it can be a powerful too
 - There's already very useful information about the pieces of code that we're writing. 99% of the time, Bill would still not use that data. The more profound reason is that it's not continuous. We need to create a continuous feedback platform.
 
 - I think one of the more fundamental things that need to change is more around culture. If we don't use and harvest the observability data we already have, then why are we collecting it? Feedback is something that we need to implement in the process. We need to have at least a biweekly feedback meeting.
+
+## How to cite this talk
+
+Roni Dover, "The Observant Developer - OpenTelemetry from code to prod", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Roni_Dover_observant_developer_opentelemetry_from_code_to_prod
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Feature flags in terraform
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Prabesh Thapa](https://www.conf42.com/speaker_Prabesh_Thapa) (SRE / DevOps). Page: https://www.conf42.com/DevOps_2023_Prabesh_Thapa_feature_flags_terraform
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Prabesh Thapa](https://www.conf42.com/speaker_Prabesh_Thapa) (SRE / DevOps), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Prabesh_Thapa_feature_flags_terraform
 
 Video: https://www.youtube.com/watch?v=9mkNEazCtfY
 
@@ -15,6 +15,10 @@ Terraform has taken over the world in the space of infra as code. It has become 
 -  demo shows how to provision a load balancer and a database using configuration file. If I run terraform plan again you can see it added four resource to change. So that's all for the demo.
 
 - Feature flag is a very powerful technique which has been implemented in software engineering for a long time. I think it's time we start using it as part of our infrastructure as code. It helps in adding flexibility, scalability and maintainability to our infrastructure. I hope this talk was useful.
+
+## How to cite this talk
+
+Prabesh Thapa, "Feature flags in terraform", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Prabesh_Thapa_feature_flags_terraform
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # DevSecOps: Adding security to development for reliable continuous delivery
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Jhonnatan Gil Chaves](https://www.conf42.com/speaker_Jhonnatan_Gil_Chaves) (DevOps Engineer @ Globant). Page: https://www.conf42.com/DevSecOps_2023_Jhonnatan_Gil_Chaves_security_development_continuous_delivery
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Jhonnatan Gil Chaves](https://www.conf42.com/speaker_Jhonnatan_Gil_Chaves) (DevOps Engineer @ Globant), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Jhonnatan_Gil_Chaves_security_development_continuous_delivery
 
 Video: https://www.youtube.com/watch?v=MF-tEAaAC4c
 
@@ -23,6 +23,10 @@ Discover how to merge DevOps and security in your development process to achieve
 - So we have this repository comes 22 23 devsecops and we have here exactly the step by step for generate one image here. If you validate or try to validate your docker deployments you can start for this validation site. The second part here that is related for mass configuration detection and also we generate for the pet clinic the application.
 
 - I appreciate a lot you could take 1 minute for fill that also for today. Let me move here the top ten and you can access this and this this. Check exactly what kind of component you can drift for your container best applications. Thank you very much for access to this talk.
+
+## How to cite this talk
+
+Jhonnatan Gil Chaves, "DevSecOps: Adding security to development for reliable continuous delivery", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Jhonnatan_Gil_Chaves_security_development_continuous_delivery
 
 ## Transcript
 

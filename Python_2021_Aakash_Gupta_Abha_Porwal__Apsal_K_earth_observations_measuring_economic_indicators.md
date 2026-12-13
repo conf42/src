@@ -1,6 +1,6 @@
 # Using Open Earth Observations for measuring economic indicators
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Aakash Gupta](https://www.conf42.com/speaker_Aakash_Gupta) (CEO @ ThinkEvolve Consulting) and [Abha Porwal & Apsal K](https://www.conf42.com/speaker_Abha_Porwal__Apsal_K) (Interns @ ThinkEvolve Consulting). Page: https://www.conf42.com/Python_2021_Aakash_Gupta_Abha_Porwal__Apsal_K_earth_observations_measuring_economic_indicators
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Aakash Gupta](https://www.conf42.com/speaker_Aakash_Gupta) (CEO @ ThinkEvolve Consulting) and [Abha Porwal & Apsal K](https://www.conf42.com/speaker_Abha_Porwal__Apsal_K) (Interns @ ThinkEvolve Consulting), May 27 2021. Page: https://www.conf42.com/Python_2021_Aakash_Gupta_Abha_Porwal__Apsal_K_earth_observations_measuring_economic_indicators
 
 Video: https://www.youtube.com/watch?v=iGTMpcNhjsE
 
@@ -24,6 +24,10 @@ We discuss the various methods with which economic activity can be measured. As 
 - April is a computer science engineering student from Kerala. He is working on a project to monitor surface water using Google Earth engine. Using the NDWI metric to calculate the surface water area. Could be used to monitor the change in water area during any period of time.
 
 - Most important of them is the availability of data. You may notice a large gap during revisit times and you may not get an image for the period of interest. Sometimes the sensors do not work properly. Cloud cover can cause problems, especially around the equatorial belts or over rainforests. Local laws and regulations may differ from region to region.
+
+## How to cite this talk
+
+Aakash Gupta and Abha Porwal & Apsal K, "Using Open Earth Observations for measuring economic indicators", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Aakash_Gupta_Abha_Porwal__Apsal_K_earth_observations_measuring_economic_indicators
 
 ## Transcript
 

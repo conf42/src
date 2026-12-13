@@ -1,6 +1,6 @@
 # Automate your CloudOps and Spend Less Time Doing Operations
 
-A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Doug Sillars](https://www.conf42.com/speaker_Doug_Sillars) (Head of Developer Relations @ unSkript). Page: https://www.conf42.com/Python_2023_Doug_Sillars_automate_cloudops_operations
+A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Doug Sillars](https://www.conf42.com/speaker_Doug_Sillars) (Head of Developer Relations @ unSkript), March 9 2023. Page: https://www.conf42.com/Python_2023_Doug_Sillars_automate_cloudops_operations
 
 Video: https://www.youtube.com/watch?v=eilVdQQgo9Q
 
@@ -20,6 +20,10 @@ In this talk, we'll use Pythonic Jupyter Notebooks to automate common DevOps tas
 - Unscript is an open source tool that can be used to automate DevOps tasks. It can help you organize your internal documentation. There are hundreds of automations built in and it's easy to create new ones. If you're so interested, you can contribute it back to open source.
 
 - Doug Sillars talks about managing site reliability for some of the world's busiest gambling sites. He runs developer relations at Unscript. The easiest way to get a hold of him is on Twitter.
+
+## How to cite this talk
+
+Doug Sillars, "Automate your CloudOps and Spend Less Time Doing Operations", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Doug_Sillars_automate_cloudops_operations
 
 ## Transcript
 

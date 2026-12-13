@@ -1,6 +1,6 @@
 # Your cloud emits CO2
 
-A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Olivier Bierlaire](https://www.conf42.com/speaker_Olivier_Bierlaire) (Founder @ Carbonifer). Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Olivier_Bierlaire_your_cloud_emits_co2
+A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Olivier Bierlaire](https://www.conf42.com/speaker_Olivier_Bierlaire) (Founder @ Carbonifer), December 14 2023. Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Olivier_Bierlaire_your_cloud_emits_co2
 
 Video: https://www.youtube.com/watch?v=kFX9E5PkqLo
 
@@ -17,6 +17,10 @@ I have all my infra in the cloud, so it does not emit CO2. Yes, it does. And you
 - The Green software foundation came up with this Sci formula. SCi stands for software carbon intensity. The idea is to calculate how many gram of co, 2 /hour your software is going to emit. The easiest way is to use some probes, but if you are running on the public cloud, you don't have access to the hardware.
 
 - All major hyperscalers, public cloud like AWS, GCP and Microsoft Azure are claiming to be net zero or even carbon negative by 2030. So basically you would like to use some finops good practices to be greenups.
+
+## How to cite this talk
+
+Olivier Bierlaire, "Your cloud emits CO2", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Olivier_Bierlaire_your_cloud_emits_co2
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # AI-Driven Code Review and Quality Assurance: Transforming Software Development with Intelligent Automation
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Prakash Raj Ojha](https://www.conf42.com/speaker_Prakash_Raj_Ojha) (Software Architect Technical Lead @ BNY). Page: https://www.conf42.com/Incident_Management_2024_Prakash_Raj_Ojha_33_code_review_automation
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Prakash Raj Ojha](https://www.conf42.com/speaker_Prakash_Raj_Ojha) (Software Architect Technical Lead @ BNY), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Prakash_Raj_Ojha_33_code_review_automation
 
 Video: https://www.youtube.com/watch?v=f2TUNuDSxac
 
 ## Abstract
 
 Discover how AI and ML are transforming software development and QA! This talk unveils how AI-driven tools slash code review time by 75%, boost defect detection by 50%, and enhance testing efficiency. Learn to adopt AI in your workflow for faster, higher-quality software and a leap in innovation.
+
+## How to cite this talk
+
+Prakash Raj Ojha, "AI-Driven Code Review and Quality Assurance: Transforming Software Development with Intelligent Automation", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Prakash_Raj_Ojha_33_code_review_automation
 
 ## Transcript
 

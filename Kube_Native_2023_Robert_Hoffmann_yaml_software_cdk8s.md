@@ -1,6 +1,6 @@
 # Go from Kubernetes YAML engineer to software engineer with CDK8s
 
-A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Robert Hoffmann](https://www.conf42.com/speaker_Robert_Hoffmann) (Senior Solutions Architect @ AWS). Page: https://www.conf42.com/Kube_Native_2023_Robert_Hoffmann_yaml_software_cdk8s
+A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Robert Hoffmann](https://www.conf42.com/speaker_Robert_Hoffmann) (Senior Solutions Architect @ AWS), September 28 2023. Page: https://www.conf42.com/Kube_Native_2023_Robert_Hoffmann_yaml_software_cdk8s
 
 Video: https://www.youtube.com/watch?v=jzAOVoBPPBA
 
@@ -21,6 +21,10 @@ With CDK8s, you can describe Kubernetes deployments with general purpose program
 - CDKs plus is another library that builds on top of cdks. constructs are essentially those classes that represent the infrastructure, the Kubernetes API objects. Levels means that these constructs can have different levels of sophistication. With high level abstractions, we make it easier to understand the code.
 
 - cdks can be really great to now do code instead of configuration to manage Kubernetes. Here are some resources for you on how you can get started with CDks. I would ask you to kindly give me some feedback on that session and also give us some feedback about some potential new CDks features.
+
+## How to cite this talk
+
+Robert Hoffmann, "Go from Kubernetes YAML engineer to software engineer with CDK8s", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Robert_Hoffmann_yaml_software_cdk8s
 
 ## Transcript
 

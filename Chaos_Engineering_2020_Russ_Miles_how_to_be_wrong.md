@@ -1,6 +1,6 @@
 # How to be WRONG
 
-A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [Russ Miles](https://www.conf42.com/speaker_Russ_Miles) (CEO @ ChaosIQ). Page: https://www.conf42.com/Chaos_Engineering_2020_Russ_Miles_how_to_be_wrong
+A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [Russ Miles](https://www.conf42.com/speaker_Russ_Miles) (CEO @ ChaosIQ), January 23 2020. Page: https://www.conf42.com/Chaos_Engineering_2020_Russ_Miles_how_to_be_wrong
 
 Video: https://www.youtube.com/watch?v=7k6gYZa6BVg
 
@@ -53,6 +53,10 @@ But the increased velocity of modern software development, plus the increased ne
 - What is the overall business objective that you care about? Make sure you can measure it. Chaos engineering could be better phrased as deliberately practicing being wrong. You're resilient if when something unexpected happens, you can respond to it, learn from it, and improve the system.
 
 - There's truckloads of tools out there in chaos engineering. The richness of open youre and free chaos engineering tools is a brilliant thing. Out there in the wild, learning chaos engineering is a fabulous place to get started.
+
+## How to cite this talk
+
+Russ Miles, "How to be WRONG", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Russ_Miles_how_to_be_wrong
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Adding OpenTelemetry to Production Apps: Lessons Learned
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Dave McAllister](https://www.conf42.com/speaker_Dave_McAllister) (Senior OSS Technical Evangelist @ NGINX). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Dave_McAllister_opentelemetry_production_apps
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Dave McAllister](https://www.conf42.com/speaker_Dave_McAllister) (Senior OSS Technical Evangelist @ NGINX), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Dave_McAllister_opentelemetry_production_apps
 
 Video: https://www.youtube.com/watch?v=ODQPERg82yQ
 
@@ -26,6 +26,10 @@ Come learn from our experience in dealing with OpenTelemetry and related tools, 
 -  distributed tracing is where Opentelemetry started out of open tracing and opensensus. We needed to support all the languages of interest. In our case it was two we had Java and we had Python. We also had two frameworks, sprint boot and spring boot. It is really all about the language.
 
 - Anthros has developed a tool that aggregates data from various sources. It uses micrometer, Prometheus, statsd and other tools to do this. The tool was developed in Java and not in python. Anthros hopes the tool can become the underlying structure for distributed tracing.
+
+## How to cite this talk
+
+Dave McAllister, "Adding OpenTelemetry to Production Apps: Lessons Learned", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Dave_McAllister_opentelemetry_production_apps
 
 ## Transcript
 

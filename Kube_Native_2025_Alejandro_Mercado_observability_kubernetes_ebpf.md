@@ -1,12 +1,16 @@
 # Observability in Kubernetes: Unlocking the Power of eBPF
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Alejandro Mercado](https://www.conf42.com/speaker_Alejandro_Mercado) (DevOps Lead @ Michael Page). Page: https://www.conf42.com/Kube_Native_2025_Alejandro_Mercado_observability_kubernetes_ebpf
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Alejandro Mercado](https://www.conf42.com/speaker_Alejandro_Mercado) (DevOps Lead @ Michael Page), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Alejandro_Mercado_observability_kubernetes_ebpf
 
 Video: https://www.youtube.com/watch?v=zdB4sQ21x1w
 
 ## Abstract
 
 Discover how eBPF-powered observability can facilitate proactive incident detection, root cause analysis, and rapid remediation, enabling you to stay ahead of potential issues in your Kubernetes ecosystem.
+
+## How to cite this talk
+
+Alejandro Mercado, "Observability in Kubernetes: Unlocking the Power of eBPF", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Alejandro_Mercado_observability_kubernetes_ebpf
 
 ## Transcript
 

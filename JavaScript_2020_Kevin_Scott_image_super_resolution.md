@@ -1,6 +1,6 @@
 # Image Super-resolution in Javascript
 
-A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Kevin Scott](https://www.conf42.com/speaker_Kevin_Scott) (Creator @ Upscaler.js). Page: https://www.conf42.com/JavaScript_2020_Kevin_Scott_image_super_resolution
+A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Kevin Scott](https://www.conf42.com/speaker_Kevin_Scott) (Creator @ Upscaler.js), September 30 2020. Page: https://www.conf42.com/JavaScript_2020_Kevin_Scott_image_super_resolution
 
 Video: https://www.youtube.com/watch?v=6rv-utOAnto
 
@@ -17,6 +17,10 @@ Ever wanted to zoom and enhance an image, as seen in the movies? Now you can, wi
 - Almost all machine learning research gets posted publicly and is accessible for free. Metrics are a tricky thing for something like superresolution. You don't necessarily need a full understanding of the technology to use it in your work.
 
 - The first invocation of a model tends to be significantly slower than subsequent invocations. If you're using tensorflowjs, you'll want to know about something called warm ups. The first time takes 900 milliseconds, but subsequent runs are a lot faster.
+
+## How to cite this talk
+
+Kevin Scott, "Image Super-resolution in Javascript", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Kevin_Scott_image_super_resolution
 
 ## Transcript
 

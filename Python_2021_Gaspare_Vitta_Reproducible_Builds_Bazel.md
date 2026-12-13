@@ -1,6 +1,6 @@
 # Reproducible Builds with Bazel
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Gaspare Vitta](https://www.conf42.com/speaker_Gaspare_Vitta) (CI/CD Engineer for Autonomous Driving @ FCA Fiat Chrysler Automobiles). Page: https://www.conf42.com/Python_2021_Gaspare_Vitta_Reproducible_Builds_Bazel
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Gaspare Vitta](https://www.conf42.com/speaker_Gaspare_Vitta) (CI/CD Engineer for Autonomous Driving @ FCA Fiat Chrysler Automobiles), May 27 2021. Page: https://www.conf42.com/Python_2021_Gaspare_Vitta_Reproducible_Builds_Bazel
 
 Video: https://www.youtube.com/watch?v=vrojmYRHxwY
 
@@ -20,6 +20,10 @@ In this talk, we'll identify sources of non-determinism in most build processes 
 - Use Bazel to build Python from scratch. Use HTTP archive to fetch and build from scratch python. For writing tests in Python, we will need Pytest. You don't need to create any virtual environment. Dependency management in Bazel is very straightforward.
 
 - Bazel allows you to compile a flask application in a reproducible way. The build is not fully reproducible, but there are solutions for that. From now on, don't take for granted that your build is reproducible.
+
+## How to cite this talk
+
+Gaspare Vitta, "Reproducible Builds with Bazel", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Gaspare_Vitta_Reproducible_Builds_Bazel
 
 ## Transcript
 

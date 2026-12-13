@@ -1,12 +1,16 @@
 # Resilient Health Monitoring: Engineering BLE Systems for Disaster Zone Reliability
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Bhushan Gopala Reddy](https://www.conf42.com/speaker_Bhushan_Gopala_Reddy) (Embedded Software Engineer @ Aruba Networks). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Bhushan_Gopala_Reddy_resilient_health_monitoring
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Bhushan Gopala Reddy](https://www.conf42.com/speaker_Bhushan_Gopala_Reddy) (Embedded Software Engineer @ Aruba Networks), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Bhushan_Gopala_Reddy_resilient_health_monitoring
 
 Video: https://www.youtube.com/watch?v=9liSpntNqNc
 
 ## Abstract
 
 Discover how SRE principles transformed our BLE health monitoring system to achieve 99.99% uptime in disaster zones. Learn practical techniques for extreme reliability when traditional infrastructure fails and lives hang in the balance.
+
+## How to cite this talk
+
+Bhushan Gopala Reddy, "Resilient Health Monitoring: Engineering BLE Systems for Disaster Zone Reliability", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Bhushan_Gopala_Reddy_resilient_health_monitoring
 
 ## Transcript
 

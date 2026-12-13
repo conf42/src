@@ -1,6 +1,6 @@
 # Terraform, GitOps and Kubernetes: How to manage your infrastructure and applications as code
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Jim Sheldon](https://www.conf42.com/speaker_Jim_Sheldon) (Developer Advocate @ Harness). Page: https://www.conf42.com/Cloud_Native_2022_Jim_Sheldon_terraform_gitops_kubernetes_manage_infrastructure_aac
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Jim Sheldon](https://www.conf42.com/speaker_Jim_Sheldon) (Developer Advocate @ Harness), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Jim_Sheldon_terraform_gitops_kubernetes_manage_infrastructure_aac
 
 Video: https://www.youtube.com/watch?v=LKUEMz-qx9Q
 
@@ -19,6 +19,10 @@ Jim will cover git repository structure and layout, as well as when it makes sen
 - There is now a Gitops dev, which is created by a working group comprised of members of various companies. Open Gitops is a set of open resources standards, best practices and community focused education. Four principles: declarative, versioned and immutable, pulled automatically and continuously reconciled.
 
 - Can we follow Gitops without flux or Argo? Kubernetes is great, but there are a lot of other ways that we can run software in 2022. It's very easy to get started running your own drone CI right on your laptop. If this sounds interesting to you, we are hiring.
+
+## How to cite this talk
+
+Jim Sheldon, "Terraform, GitOps and Kubernetes: How to manage your infrastructure and applications as code", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Jim_Sheldon_terraform_gitops_kubernetes_manage_infrastructure_aac
 
 ## Transcript
 

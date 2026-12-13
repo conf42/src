@@ -1,6 +1,6 @@
 # The Definitive Deep Dive into the .git Folder
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Rob Richardson](https://www.conf42.com/speaker_Rob_Richardson) (Developer Advocate @ Cyral). Page: https://www.conf42.com/Python_2021_Rob_Richardson_Git_tools_development
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Rob Richardson](https://www.conf42.com/speaker_Rob_Richardson) (Developer Advocate @ Cyral), May 27 2021. Page: https://www.conf42.com/Python_2021_Rob_Richardson_Git_tools_development
 
 Video: https://www.youtube.com/watch?v=ADvD-DfSTSU
 
@@ -25,6 +25,10 @@ What's in the .git folder? How are commits stored? How do branches work? We'll d
 - Next, let's look at configuration. This config file tells us the details that we've built into our repository. If I want to set a default branch in a different way for this repository I could set it here. Gitinstaweb works really well on Linux to just spin up a quick website to look at the repository.
 
 - Next, let's hooks at logs. Inside logs is this head file. We were able to look through the objects to be able to see all of the content in our repository. This has been a lot of fun getting to show you deep into the git folder.
+
+## How to cite this talk
+
+Rob Richardson, "The Definitive Deep Dive into the .git Folder", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Rob_Richardson_Git_tools_development
 
 ## Transcript
 

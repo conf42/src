@@ -1,6 +1,6 @@
 # A DevSecOps Approach to Advanced Cloud Integration
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Praveen Valaboju](https://www.conf42.com/speaker_Praveen_Valaboju) (DevOps Engineer @ Landauer INC). Page: https://www.conf42.com/DevSecOps_2024_Praveen_Valaboju_advanced_cloud_integration
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Praveen Valaboju](https://www.conf42.com/speaker_Praveen_Valaboju) (DevOps Engineer @ Landauer INC), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Praveen_Valaboju_advanced_cloud_integration
 
 Video: https://www.youtube.com/watch?v=eD0evfYkIpU
 
@@ -9,6 +9,10 @@ Video: https://www.youtube.com/watch?v=eD0evfYkIpU
 This talk dives into how cloud tech is reshaping healthcare, making systems smarter, faster, and more efficient. From tackling data overload and downtime to meeting tough compliance standards, we’ll explore tools like CI/CD automation, Kubernetes, Documentum, and AI-driven neural networks.
 
 You’ll see how these technologies work together to cut costs, scale effortlessly, and improve patient care. Whether it’s quicker diagnoses or seamless updates, this session is all about building a modern, patient-focused healthcare system that’s ready for anything.
+
+## How to cite this talk
+
+Praveen Valaboju, "A DevSecOps Approach to Advanced Cloud Integration", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Praveen_Valaboju_advanced_cloud_integration
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Modernizing Legacy Applications: Cutting-Edge Strategies, Trends, and Practical Insights for the Future
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Rajkumar Chindanuru](https://www.conf42.com/speaker_Rajkumar_Chindanuru) (Senior Software Engineer @ Tailored Brands). Page: https://www.conf42.com/Golang_2025_Rajkumar_Chindanuru_legacy_modernization_strategies
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Rajkumar Chindanuru](https://www.conf42.com/speaker_Rajkumar_Chindanuru) (Senior Software Engineer @ Tailored Brands), April 3 2025. Page: https://www.conf42.com/Golang_2025_Rajkumar_Chindanuru_legacy_modernization_strategies
 
 Video: https://www.youtube.com/watch?v=8EIfi3k5Ib0
 
 ## Abstract
 
 Unlock the future of app modernization! Explore cloud migration, AI, containerization, microservices, low-code platforms, and service meshes. Cut costs, boost scalability, and enhance performance. Transform your legacy systems and drive innovation today!
+
+## How to cite this talk
+
+Rajkumar Chindanuru, "Modernizing Legacy Applications: Cutting-Edge Strategies, Trends, and Practical Insights for the Future", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Rajkumar_Chindanuru_legacy_modernization_strategies
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Bringing Container-Native Simplicity to AI/ML
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Shivay Lamba](https://www.conf42.com/speaker_Shivay_Lamba) (Senior Developer Experience Engineering @ Couchbase). Page: https://www.conf42.com/Cloud_Native_2025_Shivay_Lamba_container_ecosystem_automation
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Shivay Lamba](https://www.conf42.com/speaker_Shivay_Lamba) (Senior Developer Experience Engineering @ Couchbase), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Shivay_Lamba_container_ecosystem_automation
 
 Video: https://www.youtube.com/watch?v=dH4TDUYQGGA
 
 ## Abstract
 
 The deployment of AI projects often faces significant hurdles due to the fragmented nature of their components—datasets, models, and model weights are frequently stored in separate repositories. We will explore the critical challenges posed by this and how to overcome them with the help of modelkits
+
+## How to cite this talk
+
+Shivay Lamba, "Bringing Container-Native Simplicity to AI/ML", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Shivay_Lamba_container_ecosystem_automation
 
 ## Transcript
 

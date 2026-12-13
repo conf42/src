@@ -1,12 +1,16 @@
 # Resilience: Harnessing Chaos Engineering to Build Robust Systems
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Sai Prakash Narasingu](https://www.conf42.com/speaker_Sai_Prakash_Narasingu) (Senior Staff Engineer - Cloud Observability @ ServiceNow). Page: https://www.conf42.com/Cloud_Native_2025_Sai_Prakash_Narasingu_chaos_engineering_system_resilience
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Sai Prakash Narasingu](https://www.conf42.com/speaker_Sai_Prakash_Narasingu) (Senior Staff Engineer - Cloud Observability @ ServiceNow), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Sai_Prakash_Narasingu_chaos_engineering_system_resilience
 
 Video: https://www.youtube.com/watch?v=p7guJnLFKys
 
 ## Abstract
 
 Discover how chaos engineering revolutionizes system reliability by proactively testing failures in real-world conditions. Learn proven practices to build resilient, scalable systems, minimize downtime, and fortify your infrastructure against unexpected disruptions. Resilience starts with chaos!
+
+## How to cite this talk
+
+Sai Prakash Narasingu, "Resilience: Harnessing Chaos Engineering to Build Robust Systems", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Sai_Prakash_Narasingu_chaos_engineering_system_resilience
 
 ## Transcript
 

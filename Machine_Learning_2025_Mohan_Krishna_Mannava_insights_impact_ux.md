@@ -1,12 +1,16 @@
 # From Insights to Impact: Revolutionizing Customer Experience Through AI & Data Analytics
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Mohan Krishna Mannava](https://www.conf42.com/speaker_Mohan_Krishna_Mannava) (Customer Analytics & Insights Leader @ Upwork). Page: https://www.conf42.com/Machine_Learning_2025_Mohan_Krishna_Mannava_insights_impact_ux
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Mohan Krishna Mannava](https://www.conf42.com/speaker_Mohan_Krishna_Mannava) (Customer Analytics & Insights Leader @ Upwork), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Mohan_Krishna_Mannava_insights_impact_ux
 
 Video: https://www.youtube.com/watch?v=cnhOavZxXnM
 
 ## Abstract
 
 As artificial intelligence and machine learning continue to reshape the business landscape, organizations have a unique opportunity to elevate their customer experience (CX) strategies through data-driven innovation. This session explores how forward-thinking companies are leveraging advanced analytics and AI/ML to design more personalized, efficient, and impactful customer interactions. Drawing from real-world implementations, attendees will gain practical frameworks and actionable insights for launching and scaling data-driven CX initiatives. With AI driving a paradigm shift in how businesses engage with their customers, this talk offers timely and valuable guidance for organizations looking to stay ahead of the curve.
+
+## How to cite this talk
+
+Mohan Krishna Mannava, "From Insights to Impact: Revolutionizing Customer Experience Through AI & Data Analytics", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Mohan_Krishna_Mannava_insights_impact_ux
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Typesafe Client for Smart Contracts
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Albert Groothedde](https://www.conf42.com/speaker_Albert_Groothedde) (Architect DevEx @ Kadena). Page: https://www.conf42.com/JavaScript_2023_Albert_Groothedde_javascript_client_smart_contracts
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Albert Groothedde](https://www.conf42.com/speaker_Albert_Groothedde) (Architect DevEx @ Kadena), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Albert_Groothedde_javascript_client_smart_contracts
 
 Video: https://www.youtube.com/watch?v=xsDE1MY4ukg
 
@@ -23,6 +23,10 @@ Join to unravel the secrets behind @kadena/client's flexibility, adaptability, a
 - A parser is basically the grammar of a language. In this case, the language is a programming language which sums some things together. We want to make sure that we can work with a plus symbol and ideally also with an underscore. To process the operator in a logical way, we can add some processing logic.
 
 - A smart contract with a transfer function and a capability. We actually want to convert these into the parts that we actually need. Here we have a parser and a type rule. We use this part to create the elements that we want to extract from the code. Now we can use these elements in the client code.
+
+## How to cite this talk
+
+Albert Groothedde, "Typesafe Client for Smart Contracts", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Albert_Groothedde_javascript_client_smart_contracts
 
 ## Transcript
 

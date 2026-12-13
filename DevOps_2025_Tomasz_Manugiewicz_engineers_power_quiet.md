@@ -1,12 +1,16 @@
 # The power of quiet engineers
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Tomasz Manugiewicz](https://www.conf42.com/speaker_Tomasz_Manugiewicz) (General Manager - Poland @ evoke). Page: https://www.conf42.com/DevOps_2025_Tomasz_Manugiewicz_engineers_power_quiet
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Tomasz Manugiewicz](https://www.conf42.com/speaker_Tomasz_Manugiewicz) (General Manager - Poland @ evoke), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Tomasz_Manugiewicz_engineers_power_quiet
 
 Video: https://www.youtube.com/watch?v=vJstVrKHhVY
 
 ## Abstract
 
 In the extrovert-dominated tech environment, the contributions of quiet engineers often go unnoticed. This talk will show the assets that introverts bring to the table and will provide a roadmap for both organizations and quiet professionals on how to maximize their potential.
+
+## How to cite this talk
+
+Tomasz Manugiewicz, "The power of quiet engineers", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Tomasz_Manugiewicz_engineers_power_quiet
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # AI-Ready Healthcare Data: Revolutionizing Fraud Detection with Scalable, Data-Centric Intelligence
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Triveni Kolla](https://www.conf42.com/speaker_Triveni_Kolla) (Senior Business Intelligence Developer @ Cotiviti). Page: https://www.conf42.com/Kube_Native_2025_Triveni_Kolla_healthcare_fraud_data
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Triveni Kolla](https://www.conf42.com/speaker_Triveni_Kolla) (Senior Business Intelligence Developer @ Cotiviti), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Triveni_Kolla_healthcare_fraud_data
 
 Video: https://www.youtube.com/watch?v=ZU-Uy8biZ6k
 
 ## Abstract
 
 Unlock next-gen healthcare fraud defense with AI-ready data! Learn how clean, governed datasets boost detection accuracy to 95%, slash false positives by 85%, and cut investigation time 70%, saving billions while restoring trust.”
+
+## How to cite this talk
+
+Triveni Kolla, "AI-Ready Healthcare Data: Revolutionizing Fraud Detection with Scalable, Data-Centric Intelligence", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Triveni_Kolla_healthcare_fraud_data
 
 ## Transcript
 

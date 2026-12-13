@@ -1,6 +1,6 @@
 # Building Resilience through Chaos Engineering
 
-A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Shirisha Vivekanand](https://www.conf42.com/speaker_Shirisha_Vivekanand) (Solutions Architect @ AWS). Page: https://www.conf42.com/Chaos_Engineering_2023_Shirisha_Vivekanand_building_resilience
+A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Shirisha Vivekanand](https://www.conf42.com/speaker_Shirisha_Vivekanand) (Solutions Architect @ AWS), February 16 2023. Page: https://www.conf42.com/Chaos_Engineering_2023_Shirisha_Vivekanand_building_resilience
 
 Video: https://www.youtube.com/watch?v=lpm2IK0N1nQ
 
@@ -17,6 +17,10 @@ In this session, I will introduce you to What, Why and How of Chaos Engineering.
 - How to build highly available fault tolerant systems on AWS. Set up kiosk experiments using AWS fault injection simulator. Create or cause a cpu stress as one of the scenarios you want to perform the experiments. Observe the impact of the resources from the cloud watch dashboard.
 
 - I invite you to start testing reliability of your systems using coyotes engineering techniques you've learned today. I'll share some resources in the next couple of slides that will help you on this journey. If you have not created an AWS account, this link will tell you how to.
+
+## How to cite this talk
+
+Shirisha Vivekanand, "Building Resilience through Chaos Engineering", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Shirisha_Vivekanand_building_resilience
 
 ## Transcript
 

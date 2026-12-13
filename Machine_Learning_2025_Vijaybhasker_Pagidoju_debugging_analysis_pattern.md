@@ -1,12 +1,16 @@
 # ML-based Log Analysis for Faster Debugging – AI techniques for log pattern recognition and anomaly detection
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Vijaybhasker Pagidoju](https://www.conf42.com/speaker_Vijaybhasker_Pagidoju) (Lead Site Reliability Engineer | SRE Architect). Page: https://www.conf42.com/Machine_Learning_2025_Vijaybhasker_Pagidoju_debugging_analysis_pattern
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Vijaybhasker Pagidoju](https://www.conf42.com/speaker_Vijaybhasker_Pagidoju) (Lead Site Reliability Engineer | SRE Architect), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Vijaybhasker_Pagidoju_debugging_analysis_pattern
 
 Video: https://www.youtube.com/watch?v=h296O-FC_as
 
 ## Abstract
 
 Logs contain a wealth of information but are often overwhelming to analyze manually, especially at scale. This talk explores how Machine Learning (ML) techniques can revolutionize log analysis for Site Reliability Engineers (SREs) by automating pattern recognition.
+
+## How to cite this talk
+
+Vijaybhasker Pagidoju, "ML-based Log Analysis for Faster Debugging – AI techniques for log pattern recognition and anomaly detection", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Vijaybhasker_Pagidoju_debugging_analysis_pattern
 
 ## Transcript
 

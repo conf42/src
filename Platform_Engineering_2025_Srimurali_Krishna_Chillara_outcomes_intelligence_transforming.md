@@ -1,12 +1,16 @@
 # Engineering Intelligence: Transforming Healthcare with BI & AI from Data to Outcomes
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Srimurali Krishna Chillara](https://www.conf42.com/speaker_Srimurali_Krishna_Chillara) (Senior MicroStrategy Architect @ Boston Children's Hospital). Page: https://www.conf42.com/Platform_Engineering_2025_Srimurali_Krishna_Chillara_outcomes_intelligence_transforming
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Srimurali Krishna Chillara](https://www.conf42.com/speaker_Srimurali_Krishna_Chillara) (Senior MicroStrategy Architect @ Boston Children's Hospital), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Srimurali_Krishna_Chillara_outcomes_intelligence_transforming
 
 Video: https://www.youtube.com/watch?v=VZEh4sbiDLE
 
 ## Abstract
 
 Discover how AI and BI are reshaping healthcare from the inside out! This talk unveils real-world wins like AI outperforming doctors and slashing ER wait times while showing you how platform engineering drives it all. Data, speed, and outcomes like you’ve never seen before.
+
+## How to cite this talk
+
+Srimurali Krishna Chillara, "Engineering Intelligence: Transforming Healthcare with BI & AI from Data to Outcomes", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Srimurali_Krishna_Chillara_outcomes_intelligence_transforming
 
 ## Transcript
 

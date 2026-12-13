@@ -1,12 +1,16 @@
 # Reimagining Incident Response with AI-Powered Visual Interfaces: From Static Dashboards to Real-Time Intelligence
 
-A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Priyanshi Deshwal](https://www.conf42.com/speaker_Priyanshi_Deshwal) (Senior Software Engineer @ Mode). Page: https://www.conf42.com/Incident_Management_2025_Priyanshi_Deshwal_visual_interfaces_intelligence
+A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Priyanshi Deshwal](https://www.conf42.com/speaker_Priyanshi_Deshwal) (Senior Software Engineer @ Mode), October 2 2025. Page: https://www.conf42.com/Incident_Management_2025_Priyanshi_Deshwal_visual_interfaces_intelligence
 
 Video: https://www.youtube.com/watch?v=Ai6fODH9UFw
 
 ## Abstract
 
 Discover how AI is revolutionizing incident response dashboards, cutting MTTR by 35%, automating visual insights, and enabling real-time decision-making. Learn from a $650B case study where smart visualization led to $42M in annual impact.
+
+## How to cite this talk
+
+Priyanshi Deshwal, "Reimagining Incident Response with AI-Powered Visual Interfaces: From Static Dashboards to Real-Time Intelligence", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Priyanshi_Deshwal_visual_interfaces_intelligence
 
 ## Transcript
 

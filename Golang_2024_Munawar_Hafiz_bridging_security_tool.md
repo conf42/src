@@ -1,6 +1,6 @@
 # Bridging the Security Tool Gap for Go
 
-A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Munawar Hafiz](https://www.conf42.com/speaker_Munawar_Hafiz) (CEO @ OpenRefactory). Page: https://www.conf42.com/Golang_2024_Munawar_Hafiz_bridging_security_tool
+A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Munawar Hafiz](https://www.conf42.com/speaker_Munawar_Hafiz) (CEO @ OpenRefactory), April 25 2024. Page: https://www.conf42.com/Golang_2024_Munawar_Hafiz_bridging_security_tool
 
 Video: https://www.youtube.com/watch?v=CwFoTEZEZAY
 
@@ -17,6 +17,10 @@ This talk introduces OpenRefactory's Intelligent Code Repair (iCR) tool which pr
 - Sonar cloud identifies 33 security bugs, six reliability bugs, and 257 maintainability bugs in the code. ICR was able to synthesize a fix for one of the bugs. We are still searching for a tool that can identify the critical security problems.
 
 - I've shown that only ICR on intelligent code repair was able to deliver the promises that was made by it. Consider using ICR as opposed to another tool that was reporting over 200 issues, but all of them were false positives. If you have any questions, feel free to reach us@infoenpenrefactory. com.
+
+## How to cite this talk
+
+Munawar Hafiz, "Bridging the Security Tool Gap for Go", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Munawar_Hafiz_bridging_security_tool
 
 ## Transcript
 

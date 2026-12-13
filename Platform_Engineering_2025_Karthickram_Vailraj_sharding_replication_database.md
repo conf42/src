@@ -1,12 +1,16 @@
 # Platform Engineering for FinTech: Database Sharding, Replication & Scale
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Karthickram Vailraj](https://www.conf42.com/speaker_Karthickram_Vailraj) (Senior Manager @ Charles Schwab). Page: https://www.conf42.com/Platform_Engineering_2025_Karthickram_Vailraj_sharding_replication_database
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Karthickram Vailraj](https://www.conf42.com/speaker_Karthickram_Vailraj) (Senior Manager @ Charles Schwab), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Karthickram_Vailraj_sharding_replication_database
 
 Video: https://www.youtube.com/watch?v=EE5FcTA_n7w
 
 ## Abstract
 
 Learn how platform engineers architect distributed databases for FinTech at 65K+ TPS scale. Discover sharding, replication, and consistency patterns that power global financial platforms while meeting strict SLAs and regulatory requirements.
+
+## How to cite this talk
+
+Karthickram Vailraj, "Platform Engineering for FinTech: Database Sharding, Replication & Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Karthickram_Vailraj_sharding_replication_database
 
 ## Transcript
 

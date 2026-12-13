@@ -1,12 +1,16 @@
 # Kubernetes Deployment from Platform to API
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Yuriy Bezsonov](https://www.conf42.com/speaker_Yuriy_Bezsonov) (Senior Solutions Architect @ AWS). Page: https://www.conf42.com/Platform_Engineering_2024_Yuriy_Bezsonov_kubernetes_deployment_api
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Yuriy Bezsonov](https://www.conf42.com/speaker_Yuriy_Bezsonov) (Senior Solutions Architect @ AWS), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Yuriy_Bezsonov_kubernetes_deployment_api
 
 Video: https://www.youtube.com/watch?v=FsoXZFafvD0
 
 ## Abstract
 
 Organizations that adopt Kubernetes aim to improve productivity and the developer experience when deploying applications. We will explore various perspectives on application deployment in Kubernetes and highlight the open-source tooling and AWS solutions that enable these advancements.
+
+## How to cite this talk
+
+Yuriy Bezsonov, "Kubernetes Deployment from Platform to API", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Yuriy_Bezsonov_kubernetes_deployment_api
 
 ## Transcript
 

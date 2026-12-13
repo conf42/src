@@ -1,12 +1,16 @@
 # Amazon Aurora DSQL: The Future of Scalable, Distributed Relational Databases
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Samuel Baruffi](https://www.conf42.com/speaker_Samuel_Baruffi) (Principal Global Solutions Architect @ AWS). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Samuel_Baruffi_amazon_aurora_dsql
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Samuel Baruffi](https://www.conf42.com/speaker_Samuel_Baruffi) (Principal Global Solutions Architect @ AWS), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Samuel_Baruffi_amazon_aurora_dsql
 
 Video: https://www.youtube.com/watch?v=E0RpuwHBifU
 
 ## Abstract
 
 Amazon Aurora DSQL is a serverless, distributed SQL database that delivers active-active high availability, automatic scaling, and zero infrastructure management. It ensures 99.999% uptime, making it ideal for high-performance, mission-critical applications
+
+## How to cite this talk
+
+Samuel Baruffi, "Amazon Aurora DSQL: The Future of Scalable, Distributed Relational Databases", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Samuel_Baruffi_amazon_aurora_dsql
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Platform Engineering for Healthcare Interoperability: Building Scalable Data Exchange Systems with AI-Enhanced FHIR
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Gunjan Desai Rajendrakumar](https://www.conf42.com/speaker_Gunjan_Desai_Rajendrakumar) (The University of Texas at Austin). Page: https://www.conf42.com/Platform_Engineering_2025_Gunjan_Desai_Rajendrakumar_interoperability_exchange_fhir
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Gunjan Desai Rajendrakumar](https://www.conf42.com/speaker_Gunjan_Desai_Rajendrakumar) (The University of Texas at Austin), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Gunjan_Desai_Rajendrakumar_interoperability_exchange_fhir
 
 Video: https://www.youtube.com/watch?v=3QbNa-bC8Aw
 
 ## Abstract
 
 Master scalable healthcare data platforms with AI-enhanced FHIR, serverless architecture, and modern DevOps! Real case studies reveal how to conquer complex integration challenges applicable beyond healthcare.
+
+## How to cite this talk
+
+Gunjan Desai Rajendrakumar, "Platform Engineering for Healthcare Interoperability: Building Scalable Data Exchange Systems with AI-Enhanced FHIR", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Gunjan_Desai_Rajendrakumar_interoperability_exchange_fhir
 
 ## Transcript
 

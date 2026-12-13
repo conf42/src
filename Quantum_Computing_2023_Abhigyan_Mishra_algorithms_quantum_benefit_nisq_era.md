@@ -1,6 +1,6 @@
 # Quantum inspired Algorithms - As a means of getting Quantum benefit in the NISQ era of quantum computing
 
-A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Abhigyan Mishra](https://www.conf42.com/speaker_Abhigyan_Mishra) (Qiskit Advocate @ BosonQ Psi(BQP)). Page: https://www.conf42.com/Quantum_Computing_2023_Abhigyan_Mishra_algorithms_quantum_benefit_nisq_era
+A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Abhigyan Mishra](https://www.conf42.com/speaker_Abhigyan_Mishra) (Qiskit Advocate @ BosonQ Psi(BQP)), June 29 2023. Page: https://www.conf42.com/Quantum_Computing_2023_Abhigyan_Mishra_algorithms_quantum_benefit_nisq_era
 
 Video: https://www.youtube.com/watch?v=RSI2-OQncKg
 
@@ -39,6 +39,10 @@ The development of Quantum-Inspired Algorithms has emerged as a promising approa
 - One of my personal favorite being quantum inspired optimization algorithms. In evolutionary algorithm, you can have a number of algorithms. The biggest bottleneck here is the computational resources for genetic algorithms or for evolutionary algorithms.
 
 -  quantum inspired algorithms provide an immediate solution of harnessing the advantages of quantum computers. But there are some limitations of quantum inspired as well. One of the problems which I used to face is that if this is not scalable, why are we even going with it?
+
+## How to cite this talk
+
+Abhigyan Mishra, "Quantum inspired Algorithms - As a means of getting Quantum benefit in the NISQ era of quantum computing", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Abhigyan_Mishra_algorithms_quantum_benefit_nisq_era
 
 ## Transcript
 

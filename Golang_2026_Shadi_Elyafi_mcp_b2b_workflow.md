@@ -1,6 +1,6 @@
 # Building an MCP Server in Go for a Real B2B Workflow
 
-A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Shadi Elyafi](https://www.conf42.com/speaker_Shadi_Elyafi) (Lead Golang Developer @ METRO AG). Page: https://www.conf42.com/Golang_2026_Shadi_Elyafi_mcp_b2b_workflow
+A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Shadi Elyafi](https://www.conf42.com/speaker_Shadi_Elyafi) (Lead Golang Developer @ METRO AG), May 21 2026. Page: https://www.conf42.com/Golang_2026_Shadi_Elyafi_mcp_b2b_workflow
 
 Video: https://www.youtube.com/watch?v=1d14_iIBcY0
 
@@ -15,6 +15,10 @@ The session covers practical implementation details such as tool design, read/wr
 I’ll also explain how I approached testing with TDD, including mock GraphQL clients and API-level validation, so the MCP layer can evolve without breaking core behavior.
 
 Attendees will receive a concrete path for building Go-based MCP services that connect real business systems, along with lessons on GraphQL integration, AWS authentication, and production-friendly testing patterns.
+
+## How to cite this talk
+
+Shadi Elyafi, "Building an MCP Server in Go for a Real B2B Workflow", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Shadi_Elyafi_mcp_b2b_workflow
 
 ## Transcript
 

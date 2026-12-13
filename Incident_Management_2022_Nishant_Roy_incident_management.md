@@ -1,6 +1,6 @@
 # Running an effective incident management process
 
-A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Nishant Roy](https://www.conf42.com/speaker_Nishant_Roy) (Engineering Manager @ Pinterest). Page: https://www.conf42.com/Incident_Management_2022_Nishant_Roy_incident_management
+A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Nishant Roy](https://www.conf42.com/speaker_Nishant_Roy) (Engineering Manager @ Pinterest), September 29 2022. Page: https://www.conf42.com/Incident_Management_2022_Nishant_Roy_incident_management
 
 Video: https://www.youtube.com/watch?v=CDuEB_uV2E4
 
@@ -46,6 +46,10 @@ By the end of this talk, the audience should be able to answer the following que
 - The guiding principle for an incident manager to follow is to minimize risk and drive resolution. A key part of this is being confident. It's also important to remember that it's okay to ask for help.
 
 - So to wrap up, we answered four questions here today. We established a clear definition for incidents and how they're different from bug. We discussed ways to measure and improve on our incident handling. And lastly, ways to reward and motivate our teams to take this work seriously.
+
+## How to cite this talk
+
+Nishant Roy, "Running an effective incident management process", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Nishant_Roy_incident_management
 
 ## Transcript
 

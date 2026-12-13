@@ -1,6 +1,6 @@
 # Bring Chaos Engineering to Your Organization in a Fun and Continuous Way
 
-A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Long Zhang](https://www.conf42.com/speaker_Long_Zhang) (Senior SRE @ Electrolux) and [Kristina Kondrashevich](https://www.conf42.com/speaker_Kristina_Kondrashevich) (Product Manager, SRE products @ Electrolux). Page: https://www.conf42.com/Chaos_Engineering_2024_Long_Zhang_Kristina_Kondrashevich_organization_fun_continuous
+A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Long Zhang](https://www.conf42.com/speaker_Long_Zhang) (Senior SRE @ Electrolux) and [Kristina Kondrashevich](https://www.conf42.com/speaker_Kristina_Kondrashevich) (Product Manager, SRE products @ Electrolux), February 15 2024. Page: https://www.conf42.com/Chaos_Engineering_2024_Long_Zhang_Kristina_Kondrashevich_organization_fun_continuous
 
 Video: https://www.youtube.com/watch?v=_fc0ww_dVE8
 
@@ -15,6 +15,10 @@ In your organization's journey to adopting chaos engineering, do you face challe
 - We want to make it fun using chaos engineering for our developers to learn and to improve troubleshooting shooting capabilities. We decided to conduct seven experiments in total, which are all related to troubleshooting. If you want to adopting chaos engineering in your organizations, we are super happy to share more about this journey.
 
 - For Chaos game day, the goal is to bring infrastructure knowledge and also to enable developers to do troubleshooting using one observability platform. There are lots of nice chaos engineering frameworks in the world. Many operations or the experiments can be automated.
+
+## How to cite this talk
+
+Long Zhang and Kristina Kondrashevich, "Bring Chaos Engineering to Your Organization in a Fun and Continuous Way", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Long_Zhang_Kristina_Kondrashevich_organization_fun_continuous
 
 ## Transcript
 

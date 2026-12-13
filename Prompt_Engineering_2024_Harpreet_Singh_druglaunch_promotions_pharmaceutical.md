@@ -1,12 +1,16 @@
 # Enhancing Drug Launch Success Through Prompt-Driven Sales Data Analytics in the Pharmaceutical Industry
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Harpreet Singh](https://www.conf42.com/speaker_Harpreet_Singh) (Director, Sales Analytics & Operations @ Gilead Sciences). Page: https://www.conf42.com/Prompt_Engineering_2024_Harpreet_Singh_druglaunch_promotions_pharmaceutical
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Harpreet Singh](https://www.conf42.com/speaker_Harpreet_Singh) (Director, Sales Analytics & Operations @ Gilead Sciences), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Harpreet_Singh_druglaunch_promotions_pharmaceutical
 
 Video: https://www.youtube.com/watch?v=RFTaKTEH9g4
 
 ## Abstract
 
 Unlock the power of prompt-driven sales data analytics to revolutionize drug launches in the pharmaceutical industry! Learn how precise prompts can predict market demand, boost prescription rates by 30%, and drive real-time agility.
+
+## How to cite this talk
+
+Harpreet Singh, "Enhancing Drug Launch Success Through Prompt-Driven Sales Data Analytics in the Pharmaceutical Industry", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Harpreet_Singh_druglaunch_promotions_pharmaceutical
 
 ## Transcript
 

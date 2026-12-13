@@ -1,6 +1,6 @@
 # Resilience in Fintech: Scala-Powered Strategies for Building Fault-Tolerant Systems
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Dmitrii Pakhomov](https://www.conf42.com/speaker_Dmitrii_Pakhomov) (Architect & Scala TechLead @ Tinkoff). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Dmitrii_Pakhomov_resilience_fintech_strategies
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Dmitrii Pakhomov](https://www.conf42.com/speaker_Dmitrii_Pakhomov) (Architect & Scala TechLead @ Tinkoff), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Dmitrii_Pakhomov_resilience_fintech_strategies
 
 Video: https://www.youtube.com/watch?v=00erK_Js9Yg
 
@@ -19,6 +19,10 @@ Explore the forefront of fintech SRE with Dmitry Pakhomov from Tinkoff, as he sh
 - Instead of caches in case of error, we simply send the request again. This is actually a pattern called retries. Circuit breaker pattern is a mechanism that detects an increase in error rate. By implementing these patterns, we can fortify our application from emergencies.
 
 - That's it. Thank you for watching. Cheers. Bye.
+
+## How to cite this talk
+
+Dmitrii Pakhomov, "Resilience in Fintech: Scala-Powered Strategies for Building Fault-Tolerant Systems", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Dmitrii_Pakhomov_resilience_fintech_strategies
 
 ## Transcript
 

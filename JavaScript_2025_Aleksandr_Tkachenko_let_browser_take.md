@@ -1,12 +1,16 @@
 # Let Your Browser Take a Breather with a Scheduler.yield()
 
-A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Aleksandr Tkachenko](https://www.conf42.com/speaker_Aleksandr_Tkachenko) (Senior Software Engineer @ Playtech). Page: https://www.conf42.com/JavaScript_2025_Aleksandr_Tkachenko_let_browser_take
+A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Aleksandr Tkachenko](https://www.conf42.com/speaker_Aleksandr_Tkachenko) (Senior Software Engineer @ Playtech), October 30 2025. Page: https://www.conf42.com/JavaScript_2025_Aleksandr_Tkachenko_let_browser_take
 
 Video: https://www.youtube.com/watch?v=N6M9wIBqFwY
 
 ## Abstract
 
 Modern web applications often overload the browser’s main thread, causing sluggish interfaces and poor responsiveness. This talk explores how JavaScript’s single-threaded execution model contributes to that problem, and how the new `scheduler.yield()` API offers a clean, effective way to give control back to the browser without breaking your code flow. We’ll walk through the limitations of traditional approaches, introduce task prioritization with `scheduler.yield()`, and show practical examples of how to make apps feel faster and more responsive. By the end, you’ll know how to let your browser take a breather, and your users will feel the difference.
+
+## How to cite this talk
+
+Aleksandr Tkachenko, "Let Your Browser Take a Breather with a Scheduler.yield()", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Aleksandr_Tkachenko_let_browser_take
 
 ## Transcript
 

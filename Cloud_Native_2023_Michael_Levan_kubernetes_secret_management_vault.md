@@ -1,6 +1,6 @@
 # Kubernetes Secret Management The Right Way With Vault
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Michael Levan](https://www.conf42.com/speaker_Michael_Levan) (Kubernetes and Containers Trainer, Consultant, and Content Creator). Page: https://www.conf42.com/Cloud_Native_2023_Michael_Levan_kubernetes_secret_management_vault
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Michael Levan](https://www.conf42.com/speaker_Michael_Levan) (Kubernetes and Containers Trainer, Consultant, and Content Creator), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Michael_Levan_kubernetes_secret_management_vault
 
 Video: https://www.youtube.com/watch?v=uar5n0HsU-s
 
@@ -16,6 +16,10 @@ In this session, you'll learn how to fix that issue by combining Kubernetes and 
 - Kubernetes does have the ability to create secrets. But they are unencrypted by default. They are stored in plain base 64 text. You should probably go with a third party if possible.
 
 -  hashcore vault can be implemented in Kubernetes. Here's how to get it installed in your environment. And now we're ready to start injecting secrets.
+
+## How to cite this talk
+
+Michael Levan, "Kubernetes Secret Management The Right Way With Vault", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Michael_Levan_kubernetes_secret_management_vault
 
 ## Transcript
 

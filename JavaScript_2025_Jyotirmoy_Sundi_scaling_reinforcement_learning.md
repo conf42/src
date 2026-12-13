@@ -1,12 +1,16 @@
 # Scaling Reinforcement Learning: From Human Feedback to Distributed Intelligence
 
-A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Jyotirmoy Sundi](https://www.conf42.com/speaker_Jyotirmoy_Sundi) (Co-founder & CTO @ Votal AI INC). Page: https://www.conf42.com/JavaScript_2025_Jyotirmoy_Sundi_scaling_reinforcement_learning
+A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Jyotirmoy Sundi](https://www.conf42.com/speaker_Jyotirmoy_Sundi) (Co-founder & CTO @ Votal AI INC), October 30 2025. Page: https://www.conf42.com/JavaScript_2025_Jyotirmoy_Sundi_scaling_reinforcement_learning
 
 Video: https://www.youtube.com/watch?v=1a6bzhPfQvE
 
 ## Abstract
 
 Discover how Reinforcement Learning is powering the next wave of AI from aligning large language models like ChatGPT to scaling decision-making across fleets of autonomous agents. Learn practical strategies for building RL systems that adapt, cooperate, and scale in the real world.
+
+## How to cite this talk
+
+Jyotirmoy Sundi, "Scaling Reinforcement Learning: From Human Feedback to Distributed Intelligence", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Jyotirmoy_Sundi_scaling_reinforcement_learning
 
 ## Transcript
 

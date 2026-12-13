@@ -1,12 +1,16 @@
 # Scaling Microservices Development: A Shared-Cluster Deployment Platform for Faster, Cost-Efficient SaaS Delivery
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Ravi Babu Dasari](https://www.conf42.com/speaker_Ravi_Babu_Dasari) (Senior Lead Software Engineer & Architect @ NetApp inc). Page: https://www.conf42.com/DevOps_2026_Ravi_Babu_Dasari_microservices_saas_platforms
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Ravi Babu Dasari](https://www.conf42.com/speaker_Ravi_Babu_Dasari) (Senior Lead Software Engineer & Architect @ NetApp inc), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Ravi_Babu_Dasari_microservices_saas_platforms
 
 Video: https://www.youtube.com/watch?v=jXqPIOcf6Tk
 
 ## Abstract
 
 Discover how a shared-cluster deployment platform slashes testing time, cuts infrastructure costs, and accelerates microservices delivery without sacrificing security or isolation.
+
+## How to cite this talk
+
+Ravi Babu Dasari, "Scaling Microservices Development: A Shared-Cluster Deployment Platform for Faster, Cost-Efficient SaaS Delivery", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Ravi_Babu_Dasari_microservices_saas_platforms
 
 ## Transcript
 

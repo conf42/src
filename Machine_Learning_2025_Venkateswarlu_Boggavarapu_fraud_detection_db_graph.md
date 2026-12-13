@@ -1,6 +1,6 @@
 # Advancing Financial Fraud Detection with Graph Databases: Innovations and Applications
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Venkateswarlu Boggavarapu](https://www.conf42.com/speaker_Venkateswarlu_Boggavarapu) (Vice President (Senior Lead Data Engineer) @ JPMorganChase). Page: https://www.conf42.com/Machine_Learning_2025_Venkateswarlu_Boggavarapu_fraud_detection_db_graph
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Venkateswarlu Boggavarapu](https://www.conf42.com/speaker_Venkateswarlu_Boggavarapu) (Vice President (Senior Lead Data Engineer) @ JPMorganChase), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Venkateswarlu_Boggavarapu_fraud_detection_db_graph
 
 Video: https://www.youtube.com/watch?v=n-yC39Mbe_4
 
@@ -19,6 +19,10 @@ GNNs are a breakthrough technology that allows for more accurate fraud predictio
 Graph embeddings, which translate graph structures into machine-readable formats, will also be discussed as a powerful tool to enhance fraud detection models.
 By examining these innovations, the presentation will highlight the transformative potential of graph-based approaches in improving fraud detection, advancing risk management, and revolutionizing financial security.
 The session will provide practical insights supported by the latest research and data, offering attendees valuable strategies for deploying graph technologies in their own fraud prevention efforts.
+
+## How to cite this talk
+
+Venkateswarlu Boggavarapu, "Advancing Financial Fraud Detection with Graph Databases: Innovations and Applications", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Venkateswarlu_Boggavarapu_fraud_detection_db_graph
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Master Incident Response: Elevate Efficiency with Playbooks
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Chinyere Chinekezi](https://www.conf42.com/speaker_Chinyere_Chinekezi) (XDR Security Analyst @ Sapphire). Page: https://www.conf42.com/Incident_Management_2024_Chinyere_Chinekezi_12_incident_playbooks_response
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Chinyere Chinekezi](https://www.conf42.com/speaker_Chinyere_Chinekezi) (XDR Security Analyst @ Sapphire), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Chinyere_Chinekezi_12_incident_playbooks_response
 
 Video: https://www.youtube.com/watch?v=LKDm43jhu9c
 
 ## Abstract
 
 Elevate your knowledge of incident response with my talk on 'Master Incident Response: Elevate Efficiency with Playbooks'. Learn how to optimise processes and manage cybersecurity incidents effectively. Discover how tailored guides can make all the difference when it matters most.
+
+## How to cite this talk
+
+Chinyere Chinekezi, "Master Incident Response: Elevate Efficiency with Playbooks", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Chinyere_Chinekezi_12_incident_playbooks_response
 
 ## Transcript
 

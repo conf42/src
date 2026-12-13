@@ -1,6 +1,6 @@
 # Debugging JVM performance issues
 
-A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Ranjan Mohan](https://www.conf42.com/speaker_Ranjan_Mohan) (Open Source & Java Enthusiast) and [Silvia Siu Luo](https://www.conf42.com/speaker_Silvia_Siu_Luo) (Computer Science Student @ Carleton University). Page: https://www.conf42.com/Enterprise_Software_2021_Ranjan_Mohan_Silvia_Siu_Luo_jvm_perfomance_issues
+A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Ranjan Mohan](https://www.conf42.com/speaker_Ranjan_Mohan) (Open Source & Java Enthusiast) and [Silvia Siu Luo](https://www.conf42.com/speaker_Silvia_Siu_Luo) (Computer Science Student @ Carleton University), March 25 2021. Page: https://www.conf42.com/Enterprise_Software_2021_Ranjan_Mohan_Silvia_Siu_Luo_jvm_perfomance_issues
 
 Video: https://www.youtube.com/watch?v=DWBIDrAi4zo
 
@@ -38,6 +38,10 @@ We will go through heap dumps, thread dumps, process crash logs etc
 - JVide is an open source library that lets us get all the information or metrics or diagnostic information we need. The third milestone which we'll be embarking on is fine tuning the JVM and looking into actually fixing the performance issues. After this, we also want to investigate other reasons for the application crash.
 
 - Now that's done, we are in the questions section of our presentation. Since this is a recorded video, we would greatly appreciate if you have any questions or feedback to reach out to us using the email addresses provided in the description below. We would love to see you now in the presentation.
+
+## How to cite this talk
+
+Ranjan Mohan and Silvia Siu Luo, "Debugging JVM performance issues", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Ranjan_Mohan_Silvia_Siu_Luo_jvm_perfomance_issues
 
 ## Transcript
 

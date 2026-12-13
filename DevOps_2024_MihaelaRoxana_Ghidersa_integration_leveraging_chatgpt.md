@@ -1,6 +1,6 @@
 # AI Integration for Developers: Leveraging ChatGPT and Copilot in Your Long-Term Projects
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Mihaela-Roxana Ghidersa](https://www.conf42.com/speaker_MihaelaRoxana_Ghidersa) (Technical Lead @ Signant Health). Page: https://www.conf42.com/DevOps_2024_MihaelaRoxana_Ghidersa_integration_leveraging_chatgpt
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Mihaela-Roxana Ghidersa](https://www.conf42.com/speaker_MihaelaRoxana_Ghidersa) (Technical Lead @ Signant Health), January 25 2024. Page: https://www.conf42.com/DevOps_2024_MihaelaRoxana_Ghidersa_integration_leveraging_chatgpt
 
 Video: https://www.youtube.com/watch?v=R41O6K9sVgk
 
@@ -15,6 +15,10 @@ This presentation is explicitly crafted for developers aiming to unlock the full
 - Communication with AI tools is called prompting. The process can be very different depending on the AI tool that you are using. Using a tool like this will teach you more about how to craft effective prompts and communicate more efficiently based on the responses you get.
 
 - I'm going to give some resources to you for both Chat GPT and copilot and how to install it and how you can use it. When it comes to the integration in our software development processes, first of all we need to understand the capabilities of our AI.
+
+## How to cite this talk
+
+Mihaela-Roxana Ghidersa, "AI Integration for Developers: Leveraging ChatGPT and Copilot in Your Long-Term Projects", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_MihaelaRoxana_Ghidersa_integration_leveraging_chatgpt
 
 ## Transcript
 

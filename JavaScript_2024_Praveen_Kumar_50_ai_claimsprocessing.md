@@ -1,12 +1,16 @@
 # Leveraging AI and ML with JavaScript: Transforming Claims Processing and Consumer Insights in Life and Annuities
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Praveen Kumar](https://www.conf42.com/speaker_Praveen_Kumar) (Practice Lead @ AllianzLife). Page: https://www.conf42.com/JavaScript_2024_Praveen_Kumar_50_ai_claimsprocessing
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Praveen Kumar](https://www.conf42.com/speaker_Praveen_Kumar) (Practice Lead @ AllianzLife), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Praveen_Kumar_50_ai_claimsprocessing
 
 Video: https://www.youtube.com/watch?v=j1GvvO9vpKU
 
 ## Abstract
 
 Discover how JavaScript is transforming the Life and Annuities industry with AI and ML! Learn how to automate claims processing, slash costs, and predict consumer behavior with 90% accuracy. Packed with real-world insights and practical examples,
+
+## How to cite this talk
+
+Praveen Kumar, "Leveraging AI and ML with JavaScript: Transforming Claims Processing and Consumer Insights in Life and Annuities", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Praveen_Kumar_50_ai_claimsprocessing
 
 ## Transcript
 

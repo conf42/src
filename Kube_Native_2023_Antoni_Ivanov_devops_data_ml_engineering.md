@@ -1,6 +1,6 @@
 # Applying DevOps practices in Data and ML Engineering
 
-A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Antoni Ivanov](https://www.conf42.com/speaker_Antoni_Ivanov) (Staff Engineer @ VMware). Page: https://www.conf42.com/Kube_Native_2023_Antoni_Ivanov_devops_data_ml_engineering
+A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Antoni Ivanov](https://www.conf42.com/speaker_Antoni_Ivanov) (Staff Engineer @ VMware), September 28 2023. Page: https://www.conf42.com/Kube_Native_2023_Antoni_Ivanov_devops_data_ml_engineering
 
 Video: https://www.youtube.com/watch?v=4oI1y81R-7g
 
@@ -25,6 +25,10 @@ And we will demo how.
 - Wastal data kit is an open source framework for data engineers to create end to end data part points. It allows you to plug in between data infrastructure and the data applications, allowing a lot of control over the DevOps cycle. Now let's look at more of the operations and monitoring and deployment part.
 
 - In summary, what do we think about by DevOps for data? One spec is API for data. The whole pipeline from sources to insights should be automated using the best DevOps practices. This is really direction that we need a lot of more research and more work to do in Versaille data kit.
+
+## How to cite this talk
+
+Antoni Ivanov, "Applying DevOps practices in Data and ML Engineering", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Antoni_Ivanov_devops_data_ml_engineering
 
 ## Transcript
 

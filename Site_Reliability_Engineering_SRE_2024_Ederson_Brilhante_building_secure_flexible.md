@@ -1,6 +1,6 @@
 # Building Secure and Flexible Multi-Cloud Images with Multi-Boot Mode: A Comprehensive CI/CD Approach
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Ederson Brilhante](https://www.conf42.com/speaker_Ederson_Brilhante) (SRE Technical Leader @ Cisco). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Ederson_Brilhante_building_secure_flexible
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Ederson Brilhante](https://www.conf42.com/speaker_Ederson_Brilhante) (SRE Technical Leader @ Cisco), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Ederson_Brilhante_building_secure_flexible
 
 Video: https://www.youtube.com/watch?v=anVYWRi7JL8
 
@@ -17,6 +17,10 @@ Step into the world of innovation as I unveil our SRE team's strategy for Cisco'
 - For each hardened image in each cloud we create a product based image. And for each image that was created, was built we triggered a deploy sanity test and then a chair down machine. We need to guarantee that any change in any stage is fully tested. Once we merge this image will be used for further testing.
 
 - Three different components. Why three? Because we want to have separated components that we can use in different times. The reusable workflow. Each job has steps or groups of steps that you can have many composite actions. Very simple to implement.
+
+## How to cite this talk
+
+Ederson Brilhante, "Building Secure and Flexible Multi-Cloud Images with Multi-Boot Mode: A Comprehensive CI/CD Approach", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Ederson_Brilhante_building_secure_flexible
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Red Teaming AWS: Practice What You Preach
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Josh Armitage](https://www.conf42.com/speaker_Josh_Armitage) (Distinguished Technologist @ Contino). Page: https://www.conf42.com/DevSecOps_2022_Josh_Armitage_red_teaming_aws_practice_preach
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Josh Armitage](https://www.conf42.com/speaker_Josh_Armitage) (Distinguished Technologist @ Contino), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Josh_Armitage_red_teaming_aws_practice_preach
 
 Video: https://www.youtube.com/watch?v=5vC3wfZtnWg
 
@@ -21,6 +21,10 @@ Culture is defined through action not words. Learn how we built an enduring secu
 - KMS is one of the fundamental services within AWS, or similarly in GCP or Azure. It is such a key part of actually able to protect within an account or a subscription or a project. The red team was locked out for about an hour and a half before they were finally contained. Now it's time to move from containment to remediation.
 
 - The difference between a novice and a master is like a chess game. Novice players look at the board in pieces; the master sees patterns. Would you rather have a Novitz next to you or a master? The choice is yours.
+
+## How to cite this talk
+
+Josh Armitage, "Red Teaming AWS: Practice What You Preach", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Josh_Armitage_red_teaming_aws_practice_preach
 
 ## Transcript
 

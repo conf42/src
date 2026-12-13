@@ -1,12 +1,16 @@
 # Converging Networking and Security: A Comprehensive Approach for a Resilient Digital Future
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sharanya Prasad](https://www.conf42.com/speaker_Sharanya_Prasad) (Senior Product Manager @ Cisco). Page: https://www.conf42.com/Machine_Learning_2025_Sharanya_Prasad_networking_security_digital
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sharanya Prasad](https://www.conf42.com/speaker_Sharanya_Prasad) (Senior Product Manager @ Cisco), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Sharanya_Prasad_networking_security_digital
 
 Video: https://www.youtube.com/watch?v=HmB-YwEjcsE
 
 ## Abstract
 
 Unlock the future of digital security! Learn how integrating networking and security reduces risks, enhances resilience, and speeds up threat response. Discover how SDN, SASE, and ZTA are reshaping the landscape, driving innovation, and strengthening defenses for your organization.
+
+## How to cite this talk
+
+Sharanya Prasad, "Converging Networking and Security: A Comprehensive Approach for a Resilient Digital Future", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sharanya_Prasad_networking_security_digital
 
 ## Transcript
 

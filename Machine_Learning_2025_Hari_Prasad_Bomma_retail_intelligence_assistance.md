@@ -1,12 +1,16 @@
 # Artificial Intelligence for Store Assistance: Exploring the Integration of AI and ML in Retail Environments
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Hari Prasad Bomma](https://www.conf42.com/speaker_Hari_Prasad_Bomma) (Senior Data Engineer @ Risamsoft). Page: https://www.conf42.com/Machine_Learning_2025_Hari_Prasad_Bomma_retail_intelligence_assistance
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Hari Prasad Bomma](https://www.conf42.com/speaker_Hari_Prasad_Bomma) (Senior Data Engineer @ Risamsoft), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Hari_Prasad_Bomma_retail_intelligence_assistance
 
 Video: https://www.youtube.com/watch?v=ipXPVaVPrL4
 
 ## Abstract
 
 Discover how AI and machine learning are revolutionizing retail business, driving hyper-personalization, dynamic pricing, and operational efficiency. This paper explores AI& ML techniques to enhance inventory management, customer engagement ,behavior and personalized assistance in retail shopping.
+
+## How to cite this talk
+
+Hari Prasad Bomma, "Artificial Intelligence for Store Assistance: Exploring the Integration of AI and ML in Retail Environments", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Hari_Prasad_Bomma_retail_intelligence_assistance
 
 ## Transcript
 

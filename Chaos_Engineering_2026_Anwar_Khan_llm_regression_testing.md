@@ -1,6 +1,6 @@
 # Behavioral Regression Testing for LLM Systems: Chaos Engineering for a Dependency You Do Not Control
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Anwar Khan](https://www.conf42.com/speaker_Anwar_Khan) (Senior Staff Software Engineer @ John Deere). Page: https://www.conf42.com/Chaos_Engineering_2026_Anwar_Khan_llm_regression_testing
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Anwar Khan](https://www.conf42.com/speaker_Anwar_Khan) (Senior Staff Software Engineer @ John Deere), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Anwar_Khan_llm_regression_testing
 
 Video: https://www.youtube.com/watch?v=Rqq4cgt9OKw
 
@@ -17,6 +17,10 @@ We finish on drift detection in production: sampling live outputs into the same 
 Takeaways: A CI-enforced behavioral regression suite. A catalog of injectable faults for LLM and retrieval systems. Drift detection that catches a silent provider-side change before users do.
 
 Audience: SREs, ML and AI engineers, platform teams. Level: Intermediate to advanced.
+
+## How to cite this talk
+
+Anwar Khan, "Behavioral Regression Testing for LLM Systems: Chaos Engineering for a Dependency You Do Not Control", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Anwar_Khan_llm_regression_testing
 
 ## Transcript
 

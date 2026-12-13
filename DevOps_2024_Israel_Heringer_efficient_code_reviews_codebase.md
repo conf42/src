@@ -1,6 +1,6 @@
 # Mastering Efficient Code Reviews: A Path to Superior Codebase
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Israel Heringer](https://www.conf42.com/speaker_Israel_Heringer) (Software Engineer @ Meta). Page: https://www.conf42.com/DevOps_2024_Israel_Heringer_efficient_code_reviews_codebase
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Israel Heringer](https://www.conf42.com/speaker_Israel_Heringer) (Software Engineer @ Meta), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Israel_Heringer_efficient_code_reviews_codebase
 
 Video: https://www.youtube.com/watch?v=pKMhlmddYXY
 
@@ -17,6 +17,10 @@ How to master efficient code reviews to transform your codebase: best practices 
 - First thing is to keep engineers autonomy. Avoid the gatekeeper. Also, map exceptional scenarios and workarounds. Code reviews should not be a high friction process.
 
 - So to wrap up what we said today, we talked about what and whatnot. What is not code review. Then we took a look for what we should look when reviewing code. And also I shared some ideas to help to kick off this process within the team.
+
+## How to cite this talk
+
+Israel Heringer, "Mastering Efficient Code Reviews: A Path to Superior Codebase", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Israel_Heringer_efficient_code_reviews_codebase
 
 ## Transcript
 

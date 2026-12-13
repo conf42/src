@@ -1,12 +1,16 @@
 # AI-Powered Code Transformations at Scale: Empowering Developers
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Janak Bhalla](https://www.conf42.com/speaker_Janak_Bhalla) (Senior Software Engineer @ Microsoft). Page: https://www.conf42.com/Prompt_Engineering_2025_Janak_Bhalla_code_developers_scale
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Janak Bhalla](https://www.conf42.com/speaker_Janak_Bhalla) (Senior Software Engineer @ Microsoft), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Janak_Bhalla_code_developers_scale
 
 Video: https://www.youtube.com/watch?v=EWbgZYC_JsI
 
 ## Abstract
 
 Buckle up: imagine AI automatically transforming your codebase overnight! In this talk, explore cutting-edge LLM tools - empowering developers to automate migrations, fix code issues, and squash compile errors at scale. Say goodbye to tedious edits!
+
+## How to cite this talk
+
+Janak Bhalla, "AI-Powered Code Transformations at Scale: Empowering Developers", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Janak_Bhalla_code_developers_scale
 
 ## Transcript
 

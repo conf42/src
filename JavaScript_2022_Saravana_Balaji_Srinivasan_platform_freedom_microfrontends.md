@@ -1,6 +1,6 @@
 # Platform freedom with Micro-frontends
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Saravana Balaji Srinivasan](https://www.conf42.com/speaker_Saravana_Balaji_Srinivasan) (Software Engineer @ Red Hat). Page: https://www.conf42.com/JavaScript_2022_Saravana_Balaji_Srinivasan_platform_freedom_microfrontends
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Saravana Balaji Srinivasan](https://www.conf42.com/speaker_Saravana_Balaji_Srinivasan) (Software Engineer @ Red Hat), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Saravana_Balaji_Srinivasan_platform_freedom_microfrontends
 
 Video: https://www.youtube.com/watch?v=x4JWTDvwVGM
 
@@ -27,6 +27,10 @@ I’ll illustrate via some examples and implementation options and discuss Backe
 - We wanted to abstract our web components and we wanted to present to the various platforms that we have. So that's when we introduced a new framework called the multiplying architecture. Channel, envelope, view and editor are the core components. abstraction is being considered as the utmost priority for our use case.
 
 - The main highlighted issue that we were facing across both the strategies are the duplication of libraries that we're loading. To overcome this issue, Federated modules came to our rescue. This gave us solution to share dependencies across the microfrontends. And this also allowed us to implement the runtime integration.
+
+## How to cite this talk
+
+Saravana Balaji Srinivasan, "Platform freedom with Micro-frontends", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Saravana_Balaji_Srinivasan_platform_freedom_microfrontends
 
 ## Transcript
 

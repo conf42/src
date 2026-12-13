@@ -1,12 +1,16 @@
 # From Reactive to Predictive: AI-Driven API Resilience in Cloud Ecosystems
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Vamsi Krishna Munnangi](https://www.conf42.com/speaker_Vamsi_Krishna_Munnangi) (Walmart). Page: https://www.conf42.com/Machine_Learning_2025_Vamsi_Krishna_Munnangi_resilience_ecosystems_api
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Vamsi Krishna Munnangi](https://www.conf42.com/speaker_Vamsi_Krishna_Munnangi) (Walmart), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Vamsi_Krishna_Munnangi_resilience_ecosystems_api
 
 Video: https://www.youtube.com/watch?v=CtubB2KG5EQ
 
 ## Abstract
 
 Discover how AI transforms APIs from fragile to invincible—predicting failures 30 minutes before they happen, slashing downtime 45%, and autonomously handling 70% of incidents. Learn to build self-healing systems that prevent problems, not just fix them.
+
+## How to cite this talk
+
+Vamsi Krishna Munnangi, "From Reactive to Predictive: AI-Driven API Resilience in Cloud Ecosystems", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Vamsi_Krishna_Munnangi_resilience_ecosystems_api
 
 ## Transcript
 

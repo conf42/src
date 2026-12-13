@@ -1,12 +1,16 @@
 # Docker and Devcontainers on Windows Without Docker Desktop
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Justin Dearing](https://www.conf42.com/speaker_Justin_Dearing) (Principal Consultant @ Neudesic). Page: https://www.conf42.com/Python_2025_Justin_Dearing_docker_windows_devcontainers
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Justin Dearing](https://www.conf42.com/speaker_Justin_Dearing) (Principal Consultant @ Neudesic), February 6 2025. Page: https://www.conf42.com/Python_2025_Justin_Dearing_docker_windows_devcontainers
 
 Video: https://www.youtube.com/watch?v=A7-bZPYk9_Q
 
 ## Abstract
 
 Are you part of an organization too large to use docker desktop for free? Do you just not want the Docker Desktop GUI. I'll show you at least three ways to run windows and linux containers without docker desktop on Windows 10/11 for free, including using real docker.
+
+## How to cite this talk
+
+Justin Dearing, "Docker and Devcontainers on Windows Without Docker Desktop", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Justin_Dearing_docker_windows_devcontainers
 
 ## Transcript
 

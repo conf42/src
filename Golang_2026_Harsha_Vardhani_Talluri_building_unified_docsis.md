@@ -1,6 +1,6 @@
 # Building a Unified DOCSIS Platform with Go: Simplifying Multi-Vendor Deployment and Network Performance
 
-A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Harsha Vardhani Talluri](https://www.conf42.com/speaker_Harsha_Vardhani_Talluri) (Independent Researcher). Page: https://www.conf42.com/Golang_2026_Harsha_Vardhani_Talluri_building_unified_docsis
+A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Harsha Vardhani Talluri](https://www.conf42.com/speaker_Harsha_Vardhani_Talluri) (Independent Researcher), May 21 2026. Page: https://www.conf42.com/Golang_2026_Harsha_Vardhani_Talluri_building_unified_docsis
 
 Video: https://www.youtube.com/watch?v=gXx4poquJ38
 
@@ -13,6 +13,10 @@ This talk explores how a unified DOCSIS chipset strategy, supported by Go-based 
 The session will cover the technical foundations behind unifying chipset operations across devices, including upstream and downstream processing, dynamic channel management, diagnostic collection, centralized monitoring, and rollout automation. It will also examine how Go’s concurrency model and performance characteristics make it well suited for network orchestration, telemetry pipelines, and large-scale operational tooling in cable environments.
 
 Attendees will leave with practical insights into designing a more consistent DOCSIS platform across vendors, reducing troubleshooting overhead, accelerating field readiness, and preparing broadband infrastructure for high-split architectures and next-generation DOCSIS evolution.
+
+## How to cite this talk
+
+Harsha Vardhani Talluri, "Building a Unified DOCSIS Platform with Go: Simplifying Multi-Vendor Deployment and Network Performance", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Harsha_Vardhani_Talluri_building_unified_docsis
 
 ## Transcript
 

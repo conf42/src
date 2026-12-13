@@ -1,12 +1,16 @@
 # AI-Powered Personalization: Crafting Hyper-Relevant User Experiences
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Olanrewaju Oyedele](https://www.conf42.com/speaker_Olanrewaju_Oyedele) (Senior Digital Product Owner @ Codeweavers). Page: https://www.conf42.com/Prompt_Engineering_2024_Olanrewaju_Oyedele_personalization_ai_userexperience
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Olanrewaju Oyedele](https://www.conf42.com/speaker_Olanrewaju_Oyedele) (Senior Digital Product Owner @ Codeweavers), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Olanrewaju_Oyedele_personalization_ai_userexperience
 
 Video: https://www.youtube.com/watch?v=IVEeLrklGL0
 
 ## Abstract
 
 In this talk, I’ll share how I’ve used AI to create personalized, real-time user experiences. I’ll cover key techniques, challenges, and how AI helps tailor seamless, relevant interactions that boost engagement and loyalty.
+
+## How to cite this talk
+
+Olanrewaju Oyedele, "AI-Powered Personalization: Crafting Hyper-Relevant User Experiences", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Olanrewaju_Oyedele_personalization_ai_userexperience
 
 ## Transcript
 

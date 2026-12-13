@@ -1,6 +1,6 @@
 # It can't be this easy. Form validations with Vest
 
-A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Alush Evyatar](https://www.conf42.com/speaker_Alush_Evyatar) (Front End Developer @ Facebook). Page: https://www.conf42.com/JavaScript_2020_Alush_Evyatar_form_validations_vest
+A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Alush Evyatar](https://www.conf42.com/speaker_Alush_Evyatar) (Front End Developer @ Facebook), September 30 2020. Page: https://www.conf42.com/JavaScript_2020_Alush_Evyatar_form_validations_vest
 
 Video: https://www.youtube.com/watch?v=mL9ocOBg2y4
 
@@ -19,6 +19,10 @@ We will take a deep dive and together implement Vest in an existing form, and le
 - Vest only gives us a way to only validate a specific field and which field we want to validate. Let's see now, this is kind of a weak password. We want to suggest the user to add a number to make the password stronger. But I cant it to be orange. I don't want it to fail form validations.
 
 - Vest supports async validations. What if we wanted to test that the username is already present or already taken? Vest gives us a way to pick into the uncompleted validation to the intermediate validation result and get validations that already failed or passed.
+
+## How to cite this talk
+
+Alush Evyatar, "It can't be this easy. Form validations with Vest", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Alush_Evyatar_form_validations_vest
 
 ## Transcript
 

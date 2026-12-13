@@ -1,6 +1,6 @@
 # Architectural Challenges & Solutions for AI-Based Message Summarization in Enterprises
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Swapnil Hemant Thorat](https://www.conf42.com/speaker_Swapnil_Hemant_Thorat) (Member of Technical Staff 2, Software Engineer @ eBay). Page: https://www.conf42.com/Machine_Learning_2025_Swapnil_Hemant_Thorat_message_summarization
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Swapnil Hemant Thorat](https://www.conf42.com/speaker_Swapnil_Hemant_Thorat) (Member of Technical Staff 2, Software Engineer @ eBay), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Swapnil_Hemant_Thorat_message_summarization
 
 Video: https://www.youtube.com/watch?v=NnDd3GAdnoU
 
@@ -17,6 +17,10 @@ Leveraging distributed processing architectures, systems can achieve processing 
 Furthermore, by implementing advanced monitoring systems, organizations can ensure that summarization quality remains high, improving system reliability with success rates over 99% in integration and processing tasks.
 By addressing these architectural challenges systematically, AI-powered summarization systems can enhance organizational productivity, reduce communication overload, and support efficient decision-making.
 This session will provide actionable insights for businesses aiming to develop scalable, fair, and context-aware summarization solutions tailored to their operational needs.
+
+## How to cite this talk
+
+Swapnil Hemant Thorat, "Architectural Challenges & Solutions for AI-Based Message Summarization in Enterprises", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Swapnil_Hemant_Thorat_message_summarization
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Building Secure CI/CD Pipelines with Go-Based Automation
 
-A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Emmanuela Opurum](https://www.conf42.com/speaker_Emmanuela_Opurum) (Solutions/System Architect @ SoftNet Technologies). Page: https://www.conf42.com/Golang_2026_Emmanuela_Opurum_building_secure_pipelines
+A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Emmanuela Opurum](https://www.conf42.com/speaker_Emmanuela_Opurum) (Solutions/System Architect @ SoftNet Technologies), May 21 2026. Page: https://www.conf42.com/Golang_2026_Emmanuela_Opurum_building_secure_pipelines
 
 Video: https://www.youtube.com/watch?v=V0jzP1qWEA8
 
@@ -20,6 +20,10 @@ Attendees will gain insights into:
 - Architecture patterns for scalable DevOps systems
 
 This is a practical, experience-driven session aimed at engineers building real-world delivery platforms.
+
+## How to cite this talk
+
+Emmanuela Opurum, "Building Secure CI/CD Pipelines with Go-Based Automation", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Emmanuela_Opurum_building_secure_pipelines
 
 ## Transcript
 

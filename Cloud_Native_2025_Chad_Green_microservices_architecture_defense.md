@@ -1,12 +1,16 @@
 # In Defense of Microservices
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Chad Green](https://www.conf42.com/speaker_Chad_Green) (Senior Software Architect @ Jasper Engines & Transmissions). Page: https://www.conf42.com/Cloud_Native_2025_Chad_Green_microservices_architecture_defense
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Chad Green](https://www.conf42.com/speaker_Chad_Green) (Senior Software Architect @ Jasper Engines & Transmissions), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Chad_Green_microservices_architecture_defense
 
 Video: https://www.youtube.com/watch?v=j9m2l3cDNE0
 
 ## Abstract
 
 Once hailed as the solution for modern applications, microservices are now criticized for complexity and operational bottlenecks. Here we will address critiques with practical solutions and showcase actual implementations. Discover why microservices still matter and how to adopt them effectively.
+
+## How to cite this talk
+
+Chad Green, "In Defense of Microservices", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Chad_Green_microservices_architecture_defense
 
 ## Transcript
 

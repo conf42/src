@@ -1,12 +1,16 @@
 # Scaling Conversational AI: SRE Challenges and Solutions for High-Availability CCAI Systems
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Raghu Chukkala](https://www.conf42.com/speaker_Raghu_Chukkala) (Lead AI Chatbot Engineer/Architect @ Verizon). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Raghu_Chukkala_scaling_conversational_ai
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Raghu Chukkala](https://www.conf42.com/speaker_Raghu_Chukkala) (Lead AI Chatbot Engineer/Architect @ Verizon), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Raghu_Chukkala_scaling_conversational_ai
 
 Video: https://www.youtube.com/watch?v=qPUBmtFfFTk
 
 ## Abstract
 
 Discover how to build bulletproof Conversational AI that never fails under pressure. Learn battle-tested SRE strategies that cut MTTR by 73% while maintaining sub-300ms response times across billions of interactions. Scale CCAI with confidence.
+
+## How to cite this talk
+
+Raghu Chukkala, "Scaling Conversational AI: SRE Challenges and Solutions for High-Availability CCAI Systems", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Raghu_Chukkala_scaling_conversational_ai
 
 ## Transcript
 

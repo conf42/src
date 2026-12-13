@@ -1,12 +1,16 @@
 # Building Efficient and Frugal Image Data Processing Pipelines
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Anna Heng Chi](https://www.conf42.com/speaker_Anna_Heng_Chi) (Software Engineer @ Amazon). Page: https://www.conf42.com/Platform_Engineering_2024_Anna_Heng_Chi_image_data_processing
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Anna Heng Chi](https://www.conf42.com/speaker_Anna_Heng_Chi) (Software Engineer @ Amazon), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Anna_Heng_Chi_image_data_processing
 
 Video: https://www.youtube.com/watch?v=NlnxbcQ69jE
 
 ## Abstract
 
 Having trouble processing large datasets of images? Want to achieve lightning-fast image processing without breaking the bank? Let me walk you through creating data pipelines that are lean, mean, and optimized for speed and cost.
+
+## How to cite this talk
+
+Anna Heng Chi, "Building Efficient and Frugal Image Data Processing Pipelines", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Anna_Heng_Chi_image_data_processing
 
 ## Transcript
 

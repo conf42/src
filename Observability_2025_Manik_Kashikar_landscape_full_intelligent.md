@@ -1,12 +1,16 @@
 # Navigating the Digital Landscape with Intelligent Full Stack Observability
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Manik Kashikar](https://www.conf42.com/speaker_Manik_Kashikar) (Google Cloud Practice Lead @ Thoughtworks). Page: https://www.conf42.com/Observability_2025_Manik_Kashikar_landscape_full_intelligent
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Manik Kashikar](https://www.conf42.com/speaker_Manik_Kashikar) (Google Cloud Practice Lead @ Thoughtworks), June 5 2025. Page: https://www.conf42.com/Observability_2025_Manik_Kashikar_landscape_full_intelligent
 
 Video: https://www.youtube.com/watch?v=3sA4EzjJdT0
 
 ## Abstract
 
 Decision-making is shaped by data, and real-time data facilitates prompt decision-making. Simply monitoring and reacting to failures falls short. Hence, a strong strategy for full-stack observability, coupled with AIOps, is increasingly crucial to proactively prevent recurring failures in the future
+
+## How to cite this talk
+
+Manik Kashikar, "Navigating the Digital Landscape with Intelligent Full Stack Observability", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Manik_Kashikar_landscape_full_intelligent
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # From Health Data to Action: Building AI Agents That Observe, Reason, and Intervene
 
-A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Nick Rezaee](https://www.conf42.com/speaker_Nick_Rezaee) (Software Engineer @ Harvard University). Page: https://www.conf42.com/AI_Agents_2026_Nick_Rezaee_health_wearables_intervene
+A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Nick Rezaee](https://www.conf42.com/speaker_Nick_Rezaee) (Software Engineer @ Harvard University), September 24 2026. Page: https://www.conf42.com/AI_Agents_2026_Nick_Rezaee_health_wearables_intervene
 
 Video: https://www.youtube.com/watch?v=tyLJAIzIH5c
 
@@ -19,6 +19,10 @@ I’ll cover how to give the agent useful context and memory, keep analysis sepa
 The goal is not to build an AI doctor. The goal is to show how an agent can move beyond answering prompts and become a system that watches what happens in the real world, takes small actions, learns from the results, and changes what it does over time.
 
 Attendees will leave with a practical architecture they can adapt to their own projects, whether they are working on health, productivity, behavior change, or another setting where an agent can learn from the consequences of its own actions.
+
+## How to cite this talk
+
+Nick Rezaee, "From Health Data to Action: Building AI Agents That Observe, Reason, and Intervene", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Nick_Rezaee_health_wearables_intervene
 
 ## Transcript
 

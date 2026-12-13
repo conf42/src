@@ -1,6 +1,6 @@
 # The Privacy Predicament: Averting the Perils of Data-Hungry Language Models
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Pratik Thantharate](https://www.conf42.com/speaker_Pratik_Thantharate) (Principal Software Engineer in Test @ Paycor). Page: https://www.conf42.com/Machine_Learning_2024_Pratik_Thantharate_privacy_predicament_datahungry
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Pratik Thantharate](https://www.conf42.com/speaker_Pratik_Thantharate) (Principal Software Engineer in Test @ Paycor), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Pratik_Thantharate_privacy_predicament_datahungry
 
 Video: https://www.youtube.com/watch?v=Q4oxGUg4Fco
 
@@ -15,6 +15,10 @@ The privacy paradox raises alarming risks of data leaks, bias propagation, and p
 - As useful these models are, their training processes raises a significant privacy risk. These models are also absorbing and spreading the societal biases, stereotype and misinformation. The key will be developing a governance framework to assess and manage the risk appropriately.
 
 - Large language model present another major challenge. complexity makes it impossible to audit what is specific data influenced given output. Comprehensive AI governance framework align the technological development with the human values must be cooperatively developed. Together let's build a safer digital world.
+
+## How to cite this talk
+
+Pratik Thantharate, "The Privacy Predicament: Averting the Perils of Data-Hungry Language Models", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Pratik_Thantharate_privacy_predicament_datahungry
 
 ## Transcript
 

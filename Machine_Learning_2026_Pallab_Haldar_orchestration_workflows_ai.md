@@ -1,6 +1,6 @@
 # Transforming Inventory Forecasting with Production ML
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Pallab Haldar](https://www.conf42.com/speaker_Pallab_Haldar) (Technical Architect @ Cognizant). Page: https://www.conf42.com/Machine_Learning_2026_Pallab_Haldar_orchestration_workflows_ai
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Pallab Haldar](https://www.conf42.com/speaker_Pallab_Haldar) (Technical Architect @ Cognizant), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Pallab_Haldar_orchestration_workflows_ai
 
 Video: https://www.youtube.com/watch?v=nExYGDbszKs
 
@@ -11,6 +11,10 @@ Inventory forecasting is a high impact problem where small improvements can unlo
 We’ll walk through how real world demand signals, feature engineering, and continuous model retraining come together in a production ML system. The talk will focus on practical lessons learned deploying and operating forecasting models at scale, including data quality challenges, model drift, and integration with existing supply chain workflows.
 
 Attendees will leave with a concrete understanding of what it takes to turn inventory forecasting from an analytical exercise into a reliable production ML capability.
+
+## How to cite this talk
+
+Pallab Haldar, "Transforming Inventory Forecasting with Production ML", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Pallab_Haldar_orchestration_workflows_ai
 
 ## Transcript
 

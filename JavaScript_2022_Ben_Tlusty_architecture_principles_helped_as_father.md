@@ -1,6 +1,6 @@
 # The 5 developers’ principles that helped me as a new father
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Ben Tlusty](https://www.conf42.com/speaker_Ben_Tlusty) (Senior Software Engineer @ Forter). Page: https://www.conf42.com/JavaScript_2022_Ben_Tlusty_architecture_principles_helped_as_father
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Ben Tlusty](https://www.conf42.com/speaker_Ben_Tlusty) (Senior Software Engineer @ Forter), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Ben_Tlusty_architecture_principles_helped_as_father
 
 Video: https://www.youtube.com/watch?v=rmww_rO0VZc
 
@@ -25,6 +25,10 @@ In this talk, we will go through real-life examples that will help us to better 
 - Always implement things when you actually need them, never when you just foresee that you may need them. Unless you already have the infrastructure above because you needed it, there is no need for it. Let's move on to the next one.
 
 - The tell dont ask principles suggests that it is better to issue a command to perform some operation or logic rather than query its state and then take some action as a result. We move the internal logic of the task inside task class. That way the client who wants to use that task object will tell him to close the task rather than ask for more information before doing that.
+
+## How to cite this talk
+
+Ben Tlusty, "The 5 developers’ principles that helped me as a new father", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Ben_Tlusty_architecture_principles_helped_as_father
 
 ## Transcript
 

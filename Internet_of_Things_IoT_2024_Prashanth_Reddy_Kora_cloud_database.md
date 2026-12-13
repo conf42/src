@@ -1,12 +1,16 @@
 # Optimizing IoT Data Management: Harnessing Cloud Database Systems for Scalability, Cost-Efficiency, and Security
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Prashanth Reddy Kora](https://www.conf42.com/speaker_Prashanth_Reddy_Kora) (Cloud Database Engineer @ Centene Corporation). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Prashanth_Reddy_Kora_cloud_database
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Prashanth Reddy Kora](https://www.conf42.com/speaker_Prashanth_Reddy_Kora) (Cloud Database Engineer @ Centene Corporation), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Prashanth_Reddy_Kora_cloud_database
 
 Video: https://www.youtube.com/watch?v=ouBBgadBCr0
 
 ## Abstract
 
 Unlock the power of cloud databases to revolutionize IoT data management! Learn how scalability and security can transform your IoT operations. Discover real-world case studies, key trends, and actionable strategies to harness cloud tech and stay ahead in the fast-evolving IoT landscape!
+
+## How to cite this talk
+
+Prashanth Reddy Kora, "Optimizing IoT Data Management: Harnessing Cloud Database Systems for Scalability, Cost-Efficiency, and Security", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Prashanth_Reddy_Kora_cloud_database
 
 ## Transcript
 

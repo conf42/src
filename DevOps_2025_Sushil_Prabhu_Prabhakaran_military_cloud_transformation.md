@@ -1,12 +1,16 @@
 # Military Digital Transformation: Accelerating Strategic Advantage through Cloud-AI Integration and Smart Workflow Orchestration
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Sushil Prabhu Prabhakaran](https://www.conf42.com/speaker_Sushil_Prabhu_Prabhakaran) (Full stack Lead @ Tata Consultancy Services). Page: https://www.conf42.com/DevOps_2025_Sushil_Prabhu_Prabhakaran_military_cloud_transformation
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Sushil Prabhu Prabhakaran](https://www.conf42.com/speaker_Sushil_Prabhu_Prabhakaran) (Full stack Lead @ Tata Consultancy Services), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Sushil_Prabhu_Prabhakaran_military_cloud_transformation
 
 Video: https://www.youtube.com/watch?v=5zpwmb7_5hA
 
 ## Abstract
 
 Discover how the marriage of cloud computing, AI, and workflow orchestration is revolutionizing modern military operations. With 43% faster decision-making and 91% threat detection accuracy, learn how these technologies are creating a new paradigm in warfare while delivering 4.1x ROI.
+
+## How to cite this talk
+
+Sushil Prabhu Prabhakaran, "Military Digital Transformation: Accelerating Strategic Advantage through Cloud-AI Integration and Smart Workflow Orchestration", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Sushil_Prabhu_Prabhakaran_military_cloud_transformation
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Fixing Broken Windows: Dealing with Legacy Systems, Poor Quality and Gaps
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Dmitry Vinnik](https://www.conf42.com/speaker_Dmitry_Vinnik) (Developer Advocate @ Facebook). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Dmitry_Vinnik_broken_windows_legacy_systems__poor_quality_gaps
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Dmitry Vinnik](https://www.conf42.com/speaker_Dmitry_Vinnik) (Developer Advocate @ Facebook), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Dmitry_Vinnik_broken_windows_legacy_systems__poor_quality_gaps
 
 Video: https://www.youtube.com/watch?v=tCT-LSbF-uU
 
@@ -43,6 +43,10 @@ In this talk, we discuss how to break away from bad development practices and ho
 - Overwork and long hours, it's creatures of habits. It's basically working too much, having unreasonable expectations. Keep focused and use benefits like unlimited vacation or health reimbursements. Ultimately, it leads to lost passion.
 
 - To stick to your ways to improve yourself, you have to find inspiration, find purpose. Find a specialist, talk to a professional, experiment what works for you, and share your experiences with others. Lead by example. Your team will change if you change yourself.
+
+## How to cite this talk
+
+Dmitry Vinnik, "Fixing Broken Windows: Dealing with Legacy Systems, Poor Quality and Gaps", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Dmitry_Vinnik_broken_windows_legacy_systems__poor_quality_gaps
 
 ## Transcript
 

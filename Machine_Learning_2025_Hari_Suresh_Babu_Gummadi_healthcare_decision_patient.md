@@ -1,6 +1,6 @@
 # From Data to Decision: How Multimodal AI Is Transforming Patient-Centered Healthcare
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Hari Suresh Babu Gummadi](https://www.conf42.com/speaker_Hari_Suresh_Babu_Gummadi) (Architect IT Solutions @ Frontier Internet). Page: https://www.conf42.com/Machine_Learning_2025_Hari_Suresh_Babu_Gummadi_healthcare_decision_patient
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Hari Suresh Babu Gummadi](https://www.conf42.com/speaker_Hari_Suresh_Babu_Gummadi) (Architect IT Solutions @ Frontier Internet), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Hari_Suresh_Babu_Gummadi_healthcare_decision_patient
 
 Video: https://www.youtube.com/watch?v=Eg0IWneE4jc
 
@@ -25,6 +25,10 @@ This session highlights recent advancements in PHM analytics, featuring case stu
 Attendees will gain actionable strategies to:
 - Optimize **preventive care** delivery - Address **healthcare disparities** - Drive improved **population health outcomes**
 By leveraging the power of data and AI, healthcare organizations can transform patient care, reduce costs, and advance equity at scale.
+
+## How to cite this talk
+
+Hari Suresh Babu Gummadi, "From Data to Decision: How Multimodal AI Is Transforming Patient-Centered Healthcare", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Hari_Suresh_Babu_Gummadi_healthcare_decision_patient
 
 ## Transcript
 

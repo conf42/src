@@ -1,6 +1,6 @@
 # Resilient Systems, Resilient Teams: A CTO’s Blueprint for SRE Excellence
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Evgenii Korneev](https://www.conf42.com/speaker_Evgenii_Korneev) (CTO @ MyGig). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Evgenii_Korneev_resilient_teams_blueprint
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Evgenii Korneev](https://www.conf42.com/speaker_Evgenii_Korneev) (CTO @ MyGig), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Evgenii_Korneev_resilient_teams_blueprint
 
 Video: https://www.youtube.com/watch?v=Zjht3YcdF08
 
@@ -21,6 +21,10 @@ Learn from Eugene Korneev, CTO at MyGig, as he unravels the secrets to building 
 - Communicate in shared chats. Try to ensure your employees discuss work related things as little as possible in private messages. Organize all team meetups. Document at least the most important and complex part of the system.
 
 - Every team should have at least one specialist who has significantly stronger than the average market level senior. An experienced and skilled developer not only completes more and better tasks, but also has extensive problem solving experience. It's important to understand that achieving high availability for your product requires efforts in all directions.
+
+## How to cite this talk
+
+Evgenii Korneev, "Resilient Systems, Resilient Teams: A CTO’s Blueprint for SRE Excellence", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Evgenii_Korneev_resilient_teams_blueprint
 
 ## Transcript
 

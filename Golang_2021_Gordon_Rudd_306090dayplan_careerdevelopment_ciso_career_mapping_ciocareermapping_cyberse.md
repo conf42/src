@@ -1,6 +1,6 @@
 # Every CISO’s First 90 Days on the Job
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Gordon Rudd](https://www.conf42.com/speaker_Gordon_Rudd) (CEO @ Stone Creek Coaching). Page: https://www.conf42.com/Golang_2021_Gordon_Rudd_306090dayplan_careerdevelopment_ciso_career_mapping_ciocareermapping_cyberse
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Gordon Rudd](https://www.conf42.com/speaker_Gordon_Rudd) (CEO @ Stone Creek Coaching), June 24 2021. Page: https://www.conf42.com/Golang_2021_Gordon_Rudd_306090dayplan_careerdevelopment_ciso_career_mapping_ciocareermapping_cyberse
 
 Video: https://www.youtube.com/watch?v=jQOxsvdyx04
 
@@ -43,6 +43,10 @@ This session will give you the tools and techniques to be a world class CISO. We
 - Risk analysis is really simple. You should have a risk appetite statement. Be willing to invest in your team, get them certifications. You need to be aware of change management and how change management differs from the Internet of things.
 
 - The CISO has released its best practices to save you from being disrupted by ransomware. Filtering network traffic to prohibit ingress and egress communications with known malicious ip addresses. Backups should be tested every day. Make sure that you're doing everything you can to stay secure.
+
+## How to cite this talk
+
+Gordon Rudd, "Every CISO’s First 90 Days on the Job", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Gordon_Rudd_306090dayplan_careerdevelopment_ciso_career_mapping_ciocareermapping_cyberse
 
 ## Transcript
 

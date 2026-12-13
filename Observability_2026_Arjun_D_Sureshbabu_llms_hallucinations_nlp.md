@@ -1,6 +1,6 @@
 # Observability for Enterprise AI: Reducing NLP Hallucinations with HITL
 
-A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Arjun D Sureshbabu](https://www.conf42.com/speaker_Arjun_D_Sureshbabu) (Senior Software Development Engineer @ Snowflake). Page: https://www.conf42.com/Observability_2026_Arjun_D_Sureshbabu_llms_hallucinations_nlp
+A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Arjun D Sureshbabu](https://www.conf42.com/speaker_Arjun_D_Sureshbabu) (Senior Software Development Engineer @ Snowflake), September 10 2026. Page: https://www.conf42.com/Observability_2026_Arjun_D_Sureshbabu_llms_hallucinations_nlp
 
 Video: https://www.youtube.com/watch?v=vsYzDDZQcxE
 
@@ -15,6 +15,10 @@ A key focus is making AI systems easier to monitor, evaluate, and improve over t
 The session further examines hallucination reduction strategies using Hybrid Utility Minimum Bayes Risk (HUMBR), an evaluation framework reported to achieve preference rates of 81% over human-crafted ground-truth outputs in comparative testing.
 
 Attendees will leave with an implementation blueprint, observability metrics, validation workflows, and an enterprise rollout checklist for building safer, auditable, and production-grade generative AI systems.
+
+## How to cite this talk
+
+Arjun D Sureshbabu, "Observability for Enterprise AI: Reducing NLP Hallucinations with HITL", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Arjun_D_Sureshbabu_llms_hallucinations_nlp
 
 ## Transcript
 

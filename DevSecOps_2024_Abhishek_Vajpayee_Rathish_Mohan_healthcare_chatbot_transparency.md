@@ -1,12 +1,16 @@
 # Enhancing Healthcare Chatbot Transparency with Explainable AI (XAI): Addressing Security and Ethical Challenges
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Abhishek Vajpayee](https://www.conf42.com/speaker_Abhishek_Vajpayee) (Senior Analytics Engineer/Product Owner @ Metropolis Technologies) and [Rathish Mohan](https://www.conf42.com/speaker_Rathish_Mohan) (Senior Applied ML Scientist @ Lore | Contagious Health). Page: https://www.conf42.com/DevSecOps_2024_Abhishek_Vajpayee_Rathish_Mohan_healthcare_chatbot_transparency
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Abhishek Vajpayee](https://www.conf42.com/speaker_Abhishek_Vajpayee) (Senior Analytics Engineer/Product Owner @ Metropolis Technologies) and [Rathish Mohan](https://www.conf42.com/speaker_Rathish_Mohan) (Senior Applied ML Scientist @ Lore | Contagious Health), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Abhishek_Vajpayee_Rathish_Mohan_healthcare_chatbot_transparency
 
 Video: https://www.youtube.com/watch?v=sJePgiU7ecI
 
 ## Abstract
 
 Discover how Explainable AI (XAI) is transforming healthcare chatbots by making them transparent, secure, and ethically sound. Learn how to tackle data privacy and security challenges in DevSecOps while delivering context-aware, empathetic care.
+
+## How to cite this talk
+
+Abhishek Vajpayee and Rathish Mohan, "Enhancing Healthcare Chatbot Transparency with Explainable AI (XAI): Addressing Security and Ethical Challenges", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Abhishek_Vajpayee_Rathish_Mohan_healthcare_chatbot_transparency
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Enhancing System Resilience and Efficiency with Microservices: Practical Applications and Real-World Impact
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Suresh Kumar Gundala](https://www.conf42.com/speaker_Suresh_Kumar_Gundala) (Karnataka State Open University). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Suresh_Kumar_Gundala_enhancing_system_resilience
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Suresh Kumar Gundala](https://www.conf42.com/speaker_Suresh_Kumar_Gundala) (Karnataka State Open University), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Suresh_Kumar_Gundala_enhancing_system_resilience
 
 Video: https://www.youtube.com/watch?v=nIf8wXzezNE
 
 ## Abstract
 
 Unlock microservices to boost system resilience and efficiency! Learn how companies achieve faster development, reduced costs, and scalability. Discover strategies to optimize distributed systems and elevate your SRE practices—transform your business today!
+
+## How to cite this talk
+
+Suresh Kumar Gundala, "Enhancing System Resilience and Efficiency with Microservices: Practical Applications and Real-World Impact", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Suresh_Kumar_Gundala_enhancing_system_resilience
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Rust-Powered Business Intelligence: Building High-Performance User-Centric Dashboard
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Shahzeb Akhtar](https://www.conf42.com/speaker_Shahzeb_Akhtar) (Director @ UnitedLex). Page: https://www.conf42.com/Rustlang_2025_Shahzeb_Akhtar_memory_security_rust
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Shahzeb Akhtar](https://www.conf42.com/speaker_Shahzeb_Akhtar) (Director @ UnitedLex), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Shahzeb_Akhtar_memory_security_rust
 
 Video: https://www.youtube.com/watch?v=EZQjOx1ZwYE
 
@@ -9,6 +9,10 @@ Video: https://www.youtube.com/watch?v=EZQjOx1ZwYE
 Rust transforms business dashboards with memory-safe, lightning-fast visualizations. Zero-cost abstractions enable blazing performance while compile-time guarantees eliminate entire bug classes. Organizations achieve faster decisions, improved efficiency, and bulletproof security in one solution.
 
 The intersection of Rust and business intelligence is transforming how organizations interpret their data, with Rust-powered dashboards delivering memory-safe, lightning-fast visualizations that drive measurable business outcomes. From leveraging Rust’s zero-cost abstractions for visualization rendering to implementing type-safe navigation patterns and memory-safe security protocols, Rust enables dashboard implementations that significantly outperform traditional solutions. The combination of Rust’s performance characteristics with intuitive design principles, responsive layouts, and robust security measures creates high-performance interfaces that reduce decision-making time while maintaining exceptional reliability. By systematically implementing Rust-based solutions for visual hierarchy, personalization features, and quality assurance processes, organizations can develop powerful tools that bridge the gap between complex data and actionable insights with unprecedented speed and safety.
+
+## How to cite this talk
+
+Shahzeb Akhtar, "Rust-Powered Business Intelligence: Building High-Performance User-Centric Dashboard", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Shahzeb_Akhtar_memory_security_rust
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Harnessing Digital Innovation for Environmental Protection: Enhancing Compliance and Sustainability with Advanced Platforms
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sneha Deepika Kalagarla](https://www.conf42.com/speaker_Sneha_Deepika_Kalagarla) (Cleveland State University). Page: https://www.conf42.com/Machine_Learning_2025_Sneha_Deepika_Kalagarla_compliance_sustainability_innovation
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sneha Deepika Kalagarla](https://www.conf42.com/speaker_Sneha_Deepika_Kalagarla) (Cleveland State University), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Sneha_Deepika_Kalagarla_compliance_sustainability_innovation
 
 Video: https://www.youtube.com/watch?v=-cVRcK8_cKc
 
 ## Abstract
 
 Explore how digital platforms are transforming environmental protection! AI, real-time monitoring, and cloud tech improve compliance, cut costs, and drive sustainability. Get actionable insights to optimize your environmental systems for greater impact and efficiency!
+
+## How to cite this talk
+
+Sneha Deepika Kalagarla, "Harnessing Digital Innovation for Environmental Protection: Enhancing Compliance and Sustainability with Advanced Platforms", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sneha_Deepika_Kalagarla_compliance_sustainability_innovation
 
 ## Transcript
 

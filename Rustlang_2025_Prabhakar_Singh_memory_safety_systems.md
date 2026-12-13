@@ -1,12 +1,16 @@
 # Building Real-Time AI Fraud Prevention Systems for Gig Platforms in Rust
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Prabhakar Singh](https://www.conf42.com/speaker_Prabhakar_Singh) (Software Engineer @ Meta). Page: https://www.conf42.com/Rustlang_2025_Prabhakar_Singh_memory_safety_systems
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Prabhakar Singh](https://www.conf42.com/speaker_Prabhakar_Singh) (Software Engineer @ Meta), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Prabhakar_Singh_memory_safety_systems
 
 Video: https://www.youtube.com/watch?v=O78C-GDKd-s
 
 ## Abstract
 
 Rust shields billion-dollar gig platforms from fraud attacks processing thousands of AI decisions per minute. Discover battle-tested architectures where memory safety meets machine learning. Learn patterns that eliminate costly bugs in mission-critical systems.
+
+## How to cite this talk
+
+Prabhakar Singh, "Building Real-Time AI Fraud Prevention Systems for Gig Platforms in Rust", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Prabhakar_Singh_memory_safety_systems
 
 ## Transcript
 

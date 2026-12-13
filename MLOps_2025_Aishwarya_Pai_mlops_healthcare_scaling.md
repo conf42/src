@@ -1,12 +1,16 @@
 # MLOps in Healthcare: Scaling AI Model Deployment Through Strategic Automation and Monitoring Frameworks
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Aishwarya Pai](https://www.conf42.com/speaker_Aishwarya_Pai) (Senior Consultant @ Deloitte). Page: https://www.conf42.com/MLOps_2025_Aishwarya_Pai_mlops_healthcare_scaling
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Aishwarya Pai](https://www.conf42.com/speaker_Aishwarya_Pai) (Senior Consultant @ Deloitte), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Aishwarya_Pai_mlops_healthcare_scaling
 
 Video: https://www.youtube.com/watch?v=2YHCklhGJrU
 
 ## Abstract
 
 68% of healthcare ML projects fail in production! Learn the proven 4-phase framework that delivers 73% higher success rates, 41.7% faster deployment, and $4.32M annual savings. Real case studies from surgical AI to patient outcomes - transform your MLOps game!
+
+## How to cite this talk
+
+Aishwarya Pai, "MLOps in Healthcare: Scaling AI Model Deployment Through Strategic Automation and Monitoring Frameworks", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Aishwarya_Pai_mlops_healthcare_scaling
 
 ## Transcript
 

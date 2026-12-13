@@ -1,6 +1,6 @@
 # Application Networking on Kubernetes, where are we now?
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Federica Ciuffo](https://www.conf42.com/speaker_Federica_Ciuffo) (Senior Containers Specialist Solutions Architect @ AWS). Page: https://www.conf42.com/Cloud_Native_2023_Federica_Ciuffo_application_networking_kubernetes
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Federica Ciuffo](https://www.conf42.com/speaker_Federica_Ciuffo) (Senior Containers Specialist Solutions Architect @ AWS), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Federica_Ciuffo_application_networking_kubernetes
 
 Video: https://www.youtube.com/watch?v=ViJi1MYViP8
 
@@ -15,6 +15,10 @@ Learn how the Kubernetes ecosystem evolved to manage the traffic of increasingly
 - The Kubernetes Gateway API is a sig network project. It took the lesser learned from the ingress project and implemented a new way of doing networking. A nice feature to the gateway API is that it is role oriented.
 
 - Amazon VPC lattice is a networking service that we have in preview. It implements a layer seven fabric layer within the application VPC fabric. Can enable service to service communication without sidecar proxy. Works across all the compute options and enables you to deploy complex security.
+
+## How to cite this talk
+
+Federica Ciuffo, "Application Networking on Kubernetes, where are we now?", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Federica_Ciuffo_application_networking_kubernetes
 
 ## Transcript
 

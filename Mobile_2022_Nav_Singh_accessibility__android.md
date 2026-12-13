@@ -1,6 +1,6 @@
 # Accessibility in Android
 
-A talk at [Conf42 Mobile 2022](https://www.conf42.com/mobile2022) by [Nav Singh](https://www.conf42.com/speaker_Nav_Singh) (Mobile Software Engineer @ Manulife). Page: https://www.conf42.com/Mobile_2022_Nav_Singh_accessibility__android
+A talk at [Conf42 Mobile 2022](https://www.conf42.com/mobile2022) by [Nav Singh](https://www.conf42.com/speaker_Nav_Singh) (Mobile Software Engineer @ Manulife), February 17 2022. Page: https://www.conf42.com/Mobile_2022_Nav_Singh_accessibility__android
 
 Video: https://www.youtube.com/watch?v=Jp54CAdSnMM
 
@@ -25,6 +25,10 @@ What we will learn:
 - Is there automation available? We have espresso for UI testing and agent for unit testing. And then we will see what are the manual tool or the analysis tools that we can use to make sure that our application is accessible for everyone.
 
 - Next is the accessibility testing using the espresso. So there is some views that still missing the content description or not clickable. So this is how you can add like a one line of code which will helps you to find out the issues related to the accessibility in your application.
+
+## How to cite this talk
+
+Nav Singh, "Accessibility in Android", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Nav_Singh_accessibility__android
 
 ## Transcript
 

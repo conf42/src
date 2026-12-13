@@ -1,12 +1,16 @@
 # Leveraging Global HCM Systems for HR Digital Transformation: A Strategic Implementation Approach
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Swetha Priya Sathiyam](https://www.conf42.com/speaker_Swetha_Priya_Sathiyam) (Senior Manager – Implementation & Solution Design ADP Lyric HCM @ ADP). Page: https://www.conf42.com/Machine_Learning_2025_Swetha_Priya_Sathiyam_hcm_transformation_implementation
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Swetha Priya Sathiyam](https://www.conf42.com/speaker_Swetha_Priya_Sathiyam) (Senior Manager – Implementation & Solution Design ADP Lyric HCM @ ADP), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Swetha_Priya_Sathiyam_hcm_transformation_implementation
 
 Video: https://www.youtube.com/watch?v=QHYXrluOS-I
 
 ## Abstract
 
 Unlock the future of HR with global HCM systems! Learn strategies to optimize digital transformation, boost efficiency, and drive employee satisfaction. Explore how AI, cloud solutions, and smart change management can propel your organization—don’t miss this game-changing session!
+
+## How to cite this talk
+
+Swetha Priya Sathiyam, "Leveraging Global HCM Systems for HR Digital Transformation: A Strategic Implementation Approach", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Swetha_Priya_Sathiyam_hcm_transformation_implementation
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Transforming Multi-Enterprise Supply Chains with Blockchain-Powered Order Reconciliation
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Venkata Anil Kumar Nilisetty](https://www.conf42.com/speaker_Venkata_Anil_Kumar_Nilisetty) (Java Full Stack Lead Developer @ Cognizant). Page: https://www.conf42.com/Golang_2025_Venkata_Anil_Kumar_Nilisetty_blockchain_supply_order
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Venkata Anil Kumar Nilisetty](https://www.conf42.com/speaker_Venkata_Anil_Kumar_Nilisetty) (Java Full Stack Lead Developer @ Cognizant), April 3 2025. Page: https://www.conf42.com/Golang_2025_Venkata_Anil_Kumar_Nilisetty_blockchain_supply_order
 
 Video: https://www.youtube.com/watch?v=8B6ErNZX7_M
 
 ## Abstract
 
 Eliminate delays, cut costs by 40%, and boost trust in your supply chain! Discover how Golang-powered blockchain reconciliation automates order validation at 2,800 TPS, slashing disputes and maximizing efficiency. Future-proof your operations and stay ahead of disruptions today!
+
+## How to cite this talk
+
+Venkata Anil Kumar Nilisetty, "Transforming Multi-Enterprise Supply Chains with Blockchain-Powered Order Reconciliation", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Venkata_Anil_Kumar_Nilisetty_blockchain_supply_order
 
 ## Transcript
 

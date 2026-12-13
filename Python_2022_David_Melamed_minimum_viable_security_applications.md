@@ -1,6 +1,6 @@
 # Minimum Viable Security for Python Applications
 
-A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [David Melamed](https://www.conf42.com/speaker_David_Melamed) (Co-Founder & CTO @ Jit). Page: https://www.conf42.com/Python_2022_David_Melamed_minimum_viable_security_applications
+A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [David Melamed](https://www.conf42.com/speaker_David_Melamed) (Co-Founder & CTO @ Jit), January 27 2022. Page: https://www.conf42.com/Python_2022_David_Melamed_minimum_viable_security_applications
 
 Video: https://www.youtube.com/watch?v=kUyCyTezQSo
 
@@ -23,6 +23,10 @@ Code examples will be showcased as part of this session.
 - All the jobs failed. This is what I expected because this is a goat project. Three issues that Bendy detected with the medium confidence. It found also some SQL injection as well as a couple of other issues that I need to fix in my code. There are a lot of different areas that you can add controls to your pipelines.
 
 - Don't wait any longer because you can start already today. I hope it will help you increase the security of your application from the zero. Thank you very much and see you soon.
+
+## How to cite this talk
+
+David Melamed, "Minimum Viable Security for Python Applications", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_David_Melamed_minimum_viable_security_applications
 
 ## Transcript
 

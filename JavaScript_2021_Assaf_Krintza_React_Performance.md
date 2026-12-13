@@ -1,6 +1,6 @@
 # React is Killing your Performance and it's Your Fault
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Assaf Krintza](https://www.conf42.com/speaker_Assaf_Krintza) (Co-Founder @ Livecycle). Page: https://www.conf42.com/JavaScript_2021_Assaf_Krintza_React_Performance
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Assaf Krintza](https://www.conf42.com/speaker_Assaf_Krintza) (Co-Founder @ Livecycle), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Assaf_Krintza_React_Performance
 
 Video: https://www.youtube.com/watch?v=QJb4s6GjvZs
 
@@ -23,6 +23,10 @@ In this talk we will learn all about the reconciliation algorithm. What triggers
 - We shouldn't really optimize every single thing ahead of time. The better approach is to maybe keep in mind that those stuff happens, but only optimize it when they cause a problem. Sometimes optimizing stuff can actually hurt you.
 
 - Using react memo can cause bugs in your uI. Another thing we can do is not mutating prop values. Find which component needs to be memoized and wrap it with react memo. Instead of that we can actually decouple the child from its parents.
+
+## How to cite this talk
+
+Assaf Krintza, "React is Killing your Performance and it's Your Fault", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Assaf_Krintza_React_Performance
 
 ## Transcript
 

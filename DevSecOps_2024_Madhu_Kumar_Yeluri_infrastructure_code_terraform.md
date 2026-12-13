@@ -1,12 +1,16 @@
 # Code your Cloud: Infrastructure as a Code Best Practices with Terraform
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Madhu Kumar Yeluri](https://www.conf42.com/speaker_Madhu_Kumar_Yeluri) (Director @ Fortune Technologies). Page: https://www.conf42.com/DevSecOps_2024_Madhu_Kumar_Yeluri_infrastructure_code_terraform
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Madhu Kumar Yeluri](https://www.conf42.com/speaker_Madhu_Kumar_Yeluri) (Director @ Fortune Technologies), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Madhu_Kumar_Yeluri_infrastructure_code_terraform
 
 Video: https://www.youtube.com/watch?v=1KHQuaiR0iI
 
 ## Abstract
 
 In "Code your Cloud: Infrastructure as Code Best Practices with Terraform," we will explore the transformative power of managing cloud infrastructure through code. We'll delve into the key principles of Infrastructure as Code (IaC), focusing on how Terraform enables scalability and reliability.
+
+## How to cite this talk
+
+Madhu Kumar Yeluri, "Code your Cloud: Infrastructure as a Code Best Practices with Terraform", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Madhu_Kumar_Yeluri_infrastructure_code_terraform
 
 ## Transcript
 

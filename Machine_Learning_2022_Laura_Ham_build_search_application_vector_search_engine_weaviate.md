@@ -1,6 +1,6 @@
 # Build your own search application with vector search engine Weaviate
 
-A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Laura Ham](https://www.conf42.com/speaker_Laura_Ham) (ML Product Researcher @ SeMI Technologies). Page: https://www.conf42.com/Machine_Learning_2022_Laura_Ham_build_search_application_vector_search_engine_weaviate
+A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Laura Ham](https://www.conf42.com/speaker_Laura_Ham) (ML Product Researcher @ SeMI Technologies), May 19 2022. Page: https://www.conf42.com/Machine_Learning_2022_Laura_Ham_build_search_application_vector_search_engine_weaviate
 
 Video: https://www.youtube.com/watch?v=_V_Nd85Ihsg
 
@@ -30,6 +30,10 @@ Finally, we will cover other functionalities of Weaviate: multi-modal search, da
 -  vector databases are slightly different from graph databases. Data is not stored in traditional rows and columns, but data is stored in models or classes. By adding these vectors, you add some context or some meaning to your data. This allows you to also search through it semantically.
 
 - Near text is a function that we defined which uses the semantic search principles. You can also use machine learning models which uses multimodal search. This means you can mix media types within VV eight. And yeah, there's also these complete english Wikipedia index.
+
+## How to cite this talk
+
+Laura Ham, "Build your own search application with vector search engine Weaviate", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Laura_Ham_build_search_application_vector_search_engine_weaviate
 
 ## Transcript
 

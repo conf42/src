@@ -1,6 +1,6 @@
 # Leveraging Azure Machine Learning for Advanced Document Management: Revolutionizing Efficiency, Compliance, and Automation
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Harsha Vardhan Reddy Yeddula](https://www.conf42.com/speaker_Harsha_Vardhan_Reddy_Yeddula) (Osmania University Hyderabad). Page: https://www.conf42.com/Machine_Learning_2025_Harsha_Vardhan_Reddy_Yeddula_azure_document_management
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Harsha Vardhan Reddy Yeddula](https://www.conf42.com/speaker_Harsha_Vardhan_Reddy_Yeddula) (Osmania University Hyderabad), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Harsha_Vardhan_Reddy_Yeddula_azure_document_management
 
 Video: https://www.youtube.com/watch?v=hWPPhaHKe7Q
 
@@ -16,6 +16,10 @@ This presentation will explore how Azure Machine Learning is transforming docume
 6. **Data Analytics and Visualization**: Once documents are processed and data is extracted, the next step is to generate insights. Azure’s integration with tools like Power BI provides organizations with the ability to visualize extracted data, uncover trends, and track compliance metrics through custom dashboards. For example, in a quality management system (QMS), users can visualize data such as audit findings, risk assessments, and document statuses, enabling stakeholders to make informed decisions based on real-time insights.
 7. **Scalability and Security**: Azure Machine Learning provides robust security features, including role-based access controls (RBAC), data encryption, and secure document storage, ensuring that sensitive information remains protected. As organizations scale their operations, Azure ML’s cloud-native infrastructure, backed by Azure Kubernetes Service (AKS), ensures that ML models can be deployed at scale for real-time inference without compromising performance or security.
 In conclusion, integrating Azure Machine Learning with document management systems offers unprecedented opportunities to optimize document processing, ensure compliance, improve data accessibility, and automate workflows. By leveraging AI-driven capabilities like document classification, data extraction, and semantic search, organizations can not only enhance their operational efficiency but also deliver superior customer experiences. The real-world results speak for themselves, with businesses seeing significant improvements in processing time, cost savings, and compliance adherence. If you are looking to enhance your document management system, Azure Machine Learning offers a powerful solution to revolutionize how documents are handled in today’s data-driven world.
+
+## How to cite this talk
+
+Harsha Vardhan Reddy Yeddula, "Leveraging Azure Machine Learning for Advanced Document Management: Revolutionizing Efficiency, Compliance, and Automation", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Harsha_Vardhan_Reddy_Yeddula_azure_document_management
 
 ## Transcript
 

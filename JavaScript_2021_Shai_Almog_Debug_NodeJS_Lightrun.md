@@ -1,6 +1,6 @@
 # Debug NodeJS Applications in Production with Lightrun
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Shai Almog](https://www.conf42.com/speaker_Shai_Almog) (Developer Advocate @ Lightrun). Page: https://www.conf42.com/JavaScript_2021_Shai_Almog_Debug_NodeJS_Lightrun
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Shai Almog](https://www.conf42.com/speaker_Shai_Almog) (Developer Advocate @ Lightrun), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Shai_Almog_Debug_NodeJS_Lightrun
 
 Video: https://www.youtube.com/watch?v=lqLu5VhF-_0
 
@@ -27,6 +27,10 @@ Newer tools let us skip this hellish cycle. We can debug in production without t
 - Lightrun supports JVM languages like Java, Kotlin, Scala, etc. It supports nodejs for both Javascript and typescript and Python. Conditions run within a sandbox so they don't take up cpu or crash the system. Lightrun can be used from the cloud or using an on premise install.
 
 - Thanks for bearing with me. I hope you enjoyed the presentation. Feel free to ask questions and also feel free to write to me. If you have any questions, my email is listed here and I'll be happy to help.
+
+## How to cite this talk
+
+Shai Almog, "Debug NodeJS Applications in Production with Lightrun", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Shai_Almog_Debug_NodeJS_Lightrun
 
 ## Transcript
 

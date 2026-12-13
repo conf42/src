@@ -1,12 +1,16 @@
 # 5G Infrastructure Automation: Building the Foundation for Data-Driven Smart Cities
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Anil Thimmapuram](https://www.conf42.com/speaker_Anil_Thimmapuram) (The Harrisburg University of Science and Technology, USA). Page: https://www.conf42.com/Machine_Learning_2025_Anil_Thimmapuram_automation_infrastructure_smart
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Anil Thimmapuram](https://www.conf42.com/speaker_Anil_Thimmapuram) (The Harrisburg University of Science and Technology, USA), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Anil_Thimmapuram_automation_infrastructure_smart
 
 Video: https://www.youtube.com/watch?v=STx7Sy9PujE
 
 ## Abstract
 
 Revolutionize urban landscapes with our 5G automation framework. We slashed network deployment time while enabling real-time applications that improved traffic flow, energy usage, and citizen satisfaction. Discover how DevOps created the backbone for connected cities.
+
+## How to cite this talk
+
+Anil Thimmapuram, "5G Infrastructure Automation: Building the Foundation for Data-Driven Smart Cities", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Anil_Thimmapuram_automation_infrastructure_smart
 
 ## Transcript
 

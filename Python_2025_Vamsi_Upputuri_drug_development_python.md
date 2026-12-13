@@ -1,12 +1,16 @@
 # Revolutionizing Clinical Drug Development with Python: Challenges and Compliance
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Vamsi Upputuri](https://www.conf42.com/speaker_Vamsi_Upputuri) (Senior Statistical Programmer @ Gilead Sciences). Page: https://www.conf42.com/Python_2025_Vamsi_Upputuri_drug_development_python
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Vamsi Upputuri](https://www.conf42.com/speaker_Vamsi_Upputuri) (Senior Statistical Programmer @ Gilead Sciences), February 6 2025. Page: https://www.conf42.com/Python_2025_Vamsi_Upputuri_drug_development_python
 
 Video: https://www.youtube.com/watch?v=G1hwvz3ky9s
 
 ## Abstract
 
 Unlock the power of Python to revolutionize clinical drug development! Discover how Python streamlines data integration, accelerates clinical trials, and ensures compliance. Packed with real-world insights, this talk will show you how to harness Python for faster and scalable drug innovation.
+
+## How to cite this talk
+
+Vamsi Upputuri, "Revolutionizing Clinical Drug Development with Python: Challenges and Compliance", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Vamsi_Upputuri_drug_development_python
 
 ## Transcript
 

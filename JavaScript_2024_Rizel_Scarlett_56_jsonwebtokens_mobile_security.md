@@ -1,12 +1,16 @@
 # No Wallet, No Problem: How JSON Web Tokens Define the Future of Mobile Driver's License
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Rizel Scarlett](https://www.conf42.com/speaker_Rizel_Scarlett) (Staff Developer Advocate @ TBD (Block)). Page: https://www.conf42.com/JavaScript_2024_Rizel_Scarlett_56_jsonwebtokens_mobile_security
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Rizel Scarlett](https://www.conf42.com/speaker_Rizel_Scarlett) (Staff Developer Advocate @ TBD (Block)), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Rizel_Scarlett_56_jsonwebtokens_mobile_security
 
 Video: https://www.youtube.com/watch?v=4lfxK00yAjQ
 
 ## Abstract
 
 Explore the rise of digital wallets, mobile driver's licenses, and contactless payments. Learn how to build your first Verifiable Credentials; cryptographic methods represented as JSON Web Tokens are revolutionizing identity verification.
+
+## How to cite this talk
+
+Rizel Scarlett, "No Wallet, No Problem: How JSON Web Tokens Define the Future of Mobile Driver's License", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Rizel_Scarlett_56_jsonwebtokens_mobile_security
 
 ## Transcript
 

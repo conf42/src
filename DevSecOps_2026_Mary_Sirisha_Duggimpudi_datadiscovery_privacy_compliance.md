@@ -1,6 +1,6 @@
 # AI-Driven Sensitive Data Discovery for Secure DevSecOps and Privacy Compliance
 
-A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Mary Sirisha Duggimpudi](https://www.conf42.com/speaker_Mary_Sirisha_Duggimpudi) (Senior Software Engineer @ T-Mobile USA Inc). Page: https://www.conf42.com/DevSecOps_2026_Mary_Sirisha_Duggimpudi_datadiscovery_privacy_compliance
+A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Mary Sirisha Duggimpudi](https://www.conf42.com/speaker_Mary_Sirisha_Duggimpudi) (Senior Software Engineer @ T-Mobile USA Inc), October 1 2026. Page: https://www.conf42.com/DevSecOps_2026_Mary_Sirisha_Duggimpudi_datadiscovery_privacy_compliance
 
 Video: https://www.youtube.com/watch?v=b11L3jcL0Fk
 
@@ -11,6 +11,10 @@ Modern DevSecOps environments rarely keep sensitive data in one place. Enterpris
 The presentation explores, through practical engineering scenarios, how engineering teams can design discovery pipelines that continuously identify sensitive data, classify risk, and surface compliance issues as systems change. It examines practical architecture and design choices for combining machine learning with deterministic policies, metadata signals, application context, and operational telemetry, while addressing challenges such as false positives, explainability, changing schemas, and distributed ownership. The session also covers how discovery findings can trigger automated workflows for validation, remediation, and evidence collection, connecting security and privacy controls with everyday DevSecOps processes.
 
 Attendees will gain practical, reusable patterns for building continuous sensitive-data visibility, integrating discovery into delivery and operational workflows, and improving privacy risk detection without relying solely on manual audits. The session ultimately concludes with lessons for evolving toward intelligent, automated governance and stronger operational resilience across distributed systems.
+
+## How to cite this talk
+
+Mary Sirisha Duggimpudi, "AI-Driven Sensitive Data Discovery for Secure DevSecOps and Privacy Compliance", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Mary_Sirisha_Duggimpudi_datadiscovery_privacy_compliance
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Unleashing the Power of Serverless: Building Scalable and Cost-Effective Applications with GQLGen and AWS Lambda
 
-A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Durgaprasad Budhwani](https://www.conf42.com/speaker_Durgaprasad_Budhwani) (Chief Technologist @ Tech9). Page: https://www.conf42.com/Golang_2023_Durgaprasad_Budhwani_serverless_scalable__costeffective_apps_gqlgen_aws_lambda
+A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Durgaprasad Budhwani](https://www.conf42.com/speaker_Durgaprasad_Budhwani) (Chief Technologist @ Tech9), April 20 2023. Page: https://www.conf42.com/Golang_2023_Durgaprasad_Budhwani_serverless_scalable__costeffective_apps_gqlgen_aws_lambda
 
 Video: https://www.youtube.com/watch?v=w31oh7ulXwI
 
@@ -23,6 +23,10 @@ The combination of Golang GQLGen (focus on schema-first design) and AWS Lambda (
 - And the code is deployed on AWS lambda. So this is kind of a different variation of playground. We can use the GQN generator for creating the resolvers and how we can kind of deploy this thing on AWS.
 
 - Before I sign off I just want to give some information about my current company. I'm working in take nine and this is the fastest growing company in the world. We have offices in US, India and Latin America and you can reach out us on LinkedIn.
+
+## How to cite this talk
+
+Durgaprasad Budhwani, "Unleashing the Power of Serverless: Building Scalable and Cost-Effective Applications with GQLGen and AWS Lambda", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Durgaprasad_Budhwani_serverless_scalable__costeffective_apps_gqlgen_aws_lambda
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Fortifying Your Codebase with GitHub
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Travis Gosselin](https://www.conf42.com/speaker_Travis_Gosselin) (Distinguished Software Engineer, Developer Experience @ SPS Commerce). Page: https://www.conf42.com/DevSecOps_2023_Travis_Gosselin_fortifying_codebase_github
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Travis Gosselin](https://www.conf42.com/speaker_Travis_Gosselin) (Distinguished Software Engineer, Developer Experience @ SPS Commerce), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Travis_Gosselin_fortifying_codebase_github
 
 Video: https://www.youtube.com/watch?v=8ERlgs_P2TM
 
@@ -25,6 +25,10 @@ In a time where security tool sprawl is out of control, centralizing your securi
 - Code scanning is the framework, right? It acts as a user interface that we can interact with. The queries that it runs are also open source queries that you can find on GitHub today. But the key is that whatever tool you're using, each of them are going to execute differently.
 
 - So that's all the time that we have for today. Thanks for checking out this talk on fortifying codebase with GitHub. I hope these two tools are something you're able to take advantage of. Let's continue to work towards this centralized ecosystem.
+
+## How to cite this talk
+
+Travis Gosselin, "Fortifying Your Codebase with GitHub", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Travis_Gosselin_fortifying_codebase_github
 
 ## Transcript
 

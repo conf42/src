@@ -1,6 +1,6 @@
 # Designing Resilient Self-Service Search in Go: From Failure Modes to Intelligent Fallback Architectures
 
-A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Hima Bindu Yanala](https://www.conf42.com/speaker_Hima_Bindu_Yanala) (MTS 1, Software Engineer @ eBay). Page: https://www.conf42.com/Golang_2026_Hima_Bindu_Yanala_designing_resilient_self
+A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Hima Bindu Yanala](https://www.conf42.com/speaker_Hima_Bindu_Yanala) (MTS 1, Software Engineer @ eBay), May 21 2026. Page: https://www.conf42.com/Golang_2026_Hima_Bindu_Yanala_designing_resilient_self
 
 Video: https://www.youtube.com/watch?v=br7vxrK72Dk
 
@@ -17,6 +17,10 @@ We’ll also cover bulkhead-based resource isolation to protect fallback capacit
 Finally, we’ll connect infrastructure signals—like tail latency and circuit breaker activity—with user-centric metrics such as reformulation and escalation rates, enabling early detection of relevance issues before they impact users at scale.
 
 Attendees will leave with actionable patterns and design principles to build robust, user-centric search systems that fail gracefully without compromising experience.
+
+## How to cite this talk
+
+Hima Bindu Yanala, "Designing Resilient Self-Service Search in Go: From Failure Modes to Intelligent Fallback Architectures", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Hima_Bindu_Yanala_designing_resilient_self
 
 ## Transcript
 

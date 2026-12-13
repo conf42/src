@@ -1,6 +1,6 @@
 # Sidecar-less Service mesh, Is it a dream or a reality ?
 
-A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Rohit Ghumare](https://www.conf42.com/speaker_Rohit_Ghumare) (Developer Advocate @ Solo.io). Page: https://www.conf42.com/Platform_Engineering_2023_Rohit_Ghumare_sidecarless_service_mesh__is_it_a_dream_or_a_reality_
+A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Rohit Ghumare](https://www.conf42.com/speaker_Rohit_Ghumare) (Developer Advocate @ Solo.io), September 7 2023. Page: https://www.conf42.com/Platform_Engineering_2023_Rohit_Ghumare_sidecarless_service_mesh__is_it_a_dream_or_a_reality_
 
 Video: https://www.youtube.com/watch?v=FSWAgnhPUWE
 
@@ -21,6 +21,10 @@ Benefits: the top concerns we address with sidecar-less mode are simplified oper
 - Future of service mesh always will happen around the data plane. HTML mesh is new open source contribution launched last year by collaboration with the Soloio and Google. Cost reduction happened, simplifying operations happened, then performance is improved.
 
 - The entire node has a one proxy which will talk to every applications of things. It reduces your complexity, it reduces your cost, it also do lot of things for you. All of these are available in one of the workshop provided by this istio brand mesh.
+
+## How to cite this talk
+
+Rohit Ghumare, "Sidecar-less Service mesh, Is it a dream or a reality ?", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Rohit_Ghumare_sidecarless_service_mesh__is_it_a_dream_or_a_reality_
 
 ## Transcript
 

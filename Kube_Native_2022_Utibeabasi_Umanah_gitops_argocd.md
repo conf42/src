@@ -1,6 +1,6 @@
 # GitOps, Kubernetes and ArgoCD
 
-A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Utibeabasi Umanah](https://www.conf42.com/speaker_Utibeabasi_Umanah) (DevOps Engineer @ Matrica Labs). Page: https://www.conf42.com/Kube_Native_2022_Utibeabasi_Umanah_gitops_argocd
+A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Utibeabasi Umanah](https://www.conf42.com/speaker_Utibeabasi_Umanah) (DevOps Engineer @ Matrica Labs), October 20 2022. Page: https://www.conf42.com/Kube_Native_2022_Utibeabasi_Umanah_gitops_argocd
 
 Video: https://www.youtube.com/watch?v=PNa75WMD6Gg
 
@@ -15,6 +15,10 @@ In this talk, we will take a brief look at GitOps and ArgoCD and what they can d
 ## Key takeaways
 
 - Algo CD is a GitHub's continuous derivative tool for kubernetes. It uses GitHub's principles to deploy applications into kbernetes clusters. It allows us to have faster and safer deployments. Also allows for traceability and it makes it easy to eliminate configuration drifts.
+
+## How to cite this talk
+
+Utibeabasi Umanah, "GitOps, Kubernetes and ArgoCD", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Utibeabasi_Umanah_gitops_argocd
 
 ## Transcript
 

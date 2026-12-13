@@ -1,12 +1,16 @@
 # Cloud-Powered Retail Resilience: How AWS Drives Customer-Centric Incident Response
 
-A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Mahesh Yadlapati](https://www.conf42.com/speaker_Mahesh_Yadlapati) (Senior DevOps Engineer @ Haliburton). Page: https://www.conf42.com/Incident_Management_2025_Mahesh_Yadlapati_retail_aws_resilience
+A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Mahesh Yadlapati](https://www.conf42.com/speaker_Mahesh_Yadlapati) (Senior DevOps Engineer @ Haliburton), October 2 2025. Page: https://www.conf42.com/Incident_Management_2025_Mahesh_Yadlapati_retail_aws_resilience
 
 Video: https://www.youtube.com/watch?v=Kq57GRRKGM0
 
 ## Abstract
 
 Learn how AWS helps retailers stay resilient, responsive, and customer-focused when incidents strike. This session reveals how cloud-native tools from AI-driven personalization to serverless ops enable faster recovery, better CX, and scalable incident management.
+
+## How to cite this talk
+
+Mahesh Yadlapati, "Cloud-Powered Retail Resilience: How AWS Drives Customer-Centric Incident Response", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Mahesh_Yadlapati_retail_aws_resilience
 
 ## Transcript
 

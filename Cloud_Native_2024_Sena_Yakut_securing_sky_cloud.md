@@ -1,6 +1,6 @@
 # Securing the Sky: Strategies for Protecting Against Cloud Hacking
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Sena Yakut](https://www.conf42.com/speaker_Sena_Yakut) (Senior Cloud Security Engineer @ Lyrebird Studio). Page: https://www.conf42.com/Cloud_Native_2024_Sena_Yakut_securing_sky_cloud
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Sena Yakut](https://www.conf42.com/speaker_Sena_Yakut) (Senior Cloud Security Engineer @ Lyrebird Studio), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Sena_Yakut_securing_sky_cloud
 
 Video: https://www.youtube.com/watch?v=sIvMnQeDxAs
 
@@ -17,6 +17,10 @@ In a world where data is the lifeblood of businesses, 'Securing the Skies' offer
 - Do not isolate teams because everyone needs the security, marketing needs of security. Each team brings unique skills and perspectives to the table. Dive ongoing security enhancements and updates with your team. Always think like what if scenarios.
 
 - So that's it for my session. Again, this is a recording session, so I cannot get questions. If you want to connect me, you can search from the LinkedIn. You can follow me from here. Thank you for joining me today and see you soon.
+
+## How to cite this talk
+
+Sena Yakut, "Securing the Sky: Strategies for Protecting Against Cloud Hacking", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Sena_Yakut_securing_sky_cloud
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Building Intelligent Retention Engines: Real-Time Churn Detection with AI on Kubernetes
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Gaurav Sunkar](https://www.conf42.com/speaker_Gaurav_Sunkar) (Business Operations & Strategy @ Google). Page: https://www.conf42.com/Kube_Native_2025_Gaurav_Sunkar_retention_churn_ai
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Gaurav Sunkar](https://www.conf42.com/speaker_Gaurav_Sunkar) (Business Operations & Strategy @ Google), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Gaurav_Sunkar_retention_churn_ai
 
 Video: https://www.youtube.com/watch?v=_IjcboEsOn4
 
 ## Abstract
 
 Discover how to build intelligent, real-time churn detection systems using AI on Kubernetes. Learn how to deploy ML models with Kubeflow, Kafka, and KNative to enable fast, adaptive customer retention across large-scale, cloud-native marketplaces.
+
+## How to cite this talk
+
+Gaurav Sunkar, "Building Intelligent Retention Engines: Real-Time Churn Detection with AI on Kubernetes", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Gaurav_Sunkar_retention_churn_ai
 
 ## Transcript
 

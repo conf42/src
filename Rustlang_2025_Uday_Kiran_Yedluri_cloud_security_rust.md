@@ -1,12 +1,16 @@
 # Rust in the Wild: Powering Multi-Cloud Excellence in Enterprise Environments
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Uday Kiran Yedluri](https://www.conf42.com/speaker_Uday_Kiran_Yedluri). Page: https://www.conf42.com/Rustlang_2025_Uday_Kiran_Yedluri_cloud_security_rust
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Uday Kiran Yedluri](https://www.conf42.com/speaker_Uday_Kiran_Yedluri), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Uday_Kiran_Yedluri_cloud_security_rust
 
 Video: https://www.youtube.com/watch?v=T99M7GN66dQ
 
 ## Abstract
 
 Discover how Rust is revolutionizing multi-cloud strategy at Fortune 500 companies! I'll reveal how our team slashed cloud costs by 40%, eliminated critical security vulnerabilities, and achieved unprecedented performance with Rust-powered infrastructure.
+
+## How to cite this talk
+
+Uday Kiran Yedluri, "Rust in the Wild: Powering Multi-Cloud Excellence in Enterprise Environments", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Uday_Kiran_Yedluri_cloud_security_rust
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Why People, Not Yet Another Tool, Hold the Key to Tech Success
 
-A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Pierluigi Meloni](https://www.conf42.com/speaker_Pierluigi_Meloni) (Co-Founder & CEO @ Utterskills). Page: https://www.conf42.com/Chaos_Engineering_2025_Pierluigi_Meloni_success_people_tech
+A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Pierluigi Meloni](https://www.conf42.com/speaker_Pierluigi_Meloni) (Co-Founder & CEO @ Utterskills), February 20 2025. Page: https://www.conf42.com/Chaos_Engineering_2025_Pierluigi_Meloni_success_people_tech
 
 Video: https://www.youtube.com/watch?v=GKOMgNMl8g0
 
 ## Abstract
 
 70% of tech projects are unsuccessful due to human factors, not tech. It’s a people business—solutions are built by, with and for people, with tech serving only as a tool. Especially in the AI era, coding skills alone aren't enough. This talk dives into Skills Beyond Code and shares expert hacks.
+
+## How to cite this talk
+
+Pierluigi Meloni, "Why People, Not Yet Another Tool, Hold the Key to Tech Success", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Pierluigi_Meloni_success_people_tech
 
 ## Transcript
 

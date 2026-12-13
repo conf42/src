@@ -1,12 +1,16 @@
 # The Evolution of AI-Enhanced Automotive Infotainment Systems: Technical Innovations and Future Prospects
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Ravinder Katla](https://www.conf42.com/speaker_Ravinder_Katla) (Advanced infotainment systems integration engineer @ General Motors). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Ravinder_Katla_evolution_ai_enhanced
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Ravinder Katla](https://www.conf42.com/speaker_Ravinder_Katla) (Advanced infotainment systems integration engineer @ General Motors), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Ravinder_Katla_evolution_ai_enhanced
 
 Video: https://www.youtube.com/watch?v=orUSTrDn1lc
 
 ## Abstract
 
 Discover how AI is revolutionizing automotive infotainment systems, enhancing safety, usability, and user experience. Explore groundbreaking advancements in voice recognition, predictive AI, and driver monitoring that reduce distractions, increase engagement, and pave the way for connected
+
+## How to cite this talk
+
+Ravinder Katla, "The Evolution of AI-Enhanced Automotive Infotainment Systems: Technical Innovations and Future Prospects", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Ravinder_Katla_evolution_ai_enhanced
 
 ## Transcript
 

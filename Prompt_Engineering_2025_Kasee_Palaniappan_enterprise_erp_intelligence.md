@@ -1,12 +1,16 @@
 # Orchestrating Enterprise Intelligence: Designing Multi-Agent AI for ERP and Hybrid IT Systems
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Kasee Palaniappan](https://www.conf42.com/speaker_Kasee_Palaniappan) (Delivery Executive @ Ariba Inc (SAP America)). Page: https://www.conf42.com/Prompt_Engineering_2025_Kasee_Palaniappan_enterprise_erp_intelligence
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Kasee Palaniappan](https://www.conf42.com/speaker_Kasee_Palaniappan) (Delivery Executive @ Ariba Inc (SAP America)), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Kasee_Palaniappan_enterprise_erp_intelligence
 
 Video: https://www.youtube.com/watch?v=2TTHrtTop70
 
 ## Abstract
 
 Discover how multi-agent AI is transforming enterprise ERP and hybrid IT systems. Learn a proven framework, see case studies with measurable ROI, and leave with a playbook to design and scale intelligent, resilient enterprise ecosystems.
+
+## How to cite this talk
+
+Kasee Palaniappan, "Orchestrating Enterprise Intelligence: Designing Multi-Agent AI for ERP and Hybrid IT Systems", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Kasee_Palaniappan_enterprise_erp_intelligence
 
 ## Transcript
 

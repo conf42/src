@@ -1,12 +1,16 @@
 # Towards Unified Perception: End-to-End Scene Understanding Models for Autonomous Driving
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Sowmiya Narayanan Govindaraj](https://www.conf42.com/speaker_Sowmiya_Narayanan_Govindaraj) (Senior Machine Learning Engineer @ Motional). Page: https://www.conf42.com/Machine_Learning_2026_Sowmiya_Narayanan_Govindaraj_risk_modeling_assessment
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Sowmiya Narayanan Govindaraj](https://www.conf42.com/speaker_Sowmiya_Narayanan_Govindaraj) (Senior Machine Learning Engineer @ Motional), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Sowmiya_Narayanan_Govindaraj_risk_modeling_assessment
 
 Video: https://www.youtube.com/watch?v=CASEFDC9FvQ
 
 ## Abstract
 
 Discover how unified perception models are replacing fragmented AV pipelines. Learn how next-gen fusion architectures deliver faster, smarter, end-to-end scene understanding for safer autonomous driving.
+
+## How to cite this talk
+
+Sowmiya Narayanan Govindaraj, "Towards Unified Perception: End-to-End Scene Understanding Models for Autonomous Driving", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Sowmiya_Narayanan_Govindaraj_risk_modeling_assessment
 
 ## Transcript
 

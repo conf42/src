@@ -1,6 +1,6 @@
 # MongoDB Schema Design: Best Practices
 
-A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Joe Karlsson](https://www.conf42.com/speaker_Joe_Karlsson) (Developer Advocate @ MongoDB). Page: https://www.conf42.com/JavaScript_2020_Joe_Karlsson_mongodb_schema_design
+A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Joe Karlsson](https://www.conf42.com/speaker_Joe_Karlsson) (Developer Advocate @ MongoDB), September 30 2020. Page: https://www.conf42.com/JavaScript_2020_Joe_Karlsson_mongodb_schema_design
 
 Video: https://www.youtube.com/watch?v=tYNaXn2wJJo
 
@@ -35,6 +35,10 @@ There are many things to consider when picking a schema. is your app read or wri
 - With a relational database design, what we're doing is modeling our data independently of our queries. You have to be aware of data growing massively and growing out of the bounds of that document. Every database schema design is different and it depends on the unique needs of your application.
 
 - Joe Carlson: If I've inspired you at all in this talk, you should know that we have the MongoDB University. What I'd recommend is just getting out there and doing it right. Just on your next project, spin up a MongoDB database and just use on your backend.
+
+## How to cite this talk
+
+Joe Karlsson, "MongoDB Schema Design: Best Practices", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Joe_Karlsson_mongodb_schema_design
 
 ## Transcript
 

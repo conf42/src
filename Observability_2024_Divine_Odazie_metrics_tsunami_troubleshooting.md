@@ -1,6 +1,6 @@
 # From Metrics Tsunami to Actionable Insights: Simplifying Database Troubleshooting
 
-A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Divine Odazie](https://www.conf42.com/speaker_Divine_Odazie) (Technology Evangelist @ Severalnines). Page: https://www.conf42.com/Observability_2024_Divine_Odazie_metrics_tsunami_troubleshooting
+A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Divine Odazie](https://www.conf42.com/speaker_Divine_Odazie) (Technology Evangelist @ Severalnines), June 13 2024. Page: https://www.conf42.com/Observability_2024_Divine_Odazie_metrics_tsunami_troubleshooting
 
 Video: https://www.youtube.com/watch?v=SeH45vvAAfY
 
@@ -25,6 +25,10 @@ We've all been there: drowning in a sea of database metrics, struggling to find 
 - Closing module can help you simplify database troubleshooting and see what's happening in your cluster in real time. Can also perform actions immediately and how for you to have a well performing and highly available database.
 
 - Two case studies for organizations that use cluster control specifically. They adapted cluster control majorly for like observability and monitoring. If you're looking to like adopt us to control, you can easily reach out to me.
+
+## How to cite this talk
+
+Divine Odazie, "From Metrics Tsunami to Actionable Insights: Simplifying Database Troubleshooting", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Divine_Odazie_metrics_tsunami_troubleshooting
 
 ## Transcript
 

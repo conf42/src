@@ -1,6 +1,6 @@
 # How Go taught me to love building apps again
 
-A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Andrew Williams](https://www.conf42.com/speaker_Andrew_Williams) (CEO @ Fyne Labs). Page: https://www.conf42.com/Golang_2024_Andrew_Williams_love_building_apps
+A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Andrew Williams](https://www.conf42.com/speaker_Andrew_Williams) (CEO @ Fyne Labs), April 25 2024. Page: https://www.conf42.com/Golang_2024_Andrew_Williams_love_building_apps
 
 Video: https://www.youtube.com/watch?v=b9JjkNdbhUA
 
@@ -28,6 +28,10 @@ This talk covers the joy I experienced when starting to build graphical apps usi
 - App toolkit includes graphical capabilities. Uses OpenGL and various hardware acceleration capabilities to make sure it's always super fast. As you might expect from a widget toolkit, there's lots of widgets available. Allows you to get all sorts of different kinds of data input into your application.
 
 - Working with files in a platform agnostic way is a little more complex. You can open a file with the dialogue package we'll call show file open. In fact, you can use data binding as well. This means that you can have your data separate from your user interface.
+
+## How to cite this talk
+
+Andrew Williams, "How Go taught me to love building apps again", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Andrew_Williams_love_building_apps
 
 ## Transcript
 

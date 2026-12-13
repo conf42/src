@@ -1,12 +1,16 @@
 # Securing IoT Ecosystems: AI-Driven Multi-Layered Defense Framework for Threat Detection and Prevention
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Chakradhar Sunkesula](https://www.conf42.com/speaker_Chakradhar_Sunkesula) (Engineering Manager @ Compass). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Chakradhar_Sunkesula_security_ai
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Chakradhar Sunkesula](https://www.conf42.com/speaker_Chakradhar_Sunkesula) (Engineering Manager @ Compass), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Chakradhar_Sunkesula_security_ai
 
 Video: https://www.youtube.com/watch?v=vBg5CbitkFA
 
 ## Abstract
 
 Discover how to revolutionize IoT security with an AI-driven multi-layered defense framework! Learn to deploy zero-trust principles, detect threats with 95% precision, and safeguard connected ecosystems with cutting-edge strategies for network, authentication, authorization, and API security.
+
+## How to cite this talk
+
+Chakradhar Sunkesula, "Securing IoT Ecosystems: AI-Driven Multi-Layered Defense Framework for Threat Detection and Prevention", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Chakradhar_Sunkesula_security_ai
 
 ## Transcript
 

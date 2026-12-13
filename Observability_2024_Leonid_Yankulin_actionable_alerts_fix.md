@@ -1,6 +1,6 @@
 # Praemonitus praemunitus: use actionable alerts to fix problems quickly
 
-A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Leonid Yankulin](https://www.conf42.com/speaker_Leonid_Yankulin) (Developer Relations Engineer @ Google). Page: https://www.conf42.com/Observability_2024_Leonid_Yankulin_actionable_alerts_fix
+A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Leonid Yankulin](https://www.conf42.com/speaker_Leonid_Yankulin) (Developer Relations Engineer @ Google), June 13 2024. Page: https://www.conf42.com/Observability_2024_Leonid_Yankulin_actionable_alerts_fix
 
 Video: https://www.youtube.com/watch?v=sL1YCk2ArTM
 
@@ -15,6 +15,10 @@ How to react to something happening with the application as fast as possible? Ho
 - Efficient means achieving maximum productivity with minimum wasted effort or expense. Processing large number of alerts leads to extended response times and churning. How to alert also plays an important role in enabling actionable alerts.
 
 -  Alerting solution in Google Cloud is part of cloud monitoring service. It also supports multiple notification mechanisms called notification channels. Demo shows how actionable alerts help with automation.
+
+## How to cite this talk
+
+Leonid Yankulin, "Praemonitus praemunitus: use actionable alerts to fix problems quickly", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Leonid_Yankulin_actionable_alerts_fix
 
 ## Transcript
 

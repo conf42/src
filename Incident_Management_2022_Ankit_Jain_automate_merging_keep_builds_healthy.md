@@ -1,6 +1,6 @@
 # Automate merging to keep builds healthy at scale
 
-A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Ankit Jain](https://www.conf42.com/speaker_Ankit_Jain) (Co-Founder & CEO @ Aviator Technologies). Page: https://www.conf42.com/Incident_Management_2022_Ankit_Jain_automate_merging_keep_builds_healthy
+A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Ankit Jain](https://www.conf42.com/speaker_Ankit_Jain) (Co-Founder & CEO @ Aviator Technologies), September 29 2022. Page: https://www.conf42.com/Incident_Management_2022_Ankit_Jain_automate_merging_keep_builds_healthy
 
 Video: https://www.youtube.com/watch?v=9YfpNc7dv2w
 
@@ -23,6 +23,10 @@ This talk will feature a distillation of various merge strategies that help team
 - Instead of thinking of merges kind of like happening in a serial world, you think about this as like parallel universes by parallel universes. One way to improve on this is combining some of the strategies we've discussed before.
 
 - At aviator we do automatic merging as well as many other capabilities, many automated workflows for developers. Also have a system to manage flaky test. If you have any questions, you can always reach out to me.
+
+## How to cite this talk
+
+Ankit Jain, "Automate merging to keep builds healthy at scale", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Ankit_Jain_automate_merging_keep_builds_healthy
 
 ## Transcript
 

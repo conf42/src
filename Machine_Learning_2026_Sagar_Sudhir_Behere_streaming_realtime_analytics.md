@@ -1,12 +1,16 @@
 # Machine Learning–Driven Third-Party Risk Management at Scale
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Sagar Sudhir Behere](https://www.conf42.com/speaker_Sagar_Sudhir_Behere) (Head of Third Party Risk Management, Senior Manager ERM @ Circle). Page: https://www.conf42.com/Machine_Learning_2026_Sagar_Sudhir_Behere_streaming_realtime_analytics
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Sagar Sudhir Behere](https://www.conf42.com/speaker_Sagar_Sudhir_Behere) (Head of Third Party Risk Management, Senior Manager ERM @ Circle), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Sagar_Sudhir_Behere_streaming_realtime_analytics
 
 Video: https://www.youtube.com/watch?v=ri4E0oHXph8
 
 ## Abstract
 
 From unstructured documents to early-warning signals, discover how machine learning reshapes third-party risk management into a scalable, data-driven intelligence system built for complex ecosystems.
+
+## How to cite this talk
+
+Sagar Sudhir Behere, "Machine Learning–Driven Third-Party Risk Management at Scale", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Sagar_Sudhir_Behere_streaming_realtime_analytics
 
 ## Transcript
 

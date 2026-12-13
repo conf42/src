@@ -1,12 +1,16 @@
 # From Prompts to Automation: GPTScript and Fabric
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Piotr Zaniewski](https://www.conf42.com/speaker_Piotr_Zaniewski) (Head of Engineering Enablement @ Loft Labs). Page: https://www.conf42.com/Prompt_Engineering_2024_Piotr_Zaniewski_gptscript_automation_fabric
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Piotr Zaniewski](https://www.conf42.com/speaker_Piotr_Zaniewski) (Head of Engineering Enablement @ Loft Labs), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Piotr_Zaniewski_gptscript_automation_fabric
 
 Video: https://www.youtube.com/watch?v=_52VVf9ZBMA
 
 ## Abstract
 
 Unlock the power of GPTScript—turn your prompts into full-fledged automation! From running CLI commands to managing APIs, GPTScript lets you control your workflows using plain language. Join my talk to see how this game-changing tool makes complex tasks effortless.
+
+## How to cite this talk
+
+Piotr Zaniewski, "From Prompts to Automation: GPTScript and Fabric", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Piotr_Zaniewski_gptscript_automation_fabric
 
 ## Transcript
 

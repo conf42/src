@@ -1,6 +1,6 @@
 # Enhancing Workflow Reliability with Dapr: Techniques to Minimize Failure Costs
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Siri Varma Vegiraju](https://www.conf42.com/speaker_Siri_Varma_Vegiraju) (Technical Leader | Software Development Engineer @ Microsoft). Page: https://www.conf42.com/Cloud_Native_2025_Siri_Varma_Vegiraju_workflow_dapr_failure
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Siri Varma Vegiraju](https://www.conf42.com/speaker_Siri_Varma_Vegiraju) (Technical Leader | Software Development Engineer @ Microsoft), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Siri_Varma_Vegiraju_workflow_dapr_failure
 
 Video: https://www.youtube.com/watch?v=8BAopDelEkg
 
@@ -9,6 +9,10 @@ Video: https://www.youtube.com/watch?v=8BAopDelEkg
 A long-running workflow typically consists of a series of steps leading to its completion. However, a failure in one step might require restarting the entire workflow, which is costly. Breaking each step into its own workflow can mitigate this issue but introduces challenges in workflow management.
 
 Dapr can help achieve best of both worlds. In this talk, we will explore how my team is using Dapr constructs such as stateful workflows, activities, and replays to curate workflows that minimize the cost of failures while still abstracting away the complexities of workflow management.
+
+## How to cite this talk
+
+Siri Varma Vegiraju, "Enhancing Workflow Reliability with Dapr: Techniques to Minimize Failure Costs", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Siri_Varma_Vegiraju_workflow_dapr_failure
 
 ## Transcript
 

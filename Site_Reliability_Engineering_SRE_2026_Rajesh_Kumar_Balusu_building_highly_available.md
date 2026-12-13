@@ -1,6 +1,6 @@
 # Building Highly Available Databases with Cloud Native Reliability Practices
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Rajesh Kumar Balusu](https://www.conf42.com/speaker_Rajesh_Kumar_Balusu) (Database Architect @ AGAP Technologies Inc). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Rajesh_Kumar_Balusu_building_highly_available
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Rajesh Kumar Balusu](https://www.conf42.com/speaker_Rajesh_Kumar_Balusu) (Database Architect @ AGAP Technologies Inc), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Rajesh_Kumar_Balusu_building_highly_available
 
 Video: https://www.youtube.com/watch?v=9Z-WcRFPA2Y
 
@@ -13,6 +13,10 @@ The session begins with reliability focused assessment and planning. Existing da
 The session then examines how cloud native platforms support SRE outcomes. Topics include container based consistency, Kubernetes orchestration for self healing and automated recovery, scaling policies tied to workload signals, and CI CD pipelines with defined rollback criteria. These practices are mapped to operational metrics such as deployment frequency, mean time to recovery, and change failure rate.
 
 Finally, the session outlines a structured database migration approach using the 6 Rs framework, covering dependency analysis, total cost evaluation, phased execution, and post migration optimization. High availability principles including redundancy, automated failover, data replication, and resilience testing are presented as core reliability requirements.
+
+## How to cite this talk
+
+Rajesh Kumar Balusu, "Building Highly Available Databases with Cloud Native Reliability Practices", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Rajesh_Kumar_Balusu_building_highly_available
 
 ## Transcript
 

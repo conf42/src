@@ -1,6 +1,6 @@
 # Data analytics in browser with AlaSQL.JS
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Gaurab Patra](https://www.conf42.com/speaker_Gaurab_Patra) (Co-Founder @ Techweirdo Consultancy) and [Bhagyajit Jagdev](https://www.conf42.com/speaker_Bhagyajit_Jagdev) (SDE III @ Techweirdo Consultancy). Page: https://www.conf42.com/JavaScript_2022_Gaurab_Patra_Bhagyajit_Jagdev_data_analytics_browser_alasqljs
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Gaurab Patra](https://www.conf42.com/speaker_Gaurab_Patra) (Co-Founder @ Techweirdo Consultancy) and [Bhagyajit Jagdev](https://www.conf42.com/speaker_Bhagyajit_Jagdev) (SDE III @ Techweirdo Consultancy), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Gaurab_Patra_Bhagyajit_Jagdev_data_analytics_browser_alasqljs
 
 Video: https://www.youtube.com/watch?v=ADbzspZrZu4
 
@@ -14,6 +14,10 @@ In the end, participants will get to know about a few more interesting use cases
 - Today we are going to discuss technology and approach to solving data analysis problem on any devices that run JavaScript. AlaSQL is a lightweight, easy to use client side in memory SQL database designed to work in browsers as well as in node JS. Activating data at age makes it possible to ask patent questions and get more timely answers.
 
 - AlaSQL also provides a way to use the browser's local storage and DOM storage as a data storage. This is silver bullet for all the edge operations. There are certain limitations. The number of files you increase can make the application suffer.
+
+## How to cite this talk
+
+Gaurab Patra and Bhagyajit Jagdev, "Data analytics in browser with AlaSQL.JS", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Gaurab_Patra_Bhagyajit_Jagdev_data_analytics_browser_alasqljs
 
 ## Transcript
 

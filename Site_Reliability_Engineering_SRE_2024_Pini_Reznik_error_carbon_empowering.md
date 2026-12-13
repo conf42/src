@@ -1,6 +1,6 @@
 # From Error Budgets to Carbon Budgets: Empowering SREs for Eco-Efficiency
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Pini Reznik](https://www.conf42.com/speaker_Pini_Reznik) (Co-founder & CEO @ re:cinq). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pini_Reznik_error_carbon_empowering
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Pini Reznik](https://www.conf42.com/speaker_Pini_Reznik) (Co-founder & CEO @ re:cinq), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pini_Reznik_error_carbon_empowering
 
 Video: https://www.youtube.com/watch?v=9S7A--sNdPc
 
@@ -19,6 +19,10 @@ SRE can define, monitor, and enforce Carbon budgets and push IT teams to cut emi
 - The next level of tooling is profiling. There are many ways to reduce the emissions. Auto scaling is always very important because otherwise we tend to over provision. It's not just about energy consumption, it's also about embodied carbon.
 
 - Bananas generate about 110 grams of CO2 each a spoon bowl. Cloud is about quarter of a percent of global electricity and quarter percent of total carbon footprint. I would recommend you to read the building green software to get a feel for how the carbon footprint is calculated.
+
+## How to cite this talk
+
+Pini Reznik, "From Error Budgets to Carbon Budgets: Empowering SREs for Eco-Efficiency", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pini_Reznik_error_carbon_empowering
 
 ## Transcript
 

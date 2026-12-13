@@ -1,6 +1,6 @@
 # Mutation Testing with PIT
 
-A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Rafał Leszko](https://www.conf42.com/speaker_Rafa_Leszko) (Cloud Native Team Lead @ Hazelcast). Page: https://www.conf42.com/Enterprise_Software_2021_Rafa_Leszko_mutation_testing_pit
+A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Rafał Leszko](https://www.conf42.com/speaker_Rafa_Leszko) (Cloud Native Team Lead @ Hazelcast), March 25 2021. Page: https://www.conf42.com/Enterprise_Software_2021_Rafa_Leszko_mutation_testing_pit
 
 Video: https://www.youtube.com/watch?v=a9R9FRnkLu4
 
@@ -19,6 +19,10 @@ Mutation testing is a method to check the quality of your unit tests and show mo
 - For Java, there is a very good library called pit. And you can use this tool, the speed mutation testing tool. You can use it from command line, you can integrate it with maven or gradle, or use it as plugin to intellij. How can we improve it? Obviously write better unit tests.
 
 - Richard Limpton discovered this in 1971. The first like Java mutation testing framework was created in 2000 and the pit was in 2012. There were two reasons why mutation testing was not widely used. One was the problem with equivalent mutants. Another was slow performance.
+
+## How to cite this talk
+
+Rafał Leszko, "Mutation Testing with PIT", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Rafa_Leszko_mutation_testing_pit
 
 ## Transcript
 

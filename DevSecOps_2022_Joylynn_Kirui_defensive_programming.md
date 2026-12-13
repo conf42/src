@@ -1,6 +1,6 @@
 # The Art of Defensive Programming
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Joylynn Kirui](https://www.conf42.com/speaker_Joylynn_Kirui) (Senior Cloud Security Advocate @ Microsoft). Page: https://www.conf42.com/DevSecOps_2022_Joylynn_Kirui_defensive_programming
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Joylynn Kirui](https://www.conf42.com/speaker_Joylynn_Kirui) (Senior Cloud Security Advocate @ Microsoft), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Joylynn_Kirui_defensive_programming
 
 Video: https://www.youtube.com/watch?v=0eiRkXjmCog
 
@@ -15,6 +15,10 @@ With every commit, the threat landscape increases. Vulnerabilities have multiple
 - Each stage of the development lifecycle has unique security components that when used together help prevent threats at all critical junction. For the commit stage, it's important to focus on threat modeling and understanding the threat landscape. Make sure that for every organization you have secure architecture and design that all developers follow.
 
 - You can use CodeQL on your IDE to scan for code security vulnerabilities. You can also use it as part of GitHub advanced security in GitHub. It's also important to have regular security training for the developers. Get to know some of the solutions available on Azure as well as GitHub for your complete end to end Devsecops journey.
+
+## How to cite this talk
+
+Joylynn Kirui, "The Art of Defensive Programming", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Joylynn_Kirui_defensive_programming
 
 ## Transcript
 

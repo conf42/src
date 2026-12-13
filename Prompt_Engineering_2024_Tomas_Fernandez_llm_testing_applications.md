@@ -1,12 +1,16 @@
 # Testing LLM-Powered Applications
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Tomas Fernandez](https://www.conf42.com/speaker_Tomas_Fernandez) (Technical Writer @ Semaphore). Page: https://www.conf42.com/Prompt_Engineering_2024_Tomas_Fernandez_llm_testing_applications
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Tomas Fernandez](https://www.conf42.com/speaker_Tomas_Fernandez) (Technical Writer @ Semaphore), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Tomas_Fernandez_llm_testing_applications
 
 Video: https://www.youtube.com/watch?v=pfOYLX1XXvo
 
 ## Abstract
 
 LLMs, large language models, are one of the most impressive pieces of tech we've had in a long time. But from a developer's viewpoint, LLMs are kind of a nightmare to test, aren't they? In this talk, I adapt traditional testing methodologies like TDD and BDD to the realm of LLM-powered applications.
+
+## How to cite this talk
+
+Tomas Fernandez, "Testing LLM-Powered Applications", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Tomas_Fernandez_llm_testing_applications
 
 ## Transcript
 

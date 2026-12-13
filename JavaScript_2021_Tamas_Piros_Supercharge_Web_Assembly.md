@@ -1,6 +1,6 @@
 # Supercharge your JavaScript with Web Assembly
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Tamas Piros](https://www.conf42.com/speaker_Tamas_Piros) (Senior Developer Experience Engineer @ Cloudinary). Page: https://www.conf42.com/JavaScript_2021_Tamas_Piros_Supercharge_Web_Assembly
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Tamas Piros](https://www.conf42.com/speaker_Tamas_Piros) (Senior Developer Experience Engineer @ Cloudinary), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Tamas_Piros_Supercharge_Web_Assembly
 
 Video: https://www.youtube.com/watch?v=lMy1zXJstVU
 
@@ -21,6 +21,10 @@ By the end of the talk attendees will have a throughout understanding of Web Ass
 - One is a c plus plus port to the web using webassembly, and the other one is a Go project. C Plus plus project is able to tell us if the same two images look and feel the same based on their quality. At cloudinary we use technology to determine if quality reduction of an image is visible to the human eye.
 
 - Go allows you to further analyze the images that are returned from cloudinary. Based on the browser that you're using, we can select the appropriate image format. Take a look at the various project that are out know via Webassembly.
+
+## How to cite this talk
+
+Tamas Piros, "Supercharge your JavaScript with Web Assembly", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Tamas_Piros_Supercharge_Web_Assembly
 
 ## Transcript
 

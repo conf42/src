@@ -1,12 +1,16 @@
 # Scaling APIs to Billions: Architectures and Algorithms for Extreme-Scale Reliability
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Nikhil Kokal](https://www.conf42.com/speaker_Nikhil_Kokal) (Software Engineering Manager @ The Walt Disney Company). Page: https://www.conf42.com/DevOps_2026_Nikhil_Kokal_apis_scalability_reliability
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Nikhil Kokal](https://www.conf42.com/speaker_Nikhil_Kokal) (Software Engineering Manager @ The Walt Disney Company), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Nikhil_Kokal_apis_scalability_reliability
 
 Video: https://www.youtube.com/watch?v=8HFX9l0T3_c
 
 ## Abstract
 
 Learn how the world’s top platforms handle billions of API requests daily. This talk reveals real-world architectures, scaling algorithms, and chaos-tested strategies to keep your systems fast, resilient, and cost-efficient at massive scale.
+
+## How to cite this talk
+
+Nikhil Kokal, "Scaling APIs to Billions: Architectures and Algorithms for Extreme-Scale Reliability", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Nikhil_Kokal_apis_scalability_reliability
 
 ## Transcript
 

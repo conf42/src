@@ -1,6 +1,6 @@
 # Replacing Privileged Users With Automated Just-in-Time Access Requests
 
-A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Travis Rodgers](https://www.conf42.com/speaker_Travis_Rodgers) (Developer Relations Engineer @ Teleport). Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Travis_Rodgers_automated_justintime_access_requests
+A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Travis Rodgers](https://www.conf42.com/speaker_Travis_Rodgers) (Developer Relations Engineer @ Teleport), May 4 2023. Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Travis_Rodgers_automated_justintime_access_requests
 
 Video: https://www.youtube.com/watch?v=3ySS8c5Ja0E
 
@@ -28,6 +28,10 @@ Combined with the right role-based access control (RBAC) in place, teams can dra
 - Open source teleport allows users to request access to a Kubernetes dev cluster for a short time. The more advanced version of teleport can also be integrated with Slack. Here are two simple examples of how this works.
 
 - In these scenarios we have resource based access requests. So imagine a contractor that just needs periodic access to one of the servers. Everything that comes through this proxy is also audited with all sessions having the ability to be played back. With just in time access, you can move away from super privileged accounts.
+
+## How to cite this talk
+
+Travis Rodgers, "Replacing Privileged Users With Automated Just-in-Time Access Requests", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Travis_Rodgers_automated_justintime_access_requests
 
 ## Transcript
 

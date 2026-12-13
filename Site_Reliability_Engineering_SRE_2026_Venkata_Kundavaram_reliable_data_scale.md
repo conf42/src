@@ -1,6 +1,6 @@
 # Reliable Data at Scale: ETL vs. Unified Platforms in Modern SRE
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Venkata Kundavaram](https://www.conf42.com/speaker_Venkata_Kundavaram) (IT DEVELOPMENT MANAGER @ GOODWILL EASTER SEALS MINNESOTA). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Venkata_Kundavaram_reliable_data_scale
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Venkata Kundavaram](https://www.conf42.com/speaker_Venkata_Kundavaram) (IT DEVELOPMENT MANAGER @ GOODWILL EASTER SEALS MINNESOTA), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Venkata_Kundavaram_reliable_data_scale
 
 Video: https://www.youtube.com/watch?v=-MhyxxJeIjE
 
@@ -13,6 +13,10 @@ Drawing on structured research across peer-reviewed literature and industry repo
 In contrast, unified data platforms built on distributed, horizontally scalable architectures better support continuous ingestion, real-time analytics, and diverse data types. Their integrated approach enhances observability, governance, and fault tolerance, though often with greater operational complexity and investment.
 
 The session concludes with practical decision frameworks based on scale, reliability targets, integration needs, and total cost of ownership, equipping SRE leaders to align data architecture choices with service reliability and long-term growth objectives.
+
+## How to cite this talk
+
+Venkata Kundavaram, "Reliable Data at Scale: ETL vs. Unified Platforms in Modern SRE", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Venkata_Kundavaram_reliable_data_scale
 
 ## Transcript
 

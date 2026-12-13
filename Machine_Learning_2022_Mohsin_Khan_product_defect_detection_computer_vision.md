@@ -1,6 +1,6 @@
 # Serverless Architecture for Product Defect Detection Using Computer Vision
 
-A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Mohsin Khan](https://www.conf42.com/speaker_Mohsin_Khan) (Solutions Architect @ AWS). Page: https://www.conf42.com/Machine_Learning_2022_Mohsin_Khan_product_defect_detection_computer_vision
+A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Mohsin Khan](https://www.conf42.com/speaker_Mohsin_Khan) (Solutions Architect @ AWS), May 19 2022. Page: https://www.conf42.com/Machine_Learning_2022_Mohsin_Khan_product_defect_detection_computer_vision
 
 Video: https://www.youtube.com/watch?v=DGajwPBwyC4
 
@@ -23,6 +23,10 @@ This session will walk through Amazon Lookout for Vision, and how it can be inte
 - In this demo, we're going to simulate the process of a camera taking images and then uploading them to Amazon S three. From there which triggers the step functions which will detect whether that image is defective or normal. And based on that it's going to show the results as well as send email notifications.
 
 - Now moving on to the lookout provision dashboard in quicksight. Allows you to create a number of visualizations like bar charts, pie charts, line charts. Also supports edge inferencing. There are a few more resources blog posts that you can also review.
+
+## How to cite this talk
+
+Mohsin Khan, "Serverless Architecture for Product Defect Detection Using Computer Vision", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Mohsin_Khan_product_defect_detection_computer_vision
 
 ## Transcript
 

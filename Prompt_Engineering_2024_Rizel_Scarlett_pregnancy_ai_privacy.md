@@ -1,12 +1,16 @@
 # How I Prompted AI to Build a Pregnancy App I Could Trust
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Rizel Scarlett](https://www.conf42.com/speaker_Rizel_Scarlett) (Staff Developer Advocate @ TBD (Block)). Page: https://www.conf42.com/Prompt_Engineering_2024_Rizel_Scarlett_pregnancy_ai_privacy
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Rizel Scarlett](https://www.conf42.com/speaker_Rizel_Scarlett) (Staff Developer Advocate @ TBD (Block)), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Rizel_Scarlett_pregnancy_ai_privacy
 
 Video: https://www.youtube.com/watch?v=UTvxLEIWEpM
 
 ## Abstract
 
 Tired of pregnancy apps selling out your privacy? Join me to discover how I used AI to build a truly secure maternal health app. Learn about privacy pitfalls, AI-guided development, and open-source tools that put moms in control.
+
+## How to cite this talk
+
+Rizel Scarlett, "How I Prompted AI to Build a Pregnancy App I Could Trust", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Rizel_Scarlett_pregnancy_ai_privacy
 
 ## Transcript
 

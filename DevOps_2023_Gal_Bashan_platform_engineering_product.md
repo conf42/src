@@ -1,6 +1,6 @@
 # Platform Engineering is all about product
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Gal Bashan](https://www.conf42.com/speaker_Gal_Bashan) (Head of Engineering @ Cisco). Page: https://www.conf42.com/DevOps_2023_Gal_Bashan_platform_engineering_product
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Gal Bashan](https://www.conf42.com/speaker_Gal_Bashan) (Head of Engineering @ Cisco), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Gal_Bashan_platform_engineering_product
 
 Video: https://www.youtube.com/watch?v=EWRQS_hrwb8
 
@@ -25,6 +25,10 @@ In this session you will learn:
 - The takeaway here is that agile is still valid. Even when we're building a platform and not a user facing product. We should always build an MVP and let the user try it before building the next has.
 
 - In order to build a good IDP, we need to first validate the problems that our developers have. Because it is a product, we should have a product manager that leads it and makes sure that it is valuable and for our internal users. This product manager has to be measured against the success criteria.
+
+## How to cite this talk
+
+Gal Bashan, "Platform Engineering is all about product", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Gal_Bashan_platform_engineering_product
 
 ## Transcript
 

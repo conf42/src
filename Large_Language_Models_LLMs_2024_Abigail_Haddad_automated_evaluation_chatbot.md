@@ -1,6 +1,6 @@
 # Automated Evaluation for your RAG Chatbot or Other Generative Tool
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Abigail Haddad](https://www.conf42.com/speaker_Abigail_Haddad) (Lead Data Scientist @ Capital Technology Group). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Abigail_Haddad_automated_evaluation_chatbot
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Abigail Haddad](https://www.conf42.com/speaker_Abigail_Haddad) (Lead Data Scientist @ Capital Technology Group), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Abigail_Haddad_automated_evaluation_chatbot
 
 Video: https://www.youtube.com/watch?v=OikG1kjbvP0
 
@@ -17,6 +17,10 @@ Retrieval Augmented Generation (RAG) chatbots and other generative tools that yo
 - We test to make sure that our tools are doing what we want them to do. With generative AI, like with a chatbot, we're not talking about a classification model. How can we assess that? There are a few options which I'll go through.
 
 - You can write a specific test for what you're looking for and let your LLM or an LLM do your evaluation for you. It's not a substitute for doing user testing, but it can complement it. You're also going to want more flexible testing that can be done on the fly with new questions.
+
+## How to cite this talk
+
+Abigail Haddad, "Automated Evaluation for your RAG Chatbot or Other Generative Tool", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Abigail_Haddad_automated_evaluation_chatbot
 
 ## Transcript
 

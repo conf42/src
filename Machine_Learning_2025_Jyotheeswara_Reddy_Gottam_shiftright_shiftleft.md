@@ -1,6 +1,6 @@
 # Convergent Quality Engineering: Integrating Shift-Left and Shift-Right Testing for Enhanced Software Resilience
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Jyotheeswara Reddy Gottam](https://www.conf42.com/speaker_Jyotheeswara_Reddy_Gottam) (Senior Software Engineer @ Walmart Global Tech). Page: https://www.conf42.com/Machine_Learning_2025_Jyotheeswara_Reddy_Gottam_shiftright_shiftleft
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Jyotheeswara Reddy Gottam](https://www.conf42.com/speaker_Jyotheeswara_Reddy_Gottam) (Senior Software Engineer @ Walmart Global Tech), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Jyotheeswara_Reddy_Gottam_shiftright_shiftleft
 
 Video: https://www.youtube.com/watch?v=dB-3w-n4el4
 
@@ -10,6 +10,10 @@ In today’s fast-paced software development environment, organizations face a s
 Based on empirical data from sectors such as financial services, healthcare, and technology, I will demonstrate how this integrated approach reduces defect escape rates, accelerates time-to-detection, and lowers incident frequencies compared to traditional models. The framework incorporates AI-augmented test automation to minimize test maintenance overhead, chaos engineering techniques to identify resilience gaps, and advanced observability tools for deeper insights into production behavior.
 The talk will address key implementation challenges, including the need for cultural transformation, strategies for seamless toolchain integration, and a phased adoption model that delivers incremental value while moving towards full quality integration. Through case studies, I’ll show how T-shaped quality professionals with cross-functional expertise lead to better stakeholder satisfaction scores across development, operations, and business teams.
 Attendees will walk away with actionable strategies for transitioning from fragmented testing practices to a holistic quality engineering approach that enhances software resilience and accelerates time-to-market. This presentation offers a blueprint for aligning quality initiatives with digital transformation goals, breaking down traditional silos, and fostering continuous improvement across the software development lifecycle.
+
+## How to cite this talk
+
+Jyotheeswara Reddy Gottam, "Convergent Quality Engineering: Integrating Shift-Left and Shift-Right Testing for Enhanced Software Resilience", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Jyotheeswara_Reddy_Gottam_shiftright_shiftleft
 
 ## Transcript
 

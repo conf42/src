@@ -1,12 +1,16 @@
 # Streamlining API Governance: Kubernetes Native API Management
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Pubudu Gunatilaka](https://www.conf42.com/speaker_Pubudu_Gunatilaka) (Senior Technical Lead @ WSO2). Page: https://www.conf42.com/Kube_Native_2024_Pubudu_Gunatilaka_api_governance_kubernetes_api_management
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Pubudu Gunatilaka](https://www.conf42.com/speaker_Pubudu_Gunatilaka) (Senior Technical Lead @ WSO2), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Pubudu_Gunatilaka_api_governance_kubernetes_api_management
 
 Video: https://www.youtube.com/watch?v=m-C2dFqRIzw
 
 ## Abstract
 
 This talk explores how the Kubernetes Gateway API bridges the gap between traditional API management and Kubernetes. It covers the challenges, opportunities, and benefits of using Kubernetes for API management, driving digital innovation. Ideal for developers, architects, and tech enthusiasts.
+
+## How to cite this talk
+
+Pubudu Gunatilaka, "Streamlining API Governance: Kubernetes Native API Management", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Pubudu_Gunatilaka_api_governance_kubernetes_api_management
 
 ## Transcript
 

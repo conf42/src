@@ -1,6 +1,6 @@
 # Unleashing the Power of LLMs: Revolutionizing Marketing Strategies
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Venkata Sai Chaitanya Gatreddi](https://www.conf42.com/speaker_Venkata_Sai_Chaitanya_Gatreddi) (Growth and GTM advisor). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Venkata_Sai_Chaitanya_Gatreddi_revolutionizing_marketing_strategies
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Venkata Sai Chaitanya Gatreddi](https://www.conf42.com/speaker_Venkata_Sai_Chaitanya_Gatreddi) (Growth and GTM advisor), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Venkata_Sai_Chaitanya_Gatreddi_revolutionizing_marketing_strategies
 
 Video: https://www.youtube.com/watch?v=EG338xXr5JY
 
@@ -21,6 +21,10 @@ Take a journey across the past decade, experiencing the astonishing progress of 
 - With AI, I was able to crunch numbers, create formulas, create calculations. Tools like sheets, AI, which makes this job pretty easy. There are different use cases. It depends on how we look at it and how we probably look at building it into our workflows.
 
 - Getting a buy in where we say someone is using one wants to get an open source. Navigating the privacy regulations in the customer trust is key. If you have any questions, drop them in the comments.
+
+## How to cite this talk
+
+Venkata Sai Chaitanya Gatreddi, "Unleashing the Power of LLMs: Revolutionizing Marketing Strategies", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Venkata_Sai_Chaitanya_Gatreddi_revolutionizing_marketing_strategies
 
 ## Transcript
 

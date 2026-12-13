@@ -1,12 +1,16 @@
 # Designing for Failure using AWS: Resilient System Architectures
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sai Sahiti Nemalikanti](https://www.conf42.com/speaker_Sai_Sahiti_Nemalikanti) (Senior Software Engineer @ AWS). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sai_Sahiti_Nemalikanti_designing_failure_using
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sai Sahiti Nemalikanti](https://www.conf42.com/speaker_Sai_Sahiti_Nemalikanti) (Senior Software Engineer @ AWS), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sai_Sahiti_Nemalikanti_designing_failure_using
 
 Video: https://www.youtube.com/watch?v=kjpqRKTi0dg
 
 ## Abstract
 
 Failures are inevitable-how your AWS architecture handles them defines its success. Learn to design resilient, fault-tolerant systems using AWS best practices, from automated failover to chaos engineering. Discover how services like Auto Scaling and DynamoDB keep your applications running
+
+## How to cite this talk
+
+Sai Sahiti Nemalikanti, "Designing for Failure using AWS: Resilient System Architectures", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sai_Sahiti_Nemalikanti_designing_failure_using
 
 ## Transcript
 

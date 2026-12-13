@@ -1,6 +1,6 @@
 # Avoiding the death of SRE documents that matter
 
-A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Yury Nino](https://www.conf42.com/speaker_Yury_Nino) (Cloud Infrastructure Engineer @ Google). Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Yury_Nino_avoiding_dead_documents
+A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Yury Nino](https://www.conf42.com/speaker_Yury_Nino) (Cloud Infrastructure Engineer @ Google), May 4 2023. Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Yury_Nino_avoiding_dead_documents
 
 Video: https://www.youtube.com/watch?v=upRhNddddbA
 
@@ -19,6 +19,10 @@ SRE teams can prevent the decay of processes by creating high-quality documentat
 - SRE teams need to have a cohesive set of reliable, discoverable documentation to function effectively as a team. SRE teams invest in training materials and processes for new sres. Here are some recommendations from Google to keep documents.
 
 - Thank you so much for listening to this presentation. I really hope that it will be useful for you. Have a good day.
+
+## How to cite this talk
+
+Yury Nino, "Avoiding the death of SRE documents that matter", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Yury_Nino_avoiding_dead_documents
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # How to use Python to create better math lessons
 
-A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Jeronimo Medina Madruga](https://www.conf42.com/speaker_Jeronimo_Medina_Madruga) (IT Technician @ Universidade Federal de Pelotas). Page: https://www.conf42.com/Python_2022_Jeronimo_Medina_Madruga_create_better_math_lessons
+A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Jeronimo Medina Madruga](https://www.conf42.com/speaker_Jeronimo_Medina_Madruga) (IT Technician @ Universidade Federal de Pelotas), January 27 2022. Page: https://www.conf42.com/Python_2022_Jeronimo_Medina_Madruga_create_better_math_lessons
 
 Video: https://www.youtube.com/watch?v=cWaBtz7ihLg
 
@@ -23,6 +23,10 @@ Therefore, the idea is to pass on these lessons so that other educators can try 
 - Python is not only about the language. The ecosystem around of it has so many solutions that might help you, your class, your teachers, your community, to create better lessons. Most of the time you don't really have to create something new. You have to only understand what is the right kind of package.
 
 - The snake game isn't only about the snake game, it's about math. We have to create digital assets and make these content around of it. Every game has a lot of math concepts behind it. If we teach today as we learned yesterday, we are robbing students of these tomorrow.
+
+## How to cite this talk
+
+Jeronimo Medina Madruga, "How to use Python to create better math lessons", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Jeronimo_Medina_Madruga_create_better_math_lessons
 
 ## Transcript
 

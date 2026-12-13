@@ -1,12 +1,16 @@
 # Strategies for incorporating compliance into the product development process
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Kira Balabanova](https://www.conf42.com/speaker_Kira_Balabanova) (Product Lead @ Nebeus). Page: https://www.conf42.com/Incident_Management_2024_Kira_Balabanova_21_compliance_development_process
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Kira Balabanova](https://www.conf42.com/speaker_Kira_Balabanova) (Product Lead @ Nebeus), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Kira_Balabanova_21_compliance_development_process
 
 Video: https://www.youtube.com/watch?v=JC6yecugCL8
 
 ## Abstract
 
 In highly regulated industries like finance, ensuring product compliance is crucial. Minimize risk by involving the Compliance team early in development, including them in demo sessions, tracking their requests in systems like Jira, and regularly reviewing the product from a compliance standpoint.
+
+## How to cite this talk
+
+Kira Balabanova, "Strategies for incorporating compliance into the product development process", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Kira_Balabanova_21_compliance_development_process
 
 ## Transcript
 

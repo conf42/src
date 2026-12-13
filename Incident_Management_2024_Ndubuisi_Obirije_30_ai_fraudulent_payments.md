@@ -1,12 +1,16 @@
 # Impact of AI in detecting and monitoring fraudulent payments from social engineering
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Ndubuisi Obirije](https://www.conf42.com/speaker_Ndubuisi_Obirije) (Co-Founder & CTO @ Afriex). Page: https://www.conf42.com/Incident_Management_2024_Ndubuisi_Obirije_30_ai_fraudulent_payments
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Ndubuisi Obirije](https://www.conf42.com/speaker_Ndubuisi_Obirije) (Co-Founder & CTO @ Afriex), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Ndubuisi_Obirije_30_ai_fraudulent_payments
 
 Video: https://www.youtube.com/watch?v=rWQ-3-l2OMA
 
 ## Abstract
 
 Social engineering fraud is on the rise, but AI is fighting back. Machine learning algorithms analyze data to detect patterns of fraudulent behavior, protecting us from scams. Learn how AI is revolutionizing fraud detection and prevention.
+
+## How to cite this talk
+
+Ndubuisi Obirije, "Impact of AI in detecting and monitoring fraudulent payments from social engineering", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Ndubuisi_Obirije_30_ai_fraudulent_payments
 
 ## Transcript
 

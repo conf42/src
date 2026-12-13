@@ -1,6 +1,6 @@
 # Normalizing Chaos: A Cloud Architecture for Embracing Failover
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Ryan Guest](https://www.conf42.com/speaker_Ryan_Guest) (Software Architect @ Salesforce). Page: https://www.conf42.com/Chaos_Engineering_2021_Ryan_Guest_cloud_architecture_embracing_failover
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Ryan Guest](https://www.conf42.com/speaker_Ryan_Guest) (Software Architect @ Salesforce), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Ryan_Guest_cloud_architecture_embracing_failover
 
 Video: https://www.youtube.com/watch?v=gxV9dtM6FgE
 
@@ -25,6 +25,10 @@ I'll dig into an architecture where we are able to artificially inject chaos as 
 - Given those challenges in running a large scale cloud operation, I think it's easy for engineers to fall into the firefighter mentality. If you're always trying to keep things up and fighting fires, it can sometimes hurt innovation and product growth. So I want to show you how our architecture evolved to get there right.
 
 - It's not good for is if your data changes often. You really want something where changes don't happen that often. Similar to that, if you value performance over reliability, this isn't the protocol for you. Like all engineering decisions, you consider those trade offs and look at what's the best.
+
+## How to cite this talk
+
+Ryan Guest, "Normalizing Chaos: A Cloud Architecture for Embracing Failover", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Ryan_Guest_cloud_architecture_embracing_failover
 
 ## Transcript
 

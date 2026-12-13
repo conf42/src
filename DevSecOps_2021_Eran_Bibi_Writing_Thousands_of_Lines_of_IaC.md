@@ -1,6 +1,6 @@
 # Lessons Learned from Writing Thousands of Lines of IaC
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Eran Bibi](https://www.conf42.com/speaker_Eran_Bibi) (CPO @ Firefly). Page: https://www.conf42.com/DevSecOps_2021_Eran_Bibi_Writing_Thousands_of_Lines_of_IaC
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Eran Bibi](https://www.conf42.com/speaker_Eran_Bibi) (CPO @ Firefly), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Eran_Bibi_Writing_Thousands_of_Lines_of_IaC
 
 Video: https://www.youtube.com/watch?v=29Sbt3Jg2Hk
 
@@ -19,6 +19,10 @@ This will be demonstrated through a real-world example of deploying a single-ten
 - My next few tips will be regarding terraform state file. State file is the persistent way to keep the current state of the cloud. Use data form data block to get information out of cloud provider APIs.
 
 - My next tip for you is don't bypass the infrastructure as code pipeline. Even if you will put those safety measurement and try to do everything for education and behavioral change in your team, you need to make sure that you are monitoring for infrastructure drift.
+
+## How to cite this talk
+
+Eran Bibi, "Lessons Learned from Writing Thousands of Lines of IaC", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Eran_Bibi_Writing_Thousands_of_Lines_of_IaC
 
 ## Transcript
 

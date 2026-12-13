@@ -1,6 +1,6 @@
 # How to keep your startup’s cloud secure when your security team is just you
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Ryder Damen](https://www.conf42.com/speaker_Ryder_Damen) (DevOps Engineer @ Indeni Cloudrail). Page: https://www.conf42.com/DevSecOps_2021_Ryder_Damen_keep_your_startups_cloud_secure_solo
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Ryder Damen](https://www.conf42.com/speaker_Ryder_Damen) (DevOps Engineer @ Indeni Cloudrail), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Ryder_Damen_keep_your_startups_cloud_secure_solo
 
 Video: https://www.youtube.com/watch?v=FyoW5nct3mQ
 
@@ -27,6 +27,10 @@ At the end of the talk, you’ll have a clear understanding of the landscape of 
 - First, implement infrastructure as code and configuration management. You can also incorporate infrastructure vulnerability scanning tools. An infrastructureulnerability scanning tool identifies issues before they're going into production. Consider initial implementing.
 
 - Other security is pretty much anything that's not application or infrastructure. Get involved with some SoC security tools. Use managed services wherever possible. Use infrastructure as code. And finally shift some of the other responsibilities onto the engineers.
+
+## How to cite this talk
+
+Ryder Damen, "How to keep your startup’s cloud secure when your security team is just you", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Ryder_Damen_keep_your_startups_cloud_secure_solo
 
 ## Transcript
 

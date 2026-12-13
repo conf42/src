@@ -1,6 +1,6 @@
 # From idea to production: Automate your machine learning workflows with pipelines
 
-A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Antje Barth](https://www.conf42.com/speaker_Antje_Barth) (Senior Developer Advocate - AI & ML @ Amazon Web Services). Page: https://www.conf42.com/Machine_Learning_2021_Antje_Barth_Automate_workflows_pipelines
+A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Antje Barth](https://www.conf42.com/speaker_Antje_Barth) (Senior Developer Advocate - AI & ML @ Amazon Web Services), July 29 2021. Page: https://www.conf42.com/Machine_Learning_2021_Antje_Barth_Automate_workflows_pipelines
 
 Video: https://www.youtube.com/watch?v=dTP4J0GcXxg
 
@@ -29,6 +29,10 @@ In this session, I show you how to create, automate, and manage machine learning
 - Pipelines runs Sagemaker projects helps you to set up all of the automation needed in the AWS account to build a continuous integration, continuous deployed workflow. Let me walk you through the steps here.
 
 - All right, so let me show you how this automation works. Projects integrate with the developer tools and has this automation built in. This template is also set up to have a two phase deployed. Phase one is deploying in a staging environment, and second stage is deploying into a production environment.
+
+## How to cite this talk
+
+Antje Barth, "From idea to production: Automate your machine learning workflows with pipelines", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Antje_Barth_Automate_workflows_pipelines
 
 ## Transcript
 

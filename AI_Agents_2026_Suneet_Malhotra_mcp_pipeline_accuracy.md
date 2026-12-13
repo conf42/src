@@ -1,6 +1,6 @@
 # Less Theater, More Engineering: A Production Claude Code + MCP Agent Pipeline at 80% Accuracy
 
-A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Suneet Malhotra](https://www.conf42.com/speaker_Suneet_Malhotra) (Senior Manager, Test Engineering @ Motorola Solutions). Page: https://www.conf42.com/AI_Agents_2026_Suneet_Malhotra_mcp_pipeline_accuracy
+A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Suneet Malhotra](https://www.conf42.com/speaker_Suneet_Malhotra) (Senior Manager, Test Engineering @ Motorola Solutions), September 24 2026. Page: https://www.conf42.com/AI_Agents_2026_Suneet_Malhotra_mcp_pipeline_accuracy
 
 Video: https://www.youtube.com/watch?v=P22u-_LDTXM
 
@@ -15,6 +15,10 @@ Five lessons that earned scars: don't ask the model to do deterministic work —
 The takeaway: ~80% of generated automation runs the intended scenario without post-generation edits. The cheap-fail-to-expensive-fail ratio after guardrails is 4:1 (was 1:1 without). That ratio is the year of work behind this talk.
 
 Attendees leave with: a reference architecture for production agent orchestration, MCP integration patterns, a failure-mode catalog, and a 30/60/90-day adoption plan.
+
+## How to cite this talk
+
+Suneet Malhotra, "Less Theater, More Engineering: A Production Claude Code + MCP Agent Pipeline at 80% Accuracy", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Suneet_Malhotra_mcp_pipeline_accuracy
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Optimizing Data Pipelines with Azure Data Factory: Enhancing Efficiency and Reducing Maintenance Costs
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Lokeshkumar Madabathula](https://www.conf42.com/speaker_Lokeshkumar_Madabathula) (Lead Data Scientist/Data Engineer at Webilent Technology Inc.). Page: https://www.conf42.com/Machine_Learning_2025_Lokeshkumar_Madabathula_maintenance_azure_efficiency
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Lokeshkumar Madabathula](https://www.conf42.com/speaker_Lokeshkumar_Madabathula) (Lead Data Scientist/Data Engineer at Webilent Technology Inc.), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Lokeshkumar_Madabathula_maintenance_azure_efficiency
 
 Video: https://www.youtube.com/watch?v=T4GaIhpzNtw
 
 ## Abstract
 
 Unlock Azure Data Factory’s potential! Streamline data orchestration, reduce maintenance costs, and speed up development. Learn best practices for automation, optimization, and error handling—empowering your business to scale efficiently and stay ahead in a data-driven world!
+
+## How to cite this talk
+
+Lokeshkumar Madabathula, "Optimizing Data Pipelines with Azure Data Factory: Enhancing Efficiency and Reducing Maintenance Costs", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Lokeshkumar_Madabathula_maintenance_azure_efficiency
 
 ## Transcript
 

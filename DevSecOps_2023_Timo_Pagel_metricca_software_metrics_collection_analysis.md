@@ -1,6 +1,6 @@
 # MetricCA: Revolutionizing Software Security Metrics Collection & Analysis
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Timo Pagel](https://www.conf42.com/speaker_Timo_Pagel) (Project Leader and Project Collaborator @ OWASP). Page: https://www.conf42.com/DevSecOps_2023_Timo_Pagel_metricca_software_metrics_collection_analysis
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Timo Pagel](https://www.conf42.com/speaker_Timo_Pagel) (Project Leader and Project Collaborator @ OWASP), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Timo_Pagel_metricca_software_metrics_collection_analysis
 
 Video: https://www.youtube.com/watch?v=VQqepKa4Dis
 
@@ -11,6 +11,10 @@ Discover MetricCA: Our innovative solution automates software security metrics c
 ## Key takeaways
 
 - Timo Pagl: How do we automate devsecops assessments? The solution is Metrica. In Metricca we have manual assessments and automatic assessments. How can you enhance your security through DevOps strategies?
+
+## How to cite this talk
+
+Timo Pagel, "MetricCA: Revolutionizing Software Security Metrics Collection & Analysis", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Timo_Pagel_metricca_software_metrics_collection_analysis
 
 ## Transcript
 

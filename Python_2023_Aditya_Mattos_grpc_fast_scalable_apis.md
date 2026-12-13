@@ -1,6 +1,6 @@
 # gRPC in Python. Build fast scalable APIs for your services
 
-A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Aditya Mattos](https://www.conf42.com/speaker_Aditya_Mattos) (Staff Software Developer @ Kandji). Page: https://www.conf42.com/Python_2023_Aditya_Mattos_grpc_fast_scalable_apis
+A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Aditya Mattos](https://www.conf42.com/speaker_Aditya_Mattos) (Staff Software Developer @ Kandji), March 9 2023. Page: https://www.conf42.com/Python_2023_Aditya_Mattos_grpc_fast_scalable_apis
 
 Video: https://www.youtube.com/watch?v=kN1uhKzGsyY
 
@@ -21,6 +21,10 @@ gRPC, an RPC framework developed by Google, allows you to build fast scalable AP
 - Now that we have the server up and running, let's take a look at defining our GRPC client. The greeter stub is basically just a way to let the client know what methods it can call. Let's call it and see if it works. This project is available on GitHub.
 
 - GrPC allows apps to interact with incoming or outgoing GrPC calls. Unlike middleware, GRP interceptors can be on both the client as well as the server. Common use cases for interceptors are for logging, monitoring, authentication, validation. Now let's take a look at how we could services front ends using GrPC.
+
+## How to cite this talk
+
+Aditya Mattos, "gRPC in Python. Build fast scalable APIs for your services", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Aditya_Mattos_grpc_fast_scalable_apis
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Flux or ArgoCD, which one to choose ?
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Ismael Hommani](https://www.conf42.com/speaker_Ismael_Hommani) (Cloud Native Developer & GDE & Manager & Podcast Host @ WeScale) and [Clement Loiselet](https://www.conf42.com/speaker_Clement_Loiselet) (DevOps Engineer @ WeScale). Page: https://www.conf42.com/DevOps_2023_Ismael_Hommani_Clement_Loiselet_flux_argocd
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Ismael Hommani](https://www.conf42.com/speaker_Ismael_Hommani) (Cloud Native Developer & GDE & Manager & Podcast Host @ WeScale) and [Clement Loiselet](https://www.conf42.com/speaker_Clement_Loiselet) (DevOps Engineer @ WeScale), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Ismael_Hommani_Clement_Loiselet_flux_argocd
 
 Video: https://www.youtube.com/watch?v=IDIzO55Mz5g
 
@@ -25,6 +25,10 @@ GitOps pattern has taken a next dimension in term of adoption with the rise of F
 - ArgoCd is quite easy to install using standard Kubernetes tools. To configure, it is a little bit more complex since its customer source has a lot of options that will modify its behavior. But that can be simplified when you're using the web UI provided with AgoCD.
 
 - Both angle CD and flux would handle a medium sized cluster of 200 deployments. In terms of deployment speed, both ArgoCD and Flux are fast. ArgOCD is a better tool if you want to protect your production. Two recap OCD will be better suited for you.
+
+## How to cite this talk
+
+Ismael Hommani and Clement Loiselet, "Flux or ArgoCD, which one to choose ?", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Ismael_Hommani_Clement_Loiselet_flux_argocd
 
 ## Transcript
 

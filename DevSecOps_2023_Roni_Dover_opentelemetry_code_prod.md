@@ -1,6 +1,6 @@
 # Coding with the lights ON - OpenTelemetry from code to prod
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Roni Dover](https://www.conf42.com/speaker_Roni_Dover) (Co-Founder & CTO @ Digma). Page: https://www.conf42.com/DevSecOps_2023_Roni_Dover_opentelemetry_code_prod
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Roni Dover](https://www.conf42.com/speaker_Roni_Dover) (Co-Founder & CTO @ Digma), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Roni_Dover_opentelemetry_code_prod
 
 Video: https://www.youtube.com/watch?v=cHNmUU4bjYU
 
@@ -23,6 +23,10 @@ Observability can be about more than pretty dashboards, it can be a powerful too
 - A closer inspection of the anatomy of a request or what is happening when my code gets handled shows me that there were a lot of issues just hiding behind the scenes. They're not very complex, and you can detect them just by looking at a single trace. The name of this methodology is continuous feedback.
 
 - Digma collects open telemetry data and analyze it and then show it back to you based on the analysis that it performs. Instead of looking at or sifting through a lot of traces and logs and metrics, we're doing that automatically in bringing that data to us. The project is still under development and would benefit from developer feedback.
+
+## How to cite this talk
+
+Roni Dover, "Coding with the lights ON - OpenTelemetry from code to prod", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Roni_Dover_opentelemetry_code_prod
 
 ## Transcript
 

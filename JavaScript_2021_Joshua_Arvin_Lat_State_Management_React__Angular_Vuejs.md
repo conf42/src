@@ -1,6 +1,6 @@
 # Pragmatic State Management in React, Angular, and Vue.js Applications
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs). Page: https://www.conf42.com/JavaScript_2021_Joshua_Arvin_Lat_State_Management_React__Angular_Vuejs
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Joshua_Arvin_Lat_State_Management_React__Angular_Vuejs
 
 Video: https://www.youtube.com/watch?v=CI2224SyEZ4
 
@@ -21,6 +21,10 @@ Here, we will bridge the gap between reality and expectations especially on what
 - When you have a more complex setup, it will take more time to build it. If you have more developers in your team, you need to manage everyone's time. Do we want more magic or do we want less magic?
 
 - Don't use your real projects as a playground. Create a small pet project, or maybe create your own personal website. Use that as your pet project where you would try out these tools. Do your learning in a different environment where you can write messy code.
+
+## How to cite this talk
+
+Joshua Arvin Lat, "Pragmatic State Management in React, Angular, and Vue.js Applications", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Joshua_Arvin_Lat_State_Management_React__Angular_Vuejs
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Building Self-Healing CI/CD Pipelines with Tekton and ArgoCD: A GitOps-native Approach to Resilience
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Srinivas Pagadala Sekar](https://www.conf42.com/speaker_Srinivas_Pagadala_Sekar) (Senior Site Reliability Manager @ Karsun Solutions). Page: https://www.conf42.com/DevOps_2026_Srinivas_Pagadala_Sekar_gitops_resilience_automation
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Srinivas Pagadala Sekar](https://www.conf42.com/speaker_Srinivas_Pagadala_Sekar) (Senior Site Reliability Manager @ Karsun Solutions), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Srinivas_Pagadala_Sekar_gitops_resilience_automation
 
 Video: https://www.youtube.com/watch?v=LY48sTwSz1w
 
 ## Abstract
 
 Discover how to architect resilient CI/CD pipelines using Tekton and ArgoCD. This session presents a GitOps-native approach to self-healing deployments, combining observability, automation, and AI to drive reliability at scale across modern Kubernetes platforms.
+
+## How to cite this talk
+
+Srinivas Pagadala Sekar, "Building Self-Healing CI/CD Pipelines with Tekton and ArgoCD: A GitOps-native Approach to Resilience", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Srinivas_Pagadala_Sekar_gitops_resilience_automation
 
 ## Transcript
 

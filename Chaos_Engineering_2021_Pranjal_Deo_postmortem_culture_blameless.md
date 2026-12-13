@@ -1,6 +1,6 @@
 # Blameless Postmortem Culture
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Pranjal Deo](https://www.conf42.com/speaker_Pranjal_Deo) (Engineering Program Manager @ Google). Page: https://www.conf42.com/Chaos_Engineering_2021_Pranjal_Deo_postmortem_culture_blameless
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Pranjal Deo](https://www.conf42.com/speaker_Pranjal_Deo) (Engineering Program Manager @ Google), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Pranjal_Deo_postmortem_culture_blameless
 
 Video: https://www.youtube.com/watch?v=6bAqj6B4m-Q
 
@@ -55,6 +55,10 @@ These two practices seem to contradict each other, but is there a way to achieve
 - The next big stretch goal could be creation of tools to aggregate these postmortems and identify common themes and break for improvement across product boundaries. Without intentional nurturing, any sort of culture can ultimately fizzle out.
 
 - The cost of failure is education. Focus on these system, not the people. Keep your postmortems blameless. When written well, acted upon and widely shared. Can be a very effective tool for driving positive cultural changes.
+
+## How to cite this talk
+
+Pranjal Deo, "Blameless Postmortem Culture", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Pranjal_Deo_postmortem_culture_blameless
 
 ## Transcript
 

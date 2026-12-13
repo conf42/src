@@ -1,6 +1,6 @@
 # Transforming Population Health with Predictive BI, Risk Stratification & Geospatial Insights
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Satya Manesh Veerapaneni](https://www.conf42.com/speaker_Satya_Manesh_Veerapaneni) (Senior Business Intelligence Consultant @ Dazzlon). Page: https://www.conf42.com/Machine_Learning_2025_Satya_Manesh_Veerapaneni_predictive_bi_health
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Satya Manesh Veerapaneni](https://www.conf42.com/speaker_Satya_Manesh_Veerapaneni) (Senior Business Intelligence Consultant @ Dazzlon), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Satya_Manesh_Veerapaneni_predictive_bi_health
 
 Video: https://www.youtube.com/watch?v=S-eF3weiyMA
 
@@ -25,6 +25,10 @@ This session highlights recent advancements in PHM analytics, featuring case stu
 Attendees will gain actionable strategies to:
 - Optimize **preventive care** delivery - Address **healthcare disparities** - Drive improved **population health outcomes**
 By leveraging the power of data and AI, healthcare organizations can transform patient care, reduce costs, and advance equity at scale.
+
+## How to cite this talk
+
+Satya Manesh Veerapaneni, "Transforming Population Health with Predictive BI, Risk Stratification & Geospatial Insights", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Satya_Manesh_Veerapaneni_predictive_bi_health
 
 ## Transcript
 

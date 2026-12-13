@@ -1,12 +1,16 @@
 # Serverless Workflow Orchestration on AWS
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Bharat Vishal Tiwary](https://www.conf42.com/speaker_Bharat_Vishal_Tiwary) (Software Development Engineer @ Amazon). Page: https://www.conf42.com/DevOps_2025_Bharat_Vishal_Tiwary_aws_serverless_workflow
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Bharat Vishal Tiwary](https://www.conf42.com/speaker_Bharat_Vishal_Tiwary) (Software Development Engineer @ Amazon), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Bharat_Vishal_Tiwary_aws_serverless_workflow
 
 Video: https://www.youtube.com/watch?v=0hCOhzauffo
 
 ## Abstract
 
 The talk will cover micro-service orchestration, focusing on designing systems for performance and scalability. We’ll discuss best practices for developing complex workflows with tools like AWS Step Functions and Lambda. Join me in unlocking the potential of serverless workflow orchestration.
+
+## How to cite this talk
+
+Bharat Vishal Tiwary, "Serverless Workflow Orchestration on AWS", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Bharat_Vishal_Tiwary_aws_serverless_workflow
 
 ## Transcript
 

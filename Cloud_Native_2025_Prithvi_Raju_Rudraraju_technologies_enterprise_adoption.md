@@ -1,12 +1,16 @@
 # Mastering Cloud Native Technologies: Enabling Scalable Data Analytics for Enterprise Success
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Prithvi Raju Rudraraju](https://www.conf42.com/speaker_Prithvi_Raju_Rudraraju) (SAP ABAP/BW/HANA Consultant @ IT America). Page: https://www.conf42.com/Cloud_Native_2025_Prithvi_Raju_Rudraraju_technologies_enterprise_adoption
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Prithvi Raju Rudraraju](https://www.conf42.com/speaker_Prithvi_Raju_Rudraraju) (SAP ABAP/BW/HANA Consultant @ IT America), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Prithvi_Raju_Rudraraju_technologies_enterprise_adoption
 
 Video: https://www.youtube.com/watch?v=6C5TgMOtgHA
 
 ## Abstract
 
 Unlock the power of cloud-native tech to supercharge your enterprise data analytics! Discover how IaaS, PaaS, and SaaS fuel real-time insights, boost efficiency, and integrate AI/ML for a competitive edge. Get actionable strategies for scalable success. Don’t miss out!
+
+## How to cite this talk
+
+Prithvi Raju Rudraraju, "Mastering Cloud Native Technologies: Enabling Scalable Data Analytics for Enterprise Success", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Prithvi_Raju_Rudraraju_technologies_enterprise_adoption
 
 ## Transcript
 

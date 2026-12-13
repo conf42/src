@@ -1,6 +1,6 @@
 # E2E ML Platform on Kubernetes with just a few clicks
 
-A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Mofizur Rahman](https://www.conf42.com/speaker_Mofizur_Rahman) (Developer Advocate @ IBM). Page: https://www.conf42.com/Machine_Learning_2021_Mofizur_Rahman_E2E_ML_Platform_Kubernetes
+A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Mofizur Rahman](https://www.conf42.com/speaker_Mofizur_Rahman) (Developer Advocate @ IBM), July 29 2021. Page: https://www.conf42.com/Machine_Learning_2021_Mofizur_Rahman_E2E_ML_Platform_Kubernetes
 
 Video: https://www.youtube.com/watch?v=OpH5wM4WGTY
 
@@ -27,6 +27,10 @@ To help alleviate some of these deployment woes the Kubernetes Kubeflow Operator
 - Qflow uses app id as authentication mechanism. You can define your pipelines using a Python DSL. On the same kubernetes cluster you could have multiple team members working simultaneously. In pipelines we can make use of those platforms to build our models in many ways.
 
 - Thank you so much for joining me in this session. Go to qflow. org to learn more about qflow and get started with Qflow. If you have any question to me, you can reach out to me at codes at any of the social media.
+
+## How to cite this talk
+
+Mofizur Rahman, "E2E ML Platform on Kubernetes with just a few clicks", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Mofizur_Rahman_E2E_ML_Platform_Kubernetes
 
 ## Transcript
 

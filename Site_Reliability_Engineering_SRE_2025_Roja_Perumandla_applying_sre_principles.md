@@ -1,12 +1,16 @@
 # Applying SRE Principles to SDOH: Building Resilient, Equitable Healthcare Systems
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Roja Perumandla](https://www.conf42.com/speaker_Roja_Perumandla) (Director- Professional Services & Client Success @ ZeOmega). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Roja_Perumandla_applying_sre_principles
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Roja Perumandla](https://www.conf42.com/speaker_Roja_Perumandla) (Director- Professional Services & Client Success @ ZeOmega), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Roja_Perumandla_applying_sre_principles
 
 Video: https://www.youtube.com/watch?v=ppb9QdfbvJ0
 
 ## Abstract
 
 Supercharge healthcare with SRE principles for Social Determinants of Health! Harness data, automate workflows, and drive impactful outcomes. Discover proven tactics to cut ER visits, boost care coordination, and bridge health equity gaps—revolutionize your approach now! ​​
+
+## How to cite this talk
+
+Roja Perumandla, "Applying SRE Principles to SDOH: Building Resilient, Equitable Healthcare Systems", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Roja_Perumandla_applying_sre_principles
 
 ## Transcript
 

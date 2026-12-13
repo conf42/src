@@ -1,6 +1,6 @@
 # Keys or Certs for SSH Access? Why should I care?
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Allen Vailliencourt](https://www.conf42.com/speaker_Allen_Vailliencourt) (Solutions Engineer @ Teleport). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Allen_Vailliencourt_Keys_Certs_SSH_Access
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Allen Vailliencourt](https://www.conf42.com/speaker_Allen_Vailliencourt) (Solutions Engineer @ Teleport), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Allen_Vailliencourt_Keys_Certs_SSH_Access
 
 Video: https://www.youtube.com/watch?v=HSsyT7kI3EM
 
@@ -27,6 +27,10 @@ This talk will go over the pros and cons of using keys vs certificates and how t
 -  demo shows how to use SSH certificates without using standard username passwords or a public private key. This is a demo repo, this is not something you want to run in production. It's designed to help you understand how SSH certificates work in a little bit more detail.
 
 - On top of that, we are hiring. If you're interested in working for a series B funded, fast growing startup, love to have you apply with the link there. 100 employees, we're fully distributed working on open source. Anyways, that's all I've got today.
+
+## How to cite this talk
+
+Allen Vailliencourt, "Keys or Certs for SSH Access? Why should I care?", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Allen_Vailliencourt_Keys_Certs_SSH_Access
 
 ## Transcript
 

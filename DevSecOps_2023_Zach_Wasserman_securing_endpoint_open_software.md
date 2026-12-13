@@ -1,6 +1,6 @@
 # Securing the endpoint with open software
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Zach Wasserman](https://www.conf42.com/speaker_Zach_Wasserman) (CTO @ Fleet Device Management). Page: https://www.conf42.com/DevSecOps_2023_Zach_Wasserman_securing_endpoint_open_software
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Zach Wasserman](https://www.conf42.com/speaker_Zach_Wasserman) (CTO @ Fleet Device Management), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Zach_Wasserman_securing_endpoint_open_software
 
 Video: https://www.youtube.com/watch?v=3RzT-Yk8Hzg
 
@@ -19,6 +19,10 @@ Endpoints are crucial for today's organizations. Join us to discover how osquery
 - Fleet is a system that allows us to package, deploy and manage OS query at scale. Fleet can run live queries, detect vulnerable software, detect compliance with organizational policies, and trigger automations. Everything that I'll talk about in this talk is available on the fully open source MIT license portion of fleet.
 
 - Fleet is typically deployed in AWS via terraform that fleet the organization provides. It can also really be deployed to any suitable infrastructure and suitable means. For OS query, the deployment essentially looks like generating the installation packages via the fleet control command line tool.
+
+## How to cite this talk
+
+Zach Wasserman, "Securing the endpoint with open software", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Zach_Wasserman_securing_endpoint_open_software
 
 ## Transcript
 

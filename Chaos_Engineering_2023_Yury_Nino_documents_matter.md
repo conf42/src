@@ -1,6 +1,6 @@
 # Why Chaos Engineering Documents Matter?
 
-A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Yury Nino](https://www.conf42.com/speaker_Yury_Nino) (Cloud Infrastructure Engineer @ Google). Page: https://www.conf42.com/Chaos_Engineering_2023_Yury_Nino_documents_matter
+A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Yury Nino](https://www.conf42.com/speaker_Yury_Nino) (Cloud Infrastructure Engineer @ Google), February 16 2023. Page: https://www.conf42.com/Chaos_Engineering_2023_Yury_Nino_documents_matter
 
 Video: https://www.youtube.com/watch?v=c8umhENDV6g
 
@@ -19,6 +19,10 @@ The software documentation is a key communication medium regarding the decisions
 - In the category of general, I have included team charters, production, readiness and technical designs before the chaos. After the chaos, our mission will document postmortems and reliability reports.
 
 - A policy is a guide to make decisions for achieving excellent outcomes. Playbooks contains instructions for verification, troubleshooting and escalation for each alert generated from network monitoring processes. Documents for after the chaos is a classic. As you know, I couldn't allow me to miss the postmortems.
+
+## How to cite this talk
+
+Yury Nino, "Why Chaos Engineering Documents Matter?", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Yury_Nino_documents_matter
 
 ## Transcript
 

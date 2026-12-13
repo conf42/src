@@ -1,12 +1,16 @@
 # Netrunner's Guide to AWS SES: Hacking Communication Barriers
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Dmytro Hlotenko](https://www.conf42.com/speaker_Dmytro_Hlotenko) (Cloud Engineer @ APA-IT Informations Technologie GmbH). Page: https://www.conf42.com/Cloud_Native_2025_Dmytro_Hlotenko_aws_communications_integration
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Dmytro Hlotenko](https://www.conf42.com/speaker_Dmytro_Hlotenko) (Cloud Engineer @ APA-IT Informations Technologie GmbH), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Dmytro_Hlotenko_aws_communications_integration
 
 Video: https://www.youtube.com/watch?v=MBQyAC9fDb4
 
 ## Abstract
 
 500,000+ emails daily. Real media tech insights. Communication that doesn't just send—it delivers. Reliably, with visibility and when you need it the most. By the person who powers and advocated AWS for the whole media giant of Austria.
+
+## How to cite this talk
+
+Dmytro Hlotenko, "Netrunner's Guide to AWS SES: Hacking Communication Barriers", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Dmytro_Hlotenko_aws_communications_integration
 
 ## Transcript
 

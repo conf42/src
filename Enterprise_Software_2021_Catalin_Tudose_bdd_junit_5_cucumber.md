@@ -1,6 +1,6 @@
 # BDD with JUnit 5 and Cucumber
 
-A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Catalin Tudose](https://www.conf42.com/speaker_Catalin_Tudose) (Java & Web Technologies Expert @ Luxoft). Page: https://www.conf42.com/Enterprise_Software_2021_Catalin_Tudose_bdd_junit_5_cucumber
+A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Catalin Tudose](https://www.conf42.com/speaker_Catalin_Tudose) (Java & Web Technologies Expert @ Luxoft), March 25 2021. Page: https://www.conf42.com/Enterprise_Software_2021_Catalin_Tudose_bdd_junit_5_cucumber
 
 Video: https://www.youtube.com/watch?v=6KXGJKx4WcM
 
@@ -23,6 +23,10 @@ This presentation will demonstrate the principles, practice, and benefits of Beh
 - The company follows a bonus policy depending on the passenger type and on the mileage. The scenarios for these parameterized features are known in cucumber as scenario outlines. These scenarios were transposed into methods. There is one to one correspondence between the columns and the parameters from here.
 
 - The demonstration introduced the BDD concept and the core cucumber facilities. Of course, there are more features and more capabilities of cucumber that are waiting to be discovered. See you in the next presentation.
+
+## How to cite this talk
+
+Catalin Tudose, "BDD with JUnit 5 and Cucumber", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Catalin_Tudose_bdd_junit_5_cucumber
 
 ## Transcript
 

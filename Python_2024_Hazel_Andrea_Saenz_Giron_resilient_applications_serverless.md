@@ -1,6 +1,6 @@
 # Building resilient applications - Implementing Hexagonal Architecture in Serverless Applications with Python
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Hazel Andrea Saenz Giron](https://www.conf42.com/speaker_Hazel_Andrea_Saenz_Giron) (Software Architect @ Cognits). Page: https://www.conf42.com/Python_2024_Hazel_Andrea_Saenz_Giron_resilient_applications_serverless
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Hazel Andrea Saenz Giron](https://www.conf42.com/speaker_Hazel_Andrea_Saenz_Giron) (Software Architect @ Cognits), February 29 2024. Page: https://www.conf42.com/Python_2024_Hazel_Andrea_Saenz_Giron_resilient_applications_serverless
 
 Video: https://www.youtube.com/watch?v=twKb1YV-zVU
 
@@ -25,6 +25,10 @@ Dive into the future of application development! Join me on an exhilarating jour
 - When you use an exaggerated architecture and you use serverless application, the main responsibility is how you design resilient applications. It is your responsibility to actually split and separate the concern in a proper way. Implementing an external architecture is not always easy.
 
 - A machine learning architecture keeps the domain part separate from the ports in the adapters, right? The separation of the concerns is really important because allowed me to grow in the future without impact each other. And what else we mentioned about the benefits they're going to have to using this architecture.
+
+## How to cite this talk
+
+Hazel Andrea Saenz Giron, "Building resilient applications - Implementing Hexagonal Architecture in Serverless Applications with Python", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Hazel_Andrea_Saenz_Giron_resilient_applications_serverless
 
 ## Transcript
 

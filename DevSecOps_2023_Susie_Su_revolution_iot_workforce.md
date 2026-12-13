@@ -1,6 +1,6 @@
 # The Transformation of DevOps and InfoSec in AIoT
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Susie Su](https://www.conf42.com/speaker_Susie_Su) (Global Software Operations Architect @ Signify (Philips Lighting)). Page: https://www.conf42.com/DevSecOps_2023_Susie_Su_revolution_iot_workforce
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Susie Su](https://www.conf42.com/speaker_Susie_Su) (Global Software Operations Architect @ Signify (Philips Lighting)), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Susie_Su_revolution_iot_workforce
 
 Video: https://www.youtube.com/watch?v=1aKjHVjQEfc
 
@@ -21,6 +21,10 @@ Let’s kick off by examining how AI is reshaping the world of IoT, expanding it
 -  AI has been exploited by malicious purpose. Bias and fairness security. Streamlining this machine and also fairness aware learning. Lifecycle security. Stipend the regular updates. And then regulation or regulatory compliance.
 
 - Yeah. So here IoT is. I hope all of you can get a little bit inspiration from my today's talk and anything practical you gained. I will feel really grateful and you enjoy today's talks. Thank you.
+
+## How to cite this talk
+
+Susie Su, "The Transformation of DevOps and InfoSec in AIoT", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Susie_Su_revolution_iot_workforce
 
 ## Transcript
 

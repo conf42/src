@@ -1,6 +1,6 @@
 # Quantum Computing Encryption: Trends in Cybersecurity & the Race for Quantum-Safe Solutions
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Vishnuvardhana Reddy Veeraballi](https://www.conf42.com/speaker_Vishnuvardhana_Reddy_Veeraballi) (Cloud Advisor). Page: https://www.conf42.com/Machine_Learning_2025_Vishnuvardhana_Reddy_Veeraballi_cloud_security_cspm
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Vishnuvardhana Reddy Veeraballi](https://www.conf42.com/speaker_Vishnuvardhana_Reddy_Veeraballi) (Cloud Advisor), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Vishnuvardhana_Reddy_Veeraballi_cloud_security_cspm
 
 Video: https://www.youtube.com/watch?v=11Lvsi_GIOw
 
@@ -32,6 +32,10 @@ To safeguard data in the quantum era, hybrid encryption methods are being consid
 - **Authentication**
 ## Conclusion
 With continued research, international collaboration, and strategic planning, the shift toward quantum-safe encryption is both necessary and achievable. Ensuring secure digital infrastructure in the face of quantum advancements is essential for the future of cybersecurity.
+
+## How to cite this talk
+
+Vishnuvardhana Reddy Veeraballi, "Quantum Computing Encryption: Trends in Cybersecurity & the Race for Quantum-Safe Solutions", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Vishnuvardhana_Reddy_Veeraballi_cloud_security_cspm
 
 ## Transcript
 

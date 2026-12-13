@@ -1,6 +1,6 @@
 # Architecting for Resilience: Strategies for Fault-Tolerant Systems
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Maria Rogova](https://www.conf42.com/speaker_Maria_Rogova) (Software Engineer @ Meta). Page: https://www.conf42.com/DevOps_2024_Maria_Rogova_faulttolerant_systems
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Maria Rogova](https://www.conf42.com/speaker_Maria_Rogova) (Software Engineer @ Meta), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Maria_Rogova_faulttolerant_systems
 
 Video: https://www.youtube.com/watch?v=KqVoKeOPATQ
 
@@ -21,6 +21,10 @@ Resilience expert guiding you to fault-tolerant systems. Boost your stability an
 - The next concept is diversity. Usually like running different systems, different technologies, different clouds might be a problem because it is more maintenance. But if we are talking about fault tolerance, it might be beneficial. redundancy is like duplication of the part of the system to withstand any problems.
 
 - Sometimes we need to think about very low probable problems things. On 13th August 2015, four successful lighting strikes hits Google Data center. Twitter and Instagram both had some problems on July 14, 2022. So what's the probability of this? It is pretty low, but it's happened.
+
+## How to cite this talk
+
+Maria Rogova, "Architecting for Resilience: Strategies for Fault-Tolerant Systems", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Maria_Rogova_faulttolerant_systems
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # How to Contain Security in your Containers
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Adrian Gonzalez](https://www.conf42.com/speaker_Adrian_Gonzalez) (Principal Software Engineering Lead @ Microsoft). Page: https://www.conf42.com/DevSecOps_2022_Adrian_Gonzalez_contain_security_containers
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Adrian Gonzalez](https://www.conf42.com/speaker_Adrian_Gonzalez) (Principal Software Engineering Lead @ Microsoft), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Adrian_Gonzalez_contain_security_containers
 
 Video: https://www.youtube.com/watch?v=743kj-xCoQI
 
@@ -25,6 +25,10 @@ Developers must think about security for their container before exposing it the 
 - Tox talks is a virtual environment management and test CLI that relies on Pytest. Next step is around scanning for vulnerabilities at the container level. In my experience, it's worthwhile to publish even the images that failed previous tests.
 
 - The next phase and last phase in our cycle is around best practices when securing the production environment that uses containers. There's three pieces to that environment, hardening, vulnerability assessment, and runtime threat protection for nodes.
+
+## How to cite this talk
+
+Adrian Gonzalez, "How to Contain Security in your Containers", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Adrian_Gonzalez_contain_security_containers
 
 ## Transcript
 

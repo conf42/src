@@ -1,12 +1,16 @@
 # Building Resilient ML Cloud Integrations: A Practical Guide to Secure, Scalable, and Cross-Platform Architectures
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Naga Swetha Kattula](https://www.conf42.com/speaker_Naga_Swetha_Kattula) (Senior Member @ IEEE). Page: https://www.conf42.com/Machine_Learning_2025_Naga_Swetha_Kattula_integrations_resilient_cloud
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Naga Swetha Kattula](https://www.conf42.com/speaker_Naga_Swetha_Kattula) (Senior Member @ IEEE), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Naga_Swetha_Kattula_integrations_resilient_cloud
 
 Video: https://www.youtube.com/watch?v=3kjgVh7kDHc
 
 ## Abstract
 
 Discover how to build ML systems that thrive across cloud boundaries! Learn practical strategies for securing, scaling, and optimizing machine learning pipelines in multi-cloud environments while protecting your valuable ML assets.
+
+## How to cite this talk
+
+Naga Swetha Kattula, "Building Resilient ML Cloud Integrations: A Practical Guide to Secure, Scalable, and Cross-Platform Architectures", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Naga_Swetha_Kattula_integrations_resilient_cloud
 
 ## Transcript
 

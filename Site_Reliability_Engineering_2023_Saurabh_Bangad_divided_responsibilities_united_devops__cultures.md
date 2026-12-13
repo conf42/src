@@ -1,6 +1,6 @@
 # Divided by responsibilities united by the DevOps and SRE cultures!
 
-A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Saurabh Bangad](https://www.conf42.com/speaker_Saurabh_Bangad) (Technical Account Manager @ Google). Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Saurabh_Bangad_divided_responsibilities_united_devops__cultures
+A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Saurabh Bangad](https://www.conf42.com/speaker_Saurabh_Bangad) (Technical Account Manager @ Google), May 4 2023. Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Saurabh_Bangad_divided_responsibilities_united_devops__cultures
 
 Video: https://www.youtube.com/watch?v=5ft35itbye0
 
@@ -19,6 +19,10 @@ Short talk refresher for those who work within Enterprises and large organizatio
 - Bringing a culture requires few things. Sense of ownership and accountability is required from each party. They also have to agree on change management practices. Lastly, this is probably the most important for enterprises where reorgs SRE common.
 
 - Let's dive into communication and collaboration. You need to have bi directional modes such as Google Chat faces or slack channels. Unnecessary approvals can come in when you have too many teams. Informal collaboration happens when you sre meeting agenda free.
+
+## How to cite this talk
+
+Saurabh Bangad, "Divided by responsibilities united by the DevOps and SRE cultures!", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Saurabh_Bangad_divided_responsibilities_united_devops__cultures
 
 ## Transcript
 

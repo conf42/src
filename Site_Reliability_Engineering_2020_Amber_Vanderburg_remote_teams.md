@@ -1,6 +1,6 @@
 # Building and Leading Remote Teams
 
-A talk at [Conf42 Site Reliability Engineering 2020](https://www.conf42.com/sre2020) by [Amber Vanderburg](https://www.conf42.com/speaker_Amber_Vanderburg) (Founder @ The PathWayz Group). Page: https://www.conf42.com/Site_Reliability_Engineering_2020_Amber_Vanderburg_remote_teams
+A talk at [Conf42 Site Reliability Engineering 2020](https://www.conf42.com/sre2020) by [Amber Vanderburg](https://www.conf42.com/speaker_Amber_Vanderburg) (Founder @ The PathWayz Group), August 27 2020. Page: https://www.conf42.com/Site_Reliability_Engineering_2020_Amber_Vanderburg_remote_teams
 
 Video: https://www.youtube.com/watch?v=dICC8Vv5YoM
 
@@ -21,6 +21,10 @@ I'll give you tools to overcome remote team challenges from confronting communic
 - Another way that we can show value is through communication and through benefits. Ask your team members what benefits your employees want. Lack of social interaction has proven to be very tough on some remote team members. Training your team is critical again, both in physical teams or remote teams.
 
 - The last pillar that you can use to lead your remote teams is to retain your team or to keep your team. Quality communication comes down to the right message, to theright audience in the right way at the right time. Be intentional about the method of communication that you are using.
+
+## How to cite this talk
+
+Amber Vanderburg, "Building and Leading Remote Teams", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Amber_Vanderburg_remote_teams
 
 ## Transcript
 

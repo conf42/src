@@ -1,6 +1,6 @@
 # Beyond Perimeters: Implementing Zero Trust at Enterprise Scale
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Naveen Kumar Birru](https://www.conf42.com/speaker_Naveen_Kumar_Birru) (Senior Principal Software Engineer @ Palo Alto Networks). Page: https://www.conf42.com/Machine_Learning_2025_Naveen_Kumar_Birru_zero_trust_enterprise
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Naveen Kumar Birru](https://www.conf42.com/speaker_Naveen_Kumar_Birru) (Senior Principal Software Engineer @ Palo Alto Networks), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Naveen_Kumar_Birru_zero_trust_enterprise
 
 Video: https://www.youtube.com/watch?v=8nT7zn7CUMw
 
@@ -10,6 +10,10 @@ In today's distributed enterprise landscape, where organizations operate across 
 We'll explore the three pillars of effective Zero Trust implementation: identity-centric security (with enterprises now managing multiple complex identity systems), microsegmentation (substantially reducing breach scope compared to traditional approaches), and contextual access policies (with organizations implementing data-centric controls reporting fewer exfiltration incidents).
 Despite clear benefits, only a small fraction of organizations have fully implemented Zero Trust enterprise-wide, with many citing legacy system integration as their primary barrier. This session will provide actionable strategies for overcoming these challenges, including proxy-based access controls for legacy systems, service mesh integration for microservice environments (with mTLS as a foundation), and risk-based authentication that adapts to threat intelligence.
 Drawing on implementation data from organizations across various maturity levels, attendees will learn how to navigate the technical complexities of Zero Trust while maintaining performance and aligning with DevSecOps practices. Whether you're still in planning stages or implementing in specific areas, this presentation offers a structured roadmap for securing your distributed enterprise in an environment where most breaches are attributable to human error despite existing perimeter controls.
+
+## How to cite this talk
+
+Naveen Kumar Birru, "Beyond Perimeters: Implementing Zero Trust at Enterprise Scale", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Naveen_Kumar_Birru_zero_trust_enterprise
 
 ## Transcript
 

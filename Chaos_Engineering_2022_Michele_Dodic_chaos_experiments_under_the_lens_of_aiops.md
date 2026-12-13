@@ -1,6 +1,6 @@
 # Chaos Experiments under the lens of AIOps
 
-A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Michele Dodic](https://www.conf42.com/speaker_Michele_Dodic) (SRE DevOps Engineer @ Accenture). Page: https://www.conf42.com/Chaos_Engineering_2022_Michele_Dodic_chaos_experiments_under_the_lens_of_aiops
+A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Michele Dodic](https://www.conf42.com/speaker_Michele_Dodic) (SRE DevOps Engineer @ Accenture), March 10 2022. Page: https://www.conf42.com/Chaos_Engineering_2022_Michele_Dodic_chaos_experiments_under_the_lens_of_aiops
 
 Video: https://www.youtube.com/watch?v=5Q5_vuHdOkI
 
@@ -29,6 +29,10 @@ Above all, we are SRE Engineers. As such, during this session, we will stay clos
 - Let me go into litmus chaos. You want to create a chaos workflow. We want to inject network latency. Also, never forget to click here in advanced options and to enable cleanup chaos. This basically cleans up the chaos and restores your environment after the chaos experiments are over.
 
 - Aiops can leverage observability in order to identify when a chaos experiment is running. With every experiment, trust in the system is built. Start simple and scale fast.
+
+## How to cite this talk
+
+Michele Dodic, "Chaos Experiments under the lens of AIOps", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Michele_Dodic_chaos_experiments_under_the_lens_of_aiops
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Simplify Network Services for Real-World, Cloud Native Applications with Ballerina
 
-A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Anuruddha Liyanarachchi](https://www.conf42.com/speaker_Anuruddha_Liyanarachchi) (Technical Lead @ WSO2). Page: https://www.conf42.com/Kube_Native_2023_Anuruddha_Liyanarachchi_network_services_realworld_ballerina
+A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Anuruddha Liyanarachchi](https://www.conf42.com/speaker_Anuruddha_Liyanarachchi) (Technical Lead @ WSO2), September 28 2023. Page: https://www.conf42.com/Kube_Native_2023_Anuruddha_Liyanarachchi_network_services_realworld_ballerina
 
 Video: https://www.youtube.com/watch?v=KCB4wynFdBY
 
@@ -17,6 +17,10 @@ Ballerina, an open-source language, streamlines cloud app development. It abstra
 - Using vs code with Balarina extension installed, I'm using two API endpoints. One is IP API, the other one is weather API. Using curl to invoke this one and get the output. Let me show the graphical view of this program real quick.
 
 - Ballerina can be used to build cloud native applications. In this demo, we have exposed Ballerina's network primitives and how easy it is to deploy in Kubernetes or docker environments. I encourage you to take what you have learned today and apply it in your projects.
+
+## How to cite this talk
+
+Anuruddha Liyanarachchi, "Simplify Network Services for Real-World, Cloud Native Applications with Ballerina", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Anuruddha_Liyanarachchi_network_services_realworld_ballerina
 
 ## Transcript
 

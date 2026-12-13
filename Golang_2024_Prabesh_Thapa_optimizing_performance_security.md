@@ -1,6 +1,6 @@
 # Optimizing Performance and Security: Crafting Robust APIs with Go
 
-A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Prabesh Thapa](https://www.conf42.com/speaker_Prabesh_Thapa) (Senior SRE @ Capsule). Page: https://www.conf42.com/Golang_2024_Prabesh_Thapa_optimizing_performance_security
+A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Prabesh Thapa](https://www.conf42.com/speaker_Prabesh_Thapa) (Senior SRE @ Capsule), April 25 2024. Page: https://www.conf42.com/Golang_2024_Prabesh_Thapa_optimizing_performance_security
 
 Video: https://www.youtube.com/watch?v=SaU7skLcpUQ
 
@@ -27,6 +27,10 @@ Join us for an insightful journey into the realm of web development as we explor
 - The other thing that we can do to make our API more robust is make it acid compliant. Our database transaction from our API should be either all or nothing. Using context and transaction makes the operation more asset compliant. Making API asset compliance is important when you are working with multicultural collection updates.
 
 - The next thing that we could do to make our application more robust is implement health check. Also exposing time series metrics of your application. Making versioning our API makes our like makes it more maintainable, stable and flexible.
+
+## How to cite this talk
+
+Prabesh Thapa, "Optimizing Performance and Security: Crafting Robust APIs with Go", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Prabesh_Thapa_optimizing_performance_security
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Next-generation Enterprise Workflows: Unlock Observability at Scale
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Matt Morris](https://www.conf42.com/speaker_Matt_Morris) (Principal Solutions Engineer @ RapDev.io). Page: https://www.conf42.com/Cloud_Native_2023_Matt_Morris_nextgen_enterprise_workflows_observability
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Matt Morris](https://www.conf42.com/speaker_Matt_Morris) (Principal Solutions Engineer @ RapDev.io), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Matt_Morris_nextgen_enterprise_workflows_observability
 
 Video: https://www.youtube.com/watch?v=Kk3fdtgj1No
 
@@ -15,6 +15,10 @@ For the longest time, observability & APM integrations to enterprise workflow to
 - Dev and Ops used to exist separated the wall in between that once the product was developed, it would be tossed over the wall for Ops to run. Service maps have become more challenging than ever, and modeling them using traditional systems of mapping is suboptimal. These are consistently some of the toughest integrations to get the outcomes I want.
 
 - An integration that I made for honeycomb to integrate to servicenow. Allows me to route alerts directly to serviceNow. Also import all of the entities that are being observed in Honeycomb into CMDB and map them into services. Allows for workflows that will help with troubleshooting, observing changes.
+
+## How to cite this talk
+
+Matt Morris, "Next-generation Enterprise Workflows: Unlock Observability at Scale", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Matt_Morris_nextgen_enterprise_workflows_observability
 
 ## Transcript
 

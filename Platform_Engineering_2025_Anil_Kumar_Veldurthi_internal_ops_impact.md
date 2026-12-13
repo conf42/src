@@ -1,12 +1,16 @@
 # From Ops to Impact: Scaling Engineering Velocity with Internal Developer Platforms
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Anil Kumar Veldurthi](https://www.conf42.com/speaker_Anil_Kumar_Veldurthi) (US Bank). Page: https://www.conf42.com/Platform_Engineering_2025_Anil_Kumar_Veldurthi_internal_ops_impact
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Anil Kumar Veldurthi](https://www.conf42.com/speaker_Anil_Kumar_Veldurthi) (US Bank), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Anil_Kumar_Veldurthi_internal_ops_impact
 
 Video: https://www.youtube.com/watch?v=-yw9kT-CD0I
 
 ## Abstract
 
 Elite teams like Netflix and Spotify use Internal Developer Platforms to boost delivery speed, reduce risk, and scale DevEx. Learn how to build high-impact IDPs with proven strategies, real metrics, and future-ready design.
+
+## How to cite this talk
+
+Anil Kumar Veldurthi, "From Ops to Impact: Scaling Engineering Velocity with Internal Developer Platforms", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Anil_Kumar_Veldurthi_internal_ops_impact
 
 ## Transcript
 

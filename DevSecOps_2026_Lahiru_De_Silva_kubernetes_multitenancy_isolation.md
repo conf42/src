@@ -1,6 +1,6 @@
 # Cell-Based Isolation for Multi-Tenant Platforms on Kubernetes
 
-A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Lahiru De Silva](https://www.conf42.com/speaker_Lahiru_De_Silva) (Associate Technical Lead @ WSO2). Page: https://www.conf42.com/DevSecOps_2026_Lahiru_De_Silva_kubernetes_multitenancy_isolation
+A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Lahiru De Silva](https://www.conf42.com/speaker_Lahiru_De_Silva) (Associate Technical Lead @ WSO2), October 1 2026. Page: https://www.conf42.com/DevSecOps_2026_Lahiru_De_Silva_kubernetes_multitenancy_isolation
 
 Video: https://www.youtube.com/watch?v=anb_J0bEsVg
 
@@ -18,6 +18,10 @@ Key takeaways:
 - How to enforce egress-side controls (credential injection, circuit breaking, quotas) as a first-class part of tenant isolation, not an afterthought
 - Where network-layer isolation stops and RBAC/ABAC needs to take over
 - Real tradeoffs from running this across single-cluster and multi-cluster deployment topologies
+
+## How to cite this talk
+
+Lahiru De Silva, "Cell-Based Isolation for Multi-Tenant Platforms on Kubernetes", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Lahiru_De_Silva_kubernetes_multitenancy_isolation
 
 ## Transcript
 

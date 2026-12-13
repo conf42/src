@@ -1,6 +1,6 @@
 # Agent Evals That Check What Actually Happened
 
-A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Sajal Garg](https://www.conf42.com/speaker_Sajal_Garg) (Principal Software Engineer @ Microsoft AI). Page: https://www.conf42.com/MLOps_2026_Sajal_Garg_agent_evals_happened
+A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Sajal Garg](https://www.conf42.com/speaker_Sajal_Garg) (Principal Software Engineer @ Microsoft AI), November 19 2026. Page: https://www.conf42.com/MLOps_2026_Sajal_Garg_agent_evals_happened
 
 Video: https://www.youtube.com/watch?v=DQ98x4hpEsE
 
@@ -13,6 +13,10 @@ An agent can produce a convincing completion message while a tool request remain
 Drawing on Sajal Garg's work on automated LLM evaluation infrastructure at Microsoft AI, this session develops an evaluation workflow around a non-confidential illustrative task. It separates deterministic checks on actions and service state from quality judgments on generated content, distinguishes infrastructure and judge failures from task failures, and uses controlled interruption and lost-acknowledgement cases to test recovery. It also explains why test state must be reset and variable behavior evaluated across repeated runs.
 
 The closing section connects the results to regression gates: compare current and candidate versions on the same cases, preserve the versioned inputs and checks, and keep critical execution failures separate from aggregate quality scores. Attendees leave with a failure taxonomy, concrete action/effect assertions and a practical agent-evaluation release checklist. This is an operational evaluation session, not a worker-pool architecture talk or product demonstration.
+
+## How to cite this talk
+
+Sajal Garg, "Agent Evals That Check What Actually Happened", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Sajal_Garg_agent_evals_happened
 
 ## Transcript
 

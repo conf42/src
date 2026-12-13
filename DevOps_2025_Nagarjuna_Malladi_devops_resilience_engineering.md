@@ -1,12 +1,16 @@
 # Shaping the Future of System Resilience: A DevOps Journey into Advanced Site Reliability Engineering
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Nagarjuna Malladi](https://www.conf42.com/speaker_Nagarjuna_Malladi) (Principal Software Engineer SRE @ Oracle). Page: https://www.conf42.com/DevOps_2025_Nagarjuna_Malladi_devops_resilience_engineering
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Nagarjuna Malladi](https://www.conf42.com/speaker_Nagarjuna_Malladi) (Principal Software Engineer SRE @ Oracle), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Nagarjuna_Malladi_devops_resilience_engineering
 
 Video: https://www.youtube.com/watch?v=HWMwXMdrs50
 
 ## Abstract
 
 Discover how advanced Site Reliability Engineering (SRE) principles, combined with cutting-edge DevOps practices, can revolutionize system resilience and scalability. Learn real-world strategies in chaos engineering, AI-driven automation,
+
+## How to cite this talk
+
+Nagarjuna Malladi, "Shaping the Future of System Resilience: A DevOps Journey into Advanced Site Reliability Engineering", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Nagarjuna_Malladi_devops_resilience_engineering
 
 ## Transcript
 

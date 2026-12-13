@@ -1,12 +1,16 @@
 # Bridging the Edge-Cloud Divide: Orchestration Patterns for Real-Time Enterprise Systems
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Karthik Mohan Muralidharan](https://www.conf42.com/speaker_Karthik_Mohan_Muralidharan) (Software Engineer @ Walmart Global Tech). Page: https://www.conf42.com/Rustlang_2025_Karthik_Mohan_Muralidharan_edge_cloud_divide
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Karthik Mohan Muralidharan](https://www.conf42.com/speaker_Karthik_Mohan_Muralidharan) (Software Engineer @ Walmart Global Tech), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Karthik_Mohan_Muralidharan_edge_cloud_divide
 
 Video: https://www.youtube.com/watch?v=18dTAtDmMgI
 
 ## Abstract
 
 Transform enterprise IoT with Rust-powered edge computing! Learn patterns that cut response times from hours to milliseconds, reduce cloud costs 60%, and achieve 99.97% uptime. Real code, real results from 10K+ production devices. Edge+Cloud orchestration that actually works!
+
+## How to cite this talk
+
+Karthik Mohan Muralidharan, "Bridging the Edge-Cloud Divide: Orchestration Patterns for Real-Time Enterprise Systems", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Karthik_Mohan_Muralidharan_edge_cloud_divide
 
 ## Transcript
 

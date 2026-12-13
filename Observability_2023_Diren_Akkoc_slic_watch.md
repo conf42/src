@@ -1,6 +1,6 @@
 # Observability and SLIC Watch
 
-A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Diren Akkoc](https://www.conf42.com/speaker_Diren_Akkoc) (Junior Cloud Software Developer @ fourTheorem). Page: https://www.conf42.com/Observability_2023_Diren_Akkoc_slic_watch
+A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Diren Akkoc](https://www.conf42.com/speaker_Diren_Akkoc) (Junior Cloud Software Developer @ fourTheorem), June 8 2023. Page: https://www.conf42.com/Observability_2023_Diren_Akkoc_slic_watch
 
 Video: https://www.youtube.com/watch?v=NPC_gR_gkCc
 
@@ -13,6 +13,10 @@ We can’t prevent all types of failures in the cloud world, but what we can spo
 - Duran will give an overview of how to set up dashboards and alarms in AWS Cloudwatch for serverless applications. He will also introduce our open source observability plugin, Silicwatch, which enables better levels of observability.
 
 - Cloudwatch is already a super powerful tool, but it's a toolkit. Automation types away the pain of setting up dashboards and alarms in cloud to watch. So we love to hear your feedback. Let's make it better together.
+
+## How to cite this talk
+
+Diren Akkoc, "Observability and SLIC Watch", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Diren_Akkoc_slic_watch
 
 ## Transcript
 

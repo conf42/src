@@ -1,12 +1,16 @@
 # Fast Confidence Estimation for Classification and Regression models
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Andrei Stroganov](https://www.conf42.com/speaker_Andrei_Stroganov) (Expert software engineer @ Samsung Research) and [Andrei Visochan](https://www.conf42.com/speaker_Andrei_Visochan). Page: https://www.conf42.com/Machine_Learning_2025_Andrei_Stroganov_Andrei_Visochan_estimation_regression_confidence
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Andrei Stroganov](https://www.conf42.com/speaker_Andrei_Stroganov) (Expert software engineer @ Samsung Research) and [Andrei Visochan](https://www.conf42.com/speaker_Andrei_Visochan), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Andrei_Stroganov_Andrei_Visochan_estimation_regression_confidence
 
 Video: https://www.youtube.com/watch?v=zaTXjWIa0e0
 
 ## Abstract
 
 Ensuring reliability in LLM predictions is challenging due to their probabilistic nature. This talk presents a fast, mathematically sound approach to evaluate model confidence in real-time using C++ compile-time numerical integration, optimizing AI inference reliability with minimal overhead.
+
+## How to cite this talk
+
+Andrei Stroganov and Andrei Visochan, "Fast Confidence Estimation for Classification and Regression models", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Andrei_Stroganov_Andrei_Visochan_estimation_regression_confidence
 
 ## Transcript
 

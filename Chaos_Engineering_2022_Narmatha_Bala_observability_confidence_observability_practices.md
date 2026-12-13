@@ -1,6 +1,6 @@
 # Confidence in Chaos - How properly applied observability practices can take the ‘chaos’ out of chaos testing
 
-A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Narmatha Bala](https://www.conf42.com/speaker_Narmatha_Bala) (Senior Software Engineering Manager @ Microsoft CSE). Page: https://www.conf42.com/Chaos_Engineering_2022_Narmatha_Bala_observability_confidence_observability_practices
+A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Narmatha Bala](https://www.conf42.com/speaker_Narmatha_Bala) (Senior Software Engineering Manager @ Microsoft CSE), March 10 2022. Page: https://www.conf42.com/Chaos_Engineering_2022_Narmatha_Bala_observability_confidence_observability_practices
 
 Video: https://www.youtube.com/watch?v=KEP0VZUhQ40
 
@@ -19,6 +19,10 @@ In this talk, Narmatha will share her experiences in instilling Observability be
 - Slas are service level agreements between two parties about what the services are going to be. Error budget is the maximum amount of time that a technical system can fail. It identifies before the chaos testing even starts. Monitoring and alerts are a great place to get an overall view of how the system is doing.
 
 - As we wrap this up, here are a few closing thoughts with observability. Always have distributed logs that have information correlated with each other. And secondly, iterate instrumentation. As long as we do these as an iterative process, we learn stuff.
+
+## How to cite this talk
+
+Narmatha Bala, "Confidence in Chaos - How properly applied observability practices can take the ‘chaos’ out of chaos testing", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Narmatha_Bala_observability_confidence_observability_practices
 
 ## Transcript
 

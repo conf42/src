@@ -1,6 +1,6 @@
 # Compiling Containers
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Adam Gordon Bell](https://www.conf42.com/speaker_Adam_Gordon_Bell) (Developer Advocate @ Earthly). Page: https://www.conf42.com/Cloud_Native_2021_Adam_Gordon_Bell_compiling_containers
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Adam Gordon Bell](https://www.conf42.com/speaker_Adam_Gordon_Bell) (Developer Advocate @ Earthly), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Adam_Gordon_Bell_compiling_containers
 
 Video: https://www.youtube.com/watch?v=RHqNNTqmfEA
 
@@ -23,6 +23,10 @@ In this talk, I will explain how BuildKit works. We will learn it is a compiler 
 - Let's programmatically build a front end. All we need to do is build up this LLB and then send it. And up here in our main program all we're doing is just writing it to standard out. If you wanted to build a more robust solution you might want to have this application running.
 
 - I built my own front end for Dockerfile, which I'm calling an IC file. It uses intercal style keywords, such as using stash for copy or using please for run. These examples are just proof of concept, but you can do real things with this.
+
+## How to cite this talk
+
+Adam Gordon Bell, "Compiling Containers", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Adam_Gordon_Bell_compiling_containers
 
 ## Transcript
 

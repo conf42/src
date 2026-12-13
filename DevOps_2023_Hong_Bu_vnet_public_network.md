@@ -1,6 +1,6 @@
 # V-Net Vs. Public Network: How to Choose What's Right For You
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Hong Bu](https://www.conf42.com/speaker_Hong_Bu) (Senior Program Manger @ Microsoft). Page: https://www.conf42.com/DevOps_2023_Hong_Bu_vnet_public_network
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Hong Bu](https://www.conf42.com/speaker_Hong_Bu) (Senior Program Manger @ Microsoft), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Hong_Bu_vnet_public_network
 
 Video: https://www.youtube.com/watch?v=jSWvsZt0qNA
 
@@ -19,6 +19,10 @@ DevOps is all about the orchestration of the developing and deploying of a pipel
 - Instead of using the by default Microsoft agent, I'm going to create a new agent pool and link that to the virtual machine skill site I just created. Let's see how the result will be and before run the pipelines.
 
 - Security is always the first thing we should consider in any project. Cloud security is definitely a shared responsibility. Building a self hosted agent is definitely more complicated than using the Microsoft hosted one. But thinking about in the Hong Bu we can avoid big asset loss in the long run.
+
+## How to cite this talk
+
+Hong Bu, "V-Net Vs. Public Network: How to Choose What's Right For You", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Hong_Bu_vnet_public_network
 
 ## Transcript
 

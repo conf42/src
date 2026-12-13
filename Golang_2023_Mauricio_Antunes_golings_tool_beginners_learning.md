@@ -1,6 +1,6 @@
 # golings - a tool for beginners learning golang
 
-A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Mauricio Antunes](https://www.conf42.com/speaker_Mauricio_Antunes) (Software Developer @ Globo). Page: https://www.conf42.com/Golang_2023_Mauricio_Antunes_golings_tool_beginners_learning
+A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Mauricio Antunes](https://www.conf42.com/speaker_Mauricio_Antunes) (Software Developer @ Globo), April 20 2023. Page: https://www.conf42.com/Golang_2023_Mauricio_Antunes_golings_tool_beginners_learning
 
 Video: https://www.youtube.com/watch?v=58JCFkE8BqQ
 
@@ -17,6 +17,10 @@ I am the author of the golings (https://github.com/mauricioabreu/golings/), a go
 - You can add a function to a struct by adding code similar to the one below. I think it's a good hint to the person so they can explore in the Internet books to find the answer. Now it outputs the error and you can ask a heat for go links.
 
 - And now we have a new exercises. I hope you have enjoyed this talk. If you want to know more about the project, you can send me DM on Twitter or find me on GitHub.
+
+## How to cite this talk
+
+Mauricio Antunes, "golings - a tool for beginners learning golang", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Mauricio_Antunes_golings_tool_beginners_learning
 
 ## Transcript
 

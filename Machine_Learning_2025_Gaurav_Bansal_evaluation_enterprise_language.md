@@ -1,12 +1,16 @@
 # Improving Large Language Model Performance: Scalable Evaluation & Advanced QA for Enterprise AI
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Gaurav Bansal](https://www.conf42.com/speaker_Gaurav_Bansal) (Uttar Pradesh Technical University, India). Page: https://www.conf42.com/Machine_Learning_2025_Gaurav_Bansal_evaluation_enterprise_language
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Gaurav Bansal](https://www.conf42.com/speaker_Gaurav_Bansal) (Uttar Pradesh Technical University, India), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Gaurav_Bansal_evaluation_enterprise_language
 
 Video: https://www.youtube.com/watch?v=uAxurOFtLL0
 
 ## Abstract
 
 Unlock the power of Large Language Models (LLMs) with advanced evaluation systems! Scalable, distributed testing frameworks ensure consistent performance, lower failure rates, and fuel innovation. Explore QA strategies to optimize enterprise AI and protect mission-critical applications.
+
+## How to cite this talk
+
+Gaurav Bansal, "Improving Large Language Model Performance: Scalable Evaluation & Advanced QA for Enterprise AI", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Gaurav_Bansal_evaluation_enterprise_language
 
 ## Transcript
 

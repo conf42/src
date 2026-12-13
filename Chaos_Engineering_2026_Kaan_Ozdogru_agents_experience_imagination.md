@@ -1,6 +1,6 @@
 # The Experience Gap: Teaching AI to Act in a World It Has Never Seen
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Kaan Ozdogru](https://www.conf42.com/speaker_Kaan_Ozdogru) (ML @ Wayve). Page: https://www.conf42.com/Chaos_Engineering_2026_Kaan_Ozdogru_agents_experience_imagination
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Kaan Ozdogru](https://www.conf42.com/speaker_Kaan_Ozdogru) (ML @ Wayve), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Kaan_Ozdogru_agents_experience_imagination
 
 Video: https://www.youtube.com/watch?v=-KHT4YU_bJo
 
@@ -15,6 +15,10 @@ We look at why imitation breaks in a closed loop: small errors push the agent in
 Then we move from imitation to imagination. A world model predicts the next state from the current state and a candidate action, so a policy can be trained and tested on counterfactuals and imagined rollouts. We go through what the evidence shows so far, in driving evaluation and in real-robot training, and where imagination goes wrong: plausible but false futures, errors that add up over long rollouts, and policies that exploit the simulator.
 
 The same gap appears in agentic AI, where actions change the state of external systems. The talk ends with a loop you can use there: observe real behaviour, generate the missing experience, train and evaluate in a sandbox, and validate in reality.
+
+## How to cite this talk
+
+Kaan Ozdogru, "The Experience Gap: Teaching AI to Act in a World It Has Never Seen", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Kaan_Ozdogru_agents_experience_imagination
 
 ## Transcript
 

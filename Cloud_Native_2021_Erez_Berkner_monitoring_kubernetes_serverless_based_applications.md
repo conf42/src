@@ -1,6 +1,6 @@
 # Monitoring Kubernetes VS Serverless-based applications
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Erez Berkner](https://www.conf42.com/speaker_Erez_Berkner) (CEO @ Lumigo). Page: https://www.conf42.com/Cloud_Native_2021_Erez_Berkner_monitoring_kubernetes_serverless_based_applications
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Erez Berkner](https://www.conf42.com/speaker_Erez_Berkner) (CEO @ Lumigo), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Erez_Berkner_monitoring_kubernetes_serverless_based_applications
 
 Video: https://www.youtube.com/watch?v=JhWfU82BoIM
 
@@ -26,6 +26,10 @@ Join the session and start enjoying the great benefits of serverless computing.
 -  Serverless is a variety of services from lambdas to containers to manage containers. In order to monitor serverless the right way, you need to make sure that you have the right tools. Lumigo takes metrics, tracing and logs, and we connect the dots to understand when things are going wrong.
 
 - If you want to try out Lumigo, we have a free trial and a free tier. No code changes and everything is automated so you can have a full view of your environment with this. And wish you a great week.
+
+## How to cite this talk
+
+Erez Berkner, "Monitoring Kubernetes VS Serverless-based applications", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Erez_Berkner_monitoring_kubernetes_serverless_based_applications
 
 ## Transcript
 

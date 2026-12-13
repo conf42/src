@@ -1,6 +1,6 @@
 # Whispering into the Future: Reinventing Speech-to-Text Transcriptions with Go and Whisper
 
-A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Pratim Bhosale](https://www.conf42.com/speaker_Pratim_Bhosale) (Developer Advocate @ SurrealDB). Page: https://www.conf42.com/Golang_2023_Pratim_Bhosale_speechtotext_transcriptions_whisper
+A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Pratim Bhosale](https://www.conf42.com/speaker_Pratim_Bhosale) (Developer Advocate @ SurrealDB), April 20 2023. Page: https://www.conf42.com/Golang_2023_Pratim_Bhosale_speechtotext_transcriptions_whisper
 
 Video: https://www.youtube.com/watch?v=wGkaYfcHDfs
 
@@ -21,6 +21,10 @@ You have to build the transcriptions feature as good as Google and Zoom but we d
 - 10,000 years later, the docker image has finally built. We are now going to run the container. I've added a short YouTube link which is around 30 seconds. It has now started the transcription. This will take some time and the larger the video, the more time the transcription will take.
 
 - And with that, we come to an end of this session. If you have any questions regarding the session, please feel free to reach out to me on Twitter at Bosley pratim. Hope you have a great day and hope you like the rest of the conference.
+
+## How to cite this talk
+
+Pratim Bhosale, "Whispering into the Future: Reinventing Speech-to-Text Transcriptions with Go and Whisper", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Pratim_Bhosale_speechtotext_transcriptions_whisper
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Microsoft SQL Server HA/DR on AWS
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Asif Mujawar](https://www.conf42.com/speaker_Asif_Mujawar) (Specialist Solutions Architect - Database @ AWS). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Asif_Mujawar_Microsoft_SQL_server_HADR
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Asif Mujawar](https://www.conf42.com/speaker_Asif_Mujawar) (Specialist Solutions Architect - Database @ AWS), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Asif_Mujawar_Microsoft_SQL_server_HADR
 
 Video: https://www.youtube.com/watch?v=mDf0Zf2iBJY
 
@@ -37,6 +37,10 @@ This session explains those options in the context and Cloud deployments, pros a
 - Multi-AZs have a single point of failure if an instance goes down. It will fail over from your primary role to a secondary instance which is sitting in AZP. Application will continue to work without noticing that instance has been replaced. HADR and RDS options available for work on EC two with backup restore.
 
 - Cloud enables to optimize licensing cost. How we can help optimizing the licensing cons when it comes to SQL server deployment. In previous model you are using twelve cores. Now you have an option of downgrading in an instance edition from enterprise to standard.
+
+## How to cite this talk
+
+Asif Mujawar, "Microsoft SQL Server HA/DR on AWS", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Asif_Mujawar_Microsoft_SQL_server_HADR
 
 ## Transcript
 

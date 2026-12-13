@@ -1,6 +1,6 @@
 # Beyond Chatbots: Building Actionable AI with Scalable Backend Integrations in Go
 
-A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Swati Kumari](https://www.conf42.com/speaker_Swati_Kumari) (Product Manager @ NucleusTeq). Page: https://www.conf42.com/Golang_2026_Swati_Kumari_beyond_chatbots_building
+A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Swati Kumari](https://www.conf42.com/speaker_Swati_Kumari) (Product Manager @ NucleusTeq), May 21 2026. Page: https://www.conf42.com/Golang_2026_Swati_Kumari_beyond_chatbots_building
 
 Video: https://www.youtube.com/watch?v=LGE4CZcwB0w
 
@@ -13,6 +13,10 @@ This talk explores how to transform chatbots from passive responders into fully 
 You’ll learn practical approaches including API orchestration, event-driven design, caching strategies, and real-time data pipelines that ensure performance at scale. We’ll also cover security considerations for handling sensitive data in automated workflows.
 
 Through real-world examples from e-commerce and service platforms, this session provides a blueprint for building AI systems that don’t just converse—but act.
+
+## How to cite this talk
+
+Swati Kumari, "Beyond Chatbots: Building Actionable AI with Scalable Backend Integrations in Go", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Swati_Kumari_beyond_chatbots_building
 
 ## Transcript
 

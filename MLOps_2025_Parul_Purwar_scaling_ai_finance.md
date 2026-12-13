@@ -1,12 +1,16 @@
 # Scaling AI in Finance: MLOps Strategies Behind $78.6 Billion Market Transformation
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Parul Purwar](https://www.conf42.com/speaker_Parul_Purwar) (Strategy Leader @ IMC Trading). Page: https://www.conf42.com/MLOps_2025_Parul_Purwar_scaling_ai_finance
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Parul Purwar](https://www.conf42.com/speaker_Parul_Purwar) (Strategy Leader @ IMC Trading), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Parul_Purwar_scaling_ai_finance
 
 Video: https://www.youtube.com/watch?v=Wuke6CcvvTk
 
 ## Abstract
 
 Learn how 85% of banks deploy AI worth $78B through battle-tested MLOps. Real production strategies for fraud detection, credit scoring & trading systems that handle millions of transactions with regulatory compliance.
+
+## How to cite this talk
+
+Parul Purwar, "Scaling AI in Finance: MLOps Strategies Behind $78.6 Billion Market Transformation", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Parul_Purwar_scaling_ai_finance
 
 ## Transcript
 

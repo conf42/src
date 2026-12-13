@@ -1,12 +1,16 @@
 # Transforming Insurance Through AI: Advanced Applications, Data-Driven Insights, and Technical Challenges
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Bhaskara Beeraka](https://www.conf42.com/speaker_Bhaskara_Beeraka) (Senior Developer @ American Family Insurance). Page: https://www.conf42.com/Cloud_Native_2025_Bhaskara_Beeraka_insurance_innovation_insights
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Bhaskara Beeraka](https://www.conf42.com/speaker_Bhaskara_Beeraka) (Senior Developer @ American Family Insurance), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Bhaskara_Beeraka_insurance_innovation_insights
 
 Video: https://www.youtube.com/watch?v=O02Rexb5DDY
 
 ## Abstract
 
 Discover how AI is revolutionizing insurance! From 85% faster claims to 99.5% fraud detection accuracy, we’ll unveil cutting-edge strategies transforming underwriting, claims, and customer experience. Learn practical solutions to challenges and drive growth with AI-powered innovation.
+
+## How to cite this talk
+
+Bhaskara Beeraka, "Transforming Insurance Through AI: Advanced Applications, Data-Driven Insights, and Technical Challenges", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Bhaskara_Beeraka_insurance_innovation_insights
 
 ## Transcript
 

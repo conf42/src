@@ -1,12 +1,16 @@
 # Kubernetes API Gateway: Cloud-Native Service Mesh Strategies for Scalable Solutions
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Niharika Jha](https://www.conf42.com/speaker_Niharika_Jha) (Senior Software Engineer @ Microsoft). Page: https://www.conf42.com/Kube_Native_2025_Niharika_Jha_gateway_servicemesh_scalable
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Niharika Jha](https://www.conf42.com/speaker_Niharika_Jha) (Senior Software Engineer @ Microsoft), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Niharika_Jha_gateway_servicemesh_scalable
 
 Video: https://www.youtube.com/watch?v=2WAkavT1rr4
 
 ## Abstract
 
 Stop drowning in Kubernetes API chaos! Learn battle-tested service mesh strategies that slash integration complexity by 60% while unlocking new revenue streams. Real implementations managing 1,000+ containers. Get proven Helm templates & monetization frameworks that turn K8s complexity into profit.
+
+## How to cite this talk
+
+Niharika Jha, "Kubernetes API Gateway: Cloud-Native Service Mesh Strategies for Scalable Solutions", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Niharika_Jha_gateway_servicemesh_scalable
 
 ## Transcript
 

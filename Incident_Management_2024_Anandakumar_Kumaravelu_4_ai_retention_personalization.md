@@ -1,12 +1,16 @@
 # Leveraging AI-Driven Insights for Incident Management: Enhancing Customer Retention through Strategic Personalization
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Anandakumar Kumaravelu](https://www.conf42.com/speaker_Anandakumar_Kumaravelu) (SADA, An Insight company). Page: https://www.conf42.com/Incident_Management_2024_Anandakumar_Kumaravelu_4_ai_retention_personalization
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Anandakumar Kumaravelu](https://www.conf42.com/speaker_Anandakumar_Kumaravelu) (SADA, An Insight company), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Anandakumar_Kumaravelu_4_ai_retention_personalization
 
 Video: https://www.youtube.com/watch?v=-bnNOBGmaoY
 
 ## Abstract
 
 Unlock the future of incident management with AI-powered personalization! Discover how leading e-commerce platforms boosted customer retention by 22% and coupon redemption by 37%. Learn actionable strategies to enhance customer satisfaction, drive loyalty,.
+
+## How to cite this talk
+
+Anandakumar Kumaravelu, "Leveraging AI-Driven Insights for Incident Management: Enhancing Customer Retention through Strategic Personalization", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Anandakumar_Kumaravelu_4_ai_retention_personalization
 
 ## Transcript
 

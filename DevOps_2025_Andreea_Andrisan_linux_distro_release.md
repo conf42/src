@@ -1,12 +1,16 @@
 # Refining the Release Strategy of a Custom Linux Distro
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Andreea Andrisan](https://www.conf42.com/speaker_Andreea_Andrisan) (DevOps Engineer @ Analog Devices). Page: https://www.conf42.com/DevOps_2025_Andreea_Andrisan_linux_distro_release
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Andreea Andrisan](https://www.conf42.com/speaker_Andreea_Andrisan) (DevOps Engineer @ Analog Devices), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Andreea_Andrisan_linux_distro_release
 
 Video: https://www.youtube.com/watch?v=7xD0KlXH8kQ
 
 ## Abstract
 
 In today's fast-paced development environment, a robust and efficient release process is critical for delivering reliable software on time. Let's explore how continuously improving the release flow enables more frequent and agile updates even for complex products, such as custom Linux distros.
+
+## How to cite this talk
+
+Andreea Andrisan, "Refining the Release Strategy of a Custom Linux Distro", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Andreea_Andrisan_linux_distro_release
 
 ## Transcript
 

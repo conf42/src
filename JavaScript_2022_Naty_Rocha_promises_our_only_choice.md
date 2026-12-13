@@ -1,6 +1,6 @@
 # Are promises our only choice?
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Naty Rocha](https://www.conf42.com/speaker_Naty_Rocha) (Software Developer @ Stack Builders). Page: https://www.conf42.com/JavaScript_2022_Naty_Rocha_promises_our_only_choice
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Naty Rocha](https://www.conf42.com/speaker_Naty_Rocha) (Software Developer @ Stack Builders), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Naty_Rocha_promises_our_only_choice
 
 Video: https://www.youtube.com/watch?v=PksLCI5olw8
 
@@ -33,6 +33,10 @@ In this talk, we will be learning how to use functional programming and some alt
 - Flutter has a library for functional programming called futures. It has the same advantages of a task either of functional programming. It is also cancellable, which means that you can cancel a promise. This is super useful for systems like react or view or something that is reactive.
 
 -  Effects is library that allows you to build software in a purely functional manner. Once you get the concept and the mindset of functional programming, it's going to be easier for you to use any of this. Use these libraries with caution because as everything you can start implementing them without the good practices can overkill into your application.
+
+## How to cite this talk
+
+Naty Rocha, "Are promises our only choice?", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Naty_Rocha_promises_our_only_choice
 
 ## Transcript
 

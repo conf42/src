@@ -1,12 +1,16 @@
 # Building a Serverless GenAI Platform
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Murali Mallina](https://www.conf42.com/speaker_Murali_Mallina) (CTO @ Softrams). Page: https://www.conf42.com/Platform_Engineering_2024_Murali_Mallina_serverless_genai_platform
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Murali Mallina](https://www.conf42.com/speaker_Murali_Mallina) (CTO @ Softrams), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Murali_Mallina_serverless_genai_platform
 
 Video: https://www.youtube.com/watch?v=vHO72MZ7BxE
 
 ## Abstract
 
 Natural language is the new programming language. It allows even non-technical people to create powerful generative AI applications. Learn how to build a safe, secure self-service GenAI platform that automates infrastructure, access control, guardrails, and observability for your teams.
+
+## How to cite this talk
+
+Murali Mallina, "Building a Serverless GenAI Platform", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Murali_Mallina_serverless_genai_platform
 
 ## Transcript
 

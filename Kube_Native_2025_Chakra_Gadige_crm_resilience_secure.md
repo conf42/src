@@ -1,12 +1,16 @@
 # Architecting CRM Resilience: How TSAs Enable Scalable, Secure K8s-Native Systems
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Chakra Gadige](https://www.conf42.com/speaker_Chakra_Gadige) (Technical Lead Salesforce @ Splunk). Page: https://www.conf42.com/Kube_Native_2025_Chakra_Gadige_crm_resilience_secure
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Chakra Gadige](https://www.conf42.com/speaker_Chakra_Gadige) (Technical Lead Salesforce @ Splunk), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Chakra_Gadige_crm_resilience_secure
 
 Video: https://www.youtube.com/watch?v=fxayyGcwqe8
 
 ## Abstract
 
 Learn how Technical Solution Architects design K8s-native CRM systems that drive $7.5M+ ROI, boost digital success by 65%, and cut failure rates by 70%—all while scaling secure, cloud-native platforms with CI/CD and resilient DevOps pipelines.
+
+## How to cite this talk
+
+Chakra Gadige, "Architecting CRM Resilience: How TSAs Enable Scalable, Secure K8s-Native Systems", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Chakra_Gadige_crm_resilience_secure
 
 ## Transcript
 

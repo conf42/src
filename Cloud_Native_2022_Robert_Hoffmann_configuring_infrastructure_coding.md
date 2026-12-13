@@ -1,6 +1,6 @@
 # Stop configuring infrastructure, start coding it!
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Robert Hoffmann](https://www.conf42.com/speaker_Robert_Hoffmann) (Senior Solutions Architect @ AWS). Page: https://www.conf42.com/Cloud_Native_2022_Robert_Hoffmann_configuring_infrastructure_coding
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Robert Hoffmann](https://www.conf42.com/speaker_Robert_Hoffmann) (Senior Solutions Architect @ AWS), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Robert_Hoffmann_configuring_infrastructure_coding
 
 Video: https://www.youtube.com/watch?v=sEsapRQRx0A
 
@@ -21,6 +21,10 @@ This talk gives an overview of this alternative approach to IaC and answers some
 - For the next part we are actually creating the auto scaling group. That is the group of instances that can even scale, hence the name and represent my web servers. This is based on types and enums or however you want to call them. Basically it's very familiar for a software developer to set this up.
 
 - CDK is an open source framework that can also deal with AWS. You can really tell a story by code if you write good code. In total, we created less than 30 lines of code, which is awesome. It's down to these built in, same defaults and best practices.
+
+## How to cite this talk
+
+Robert Hoffmann, "Stop configuring infrastructure, start coding it!", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Robert_Hoffmann_configuring_infrastructure_coding
 
 ## Transcript
 

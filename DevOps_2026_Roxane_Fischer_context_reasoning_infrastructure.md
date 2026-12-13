@@ -1,12 +1,16 @@
 # Context Engineering for DevOps: Turning Your Infrastructure into a Reasoning Graph
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Roxane Fischer](https://www.conf42.com/speaker_Roxane_Fischer) (Co-Founder @ Anyshift.io logo). Page: https://www.conf42.com/DevOps_2026_Roxane_Fischer_context_reasoning_infrastructure
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Roxane Fischer](https://www.conf42.com/speaker_Roxane_Fischer) (Co-Founder @ Anyshift.io logo), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Roxane_Fischer_context_reasoning_infrastructure
 
 Video: https://www.youtube.com/watch?v=_v1oPl0oBjY
 
 ## Abstract
 
 LLMs fail at infrastructure because they can't capture live dependencies or multi-hop relationships. This talk shows how to treat infrastructure as a graph so AI systems can reason instead of guess. Learn Graph RAG, natural language to Cypher querying, and how to measure context quality.
+
+## How to cite this talk
+
+Roxane Fischer, "Context Engineering for DevOps: Turning Your Infrastructure into a Reasoning Graph", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Roxane_Fischer_context_reasoning_infrastructure
 
 ## Transcript
 

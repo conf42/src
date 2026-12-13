@@ -1,6 +1,6 @@
 # Stress-testing Azure Resources using Chaos Studio
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Peter De Tender](https://www.conf42.com/speaker_Peter_De_Tender) (Business Program Manager - Azure Technical Trainer @ Microsoft). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Peter_De_Tender_stresstesting_azure_chaos
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Peter De Tender](https://www.conf42.com/speaker_Peter_De_Tender) (Business Program Manager - Azure Technical Trainer @ Microsoft), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Peter_De_Tender_stresstesting_azure_chaos
 
 Video: https://www.youtube.com/watch?v=ZjNN4av54e8
 
@@ -23,6 +23,10 @@ Azure Chaos Studio allows organizations to run disaster exercises and stress-tes
 - You can run the same performance testing against multiple endpoints. Adding VM scale sets, web apps, testing kubernetes, clusters and anything else that I already talked about. From here you can add multiple steps, making it more complex. Some of these tests are failed, some of them are successful.
 
 - The first link here is our official Chaos studio documentation on the Microsoft Learn platform. The second one are pointers to additional learn resources. Enjoy the rest of 42 side reliability engineering conference and I hope to see you again.
+
+## How to cite this talk
+
+Peter De Tender, "Stress-testing Azure Resources using Chaos Studio", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Peter_De_Tender_stresstesting_azure_chaos
 
 ## Transcript
 

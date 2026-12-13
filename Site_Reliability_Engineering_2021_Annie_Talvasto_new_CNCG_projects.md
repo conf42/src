@@ -1,6 +1,6 @@
 # Top new CNCF projects to look out for
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Annie Talvasto](https://www.conf42.com/speaker_Annie_Talvasto) (Cloud-Native Technology Marketer @ CAST AI). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Annie_Talvasto_new_CNCG_projects
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Annie Talvasto](https://www.conf42.com/speaker_Annie_Talvasto) (Cloud-Native Technology Marketer @ CAST AI), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Annie_Talvasto_new_CNCG_projects
 
 Video: https://www.youtube.com/watch?v=5WuA0C4UxkI
 
@@ -41,6 +41,10 @@ This compact and demo-filled talk will give you ideas and inspiration that you c
 - CuDA is the Kubernetes Universal declarative operator. It goes into the issue of stateless versus stateful apps. Operator manages and monitors the lifecycle. Each operator is unique and purpose built for each application.
 
 - Meshery, the service mesh management plane. It's a super new project, but it's actually very popular already. I recommended checking out the CNCF survey. Tech world with Nana has a lot of good content for if you are starting your cloud native journey.
+
+## How to cite this talk
+
+Annie Talvasto, "Top new CNCF projects to look out for", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Annie_Talvasto_new_CNCG_projects
 
 ## Transcript
 

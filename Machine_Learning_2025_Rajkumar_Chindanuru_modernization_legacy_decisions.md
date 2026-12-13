@@ -1,6 +1,6 @@
 # AI-Powered Cognitive Retail Transformation: Enhancing Legacy Systems & Customer Engagement
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Rajkumar Chindanuru](https://www.conf42.com/speaker_Rajkumar_Chindanuru) (Senior Software Engineer @ Tailored Brands). Page: https://www.conf42.com/Machine_Learning_2025_Rajkumar_Chindanuru_modernization_legacy_decisions
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Rajkumar Chindanuru](https://www.conf42.com/speaker_Rajkumar_Chindanuru) (Senior Software Engineer @ Tailored Brands), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Rajkumar_Chindanuru_modernization_legacy_decisions
 
 Video: https://www.youtube.com/watch?v=luFtLO7R6hk
 
@@ -22,6 +22,10 @@ A case study from a regional grocery chain will demonstrate the framework’s re
 - **181% ROI** in its first year - **22% reduction** in out-of-stocks - **15% improvement** in marketing efficiency - **32% reduction** in manual ordering tasks, allowing labor to be reallocated to customer-facing roles ---
 ## Conclusion
 This presentation emphasizes the strategic advantages of cognitive augmentation over conventional "rip-and-replace" approaches. Attendees will gain insights into how AI-driven enhancements can help retailers become more **agile** and **customer-centric**—accelerating operational transformation while minimizing risk.
+
+## How to cite this talk
+
+Rajkumar Chindanuru, "AI-Powered Cognitive Retail Transformation: Enhancing Legacy Systems & Customer Engagement", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Rajkumar_Chindanuru_modernization_legacy_decisions
 
 ## Transcript
 

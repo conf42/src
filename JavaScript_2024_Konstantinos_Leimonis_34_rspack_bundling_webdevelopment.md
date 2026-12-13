@@ -1,12 +1,16 @@
 # The Next Generation of Web Bundling with Rspack
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Konstantinos Leimonis](https://www.conf42.com/speaker_Konstantinos_Leimonis) (Software Engineering Tech Lead @ Bit.dev). Page: https://www.conf42.com/JavaScript_2024_Konstantinos_Leimonis_34_rspack_bundling_webdevelopment
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Konstantinos Leimonis](https://www.conf42.com/speaker_Konstantinos_Leimonis) (Software Engineering Tech Lead @ Bit.dev), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Konstantinos_Leimonis_34_rspack_bundling_webdevelopment
 
 Video: https://www.youtube.com/watch?v=csfhFDygawQ
 
 ## Abstract
 
 In the fast-changing world of web development, bundlers are key for optimizing performance. Rspack, a Rust-based bundler offers a strong alternative to traditional tools. The talk covers the architecture, features, and performance benefits, giving you the knowledge to build high-performance web apps
+
+## How to cite this talk
+
+Konstantinos Leimonis, "The Next Generation of Web Bundling with Rspack", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Konstantinos_Leimonis_34_rspack_bundling_webdevelopment
 
 ## Transcript
 

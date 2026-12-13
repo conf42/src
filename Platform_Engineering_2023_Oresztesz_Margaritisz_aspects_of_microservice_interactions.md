@@ -1,6 +1,6 @@
 # Aspects of Microservice Interactions
 
-A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Oresztesz Margaritisz](https://www.conf42.com/speaker_Oresztesz_Margaritisz) (Chief Software Engineer @ EPAM). Page: https://www.conf42.com/Platform_Engineering_2023_Oresztesz_Margaritisz_aspects_of_microservice_interactions
+A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Oresztesz Margaritisz](https://www.conf42.com/speaker_Oresztesz_Margaritisz) (Chief Software Engineer @ EPAM), September 7 2023. Page: https://www.conf42.com/Platform_Engineering_2023_Oresztesz_Margaritisz_aspects_of_microservice_interactions
 
 Video: https://www.youtube.com/watch?v=Y3exQA1iY7k
 
@@ -37,6 +37,10 @@ What are the recent challenges of microservice interactions? Have you ever had a
 - You can define your prefetch settings by queues that you can see on the top right corner. Each worker connected to all the queues at the same time and have their own auto scaling group. With five workers, we were able to reach our goals with higher throughput.
 
 - So that's all I wanted to say and present to you. If you have questions related to the things I talked about, just feel free to reach out to me by using either Twitter or LinkedIn. I hope you had a great time and learned something new.
+
+## How to cite this talk
+
+Oresztesz Margaritisz, "Aspects of Microservice Interactions", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Oresztesz_Margaritisz_aspects_of_microservice_interactions
 
 ## Transcript
 

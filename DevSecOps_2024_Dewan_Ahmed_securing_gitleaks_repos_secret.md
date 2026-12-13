@@ -1,6 +1,6 @@
 # Securing Git Repositories: Preventing Accidental Secret Commits with Gitleaks
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Dewan Ahmed](https://www.conf42.com/speaker_Dewan_Ahmed) (Principal Developer Advocate @ Harness). Page: https://www.conf42.com/DevSecOps_2024_Dewan_Ahmed_securing_gitleaks_repos_secret
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Dewan Ahmed](https://www.conf42.com/speaker_Dewan_Ahmed) (Principal Developer Advocate @ Harness), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Dewan_Ahmed_securing_gitleaks_repos_secret
 
 Video: https://www.youtube.com/watch?v=hrxhgxSOtuY
 
@@ -9,6 +9,10 @@ Video: https://www.youtube.com/watch?v=hrxhgxSOtuY
 Accidentally committing secrets to a Git repository can compromise sensitive data and lead to serious security risks. This talk will focus on addressing this common issue by using Gitleaks, an open-source tool for detecting secrets in code, and demonstrate how developers can seamlessly integrate it into their workflows.
 Instead of scrambling to fix the problem after secrets have already been exposed, this session will show you how to catch potential leaks before they happen. Through a live demo, we will explore how Harness Open Source provides a streamlined local DevOps platform to enhance developer productivity while maintaining strong security measures.
 Attendees will learn how to safeguard their repositories, avoid accidental exposures, and use open-source tools to improve overall development practices.
+
+## How to cite this talk
+
+Dewan Ahmed, "Securing Git Repositories: Preventing Accidental Secret Commits with Gitleaks", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Dewan_Ahmed_securing_gitleaks_repos_secret
 
 ## Transcript
 

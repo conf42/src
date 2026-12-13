@@ -1,6 +1,6 @@
 # Let the main thread breathe!
 
-A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Majid Hajian](https://www.conf42.com/speaker_Majid_Hajian) (Software Developer). Page: https://www.conf42.com/JavaScript_2020_Majid_Hajian_main_thread
+A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Majid Hajian](https://www.conf42.com/speaker_Majid_Hajian) (Software Developer), September 30 2020. Page: https://www.conf42.com/JavaScript_2020_Majid_Hajian_main_thread
 
 Video: https://www.youtube.com/watch?v=n7EHNRfYj0U
 
@@ -19,6 +19,10 @@ In this talk, we will go through the possibilities in browsers such as WebWorker
 - Webassembly is a compiler that has a strict set of subset of typescript. It compiles to web ASM or webassembly. The measurement is quite difficult, but it might be even faster. However, we want that run in a different thread, not because it's faster. It makes my application more usable.
 
 - We have new APIs called worklet. In worklet it's similar to like web workers, you have a different thread. It gives us a low level access to the rendering pipeline, audio or video, graphic. By doing that we can actually let our main thread breathe.
+
+## How to cite this talk
+
+Majid Hajian, "Let the main thread breathe!", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Majid_Hajian_main_thread
 
 ## Transcript
 

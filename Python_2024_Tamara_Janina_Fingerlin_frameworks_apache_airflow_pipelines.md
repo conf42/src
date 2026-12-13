@@ -1,6 +1,6 @@
 # How to use common Python frameworks to test Apache Airflow data pipelines
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Tamara Janina Fingerlin](https://www.conf42.com/speaker_Tamara_Janina_Fingerlin) (Developer Advocate @ Astronomer). Page: https://www.conf42.com/Python_2024_Tamara_Janina_Fingerlin_frameworks_apache_airflow_pipelines
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Tamara Janina Fingerlin](https://www.conf42.com/speaker_Tamara_Janina_Fingerlin) (Developer Advocate @ Astronomer), February 29 2024. Page: https://www.conf42.com/Python_2024_Tamara_Janina_Fingerlin_frameworks_apache_airflow_pipelines
 
 Video: https://www.youtube.com/watch?v=NHq8gUS5Kb4
 
@@ -37,6 +37,10 @@ You test all your apps; your data engineering and machine learning pipelines sho
 - You can take this test and add it to your CI CD. Tests include DAC validation tests, integration tests and unit tests. You can run all of these with one command. This is how you can get real control over your DAX.
 
 - You can also do upgrade testing. The take home message airflow is written in Python. This means you should really test it. We recommend to have a robust testing suite inside of your tests folder to run with Astrodefpy tests on every step on the way.
+
+## How to cite this talk
+
+Tamara Janina Fingerlin, "How to use common Python frameworks to test Apache Airflow data pipelines", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Tamara_Janina_Fingerlin_frameworks_apache_airflow_pipelines
 
 ## Transcript
 

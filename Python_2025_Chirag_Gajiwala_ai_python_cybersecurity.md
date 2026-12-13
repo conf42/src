@@ -1,12 +1,16 @@
 # Revolutionizing AI with Python: Deep Learning's Role in Reinforcement Learning, Generative Models, and Cybersecurity
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Chirag Gajiwala](https://www.conf42.com/speaker_Chirag_Gajiwala) (Member Of Technical Staff @ Nutanix). Page: https://www.conf42.com/Python_2025_Chirag_Gajiwala_ai_python_cybersecurity
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Chirag Gajiwala](https://www.conf42.com/speaker_Chirag_Gajiwala) (Member Of Technical Staff @ Nutanix), February 6 2025. Page: https://www.conf42.com/Python_2025_Chirag_Gajiwala_ai_python_cybersecurity
 
 Video: https://www.youtube.com/watch?v=HIF0lEq9OXA
 
 ## Abstract
 
 Discover how Python drives groundbreaking AI innovations! From mastering reinforcement learning to generating hyper-realistic images with GANs and bolstering cybersecurity with GNNs, this talk unveils Python's transformative power in shaping AI's future. Ready to explore the cutting edge? Join us!
+
+## How to cite this talk
+
+Chirag Gajiwala, "Revolutionizing AI with Python: Deep Learning's Role in Reinforcement Learning, Generative Models, and Cybersecurity", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Chirag_Gajiwala_ai_python_cybersecurity
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Your Lambdas, In Rust!
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Luciano Mammino](https://www.conf42.com/speaker_Luciano_Mammino) (Senior Architect @ fourTheorem). Page: https://www.conf42.com/Cloud_Native_2023_Luciano_Mammino_lambdas_rust
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Luciano Mammino](https://www.conf42.com/speaker_Luciano_Mammino) (Senior Architect @ fourTheorem), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Luciano_Mammino_lambdas_rust
 
 Video: https://www.youtube.com/watch?v=jJjdKJHqKkI
 
@@ -35,6 +35,10 @@ Rust is taking the software engineering world by storm, but how does it affect s
 - Learning rust is not easy, but is it worth it? My personal answer is yes. I've personally been through this journey of learning rust for the last probably three years or three years and a half. Learning rust on its own, it's a good investment.
 
 - So that's all I have for today. If you want to grab the slides, there is the link again. Check out my book and give me some feedback. Reach out to me and let me know what you think.
+
+## How to cite this talk
+
+Luciano Mammino, "Your Lambdas, In Rust!", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Luciano_Mammino_lambdas_rust
 
 ## Transcript
 

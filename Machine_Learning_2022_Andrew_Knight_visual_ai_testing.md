@@ -1,6 +1,6 @@
 # How Visual AI Makes Testing a Breeze
 
-A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Andrew Knight](https://www.conf42.com/speaker_Andrew_Knight) (Developer Advocate @ Applitools). Page: https://www.conf42.com/Machine_Learning_2022_Andrew_Knight_visual_ai_testing
+A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Andrew Knight](https://www.conf42.com/speaker_Andrew_Knight) (Developer Advocate @ Applitools), May 19 2022. Page: https://www.conf42.com/Machine_Learning_2022_Andrew_Knight_visual_ai_testing
 
 Video: https://www.youtube.com/watch?v=GpFtkqdto8g
 
@@ -23,6 +23,10 @@ If we can train an AI model to look for important visual differences between app
 - The visual test junit class has all visual testing code that I just showed you. It will capture a new snapshots and treat it as a checkpoints and compare against the baseline using visual AI to see if there's any differences. With Apple tools ultrafast grid you can test against multiple browsers.
 
 - Pandy: Teams should do visual testing from the start. Visual testing simplifies implementation and execution while catching more problems. It offers the advantage of making functional testing easier. You don't need to be an expert in AI or ML to use it.
+
+## How to cite this talk
+
+Andrew Knight, "How Visual AI Makes Testing a Breeze", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Andrew_Knight_visual_ai_testing
 
 ## Transcript
 

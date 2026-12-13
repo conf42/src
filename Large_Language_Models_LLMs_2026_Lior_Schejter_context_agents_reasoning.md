@@ -1,6 +1,6 @@
 # Beyond the Context Window: Building a "Mental Model" for Your AI Agents
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Lior Schejter](https://www.conf42.com/speaker_Lior_Schejter) (Lead R&D Architect). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Lior_Schejter_context_agents_reasoning
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Lior Schejter](https://www.conf42.com/speaker_Lior_Schejter) (Lead R&D Architect), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Lior_Schejter_context_agents_reasoning
 
 Video: https://www.youtube.com/watch?v=xUtMaen3D3Y
 
@@ -13,6 +13,10 @@ This talk introduces the Application Architecture Hub - a living, AI-maintained 
 We will explore how to move away from static, stale documentation and toward a system of automated "facets" (APIs, Domain Models, Events, and more) that allow AI agents to troubleshoot, design, and assess impact across your entire ecosystem. We'll explore how this can benefit workflows beyond coding, across the organization.
 
 Attendees will leave with a blueprint for building an ingestion pipeline that keeps their AI agents (and their humans) in sync with the "truth" of the codebase.
+
+## How to cite this talk
+
+Lior Schejter, "Beyond the Context Window: Building a "Mental Model" for Your AI Agents", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Lior_Schejter_context_agents_reasoning
 
 ## Transcript
 

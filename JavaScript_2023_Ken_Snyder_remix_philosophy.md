@@ -1,6 +1,6 @@
 # The Remix Philosophy is not Just for Remix
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Ken Snyder](https://www.conf42.com/speaker_Ken_Snyder) (Principal Engineer @ Shoreline Health). Page: https://www.conf42.com/JavaScript_2023_Ken_Snyder_remix_philosophy
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Ken Snyder](https://www.conf42.com/speaker_Ken_Snyder) (Principal Engineer @ Shoreline Health), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Ken_Snyder_remix_philosophy
 
 Video: https://www.youtube.com/watch?v=A-GwPQJ2wyQ
 
@@ -31,6 +31,10 @@ This talk includes:
 -  remix uses both server side and client side, the same fetch API as of node 18. We also saw how you can use form data to serialize forms. remix also takes advantage of some prefetching and caching that's built intro the web and built into browsers.
 
 -  remix recently came into version two. It allows you to get new features faster and allows you a lot of freedom in terms of when you want to update these breaking changes. When I write remix route, I don't have to worry where my code runs.
+
+## How to cite this talk
+
+Ken Snyder, "The Remix Philosophy is not Just for Remix", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Ken_Snyder_remix_philosophy
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Whose Method Is It Anyway?
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Jason C. McDonald](https://www.conf42.com/speaker_Jason_C_McDonald) (CEO @ MousePaw Media). Page: https://www.conf42.com/Python_2021_Jason_C_McDonald_Whose_Method_Is_It_Anyway
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Jason C. McDonald](https://www.conf42.com/speaker_Jason_C_McDonald) (CEO @ MousePaw Media), May 27 2021. Page: https://www.conf42.com/Python_2021_Jason_C_McDonald_Whose_Method_Is_It_Anyway
 
 Video: https://www.youtube.com/watch?v=svo8rcU-Q5Q
 
@@ -29,6 +29,10 @@ In the second half of this talk, you'll learn how to actually USE multiple inher
 - A short order cook mix can be imported from restaurant employees. The mix has to have a self dot ready attribute on the class using it. Then we need to actually brew the particular order for the customer. This can be done in a virtual environment.
 
 - Short order cook mix in and barista mix in don't inherit from each other. Solution is to explicitly call brew on the method that we want. Multiple inheritance and abstract based classes get really kind of interesting.
+
+## How to cite this talk
+
+Jason C. McDonald, "Whose Method Is It Anyway?", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Jason_C_McDonald_Whose_Method_Is_It_Anyway
 
 ## Transcript
 

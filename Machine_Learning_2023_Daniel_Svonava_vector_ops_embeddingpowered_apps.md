@@ -1,6 +1,6 @@
 # Vector Ops: How to run vector embedding-powered apps in production
 
-A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Daniel Svonava](https://www.conf42.com/speaker_Daniel_Svonava) (Co-Founder @ Superlinked). Page: https://www.conf42.com/Machine_Learning_2023_Daniel_Svonava_vector_ops_embeddingpowered_apps
+A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Daniel Svonava](https://www.conf42.com/speaker_Daniel_Svonava) (Co-Founder @ Superlinked), May 18 2023. Page: https://www.conf42.com/Machine_Learning_2023_Daniel_Svonava_vector_ops_embeddingpowered_apps
 
 Video: https://www.youtube.com/watch?v=v6rKfdqlwec
 
@@ -31,6 +31,10 @@ Vector embeddings are everywhere - from recommender systems to search engines an
 - The touch point between what we talked about before, vector representations of data and generative AI is this aspect of memory. There are libraries that are useful for working with, building on top of Generative AI use cases.
 
 - Today we looked at the connection of vector embeddings and generative AI. We are building a vector ops platform that makes building surgeon recommendations easier. We would love to learn from each other and deliver something useful. Connect on LinkedIn and take it from there.
+
+## How to cite this talk
+
+Daniel Svonava, "Vector Ops: How to run vector embedding-powered apps in production", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Daniel_Svonava_vector_ops_embeddingpowered_apps
 
 ## Transcript
 

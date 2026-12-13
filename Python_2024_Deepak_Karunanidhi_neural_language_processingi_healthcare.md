@@ -1,6 +1,6 @@
 # The Evolution of Natural Language Processing: Leveraging Generative AI and Transformers in Healthcare
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Deepak Karunanidhi](https://www.conf42.com/speaker_Deepak_Karunanidhi) (Associate Director - Data Science & Machine Learning @ Novartis). Page: https://www.conf42.com/Python_2024_Deepak_Karunanidhi_neural_language_processingi_healthcare
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Deepak Karunanidhi](https://www.conf42.com/speaker_Deepak_Karunanidhi) (Associate Director - Data Science & Machine Learning @ Novartis), February 29 2024. Page: https://www.conf42.com/Python_2024_Deepak_Karunanidhi_neural_language_processingi_healthcare
 
 Video: https://www.youtube.com/watch?v=IUsXHfDjaF0
 
@@ -19,6 +19,10 @@ Dive into the future of AI with "Neural Networks Unleashed: Python's Role." Join
 - BeRt is an bi directional encoder representation for transformer architecture. Can be used for a discriminative task like classification or identifying the anomaly in the text. Generative AI can be utilized for the classification task via prompt engineering techniques.
 
 - With generative AI in place, you are completely moving out from the whole model training phase. With that we can solve the motive behind the business objective or business problem on classify unidentifying the anomaly. Thank you for listening.
+
+## How to cite this talk
+
+Deepak Karunanidhi, "The Evolution of Natural Language Processing: Leveraging Generative AI and Transformers in Healthcare", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Deepak_Karunanidhi_neural_language_processingi_healthcare
 
 ## Transcript
 

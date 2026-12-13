@@ -1,12 +1,16 @@
 # Transforming Public Sector Observability: Leveraging AI and Business Intelligence for Enhanced Data Visibility
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Indraneel Madabhushini](https://www.conf42.com/speaker_Indraneel_Madabhushini) (Power BI Data Analyst). Page: https://www.conf42.com/Observability_2025_Indraneel_Madabhushini_public_visibility_intelligence
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Indraneel Madabhushini](https://www.conf42.com/speaker_Indraneel_Madabhushini) (Power BI Data Analyst), June 5 2025. Page: https://www.conf42.com/Observability_2025_Indraneel_Madabhushini_public_visibility_intelligence
 
 Video: https://www.youtube.com/watch?v=BV5XKk8p_00
 
 ## Abstract
 
 Discover how to transform mountains of monitoring data into actionable intelligence! I'll reveal my battle-tested framework for building observability solutions that both technical teams and executives love. Learn practical techniques to achieve full-stack visibility,
+
+## How to cite this talk
+
+Indraneel Madabhushini, "Transforming Public Sector Observability: Leveraging AI and Business Intelligence for Enhanced Data Visibility", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Indraneel_Madabhushini_public_visibility_intelligence
 
 ## Transcript
 

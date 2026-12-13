@@ -1,6 +1,6 @@
 # Metrics that Matter - Moving from Easy to Impactful
 
-A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Joel Tosi](https://www.conf42.com/speaker_Joel_Tosi) (Co-Founder @ Dojo & Co). Page: https://www.conf42.com/Kube_Native_2023_Joel_Tosi_metrics_matter_easy_impactful
+A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Joel Tosi](https://www.conf42.com/speaker_Joel_Tosi) (Co-Founder @ Dojo & Co), September 28 2023. Page: https://www.conf42.com/Kube_Native_2023_Joel_Tosi_metrics_matter_easy_impactful
 
 Video: https://www.youtube.com/watch?v=C7O_P9p9pTw
 
@@ -24,6 +24,10 @@ In this session, we walk through a simple grouping for metrics where the groupin
 - Another area I work with extensively and do a lot of research lately on is this idea of cognitive load. Many, many teams have too much cognitive to load. Getting better context closer to the team, closer to where the work is done, is the solution.
 
 - And lastly, I spend a lot of my time looking at social learning. By supporting social learning, we actually lower the dependency upon team members. The whole team learns together across skills and across contexts. And really look, metrics are always going to improve.
+
+## How to cite this talk
+
+Joel Tosi, "Metrics that Matter - Moving from Easy to Impactful", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Joel_Tosi_metrics_matter_easy_impactful
 
 ## Transcript
 

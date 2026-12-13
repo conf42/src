@@ -1,6 +1,6 @@
 # Technical writing in the age of AI. Is still a worthy career path?
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Tomas Fernandez](https://www.conf42.com/speaker_Tomas_Fernandez) (Technical Writer @ Semaphore). Page: https://www.conf42.com/DevSecOps_2023_Tomas_Fernandez_technical_writing_ai_career_path
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Tomas Fernandez](https://www.conf42.com/speaker_Tomas_Fernandez) (Technical Writer @ Semaphore), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Tomas_Fernandez_technical_writing_ai_career_path
 
 Video: https://www.youtube.com/watch?v=miBgmjh_9TI
 
@@ -17,6 +17,10 @@ This talk proposes methods and resources to leverage LLMs for technical writing.
 - There's so much more to editing than writing. You have to interview people, you have to talk to SMEs, to developers, to product managers. Until we have a language model that can have a creating with a developer and ask the right questions, I think we're safe.
 
 - It depends on the type of writing you do. Do you need the human touch? I think you do in all writing, even on technical writing. And if we do, I think technical editing is a very fulfilling and worthy career.
+
+## How to cite this talk
+
+Tomas Fernandez, "Technical writing in the age of AI. Is still a worthy career path?", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Tomas_Fernandez_technical_writing_ai_career_path
 
 ## Transcript
 

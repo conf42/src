@@ -1,12 +1,16 @@
 # Agentic Automation - How it will change the world of business process operations?
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Manish Ballal](https://www.conf42.com/speaker_Manish_Ballal) (Global GTM Lead (Generative AI) @ AWS). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Manish_Ballal_automation_process_operations
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Manish Ballal](https://www.conf42.com/speaker_Manish_Ballal) (Global GTM Lead (Generative AI) @ AWS), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Manish_Ballal_automation_process_operations
 
 Video: https://www.youtube.com/watch?v=mTMknZfNzlA
 
 ## Abstract
 
 Agentic Automation merges AI agents with automation, revolutionizing business ops. It boosts efficiency across industries, offering huge productivity gains. While presenting challenges, early adoption will put your company ahead in the next business revolution.
+
+## How to cite this talk
+
+Manish Ballal, "Agentic Automation - How it will change the world of business process operations?", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Manish_Ballal_automation_process_operations
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # In Ignotis : An introduction to Quantum Computing & Astrophysics
 
-A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Archit Srivastava](https://www.conf42.com/speaker_Archit_Srivastava) (Data Analyst @ Hewlett Packard Enterprise | AiQyaM). Page: https://www.conf42.com/Quantum_Computing_2023_Archit_Srivastava_in_Ignotis_introduction_astrophysics
+A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Archit Srivastava](https://www.conf42.com/speaker_Archit_Srivastava) (Data Analyst @ Hewlett Packard Enterprise | AiQyaM), June 29 2023. Page: https://www.conf42.com/Quantum_Computing_2023_Archit_Srivastava_in_Ignotis_introduction_astrophysics
 
 Video: https://www.youtube.com/watch?v=Sp2FZ5s6Qhc
 
@@ -33,6 +33,10 @@ The presentation will dive into the field exploring Quantum Gravity and how Quan
 - A 16 meters setup is being tested out at these Geo 600, by the GeO 600 team, along with the advanced lIgo. Could lead into the development of an experimental setup to prove the quantum gravity and the existence of gravitons. These developments could lead to advantages in various fields.
 
 - The conclusions that we can drive out of the talk will be so these methods and researchers can help us explore the unknown area of the quantum gravity. They have potential to hypothesize a method to experimentally prove the existence of gravitons. And the explorations may help in the development in the field of gravitational wave detection.
+
+## How to cite this talk
+
+Archit Srivastava, "In Ignotis : An introduction to Quantum Computing & Astrophysics", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Archit_Srivastava_in_Ignotis_introduction_astrophysics
 
 ## Transcript
 

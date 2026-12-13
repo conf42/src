@@ -1,12 +1,16 @@
 # Mastering Multi-Cloud Database Resilience: Oracle & SQL Server in a Cloud-Native World
 
-A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Adithya Sirimalla](https://www.conf42.com/speaker_Adithya_Sirimalla) (Software Developer and DBA @ Enliven Technologies). Page: https://www.conf42.com/Incident_Management_2025_Adithya_Sirimalla_multicloud_databases_resilience
+A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Adithya Sirimalla](https://www.conf42.com/speaker_Adithya_Sirimalla) (Software Developer and DBA @ Enliven Technologies), October 2 2025. Page: https://www.conf42.com/Incident_Management_2025_Adithya_Sirimalla_multicloud_databases_resilience
 
 Video: https://www.youtube.com/watch?v=NiJ3KtbZjG8
 
 ## Abstract
 
 Learn how to manage Oracle & SQL Server across AWS, Azure, and OCI with confidence! Discover best practices for automation, monitoring, and disaster recovery to build secure, resilient, and cost-optimized multi-cloud database environments.
+
+## How to cite this talk
+
+Adithya Sirimalla, "Mastering Multi-Cloud Database Resilience: Oracle & SQL Server in a Cloud-Native World", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Adithya_Sirimalla_multicloud_databases_resilience
 
 ## Transcript
 

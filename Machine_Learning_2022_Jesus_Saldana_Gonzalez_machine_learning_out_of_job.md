@@ -1,6 +1,6 @@
 # Machine learning won't put you out of a job (but it will change yours)
 
-A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Jesus Saldana Gonzalez](https://www.conf42.com/speaker_Jesus_Saldana_Gonzalez) (Data Scientist @ Globant). Page: https://www.conf42.com/Machine_Learning_2022_Jesus_Saldana_Gonzalez_machine_learning_out_of_job
+A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Jesus Saldana Gonzalez](https://www.conf42.com/speaker_Jesus_Saldana_Gonzalez) (Data Scientist @ Globant), May 19 2022. Page: https://www.conf42.com/Machine_Learning_2022_Jesus_Saldana_Gonzalez_machine_learning_out_of_job
 
 Video: https://www.youtube.com/watch?v=bsn3f52huUw
 
@@ -19,6 +19,10 @@ But in this uncertain landscape, one thing is clear: machine learning won't put 
 - GitHub Copilot is a tool capable of generating code for an input. Thanks to machine learning, in addition to modifying multimedia files, it is also possible to generate them. This kind of technology will revolutionate the world of design, but designers will not disappear.
 
 - Augmented intelligence is the use of artificial intelligence to augment your own capabilities. Artificial intelligence will become so commonplace that almost anyone will use it in their job. The challenge will be to understand how these machine learning algorithms think.
+
+## How to cite this talk
+
+Jesus Saldana Gonzalez, "Machine learning won't put you out of a job (but it will change yours)", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Jesus_Saldana_Gonzalez_machine_learning_out_of_job
 
 ## Transcript
 

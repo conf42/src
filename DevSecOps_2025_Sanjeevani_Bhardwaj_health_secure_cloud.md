@@ -1,12 +1,16 @@
 # DevSecOps Health Framework: 4-Dimension Assessment Cutting Incidents by 42%
 
-A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Sanjeevani Bhardwaj](https://www.conf42.com/speaker_Sanjeevani_Bhardwaj) (Director, Product Management @ Salesforce). Page: https://www.conf42.com/DevSecOps_2025_Sanjeevani_Bhardwaj_health_secure_cloud
+A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Sanjeevani Bhardwaj](https://www.conf42.com/speaker_Sanjeevani_Bhardwaj) (Director, Product Management @ Salesforce), December 4 2025. Page: https://www.conf42.com/DevSecOps_2025_Sanjeevani_Bhardwaj_health_secure_cloud
 
 Video: https://www.youtube.com/watch?v=7xz4n_dSKwM
 
 ## Abstract
 
 Learn how a 4-dimension Technical Health Index transforms reactive DevSecOps into proactive security optimization, delivering 42% fewer incidents and 2.8× faster secure development across 15 enterprise implementations. Get actionable metrics for your pipeline.
+
+## How to cite this talk
+
+Sanjeevani Bhardwaj, "DevSecOps Health Framework: 4-Dimension Assessment Cutting Incidents by 42%", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Sanjeevani_Bhardwaj_health_secure_cloud
 
 ## Transcript
 

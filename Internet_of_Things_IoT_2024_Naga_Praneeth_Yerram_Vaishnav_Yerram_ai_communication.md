@@ -1,12 +1,16 @@
 # The Future of IoT and Unified Communications: AI-Driven Connectivity Enhancements
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Naga Praneeth Yerram](https://www.conf42.com/speaker_Naga_Praneeth_Yerram) (Unified Communications Engineer @ Informatica) and [Vaishnav Yerram](https://www.conf42.com/speaker_Vaishnav_Yerram) (Senior Operations Manager @ KIK IT). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Naga_Praneeth_Yerram_Vaishnav_Yerram_ai_communication
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Naga Praneeth Yerram](https://www.conf42.com/speaker_Naga_Praneeth_Yerram) (Unified Communications Engineer @ Informatica) and [Vaishnav Yerram](https://www.conf42.com/speaker_Vaishnav_Yerram) (Senior Operations Manager @ KIK IT), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Naga_Praneeth_Yerram_Vaishnav_Yerram_ai_communication
 
 Video: https://www.youtube.com/watch?v=xCWEj__9ROQ
 
 ## Abstract
 
 Discover how AI and IoT are revolutionizing Unified Communications! From predictive call routing to real-time transcription, learn how these cutting-edge technologies are transforming industries, enhancing collaboration, and driving seamless, automated communication ecosystems.
+
+## How to cite this talk
+
+Naga Praneeth Yerram and Vaishnav Yerram, "The Future of IoT and Unified Communications: AI-Driven Connectivity Enhancements", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Naga_Praneeth_Yerram_Vaishnav_Yerram_ai_communication
 
 ## Transcript
 

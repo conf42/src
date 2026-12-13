@@ -1,12 +1,16 @@
 # Transforming Financial Workflows: Harnessing Automation in Multi-Cloud Ecosystems
 
-A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Naveen Gowda](https://www.conf42.com/speaker_Naveen_Gowda) (Director, Data Engineering & Integrations @ Couchbase). Page: https://www.conf42.com/Chaos_Engineering_2025_Naveen_Gowda_financial_automation_ecosystems
+A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Naveen Gowda](https://www.conf42.com/speaker_Naveen_Gowda) (Director, Data Engineering & Integrations @ Couchbase), February 20 2025. Page: https://www.conf42.com/Chaos_Engineering_2025_Naveen_Gowda_financial_automation_ecosystems
 
 Video: https://www.youtube.com/watch?v=5V9dcIAVAA4
 
 ## Abstract
 
 Discover how to revolutionize financial workflows with automation! Learn to integrate Salesforce Billing, Avalara, and NetSuite for 98% tax accuracy, 99.99% uptime, and lightning-fast reconciliation. Unlock strategies to scale, reduce manual effort by 50%, and drive growth in multi-cloud ecosystems!
+
+## How to cite this talk
+
+Naveen Gowda, "Transforming Financial Workflows: Harnessing Automation in Multi-Cloud Ecosystems", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Naveen_Gowda_financial_automation_ecosystems
 
 ## Transcript
 

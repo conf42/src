@@ -1,6 +1,6 @@
 # Zero-Latency UX with JSON Mirrors: Rethinking Data Access Beyond the Backend
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Haim Michael](https://www.conf42.com/speaker_Haim_Michael) (Founder & CEO @ Zindell Technologies). Page: https://www.conf42.com/Chaos_Engineering_2026_Haim_Michael_json_latency_ux
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Haim Michael](https://www.conf42.com/speaker_Haim_Michael) (Founder & CEO @ Zindell Technologies), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Haim_Michael_json_latency_ux
 
 Video: https://www.youtube.com/watch?v=Sem8hEPWi1M
 
@@ -15,6 +15,10 @@ At runtime, the browser becomes the execution engine. All filtering, searching, 
 This session walks through the architectural decisions behind this approach, including data shaping strategies, trade-offs between freshness and performance, memory considerations in the browser, and techniques for maintaining consistency between relational and static representations. We will also discuss when this model breaks down and how to measure its effectiveness.
 
 Rather than introducing new infrastructure or exotic technologies, this talk demonstrates how rethinking data flow, shifting computation to the edge, and precomputing aggressively can unlock significant performance gains even in conventional environments.
+
+## How to cite this talk
+
+Haim Michael, "Zero-Latency UX with JSON Mirrors: Rethinking Data Access Beyond the Backend", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Haim_Michael_json_latency_ux
 
 ## Transcript
 

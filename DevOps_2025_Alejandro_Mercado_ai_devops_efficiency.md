@@ -1,12 +1,16 @@
 # Leveraging AI in DevOps: Next-Generation Strategies for Enhanced Efficiency and Innovation
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Alejandro Mercado](https://www.conf42.com/speaker_Alejandro_Mercado) (Sales & DevOps Engineer @ KMMX). Page: https://www.conf42.com/DevOps_2025_Alejandro_Mercado_ai_devops_efficiency
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Alejandro Mercado](https://www.conf42.com/speaker_Alejandro_Mercado) (Sales & DevOps Engineer @ KMMX), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Alejandro_Mercado_ai_devops_efficiency
 
 Video: https://www.youtube.com/watch?v=XwoRmHaxecg
 
 ## Abstract
 
 The landscape of software development and IT has been transformed by the DevOps practices, aiming to unify software development and software operation. The assimilation of AI has further revolutionized this domain, offering significant advancements in efficiency, reliability, and innovation.
+
+## How to cite this talk
+
+Alejandro Mercado, "Leveraging AI in DevOps: Next-Generation Strategies for Enhanced Efficiency and Innovation", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Alejandro_Mercado_ai_devops_efficiency
 
 ## Transcript
 

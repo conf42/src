@@ -1,6 +1,6 @@
 # Reduce AI Agents Costs and Mistakes with Semantic tool Selection
 
-A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Elizabeth Fuentes Leone](https://www.conf42.com/speaker_Elizabeth_Fuentes_Leone) (Developer Advocate @ AWS). Page: https://www.conf42.com/AI_Agents_2026_Elizabeth_Fuentes_Leone_tools_semantic_cost
+A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Elizabeth Fuentes Leone](https://www.conf42.com/speaker_Elizabeth_Fuentes_Leone) (Developer Advocate @ AWS), September 24 2026. Page: https://www.conf42.com/AI_Agents_2026_Elizabeth_Fuentes_Leone_tools_semantic_cost
 
 Video: https://www.youtube.com/watch?v=8Dxg8CmJWsI
 
@@ -13,6 +13,10 @@ Semantic tool selection filters tools before they reach the LLM context using ve
 This talk walks you through building TWO versions of the same travel agent to prove semantic tool selection works. By comparing the agents side-by-side on identical queries, you'll see dramatic improvements in both accuracy and cost and learn how to implement dynamic tool filtering that preserves conversation memory across multi-turn sessions.
 
 You'll leave with working Python code and production patterns you can deploy immediately.
+
+## How to cite this talk
+
+Elizabeth Fuentes Leone, "Reduce AI Agents Costs and Mistakes with Semantic tool Selection", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Elizabeth_Fuentes_Leone_tools_semantic_cost
 
 ## Transcript
 

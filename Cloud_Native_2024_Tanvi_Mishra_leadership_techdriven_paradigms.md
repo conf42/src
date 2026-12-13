@@ -1,6 +1,6 @@
 # Leadership 2.0: Adapting to Tech-Driven Paradigms
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Tanvi Mishra](https://www.conf42.com/speaker_Tanvi_Mishra) (Product & Strategy Head @ Amazon). Page: https://www.conf42.com/Cloud_Native_2024_Tanvi_Mishra_leadership_techdriven_paradigms
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Tanvi Mishra](https://www.conf42.com/speaker_Tanvi_Mishra) (Product & Strategy Head @ Amazon), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Tanvi_Mishra_leadership_techdriven_paradigms
 
 Video: https://www.youtube.com/watch?v=FBV7wahXjTI
 
@@ -21,6 +21,10 @@ Embrace Leadership 2.0! Join me in exploring the crucial shift in leadership dem
 - As a product manager, developing teams and managing development roadmaps can be tricky. Three key challenges include business impact assessment, strategic alignment and user feedback. Amazon works on a very customer centric approach. This helps us always go back and pivot our approach whenever required.
 
 - Data is the coolest tool and absolutely it is a non negotiable tool for developing great products. Once the launch has been completed, there are multiple techniques for managing the product lifecycle. All of these strategies revolve around developing and evolving products post launch.
+
+## How to cite this talk
+
+Tanvi Mishra, "Leadership 2.0: Adapting to Tech-Driven Paradigms", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Tanvi_Mishra_leadership_techdriven_paradigms
 
 ## Transcript
 

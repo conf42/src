@@ -1,12 +1,16 @@
 # Strategic Role of AI-Powered Recommendation Systems in Shaping Industries
 
-A talk at [Conf42 Robotics 2025](https://www.conf42.com/robotics2025) by [Ankita Saxena](https://www.conf42.com/speaker_Ankita_Saxena) (Sr. Product Manager @ Amazon, CARNEGIE MELLON UNIVERSITY). Page: https://www.conf42.com/Robotics_2025_Ankita_Saxena_ai_insights_industry
+A talk at [Conf42 Robotics 2025](https://www.conf42.com/robotics2025) by [Ankita Saxena](https://www.conf42.com/speaker_Ankita_Saxena) (Sr. Product Manager @ Amazon, CARNEGIE MELLON UNIVERSITY), November 20 2025. Page: https://www.conf42.com/Robotics_2025_Ankita_Saxena_ai_insights_industry
 
 Video: https://www.youtube.com/watch?v=vXAqWlclRwI
 
 ## Abstract
 
 Discover how AI-powered recommendation systems are transforming from simple suggestion engines into strategic infrastructure driving personalization, efficiency, and competitive advantage across industries from e-commerce to robotics-enabled marketplaces.
+
+## How to cite this talk
+
+Ankita Saxena, "Strategic Role of AI-Powered Recommendation Systems in Shaping Industries", Conf42 Robotics 2025, November 20 2025. https://www.conf42.com/Robotics_2025_Ankita_Saxena_ai_insights_industry
 
 ## Transcript
 

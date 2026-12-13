@@ -1,12 +1,16 @@
 # Managing Databases in the Cloud is BROKEN!
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Matan Nataf](https://www.conf42.com/speaker_Matan_Nataf) (Co-Founder & CEO @ Rapydo). Page: https://www.conf42.com/Cloud_Native_2025_Matan_Nataf_rapydo_databases_broken
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Matan Nataf](https://www.conf42.com/speaker_Matan_Nataf) (Co-Founder & CEO @ Rapydo), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Matan_Nataf_rapydo_databases_broken
 
 Video: https://www.youtube.com/watch?v=J5wbOyQwjVM
 
 ## Abstract
 
 Managing databases in the cloud is more challenging than it should be—complexity, performance issues, and hidden costs create constant headaches. This session dives into why current approaches are broken and explores practical strategies to simplify operations, optimize performance, and regain control.
+
+## How to cite this talk
+
+Matan Nataf, "Managing Databases in the Cloud is BROKEN!", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Matan_Nataf_rapydo_databases_broken
 
 ## Transcript
 

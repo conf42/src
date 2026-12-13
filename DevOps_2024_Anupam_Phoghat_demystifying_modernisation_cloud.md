@@ -1,6 +1,6 @@
 # Demystifying Modernisation: True Potential of Cloud Technology
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Anupam Phoghat](https://www.conf42.com/speaker_Anupam_Phoghat) (Associate Director @ Cognizant Servian). Page: https://www.conf42.com/DevOps_2024_Anupam_Phoghat_demystifying_modernisation_cloud
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Anupam Phoghat](https://www.conf42.com/speaker_Anupam_Phoghat) (Associate Director @ Cognizant Servian), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Anupam_Phoghat_demystifying_modernisation_cloud
 
 Video: https://www.youtube.com/watch?v=J6nTNp3Q0Is
 
@@ -17,6 +17,10 @@ In the fast-paced digital landscape, businesses are increasingly looking to leve
 - Application modernization is the process of updating and refactoring existing applications to take advantage of new technologies and cloud platforms. Google offers a range of tools that can help businesses to modernize their application. Here are the three main ways to migrate to the cloud.
 
 - Application modernization and cloud migration have distinct focuses and scopes. From a focus perspective, application modernization enhances application architecture. Cloud migration primarily involves shifting your application from on premises to the cloud. By understanding infrastructure modernization, data modernization and application modernisation as interconnected components, businesses can embark on a comprehensive journey to transform their applications.
+
+## How to cite this talk
+
+Anupam Phoghat, "Demystifying Modernisation: True Potential of Cloud Technology", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Anupam_Phoghat_demystifying_modernisation_cloud
 
 ## Transcript
 

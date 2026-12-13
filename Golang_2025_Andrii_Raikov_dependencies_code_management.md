@@ -1,12 +1,16 @@
 # The "Rabbit Hole" of Dependencies in Golang
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Andrii Raikov](https://www.conf42.com/speaker_Andrii_Raikov) (Principal Software Engineer @ Delivery Hero). Page: https://www.conf42.com/Golang_2025_Andrii_Raikov_dependencies_code_management
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Andrii Raikov](https://www.conf42.com/speaker_Andrii_Raikov) (Principal Software Engineer @ Delivery Hero), April 3 2025. Page: https://www.conf42.com/Golang_2025_Andrii_Raikov_dependencies_code_management
 
 Video: https://www.youtube.com/watch?v=jntHMm3mLVA
 
 ## Abstract
 
 Dependency management culture is something commonly missed in many companies. Poorly managed deps cause broken updates, circular dependencies, and the dreaded “helpers” folder that turns into a black hole. Small decisions in package design can lead to massive tech debt. Learn together to avoid.
+
+## How to cite this talk
+
+Andrii Raikov, "The "Rabbit Hole" of Dependencies in Golang", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Andrii_Raikov_dependencies_code_management
 
 ## Transcript
 

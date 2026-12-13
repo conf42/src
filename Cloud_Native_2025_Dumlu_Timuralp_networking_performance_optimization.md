@@ -1,12 +1,16 @@
 # Life of a packet in Amazon EKS
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Dumlu Timuralp](https://www.conf42.com/speaker_Dumlu_Timuralp) (Senior Solutions Architect, Global Financial Services @ AWS). Page: https://www.conf42.com/Cloud_Native_2025_Dumlu_Timuralp_networking_performance_optimization
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Dumlu Timuralp](https://www.conf42.com/speaker_Dumlu_Timuralp) (Senior Solutions Architect, Global Financial Services @ AWS), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Dumlu_Timuralp_networking_performance_optimization
 
 Video: https://www.youtube.com/watch?v=LZahLhuuxSQ
 
 ## Abstract
 
 Ever wonder how packets navigate the Amazon EKS maze? Join me for a wild ride from internet to pod, demystifying Route53, ALB, and VPC magic along the way. No more being stuck between teams during outages – become the go-to troubleshooter. It's like 'The Magic School Bus' for cloud networking!
+
+## How to cite this talk
+
+Dumlu Timuralp, "Life of a packet in Amazon EKS", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Dumlu_Timuralp_networking_performance_optimization
 
 ## Transcript
 

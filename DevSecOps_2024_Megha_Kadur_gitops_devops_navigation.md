@@ -1,12 +1,16 @@
 # GitOps Dynamics: Navigating the new era of DevOps
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Megha Kadur](https://www.conf42.com/speaker_Megha_Kadur) (DevOps Engineer @ Barracuda). Page: https://www.conf42.com/DevSecOps_2024_Megha_Kadur_gitops_devops_navigation
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Megha Kadur](https://www.conf42.com/speaker_Megha_Kadur) (DevOps Engineer @ Barracuda), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Megha_Kadur_gitops_devops_navigation
 
 Video: https://www.youtube.com/watch?v=CW5SnOronGQ
 
 ## Abstract
 
 GitOps enhances the DevOps experience/process. My talk is based on GitOps. I will be explaining GitOps workflow, its use cases, and how companies can incorporate GitOps in their organization.
+
+## How to cite this talk
+
+Megha Kadur, "GitOps Dynamics: Navigating the new era of DevOps", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Megha_Kadur_gitops_devops_navigation
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Site Reliability at Scale: Architecting Resilient Multi-Cloud Infrastructure
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sai Prasad Mukala](https://www.conf42.com/speaker_Sai_Prasad_Mukala) (Enterprise Architect @ Info Keys Inc). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sai_Prasad_Mukala_site_reliability_scale
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sai Prasad Mukala](https://www.conf42.com/speaker_Sai_Prasad_Mukala) (Enterprise Architect @ Info Keys Inc), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sai_Prasad_Mukala_site_reliability_scale
 
 Video: https://www.youtube.com/watch?v=KMy-Bs7_0ko
 
 ## Abstract
 
 Discover how elite SRE teams master multi-cloud complexity! Learn actionable strategies for AI-powered automation, securing distributed systems, and maintaining reliability at the edge—slash outage durations and operational costs while building resilience in today's evolving infrastructure landscape
+
+## How to cite this talk
+
+Sai Prasad Mukala, "Site Reliability at Scale: Architecting Resilient Multi-Cloud Infrastructure", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sai_Prasad_Mukala_site_reliability_scale
 
 ## Transcript
 

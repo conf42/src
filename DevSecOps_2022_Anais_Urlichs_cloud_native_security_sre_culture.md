@@ -1,6 +1,6 @@
 # Integrating Cloud Native Security into the SRE culture
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Anais Urlichs](https://www.conf42.com/speaker_Anais_Urlichs) (Developer Advocate @ Aqua Security). Page: https://www.conf42.com/DevSecOps_2022_Anais_Urlichs_cloud_native_security_sre_culture
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Anais Urlichs](https://www.conf42.com/speaker_Anais_Urlichs) (Developer Advocate @ Aqua Security), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Anais_Urlichs_cloud_native_security_sre_culture
 
 Video: https://www.youtube.com/watch?v=x3RypTKyZqs
 
@@ -23,6 +23,10 @@ When we integrate DevSecOps into our SRE culture, we often perceive Security as 
 - Trivia is an all in one security scanner. It does vulnerability scans of any container image it finds inside of your cluster. It also does exposed secret scans. If everything is a Kubernetes resource, you can then use the same processes across your stack.
 
 - The same doesn't hold true for security, right? You don't need to define how you scan your resources. Set up alerts and make your vulnerabilities scream at you. optimize based on what works for your team. Every application will be differently deployed depending on your environment.
+
+## How to cite this talk
+
+Anais Urlichs, "Integrating Cloud Native Security into the SRE culture", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Anais_Urlichs_cloud_native_security_sre_culture
 
 ## Transcript
 

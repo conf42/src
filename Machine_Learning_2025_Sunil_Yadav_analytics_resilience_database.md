@@ -1,12 +1,16 @@
 # ML-Powered Database Resilience: Predictive Analytics for 99.98% Oracle Cloud Availability
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sunil Yadav](https://www.conf42.com/speaker_Sunil_Yadav) (University of Pune). Page: https://www.conf42.com/Machine_Learning_2025_Sunil_Yadav_analytics_resilience_database
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sunil Yadav](https://www.conf42.com/speaker_Sunil_Yadav) (University of Pune), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Sunil_Yadav_analytics_resilience_database
 
 Video: https://www.youtube.com/watch?v=cVm7KfePvIs
 
 ## Abstract
 
 Discover how ML predicts 83% of database failures before they happen! Learn how 750+ enterprises achieve 99.98% availability while cutting costs by 47%. Transform database resilience with predictive analytics that deliver 300% ROI.
+
+## How to cite this talk
+
+Sunil Yadav, "ML-Powered Database Resilience: Predictive Analytics for 99.98% Oracle Cloud Availability", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sunil_Yadav_analytics_resilience_database
 
 ## Transcript
 

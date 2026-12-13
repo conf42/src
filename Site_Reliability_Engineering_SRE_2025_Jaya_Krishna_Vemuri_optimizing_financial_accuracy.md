@@ -1,12 +1,16 @@
 # Optimizing Financial Accuracy: Cloud-Driven Reconciliation for Scalable and Resilient Investment Banking
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Jaya Krishna Vemuri](https://www.conf42.com/speaker_Jaya_Krishna_Vemuri) (Vice President @ State Street Bank and Trust Company). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Jaya_Krishna_Vemuri_optimizing_financial_accuracy
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Jaya Krishna Vemuri](https://www.conf42.com/speaker_Jaya_Krishna_Vemuri) (Vice President @ State Street Bank and Trust Company), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Jaya_Krishna_Vemuri_optimizing_financial_accuracy
 
 Video: https://www.youtube.com/watch?v=eID6oWAWJNQ
 
 ## Abstract
 
 Optimize financial data accuracy in investment banking! Cloud-powered reconciliation cuts errors, automates compliance, and scales effortlessly. Top firms reduced manual effort by 75% & costs by 40% while boosting accuracy. Join us to transform financial data integrity!
+
+## How to cite this talk
+
+Jaya Krishna Vemuri, "Optimizing Financial Accuracy: Cloud-Driven Reconciliation for Scalable and Resilient Investment Banking", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Jaya_Krishna_Vemuri_optimizing_financial_accuracy
 
 ## Transcript
 

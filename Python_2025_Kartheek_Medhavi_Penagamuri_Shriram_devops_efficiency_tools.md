@@ -1,12 +1,16 @@
 # AI-Powered Development: Revolutionizing Developer Productivity
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Kartheek Medhavi Penagamuri Shriram](https://www.conf42.com/speaker_Kartheek_Medhavi_Penagamuri_Shriram) (Senior Software Engineer @ Microsoft). Page: https://www.conf42.com/Python_2025_Kartheek_Medhavi_Penagamuri_Shriram_devops_efficiency_tools
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Kartheek Medhavi Penagamuri Shriram](https://www.conf42.com/speaker_Kartheek_Medhavi_Penagamuri_Shriram) (Senior Software Engineer @ Microsoft), February 6 2025. Page: https://www.conf42.com/Python_2025_Kartheek_Medhavi_Penagamuri_Shriram_devops_efficiency_tools
 
 Video: https://www.youtube.com/watch?v=yVd2DID4TOc
 
 ## Abstract
 
 Unlock the future of DevOps with AI-powered tools that supercharge developer productivity! Learn how to leverage AI-driven coding assistants, smart integrations, and cutting-edge models to accelerate development, reduce errors, and innovate faster. Don’t miss out on transforming your DevOps workflow
+
+## How to cite this talk
+
+Kartheek Medhavi Penagamuri Shriram, "AI-Powered Development: Revolutionizing Developer Productivity", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Kartheek_Medhavi_Penagamuri_Shriram_devops_efficiency_tools
 
 ## Transcript
 

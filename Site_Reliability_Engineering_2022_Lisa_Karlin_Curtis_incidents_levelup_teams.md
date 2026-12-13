@@ -1,6 +1,6 @@
 # Using incidents to level-up your teams
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Lisa Karlin Curtis](https://www.conf42.com/speaker_Lisa_Karlin_Curtis) (Product Engineer @ incident.io). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Lisa_Karlin_Curtis_incidents_levelup_teams
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Lisa Karlin Curtis](https://www.conf42.com/speaker_Lisa_Karlin_Curtis) (Product Engineer @ incident.io), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Lisa_Karlin_Curtis_incidents_levelup_teams
 
 Video: https://www.youtube.com/watch?v=10FK7iL9u18
 
@@ -25,6 +25,10 @@ Finally, we'll discuss how to make this part of the culture of an organisation: 
 - Lisa Karlin Curtis joined incident IO as employee number two last year. She says incidents have accelerated her career by making her a better engineer. Incidents teach you to build systems that fail gracefully. They also help forge strong relationships along the way.
 
 - Using an incident management platform really does help with this. If this information is accessible, you're enabling everyone to learn from your experience. Watch out for anyone playing the hero. If you get a lot of recognition for resolving incidents, imagine how much you'll get for leveling up your whole team.
+
+## How to cite this talk
+
+Lisa Karlin Curtis, "Using incidents to level-up your teams", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Lisa_Karlin_Curtis_incidents_levelup_teams
 
 ## Transcript
 

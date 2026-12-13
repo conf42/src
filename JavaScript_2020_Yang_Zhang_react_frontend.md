@@ -1,6 +1,6 @@
 # Building React frontends visually
 
-A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Yang Zhang](https://www.conf42.com/speaker_Yang_Zhang) (Co-Founder @ Plasmic). Page: https://www.conf42.com/JavaScript_2020_Yang_Zhang_react_frontend
+A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Yang Zhang](https://www.conf42.com/speaker_Yang_Zhang) (Co-Founder @ Plasmic), September 30 2020. Page: https://www.conf42.com/JavaScript_2020_Yang_Zhang_react_frontend
 
 Video: https://www.youtube.com/watch?v=BdCwJiHlDnE
 
@@ -23,6 +23,10 @@ Design tools are fast and amazing tools for thought, but for a host of reasons a
 - Plasmic is a client application with a lot of complex state that is constantly changing. What makes this application tricky is the combination of latency with scale. This is where tools like state management frameworks come into play.
 
 - Another imported feature of plasma is one that I haven't shown in this demo, is code components. This is about the ability to bring in your existing react components, maybe from your own code base or maybe from a library like material UI. The goal is really to automate away and do as much as possible of the grunt work of translating designs into web standards.
+
+## How to cite this talk
+
+Yang Zhang, "Building React frontends visually", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Yang_Zhang_react_frontend
 
 ## Transcript
 

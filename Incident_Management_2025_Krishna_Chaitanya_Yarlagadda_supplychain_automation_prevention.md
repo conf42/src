@@ -1,12 +1,16 @@
 # AI-Powered Incident Prevention: Supply Chain Monitoring & Automated Response
 
-A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Krishna Chaitanya Yarlagadda](https://www.conf42.com/speaker_Krishna_Chaitanya_Yarlagadda) (Senior Manager - Data Science & Analytics @ Mercury Financial). Page: https://www.conf42.com/Incident_Management_2025_Krishna_Chaitanya_Yarlagadda_supplychain_automation_prevention
+A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Krishna Chaitanya Yarlagadda](https://www.conf42.com/speaker_Krishna_Chaitanya_Yarlagadda) (Senior Manager - Data Science & Analytics @ Mercury Financial), October 2 2025. Page: https://www.conf42.com/Incident_Management_2025_Krishna_Chaitanya_Yarlagadda_supplychain_automation_prevention
 
 Video: https://www.youtube.com/watch?v=e8t_hME_mlc
 
 ## Abstract
 
 Supply chain disruptions cascade into critical incidents within hours. I'll show how AI transforms reactive firefighting into proactive prevention using ML to detect anomalies, predict failures, and automate responses before incidents escalate.
+
+## How to cite this talk
+
+Krishna Chaitanya Yarlagadda, "AI-Powered Incident Prevention: Supply Chain Monitoring & Automated Response", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Krishna_Chaitanya_Yarlagadda_supplychain_automation_prevention
 
 ## Transcript
 

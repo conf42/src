@@ -1,12 +1,16 @@
 # Building Agentic AI Platforms: Lessons from Autonomous Mortgage Processing at Scale
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Naganarendar Chitturi](https://www.conf42.com/speaker_Naganarendar_Chitturi) (Senior Solutions Architect @ Newrez). Page: https://www.conf42.com/Platform_Engineering_2025_Naganarendar_Chitturi_mortgage_autonomous_lessons
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Naganarendar Chitturi](https://www.conf42.com/speaker_Naganarendar_Chitturi) (Senior Solutions Architect @ Newrez), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Naganarendar_Chitturi_mortgage_autonomous_lessons
 
 Video: https://www.youtube.com/watch?v=UPhNv3VlkGI
 
 ## Abstract
 
 Ready to build AI platforms that think and act autonomously? Discover battle-tested architectural patterns from mortgage AI systems that process complex workflows with minimal human intervention.
+
+## How to cite this talk
+
+Naganarendar Chitturi, "Building Agentic AI Platforms: Lessons from Autonomous Mortgage Processing at Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Naganarendar_Chitturi_mortgage_autonomous_lessons
 
 ## Transcript
 

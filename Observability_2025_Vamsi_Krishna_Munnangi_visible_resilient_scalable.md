@@ -1,12 +1,16 @@
 # Cloud-Native Observability: Building Visible, Resilient, and Scalable Enterprise Systems
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Vamsi Krishna Munnangi](https://www.conf42.com/speaker_Vamsi_Krishna_Munnangi) (Walmart). Page: https://www.conf42.com/Observability_2025_Vamsi_Krishna_Munnangi_visible_resilient_scalable
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Vamsi Krishna Munnangi](https://www.conf42.com/speaker_Vamsi_Krishna_Munnangi) (Walmart), June 5 2025. Page: https://www.conf42.com/Observability_2025_Vamsi_Krishna_Munnangi_visible_resilient_scalable
 
 Video: https://www.youtube.com/watch?v=xSYwSeMXOvA
 
 ## Abstract
 
 Discover how elite teams slash incident resolution time by 40% with cloud-native observability! Learn the exact architecture patterns that transformed chaotic microservices into crystal-clear systems. Master distributed tracing secrets that make the invisible.
+
+## How to cite this talk
+
+Vamsi Krishna Munnangi, "Cloud-Native Observability: Building Visible, Resilient, and Scalable Enterprise Systems", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Vamsi_Krishna_Munnangi_visible_resilient_scalable
 
 ## Transcript
 

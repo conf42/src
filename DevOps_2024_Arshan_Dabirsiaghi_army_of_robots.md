@@ -1,6 +1,6 @@
 # Who Secures Our Code When an Army of Robots Is Writing It?
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Arshan Dabirsiaghi](https://www.conf42.com/speaker_Arshan_Dabirsiaghi) (CTO @ Pixee). Page: https://www.conf42.com/DevOps_2024_Arshan_Dabirsiaghi_army_of_robots
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Arshan Dabirsiaghi](https://www.conf42.com/speaker_Arshan_Dabirsiaghi) (CTO @ Pixee), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Arshan_Dabirsiaghi_army_of_robots
 
 Video: https://www.youtube.com/watch?v=0_MiJkthRwg
 
@@ -21,6 +21,10 @@ LLMs are helping developers write more code with the same vulnerability. Securit
 - Another strategy is to make it hard to exploit your insecure code. These rasp tools are injecting sensors and actuators into the application itself. These tools can help with many things, but there's still things that humans can't help with.
 
 - Code modder is an open source code mod library for Java and Python today. The idea is a code mod is a little bit of code that changes a lot of code. What we're trying to do with this open source project is create 50 or 100 rules or code mods in order to upgrade code.
+
+## How to cite this talk
+
+Arshan Dabirsiaghi, "Who Secures Our Code When an Army of Robots Is Writing It?", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Arshan_Dabirsiaghi_army_of_robots
 
 ## Transcript
 

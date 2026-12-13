@@ -1,6 +1,6 @@
 # The Polyglot Cloud Native Debugger - Going Beyond APM
 
-A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Shai Almog](https://www.conf42.com/speaker_Shai_Almog) (Developer Advocate @ Lightrun). Page: https://www.conf42.com/Python_2022_Shai_Almog_polyglot_cloudnative_debugger_beyond_apm
+A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Shai Almog](https://www.conf42.com/speaker_Shai_Almog) (Developer Advocate @ Lightrun), January 27 2022. Page: https://www.conf42.com/Python_2022_Shai_Almog_polyglot_cloudnative_debugger_beyond_apm
 
 Video: https://www.youtube.com/watch?v=rNAyylLyBdc
 
@@ -25,6 +25,10 @@ This is 2021. There are better ways. With modern debugging tools we can follow a
 - The next thing I want to talk about is metrics. Here we can count the number of times a line of code was reached using a counter. We also have a method duration, which tells us how long a method took to execute. All of these measurements can be piped to statsd and Prometheus.
 
 - Lartran supports Java languages like Java, Kotlin, Scala, etc. Conditions run within a sandbox so they don't take up cpu or crash the system. Blacklisting lets us block specific classes, methods or files. Lightrun and can be used from the cloud or using an on premise install.
+
+## How to cite this talk
+
+Shai Almog, "The Polyglot Cloud Native Debugger - Going Beyond APM", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Shai_Almog_polyglot_cloudnative_debugger_beyond_apm
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # You get an LLM, you get an LLM, everyone gets an LLM, but does it work?
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Ashwin Phadke](https://www.conf42.com/speaker_Ashwin_Phadke) (Senior Machine Learning Engineer @ Servient). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Ashwin_Phadke_llm_work_everyone
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Ashwin Phadke](https://www.conf42.com/speaker_Ashwin_Phadke) (Senior Machine Learning Engineer @ Servient), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Ashwin_Phadke_llm_work_everyone
 
 Video: https://www.youtube.com/watch?v=anmXNMEaNhg
 
@@ -33,6 +33,10 @@ While everyone wants to say those magical words AI, LLM, have you evaluated your
 - What about llms evaluating llms? There's been some good research on whether an LLM can actually evaluate other LLM. The other approach of this is definitely the metrics that you choose. Despite the rise of all of these automated metrics, I believe that we should be also looking at the human aspect of it.
 
 - Public libraries or public frameworks like hugging face eval or lmewal harness is a really good start at first. By leveraging these right metrics, you can now unlock the potential of these models in for your specific use case. As this field grows, there's new, more new research into it.
+
+## How to cite this talk
+
+Ashwin Phadke, "You get an LLM, you get an LLM, everyone gets an LLM, but does it work?", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Ashwin_Phadke_llm_work_everyone
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Chaos Engineering for Cloud Native
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Uma Mukkara](https://www.conf42.com/speaker_Uma_Mukkara) (CEO @ Chaos Native). Page: https://www.conf42.com/Cloud_Native_2021_Uma_Mukkara_reliability_cloud_native_systems
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Uma Mukkara](https://www.conf42.com/speaker_Uma_Mukkara) (CEO @ Chaos Native), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Uma_Mukkara_reliability_cloud_native_systems
 
 Video: https://www.youtube.com/watch?v=VNhGNy10QnM
 
@@ -19,6 +19,10 @@ This session describes the importance of Chaos Engineering and best practices ar
 -  Chaos engineering can accelerate the journey to containerization. You can benchmark and measure and scale your service. There are many sectors where chaos engineering is proven helpful. As an SRE, you have to start believing in chaos engineering.
 
 - Litmus Chaos is a project that we started a few years ago with the core goal of this Chaos engineering principles. The latest release of Litmus supports Gitops and open observability as well. Litmus is well adopted, stable, but also ready for enterprise adoption.
+
+## How to cite this talk
+
+Uma Mukkara, "Chaos Engineering for Cloud Native", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Uma_Mukkara_reliability_cloud_native_systems
 
 ## Transcript
 

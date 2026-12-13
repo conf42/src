@@ -1,6 +1,6 @@
 # Bell the “Chaotic Cat” with SRE
 
-A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Mandeep Ubhi](https://www.conf42.com/speaker_Mandeep_Ubhi) (Founder & CTO @ DevSRE.org). Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Mandeep_Ubhi_bell_chaotic_cat
+A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Mandeep Ubhi](https://www.conf42.com/speaker_Mandeep_Ubhi) (Founder & CTO @ DevSRE.org), May 4 2023. Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Mandeep_Ubhi_bell_chaotic_cat
 
 Video: https://www.youtube.com/watch?v=0mz86s5I4mo
 
@@ -37,6 +37,10 @@ In a way, we are going to talk about shifting the SRE to the left! We will look 
 - The time teams spend working out the dependencies, waiting on other teams basically falls into a bigger bucket. Toil cannot be eliminated, it can only be reduced. As the team start focusing more and more on automation and engineering, toil tends to reduce.
 
 - In terms of resolving dependencies with data. You can create probes to the downstream dependencies, you can get data from the downstream applications. This is one of the approaches that we can consider to resolve the dependency bell. On measuring and monitoring everything like I discussed, we can fine tune the monitoring and measuring strategies to be more focused on slos.
+
+## How to cite this talk
+
+Mandeep Ubhi, "Bell the “Chaotic Cat” with SRE", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Mandeep_Ubhi_bell_chaotic_cat
 
 ## Transcript
 

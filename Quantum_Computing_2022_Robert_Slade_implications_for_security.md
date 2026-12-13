@@ -1,6 +1,6 @@
 # Quantum Computing: Implications for Security
 
-A talk at [Conf42 Quantum Computing 2022](https://www.conf42.com/quantum2022) by [Robert Slade](https://www.conf42.com/speaker_Robert_Slade) (Malware Researcher). Page: https://www.conf42.com/Quantum_Computing_2022_Robert_Slade_implications_for_security
+A talk at [Conf42 Quantum Computing 2022](https://www.conf42.com/quantum2022) by [Robert Slade](https://www.conf42.com/speaker_Robert_Slade) (Malware Researcher), June 30 2022. Page: https://www.conf42.com/Quantum_Computing_2022_Robert_Slade_implications_for_security
 
 Video: https://www.youtube.com/watch?v=G6zlcandHM8
 
@@ -23,6 +23,10 @@ This presentation will provide a brief outline of the realities and limitations 
 - In terms of security, the news here is probably all bad. This is going to give us new architectures. It's going to introduce new vulnerabilities. The pattern matching capabilities of quantum computers. Is it going to be worth investing or not in quantum computing?
 
 - Business impact analysis and business continuity planning. Disaster recovery planning. The least path analysis part of quantum computing capabilities is definitely going to assist us there. Security testing of increasingly complex applications is a nontrivial task.
+
+## How to cite this talk
+
+Robert Slade, "Quantum Computing: Implications for Security", Conf42 Quantum Computing 2022, June 30 2022. https://www.conf42.com/Quantum_Computing_2022_Robert_Slade_implications_for_security
 
 ## Transcript
 

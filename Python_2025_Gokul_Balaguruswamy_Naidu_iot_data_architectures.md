@@ -1,12 +1,16 @@
 # Revolutionizing IoT Data Management: Scalable, Secure, and Intelligent Architectures
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Gokul Balaguruswamy Naidu](https://www.conf42.com/speaker_Gokul_Balaguruswamy_Naidu) (Software Development Manager @ Amazon). Page: https://www.conf42.com/Python_2025_Gokul_Balaguruswamy_Naidu_iot_data_architectures
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Gokul Balaguruswamy Naidu](https://www.conf42.com/speaker_Gokul_Balaguruswamy_Naidu) (Software Development Manager @ Amazon), February 6 2025. Page: https://www.conf42.com/Python_2025_Gokul_Balaguruswamy_Naidu_iot_data_architectures
 
 Video: https://www.youtube.com/watch?v=u0bazRHflA0
 
 ## Abstract
 
 Unlock the future of IoT with cutting-edge strategies! Learn how to harness scalable architectures, AI-driven analytics, and breakthrough security solutions to manage massive real-time data streams. From edge-to-cloud innovation to 5G-powered ecosystems, this talk is your gateway to IoT excellence.
+
+## How to cite this talk
+
+Gokul Balaguruswamy Naidu, "Revolutionizing IoT Data Management: Scalable, Secure, and Intelligent Architectures", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Gokul_Balaguruswamy_Naidu_iot_data_architectures
 
 ## Transcript
 

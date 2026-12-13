@@ -1,6 +1,6 @@
 # Build Your First Cyber Forensic Application using Python
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Gajendra Deshpande](https://www.conf42.com/speaker_Gajendra_Deshpande) (Assistant Professor @ KLS Gogte Institute of Technology). Page: https://www.conf42.com/Python_2021_Gajendra_Deshpande_Cyber_Forensic_Application
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Gajendra Deshpande](https://www.conf42.com/speaker_Gajendra_Deshpande) (Assistant Professor @ KLS Gogte Institute of Technology), May 27 2021. Page: https://www.conf42.com/Python_2021_Gajendra_Deshpande_Cyber_Forensic_Application
 
 Video: https://www.youtube.com/watch?v=RRwxStQpox0
 
@@ -31,6 +31,10 @@ Outline
 - PIL is the Python imaging library used for image processing tasks. PI screenshot module allows to take Pysc screenshot without installing third party libraries. Mutagen is a Python module to handle audio metadata. Performance is not the target for this library or in any case of cyber forensics activities.
 
 - The next is PE file. PE file is a multiplatform Python module to argparse and work with portable executable files. The next one more important concept is using natural language tools or NLP packages in Python. In today's talk we have seen how we can create small cyber forensic applications.
+
+## How to cite this talk
+
+Gajendra Deshpande, "Build Your First Cyber Forensic Application using Python", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Gajendra_Deshpande_Cyber_Forensic_Application
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Optimizing Product Management with Multi-Tenancy Architecture: Strategies and Insights
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Waqas Khan](https://www.conf42.com/speaker_Waqas_Khan) (Lead Technical Product Manager @ Kwalee). Page: https://www.conf42.com/Cloud_Native_2025_Waqas_Khan_multitenancy_optimization_strategy
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Waqas Khan](https://www.conf42.com/speaker_Waqas_Khan) (Lead Technical Product Manager @ Kwalee), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Waqas_Khan_multitenancy_optimization_strategy
 
 Video: https://www.youtube.com/watch?v=124pAAE1Q1Q
 
 ## Abstract
 
 Multi-tenancy is the secret to scalable, cost-efficient SaaS. But how do you balance customization, data isolation, and performance? This session unveils best practices, real-world strategies, and lessons learned from building multi-tenant architectures that maximize efficiency without complexity.
+
+## How to cite this talk
+
+Waqas Khan, "Optimizing Product Management with Multi-Tenancy Architecture: Strategies and Insights", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Waqas_Khan_multitenancy_optimization_strategy
 
 ## Transcript
 

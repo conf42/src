@@ -1,6 +1,6 @@
 # Keeping Kubernetes secrets secret
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Alex Soto](https://www.conf42.com/speaker_Alex_Soto) (Director of Developer Experience @ Red Hat). Page: https://www.conf42.com/DevSecOps_2023_Alex_Soto_kubernetes_secrets_secret
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Alex Soto](https://www.conf42.com/speaker_Alex_Soto) (Director of Developer Experience @ Red Hat), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Alex_Soto_kubernetes_secrets_secret
 
 Video: https://www.youtube.com/watch?v=dOVSoQmrgwE
 
@@ -27,6 +27,10 @@ Everyone is talking about the microservices and serverless architecture, and how
 - Hashicor Vault is the best tools for keeping your secrets secure. It also implements monitoring for attacks. It gives you a lot of functionalities for secret rotations. One of the best things that it has is the dynamic secrets.
 
 - We are covering three phases, git in ATCD and storing the secrets in runtime. One of the key points to maintain things safe is rotating the secrets. No secrets is the best secrets. If you want to learn more about it, you can just scan this QR code and you will be able to download it.
+
+## How to cite this talk
+
+Alex Soto, "Keeping Kubernetes secrets secret", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Alex_Soto_kubernetes_secrets_secret
 
 ## Transcript
 

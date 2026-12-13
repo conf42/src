@@ -1,6 +1,6 @@
 # Idiomatic Python: Tools and Tips
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Ammara Laeeq](https://www.conf42.com/speaker_Ammara_Laeeq) (Independent Professional). Page: https://www.conf42.com/Python_2021_Ammara_Laeeq_tools_tips
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Ammara Laeeq](https://www.conf42.com/speaker_Ammara_Laeeq) (Independent Professional), May 27 2021. Page: https://www.conf42.com/Python_2021_Ammara_Laeeq_tools_tips
 
 Video: https://www.youtube.com/watch?v=BPPiWpRN1g0
 
@@ -33,6 +33,10 @@ What tools are available to measure the quality of code and help you in writing 
 - In idiomatic python you can use the Python list static operator to create simple and nested lists of the same value. List comprehensions provides a concise and easy way to create transform and filter lists. Use the list comprehension to create the whole list from scratch.
 
 - Dictionaries dictionaries are also an important data structures in Python. For these we have some common idioms. These are powerful constructs and should be used wherever they are required. These constructs should not be used for the sake of using them.
+
+## How to cite this talk
+
+Ammara Laeeq, "Idiomatic Python: Tools and Tips", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Ammara_Laeeq_tools_tips
 
 ## Transcript
 

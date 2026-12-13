@@ -1,6 +1,6 @@
 # Incident Management - Talk the Talk, Walk the Walk
 
-A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Hila Fish](https://www.conf42.com/speaker_Hila_Fish) (Senior DevOps Engineer @ Wix). Page: https://www.conf42.com/Incident_Management_2022_Hila_Fish_talk_the_talk__walk_the_walk
+A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Hila Fish](https://www.conf42.com/speaker_Hila_Fish) (Senior DevOps Engineer @ Wix), September 29 2022. Page: https://www.conf42.com/Incident_Management_2022_Hila_Fish_talk_the_talk__walk_the_walk
 
 Video: https://www.youtube.com/watch?v=1womCPYaBj4
 
@@ -31,6 +31,10 @@ Embracing the tips I'll give you will guarantee you'll not only talk the talk bu
 - The proactive approach after the fact, after an incident took place, looks something like that. Document it in an on call shift handoff, which is a summary that I will post in my team's channel. Postmortem notes. Open a jira or a Monday ticket and fix it to prevent the next incident.
 
 - Identifying services, escalation points on a day to day basis will save time and money on incident management. Learning application flows is very, very important. Be a go to person as they say. Less downtime means business success.
+
+## How to cite this talk
+
+Hila Fish, "Incident Management - Talk the Talk, Walk the Walk", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Hila_Fish_talk_the_talk__walk_the_walk
 
 ## Transcript
 

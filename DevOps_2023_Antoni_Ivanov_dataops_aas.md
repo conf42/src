@@ -1,6 +1,6 @@
 # DataOps as a Service
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Antoni Ivanov](https://www.conf42.com/speaker_Antoni_Ivanov) (Staff @ VMware). Page: https://www.conf42.com/DevOps_2023_Antoni_Ivanov_dataops_aas
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Antoni Ivanov](https://www.conf42.com/speaker_Antoni_Ivanov) (Staff @ VMware), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Antoni_Ivanov_dataops_aas
 
 Video: https://www.youtube.com/watch?v=UjJ4ox9lLqo
 
@@ -21,6 +21,10 @@ Antoni will demonstrate how a new open-source project [Versatile Data Kit](https
 - Data Ops promise to ensure the most efficient creation of business value from data. If we're going to talk about data Ops, we should mention DevOps. The goal is to ensure most efficient software development from an idea to a reality to a software product. We will show how we do that today.
 
 - There is no clear separation often clarity between the team's responsibility. We need to start treating data as a product and not just aas a side effect from those source to the end. Westar data kit is a framework aimed to help both the data teams. It aims to abstract the DevOps journey and the data journey.
+
+## How to cite this talk
+
+Antoni Ivanov, "DataOps as a Service", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Antoni_Ivanov_dataops_aas
 
 ## Transcript
 

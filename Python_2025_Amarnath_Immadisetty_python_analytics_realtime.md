@@ -1,12 +1,16 @@
 # Python at Scale: Building Real-Time Customer Analytics Engines for the Digital Age
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Amarnath Immadisetty](https://www.conf42.com/speaker_Amarnath_Immadisetty) (Engineering Leader @ Lowe’s Companies). Page: https://www.conf42.com/Python_2025_Amarnath_Immadisetty_python_analytics_realtime
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Amarnath Immadisetty](https://www.conf42.com/speaker_Amarnath_Immadisetty) (Engineering Leader @ Lowe’s Companies), February 6 2025. Page: https://www.conf42.com/Python_2025_Amarnath_Immadisetty_python_analytics_realtime
 
 Video: https://www.youtube.com/watch?v=Y0xwmXPQmow
 
 ## Abstract
 
 Discover how Python is revolutionizing real-time customer analytics at enterprise scale. From processing millions of interactions per second to building ML-powered recommendation engines, learn battle-tested patterns for high-performance data pipelines.
+
+## How to cite this talk
+
+Amarnath Immadisetty, "Python at Scale: Building Real-Time Customer Analytics Engines for the Digital Age", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Amarnath_Immadisetty_python_analytics_realtime
 
 ## Transcript
 

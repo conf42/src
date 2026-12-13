@@ -1,12 +1,16 @@
 # Migration from On-Prem Messaging System to The Cloud: What, How and Why
 
-A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Ran Tao](https://www.conf42.com/speaker_Ran_Tao) (Cloud Support Engineer @ AWS). Page: https://www.conf42.com/Cloud_Native_2026_Ran_Tao_data_analytics_insights
+A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Ran Tao](https://www.conf42.com/speaker_Ran_Tao) (Cloud Support Engineer @ AWS), April 23 2026. Page: https://www.conf42.com/Cloud_Native_2026_Ran_Tao_data_analytics_insights
 
 Video: https://www.youtube.com/watch?v=20IWxo9vC6M
 
 ## Abstract
 
 The race to the cloud is on, with enterprises everywhere migrating core infrastructure to stay competitive and cost effective. But when it comes to the messaging systems that power cross-component communications, a simple “lift and shift” isn’t adequate and can be a recipe for failure. The migration path is riddled with complex decisions and design pitfalls unique to every use case. In this session, AWS Cloud Support expert Tom will walk you through the critical stages of rehosting, replatforming, and refactoring, showing you how to unlock maximum performance and reliability for messaging systems. Additionally, Tom will compare traditional message brokers with more modernized serverless messaging services on AWS. By the end of the session, you will have a much more comprehensive understanding of the migration process, key questions to ask and some best practices for harnessing the benefits of Cloud.
+
+## How to cite this talk
+
+Ran Tao, "Migration from On-Prem Messaging System to The Cloud: What, How and Why", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Ran_Tao_data_analytics_insights
 
 ## Transcript
 

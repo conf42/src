@@ -1,12 +1,16 @@
 # Cloud Modernization Meets Compliance: Resilience and Speed in Financial Services
 
-A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Nirup Baer](https://www.conf42.com/speaker_Nirup_Baer) (Program Manager @ Wells Fargo). Page: https://www.conf42.com/Incident_Management_2025_Nirup_Baer_finance_modernization_resilience
+A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Nirup Baer](https://www.conf42.com/speaker_Nirup_Baer) (Program Manager @ Wells Fargo), October 2 2025. Page: https://www.conf42.com/Incident_Management_2025_Nirup_Baer_finance_modernization_resilience
 
 Video: https://www.youtube.com/watch?v=oMwkZBbiL7E
 
 ## Abstract
 
 Discover how top financial firms turn regulatory complexity into a competitive edge. Learn how embedded compliance in cloud architectures boosts resilience, slashes latency, and accelerates innovation turning incidents into opportunities for growth and differentiation.
+
+## How to cite this talk
+
+Nirup Baer, "Cloud Modernization Meets Compliance: Resilience and Speed in Financial Services", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Nirup_Baer_finance_modernization_resilience
 
 ## Transcript
 

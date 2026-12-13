@@ -1,12 +1,16 @@
 # Mastering the Chaos: A DevOps Engineer's Journey to Cost-Effective Cloud Monitoring and Logging
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Pradeep Gaddamidi](https://www.conf42.com/speaker_Pradeep_Gaddamidi) (DevOps Engineer @ Evernote). Page: https://www.conf42.com/DevOps_2025_Pradeep_Gaddamidi_cloud_cost_monitoring
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Pradeep Gaddamidi](https://www.conf42.com/speaker_Pradeep_Gaddamidi) (DevOps Engineer @ Evernote), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Pradeep_Gaddamidi_cloud_cost_monitoring
 
 Video: https://www.youtube.com/watch?v=GzVN0bw95rQ
 
 ## Abstract
 
 Explore how a budget-tight startup successfully implemented an open-source monitoring and logging system. I'll share challenges, triumphs, and best practices from my journey, offering insights for any company weighing these options.
+
+## How to cite this talk
+
+Pradeep Gaddamidi, "Mastering the Chaos: A DevOps Engineer's Journey to Cost-Effective Cloud Monitoring and Logging", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Pradeep_Gaddamidi_cloud_cost_monitoring
 
 ## Transcript
 

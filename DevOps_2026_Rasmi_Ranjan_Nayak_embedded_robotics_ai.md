@@ -1,12 +1,16 @@
 # Real-Time Embedded AI for Deterministic, Adaptive, and Sustainable Robotics
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Rasmi Ranjan Nayak](https://www.conf42.com/speaker_Rasmi_Ranjan_Nayak) (Senior Software Engineer 1 @ ASML). Page: https://www.conf42.com/DevOps_2026_Rasmi_Ranjan_Nayak_embedded_robotics_ai
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Rasmi Ranjan Nayak](https://www.conf42.com/speaker_Rasmi_Ranjan_Nayak) (Senior Software Engineer 1 @ ASML), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Rasmi_Ranjan_Nayak_embedded_robotics_ai
 
 Video: https://www.youtube.com/watch?v=cUCksn66J-k
 
 ## Abstract
 
 Robots need fast, efficient, and reliable AI, especially on edge hardware. This talk reveals a practical framework that unifies sensor fusion, lightweight inference, and deterministic actuation to achieve millisecond accuracy and long-duration autonomy.
+
+## How to cite this talk
+
+Rasmi Ranjan Nayak, "Real-Time Embedded AI for Deterministic, Adaptive, and Sustainable Robotics", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Rasmi_Ranjan_Nayak_embedded_robotics_ai
 
 ## Transcript
 

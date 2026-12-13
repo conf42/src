@@ -1,12 +1,16 @@
 # Beyond Static Dashboards: How Rust-Powered Dynamic UIs Transform Cloud Infrastructure Management
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Tashi Garg](https://www.conf42.com/speaker_Tashi_Garg) (Senior Staff Software Engineer @ Juniper Networks). Page: https://www.conf42.com/Rustlang_2025_Tashi_Garg_cloud_ai_rust
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Tashi Garg](https://www.conf42.com/speaker_Tashi_Garg) (Senior Staff Software Engineer @ Juniper Networks), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Tashi_Garg_cloud_ai_rust
 
 Video: https://www.youtube.com/watch?v=zpii75N7yns
 
 ## Abstract
 
 Static dashboards are killing your uptime! Discover how Rust-powered dynamic UIs slash incident response by 63% and prevent 73% of critical failures. Real data, real results, real-time monitoring that transforms cloud chaos into operational excellence.
+
+## How to cite this talk
+
+Tashi Garg, "Beyond Static Dashboards: How Rust-Powered Dynamic UIs Transform Cloud Infrastructure Management", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Tashi_Garg_cloud_ai_rust
 
 ## Transcript
 

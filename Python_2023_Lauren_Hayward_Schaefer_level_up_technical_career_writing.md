@@ -1,6 +1,6 @@
 # Level Up Your Technical Career by Writing
 
-A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Lauren Hayward Schaefer](https://www.conf42.com/speaker_Lauren_Hayward_Schaefer) (Developer Advocate @ Grammarly). Page: https://www.conf42.com/Python_2023_Lauren_Hayward_Schaefer_level_up_technical_career_writing
+A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Lauren Hayward Schaefer](https://www.conf42.com/speaker_Lauren_Hayward_Schaefer) (Developer Advocate @ Grammarly), March 9 2023. Page: https://www.conf42.com/Python_2023_Lauren_Hayward_Schaefer_level_up_technical_career_writing
 
 Video: https://www.youtube.com/watch?v=jb5iInhGO6o
 
@@ -31,6 +31,10 @@ In this session full of personal stories and practical advice, Lauren will provi
 - You can use an aipowered writing assistant like Grammarly to teach you. Another way to educate yourself is to find a writing partner. Set up regular writing reviews to get feedback. There are so many ways to learn to be a better writer.
 
 - Use the power of the written word to level up your technical career. Here are three ways to improve the quality of your writing. Once again, I encourage you to think about what you want to try over the next month.
+
+## How to cite this talk
+
+Lauren Hayward Schaefer, "Level Up Your Technical Career by Writing", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Lauren_Hayward_Schaefer_level_up_technical_career_writing
 
 ## Transcript
 

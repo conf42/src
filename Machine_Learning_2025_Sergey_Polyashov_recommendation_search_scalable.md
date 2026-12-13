@@ -1,12 +1,16 @@
 # ML-Powered Search & Recommendation 101: From Core Concepts to Scalable Systems
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sergey Polyashov](https://www.conf42.com/speaker_Sergey_Polyashov) (Principal Software Engineering Manager @ Microsoft). Page: https://www.conf42.com/Machine_Learning_2025_Sergey_Polyashov_recommendation_search_scalable
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sergey Polyashov](https://www.conf42.com/speaker_Sergey_Polyashov) (Principal Software Engineering Manager @ Microsoft), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Sergey_Polyashov_recommendation_search_scalable
 
 Video: https://www.youtube.com/watch?v=SC87DOtXpqY
 
 ## Abstract
 
 Sergey Polyashov reveals the hidden complexity behind search and recommendation systems—covering core architecture, model trade-offs, and system pitfalls. With real-world examples, he offers a no-fluff guide to building scalable, production-ready recommendation platforms.
+
+## How to cite this talk
+
+Sergey Polyashov, "ML-Powered Search & Recommendation 101: From Core Concepts to Scalable Systems", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sergey_Polyashov_recommendation_search_scalable
 
 ## Transcript
 

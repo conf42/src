@@ -1,6 +1,6 @@
 # Product Management in SRE
 
-A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Jayaganesh Kalyanasundaram](https://www.conf42.com/speaker_Jayaganesh_Kalyanasundaram) (Technical Lead @ Google). Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Jayaganesh_Kalyanasundaram_product_management
+A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Jayaganesh Kalyanasundaram](https://www.conf42.com/speaker_Jayaganesh_Kalyanasundaram) (Technical Lead @ Google), May 4 2023. Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Jayaganesh_Kalyanasundaram_product_management
 
 Video: https://www.youtube.com/watch?v=-oGG-pYPWOg
 
@@ -19,6 +19,10 @@ In this talk I'll talk about the influence of Product Management in SRE and the 
 - Next, let's look at the shared responsibility model. SRE ideally needs to be involved from business to development to also operations. You want to ensure that the product is built to scale at the initial time. This requires a big leadership buy in.
 
 - A lot of these SRE practices can be put into four major themes. Monitoring, capacity planning, incident management and blamelessness. Automating these centrally helps us reduce the cost overall.
+
+## How to cite this talk
+
+Jayaganesh Kalyanasundaram, "Product Management in SRE", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Jayaganesh_Kalyanasundaram_product_management
 
 ## Transcript
 

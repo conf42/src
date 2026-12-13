@@ -1,6 +1,6 @@
 # Building the Internal Developer Platform (IDP) for Generative AI: From Foundation Models to Self-Service APIs
 
-A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Brindal Patel](https://www.conf42.com/speaker_Brindal_Patel) (Senior Software Engineer & Software Architect @ Coinbase). Page: https://www.conf42.com/Platform_Engineering_2026_Brindal_Patel_idp_generative_apis
+A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Brindal Patel](https://www.conf42.com/speaker_Brindal_Patel) (Senior Software Engineer & Software Architect @ Coinbase), November 5 2026. Page: https://www.conf42.com/Platform_Engineering_2026_Brindal_Patel_idp_generative_apis
 
 Video: https://www.youtube.com/watch?v=g5ZSChaET_8
 
@@ -17,6 +17,10 @@ Key Attendee Takeaways:
 - Centralized GenAI Gateway Pattern: Architectural patterns to abstract hosted and private foundation models behind a resilient, unified multi-tenant proxy handling failover, dynamic load balancing, and secret vaulting.
 - Semantic Caching at Scale: How vector-similarity caching with Redis intercepts repetitive queries, drastically curbing external token consumption and cutting API latency by 40–60%.
 - Policy-as-Code & Observability Pipeline: Implementing OPA filters for budget quotas and data masking alongside OpenTelemetry distributed tracing to map token spend directly to tenant namespaces.
+
+## How to cite this talk
+
+Brindal Patel, "Building the Internal Developer Platform (IDP) for Generative AI: From Foundation Models to Self-Service APIs", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Brindal_Patel_idp_generative_apis
 
 ## Transcript
 

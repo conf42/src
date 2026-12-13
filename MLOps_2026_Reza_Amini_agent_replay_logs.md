@@ -1,6 +1,6 @@
 # Your Agent Failed Mid-Run. Logs Won't Replay It.
 
-A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Reza Amini](https://www.conf42.com/speaker_Reza_Amini) (Founder @ Flashback). Page: https://www.conf42.com/MLOps_2026_Reza_Amini_agent_replay_logs
+A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Reza Amini](https://www.conf42.com/speaker_Reza_Amini) (Founder @ Flashback), November 19 2026. Page: https://www.conf42.com/MLOps_2026_Reza_Amini_agent_replay_logs
 
 Video: https://www.youtube.com/watch?v=swAzXl8UVeE
 
@@ -13,6 +13,10 @@ This talk is about a practical habit for that failure mode: record â†’ replay â†
 Demo: a failed multi-step agent run. We rewind to the bad step, fork a fix, and show recovery without re-running the whole pipeline. Traces help you observe; a cassette lets you reproduce the run and change one decision. Flashback is one way to keep those cassettes. The talk teaches the habit, not a product pitch.
 
 You leave with: how to treat a failed agent run like a replayable artifact next to logs, traces, and re-runs.
+
+## How to cite this talk
+
+Reza Amini, "Your Agent Failed Mid-Run. Logs Won't Replay It.", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Reza_Amini_agent_replay_logs
 
 ## Transcript
 

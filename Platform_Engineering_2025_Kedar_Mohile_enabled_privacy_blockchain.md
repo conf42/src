@@ -1,12 +1,16 @@
 # Building Privacy-First Healthcare AI Platforms: A Blockchain-Enabled Architecture
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Kedar Mohile](https://www.conf42.com/speaker_Kedar_Mohile) (Data Protection Strategist - Healthcare @ Amazon). Page: https://www.conf42.com/Platform_Engineering_2025_Kedar_Mohile_enabled_privacy_blockchain
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Kedar Mohile](https://www.conf42.com/speaker_Kedar_Mohile) (Data Protection Strategist - Healthcare @ Amazon), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Kedar_Mohile_enabled_privacy_blockchain
 
 Video: https://www.youtube.com/watch?v=_4aEWfnbKwA
 
 ## Abstract
 
 Ever wondered how to train AI on patient data without actually seeing it? Discover how blockchain transforms healthcare AI platforms, enabling federated learning across hospitals while keeping data locked down. Real architectures, zero compromises on privacy.
+
+## How to cite this talk
+
+Kedar Mohile, "Building Privacy-First Healthcare AI Platforms: A Blockchain-Enabled Architecture", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Kedar_Mohile_enabled_privacy_blockchain
 
 ## Transcript
 

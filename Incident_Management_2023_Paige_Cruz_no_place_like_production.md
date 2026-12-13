@@ -1,6 +1,6 @@
 # There's No Place Like Production
 
-A talk at [Conf42 Incident Management 2023](https://www.conf42.com/im2023) by [Paige Cruz](https://www.conf42.com/speaker_Paige_Cruz) (Senior Developer Advocate @ Chronosphere). Page: https://www.conf42.com/Incident_Management_2023_Paige_Cruz_no_place_like_production
+A talk at [Conf42 Incident Management 2023](https://www.conf42.com/im2023) by [Paige Cruz](https://www.conf42.com/speaker_Paige_Cruz) (Senior Developer Advocate @ Chronosphere), October 19 2023. Page: https://www.conf42.com/Incident_Management_2023_Paige_Cruz_no_place_like_production
 
 Video: https://www.youtube.com/watch?v=9zg5w8AZQj8
 
@@ -17,6 +17,10 @@ It was 3 years on the pager before I "caused" my first production incident and i
 - The incident retro document details each step of translating from helm template to Kubernetes. The most popular part of the presentations, by and far, was the life of a request diagram. A metaphor that answered the immediate question of what happened allowed attendees to focus on the deeper details.
 
 - Paige Cruz: Catch up with me at Pagerduty on Mastodon LinkedIn. Email me would love to chat about the time you took production down. Thanks.
+
+## How to cite this talk
+
+Paige Cruz, "There's No Place Like Production", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Paige_Cruz_no_place_like_production
 
 ## Transcript
 

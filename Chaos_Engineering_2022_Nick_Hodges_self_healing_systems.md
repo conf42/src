@@ -1,6 +1,6 @@
 # Self Healing Systems
 
-A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Nick Hodges](https://www.conf42.com/speaker_Nick_Hodges) (Developer Advocate @ Rollbar). Page: https://www.conf42.com/Chaos_Engineering_2022_Nick_Hodges_self_healing_systems
+A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Nick Hodges](https://www.conf42.com/speaker_Nick_Hodges) (Developer Advocate @ Rollbar), March 10 2022. Page: https://www.conf42.com/Chaos_Engineering_2022_Nick_Hodges_self_healing_systems
 
 Video: https://www.youtube.com/watch?v=UBqouRXnslA
 
@@ -22,6 +22,10 @@ Through the use of intelligent error monitoring and feature flags, we can start 
 -  errors are everywhere. They occur in every application. Sometimes they're a problem, sometimes they're not a big deal. A better metaphor for a self healing system is the notion of a circuit breaker. This allows you to respond quickly and algorithmically to the particular problem.
 
 - Rollbar allows you to track errors by grouping them and seeing them as they occur in very specific patterns. Instead of limiting change, we fix the bugs that matter the most first, and achieve fast iterations with automated releases. This is the method and the means by which automated systems are possible.
+
+## How to cite this talk
+
+Nick Hodges, "Self Healing Systems", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Nick_Hodges_self_healing_systems
 
 ## Transcript
 

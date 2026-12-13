@@ -1,12 +1,16 @@
 # Artificial Intelligence in Incident Management for Dialysis Healthcare: Optimizing Response and Reducing System Failures
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Ram Meka](https://www.conf42.com/speaker_Ram_Meka) (Principal Systems Developer). Page: https://www.conf42.com/Incident_Management_2024_Ram_Meka_37_ai_dialysis_healthcare
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Ram Meka](https://www.conf42.com/speaker_Ram_Meka) (Principal Systems Developer), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Ram_Meka_37_ai_dialysis_healthcare
 
 Video: https://www.youtube.com/watch?v=NEV6IV0D8kU
 
 ## Abstract
 
 Discover how AI is transforming incident management in dialysis healthcare! From predicting machine failures to preventing patient emergencies, learn how cutting-edge AI solutions boost response times, minimize risks, and ensure seamless operations.
+
+## How to cite this talk
+
+Ram Meka, "Artificial Intelligence in Incident Management for Dialysis Healthcare: Optimizing Response and Reducing System Failures", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Ram_Meka_37_ai_dialysis_healthcare
 
 ## Transcript
 

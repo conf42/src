@@ -1,6 +1,6 @@
 # Incident Response, for Developers
 
-A talk at [Conf42 Incident Management 2023](https://www.conf42.com/im2023) by [Tanya Janca](https://www.conf42.com/speaker_Tanya_Janca) (Founder & CEO @ We Hack Purple). Page: https://www.conf42.com/Incident_Management_2023_Tanya_Janca_incident_response_developers
+A talk at [Conf42 Incident Management 2023](https://www.conf42.com/im2023) by [Tanya Janca](https://www.conf42.com/speaker_Tanya_Janca) (Founder & CEO @ We Hack Purple), October 19 2023. Page: https://www.conf42.com/Incident_Management_2023_Tanya_Janca_incident_response_developers
 
 Video: https://www.youtube.com/watch?v=g5Lg5D0f1p4
 
@@ -25,6 +25,10 @@ Learn the 5 things that you, as a software developer, need to know during an eme
 - When you become an incident responder, you are accepting a certain amount of risk. These are the five things that we need you to know as incident responders. Don't leave the premises without telling us. If you see something, just call us and we will come and help.
 
 - Every single Monday on Twitter, on Blue sky, and on infosec exchange server for Mastodon, I run a mentoring program. We hack purple community is free. If you join the newsletter, you will be invited to all of the cool events that we do do every single month.
+
+## How to cite this talk
+
+Tanya Janca, "Incident Response, for Developers", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Tanya_Janca_incident_response_developers
 
 ## Transcript
 

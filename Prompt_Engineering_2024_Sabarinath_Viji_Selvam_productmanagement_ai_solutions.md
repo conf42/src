@@ -1,12 +1,16 @@
 # AI-Powered Digital Product Management: The Smart Shortcut from Idea to Market-Ready Solution
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Sabarinath Viji Selvam](https://www.conf42.com/speaker_Sabarinath_Viji_Selvam) (Product Management @ daily.dev). Page: https://www.conf42.com/Prompt_Engineering_2024_Sabarinath_Viji_Selvam_productmanagement_ai_solutions
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Sabarinath Viji Selvam](https://www.conf42.com/speaker_Sabarinath_Viji_Selvam) (Product Management @ daily.dev), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Sabarinath_Viji_Selvam_productmanagement_ai_solutions
 
 Video: https://www.youtube.com/watch?v=l7m9cLt5v2w
 
 ## Abstract
 
 AI is turning product management upside down. Imagine using AI to draft PRDs, create mockups, and run surveys in a fraction of the time, while machine learning predicts user behavior. I’ll show you how AI helps product teams move faster, launch smarter, and create personalized user experiences.
+
+## How to cite this talk
+
+Sabarinath Viji Selvam, "AI-Powered Digital Product Management: The Smart Shortcut from Idea to Market-Ready Solution", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Sabarinath_Viji_Selvam_productmanagement_ai_solutions
 
 ## Transcript
 

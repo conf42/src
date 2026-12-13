@@ -1,12 +1,16 @@
 # Maximise optimisation with load testing via Gatling
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Samir Akarioh](https://www.conf42.com/speaker_Samir_Akarioh) (Developer Advocate @ Gatling). Page: https://www.conf42.com/JavaScript_2024_Samir_Akarioh_61_loadtesting_optimization_gatling
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Samir Akarioh](https://www.conf42.com/speaker_Samir_Akarioh) (Developer Advocate @ Gatling), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Samir_Akarioh_61_loadtesting_optimization_gatling
 
 Video: https://www.youtube.com/watch?v=Mm4MWsTKCT0
 
 ## Abstract
 
 You've mastered web performance, but have you thought about load testing? Find out how Gatling can take your optimisation even further.
+
+## How to cite this talk
+
+Samir Akarioh, "Maximise optimisation with load testing via Gatling", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Samir_Akarioh_61_loadtesting_optimization_gatling
 
 ## Transcript
 

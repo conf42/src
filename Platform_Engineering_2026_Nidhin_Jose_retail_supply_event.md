@@ -1,6 +1,6 @@
 # Platform Engineering for Resilient Retail Supply Chains with Event-Driven Design
 
-A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Nidhin Jose](https://www.conf42.com/speaker_Nidhin_Jose) (Staff Software Engineer @ Walmart). Page: https://www.conf42.com/Platform_Engineering_2026_Nidhin_Jose_retail_supply_event
+A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Nidhin Jose](https://www.conf42.com/speaker_Nidhin_Jose) (Staff Software Engineer @ Walmart), November 5 2026. Page: https://www.conf42.com/Platform_Engineering_2026_Nidhin_Jose_retail_supply_event
 
 Video: https://www.youtube.com/watch?v=xQcIAiOvuBs
 
@@ -15,6 +15,10 @@ Beyond the architecture itself, the presentation focuses on the platform enginee
 Attendees will leave with actionable insights into designing event-driven platforms that simplify service integration, improve system reliability, and support high-volume retail supply chain workloads while maintaining scalability, resilience, and long-term maintainability.
 
 This version is a stronger fit for Conf42 Platform Engineering 2026 because it: Aligns with the CFP's emphasis on real-world architecture decisions and lessons learned. Highlights platform engineering concerns such as scalability, reliability, maintainability, and service evolution. Focuses on practical implementation rather than theory. Preserves your original retail supply chain and Event-Driven Architecture context without introducing unsupported or fabricated content.
+
+## How to cite this talk
+
+Nidhin Jose, "Platform Engineering for Resilient Retail Supply Chains with Event-Driven Design", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Nidhin_Jose_retail_supply_event
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Compliance as a Pipeline Stage: Automating AI Governance in MLOps
 
-A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Arpita Sheth](https://www.conf42.com/speaker_Arpita_Sheth) (Software Engineer @ Software Engineer). Page: https://www.conf42.com/MLOps_2026_Arpita_Sheth_compliance_governance_pipeline
+A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Arpita Sheth](https://www.conf42.com/speaker_Arpita_Sheth) (Software Engineer @ Software Engineer), November 19 2026. Page: https://www.conf42.com/MLOps_2026_Arpita_Sheth_compliance_governance_pipeline
 
 Video: https://www.youtube.com/watch?v=HwCGvPycaz8
 
@@ -17,6 +17,10 @@ This talk shows how to move governance into the MLOps pipeline itself. Drawing o
 - Documentation generated automatically from pipeline metadata
 
 The talk also covers practical trade-offs, including where automated gates slow teams down and how to keep engineering and compliance aligned without manual handoffs.
+
+## How to cite this talk
+
+Arpita Sheth, "Compliance as a Pipeline Stage: Automating AI Governance in MLOps", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Arpita_Sheth_compliance_governance_pipeline
 
 ## Transcript
 

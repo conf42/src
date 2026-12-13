@@ -1,12 +1,16 @@
 # Exploring AI-Powered Chatbots and Their Transformative Role in Platform Engineering
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Nagarajan Madhavan](https://www.conf42.com/speaker_Nagarajan_Madhavan) (Mobile Platform Lead @ Intuit). Page: https://www.conf42.com/Platform_Engineering_2024_Nagarajan_Madhavan_customer_service_chatbots
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Nagarajan Madhavan](https://www.conf42.com/speaker_Nagarajan_Madhavan) (Mobile Platform Lead @ Intuit), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Nagarajan_Madhavan_customer_service_chatbots
 
 Video: https://www.youtube.com/watch?v=B7b3o-sYtz0
 
 ## Abstract
 
 AI-powered chatbots are intelligent systems designed to interact with users through natural language, utilizing Generative AI and Machine Learning. These chatbots support platform engineering by automating tasks, enhancing collaboration, and improving overall efficiency. They offer 24/7 availability and proactive service capabilities. This presentation will also provide an overview of the architecture behind such systems.
+
+## How to cite this talk
+
+Nagarajan Madhavan, "Exploring AI-Powered Chatbots and Their Transformative Role in Platform Engineering", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Nagarajan_Madhavan_customer_service_chatbots
 
 ## Transcript
 

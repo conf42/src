@@ -1,6 +1,6 @@
 # AI Agents for DevSecOps: Automating Secure Infrastructure, Delivery, and Incident Response
 
-A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Deepanshu Kukreja](https://www.conf42.com/speaker_Deepanshu_Kukreja) (Independent Researcher). Page: https://www.conf42.com/DevSecOps_2026_Deepanshu_Kukreja_agents_automation_incidentresponse
+A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Deepanshu Kukreja](https://www.conf42.com/speaker_Deepanshu_Kukreja) (Independent Researcher), October 1 2026. Page: https://www.conf42.com/DevSecOps_2026_Deepanshu_Kukreja_agents_automation_incidentresponse
 
 Video: https://www.youtube.com/watch?v=2JTc8A9jxJw
 
@@ -15,6 +15,10 @@ The presentation demonstrates how AI agents can generate and validate Infrastruc
 The session also examines essential guardrails, including least-privilege access, policy-as-code, approval gates, audit trails, restricted tool permissions, and human-in-the-loop controls. These safeguards help ensure that AI-assisted automation remains secure, explainable, and compliant.
 
 Attendees will learn how AI agents can reduce DevSecOps toil, accelerate secure delivery, improve policy enforcement, strengthen incident response, and enable engineering teams to focus on resilience, architecture, and continuous security improvement.
+
+## How to cite this talk
+
+Deepanshu Kukreja, "AI Agents for DevSecOps: Automating Secure Infrastructure, Delivery, and Incident Response", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Deepanshu_Kukreja_agents_automation_incidentresponse
 
 ## Transcript
 

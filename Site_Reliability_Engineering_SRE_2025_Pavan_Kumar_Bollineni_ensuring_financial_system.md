@@ -1,12 +1,16 @@
 # Ensuring Financial System Reliability: SRE Principles in SAP S/4HANA Implementation
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Pavan Kumar Bollineni](https://www.conf42.com/speaker_Pavan_Kumar_Bollineni) (Manager @ Deloitte). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Pavan_Kumar_Bollineni_ensuring_financial_system
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Pavan Kumar Bollineni](https://www.conf42.com/speaker_Pavan_Kumar_Bollineni) (Manager @ Deloitte), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Pavan_Kumar_Bollineni_ensuring_financial_system
 
 Video: https://www.youtube.com/watch?v=msSp8i4PLFo
 
 ## Abstract
 
 Discover how SRE principles transformed a global manufacturer's financial backbone from fragile legacy systems to a resilient SAP platform. Learn actionable strategies that revolutionized availability and turned finance teams from skeptics to passionate SRE evangelists.
+
+## How to cite this talk
+
+Pavan Kumar Bollineni, "Ensuring Financial System Reliability: SRE Principles in SAP S/4HANA Implementation", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Pavan_Kumar_Bollineni_ensuring_financial_system
 
 ## Transcript
 

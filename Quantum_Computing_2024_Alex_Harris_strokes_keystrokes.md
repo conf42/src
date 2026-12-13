@@ -1,6 +1,6 @@
 # Strokes vs Keystrokes: Using Causal AI to help uncover the similarities between athletic and developer performance
 
-A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Alex Harris](https://www.conf42.com/speaker_Alex_Harris) (Co-Founder & CEO @ Adadot). Page: https://www.conf42.com/Quantum_Computing_2024_Alex_Harris_strokes_keystrokes
+A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Alex Harris](https://www.conf42.com/speaker_Alex_Harris) (Co-Founder & CEO @ Adadot), June 27 2024. Page: https://www.conf42.com/Quantum_Computing_2024_Alex_Harris_strokes_keystrokes
 
 Video: https://www.youtube.com/watch?v=UE0kRWODmOQ
 
@@ -17,6 +17,10 @@ In most 90s movies the nerds and the jocks were depicted as polar opposites. In 
 - The ADA dot platform has three pillars of data. We have work, we have collaboration, and we have well being. The system will create recommendations per developer and per team. There are three different levels of difficulty.
 
 - New feature called lead time helps teams to understand what are the best ways to become faster. Created by a causal AI model which was first published in 2022. If you click generate model, this creates a completely personalized model for each team.
+
+## How to cite this talk
+
+Alex Harris, "Strokes vs Keystrokes: Using Causal AI to help uncover the similarities between athletic and developer performance", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Alex_Harris_strokes_keystrokes
 
 ## Transcript
 

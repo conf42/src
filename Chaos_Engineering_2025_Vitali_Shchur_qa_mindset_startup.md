@@ -1,6 +1,6 @@
 # The QA Ownership Mindset: Driving Startup Success
 
-A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Vitali Shchur](https://www.conf42.com/speaker_Vitali_Shchur) (QA Engineer @ Check Point Software). Page: https://www.conf42.com/Chaos_Engineering_2025_Vitali_Shchur_qa_mindset_startup
+A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Vitali Shchur](https://www.conf42.com/speaker_Vitali_Shchur) (QA Engineer @ Check Point Software), February 20 2025. Page: https://www.conf42.com/Chaos_Engineering_2025_Vitali_Shchur_qa_mindset_startup
 
 Video: https://www.youtube.com/watch?v=iLyV2-fsMyk
 
@@ -8,6 +8,10 @@ Video: https://www.youtube.com/watch?v=iLyV2-fsMyk
 
 How to become a valuable QA and help a startup succeed?
 You need to be not only a QA but also kind of a business analyst, a usability expert, and have a broad outlook on the industry. Additionally, it's important to know ethical ways to become indispensable and gain the trust of your colleagues.
+
+## How to cite this talk
+
+Vitali Shchur, "The QA Ownership Mindset: Driving Startup Success", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Vitali_Shchur_qa_mindset_startup
 
 ## Transcript
 

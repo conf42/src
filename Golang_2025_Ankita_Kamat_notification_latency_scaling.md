@@ -1,12 +1,16 @@
 # Engineering Golang-Powered Notification Systems: Scaling to Millions While Preserving Millisecond Latency
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Ankita Kamat](https://www.conf42.com/speaker_Ankita_Kamat) (Senior Software Engineer @ Microsoft). Page: https://www.conf42.com/Golang_2025_Ankita_Kamat_notification_latency_scaling
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Ankita Kamat](https://www.conf42.com/speaker_Ankita_Kamat) (Senior Software Engineer @ Microsoft), April 3 2025. Page: https://www.conf42.com/Golang_2025_Ankita_Kamat_notification_latency_scaling
 
 Video: https://www.youtube.com/watch?v=uCn2dcDKvAM
 
 ## Abstract
 
 Discover how to build notification systems that scale to millions of messages per second with Go's concurrency model. Learn architectural patterns that maintain millisecond latencies while handling extreme loads, and see how technical excellence translates directly to 42% higher user engagement.
+
+## How to cite this talk
+
+Ankita Kamat, "Engineering Golang-Powered Notification Systems: Scaling to Millions While Preserving Millisecond Latency", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Ankita_Kamat_notification_latency_scaling
 
 ## Transcript
 

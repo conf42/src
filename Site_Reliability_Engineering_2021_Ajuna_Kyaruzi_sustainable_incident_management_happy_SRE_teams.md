@@ -1,6 +1,6 @@
 # Sustainable Incident Management for happy SRE teams
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Ajuna Kyaruzi](https://www.conf42.com/speaker_Ajuna_Kyaruzi) (Developer Relations @ Datadog). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Ajuna_Kyaruzi_sustainable_incident_management_happy_SRE_teams
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Ajuna Kyaruzi](https://www.conf42.com/speaker_Ajuna_Kyaruzi) (Developer Relations @ Datadog), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Ajuna_Kyaruzi_sustainable_incident_management_happy_SRE_teams
 
 Video: https://www.youtube.com/watch?v=u3Hwu8mw_E8
 
@@ -21,6 +21,10 @@ How you respond to production outages can affect both team morale and developmen
 - For a team, the onboarding of being a new instant responder can be an area of a lot of stress. Trying to make this process as easy as possible for folks can really help increase the sustainability and help them see themselves grow within the system.
 
 - Another area that's a huge pain point for people is just communication. Having a unified channel of information makes this a lot easier. Automating for instant management is really important for the postmortems process. If you think of a few more, please reach out to me.
+
+## How to cite this talk
+
+Ajuna Kyaruzi, "Sustainable Incident Management for happy SRE teams", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Ajuna_Kyaruzi_sustainable_incident_management_happy_SRE_teams
 
 ## Transcript
 

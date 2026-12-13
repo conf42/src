@@ -1,6 +1,6 @@
 # Connecting the Dots: Unleash the Magic of Machine Learning in IoT with Ruby!
 
-A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Vishwajeetsingh Desurkar](https://www.conf42.com/speaker_Vishwajeetsingh_Desurkar) (Principal Engineer @ SimplySmart Technologies). Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Vishwajeetsingh_Desurkar_dots_magic_ruby
+A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Vishwajeetsingh Desurkar](https://www.conf42.com/speaker_Vishwajeetsingh_Desurkar) (Principal Engineer @ SimplySmart Technologies), December 14 2023. Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Vishwajeetsingh_Desurkar_dots_magic_ruby
 
 Video: https://www.youtube.com/watch?v=Dg8JuIzPUvI
 
@@ -19,6 +19,10 @@ Revolutionize IoT: Preventive Maintenance & Anomaly Detection with Ruby! Witness
 - The solution is anomaly detection. IoT can be related to a maintenance related problem. Also related to abnormal utilizations and all those things. Using this simple solution, we can easily solve the proctimal maintenance related problems in a huge IoT systems. Now comes the part how to detect abnormal utilization.
 
 - I urge people to do look at these solutions. If you are a ruby developer and a budding ruby developer as well, you can do look out these packages and do contribute to it. Con 42 Internet of things to speak and to share my knowledge and whatever I have. Thank you.
+
+## How to cite this talk
+
+Vishwajeetsingh Desurkar, "Connecting the Dots: Unleash the Magic of Machine Learning in IoT with Ruby!", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Vishwajeetsingh_Desurkar_dots_magic_ruby
 
 ## Transcript
 

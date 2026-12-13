@@ -1,12 +1,16 @@
 # Scaling Python Applications: Cloud-AI Integration and Async Workflow Orchestration
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Sushil Prabhu Prabhakaran](https://www.conf42.com/speaker_Sushil_Prabhu_Prabhakaran) (Full stack Lead @ Tata Consultancy Services). Page: https://www.conf42.com/Python_2025_Sushil_Prabhu_Prabhakaran_python_cloud_scaling
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Sushil Prabhu Prabhakaran](https://www.conf42.com/speaker_Sushil_Prabhu_Prabhakaran) (Full stack Lead @ Tata Consultancy Services), February 6 2025. Page: https://www.conf42.com/Python_2025_Sushil_Prabhu_Prabhakaran_python_cloud_scaling
 
 Video: https://www.youtube.com/watch?v=KDFy_gLx4YY
 
 ## Abstract
 
 Unlock Python's full potential with cutting-edge cloud-AI integration! Learn how to boost app performance by 3.2x using asyncio, FastAPI, and AI-powered workflows. Real-world case studies show how to slash infrastructure costs by 38% while achieving 99.99% uptime.
+
+## How to cite this talk
+
+Sushil Prabhu Prabhakaran, "Scaling Python Applications: Cloud-AI Integration and Async Workflow Orchestration", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Sushil_Prabhu_Prabhakaran_python_cloud_scaling
 
 ## Transcript
 

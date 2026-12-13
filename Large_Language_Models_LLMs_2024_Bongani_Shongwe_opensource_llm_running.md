@@ -1,6 +1,6 @@
 # Running an open source LLM
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Bongani Shongwe](https://www.conf42.com/speaker_Bongani_Shongwe) (Senior Data Engineer @ Adevinta / eBay). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Bongani_Shongwe_opensource_llm_running
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Bongani Shongwe](https://www.conf42.com/speaker_Bongani_Shongwe) (Senior Data Engineer @ Adevinta / eBay), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Bongani_Shongwe_opensource_llm_running
 
 Video: https://www.youtube.com/watch?v=XFSdVb479T4
 
@@ -13,6 +13,10 @@ In this talk, we will explore the options available for harnessing LLMs, includi
 - Bongwani Shangwe talks about running an open source large learning model on your own infrastructure. Conversational search can be defined as a chat interface to enhance the user experience. When you do a self hosted solution, the benefit is that you complete control of your application.
 
 - The less indirect and short prompt it is, it opens up the ability for side effects such as hallucinations, specifically with latency. There has to be a balance between how detailed the model response is and the quickness of the response. More adjustments will need it to get responses to the quality.
+
+## How to cite this talk
+
+Bongani Shongwe, "Running an open source LLM", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Bongani_Shongwe_opensource_llm_running
 
 ## Transcript
 

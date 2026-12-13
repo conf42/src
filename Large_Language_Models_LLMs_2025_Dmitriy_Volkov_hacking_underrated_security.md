@@ -1,12 +1,16 @@
 # LLM hacking is underrated
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Dmitriy Volkov](https://www.conf42.com/speaker_Dmitriy_Volkov) (Research Lead @ Palisade). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Dmitriy_Volkov_hacking_underrated_security
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Dmitriy Volkov](https://www.conf42.com/speaker_Dmitriy_Volkov) (Research Lead @ Palisade), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Dmitriy_Volkov_hacking_underrated_security
 
 Video: https://www.youtube.com/watch?v=SdclCh8Olvw
 
 ## Abstract
 
 Discover how fine-tuning poisoning can strip LLM safety measures without compromising performance. Dive into the BadGPT attack, a novel approach that bypasses guardrails, avoids token overhead, and retains model efficiency. Learn why securing LLMs is an ongoing challenge in AI alignment.
+
+## How to cite this talk
+
+Dmitriy Volkov, "LLM hacking is underrated", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Dmitriy_Volkov_hacking_underrated_security
 
 ## Transcript
 

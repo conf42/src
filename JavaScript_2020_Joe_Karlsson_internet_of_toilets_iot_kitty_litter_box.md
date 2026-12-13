@@ -1,6 +1,6 @@
 # An Introduction To IoT (Internet of Toilets 🚽); Or How I Built an IoT Kitty Litter Box Using JavaScript
 
-A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Joe Karlsson](https://www.conf42.com/speaker_Joe_Karlsson) (Developer Advocate @ MongoDB). Page: https://www.conf42.com/JavaScript_2020_Joe_Karlsson_internet_of_toilets_iot_kitty_litter_box
+A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Joe Karlsson](https://www.conf42.com/speaker_Joe_Karlsson) (Developer Advocate @ MongoDB), September 30 2020. Page: https://www.conf42.com/JavaScript_2020_Joe_Karlsson_internet_of_toilets_iot_kitty_litter_box
 
 Video: https://www.youtube.com/watch?v=hVpgThAukUY
 
@@ -31,6 +31,10 @@ Together, we will go through how I setup my IoT Litter Box from start to finish.
 - We're using to see smaller and more powerful hardware devices. I think this is going to mean that we're going to see additional compute power on the edge. The batteries are and will continue to be the bottleneck.
 
 - The best way to learn how to do something is to program and actually get your hands dirty. Also, if you are planning on using a project, you should totally check out MongoDB. Best way to get a hold of me is on Twitter, so I'd love to see you there and resources.
+
+## How to cite this talk
+
+Joe Karlsson, "An Introduction To IoT (Internet of Toilets 🚽); Or How I Built an IoT Kitty Litter Box Using JavaScript", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Joe_Karlsson_internet_of_toilets_iot_kitty_litter_box
 
 ## Transcript
 

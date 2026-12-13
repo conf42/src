@@ -1,12 +1,16 @@
 # API-Led Healthcare Transformation: Enhancing Interoperability, Diagnostics & Personalized Medicine with MuleSoft
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Venugopal Reddy Depa](https://www.conf42.com/speaker_Venugopal_Reddy_Depa) (Senior Application and Integration Developer @ CRH AMERICAS MATERIALS). Page: https://www.conf42.com/Cloud_Native_2025_Venugopal_Reddy_Depa_api_healthcare_interoperability
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Venugopal Reddy Depa](https://www.conf42.com/speaker_Venugopal_Reddy_Depa) (Senior Application and Integration Developer @ CRH AMERICAS MATERIALS), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Venugopal_Reddy_Depa_api_healthcare_interoperability
 
 Video: https://www.youtube.com/watch?v=dM2uAnvnAoI
 
 ## Abstract
 
 Unlock the Future of Healthcare with APIs!  Struggling with data silos, slow integrations, and rising costs? Discover how MuleSoft’s API-led connectivity slashes integration time by 65%, boosts diagnostic accuracy by 42%, and drives $4.2M in annual savings per facility.
+
+## How to cite this talk
+
+Venugopal Reddy Depa, "API-Led Healthcare Transformation: Enhancing Interoperability, Diagnostics & Personalized Medicine with MuleSoft", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Venugopal_Reddy_Depa_api_healthcare_interoperability
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Revolutionizing Legacy Systems with .NET and Microservices: Enhancing Scalability and Agility
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Asif Mehboob](https://www.conf42.com/speaker_Asif_Mehboob) (Sr. Manager, Software and Business Intelligence Engineering @ Freeport LNG). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Asif_Mehboob_revolutionizing_legacy_systems
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Asif Mehboob](https://www.conf42.com/speaker_Asif_Mehboob) (Sr. Manager, Software and Business Intelligence Engineering @ Freeport LNG), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Asif_Mehboob_revolutionizing_legacy_systems
 
 Video: https://www.youtube.com/watch?v=xJ7vgX4R8yI
 
 ## Abstract
 
 Unlock the power of .NET & microservices to transform legacy systems! Migrate from monolithic to modular architectures for enhanced scalability, performance & agility. Learn modern techniques to upgrade your infrastructure & stay ahead in today’s fast-paced digital world!
+
+## How to cite this talk
+
+Asif Mehboob, "Revolutionizing Legacy Systems with .NET and Microservices: Enhancing Scalability and Agility", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Asif_Mehboob_revolutionizing_legacy_systems
 
 ## Transcript
 

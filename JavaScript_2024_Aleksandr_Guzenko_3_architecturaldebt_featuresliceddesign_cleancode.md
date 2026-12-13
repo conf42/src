@@ -1,12 +1,16 @@
 # Preventing architectural debt with Feature-Sliced Design: a case for clean code
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Aleksandr Guzenko](https://www.conf42.com/speaker_Aleksandr_Guzenko) (Tech lead @ IT_ONE). Page: https://www.conf42.com/JavaScript_2024_Aleksandr_Guzenko_3_architecturaldebt_featuresliceddesign_cleancode
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Aleksandr Guzenko](https://www.conf42.com/speaker_Aleksandr_Guzenko) (Tech lead @ IT_ONE), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Aleksandr_Guzenko_3_architecturaldebt_featuresliceddesign_cleancode
 
 Video: https://www.youtube.com/watch?v=RZ1tmO7Au5U
 
 ## Abstract
 
 Architectural debt accumulates through tangled dependencies and hard-to-maintain modules. This talk explores how Feature-Sliced Design (FSD) prevents architectural debt from the start by minimizing dependencies, enforces clean code practices and scalable architecture for long-term success
+
+## How to cite this talk
+
+Aleksandr Guzenko, "Preventing architectural debt with Feature-Sliced Design: a case for clean code", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Aleksandr_Guzenko_3_architecturaldebt_featuresliceddesign_cleancode
 
 ## Transcript
 

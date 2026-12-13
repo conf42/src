@@ -1,6 +1,6 @@
 # Securing the Software Factory
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Jon Peck](https://www.conf42.com/speaker_Jon_Peck) (Senior Manager, Enterprise Advocacy @ GitHub). Page: https://www.conf42.com/DevSecOps_2022_Jon_Peck_securing_software_factory
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Jon Peck](https://www.conf42.com/speaker_Jon_Peck) (Senior Manager, Enterprise Advocacy @ GitHub), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Jon_Peck_securing_software_factory
 
 Video: https://www.youtube.com/watch?v=daTFoCCoqho
 
@@ -15,6 +15,10 @@ Code written today introduces just as many vulnerabilities as it did in 2016. In
 - GitHub scans every single push for security tokens. One of the biggest problems is that the false positives can get really high. GitHub worked directly with dozens of different secret providers and build precise pattern matches for each of their individual types of tokens. It brings that false positive rate way down.
 
 - GitHub uses codeqL to look not just at the actual text, but at the meaning of the code. It runs tests at every pull request, tracing through the actual execution paths of your program. Developers know that the code they bring in is secure long before it approaches production.
+
+## How to cite this talk
+
+Jon Peck, "Securing the Software Factory", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Jon_Peck_securing_software_factory
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Crafting a Secure and Scalable Generative AI Solution with AWS Serverless and Amazon Bedrock
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Samuel Baruffi](https://www.conf42.com/speaker_Samuel_Baruffi) (Principal Global Solutions Architect @ AWS). Page: https://www.conf42.com/Platform_Engineering_2024_Samuel_Baruffi_aws_serverless_amazon_bedrock
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Samuel Baruffi](https://www.conf42.com/speaker_Samuel_Baruffi) (Principal Global Solutions Architect @ AWS), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Samuel_Baruffi_aws_serverless_amazon_bedrock
 
 Video: https://www.youtube.com/watch?v=ihTsMpOiwpU
 
 ## Abstract
 
 Empower platform engineers with a secure, scalable, and AI-driven assistant built on AWS Serverless and Amazon Bedrock. This talk will showcase how the Employee Productivity GenAI Assistant boosts productivity by streamlining tasks with customizable AI models. Learn how this tool offers a pay-as-you-go, fully managed solution, enhancing your workflow without compromising on security or scalability. Perfect for platform engineers looking to leverage AI to optimize their daily operations.
+
+## How to cite this talk
+
+Samuel Baruffi, "Crafting a Secure and Scalable Generative AI Solution with AWS Serverless and Amazon Bedrock", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Samuel_Baruffi_aws_serverless_amazon_bedrock
 
 ## Transcript
 

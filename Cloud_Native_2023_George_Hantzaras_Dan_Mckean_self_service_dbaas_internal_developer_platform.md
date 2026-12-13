@@ -1,6 +1,6 @@
 # Building a self service DBaaS for your Internal Developer Platform
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [George Hantzaras](https://www.conf42.com/speaker_George_Hantzaras) (Director of Engineering - Kubernetes @ MongoDB) and [Dan Mckean](https://www.conf42.com/speaker_Dan_Mckean) (Senior Product Manager @ MongoDB). Page: https://www.conf42.com/Cloud_Native_2023_George_Hantzaras_Dan_Mckean_self_service_dbaas_internal_developer_platform
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [George Hantzaras](https://www.conf42.com/speaker_George_Hantzaras) (Director of Engineering - Kubernetes @ MongoDB) and [Dan Mckean](https://www.conf42.com/speaker_Dan_Mckean) (Senior Product Manager @ MongoDB), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_George_Hantzaras_Dan_Mckean_self_service_dbaas_internal_developer_platform
 
 Video: https://www.youtube.com/watch?v=i46WnADIn6c
 
@@ -17,6 +17,10 @@ Learn all there is to know about the difficulties of running a DBaaS at scale an
 - Internal developer platforms are built to enable developer self service of platform infrastructure. Databases as a service is often one of the most critical components of an internal developer platform. But building a database as a Service is not without risk or complexity.
 
 - Both of the above items touch on the topic of balancing developer empowerment with central oversight. Self service is nearly always faster, as we haven't got to wait for someone else to become free to do what we need them to. It frees up any central teams to deal with support and improving the services of the IDP.
+
+## How to cite this talk
+
+George Hantzaras and Dan Mckean, "Building a self service DBaaS for your Internal Developer Platform", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_George_Hantzaras_Dan_Mckean_self_service_dbaas_internal_developer_platform
 
 ## Transcript
 

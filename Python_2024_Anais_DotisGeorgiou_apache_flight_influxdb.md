@@ -1,6 +1,6 @@
 # Leveraging the Apache Flight Python Client and InfluxDB
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Anais Dotis-Georgiou](https://www.conf42.com/speaker_Anais_DotisGeorgiou) (Developer Advocate @ InfluxData). Page: https://www.conf42.com/Python_2024_Anais_DotisGeorgiou_apache_flight_influxdb
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Anais Dotis-Georgiou](https://www.conf42.com/speaker_Anais_DotisGeorgiou) (Developer Advocate @ InfluxData), February 29 2024. Page: https://www.conf42.com/Python_2024_Anais_DotisGeorgiou_apache_flight_influxdb
 
 Video: https://www.youtube.com/watch?v=O10ZtBsAMtA
 
@@ -19,6 +19,10 @@ In this talk, we will learn about the advantages of Apache Arrow and Arrow Fligh
 - Aeroflight is a Python client library that leverages influxDB and other databases. The arrow flight SQL client basically just wraps the arrow flight client. The return of the streams of data differ a good amount between different languages.
 
 - Aeroflight is an open source data pipelining tool for transforming and integrating data. By contributing this plugin, we provide this benefit to a number of different open source tools that leverage aeroflight. I want to encourage you too to visit the influx community organization on GitHub.
+
+## How to cite this talk
+
+Anais Dotis-Georgiou, "Leveraging the Apache Flight Python Client and InfluxDB", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Anais_DotisGeorgiou_apache_flight_influxdb
 
 ## Transcript
 

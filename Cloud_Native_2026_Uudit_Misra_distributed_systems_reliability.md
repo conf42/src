@@ -1,12 +1,16 @@
 # Beyond Dashboards: Deep-Dive Network Observability with eBPF
 
-A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Uudit Misra](https://www.conf42.com/speaker_Uudit_Misra) (Senior Member Technical Staff @ Salesforce). Page: https://www.conf42.com/Cloud_Native_2026_Uudit_Misra_distributed_systems_reliability
+A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Uudit Misra](https://www.conf42.com/speaker_Uudit_Misra) (Senior Member Technical Staff @ Salesforce), April 23 2026. Page: https://www.conf42.com/Cloud_Native_2026_Uudit_Misra_distributed_systems_reliability
 
 Video: https://www.youtube.com/watch?v=OUm8z83DKrE
 
 ## Abstract
 
 Why do dashboards show "green" while users experience failures? Because traditional monitoring tells you when a system is broken, but it rarely tells you why. In this session, I break down the paradigm shift from legacy monitoring to true observability, specifically focusing on the most elusive layer: the network. I’ll dive into the "black box" of Kubernetes networking, explaining why traditional iptables and sidecar-based approaches often struggle to capture the full picture. I’ll introduce eBPF as the game-changing alternative, demonstrating how it operates as a kernel-level superpower that bypasses legacy bottlenecks. You will learn how eBPF-based agents deployed as DaemonSets can provide granular, real-time visibility into every packet traversing your cluster. Finally, I’ll walk through an open-source observability toolkit you can leverage today to map Pod-to-Pod and Pod-to-Node traffic. I’ll share a practical blueprint for building a network-aware platform that makes your infrastructure transparent, scalable, and most importantly easy to debug.
+
+## How to cite this talk
+
+Uudit Misra, "Beyond Dashboards: Deep-Dive Network Observability with eBPF", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Uudit_Misra_distributed_systems_reliability
 
 ## Transcript
 

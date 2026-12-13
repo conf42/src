@@ -1,6 +1,6 @@
 # Scaling K8s Clusters Without Losing Your Mind or Your Money
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Yael Grossman](https://www.conf42.com/speaker_Yael_Grossman) (Specialist Solutions Architect, Flexible Compute @ AWS). Page: https://www.conf42.com/Cloud_Native_2023_Yael_Grossman_scaling_k8s_clusters_losing_money
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Yael Grossman](https://www.conf42.com/speaker_Yael_Grossman) (Specialist Solutions Architect, Flexible Compute @ AWS), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Yael_Grossman_scaling_k8s_clusters_losing_money
 
 Video: https://www.youtube.com/watch?v=mInIQ8fHhzI
 
@@ -21,6 +21,10 @@ Cloud computing offers different options of powerful, sustainable, cost effectiv
 - Kubernetes and carpenter can binpack containers into shared resources. Containers fit really well to use spot instances. You can tap into spot capacity and gain up to 90% discount.
 
 - Next way to save on your compute is by using the Amazon develop chips Graviton. Graviton can provide you up to 40% better price performance. Carpenter is an open source project and new features are going out all the time. It offers flexibility and cost optimization using spot and gravitron instances.
+
+## How to cite this talk
+
+Yael Grossman, "Scaling K8s Clusters Without Losing Your Mind or Your Money", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Yael_Grossman_scaling_k8s_clusters_losing_money
 
 ## Transcript
 

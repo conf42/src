@@ -1,12 +1,16 @@
 # Enhancing IoT Security and Privacy in Cloud Environments: Integrating Blockchain and Federated Learning for Cross-Cloud Trust and Compliance
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Neetu Gangwani](https://www.conf42.com/speaker_Neetu_Gangwani) (Associate Director @ UBS). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Neetu_Gangwani_security_blockchain
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Neetu Gangwani](https://www.conf42.com/speaker_Neetu_Gangwani) (Associate Director @ UBS), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Neetu_Gangwani_security_blockchain
 
 Video: https://www.youtube.com/watch?v=tvop53CzL3g
 
 ## Abstract
 
 Discover how blockchain and federated learning are revolutionizing IoT security! This talk unveils a cutting-edge framework for privacy-focused AI in IoT, securing device data across clouds with tamper-proof transparency, resilience to attacks, and compliance with global standards innovation.
+
+## How to cite this talk
+
+Neetu Gangwani, "Enhancing IoT Security and Privacy in Cloud Environments: Integrating Blockchain and Federated Learning for Cross-Cloud Trust and Compliance", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Neetu_Gangwani_security_blockchain
 
 ## Transcript
 

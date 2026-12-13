@@ -1,6 +1,6 @@
 # Using Our Own Custom Graphics Library to Show Them Analytics!
 
-A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Renaldi Gondosubroto](https://www.conf42.com/speaker_Renaldi_Gondosubroto) (Founder @ Gres Studio). Page: https://www.conf42.com/JavaScript_2020_Renaldi_Gondosubroto_custom_graphics_library
+A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Renaldi Gondosubroto](https://www.conf42.com/speaker_Renaldi_Gondosubroto) (Founder @ Gres Studio), September 30 2020. Page: https://www.conf42.com/JavaScript_2020_Renaldi_Gondosubroto_custom_graphics_library
 
 Video: https://www.youtube.com/watch?v=96AIQuiffbI
 
@@ -29,6 +29,10 @@ This talk will show how to create a graphics library from scratch and how to bes
 - We start with our customs graphic library. We've finished making our graphics library specific functions. Now we just have to start putting it all together and making the Ajax requests. And this can be then put into motion in HTML, which I will show in the next slide.
 
 - Thank you so much for listening to my talk. Remember to connect with me if you have any questions, or if you would like to talk to me about anything else I mentioned before. I hope you enjoy the rest of the talks at the conference.
+
+## How to cite this talk
+
+Renaldi Gondosubroto, "Using Our Own Custom Graphics Library to Show Them Analytics!", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Renaldi_Gondosubroto_custom_graphics_library
 
 ## Transcript
 

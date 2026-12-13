@@ -1,12 +1,16 @@
 # AI for Incident Management
 
-A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Gandhi Mathi Nathan Kumar](https://www.conf42.com/speaker_Gandhi_Mathi_Nathan_Kumar) (Principal Incident Commander - Platform Engineering @ Twilio). Page: https://www.conf42.com/Incident_Management_2025_Gandhi_Mathi_Nathan_Kumar_ai_automation_resilience
+A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Gandhi Mathi Nathan Kumar](https://www.conf42.com/speaker_Gandhi_Mathi_Nathan_Kumar) (Principal Incident Commander - Platform Engineering @ Twilio), October 2 2025. Page: https://www.conf42.com/Incident_Management_2025_Gandhi_Mathi_Nathan_Kumar_ai_automation_resilience
 
 Video: https://www.youtube.com/watch?v=nzJHeYA24DM
 
 ## Abstract
 
 A deep dive on how using AI correctly can impact Incident Management, showcasing via a demo how effective AI in incident management can be in solving one of the hardest challenges of getting updates during an incident and bringing teams upto speed as they join an incident
+
+## How to cite this talk
+
+Gandhi Mathi Nathan Kumar, "AI for Incident Management", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Gandhi_Mathi_Nathan_Kumar_ai_automation_resilience
 
 ## Transcript
 

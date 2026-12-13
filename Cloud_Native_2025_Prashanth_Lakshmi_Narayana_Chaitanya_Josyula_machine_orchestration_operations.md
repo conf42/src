@@ -1,12 +1,16 @@
 # Machine Learning Meets Kubernetes: Orchestrating AI at Scale: Orchestrating AI at Scale
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Prashanth Lakshmi Narayana Chaitanya Josyula](https://www.conf42.com/speaker_Prashanth_Lakshmi_Narayana_Chaitanya_Josyula) (Principal Member of Technical Staff @ Salesforce). Page: https://www.conf42.com/Cloud_Native_2025_Prashanth_Lakshmi_Narayana_Chaitanya_Josyula_machine_orchestration_operations
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Prashanth Lakshmi Narayana Chaitanya Josyula](https://www.conf42.com/speaker_Prashanth_Lakshmi_Narayana_Chaitanya_Josyula) (Principal Member of Technical Staff @ Salesforce), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Prashanth_Lakshmi_Narayana_Chaitanya_Josyula_machine_orchestration_operations
 
 Video: https://www.youtube.com/watch?v=x6Gpoxbp0WA
 
 ## Abstract
 
 Unlock the future of AI with Kubernetes, In this talk, we'll reveal how to supercharge your machine learning workflows, scale models effortlessly, and deploy cutting-edge AI. Whether you're driving innovation or conquering data challenges, discover how Kubernetes takes ML to the next level
+
+## How to cite this talk
+
+Prashanth Lakshmi Narayana Chaitanya Josyula, "Machine Learning Meets Kubernetes: Orchestrating AI at Scale: Orchestrating AI at Scale", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Prashanth_Lakshmi_Narayana_Chaitanya_Josyula_machine_orchestration_operations
 
 ## Transcript
 

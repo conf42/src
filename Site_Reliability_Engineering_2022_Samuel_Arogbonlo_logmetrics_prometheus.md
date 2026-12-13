@@ -1,6 +1,6 @@
 # Exposing Log-Metrics To Prometheus With Best Practice
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Samuel Arogbonlo](https://www.conf42.com/speaker_Samuel_Arogbonlo) (Senior Infrastructure Engineer @ O(1) Labs). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Samuel_Arogbonlo_logmetrics_prometheus
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Samuel Arogbonlo](https://www.conf42.com/speaker_Samuel_Arogbonlo) (Senior Infrastructure Engineer @ O(1) Labs), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Samuel_Arogbonlo_logmetrics_prometheus
 
 Video: https://www.youtube.com/watch?v=hQXBC2F8Lig
 
@@ -23,6 +23,10 @@ First off, you should understand that Vector is a high-performance, end-to-end (
 -  vector is a product that makes it easy for you to ship logs to Prometheus. Prometheus does not accept logs, it accepts metrics. Before vector does the transformation to metrics, you need to find a way to pass the logs. Explore the Prometheus script to view on the dashboard.
 
 - A well defined alerting strategy can help you achieve effective performance monitoring. Setting up a threshold when you are sending an alert is very important. Set actionable alerts that require actions. A good monitoring system pays dividends.
+
+## How to cite this talk
+
+Samuel Arogbonlo, "Exposing Log-Metrics To Prometheus With Best Practice", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Samuel_Arogbonlo_logmetrics_prometheus
 
 ## Transcript
 

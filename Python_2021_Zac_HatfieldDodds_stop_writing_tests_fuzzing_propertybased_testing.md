@@ -1,6 +1,6 @@
 # Stop Writing Tests!
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Zac Hatfield-Dodds](https://www.conf42.com/speaker_Zac_HatfieldDodds) (Researcher @ Australian National University). Page: https://www.conf42.com/Python_2021_Zac_HatfieldDodds_stop_writing_tests_fuzzing_propertybased_testing
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Zac Hatfield-Dodds](https://www.conf42.com/speaker_Zac_HatfieldDodds) (Researcher @ Australian National University), May 27 2021. Page: https://www.conf42.com/Python_2021_Zac_HatfieldDodds_stop_writing_tests_fuzzing_propertybased_testing
 
 Video: https://www.youtube.com/watch?v=pV-TbqqUMsA
 
@@ -39,6 +39,10 @@ Now that's automated  - and it really does work!
 - Testing is the activity where you run your code to see what it does. This excludes a number of other useful techniques to make sure your code does the right thing. Is this actually automated? Let's see what else we could automate.
 
 - Migrating a test for something that looks a lot like git. First thing we can do is just refactor our test a little to pass in the name of the branch as an argument to the function. And as it turns out, git has a complicated spec for branch names.
+
+## How to cite this talk
+
+Zac Hatfield-Dodds, "Stop Writing Tests!", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Zac_HatfieldDodds_stop_writing_tests_fuzzing_propertybased_testing
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Unlock the future: Built-in AI in browsers
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Mohamad Shiralizadeh](https://www.conf42.com/speaker_Mohamad_Shiralizadeh) (Software Engineer @ ING). Page: https://www.conf42.com/JavaScript_2024_Mohamad_Shiralizadeh_40_aibrowsers_builtin_future
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Mohamad Shiralizadeh](https://www.conf42.com/speaker_Mohamad_Shiralizadeh) (Software Engineer @ ING), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Mohamad_Shiralizadeh_40_aibrowsers_builtin_future
 
 Video: https://www.youtube.com/watch?v=AN7BjP28QSg
 
@@ -8,6 +8,10 @@ Video: https://www.youtube.com/watch?v=AN7BjP28QSg
 
 Apps with AI superpower is inevitable but in order to use our creativity to leverage AI in our app, we must start exploring the future innovation that coming. I want to introduce recent AI APIs in Browsers to skyrocket excitement.
 We will explore different live demo + live coding.
+
+## How to cite this talk
+
+Mohamad Shiralizadeh, "Unlock the future: Built-in AI in browsers", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Mohamad_Shiralizadeh_40_aibrowsers_builtin_future
 
 ## Transcript
 

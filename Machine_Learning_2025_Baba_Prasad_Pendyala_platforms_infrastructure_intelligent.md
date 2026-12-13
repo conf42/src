@@ -1,12 +1,16 @@
 # Architecting Intelligent Platforms: How Machine Learning Transforms Cloud Infrastructure for Business Value
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Baba Prasad Pendyala](https://www.conf42.com/speaker_Baba_Prasad_Pendyala) (Staff Technical Program Manager, Infrastructure Engineering, CI/CD DevOps @ Walmart). Page: https://www.conf42.com/Machine_Learning_2025_Baba_Prasad_Pendyala_platforms_infrastructure_intelligent
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Baba Prasad Pendyala](https://www.conf42.com/speaker_Baba_Prasad_Pendyala) (Staff Technical Program Manager, Infrastructure Engineering, CI/CD DevOps @ Walmart), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Baba_Prasad_Pendyala_platforms_infrastructure_intelligent
 
 Video: https://www.youtube.com/watch?v=Ixia6HDgspc
 
 ## Abstract
 
 Discover how machine learning transforms cloud platforms from cost centers to business drivers. Through real healthcare cases, learn practical frameworks for ML implementation that deliver measurable outcomes while navigating governance challenges that make or break enterprise AI initiatives.
+
+## How to cite this talk
+
+Baba Prasad Pendyala, "Architecting Intelligent Platforms: How Machine Learning Transforms Cloud Infrastructure for Business Value", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Baba_Prasad_Pendyala_platforms_infrastructure_intelligent
 
 ## Transcript
 

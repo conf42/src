@@ -1,6 +1,6 @@
 # Why Most Data Projects Fail and How to Avoid It
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Jesse Anderson](https://www.conf42.com/speaker_Jesse_Anderson) (Managing Director @ Big Data Institute). Page: https://www.conf42.com/Machine_Learning_2024_Jesse_Anderson_data_projects_failure
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Jesse Anderson](https://www.conf42.com/speaker_Jesse_Anderson) (Managing Director @ Big Data Institute), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Jesse_Anderson_data_projects_failure
 
 Video: https://www.youtube.com/watch?v=m-VNtU9uzvk
 
@@ -21,6 +21,10 @@ Unfortunately, the majority of data projects fail. Yet, they fail for the same r
 - Sometimes what I like to do is turn a situation upside down. What happens if all of our plans go wrong? What would have happened? How good is a data engineer at a data science task? Don't overengineer and don't copy.
 
 - My book is called a unified management model for successful. What we need is all three teams working together to create value from data. Only once we have all three of these things that we can truly be successful with our data teams.
+
+## How to cite this talk
+
+Jesse Anderson, "Why Most Data Projects Fail and How to Avoid It", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Jesse_Anderson_data_projects_failure
 
 ## Transcript
 

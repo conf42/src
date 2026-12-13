@@ -1,12 +1,16 @@
 # A deep dive into Perses, the GitOps Native dashboard visualization tool
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Erwin de Keijzer](https://www.conf42.com/speaker_Erwin_de_Keijzer) (DevOps Engineer @ TrueFullstaq). Page: https://www.conf42.com/Kube_Native_2024_Erwin_de_Keijzer_gitops_perses_dashboard_visualization
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Erwin de Keijzer](https://www.conf42.com/speaker_Erwin_de_Keijzer) (DevOps Engineer @ TrueFullstaq), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Erwin_de_Keijzer_gitops_perses_dashboard_visualization
 
 Video: https://www.youtube.com/watch?v=sw7e0TExJJg
 
 ## Abstract
 
 Perses is to Prometheus as what Grafana was for graphite. And even though Grafana has become so much more, Perses is an extremely interesting new entry into the dashboad/visualisation space. This talk will have an up to date demo and some of the unique advantages Perses offers over alternatives.
+
+## How to cite this talk
+
+Erwin de Keijzer, "A deep dive into Perses, the GitOps Native dashboard visualization tool", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Erwin_de_Keijzer_gitops_perses_dashboard_visualization
 
 ## Transcript
 

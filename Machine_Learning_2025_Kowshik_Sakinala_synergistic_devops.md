@@ -1,6 +1,6 @@
 # The Synergistic Impact of Artificial Intelligence on DevOps: Revolutionizing Software Development and Operations
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Kowshik Sakinala](https://www.conf42.com/speaker_Kowshik_Sakinala) (California State University Fullerton). Page: https://www.conf42.com/Machine_Learning_2025_Kowshik_Sakinala_synergistic_devops
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Kowshik Sakinala](https://www.conf42.com/speaker_Kowshik_Sakinala) (California State University Fullerton), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Kowshik_Sakinala_synergistic_devops
 
 Video: https://www.youtube.com/watch?v=WoKALf4eeRc
 
@@ -11,6 +11,10 @@ AI-driven tools, such as GitHub Copilot, have significantly boosted developer pr
 Case studies from the financial services and e-commerce sectors demonstrate AI’s ability to optimize high-frequency deployments and manage dynamic infrastructure scaling, yielding much more frequent deployments in high-performing organizations.
 The session also addresses the challenges of AI adoption, including potential biases and the need for continuous learning, while offering insights into the future of human-AI collaboration in DevOps. By examining these advancements, we underscore the pivotal role of AI in driving the next wave of digital transformation in software delivery.
 As AI continues to evolve, it promises to play an even more integral role in shaping DevOps practices, enabling organizations to stay ahead in an increasingly competitive, digital-first world.
+
+## How to cite this talk
+
+Kowshik Sakinala, "The Synergistic Impact of Artificial Intelligence on DevOps: Revolutionizing Software Development and Operations", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Kowshik_Sakinala_synergistic_devops
 
 ## Transcript
 

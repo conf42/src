@@ -1,6 +1,6 @@
 # Forging a Secure and Observable DevOps Frontier with AI/ML
 
-A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Pratik Thantharate](https://www.conf42.com/speaker_Pratik_Thantharate) (Principal Software Engineer in Test @ Paycor). Page: https://www.conf42.com/Observability_2024_Pratik_Thantharate_secure_observable_devops
+A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Pratik Thantharate](https://www.conf42.com/speaker_Pratik_Thantharate) (Principal Software Engineer in Test @ Paycor), June 13 2024. Page: https://www.conf42.com/Observability_2024_Pratik_Thantharate_secure_observable_devops
 
 Video: https://www.youtube.com/watch?v=N85lZ5GwEDg
 
@@ -25,6 +25,10 @@ Harness AI/ML to revolutionize observability and threat detection in DevOps envi
 - As we embrace like AI in the DevOps, we must navigate challenges thoroughly. Like ML models are only as good as their training data. biased or incomplete data set can lead to missed threats or false positive. ethical consideration also loom large here.
 
 - The fusion of AI ML with the DevOps is not just promising, it's becoming essential. There are some challenges that we need to navigate like data quality, model interpretability and ethical use. But potential rewards are immense.
+
+## How to cite this talk
+
+Pratik Thantharate, "Forging a Secure and Observable DevOps Frontier with AI/ML", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Pratik_Thantharate_secure_observable_devops
 
 ## Transcript
 

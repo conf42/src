@@ -1,6 +1,6 @@
 # Go-ing Serverless with WebAssembly
 
-A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Thorsten Hans](https://www.conf42.com/speaker_Thorsten_Hans) (Senior Cloud Advocate @ Fermyon). Page: https://www.conf42.com/Golang_2024_Thorsten_Hans_serverless_webassembly
+A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Thorsten Hans](https://www.conf42.com/speaker_Thorsten_Hans) (Senior Cloud Advocate @ Fermyon), April 25 2024. Page: https://www.conf42.com/Golang_2024_Thorsten_Hans_serverless_webassembly
 
 Video: https://www.youtube.com/watch?v=cU0oUbg5xsA
 
@@ -21,6 +21,10 @@ Small, Secure & Fast: WebAssembly (Wasm) transforms distributed architectures, e
 - A full fledged crud API is using a SqLite database to manage persisting items. The actual implementation for all the crud capabilities is encapsulated in the persistence model. We get better the dog mode which is active, full self driving capabilities and sentry mode as well.
 
 - Besides using spin cli to run your apps locally, you can also run those apps in Fermion Cloud. You can run it on Spincube which is an open source stack. Or if you want to go high density, then you can take Fermions platform for Kubernetes.
+
+## How to cite this talk
+
+Thorsten Hans, "Go-ing Serverless with WebAssembly", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Thorsten_Hans_serverless_webassembly
 
 ## Transcript
 

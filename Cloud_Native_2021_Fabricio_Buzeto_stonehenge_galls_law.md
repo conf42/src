@@ -1,6 +1,6 @@
 # Building the Stonehenge using Gall’s law
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Fabricio Buzeto](https://www.conf42.com/speaker_Fabricio_Buzeto) (CTO @ bxblue). Page: https://www.conf42.com/Cloud_Native_2021_Fabricio_Buzeto_stonehenge_galls_law
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Fabricio Buzeto](https://www.conf42.com/speaker_Fabricio_Buzeto) (CTO @ bxblue), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Fabricio_Buzeto_stonehenge_galls_law
 
 Video: https://www.youtube.com/watch?v=sNOP42Jb6XY
 
@@ -19,6 +19,10 @@ Sharing how we identified the hints for improvement, the techniques to support i
 - A software that works is a software that fulfills its purpose. Galls law states that a complex system designed from scratch never works. That's why we should start over with a working simple system. Monoliths are simple to develop, simple to test and simple to deploy.
 
 - The Stonehenge is a distributed systems strategy just like the others. It's a simple, self sufficient, context focused, service enabled application. What I'm trying to avoid here is not complexity as per se, but that code. The simplest solution is usually the best.
+
+## How to cite this talk
+
+Fabricio Buzeto, "Building the Stonehenge using Gall’s law", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Fabricio_Buzeto_stonehenge_galls_law
 
 ## Transcript
 

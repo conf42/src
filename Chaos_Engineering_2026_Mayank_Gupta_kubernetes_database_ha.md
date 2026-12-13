@@ -1,6 +1,6 @@
 # Surviving Kubernetes Failures: HA Database Design and Chaos Testing
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Mayank Gupta](https://www.conf42.com/speaker_Mayank_Gupta) (Senior R&D Engineer @ Broadcom). Page: https://www.conf42.com/Chaos_Engineering_2026_Mayank_Gupta_kubernetes_database_ha
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Mayank Gupta](https://www.conf42.com/speaker_Mayank_Gupta) (Senior R&D Engineer @ Broadcom), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Mayank_Gupta_kubernetes_database_ha
 
 Video: https://www.youtube.com/watch?v=v4b8qA80wcc
 
@@ -15,6 +15,10 @@ The discussion examines StatefulSets, TiDB Operator, AlloyDB Omni Kubernetes Ope
 A key focus is chaos engineering through controlled failure testing and gameday exercises. By simulating node failures, zonal outages, and network disruptions, teams can identify weaknesses, evaluate recovery procedures, and validate high availability strategies.
 
 Participants will gain a practical framework for strengthening database resilience, improving recovery readiness, and maintaining reliable Kubernetes database operations.
+
+## How to cite this talk
+
+Mayank Gupta, "Surviving Kubernetes Failures: HA Database Design and Chaos Testing", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Mayank_Gupta_kubernetes_database_ha
 
 ## Transcript
 

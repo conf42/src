@@ -1,6 +1,6 @@
 # Stablecoins as Cloud-Native Payment Infrastructure
 
-A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Murtuza J Merchant](https://www.conf42.com/speaker_Murtuza_J_Merchant) (Senior Editor and blockchain analyst @ Yellow). Page: https://www.conf42.com/Cloud_Native_2026_Murtuza_J_Merchant_stablecoins_payment
+A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Murtuza J Merchant](https://www.conf42.com/speaker_Murtuza_J_Merchant) (Senior Editor and blockchain analyst @ Yellow), April 23 2026. Page: https://www.conf42.com/Cloud_Native_2026_Murtuza_J_Merchant_stablecoins_payment
 
 Video: https://www.youtube.com/watch?v=ouu2H0BlDTM
 
@@ -16,6 +16,10 @@ I'll cover:
 - Cloud integration: API layers, event streaming, hybrid custody models
 
 The talk bridges Web3 realities with cloud-native thinking: what breaks at scale, how to monitor programmable money, and why traditional payment processors can't compete on latency/cost. Attendees leave with concrete patterns for building/maintaining stablecoin infrastructure in hybrid cloud environments.
+
+## How to cite this talk
+
+Murtuza J Merchant, "Stablecoins as Cloud-Native Payment Infrastructure", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Murtuza_J_Merchant_stablecoins_payment
 
 ## Transcript
 

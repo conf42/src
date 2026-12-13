@@ -1,6 +1,6 @@
 # Ecommerce OMNI Channel optimization using AI
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Jubin Thomas](https://www.conf42.com/speaker_Jubin_Thomas) (Technical Architect @ Signet Jewelers). Page: https://www.conf42.com/Machine_Learning_2024_Jubin_Thomas_ecommerce_omni_channel_optimization
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Jubin Thomas](https://www.conf42.com/speaker_Jubin_Thomas) (Technical Architect @ Signet Jewelers), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Jubin_Thomas_ecommerce_omni_channel_optimization
 
 Video: https://www.youtube.com/watch?v=uZlH4cKGyVI
 
@@ -23,6 +23,10 @@ Delve into advanced AI and analytics strategies to optimize omnichannel order fu
 - Third topic, predictive analytics to allocate omnichannel inventory dynamically. In this use case, I will talk about how we can build a real time inventory visibility dashboard. Based on this data, we are going to create a model which will help us to predict what inventory status we have to maintain.
 
 - Q learning is one of the simplest reinforcement learning algorithm. It learns the optimal action selection policy for MDP by iteratively updating the q values of state action pairs. Using this learning, it will definitely help supply chain to find out the best routes for the warehouse.
+
+## How to cite this talk
+
+Jubin Thomas, "Ecommerce OMNI Channel optimization using AI", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Jubin_Thomas_ecommerce_omni_channel_optimization
 
 ## Transcript
 

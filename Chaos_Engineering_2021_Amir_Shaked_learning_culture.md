@@ -1,6 +1,6 @@
 # Creating a learning culture
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Amir Shaked](https://www.conf42.com/speaker_Amir_Shaked) (Senior VP R&D @ PerimeterX). Page: https://www.conf42.com/Chaos_Engineering_2021_Amir_Shaked_learning_culture
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Amir Shaked](https://www.conf42.com/speaker_Amir_Shaked) (Senior VP R&D @ PerimeterX), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Amir_Shaked_learning_culture
 
 Video: https://www.youtube.com/watch?v=7Sg3etadb4w
 
@@ -20,6 +20,10 @@ In this talk, we will discuss how to create a learning culture using debriefs, w
 - There are four main things I would want you to take from this session on how to conduct a debriefs. The first would be avoid blame altogether. If you see blame starting to happen within a meeting, within VRIF meetings, you need to interfere and stop it politely. Always be calm.
 
 - We need to fix the process, not trying to fix people that will not work. Establishing crisis mode process also a very important one feature flagging. Treating config has code was also a crucial element in how how we do things. Feel free to ping me on any of these mediums and ask questions.
+
+## How to cite this talk
+
+Amir Shaked, "Creating a learning culture", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Amir_Shaked_learning_culture
 
 ## Transcript
 

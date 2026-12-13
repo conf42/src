@@ -1,12 +1,16 @@
 # Proactive Incident Management: Leveraging Forecasting Models to Enhance Retail Operational Resilience
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Sijo Valayakkad Manikandan](https://www.conf42.com/speaker_Sijo_Valayakkad_Manikandan) (Nike). Page: https://www.conf42.com/Incident_Management_2024_Sijo_Valayakkad_Manikandan_43_forecasting_retail_resilience
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Sijo Valayakkad Manikandan](https://www.conf42.com/speaker_Sijo_Valayakkad_Manikandan) (Nike), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Sijo_Valayakkad_Manikandan_43_forecasting_retail_resilience
 
 Video: https://www.youtube.com/watch?v=11nnMKKW7As
 
 ## Abstract
 
 Unlock the power of predictive forecasting to transform retail incident management! Learn how machine learning models reduce stockouts, optimize inventory, and prevent disruptions by anticipating demand and customer traffic.
+
+## How to cite this talk
+
+Sijo Valayakkad Manikandan, "Proactive Incident Management: Leveraging Forecasting Models to Enhance Retail Operational Resilience", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Sijo_Valayakkad_Manikandan_43_forecasting_retail_resilience
 
 ## Transcript
 

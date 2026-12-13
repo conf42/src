@@ -1,6 +1,6 @@
 # System Design: Simple But Common Mistakes
 
-A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Kirill Parasotchenko](https://www.conf42.com/speaker_Kirill_Parasotchenko) (Senior Software Engineer @ Delivery Hero). Page: https://www.conf42.com/Golang_2024_Kirill_Parasotchenko_system_design_mistakes
+A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Kirill Parasotchenko](https://www.conf42.com/speaker_Kirill_Parasotchenko) (Senior Software Engineer @ Delivery Hero), April 25 2024. Page: https://www.conf42.com/Golang_2024_Kirill_Parasotchenko_system_design_mistakes
 
 Video: https://www.youtube.com/watch?v=zi0X30n5QQI
 
@@ -17,6 +17,10 @@ Uncover the intricacies of system design with my talk on "System Design: Simple 
 - It can happen when multiple clients request a service at the same time and it can lead to overloaded service. To fix that issue, we could add some, some random time. So the load will be distributed among the day.
 
 - Next issue is lack of rate limiter. What if payload of a particular request is too big? How can we fix it? Next issue is connected with retries, but a bit cheaper. If we don't use retry policy, we could end up with high error rate and poor user experience.
+
+## How to cite this talk
+
+Kirill Parasotchenko, "System Design: Simple But Common Mistakes", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Kirill_Parasotchenko_system_design_mistakes
 
 ## Transcript
 

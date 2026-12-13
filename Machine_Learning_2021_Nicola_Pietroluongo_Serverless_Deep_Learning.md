@@ -1,6 +1,6 @@
 # Serverless Deep Learning
 
-A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Nicola Pietroluongo](https://www.conf42.com/speaker_Nicola_Pietroluongo) (Senior Solutions Architect @ AWS). Page: https://www.conf42.com/Machine_Learning_2021_Nicola_Pietroluongo_Serverless_Deep_Learning
+A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Nicola Pietroluongo](https://www.conf42.com/speaker_Nicola_Pietroluongo) (Senior Solutions Architect @ AWS), July 29 2021. Page: https://www.conf42.com/Machine_Learning_2021_Nicola_Pietroluongo_Serverless_Deep_Learning
 
 Video: https://www.youtube.com/watch?v=REG33BGB3rk
 
@@ -13,6 +13,10 @@ Would you like to run inference in the cloud using automatic scaling, built-in h
 -  AWS senior solution architect Nicola Pietroluongo talks about how to deploy your machine learning model as a serverless API. Using the AWS serverless application model or AWS SAM, we create a machine learning container running on AWS Lambda exposed via Amazon API gateway.
 
 -  AWS Lambda lets you run code with zero administration. With the pay as you go model, you don't have to pay for unused server time. Before getting into serverless machine learning solutions, you need to carefully validate your use case and define clear KPIs.
+
+## How to cite this talk
+
+Nicola Pietroluongo, "Serverless Deep Learning", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Nicola_Pietroluongo_Serverless_Deep_Learning
 
 ## Transcript
 

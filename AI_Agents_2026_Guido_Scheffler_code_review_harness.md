@@ -1,12 +1,16 @@
 # From Prompts to Review Harnesses: Scaling AI Code Reviews Across 70+ Software Projects
 
-A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Guido Scheffler](https://www.conf42.com/speaker_Guido_Scheffler) (Executive Consultant @ CGI). Page: https://www.conf42.com/AI_Agents_2026_Guido_Scheffler_code_review_harness
+A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Guido Scheffler](https://www.conf42.com/speaker_Guido_Scheffler) (Executive Consultant @ CGI), September 24 2026. Page: https://www.conf42.com/AI_Agents_2026_Guido_Scheffler_code_review_harness
 
 Video: https://www.youtube.com/watch?v=otS6L-AAnEo
 
 ## Abstract
 
 How do you turn brittle AI prompts into a reliable review process for many software projects? This experience report shows the evolution from prompt-based AI reviews to a deterministic review harness with an agent runner, MCP server, managed checklists, enforced completeness, persisted intermediate results, automated reports, and an interactive result UI.
+
+## How to cite this talk
+
+Guido Scheffler, "From Prompts to Review Harnesses: Scaling AI Code Reviews Across 70+ Software Projects", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Guido_Scheffler_code_review_harness
 
 ## Transcript
 

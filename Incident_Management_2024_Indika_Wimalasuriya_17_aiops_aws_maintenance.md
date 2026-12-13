@@ -1,12 +1,16 @@
 # AIOps in AWS: Choosing the Best Approach for Predictive Maintenance
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Indika Wimalasuriya](https://www.conf42.com/speaker_Indika_Wimalasuriya) (Associate Director / Senior Systems Engineering Manager @ Virtusa). Page: https://www.conf42.com/Incident_Management_2024_Indika_Wimalasuriya_17_aiops_aws_maintenance
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Indika Wimalasuriya](https://www.conf42.com/speaker_Indika_Wimalasuriya) (Associate Director / Senior Systems Engineering Manager @ Virtusa), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Indika_Wimalasuriya_17_aiops_aws_maintenance
 
 Video: https://www.youtube.com/watch?v=epqqs-fRxb0
 
 ## Abstract
 
 Transform your IT operations with AIOps in AWS! Discover how leveraging observability tools, data lakes, and AI-driven automation can revolutionize predictive maintenance. Learn to optimize performance, reduce downtime, and align IT with business goals for seamless, scalable operations.
+
+## How to cite this talk
+
+Indika Wimalasuriya, "AIOps in AWS: Choosing the Best Approach for Predictive Maintenance", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Indika_Wimalasuriya_17_aiops_aws_maintenance
 
 ## Transcript
 

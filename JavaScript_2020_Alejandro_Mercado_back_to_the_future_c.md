@@ -1,6 +1,6 @@
 # Back to the Future! From C++ to JS
 
-A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Alejandro Mercado](https://www.conf42.com/speaker_Alejandro_Mercado) (CEO @ KMMX). Page: https://www.conf42.com/JavaScript_2020_Alejandro_Mercado_back_to_the_future_c
+A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Alejandro Mercado](https://www.conf42.com/speaker_Alejandro_Mercado) (CEO @ KMMX), September 30 2020. Page: https://www.conf42.com/JavaScript_2020_Alejandro_Mercado_back_to_the_future_c
 
 Video: https://www.youtube.com/watch?v=e84JsH0HHM0
 
@@ -19,6 +19,10 @@ Back to the old school days, I remember writing a lot of C/C++, as my primary la
 - Using webassembly to communicate with was in graphics programming 101. To do this, you need to include an external C block around the methods. Mcscript provides a number of hepard methods that make interactions between the model and JavaScript easier. It's pretty useful if you are learning about Webassembly.
 
 - The C Plus plus code run in angular. The angular component as a service. I hope that it gives you a lot of ideas of crazy things that you can achieve with this combination of technologies with Webassembly. You are going to see more and more of these examples.
+
+## How to cite this talk
+
+Alejandro Mercado, "Back to the Future! From C++ to JS", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Alejandro_Mercado_back_to_the_future_c
 
 ## Transcript
 

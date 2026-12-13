@@ -1,6 +1,6 @@
 # Developers, don't toil, Automate!
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Dylan Etkin](https://www.conf42.com/speaker_Dylan_Etkin) (Co-Founder & CEO @ Sleuth). Page: https://www.conf42.com/DevOps_2024_Dylan_Etkin_dont_toil_automate
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Dylan Etkin](https://www.conf42.com/speaker_Dylan_Etkin) (Co-Founder & CEO @ Sleuth), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Dylan_Etkin_dont_toil_automate
 
 Video: https://www.youtube.com/watch?v=lUr8MeV18TE
 
@@ -29,6 +29,10 @@ Automations - guardrails, notifications, actions, or workflows - are the best wa
 - A good notification is context sensitive. You can use notifications not just to keep people aware of what's going on, but you can nudge behavior in the right direction. Finally, we have workflows. It's how you get work from concept all the way through to launch.
 
 - You need to measure experiments, measure and repeat. It's the same with automations. We're on that staircase of automations where we can start to do these things. Not every automation is made for every team. Check out our sleuth automations marketplace.
+
+## How to cite this talk
+
+Dylan Etkin, "Developers, don't toil, Automate!", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Dylan_Etkin_dont_toil_automate
 
 ## Transcript
 

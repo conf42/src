@@ -1,12 +1,16 @@
 # How Azure SRE Agent supports your Chaos Engineering streams
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Peter De Tender](https://www.conf42.com/speaker_Peter_De_Tender) (Senior Content Developer @ Microsoft). Page: https://www.conf42.com/Chaos_Engineering_2026_Peter_De_Tender_azure_sre_agent
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Peter De Tender](https://www.conf42.com/speaker_Peter_De_Tender) (Senior Content Developer @ Microsoft), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Peter_De_Tender_azure_sre_agent
 
 Video: https://www.youtube.com/watch?v=5yC1oAt-P3A
 
 ## Abstract
 
 We had Agile, Scrum and DevOps to optimize how to run our datacenters both on-premises and in public cloud. Are you ready for the next step, where it is not just about deploying and migrating workloads to cloud, but also running them in an efficient and healthy way? To do that, you need to have reliable tools and provide observability capabilities to your teams. Good news is that Azure offers all of that, and more. Learn in this session from Peter De Tender - Senior Content Developer for DevOps Solutions - about the fundamentals of Site Resiliency Engineering, and how Azure SRE Agent should be part of your toolbelt as Chaos Engineer.
+
+## How to cite this talk
+
+Peter De Tender, "How Azure SRE Agent supports your Chaos Engineering streams", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Peter_De_Tender_azure_sre_agent
 
 ## Transcript
 

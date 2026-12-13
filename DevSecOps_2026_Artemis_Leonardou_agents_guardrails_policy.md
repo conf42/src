@@ -1,6 +1,6 @@
 # Gate the Action, Not the Alert: Checking an Agent Before It Runs
 
-A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Artemis Leonardou](https://www.conf42.com/speaker_Artemis_Leonardou) (Software Engineer & DevRel @ NOFire AI). Page: https://www.conf42.com/DevSecOps_2026_Artemis_Leonardou_agents_guardrails_policy
+A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Artemis Leonardou](https://www.conf42.com/speaker_Artemis_Leonardou) (Software Engineer & DevRel @ NOFire AI), October 1 2026. Page: https://www.conf42.com/DevSecOps_2026_Artemis_Leonardou_agents_guardrails_policy
 
 Video: https://www.youtube.com/watch?v=_PzgoRu8Wd0
 
@@ -13,6 +13,10 @@ I have been shipping AI-generated code to production since I was fourteen, and t
 This talk is about moving the check earlier. What it actually means to evaluate an action before it executes rather than after. Where you can put that check in a pipeline you already have, rather than in a redesigned one. What it does to your latency and your shipping speed, honestly. And which classes of action are worth gating at all, versus the ones that are cheaper to let fail and revert. I will be specific about the ones I gate and the ones I deliberately do not, because gating everything is its own failure mode.
 
 Tool-agnostic, nothing to install, no product content. For anyone whose agents already have write access to something they care about.
+
+## How to cite this talk
+
+Artemis Leonardou, "Gate the Action, Not the Alert: Checking an Agent Before It Runs", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Artemis_Leonardou_agents_guardrails_policy
 
 ## Transcript
 

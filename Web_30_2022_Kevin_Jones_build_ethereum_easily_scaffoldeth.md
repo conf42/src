@@ -1,6 +1,6 @@
 # Build on Ethereum Quickly and Easily with Scaffold-ETH
 
-A talk at [Conf42 Web 3.0 2022](https://www.conf42.com/web2022) by [Kevin Jones](https://www.conf42.com/speaker_Kevin_Jones) (Senior Product Manager @ NGINX). Page: https://www.conf42.com/Web_30_2022_Kevin_Jones_build_ethereum_easily_scaffoldeth
+A talk at [Conf42 Web 3.0 2022](https://www.conf42.com/web2022) by [Kevin Jones](https://www.conf42.com/speaker_Kevin_Jones) (Senior Product Manager @ NGINX), December 15 2022. Page: https://www.conf42.com/Web_30_2022_Kevin_Jones_build_ethereum_easily_scaffoldeth
 
 Video: https://www.youtube.com/watch?v=avuPa3ldmCc
 
@@ -23,6 +23,10 @@ Join Kevin Jones for a session on Scaffold-ETH, an off-the-shelf stack for rapid
 - When you deploy your smart contract to a testnet, you'll probably need to update your front end so that you can interact with that testnet. Next thing you want to do is anytime you deploy a smart contract, you probably want to verify your contract.
 
 - We're going to use a browser based wallet called metamask. We wrote a smart contract, transferred ownership of the contract, updated state of the smart contract and generated a build. Now we can surge the application to our local host Ui.
+
+## How to cite this talk
+
+Kevin Jones, "Build on Ethereum Quickly and Easily with Scaffold-ETH", Conf42 Web 3.0 2022, December 15 2022. https://www.conf42.com/Web_30_2022_Kevin_Jones_build_ethereum_easily_scaffoldeth
 
 ## Transcript
 

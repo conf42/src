@@ -1,6 +1,6 @@
 # Machine Learning in Production: An Intro to MLOps
 
-A talk at [Conf42 Site Reliability Engineering 2020](https://www.conf42.com/sre2020) by [Ryan Dawson](https://www.conf42.com/speaker_Ryan_Dawson) (Core Member @ Seldon Open Source Team). Page: https://www.conf42.com/Site_Reliability_Engineering_2020_Ryan_Dawson_machine_learning_in_production
+A talk at [Conf42 Site Reliability Engineering 2020](https://www.conf42.com/sre2020) by [Ryan Dawson](https://www.conf42.com/speaker_Ryan_Dawson) (Core Member @ Seldon Open Source Team), August 27 2020. Page: https://www.conf42.com/Site_Reliability_Engineering_2020_Ryan_Dawson_machine_learning_in_production
 
 Video: https://www.youtube.com/watch?v=UlmCJl8ZsT4
 
@@ -29,6 +29,10 @@ To apply SRE skils to ML, we need to understand the specific challenges of ML bu
 - These monitoring and prediction quality concerns also feed into governance for machine learning. Detection for data drift and outliers another thing detectors might be applicable for is adversarial attacks. This relates to the topic of explainability.
 
 - MLOPs enables ML workflows. It provides tools and practices for enabling training runs and experiments that are very data intensive. There are tools and approaches for monitoring models running in a production environment. That's my perspective on the field of mlops right at least as it is right now.
+
+## How to cite this talk
+
+Ryan Dawson, "Machine Learning in Production: An Intro to MLOps", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Ryan_Dawson_machine_learning_in_production
 
 ## Transcript
 

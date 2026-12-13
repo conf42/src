@@ -1,6 +1,6 @@
 # Save The World And Money with MongoDB Data Lakes
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Joe Karlsson](https://www.conf42.com/speaker_Joe_Karlsson) (Software Engineer @ MongoDB). Page: https://www.conf42.com/Cloud_Native_2021_Joe_Karlsson_save_the_world_data_lakes
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Joe Karlsson](https://www.conf42.com/speaker_Joe_Karlsson) (Software Engineer @ MongoDB), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Joe_Karlsson_save_the_world_data_lakes
 
 Video: https://www.youtube.com/watch?v=fAvVxQknDL0
 
@@ -21,6 +21,10 @@ You walk away from this session with a clear understanding of data lakes, their 
 - Joecarlson dev mdb datalike all right, cool. Now we want to set up our data lakes so that we can connect it and query all this data and auto archive our data that we need in there. You can also auto archive it too with our serverless functions with realm.
 
 - Joe: We have an always free dev tier with MongoDB Atlas, which is our cloud hosted database as a service. Join our community if you have any other questions, that's at community mongodb. com. And lastly, just want to say my name is Joe and please follow me on Twitter wherever else.
+
+## How to cite this talk
+
+Joe Karlsson, "Save The World And Money with MongoDB Data Lakes", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Joe_Karlsson_save_the_world_data_lakes
 
 ## Transcript
 

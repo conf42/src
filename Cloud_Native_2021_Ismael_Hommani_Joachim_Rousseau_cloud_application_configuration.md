@@ -1,6 +1,6 @@
 # The Cloud: Application and Configuration
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Ismael Hommani](https://www.conf42.com/speaker_Ismael_Hommani) (Cloud Native Developer @ WeScale) and [Joachim Rousseau](https://www.conf42.com/speaker_Joachim_Rousseau) (Coding Architect @ WeScale). Page: https://www.conf42.com/Cloud_Native_2021_Ismael_Hommani_Joachim_Rousseau_cloud_application_configuration
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Ismael Hommani](https://www.conf42.com/speaker_Ismael_Hommani) (Cloud Native Developer @ WeScale) and [Joachim Rousseau](https://www.conf42.com/speaker_Joachim_Rousseau) (Coding Architect @ WeScale), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Ismael_Hommani_Joachim_Rousseau_cloud_application_configuration
 
 Video: https://www.youtube.com/watch?v=b5-qxyangIs
 
@@ -28,6 +28,10 @@ In this session we would like to introduce you with a Cloud-Native pattern calle
 - Then our third layer will be the application runtime. For this one we will profit from standard behavior of Lisben config. You can specify a path or a URL for this file as a system properties. If the configuration is not consistent, we won't start.
 
 - Lightbane is advising us to always have an object model for our configuration. It will make the code using simple objects that are safe without side effects. Once the configuration is load and validated, your application can start without any risk of inconsistency in the configuration.
+
+## How to cite this talk
+
+Ismael Hommani and Joachim Rousseau, "The Cloud: Application and Configuration", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Ismael_Hommani_Joachim_Rousseau_cloud_application_configuration
 
 ## Transcript
 

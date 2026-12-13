@@ -1,6 +1,6 @@
 # How Serverless Is Changing the World for Developers
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Gareth McCumskey](https://www.conf42.com/speaker_Gareth_McCumskey) (Developer Advocate @ Serverless). Page: https://www.conf42.com/JavaScript_2022_Gareth_McCumskey_serverless_changing_world
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Gareth McCumskey](https://www.conf42.com/speaker_Gareth_McCumskey) (Developer Advocate @ Serverless), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Gareth_McCumskey_serverless_changing_world
 
 Video: https://www.youtube.com/watch?v=LpJon-mx-nI
 
@@ -21,6 +21,10 @@ They say if something is too good to be true, it usually is … except now. Usin
 - Developing and test locally is difficult to do in the serverless world. Cloud services are very difficult to run locally. A better development model is to push the changes to the cloud and rather test there. Ultimately, you can easily and quickly deploy into a replica of production.
 
 - Building serverless applications helps reduce the amount of code you generate. This has the knock on benefit that just by having less code, you're ultimately going to produce less errors. Single largest causes of failures in platforms is code written by developers.
+
+## How to cite this talk
+
+Gareth McCumskey, "How Serverless Is Changing the World for Developers", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Gareth_McCumskey_serverless_changing_world
 
 ## Transcript
 

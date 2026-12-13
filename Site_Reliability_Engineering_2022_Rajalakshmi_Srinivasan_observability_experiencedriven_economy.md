@@ -1,6 +1,6 @@
 # Future of observability in an experience-driven economy
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Rajalakshmi Srinivasan](https://www.conf42.com/speaker_Rajalakshmi_Srinivasan) (Director - Product Management @ Site24x7, Zoho Corp.). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Rajalakshmi_Srinivasan_observability_experiencedriven_economy
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Rajalakshmi Srinivasan](https://www.conf42.com/speaker_Rajalakshmi_Srinivasan) (Director - Product Management @ Site24x7, Zoho Corp.), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Rajalakshmi_Srinivasan_observability_experiencedriven_economy
 
 Video: https://www.youtube.com/watch?v=yexDfQAgLDQ
 
@@ -31,6 +31,10 @@ What does this mean to DevOps and SRE teams? This talk will discuss what vendors
 - Logs. Why has logs become a pillar? Is all of us. Whenever we have a problem, we go look at the logs to find out what are the issues in it. AI ops which people are using helps SRE. Chatbots the chatbot integrations. We are moving towards being proactive rather than reactive.
 
 -  PsI twenty four seven is an aipowered full stack monitoring platform. We shape our tools and they in turn shape us. It's important for you to choose the right set of tools depending on what your business needs are. I'll be happy to arrange a one on one session if you need a demo of the product.
+
+## How to cite this talk
+
+Rajalakshmi Srinivasan, "Future of observability in an experience-driven economy", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Rajalakshmi_Srinivasan_observability_experiencedriven_economy
 
 ## Transcript
 

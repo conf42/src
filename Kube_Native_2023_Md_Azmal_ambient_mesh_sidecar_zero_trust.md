@@ -1,6 +1,6 @@
 # Ambient Mesh: The new sidecar less & faster Istio for zero trust
 
-A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Md Azmal](https://www.conf42.com/speaker_Md_Azmal) (SDE 2 @ IMESH). Page: https://www.conf42.com/Kube_Native_2023_Md_Azmal_ambient_mesh_sidecar_zero_trust
+A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Md Azmal](https://www.conf42.com/speaker_Md_Azmal) (SDE 2 @ IMESH), September 28 2023. Page: https://www.conf42.com/Kube_Native_2023_Md_Azmal_ambient_mesh_sidecar_zero_trust
 
 Video: https://www.youtube.com/watch?v=yarjb_O7fBw
 
@@ -35,6 +35,10 @@ Zero trust security is one of the critical mandates for engineers. However, whil
 - You can use istio CTL proxy status to get the status of all the proxies deployed. You can also use proxy config to have a deeper understanding of the consumption of these particular envoy proxies. That's all for the observability and debugging.
 
 - MD Azmal: We have successfully added ambient imesh to our cluster. If you have any questions related to it, feel free to reach out to me on LinkedIn. Once again, thank you to conf 42 for having me.
+
+## How to cite this talk
+
+Md Azmal, "Ambient Mesh: The new sidecar less & faster Istio for zero trust", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Md_Azmal_ambient_mesh_sidecar_zero_trust
 
 ## Transcript
 

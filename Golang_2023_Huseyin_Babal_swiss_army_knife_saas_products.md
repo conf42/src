@@ -1,6 +1,6 @@
 # Swiss Army Knife for SaaS Products Build with Go
 
-A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Huseyin Babal](https://www.conf42.com/speaker_Huseyin_Babal) (Principal Cloud Engineer @ Kubeshop). Page: https://www.conf42.com/Golang_2023_Huseyin_Babal_swiss_army_knife_saas_products
+A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Huseyin Babal](https://www.conf42.com/speaker_Huseyin_Babal) (Principal Cloud Engineer @ Kubeshop), April 20 2023. Page: https://www.conf42.com/Golang_2023_Huseyin_Babal_swiss_army_knife_saas_products
 
 Video: https://www.youtube.com/watch?v=SJGfZ3RU_3Y
 
@@ -21,6 +21,10 @@ You will learn how to implement your SaaS product with Go and handle the remaini
 - In Quizzer I want to start from CMD folder. Using Yaml Parser here there is a default config file which is config yaml. Now I will try to connect to a database. Using fiber for rest endpoint. And here I am registering an endpoint metrics endpoint. The application is running right now.
 
 - In terraform cloud I created a workspace and in workspace I just connected this workspace with my repository. It simply creates a Kubernetes cluster. If I have them in my code base I can easily sync everything to my production with single push or single tag.
+
+## How to cite this talk
+
+Huseyin Babal, "Swiss Army Knife for SaaS Products Build with Go", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Huseyin_Babal_swiss_army_knife_saas_products
 
 ## Transcript
 

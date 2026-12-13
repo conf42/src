@@ -1,6 +1,6 @@
 # Application-Level Chaos Engineering in JVM
 
-A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [Long Zhang](https://www.conf42.com/speaker_Long_Zhang) (PhD Student in Computer Science @ KTH Royal Institute of Technology). Page: https://www.conf42.com/Chaos_Engineering_2020_Long_Zhang_jvm
+A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [Long Zhang](https://www.conf42.com/speaker_Long_Zhang) (PhD Student in Computer Science @ KTH Royal Institute of Technology), January 23 2020. Page: https://www.conf42.com/Chaos_Engineering_2020_Long_Zhang_jvm
 
 Video: https://www.youtube.com/watch?v=B0zf4a9T8jo
 
@@ -17,6 +17,10 @@ For example, ChaosMachine provides unique and actionable analysis on exception-h
 - We could use chaos engineering to inject exceptions to trigger your system and see the abnormal behavior. But we could also combines some self healing techniques to evaluate. This is the core idea of failure oblivious computing. Some of them could provide more resilient behavior.
 
 - Almost 600 Java projects really use Docker in their source code base. For pops it's automated observability for dockerized Java applications. We integrate triple agent and other monitoring tools into the base image. Then for developers they can declare new base images which are augmented with this observability and fault injection features.
+
+## How to cite this talk
+
+Long Zhang, "Application-Level Chaos Engineering in JVM", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Long_Zhang_jvm
 
 ## Transcript
 

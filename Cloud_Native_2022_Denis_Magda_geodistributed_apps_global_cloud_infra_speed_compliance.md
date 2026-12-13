@@ -1,6 +1,6 @@
 # How Geo-Distributed Apps Use Global Cloud Infra for Speed and Compliance
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Denis Magda](https://www.conf42.com/speaker_Denis_Magda) (Director, Developer Relations @ Yugabyte). Page: https://www.conf42.com/Cloud_Native_2022_Denis_Magda_geodistributed_apps_global_cloud_infra_speed_compliance
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Denis Magda](https://www.conf42.com/speaker_Denis_Magda) (Director, Developer Relations @ Yugabyte), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Denis_Magda_geodistributed_apps_global_cloud_infra_speed_compliance
 
 Video: https://www.youtube.com/watch?v=nz4fF6Pviz4
 
@@ -35,6 +35,10 @@ Come and learn how to design geo-distributed applications that achieve low laten
 - How exactly do you deploy your microservice instances? It's up to you. You can use app engine of Google Cloud platform or a similar service in AWS or Microsoft Azure. Or you can deploy everything in Kubernetes. Use a communication pattern that works best for your deployment.
 
 - Geodistributed applications are becoming a new norma, new normal when we are building cloud native applications. My suggestion would be to have a look and benefit from the global cloud load balancers. Also, if you are curious about the data layer component, about the yugabyte, how it works.
+
+## How to cite this talk
+
+Denis Magda, "How Geo-Distributed Apps Use Global Cloud Infra for Speed and Compliance", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Denis_Magda_geodistributed_apps_global_cloud_infra_speed_compliance
 
 ## Transcript
 

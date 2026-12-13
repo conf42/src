@@ -1,6 +1,6 @@
 # Ransomware Readiness: Backup and Recovery in the Cloud
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Srihari Pakalapati](https://www.conf42.com/speaker_Srihari_Pakalapati) (Principle Cloud & Security Architect @ Trader Interactive). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srihari_Pakalapati_ransomware_readiness_backup
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Srihari Pakalapati](https://www.conf42.com/speaker_Srihari_Pakalapati) (Principle Cloud & Security Architect @ Trader Interactive), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srihari_Pakalapati_ransomware_readiness_backup
 
 Video: https://www.youtube.com/watch?v=fVcUzO8ZPvk
 
@@ -8,6 +8,10 @@ Video: https://www.youtube.com/watch?v=fVcUzO8ZPvk
 
 Don't let ransomware hold your data hostage! 
 Learn battle-tested techniques to build an unbreakable defense using immutable backups, automated recovery, and zero-trust architecture. Transform your backup infrastructure from a liability into your strongest security asset.
+
+## How to cite this talk
+
+Srihari Pakalapati, "Ransomware Readiness: Backup and Recovery in the Cloud", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srihari_Pakalapati_ransomware_readiness_backup
 
 ## Transcript
 

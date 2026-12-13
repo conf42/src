@@ -1,6 +1,6 @@
 # Who Judges the AI Agent? LLM-as-Judge for Testing Non-Deterministic Code Generation
 
-A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Liran Yushinsky](https://www.conf42.com/speaker_Liran_Yushinsky) (Automation Rockstar @ JFrog). Page: https://www.conf42.com/AI_Agents_2026_Liran_Yushinsky_testing_judge_codegen
+A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Liran Yushinsky](https://www.conf42.com/speaker_Liran_Yushinsky) (Automation Rockstar @ JFrog), September 24 2026. Page: https://www.conf42.com/AI_Agents_2026_Liran_Yushinsky_testing_judge_codegen
 
 Video: https://www.youtube.com/watch?v=FI0zGAXb1Jk
 
@@ -21,6 +21,10 @@ Key Takeaways:
 * Why each layer catches failures the other two cannot — and why all three are required
 * How to implement LLM-as-judge at scale with Promptfoo and Helicone, including practical scoring thresholds and golden dataset design
 * How to wire all three layers into a CI/CD gate that blocks on AI quality regressions, not just unit test failures
+
+## How to cite this talk
+
+Liran Yushinsky, "Who Judges the AI Agent? LLM-as-Judge for Testing Non-Deterministic Code Generation", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Liran_Yushinsky_testing_judge_codegen
 
 ## Transcript
 

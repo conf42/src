@@ -1,12 +1,16 @@
 # AI-Powered Observability with LLMs: Accelerating Resilience in Cloud-Native PaaS Architectures
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Srinivas Pagadala Sekar](https://www.conf42.com/speaker_Srinivas_Pagadala_Sekar) (Senior Site Reliability Manager @ Karsun Solutions). Page: https://www.conf42.com/Kube_Native_2025_Srinivas_Pagadala_Sekar_observability_llms_paas
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Srinivas Pagadala Sekar](https://www.conf42.com/speaker_Srinivas_Pagadala_Sekar) (Senior Site Reliability Manager @ Karsun Solutions), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Srinivas_Pagadala_Sekar_observability_llms_paas
 
 Video: https://www.youtube.com/watch?v=ob-8Hqga7so
 
 ## Abstract
 
 Discover how Large Language Models are transforming observability in cloud-native apps. Learn how to cut MTTR, reduce noise, and future-proof your platform with AI-powered diagnostics, self-healing, and intelligent code insights. Real results. Real impact.
+
+## How to cite this talk
+
+Srinivas Pagadala Sekar, "AI-Powered Observability with LLMs: Accelerating Resilience in Cloud-Native PaaS Architectures", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Srinivas_Pagadala_Sekar_observability_llms_paas
 
 ## Transcript
 

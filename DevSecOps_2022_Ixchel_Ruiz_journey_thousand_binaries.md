@@ -1,6 +1,6 @@
 # A journey of the thousand binaries
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Ixchel Ruiz](https://www.conf42.com/speaker_Ixchel_Ruiz) (DA/DX @ JFrog). Page: https://www.conf42.com/DevSecOps_2022_Ixchel_Ruiz_journey_thousand_binaries
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Ixchel Ruiz](https://www.conf42.com/speaker_Ixchel_Ruiz) (DA/DX @ JFrog), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Ixchel_Ruiz_journey_thousand_binaries
 
 Video: https://www.youtube.com/watch?v=GLV2Xxa9wFU
 
@@ -17,6 +17,10 @@ Dependencies, trust, security and how to invest our development resources has be
 - Owasp is a nonprofit that works to improve the security of software. I'm part of the OSSF foundation and we have just released the concise guide for evaluating open source software. More than 70% of the software out there has open source, so the importance of it is huge.
 
 - Aridofactory sits at the heart of every DevOps workflow. With x ray as integration, we can verify the dependencies in some cases. Security is not only about CVE, security is about the information that we generate. Three tools that please start using today.
+
+## How to cite this talk
+
+Ixchel Ruiz, "A journey of the thousand binaries", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Ixchel_Ruiz_journey_thousand_binaries
 
 ## Transcript
 

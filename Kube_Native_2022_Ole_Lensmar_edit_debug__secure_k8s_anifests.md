@@ -1,6 +1,6 @@
 # Edit, Debug, and Secure K8s Manifests: Why is it important and how can you get it right?
 
-A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Ole Lensmar](https://www.conf42.com/speaker_Ole_Lensmar) (CTO @ Kubeshop). Page: https://www.conf42.com/Kube_Native_2022_Ole_Lensmar_edit_debug__secure_k8s_anifests
+A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Ole Lensmar](https://www.conf42.com/speaker_Ole_Lensmar) (CTO @ Kubeshop), October 20 2022. Page: https://www.conf42.com/Kube_Native_2022_Ole_Lensmar_edit_debug__secure_k8s_anifests
 
 Video: https://www.youtube.com/watch?v=JTpuYKuEgjE
 
@@ -37,6 +37,10 @@ In a clear “how-to” tutorial, learn what’s needed for Development and DevO
 - Always try to use the latest stable API version for your manifest. Keep them simple. Don't add a bunch of default values unnecessarily. Validate manifests before you deploy.
 
 - Then finally, I really didn't talk a lot about Gitops, something I urge you CTO adopt when you've come for a new journey. Gitops is similar to maybe like adopting agile. The entire team has to do it, and it does impose some constraints on your workflows. Hopefully this was helpful.
+
+## How to cite this talk
+
+Ole Lensmar, "Edit, Debug, and Secure K8s Manifests: Why is it important and how can you get it right?", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Ole_Lensmar_edit_debug__secure_k8s_anifests
 
 ## Transcript
 

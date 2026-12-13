@@ -1,12 +1,16 @@
 # Enhancing Cloud Scalability and Fault Tolerance: Sharding Strategies for High Availability
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Rahul Singh Thakur](https://www.conf42.com/speaker_Rahul_Singh_Thakur) (Lead Member of Technical Staff at Salesforce). Page: https://www.conf42.com/Machine_Learning_2025_Rahul_Singh_Thakur_sharding_availability_scalability
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Rahul Singh Thakur](https://www.conf42.com/speaker_Rahul_Singh_Thakur) (Lead Member of Technical Staff at Salesforce), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Rahul_Singh_Thakur_sharding_availability_scalability
 
 Video: https://www.youtube.com/watch?v=2OjKr2LJDqg
 
 ## Abstract
 
 Learn how sharding, intelligent request routing, and multi-zone deployment create resilient, scalable cloud architectures. Ensure high availability, fault isolation, and seamless scaling—minimizing risks and maximizing performance. Don’t miss this game-changing session!
+
+## How to cite this talk
+
+Rahul Singh Thakur, "Enhancing Cloud Scalability and Fault Tolerance: Sharding Strategies for High Availability", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Rahul_Singh_Thakur_sharding_availability_scalability
 
 ## Transcript
 

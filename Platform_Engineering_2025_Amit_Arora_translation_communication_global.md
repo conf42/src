@@ -1,12 +1,16 @@
 # Engineering Real-Time Translation Platforms: Building Scalable AI Infrastructure for Global Communication
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Amit Arora](https://www.conf42.com/speaker_Amit_Arora) (Indian Institute of Technology (Banaras Hindu University), Varanasi, India.). Page: https://www.conf42.com/Platform_Engineering_2025_Amit_Arora_translation_communication_global
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Amit Arora](https://www.conf42.com/speaker_Amit_Arora) (Indian Institute of Technology (Banaras Hindu University), Varanasi, India.), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Amit_Arora_translation_communication_global
 
 Video: https://www.youtube.com/watch?v=6nC8EJnncRs
 
 ## Abstract
 
 Build AI translation platforms that process millions of conversations with sub-200ms latency! Learn edge computing secrets, GPU optimization tricks, and deployment patterns that reduced healthcare errors by 35%. Real production war stories + actionable infrastructure blueprints.
+
+## How to cite this talk
+
+Amit Arora, "Engineering Real-Time Translation Platforms: Building Scalable AI Infrastructure for Global Communication", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Amit_Arora_translation_communication_global
 
 ## Transcript
 

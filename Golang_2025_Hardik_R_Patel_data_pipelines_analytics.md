@@ -1,12 +1,16 @@
 # Designing High-Performance Multi-Hop Data Pipelines for Real-Time Analytics with Golang
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Hardik R Patel](https://www.conf42.com/speaker_Hardik_R_Patel) (Manager, Software Development @ PayPal). Page: https://www.conf42.com/Golang_2025_Hardik_R_Patel_data_pipelines_analytics
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Hardik R Patel](https://www.conf42.com/speaker_Hardik_R_Patel) (Manager, Software Development @ PayPal), April 3 2025. Page: https://www.conf42.com/Golang_2025_Hardik_R_Patel_data_pipelines_analytics
 
 Video: https://www.youtube.com/watch?v=d_Ly6fXtApk
 
 ## Abstract
 
 Harness Golang to create fast, scalable multi-hop data pipelines for real-time analytics! Learn to process large datasets with low latency, optimize performance, and integrate machine learning for dynamic decision-making, boosting business success in finance, healthcare, and e-commerce!
+
+## How to cite this talk
+
+Hardik R Patel, "Designing High-Performance Multi-Hop Data Pipelines for Real-Time Analytics with Golang", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Hardik_R_Patel_data_pipelines_analytics
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Building a Modern Enterprise Data Ecosystem on Cloud: Challenges and Opportunities
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Raja Chattopadhyay](https://www.conf42.com/speaker_Raja_Chattopadhyay) (Engineering Manager @ Capital One). Page: https://www.conf42.com/Cloud_Native_2024_Raja_Chattopadhyay_building_modern_enterprise
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Raja Chattopadhyay](https://www.conf42.com/speaker_Raja_Chattopadhyay) (Engineering Manager @ Capital One), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Raja_Chattopadhyay_building_modern_enterprise
 
 Video: https://www.youtube.com/watch?v=2VTODlp16Ig
 
@@ -25,6 +25,10 @@ Explore building a modern enterprise data ecosystem on the cloud with us. Discov
 - How can this platform that we have defined till now support machine learning? There are a few stages. Raw data will be available in the data lake. A transformation job within the data transformation platform will extract the features and store them in a feature platform. Finally having an UI that binds all this together, that is the data portal.
 
 - There could be a potential challenge with data security. Data integration, integrating on premise data with new data. Cloud capacity is also a concern. Although it's good abstraction, we will need to plan for the capacity.
+
+## How to cite this talk
+
+Raja Chattopadhyay, "Building a Modern Enterprise Data Ecosystem on Cloud: Challenges and Opportunities", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Raja_Chattopadhyay_building_modern_enterprise
 
 ## Transcript
 

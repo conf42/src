@@ -1,6 +1,6 @@
 # Beyond Dashboards: Building Observability into Modern Cloud Architectures
 
-A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Emmanuela Opurum](https://www.conf42.com/speaker_Emmanuela_Opurum) (Solutions Architect @ SoftNet Technologies). Page: https://www.conf42.com/Observability_2026_Emmanuela_Opurum_cloudnative_architecture_tracing
+A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Emmanuela Opurum](https://www.conf42.com/speaker_Emmanuela_Opurum) (Solutions Architect @ SoftNet Technologies), September 10 2026. Page: https://www.conf42.com/Observability_2026_Emmanuela_Opurum_cloudnative_architecture_tracing
 
 Video: https://www.youtube.com/watch?v=Sy84i7OdVLM
 
@@ -11,6 +11,10 @@ Modern systems generate enormous amounts of data, but collecting logs and creati
 In this session, I’ll explore how observability can be designed into modern architectures rather than added as an afterthought. We’ll discuss the role of logs, metrics, traces, and telemetry in improving operational insight and system reliability. I’ll also cover practical lessons around monitoring distributed systems, reducing troubleshooting time, and building feedback mechanisms that help teams detect and resolve issues faster.
 
 Attendees will gain practical guidance on implementing observability principles and understanding how visibility across systems can improve reliability, debugging, and operational confidence. Whether you are beginning your observability journey or improving an existing environment, this session offers practical takeaways that can be applied immediately.
+
+## How to cite this talk
+
+Emmanuela Opurum, "Beyond Dashboards: Building Observability into Modern Cloud Architectures", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Emmanuela_Opurum_cloudnative_architecture_tracing
 
 ## Transcript
 

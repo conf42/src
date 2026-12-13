@@ -1,12 +1,16 @@
 # Beyond the Code: Building Cyber-Awareness in Platform Development Teams
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Victor Onyenagubom](https://www.conf42.com/speaker_Victor_Onyenagubom) (Lecturer in Computing @ Teesside University). Page: https://www.conf42.com/Platform_Engineering_2024_Victor_Onyenagubom_cyberawareness_development_teams
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Victor Onyenagubom](https://www.conf42.com/speaker_Victor_Onyenagubom) (Lecturer in Computing @ Teesside University), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Victor_Onyenagubom_cyberawareness_development_teams
 
 Video: https://www.youtube.com/watch?v=hDrlsZSAiHg
 
 ## Abstract
 
 Take your platform development team's security mindset to the next level with "Beyond the Code: Building Cyber-Awareness in Platform Development Teams." Learn how to cultivate a culture of cyber-awareness, integrate best practices, and protect your platforms from modern threats. Empower your team!
+
+## How to cite this talk
+
+Victor Onyenagubom, "Beyond the Code: Building Cyber-Awareness in Platform Development Teams", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Victor_Onyenagubom_cyberawareness_development_teams
 
 ## Transcript
 

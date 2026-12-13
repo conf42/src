@@ -1,6 +1,6 @@
 # Git Sh*t Done, the GitOps Way
 
-A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Frederic Harper](https://www.conf42.com/speaker_Frederic_Harper) (Principal Developer Advocate @ Kubefirst). Page: https://www.conf42.com/Kube_Native_2023_Frederic_Harper_git_sht_done
+A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Frederic Harper](https://www.conf42.com/speaker_Frederic_Harper) (Principal Developer Advocate @ Kubefirst), September 28 2023. Page: https://www.conf42.com/Kube_Native_2023_Frederic_Harper_git_sht_done
 
 Video: https://www.youtube.com/watch?v=u8AaNr4HKWk
 
@@ -21,6 +21,10 @@ Are you an avid cloud user, and are now contemplating Kubernetes for your projec
 - Argo CD is a tool that helps you manage your Githubs and your CD pipeline. The demo shows how it works on a local clusters on key 3d right now. The applications would be exactly here. But flappy is being out of sync. But after a couple of seconds everything should be good.
 
 - The open GitHubs slash project is a good place to start to learn more about the GitHubs principle. We have an open source product that is free. You can also, if you don't want to go on the cloud right now, pay for resources to learn about Githubs.
+
+## How to cite this talk
+
+Frederic Harper, "Git Sh*t Done, the GitOps Way", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Frederic_Harper_git_sht_done
 
 ## Transcript
 

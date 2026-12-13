@@ -1,12 +1,16 @@
 # Optimizing Real-Time AI Inference at the Edge: Accelerating Autonomous Vehicle Safety and Efficiency
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Murali Krishna Reddy Mandalapu](https://www.conf42.com/speaker_Murali_Krishna_Reddy_Mandalapu) (Senior Director, Hardware Engineering @ Renesas Electronics). Page: https://www.conf42.com/Golang_2025_Murali_Krishna_Reddy_Mandalapu_ai_inference_edge
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Murali Krishna Reddy Mandalapu](https://www.conf42.com/speaker_Murali_Krishna_Reddy_Mandalapu) (Senior Director, Hardware Engineering @ Renesas Electronics), April 3 2025. Page: https://www.conf42.com/Golang_2025_Murali_Krishna_Reddy_Mandalapu_ai_inference_edge
 
 Video: https://www.youtube.com/watch?v=UQW3y8rZuKw
 
 ## Abstract
 
 Autonomous vehicles generate vast data, requiring ultra-fast AI. This talk explores edge inference techniques that cut latency, enhance efficiency, and improve safety. Discover how neuromorphic computing, model optimizations, and AI accelerators revolutionize real-time AV decision-making! 🚀
+
+## How to cite this talk
+
+Murali Krishna Reddy Mandalapu, "Optimizing Real-Time AI Inference at the Edge: Accelerating Autonomous Vehicle Safety and Efficiency", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Murali_Krishna_Reddy_Mandalapu_ai_inference_edge
 
 ## Transcript
 

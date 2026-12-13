@@ -1,6 +1,6 @@
 # Chaos engineering at Microsoft with Azure Chaos Studio
 
-A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [John Engel-Kemnetz](https://www.conf42.com/speaker_John_EngelKemnetz) (Principal Program Manager @ Microsoft). Page: https://www.conf42.com/Chaos_Engineering_2022_John_EngelKemnetz_azure_chaos_studio
+A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [John Engel-Kemnetz](https://www.conf42.com/speaker_John_EngelKemnetz) (Principal Program Manager @ Microsoft), March 10 2022. Page: https://www.conf42.com/Chaos_Engineering_2022_John_EngelKemnetz_azure_chaos_studio
 
 Video: https://www.youtube.com/watch?v=c63JZRgRxIQ
 
@@ -23,6 +23,10 @@ In this session, we’ll discuss how Chaos Studio is being used by both Microsof
 - Microsoft has been using chaos engineering for several years to improve the resilience of our own cloud services. The company is investing heavily in failure scenarios over adding specific faults. Over 50 teams at Microsoft, 50 cloud services are using Chaos studio today.
 
 - Chaos engineering really needs to start with maturing your tooling and processes before you go to introduce any amount of chaos. A great way to understand where to apply chaos engineering is to quantify and analyze past outages. It is important to build confidence in pre production before heading into production.
+
+## How to cite this talk
+
+John Engel-Kemnetz, "Chaos engineering at Microsoft with Azure Chaos Studio", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_John_EngelKemnetz_azure_chaos_studio
 
 ## Transcript
 

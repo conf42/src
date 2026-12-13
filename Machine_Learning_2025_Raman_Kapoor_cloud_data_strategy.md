@@ -1,12 +1,16 @@
 # Blueprint for the Cloud: Building a Future-Ready Data Strategy
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Raman Kapoor](https://www.conf42.com/speaker_Raman_Kapoor) (Head of Data , MI and Analytics @ UK Research and Innovation). Page: https://www.conf42.com/Machine_Learning_2025_Raman_Kapoor_cloud_data_strategy
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Raman Kapoor](https://www.conf42.com/speaker_Raman_Kapoor) (Head of Data , MI and Analytics @ UK Research and Innovation), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Raman_Kapoor_cloud_data_strategy
 
 Video: https://www.youtube.com/watch?v=noTD2c9f2K8
 
 ## Abstract
 
 Cloud migration without a data strategy is a recipe for risk. Raman Kapoor shares how to build secure, scalable, and AI-ready data foundations—accelerating migration, eliminating inconsistencies, and unlocking long-term innovation.
+
+## How to cite this talk
+
+Raman Kapoor, "Blueprint for the Cloud: Building a Future-Ready Data Strategy", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Raman_Kapoor_cloud_data_strategy
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # API Security in DevSecOps: Built-In, Not Bolted On
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Anirudha Karandikar](https://www.conf42.com/speaker_Anirudha_Karandikar) (Principal Engineer @ Fortune 500 Company). Page: https://www.conf42.com/DevSecOps_2024_Anirudha_Karandikar_api_security
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Anirudha Karandikar](https://www.conf42.com/speaker_Anirudha_Karandikar) (Principal Engineer @ Fortune 500 Company), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Anirudha_Karandikar_api_security
 
 Video: https://www.youtube.com/watch?v=JFmwafZWm8Q
 
 ## Abstract
 
 Discover how generative AI can revolutionize API governance in DevSecOps. Learn how to combat API sprawl, boost security, and streamline operations with AI-driven strategies. From intelligent API discovery to automated documentation, this session equips you to create a secure, scalable API ecosystem.
+
+## How to cite this talk
+
+Anirudha Karandikar, "API Security in DevSecOps: Built-In, Not Bolted On", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Anirudha_Karandikar_api_security
 
 ## Transcript
 

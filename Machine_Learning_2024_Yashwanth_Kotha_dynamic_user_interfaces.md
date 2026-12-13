@@ -1,6 +1,6 @@
 # Dynamic User Interfaces: Harnessing AI and Machine Learning for Personalized, Emotion-Aware Experiences
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Yashwanth Kotha](https://www.conf42.com/speaker_Yashwanth_Kotha) (Senior UX Designer @ SHL). Page: https://www.conf42.com/Machine_Learning_2024_Yashwanth_Kotha_dynamic_user_interfaces
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Yashwanth Kotha](https://www.conf42.com/speaker_Yashwanth_Kotha) (Senior UX Designer @ SHL), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Yashwanth_Kotha_dynamic_user_interfaces
 
 Video: https://www.youtube.com/watch?v=cFjiwdgXnvw
 
@@ -21,6 +21,10 @@ Imagine interfaces that not only respond to user clicks but also anticipate thei
 - As we innovate, we must address ethical issues. Data privacy and security are top priorities. We need transparency in how AI makes decisions and accountability for those decisions. Clear communication and informed consent are essential to maintaining trust and integrity.
 
 - What new dynamic UI would you create with AI and ML? Maybe a virtual shopping assistant that knows your style, or a learning platform that evolves with your interests? As we move forward, let's make sure our innovations are inclusive, fair and sustainable.
+
+## How to cite this talk
+
+Yashwanth Kotha, "Dynamic User Interfaces: Harnessing AI and Machine Learning for Personalized, Emotion-Aware Experiences", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Yashwanth_Kotha_dynamic_user_interfaces
 
 ## Transcript
 

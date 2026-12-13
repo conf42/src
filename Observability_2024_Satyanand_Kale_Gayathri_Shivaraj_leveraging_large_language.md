@@ -1,6 +1,6 @@
 # Leveraging Large Language Models for Advanced AI Applications: A Comprehensive Guide
 
-A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Satyanand Kale](https://www.conf42.com/speaker_Satyanand_Kale) (Senior Software Development Engineer @ Amazon) and [Gayathri Shivaraj](https://www.conf42.com/speaker_Gayathri_Shivaraj) (Senior Program Manager @ Amazon). Page: https://www.conf42.com/Observability_2024_Satyanand_Kale_Gayathri_Shivaraj_leveraging_large_language
+A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Satyanand Kale](https://www.conf42.com/speaker_Satyanand_Kale) (Senior Software Development Engineer @ Amazon) and [Gayathri Shivaraj](https://www.conf42.com/speaker_Gayathri_Shivaraj) (Senior Program Manager @ Amazon), June 13 2024. Page: https://www.conf42.com/Observability_2024_Satyanand_Kale_Gayathri_Shivaraj_leveraging_large_language
 
 Video: https://www.youtube.com/watch?v=JiU525Fy1Fg
 
@@ -25,6 +25,10 @@ Unveil how Large Language Models (LLMs) like GPT and Turing NLG have transformed
 - Rag is an advanced AI approach that combines the strength of retrieval systems with generative models. It aims to enhance the capabilities of LLMs by grounding generated responses in factual information retrieved from knowledge basis. The benefits of Frag include improved accuracy and contextual relevance.
 
 - We leverage LLM for trademark and copyright wireless detections. We analyze the brand names, logos and other intellectual properties on the product listings. For hard to find copyright violations, we run the LLm for around 1 million products a day. And finally, thank you for this opportunity.
+
+## How to cite this talk
+
+Satyanand Kale and Gayathri Shivaraj, "Leveraging Large Language Models for Advanced AI Applications: A Comprehensive Guide", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Satyanand_Kale_Gayathri_Shivaraj_leveraging_large_language
 
 ## Transcript
 

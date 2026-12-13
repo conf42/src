@@ -1,12 +1,16 @@
 # Optimizing Real-Time IP Monitoring with Human-Assisted AI: Transforming DevOps for Precision and Scalability
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Hemang Shah](https://www.conf42.com/speaker_Hemang_Shah) (Software Developer @ Amazon). Page: https://www.conf42.com/DevOps_2025_Hemang_Shah_ai_monitoring_devops
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Hemang Shah](https://www.conf42.com/speaker_Hemang_Shah) (Software Developer @ Amazon), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Hemang_Shah_ai_monitoring_devops
 
 Video: https://www.youtube.com/watch?v=MWa-cUytkgQ
 
 ## Abstract
 
 Discover how human-AI collaboration is revolutionizing real-time IP monitoring! Learn to harness active learning and semi-automated workflows to reduce false positives, boost recall, and slash review times by 40%. This talk equips you with actionable strategies to protect IP
+
+## How to cite this talk
+
+Hemang Shah, "Optimizing Real-Time IP Monitoring with Human-Assisted AI: Transforming DevOps for Precision and Scalability", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Hemang_Shah_ai_monitoring_devops
 
 ## Transcript
 

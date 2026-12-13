@@ -1,6 +1,6 @@
 # Deploying ML models and all the things that go wrong
 
-A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Marianna Diachuk](https://www.conf42.com/speaker_Marianna_Diachuk) (Data Scientist @ Restream). Page: https://www.conf42.com/Machine_Learning_2021_Marianna_Diachuk_Deploying_machine_learning_models
+A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Marianna Diachuk](https://www.conf42.com/speaker_Marianna_Diachuk) (Data Scientist @ Restream), July 29 2021. Page: https://www.conf42.com/Machine_Learning_2021_Marianna_Diachuk_Deploying_machine_learning_models
 
 Video: https://www.youtube.com/watch?v=uuj6FO0yo1E
 
@@ -21,6 +21,10 @@ In this talk I’d like to share my experience with deployment starting from 201
 - So the next story is about data scientists and no need for tests. We deployed prediction service without tests, like zero tests. Software engineering doesn't require as much tests as data scientists do. Also, it's easier to write tests than to fix bugs in production.
 
 - Even some quite big companies have this habit of not monitoring what they are doing with their models. Monitoring is crucial for so many things. It helps you to understand when you need to improve your solution. Data scientists work is not just about building models. It's more about finding the answer to questions.
+
+## How to cite this talk
+
+Marianna Diachuk, "Deploying ML models and all the things that go wrong", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Marianna_Diachuk_Deploying_machine_learning_models
 
 ## Transcript
 

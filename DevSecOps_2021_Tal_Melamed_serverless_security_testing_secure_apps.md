@@ -1,6 +1,6 @@
 # Automatic serverless security testing: Delivering secure apps continuously
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Tal Melamed](https://www.conf42.com/speaker_Tal_Melamed) (Senior Director @ Contrast Security). Page: https://www.conf42.com/DevSecOps_2021_Tal_Melamed_serverless_security_testing_secure_apps
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Tal Melamed](https://www.conf42.com/speaker_Tal_Melamed) (Senior Director @ Contrast Security), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Tal_Melamed_serverless_security_testing_secure_apps
 
 Video: https://www.youtube.com/watch?v=5ymvUCfU-A4
 
@@ -29,6 +29,10 @@ Fortunately, it does not have to be this way. Organizations can leverage robust 
 - So how should we do security existing for serverless? Let's take an example. Trying to run an IST on a lambda function is really an overkill. You really need a solution that is built for your infrastructureascode as code. For cloud, we should do things differently.
 
 - There is another open source which you can deploy on your cloud with just three clicks. Just make sure you do not install it into a production or any account with sensitive information. There are videos, tutorials and you can learn how to secure and attack your serverless applications.
+
+## How to cite this talk
+
+Tal Melamed, "Automatic serverless security testing: Delivering secure apps continuously", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Tal_Melamed_serverless_security_testing_secure_apps
 
 ## Transcript
 

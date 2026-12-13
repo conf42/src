@@ -1,6 +1,6 @@
 # Scaling Opentelemetry Collectors using Kafka
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Pranay Prateek](https://www.conf42.com/speaker_Pranay_Prateek) (Co-Founder @ SigNoz). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pranay_Prateek_scaling_opentelemetry_kafka
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Pranay Prateek](https://www.conf42.com/speaker_Pranay_Prateek) (Co-Founder @ SigNoz), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pranay_Prateek_scaling_opentelemetry_kafka
 
 Video: https://www.youtube.com/watch?v=2DeKVSMtRvQ
 
@@ -21,6 +21,10 @@ In this talk, we will look into ways to scale OpenTelemetry Collectors and the p
 - Kafka enables very fast ingestion, it can handle spikes in loads from workload customers. One of the key factor which we use for scaling is to scale based on consumer lag. There are few areas where I think there could be improvements which we are working on currently.
 
 - We are actively growing community in using open telemetry. We are a complete authority stack so you can check out all signals repo. Feel free to create an issue or participate in our slack community. Looking forward to hear more from you.
+
+## How to cite this talk
+
+Pranay Prateek, "Scaling Opentelemetry Collectors using Kafka", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pranay_Prateek_scaling_opentelemetry_kafka
 
 ## Transcript
 

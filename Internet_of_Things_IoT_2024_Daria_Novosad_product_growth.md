@@ -1,12 +1,16 @@
 # Growing Your IoT Product User Base: Where to Find Ideas for New Products
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Daria Novosad](https://www.conf42.com/speaker_Daria_Novosad) (Senior Product Manager @ Tele2). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Daria_Novosad_product_growth
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Daria Novosad](https://www.conf42.com/speaker_Daria_Novosad) (Senior Product Manager @ Tele2), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Daria_Novosad_product_growth
 
 Video: https://www.youtube.com/watch?v=37Qg3x3f0_w
 
 ## Abstract
 
 Unleash IoT growth by turning insights into innovation! Learn how to use IoT analytics, gather community feedback, and validate ideas to create products users love.
+
+## How to cite this talk
+
+Daria Novosad, "Growing Your IoT Product User Base: Where to Find Ideas for New Products", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Daria_Novosad_product_growth
 
 ## Transcript
 

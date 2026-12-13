@@ -1,6 +1,6 @@
 # Use the Observability, Luke!
 
-A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Pawel Piwosz](https://www.conf42.com/speaker_Pawel_Piwosz) (Developer Advocate @ Spacelift). Page: https://www.conf42.com/Observability_2023_Pawel_Piwosz_use_the_observability__luke
+A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Pawel Piwosz](https://www.conf42.com/speaker_Pawel_Piwosz) (Developer Advocate @ Spacelift), June 8 2023. Page: https://www.conf42.com/Observability_2023_Pawel_Piwosz_use_the_observability__luke
 
 Video: https://www.youtube.com/watch?v=Zmj9xbY2OSY
 
@@ -23,6 +23,10 @@ Do you know what your lambda is doing? How long it is connecting to DynamoDB, fo
 - Using x ray, we can see what is the impact of cold start on each invocation. We can measure cold start with lambda insights. We go into our API stage logs, tracing, and enable x ray tracing. We see how many invocations suffer from cold start.
 
 - Open source project from AWS, which is very close to the open telemetry. It is ready for Python, typescript, Java and Net. Best use of it is using AWS Lambda power tools. Who is monitor your monitoring server is a quote from DevOps Borat.
+
+## How to cite this talk
+
+Pawel Piwosz, "Use the Observability, Luke!", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Pawel_Piwosz_use_the_observability__luke
 
 ## Transcript
 

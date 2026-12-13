@@ -1,6 +1,6 @@
 # agentctl: A CLI for Managing AI Agents and MCP Servers Like Infrastructure
 
-A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Andrew Espira](https://www.conf42.com/speaker_Andrew_Espira) (Founding Engineer @ Kustode). Page: https://www.conf42.com/Cloud_Native_2026_Andrew_Espira_ai_agents_automation
+A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Andrew Espira](https://www.conf42.com/speaker_Andrew_Espira) (Founding Engineer @ Kustode), April 23 2026. Page: https://www.conf42.com/Cloud_Native_2026_Andrew_Espira_ai_agents_automation
 
 Video: https://www.youtube.com/watch?v=FmXbubd43P4
 
@@ -36,6 +36,10 @@ Each agent carries a confidence score (0–1) that maps to a tiered decision fra
 - The auto-discovery approach for finding agents and MCP servers across your environment
 - A confidence-gating framework applicable to any autonomous agent system
 - The tool itself — pure Go, zero dependencies, install with `go install`
+
+## How to cite this talk
+
+Andrew Espira, "agentctl: A CLI for Managing AI Agents and MCP Servers Like Infrastructure", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Andrew_Espira_ai_agents_automation
 
 ## Transcript
 

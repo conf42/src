@@ -1,12 +1,16 @@
 # Exploring the math of thresholds
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Emmanuel Bakare](https://www.conf42.com/speaker_Emmanuel_Bakare) (Senior DevOps Engineer @ Twilio). Page: https://www.conf42.com/Platform_Engineering_2025_Emmanuel_Bakare_math_exploring_thresholds
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Emmanuel Bakare](https://www.conf42.com/speaker_Emmanuel_Bakare) (Senior DevOps Engineer @ Twilio), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Emmanuel_Bakare_math_exploring_thresholds
 
 Video: https://www.youtube.com/watch?v=SpuPsdponuw
 
 ## Abstract
 
 Thresholds are easy, until they are not. It's a complex balance between business context, engineering practice and developer productivity. In this talk, walk with me as I take you on a journey of understanding what the context of thresholds is and manage the evolving trend of your applications.
+
+## How to cite this talk
+
+Emmanuel Bakare, "Exploring the math of thresholds", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Emmanuel_Bakare_math_exploring_thresholds
 
 ## Transcript
 

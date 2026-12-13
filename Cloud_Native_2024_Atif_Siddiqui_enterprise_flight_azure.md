@@ -1,6 +1,6 @@
 # Enterprise flight off Azure Landing Zone
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Atif Siddiqui](https://www.conf42.com/speaker_Atif_Siddiqui) (Senior Principal Software Engineer @ Silicon Valley Bank). Page: https://www.conf42.com/Cloud_Native_2024_Atif_Siddiqui_enterprise_flight_azure
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Atif Siddiqui](https://www.conf42.com/speaker_Atif_Siddiqui) (Senior Principal Software Engineer @ Silicon Valley Bank), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Atif_Siddiqui_enterprise_flight_azure
 
 Video: https://www.youtube.com/watch?v=Hf5uAk8V_vY
 
@@ -17,6 +17,10 @@ Azure Landing Zone should be a mandate in any organization's Cloud Program. It e
 - There are actually two types of landing zone. Platform landing zone centralizes the shared services. Application Landing zone is where subscriptions for application workloads reside. To take the conceptual architecture of Azure landing zone to reality, Microsoft provides accelerators.
 
 - For the landing zone, the execution has been done how the landscape looks like. Notice the four high level management groups, platform, application decommission and sandbox. The subject of cloud reduction framework and azure landing zone on an enterprise scale is an expensive topic.
+
+## How to cite this talk
+
+Atif Siddiqui, "Enterprise flight off Azure Landing Zone", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Atif_Siddiqui_enterprise_flight_azure
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Empowering Cloud-Native Solutions with Software-Defined Networking for IoT and 5G
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Sai Charan Madugula](https://www.conf42.com/speaker_Sai_Charan_Madugula). Page: https://www.conf42.com/Cloud_Native_2025_Sai_Charan_Madugula_networking_iot_5g
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Sai Charan Madugula](https://www.conf42.com/speaker_Sai_Charan_Madugula), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Sai_Charan_Madugula_networking_iot_5g
 
 Video: https://www.youtube.com/watch?v=DCeyk4ympwM
 
 ## Abstract
 
 Discover how Software-Defined Networking (SDN) revolutionizes IoT and 5G with unmatched agility, scalability, and intelligence. Learn how SDN powers real-time decisions, network slicing, and edge computing, unlocking the future of hyper-connected, cloud-native ecosystems.
+
+## How to cite this talk
+
+Sai Charan Madugula, "Empowering Cloud-Native Solutions with Software-Defined Networking for IoT and 5G", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Sai_Charan_Madugula_networking_iot_5g
 
 ## Transcript
 

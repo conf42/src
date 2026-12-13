@@ -1,6 +1,6 @@
 # Practical introduction to OpenTelemetry tracing
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Nicolas Frankel](https://www.conf42.com/speaker_Nicolas_Frankel) (Apache APISIX). Page: https://www.conf42.com/DevOps_2023_Nicolas_Frankel_opentelemetry_tracing
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Nicolas Frankel](https://www.conf42.com/speaker_Nicolas_Frankel) (Apache APISIX), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Nicolas_Frankel_opentelemetry_tracing
 
 Video: https://www.youtube.com/watch?v=isRejeQY3fI
 
@@ -22,6 +22,10 @@ In this talk, I'll describe the above in more detail and showcase a (simple) use
 - Kotlin spring boot ports. Everything is on GitHub. I've created my application on Springboot staller start spring IO. Now I assemble everything through Docker compose. And at the end I create a product with details.
 
 - Let's start this architecture. The idea is to check the traces, so I'm now on like the Jaeger web Ui. In case you misconfigure something, you can check it through the traces. It gives you insight into your architecture as well.
+
+## How to cite this talk
+
+Nicolas Frankel, "Practical introduction to OpenTelemetry tracing", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Nicolas_Frankel_opentelemetry_tracing
 
 ## Transcript
 

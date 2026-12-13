@@ -1,12 +1,16 @@
 # Building Self-Service Data Platforms: Engineering Scalable ETL Infrastructure for Developer Experience
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Batchu Krishna](https://www.conf42.com/speaker_Batchu_Krishna) (Software Engineer @ Fidelity Investments). Page: https://www.conf42.com/Platform_Engineering_2025_Batchu_Krishna_etl_service_experience
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Batchu Krishna](https://www.conf42.com/speaker_Batchu_Krishna) (Software Engineer @ Fidelity Investments), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Batchu_Krishna_etl_service_experience
 
 Video: https://www.youtube.com/watch?v=F0qacyTSkYs
 
 ## Abstract
 
 Transform chaotic ETL ops into self-service magic! Learn how 19+ years of enterprise experience turned complex data pipelines into developer-friendly platforms. Real stories from Fidelity, Southwest Airlines & more. Your devs will thank you!
+
+## How to cite this talk
+
+Batchu Krishna, "Building Self-Service Data Platforms: Engineering Scalable ETL Infrastructure for Developer Experience", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Batchu_Krishna_etl_service_experience
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Improving reliability using health checks and dependency management
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Andrew Robinson](https://www.conf42.com/speaker_Andrew_Robinson) (Principal Solutions Architect @ AWS). Page: https://www.conf42.com/Cloud_Native_2021_Andrew_Robinson_improving_reliability_health_check_dependency_management
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Andrew Robinson](https://www.conf42.com/speaker_Andrew_Robinson) (Principal Solutions Architect @ AWS), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Andrew_Robinson_improving_reliability_health_check_dependency_management
 
 Video: https://www.youtube.com/watch?v=ltOeI7W2Gok
 
@@ -19,6 +19,10 @@ We’ll take some lessons learnt from the AWS Well-Architected framework and fro
 - Next we'll have a look at dependencies. When component dependencies are unhealthy, the component should still function. If you can't provide a dynamic response, use a predetermined static response. We should continuously monitor all components that make up our workload to detect failures.
 
 - If you've heard anything in today's session that interests you, I'd recommend going and having a look at the Amazon Builders Library. The actual architecture is all available as part of a series of AWS well architected labs. The labs are all open sourced on GitHub.
+
+## How to cite this talk
+
+Andrew Robinson, "Improving reliability using health checks and dependency management", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Andrew_Robinson_improving_reliability_health_check_dependency_management
 
 ## Transcript
 

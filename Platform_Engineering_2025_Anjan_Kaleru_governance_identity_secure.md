@@ -1,12 +1,16 @@
 # Engineering Secure Cloud Platforms: Data-Driven Identity Governance for Modern Infrastructure
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Anjan Kaleru](https://www.conf42.com/speaker_Anjan_Kaleru) (Staff IAM Engineer | IAM Product Owner | Saviynt & SailPoint @ Sony Interactive Entertainment). Page: https://www.conf42.com/Platform_Engineering_2025_Anjan_Kaleru_governance_identity_secure
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Anjan Kaleru](https://www.conf42.com/speaker_Anjan_Kaleru) (Staff IAM Engineer | IAM Product Owner | Saviynt & SailPoint @ Sony Interactive Entertainment), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Anjan_Kaleru_governance_identity_secure
 
 Video: https://www.youtube.com/watch?v=QLn-ir6KO0k
 
 ## Abstract
 
 Transform 48-hour access requests into 12-minute automated flows! Learn platform patterns that cut security incidents 32% while boosting dev velocity 45%. Real healthcare case studies + live demos of zero-trust architectures that scale.
+
+## How to cite this talk
+
+Anjan Kaleru, "Engineering Secure Cloud Platforms: Data-Driven Identity Governance for Modern Infrastructure", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Anjan_Kaleru_governance_identity_secure
 
 ## Transcript
 

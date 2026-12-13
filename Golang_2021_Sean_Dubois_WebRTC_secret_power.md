@@ -1,6 +1,6 @@
 # WebRTC: The secret power you didn't know Go has
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Sean Dubois](https://www.conf42.com/speaker_Sean_Dubois) (Developer @ Apple). Page: https://www.conf42.com/Golang_2021_Sean_Dubois_WebRTC_secret_power
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Sean Dubois](https://www.conf42.com/speaker_Sean_Dubois) (Developer @ Apple), June 24 2021. Page: https://www.conf42.com/Golang_2021_Sean_Dubois_WebRTC_secret_power
 
 Video: https://www.youtube.com/watch?v=4kdU9_a-gII
 
@@ -22,6 +22,10 @@ Then see a quick demo of the Pion WebRTC API. How can you express these RTC topi
 - WebRTC has receiver feedback, and what that allows you to do is implement congestion control. The quality will fluctuate as the congestion of the network change. Another popular thing that people use WebRTC to solve is head of line blocking. Being able to bring all these things is super powerful.
 
 - We have the slack and email, but these are kind of the reasons that I love working in open source is you get to empower those that are helping the Internet. If you find a particular part of WebRTC interesting, here's your chance to deep dive on that.
+
+## How to cite this talk
+
+Sean Dubois, "WebRTC: The secret power you didn't know Go has", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Sean_Dubois_WebRTC_secret_power
 
 ## Transcript
 

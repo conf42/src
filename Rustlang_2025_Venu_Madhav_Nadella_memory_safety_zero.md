@@ -1,12 +1,16 @@
 # Building Rust-Powered AI for Telecom: From Reactive to Predictive Systems
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Venu Madhav Nadella](https://www.conf42.com/speaker_Venu_Madhav_Nadella) (Lead Technical Analyst @ Spectrum). Page: https://www.conf42.com/Rustlang_2025_Venu_Madhav_Nadella_memory_safety_zero
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Venu Madhav Nadella](https://www.conf42.com/speaker_Venu_Madhav_Nadella) (Lead Technical Analyst @ Spectrum), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Venu_Madhav_Nadella_memory_safety_zero
 
 Video: https://www.youtube.com/watch?v=8ateiUqJODk
 
 ## Abstract
 
 Rust's memory safety + zero-cost abstractions enable telecom AI that processes billions of data points in real-time. We're preventing 60% of failures before they happen, cutting repair times from hours to minutes. See how Rust makes this transformation possible.
+
+## How to cite this talk
+
+Venu Madhav Nadella, "Building Rust-Powered AI for Telecom: From Reactive to Predictive Systems", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Venu_Madhav_Nadella_memory_safety_zero
 
 ## Transcript
 

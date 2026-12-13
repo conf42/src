@@ -1,6 +1,6 @@
 # Global Active-Active Serverless
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Jorge Fonseca](https://www.conf42.com/speaker_Jorge_Fonseca) (Solutions Architect @ AWS). Page: https://www.conf42.com/Cloud_Native_2021_Jorge_Fonseca_global_activeactive_serverless
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Jorge Fonseca](https://www.conf42.com/speaker_Jorge_Fonseca) (Solutions Architect @ AWS), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Jorge_Fonseca_global_activeactive_serverless
 
 Video: https://www.youtube.com/watch?v=f2NOsHOwkNo
 
@@ -19,6 +19,10 @@ See how to use path-based traffic routing to allow for gradual migrations of leg
 - The goal is to have our applications deployed to several regions across the globe. These regions will communicate through interregional secure connections. The next step is to keep the data in sync between the AWS regions. There are at least two approaches for this cross regional data replication.
 
 - Our last step is to ensure data consistency across the data persistence layers of the application's microservices. This is a failure management pattern to coordinate transactions between multiple microservices in AWS. There are some additional resources around multi regional architectures at AWS for you to explore.
+
+## How to cite this talk
+
+Jorge Fonseca, "Global Active-Active Serverless", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Jorge_Fonseca_global_activeactive_serverless
 
 ## Transcript
 

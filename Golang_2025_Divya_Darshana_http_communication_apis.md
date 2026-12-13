@@ -1,12 +1,16 @@
 # Interservice HTTP Communication in Golang : The GoFr Approach
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Divya Darshana](https://www.conf42.com/speaker_Divya_Darshana) (Open Source Contributor @ GoFr.dev). Page: https://www.conf42.com/Golang_2025_Divya_Darshana_http_communication_apis
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Divya Darshana](https://www.conf42.com/speaker_Divya_Darshana) (Open Source Contributor @ GoFr.dev), April 3 2025. Page: https://www.conf42.com/Golang_2025_Divya_Darshana_http_communication_apis
 
 Video: https://www.youtube.com/watch?v=YAg7Wt56VxY
 
 ## Abstract
 
 Handling inter-service HTTP calls properly is crucial for performance and reliability. In this talk, **we’ll explore patterns like circuit breakers, authentication, and health monitoring—using GoFr, an open-source Golang framework**, to simplify and streamline these challenges.
+
+## How to cite this talk
+
+Divya Darshana, "Interservice HTTP Communication in Golang : The GoFr Approach", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Divya_Darshana_http_communication_apis
 
 ## Transcript
 

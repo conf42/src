@@ -1,12 +1,16 @@
 # Building a Network Telemetry Platform to Minimize Security Threats
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Siri Varma Vegiraju](https://www.conf42.com/speaker_Siri_Varma_Vegiraju) (Technical Leader @ Microsoft). Page: https://www.conf42.com/Platform_Engineering_2024_Siri_Varma_Vegiraju_network_telemetry_security
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Siri Varma Vegiraju](https://www.conf42.com/speaker_Siri_Varma_Vegiraju) (Technical Leader @ Microsoft), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Siri_Varma_Vegiraju_network_telemetry_security
 
 Video: https://www.youtube.com/watch?v=H5dYpYp6Eu0
 
 ## Abstract
 
 In today's digital landscape, network security is paramount. Imagine a platform that gathers telemetry from virtual machines, scrutinizes traffic for anomalies, and alerts teams to take swift action. This approach minimizes the attack surface, ensuring security across the entire infrastructure.
+
+## How to cite this talk
+
+Siri Varma Vegiraju, "Building a Network Telemetry Platform to Minimize Security Threats", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Siri_Varma_Vegiraju_network_telemetry_security
 
 ## Transcript
 

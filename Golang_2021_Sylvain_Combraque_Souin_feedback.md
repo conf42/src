@@ -1,6 +1,6 @@
 # Go learning by project: Souin (rex)
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Sylvain Combraque](https://www.conf42.com/speaker_Sylvain_Combraque) (Software Developer @ Les-Tilleuls.coop). Page: https://www.conf42.com/Golang_2021_Sylvain_Combraque_Souin_feedback
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Sylvain Combraque](https://www.conf42.com/speaker_Sylvain_Combraque) (Software Developer @ Les-Tilleuls.coop), June 24 2021. Page: https://www.conf42.com/Golang_2021_Sylvain_Combraque_Souin_feedback
 
 Video: https://www.youtube.com/watch?v=r3VUCq0gwkM
 
@@ -33,6 +33,10 @@ This talk will be a feedback on Go learning, issues, tips and tricks to start on
 - A channel is like a pipe between your main function and your goutins. You can push and pull data inside it. To block the main thread we can do that.
 
 - The next step would be the testing. While discovering Golang, I discovered the unit testing and go is really well, it embed the test inside the language itself. Just run using an ide, because I'm a nerd, not really a nerd.
+
+## How to cite this talk
+
+Sylvain Combraque, "Go learning by project: Souin (rex)", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Sylvain_Combraque_Souin_feedback
 
 ## Transcript
 

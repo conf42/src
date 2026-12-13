@@ -1,6 +1,6 @@
 # Recovery Without Reintroducing Risk: A Security-First Approach to RTO/RPO in Event-Driven Systems
 
-A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Sanjay Iyer](https://www.conf42.com/speaker_Sanjay_Iyer) (Independent Researcher @ Independent Researcher). Page: https://www.conf42.com/DevSecOps_2026_Sanjay_Iyer_recovery_eventdriven_rto
+A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Sanjay Iyer](https://www.conf42.com/speaker_Sanjay_Iyer) (Independent Researcher @ Independent Researcher), October 1 2026. Page: https://www.conf42.com/DevSecOps_2026_Sanjay_Iyer_recovery_eventdriven_rto
 
 Video: https://www.youtube.com/watch?v=Pfk37PYQ1UI
 
@@ -13,6 +13,10 @@ This session introduces the Semantic Recovery Envelope, a framework for evaluati
 The presentation walks through how these decisions hold up under real operating conditions, including regional failover, incomplete downstream writes, and partial infrastructure failures, and how teams can build evidence-backed confidence — the kind auditors and security reviewers ask for — that a chosen recovery path restores not just uptime, but integrity.
 
 Attendees, including DevSecOps engineers, SRE and platform security leads, and real-time data processing practitioners, will gain a practical approach for defining security-aware recovery objectives alongside RTO and RPO, a structured way to reason about recovery strategy selection without creating new risk, and validation techniques that hold up to security review in event-driven and stateful architectures across cloud and infrastructure environments.
+
+## How to cite this talk
+
+Sanjay Iyer, "Recovery Without Reintroducing Risk: A Security-First Approach to RTO/RPO in Event-Driven Systems", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Sanjay_Iyer_recovery_eventdriven_rto
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Measuring Reliability in Production
 
-A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Ramon Medrano Llamas](https://www.conf42.com/speaker_Ramon_Medrano_Llamas) (Senior Staff SRE @ Google). Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Ramon_Medrano_Llamas_reliability_production
+A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Ramon Medrano Llamas](https://www.conf42.com/speaker_Ramon_Medrano_Llamas) (Senior Staff SRE @ Google), May 4 2023. Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Ramon_Medrano_Llamas_reliability_production
 
 Video: https://www.youtube.com/watch?v=IgVj74_bNKQ
 
@@ -19,6 +19,10 @@ We'll use an example application to describe how to define SLIs and SLOs, includ
 - In this case, your user is going to be the product that is calling you as an infrastructure service. We need to have metrics as simple as possible, but sufficiently rich so they capture exactly what the user are expecting us to provide them.
 
 - To create appropriate slos, you need to list the user journeys and order them by business impact. You also need to determine what are the indicators that describe the successfulness of these Cujs. Finally, you're going to have to deploy some alerts.
+
+## How to cite this talk
+
+Ramon Medrano Llamas, "Measuring Reliability in Production", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Ramon_Medrano_Llamas_reliability_production
 
 ## Transcript
 

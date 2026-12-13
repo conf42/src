@@ -1,6 +1,6 @@
 # Beyond the Basics: Securing JavaScript Applications
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs). Page: https://www.conf42.com/JavaScript_2023_Joshua_Arvin_Lat_securing_applications
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Joshua_Arvin_Lat_securing_applications
 
 Video: https://www.youtube.com/watch?v=VNXFx8sZnpY
 
@@ -21,6 +21,10 @@ In this talk, we will explore relevant strategies for securing JavaScript applic
 - It is possible for an attacker to utilize something which is called an IAM role. This role is attached to the server when it's deployed in a cloud environment. Never give too much power or permissions to a server. Also include in your plan and architecture how to deal with ddos and denial of wallet attacks.
 
 - In this session we learned a lot of things. The first part focuses more on the JavaScript code. The second part involves how to secure your JavaScript applications which are machine learning powered. The third part focuses on the other aspects like securing the libraries and frameworks used.
+
+## How to cite this talk
+
+Joshua Arvin Lat, "Beyond the Basics: Securing JavaScript Applications", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Joshua_Arvin_Lat_securing_applications
 
 ## Transcript
 

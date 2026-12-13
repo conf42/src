@@ -1,6 +1,6 @@
 # Agile Transformation for Scalable Healthcare IT in Regulated AI Era
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [ShubhaPriya Muthuramalingam](https://www.conf42.com/speaker_ShubhaPriya_Muthuramalingam) (independent researcher). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_ShubhaPriya_Muthuramalingam_healthcare_agile_regulation
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [ShubhaPriya Muthuramalingam](https://www.conf42.com/speaker_ShubhaPriya_Muthuramalingam) (independent researcher), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_ShubhaPriya_Muthuramalingam_healthcare_agile_regulation
 
 Video: https://www.youtube.com/watch?v=ronnBAMwfWI
 
@@ -13,6 +13,10 @@ This session explores how Agile transformation enables healthcare organizations 
 Drawing from large healthcare IT programs that integrate legacy systems, modern platforms, regulatory constraints, and cross-disciplinary teams, the session highlights how Agile practices enhance collaboration across clinicians, developers, data analysts, and compliance experts. This approach enables early validation of workflows such as patient intake, care management, and AI-assisted decision support, reducing design and implementation risks.
 
 The talk also presents a scalable Agile architecture tailored for regulated healthcare environments, spanning experience, application, integration, data, and infrastructure layers. This model supports incremental delivery of capabilities—such as provider portals, interoperability APIs, and AI-enabled systems—while maintaining stability and compliance.
+
+## How to cite this talk
+
+ShubhaPriya Muthuramalingam, "Agile Transformation for Scalable Healthcare IT in Regulated AI Era", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_ShubhaPriya_Muthuramalingam_healthcare_agile_regulation
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Harnessing Kubernetes for Scalable AI/ML Workloads: Insights from Tesla and OpenAI
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Praneel Madabushini](https://www.conf42.com/speaker_Praneel_Madabushini) (Senior Devops Engineer @ NVIDIA). Page: https://www.conf42.com/Machine_Learning_2025_Praneel_Madabushini_tesla_openai
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Praneel Madabushini](https://www.conf42.com/speaker_Praneel_Madabushini) (Senior Devops Engineer @ NVIDIA), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Praneel_Madabushini_tesla_openai
 
 Video: https://www.youtube.com/watch?v=rlkwXaOww4E
 
@@ -10,6 +10,10 @@ As the global AI market is projected to grow at a compound annual growth rate (C
 This presentation explores how organizations like Tesla and OpenAI leverage Kubernetes to scale their AI infrastructures. Tesla's autonomous driving system processes 1.5 terabytes of data per vehicle annually, while OpenAI's deployment of large language models (LLMs) requires orchestration of thousands of GPUs to handle massive computational loads. By integrating Kubernetes, these companies address AI infrastructure challenges such as scaling complexity and resource inefficiency, enabling them to optimize resource utilization while maintaining operational efficiency.
 Key topics will include Kubernetes’ capabilities for managing GPU workloads, implementing distributed training, and ensuring high availability for AI workloads. Additionally, specialized Kubernetes tools like Kubeflow and TensorFlow operators, as well as advanced security features such as Kata Containers, will be discussed. The growing importance of Kubernetes in AI, supported by a market growth forecast of 16.5% CAGR for cloud-native platforms, makes it clear that Kubernetes is the backbone for AI/ML success across industries from automotive to finance.
 By showcasing real-world case studies, this talk will demonstrate how Kubernetes is revolutionizing AI infrastructure, enabling organizations to accelerate innovation and maintain scalability as they meet the growing demands of AI/ML workloads.
+
+## How to cite this talk
+
+Praneel Madabushini, "Harnessing Kubernetes for Scalable AI/ML Workloads: Insights from Tesla and OpenAI", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Praneel_Madabushini_tesla_openai
 
 ## Transcript
 

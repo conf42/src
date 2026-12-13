@@ -1,6 +1,6 @@
 # Feature Engineering Techniques for Binary IoT Sensors
 
-A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Nidal Albeiruti](https://www.conf42.com/speaker_Nidal_Albeiruti) (Solutions Architect @ AWS). Page: https://www.conf42.com/Machine_Learning_2021_Nidal_Albeiruti_Feature_Engineering_Techniques_Binary_IoT_Sensors
+A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Nidal Albeiruti](https://www.conf42.com/speaker_Nidal_Albeiruti) (Solutions Architect @ AWS), July 29 2021. Page: https://www.conf42.com/Machine_Learning_2021_Nidal_Albeiruti_Feature_Engineering_Techniques_Binary_IoT_Sensors
 
 Video: https://www.youtube.com/watch?v=1ovwCFKuEs8
 
@@ -29,6 +29,10 @@ This session will focus on data preparation and feature engineering techniques t
 - Amazon Sagemaker data Wrangler is the fastest and easiest way to prepare data for machine learning. Sagemaker Data Wrangler gives you the ability to use a visual interface to access data, perform EDA exploratory data analysis and feature engineering. These steps can be iterated on in whole or in part to improve the performance and quality of your machine learning models.
 
 - Binary sensors are not about zeros or ones, only much more can be extrapolated and extracted to help your machine learning models. Use these additional features to enhance your models and get more accurate results depending on the selected ML algorithm.
+
+## How to cite this talk
+
+Nidal Albeiruti, "Feature Engineering Techniques for Binary IoT Sensors", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Nidal_Albeiruti_Feature_Engineering_Techniques_Binary_IoT_Sensors
 
 ## Transcript
 

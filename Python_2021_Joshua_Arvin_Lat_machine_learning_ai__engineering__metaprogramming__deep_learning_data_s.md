@@ -1,6 +1,6 @@
 # Machine Learning Engineering Done Right: Designing and Building Complex Intelligent Systems and Workflows with Python
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs). Page: https://www.conf42.com/Python_2021_Joshua_Arvin_Lat_machine_learning_ai__engineering__metaprogramming__deep_learning_data_s
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs), May 27 2021. Page: https://www.conf42.com/Python_2021_Joshua_Arvin_Lat_machine_learning_ai__engineering__metaprogramming__deep_learning_data_s
 
 Video: https://www.youtube.com/watch?v=KM00eyKDVs4
 
@@ -29,6 +29,10 @@ While discussing these concepts, tools, frameworks, and techniques, we will prov
 -  automated hyperparameter optimization. Hyperparameters are configuration parameters that you can set before the training job. Having transient ML instances to run your training jobs is super important when managing cost. When securing machine learning environments, it's critical that you take care of both process and tech side of things.
 
 - This can also be used when dealing with resources in the cloud. If you were to use a model from an untrusted source, and that model may run, let's say, arbitrary malicious code. These can be solved by limiting the permissions for that set of resources loading this model.
+
+## How to cite this talk
+
+Joshua Arvin Lat, "Machine Learning Engineering Done Right: Designing and Building Complex Intelligent Systems and Workflows with Python", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Joshua_Arvin_Lat_machine_learning_ai__engineering__metaprogramming__deep_learning_data_s
 
 ## Transcript
 

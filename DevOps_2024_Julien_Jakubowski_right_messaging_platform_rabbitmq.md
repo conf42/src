@@ -1,6 +1,6 @@
 # Choosing the Right Messaging Platform for Your Event-Driven Application: RabbitMQ, Kafka, or Pulsar?
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Julien Jakubowski](https://www.conf42.com/speaker_Julien_Jakubowski) (Developer Relations @ StreamNative). Page: https://www.conf42.com/DevOps_2024_Julien_Jakubowski_right_messaging_platform_rabbitmq
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Julien Jakubowski](https://www.conf42.com/speaker_Julien_Jakubowski) (Developer Relations @ StreamNative), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Julien_Jakubowski_right_messaging_platform_rabbitmq
 
 Video: https://www.youtube.com/watch?v=mEV6yThWCCM
 
@@ -23,6 +23,10 @@ Ready to elevate your game in event-driven apps? Learn how Pulsar's unique archi
 - Multitenancy allows different departments or teams within an organization to share a browser cluster while keeping their data isolated. This is not a hack or another layer on top of Prusa. Pulsar is designed for that.
 
 - When it comes to choosing a technology, open source is key. Some of the benefits of choosing an open source technology are sustainability, avoiding, vendor locked in and community support. Feel free to try out pulsar by downloading it or by installing the operators.
+
+## How to cite this talk
+
+Julien Jakubowski, "Choosing the Right Messaging Platform for Your Event-Driven Application: RabbitMQ, Kafka, or Pulsar?", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Julien_Jakubowski_right_messaging_platform_rabbitmq
 
 ## Transcript
 

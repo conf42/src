@@ -1,6 +1,6 @@
 # Security Chaos Engineering: Considerations for Gamedays when the Experiments are Cyberattacks
 
-A talk at [Conf42 Site Reliability Engineering 2020](https://www.conf42.com/sre2020) by [Yury Nino](https://www.conf42.com/speaker_Yury_Nino) (SRE @ Aval Digital Labs). Page: https://www.conf42.com/Site_Reliability_Engineering_2020_Yury_Nino_security_chaos_engineering_gamedays__experiments__cybera
+A talk at [Conf42 Site Reliability Engineering 2020](https://www.conf42.com/sre2020) by [Yury Nino](https://www.conf42.com/speaker_Yury_Nino) (SRE @ Aval Digital Labs), August 27 2020. Page: https://www.conf42.com/Site_Reliability_Engineering_2020_Yury_Nino_security_chaos_engineering_gamedays__experiments__cybera
 
 Video: https://www.youtube.com/watch?v=hnoahDG03P0
 
@@ -23,6 +23,10 @@ In this talk we will go through techniques to measure and improve resilience of 
 - Erica is a company specialized on security case engineering continuous verification. Continuous verification is a game changer for complex software system management and complex attacks. The adoption of security chaos engineering principles across organizations is an open challenge.
 
 - It's really important to consider human factor when you are trying to experiment with security in your systems. Here are some books can be useful if you want to start with security chaos engineering. Don't fear failure in gate attempts. It is glorious even to fail. One single vulnerability is all an attacker needs.
+
+## How to cite this talk
+
+Yury Nino, "Security Chaos Engineering: Considerations for Gamedays when the Experiments are Cyberattacks", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Yury_Nino_security_chaos_engineering_gamedays__experiments__cybera
 
 ## Transcript
 

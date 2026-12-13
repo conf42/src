@@ -1,6 +1,6 @@
 # Who is responsible for Chaos?
 
-A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [Joyce Lin](https://www.conf42.com/speaker_Joyce_Lin) (Developer Advocate Lead @ Postman). Page: https://www.conf42.com/Chaos_Engineering_2020_Joyce_Lin_who_is_responsible_for_chaos
+A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [Joyce Lin](https://www.conf42.com/speaker_Joyce_Lin) (Developer Advocate Lead @ Postman), January 23 2020. Page: https://www.conf42.com/Chaos_Engineering_2020_Joyce_Lin_who_is_responsible_for_chaos
 
 Video: https://www.youtube.com/watch?v=ZTbrf47mCEU
 
@@ -19,6 +19,10 @@ This talk will look across a number of companies to determine who historically i
 - Why aren't more testers doing chaos today? Have you even heard of such a thing? We're starting now to see cast experiments created by sres and then run and automated by testers. But very few people here identify solely as being tester.
 
 - Who can start a chaos program? Who gets the ball rolling on chaos? Who knows about potential vulnerabilities and how to properly structure a chaos experiment? A valuable chaos test will not only teach you about your systems, but also your team. Be prepared for failure.
+
+## How to cite this talk
+
+Joyce Lin, "Who is responsible for Chaos?", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Joyce_Lin_who_is_responsible_for_chaos
 
 ## Transcript
 

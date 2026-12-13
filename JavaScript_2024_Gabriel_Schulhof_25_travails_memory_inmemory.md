@@ -1,12 +1,16 @@
 # In Memory Of Travails
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Gabriel Schulhof](https://www.conf42.com/speaker_Gabriel_Schulhof) (Software Engineer @ Intel). Page: https://www.conf42.com/JavaScript_2024_Gabriel_Schulhof_25_travails_memory_inmemory
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Gabriel Schulhof](https://www.conf42.com/speaker_Gabriel_Schulhof) (Software Engineer @ Intel), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Gabriel_Schulhof_25_travails_memory_inmemory
 
 Video: https://www.youtube.com/watch?v=96mm86QVmtg
 
 ## Abstract
 
 Ride along on the rollercoaster of improving the performance of the Auction.com graph service, our coherent interface between all our backend services and our clients. Watch as an onslaught of heap profile diffs, flame graphs, and async_hooks lead to a better, more performant graph.
+
+## How to cite this talk
+
+Gabriel Schulhof, "In Memory Of Travails", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Gabriel_Schulhof_25_travails_memory_inmemory
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Quantum AI-Driven Personalization in Finance: Real-Time Data Engineering for Customers
 
-A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Venkateswarlu Boggavarapu](https://www.conf42.com/speaker_Venkateswarlu_Boggavarapu) (Vice President - Senior Lead Data Engineer @ JPMorganChase). Page: https://www.conf42.com/Quantum_Computing_2025_Venkateswarlu_Boggavarapu_finance_optimization
+A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Venkateswarlu Boggavarapu](https://www.conf42.com/speaker_Venkateswarlu_Boggavarapu) (Vice President - Senior Lead Data Engineer @ JPMorganChase), June 19 2025. Page: https://www.conf42.com/Quantum_Computing_2025_Venkateswarlu_Boggavarapu_finance_optimization
 
 Video: https://www.youtube.com/watch?v=pagMl4qnr9E
 
@@ -25,6 +25,10 @@ customer data in real time, ensuring systems are efficient, responsive, and secu
 will delve into strategies for overcoming these challenges while showcasing the transformative
 impact of AI, quantum computing, and data engineering in reshaping personalized financial
 services for the modern, tech-savvy consumer.
+
+## How to cite this talk
+
+Venkateswarlu Boggavarapu, "Quantum AI-Driven Personalization in Finance: Real-Time Data Engineering for Customers", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Venkateswarlu_Boggavarapu_finance_optimization
 
 ## Transcript
 

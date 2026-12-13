@@ -1,12 +1,16 @@
 # Transforming Healthcare Security: A Data-Driven Approach to Zero Trust and Digital Resilience
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Avinash Mavireddi](https://www.conf42.com/speaker_Avinash_Mavireddi) (Software Engineering Manager @ CareDx). Page: https://www.conf42.com/Python_2025_Avinash_Mavireddi_healthcare_security_resilience
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Avinash Mavireddi](https://www.conf42.com/speaker_Avinash_Mavireddi) (Software Engineering Manager @ CareDx), February 6 2025. Page: https://www.conf42.com/Python_2025_Avinash_Mavireddi_healthcare_security_resilience
 
 Video: https://www.youtube.com/watch?v=7AxmDUx5KgM
 
 ## Abstract
 
 Discover how cutting-edge data architectures, zero-trust security, and AI-driven innovations are revolutionizing healthcare. Learn to cut attacks by 94%, slash costs, and boost compliance—all while transforming patient care with edge computing and blockchain. Actionable insights await!
+
+## How to cite this talk
+
+Avinash Mavireddi, "Transforming Healthcare Security: A Data-Driven Approach to Zero Trust and Digital Resilience", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Avinash_Mavireddi_healthcare_security_resilience
 
 ## Transcript
 

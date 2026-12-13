@@ -1,6 +1,6 @@
 # Zero Trust Security: From Perimeter Defense to Continuous Verification in the Modern Enterprise
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Vaibhav Anil Vora](https://www.conf42.com/speaker_Vaibhav_Anil_Vora) (Senior Cloud Technical Account Manager @ AWS). Page: https://www.conf42.com/Machine_Learning_2025_Vaibhav_Anil_Vora_zero_trust_security
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Vaibhav Anil Vora](https://www.conf42.com/speaker_Vaibhav_Anil_Vora) (Senior Cloud Technical Account Manager @ AWS), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Vaibhav_Anil_Vora_zero_trust_security
 
 Video: https://www.youtube.com/watch?v=m6dLQazzP0E
 
@@ -11,6 +11,10 @@ Zero trust operates on the principle of "never trust, always verify," requiring 
 We'll examine real-world implementation data from hundreds of enterprise deployments, where organizations adopting zero trust frameworks reported marked reductions in breach impact and notably faster threat detection times. The session will also address how zero trust architectures deliver measurable improvements in regulatory compliance, with organizations experiencing fewer compliance-related findings during audits.
 Attendees will gain practical insights into designing scalable zero trust frameworks that seamlessly integrate with cloud services and remote work environments. Case studies will demonstrate how companies successfully transitioned from legacy systems to zero trust models, overcoming common challenges while achieving considerable improvements in security posture scores and security incident response times.
 Join us to learn how zero trust can transform your organization's approach to cybersecurity, providing both enhanced protection and operational efficiency in an increasingly complex threat landscape.
+
+## How to cite this talk
+
+Vaibhav Anil Vora, "Zero Trust Security: From Perimeter Defense to Continuous Verification in the Modern Enterprise", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Vaibhav_Anil_Vora_zero_trust_security
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Accelerating Software Delivery: Why Your Team is Slowing Down
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Ewald Verhoeven](https://www.conf42.com/speaker_Ewald_Verhoeven) (Quality Advocate Lead @ TestCoders). Page: https://www.conf42.com/DevOps_2024_Ewald_Verhoeven_software_delivery_team
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Ewald Verhoeven](https://www.conf42.com/speaker_Ewald_Verhoeven) (Quality Advocate Lead @ TestCoders), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Ewald_Verhoeven_software_delivery_team
 
 Video: https://www.youtube.com/watch?v=3AJMzuHgGB0
 
@@ -33,6 +33,10 @@ Do bugs and technical debt make you want to pull your hair out? You're not alone
 - Make informed decisions, but stop overanalyzing. Good is good enough. I actually had to learn and understand this principles the hard way. It was about ten years ago when I was attacked by a man with a knife. It had a lot of impact after that.
 
 - Not take on technical debt unless you are willing to pay back the debt. Technical debt goes to the top of the backlog. DevOps teams are typically a lot better in handling technical depth. Data driven decision making can offer you a bit more structure.
+
+## How to cite this talk
+
+Ewald Verhoeven, "Accelerating Software Delivery: Why Your Team is Slowing Down", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Ewald_Verhoeven_software_delivery_team
 
 ## Transcript
 

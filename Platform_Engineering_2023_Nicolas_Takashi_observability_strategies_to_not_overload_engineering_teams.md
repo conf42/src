@@ -1,6 +1,6 @@
 # Observability strategies to not overload engineering teams
 
-A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Nicolas Takashi](https://www.conf42.com/speaker_Nicolas_Takashi) (Senior Platform Engineer @ Coralogix). Page: https://www.conf42.com/Platform_Engineering_2023_Nicolas_Takashi_observability_strategies_to_not_overload_engineering_teams
+A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Nicolas Takashi](https://www.conf42.com/speaker_Nicolas_Takashi) (Senior Platform Engineer @ Coralogix), September 7 2023. Page: https://www.conf42.com/Platform_Engineering_2023_Nicolas_Takashi_observability_strategies_to_not_overload_engineering_teams
 
 Video: https://www.youtube.com/watch?v=PJDT_GzeWXg
 
@@ -41,6 +41,10 @@ Revolutionize your engineering team's approach to observability with game-changi
 - Third strategy is to not change any line of code to include instrumentation. All the three options are environment agnostic. You need to understand your user case to choose the best fit for you.
 
 - So folks, that's it. I really hope you enjoyed it. If you have any questions, feel free to ping me out. Talk to you and have a nice conversation about cloud native, about observability and many other subjects.
+
+## How to cite this talk
+
+Nicolas Takashi, "Observability strategies to not overload engineering teams", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Nicolas_Takashi_observability_strategies_to_not_overload_engineering_teams
 
 ## Transcript
 

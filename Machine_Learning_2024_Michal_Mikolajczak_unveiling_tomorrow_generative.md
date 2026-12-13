@@ -1,6 +1,6 @@
 # Unveiling Tomorrow: Exploring the Frontiers of Generative AI
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Michal Mikolajczak](https://www.conf42.com/speaker_Michal_Mikolajczak) (Founder & CEO @ datarabbit). Page: https://www.conf42.com/Machine_Learning_2024_Michal_Mikolajczak_unveiling_tomorrow_generative
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Michal Mikolajczak](https://www.conf42.com/speaker_Michal_Mikolajczak) (Founder & CEO @ datarabbit), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Michal_Mikolajczak_unveiling_tomorrow_generative
 
 Video: https://www.youtube.com/watch?v=-9sf6LBd6v0
 
@@ -31,6 +31,10 @@ With millions already benefiting from models like Chat-GPT or Claude, transforma
 - There are some problems with privacy, ethical concerns about the generative AI. But on the other hand, those models are becoming more and more capable, cheaper. In the future, the future is looking for generativeAI is looking bright, right.
 
 - Well, if you have any questions right around the things that we asked that I was talking about, feel free to connect to me. I would be happy to hear your predictions about what might be happening. As mentioned, excited and looking and looking forward to future.
+
+## How to cite this talk
+
+Michal Mikolajczak, "Unveiling Tomorrow: Exploring the Frontiers of Generative AI", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Michal_Mikolajczak_unveiling_tomorrow_generative
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Coding Noisy Product Names for Consumer Price Statistics: Trie Rules, Bag-of-Words and Reliability-Weighted Labeling
 
-A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Vladimir Beskorovainyi](https://www.conf42.com/speaker_Vladimir_Beskorovainyi) (CTO & CPO @ Besk Tech). Page: https://www.conf42.com/MLOps_2026_Vladimir_Beskorovainyi_noisy_trie_labeling
+A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Vladimir Beskorovainyi](https://www.conf42.com/speaker_Vladimir_Beskorovainyi) (CTO & CPO @ Besk Tech), November 19 2026. Page: https://www.conf42.com/MLOps_2026_Vladimir_Beskorovainyi_noisy_trie_labeling
 
 Video: https://www.youtube.com/watch?v=Ws31pmvo4bo
 
@@ -21,6 +21,10 @@ Then the numbers: mean F1 0.997 for the character n-gram logistic regression, wo
 Takeaways: where the bottleneck in noisy short-text classification actually sits, how to structure annotation so it compounds instead of decaying, and how to recognize the case where reaching for a larger, order-sensitive model is the wrong move.
 
 Method, benchmark and reproducibility package: arXiv:2606.02004
+
+## How to cite this talk
+
+Vladimir Beskorovainyi, "Coding Noisy Product Names for Consumer Price Statistics: Trie Rules, Bag-of-Words and Reliability-Weighted Labeling", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Vladimir_Beskorovainyi_noisy_trie_labeling
 
 ## Transcript
 

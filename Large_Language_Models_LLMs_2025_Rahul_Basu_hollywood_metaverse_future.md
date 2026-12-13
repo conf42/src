@@ -1,12 +1,16 @@
 # AI, Hollywood, and the Metaverse: A Synergistic Future
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Rahul Basu](https://www.conf42.com/speaker_Rahul_Basu) (Software Engineer @ Warner Bros. Discovery). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Rahul_Basu_hollywood_metaverse_future
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Rahul Basu](https://www.conf42.com/speaker_Rahul_Basu) (Software Engineer @ Warner Bros. Discovery), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Rahul_Basu_hollywood_metaverse_future
 
 Video: https://www.youtube.com/watch?v=m9GteFbORic
 
 ## Abstract
 
 AI is redefining Hollywood & the Metaverse! From AI-generated scripts to LLM-powered virtual actors, entertainment is evolving fast. Led by Warner Bros. Discovery’s Rahul Basu, discover how AI is fueling storytelling, immersive characters & real-time content creation.
+
+## How to cite this talk
+
+Rahul Basu, "AI, Hollywood, and the Metaverse: A Synergistic Future", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Rahul_Basu_hollywood_metaverse_future
 
 ## Transcript
 

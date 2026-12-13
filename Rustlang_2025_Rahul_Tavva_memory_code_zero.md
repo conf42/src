@@ -1,12 +1,16 @@
 # Building Next-Generation Network Infrastructure in Rust: From Zero-Copy Packet Processing to AI-Driven Routing at Scale
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Rahul Tavva](https://www.conf42.com/speaker_Rahul_Tavva) (Network Delivery Manager, Senior Network Engineer @ Kairos Technologies). Page: https://www.conf42.com/Rustlang_2025_Rahul_Tavva_memory_code_zero
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Rahul Tavva](https://www.conf42.com/speaker_Rahul_Tavva) (Network Delivery Manager, Senior Network Engineer @ Kairos Technologies), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Rahul_Tavva_memory_code_zero
 
 Video: https://www.youtube.com/watch?v=9wsrftEBwDw
 
 ## Abstract
 
 Rust eliminates network crashes while delivering breakthrough performance! Production systems show 10x faster recovery, zero memory bugs, thousands of concurrent routes. Learn zero-copy + async patterns that crush C++ performance. Real benchmarks, code examples, enterprise wins
+
+## How to cite this talk
+
+Rahul Tavva, "Building Next-Generation Network Infrastructure in Rust: From Zero-Copy Packet Processing to AI-Driven Routing at Scale", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Rahul_Tavva_memory_code_zero
 
 ## Transcript
 

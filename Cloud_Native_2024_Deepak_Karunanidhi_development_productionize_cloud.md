@@ -1,6 +1,6 @@
 # Develop and Productionize the AI and ML algorithm in Cloud Environment
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Deepak Karunanidhi](https://www.conf42.com/speaker_Deepak_Karunanidhi) (Associate Director - Data Science | Machine Learning @ Novartis). Page: https://www.conf42.com/Cloud_Native_2024_Deepak_Karunanidhi_development_productionize_cloud
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Deepak Karunanidhi](https://www.conf42.com/speaker_Deepak_Karunanidhi) (Associate Director - Data Science | Machine Learning @ Novartis), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Deepak_Karunanidhi_development_productionize_cloud
 
 Video: https://www.youtube.com/watch?v=YE1YzpKZXE8
 
@@ -27,6 +27,10 @@ Discover the secrets of creating and deploying AI/ML algorithms in the cloud! Jo
 - How do we take the model to production? That is another interesting problem which can be solved by using Pytorch serving. This has an architecture where you can have multiple model can be served in a single python serving instance. For more questions please feel free to reach out to me after the event.
 
 - Once a model has been built, all the models will get stored under model store. From there via inference API we can pick the model. This is a holistic step involved in creating the model or developing the machine learning algorithm or deploying the model in cloud environment.
+
+## How to cite this talk
+
+Deepak Karunanidhi, "Develop and Productionize the AI and ML algorithm in Cloud Environment", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Deepak_Karunanidhi_development_productionize_cloud
 
 ## Transcript
 

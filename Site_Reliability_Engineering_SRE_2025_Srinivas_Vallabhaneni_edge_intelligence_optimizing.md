@@ -1,12 +1,16 @@
 # Edge Intelligence: Optimizing Distributed Systems with Real-Time Analytics at the Source
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Srinivas Vallabhaneni](https://www.conf42.com/speaker_Srinivas_Vallabhaneni) (Arizona State University). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srinivas_Vallabhaneni_edge_intelligence_optimizing
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Srinivas Vallabhaneni](https://www.conf42.com/speaker_Srinivas_Vallabhaneni) (Arizona State University), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srinivas_Vallabhaneni_edge_intelligence_optimizing
 
 Video: https://www.youtube.com/watch?v=UPzw7_HPt2E
 
 ## Abstract
 
 Discover how to apply SRE principles at the edge to boost reliability! Learn techniques for implementing observable, self-healing systems that reduce latency, optimize bandwidth, and scale efficiently. Transform your distributed infrastructure into a resilient, automated powerhouse.
+
+## How to cite this talk
+
+Srinivas Vallabhaneni, "Edge Intelligence: Optimizing Distributed Systems with Real-Time Analytics at the Source", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srinivas_Vallabhaneni_edge_intelligence_optimizing
 
 ## Transcript
 

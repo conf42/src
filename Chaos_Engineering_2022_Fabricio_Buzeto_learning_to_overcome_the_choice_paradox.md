@@ -1,6 +1,6 @@
 # Learning to overcome the choice paradox
 
-A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Fabricio Buzeto](https://www.conf42.com/speaker_Fabricio_Buzeto) (CTO @ bxblue). Page: https://www.conf42.com/Chaos_Engineering_2022_Fabricio_Buzeto_learning_to_overcome_the_choice_paradox
+A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Fabricio Buzeto](https://www.conf42.com/speaker_Fabricio_Buzeto) (CTO @ bxblue), March 10 2022. Page: https://www.conf42.com/Chaos_Engineering_2022_Fabricio_Buzeto_learning_to_overcome_the_choice_paradox
 
 Video: https://www.youtube.com/watch?v=WB9PH6P-FV0
 
@@ -29,6 +29,10 @@ The most crucial point here is to allow the audience to have a healthy discussio
 - Remember to always store your information, take notes and always have a slot of time saved. Evaluate different methods of choosing and in the end, don't overthink. If you're overthinking, you are not choosing. It's better sometimes to make a choice and go with it.
 
 - Thanks a lot and I hope, hope you can reach me out and talk about your choice. I'm free to receive any comments. Reach me out on Twitter. Would be fun.
+
+## How to cite this talk
+
+Fabricio Buzeto, "Learning to overcome the choice paradox", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Fabricio_Buzeto_learning_to_overcome_the_choice_paradox
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Get Ready to Recover with Reliability Management
 
-A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Jeff Nickoloff](https://www.conf42.com/speaker_Jeff_Nickoloff) (Principal Engineer, Office of the CTO @ Gremlin). Page: https://www.conf42.com/Incident_Management_2022_Jeff_Nickoloff_reliability_management
+A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Jeff Nickoloff](https://www.conf42.com/speaker_Jeff_Nickoloff) (Principal Engineer, Office of the CTO @ Gremlin), September 29 2022. Page: https://www.conf42.com/Incident_Management_2022_Jeff_Nickoloff_reliability_management
 
 Video: https://www.youtube.com/watch?v=Q046xX-dagI
 
@@ -21,6 +21,10 @@ The best way to minimize the impact of incidents is to prepare to respond ahead 
 - I want to talk for a moment about failure modes and your detective controls. This goes directly to your incident preparedness. If you can't detect whether or not a failure mode has happened, you're going to have poor response time. It's important to regularly create failure conditions in whatever environment.
 
 - The real big question is, well, where's our biggest risk? And when I say risk here is like probability of failure, but also multiplied by the severity of the failure. Consistency in measurement, consistency in those metrics that you're using to drive, prioritize decisions.
+
+## How to cite this talk
+
+Jeff Nickoloff, "Get Ready to Recover with Reliability Management", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Jeff_Nickoloff_reliability_management
 
 ## Transcript
 

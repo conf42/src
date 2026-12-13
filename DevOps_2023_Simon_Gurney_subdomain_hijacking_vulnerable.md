@@ -1,6 +1,6 @@
 # Subdomain hijacking - why DevOps is making us more vulnerable
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Simon Gurney](https://www.conf42.com/speaker_Simon_Gurney) (Director @ Punk Security). Page: https://www.conf42.com/DevOps_2023_Simon_Gurney_subdomain_hijacking_vulnerable
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Simon Gurney](https://www.conf42.com/speaker_Simon_Gurney) (Director @ Punk Security), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Simon_Gurney_subdomain_hijacking_vulnerable
 
 Video: https://www.youtube.com/watch?v=-1_0nqy2Bak
 
@@ -33,6 +33,10 @@ In this talk we will introduce the problem, aimed at everyone from sysops gurus 
 - DNS Reaper can be used for DNS configuration or auditing. Can use it to scan for bounty. If it detects a detection, detects a takeover opportunity, you can then go nit that in the bud. Could be useful for risk conscious organizations.
 
 - To celebrate our second birthday this year we're doing a devsecops theme, CTF. There'll be subdomain takeovers, attacks, they'll be abusing SaaS services, AWS, abusing access keys. If you can make it, that's may the fourth shameless plug.
+
+## How to cite this talk
+
+Simon Gurney, "Subdomain hijacking - why DevOps is making us more vulnerable", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Simon_Gurney_subdomain_hijacking_vulnerable
 
 ## Transcript
 

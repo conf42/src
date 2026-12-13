@@ -1,12 +1,16 @@
 # LamRAG : From Data to Constructive Insights using Amazon Bedrock
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Sandeep Kumar P](https://www.conf42.com/speaker_Sandeep_Kumar_P) (Principal Solutions Architect @ AntStack). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Sandeep_Kumar_P_data_insights_amazon
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Sandeep Kumar P](https://www.conf42.com/speaker_Sandeep_Kumar_P) (Principal Solutions Architect @ AntStack), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Sandeep_Kumar_P_data_insights_amazon
 
 Video: https://www.youtube.com/watch?v=El7svovB8sY
 
 ## Abstract
 
 “If you can't explain it simply, you don’t understand it well enough.” – Einstein. This session will prove that Prompt Engineering, Vector DBs, RAG, Agents, and Multi-Stage Flows are complex only because people did not do a good job at explaining them. Get ready to embrace AI, this time truly.
+
+## How to cite this talk
+
+Sandeep Kumar P, "LamRAG : From Data to Constructive Insights using Amazon Bedrock", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Sandeep_Kumar_P_data_insights_amazon
 
 ## Transcript
 

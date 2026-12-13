@@ -1,6 +1,6 @@
 # Instant Memory Training for Business Success
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Chester Santos](https://www.conf42.com/speaker_Chester_Santos) (Author, International Keynote Speaker, Executive Coach, Corporate Trainer, Memory Expert @ ChesterSantos.com). Page: https://www.conf42.com/DevSecOps_2023_Chester_Santos_instant_memory_training
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Chester Santos](https://www.conf42.com/speaker_Chester_Santos) (Author, International Keynote Speaker, Executive Coach, Corporate Trainer, Memory Expert @ ChesterSantos.com), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Chester_Santos_instant_memory_training
 
 Video: https://www.youtube.com/watch?v=StONGVJ9yTQ
 
@@ -31,6 +31,10 @@ Learn from the world’s leading memory skills expert! In this very fun & intera
 - Remembering people's names and things about them helps you to build better business and personal relationships. If you are not remembering names or calling people by the wrong name, this can be detrimental to relationships. Here are some tips to help you get good at remembering names.
 
 - Acupon code dreams for 100 uses@memoryschool. net. If you are one of the first 100 people to use code dreams at the checkout screen, you will see the enrollment fee go from $200 all the way down to $0. Three main principles for developing a powerful memory.
+
+## How to cite this talk
+
+Chester Santos, "Instant Memory Training for Business Success", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Chester_Santos_instant_memory_training
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Harnessing Microfrontends: Building Scalable, Reliable, and Secure Platforms for Complex Web Applications
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Venkata Sai Manoj Pasupuleti](https://www.conf42.com/speaker_Venkata_Sai_Manoj_Pasupuleti) (Lead Software Developer @ FAANG). Page: https://www.conf42.com/Platform_Engineering_2024_Venkata_Sai_Manoj_Pasupuleti_microfrontends_platforms_applications
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Venkata Sai Manoj Pasupuleti](https://www.conf42.com/speaker_Venkata_Sai_Manoj_Pasupuleti) (Lead Software Developer @ FAANG), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Venkata_Sai_Manoj_Pasupuleti_microfrontends_platforms_applications
 
 Video: https://www.youtube.com/watch?v=acHtXBDoS_o
 
 ## Abstract
 
 Unlock the power of microfrontends. This session reveals how breaking down web apps into smaller, deployable units boosts scalability and reliability. Learn how this approach streamlines development, supports incremental migration, and enhances operational efficiency for complex applications.
+
+## How to cite this talk
+
+Venkata Sai Manoj Pasupuleti, "Harnessing Microfrontends: Building Scalable, Reliable, and Secure Platforms for Complex Web Applications", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Venkata_Sai_Manoj_Pasupuleti_microfrontends_platforms_applications
 
 ## Transcript
 

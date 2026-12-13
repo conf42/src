@@ -1,12 +1,16 @@
 # How you can trick your company into hiring ChatGPT
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Daniel Pries](https://www.conf42.com/speaker_Daniel_Pries) (Engineering Manager). Page: https://www.conf42.com/Prompt_Engineering_2024_Daniel_Pries_chatgpt_hiring_trick
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Daniel Pries](https://www.conf42.com/speaker_Daniel_Pries) (Engineering Manager), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Daniel_Pries_chatgpt_hiring_trick
 
 Video: https://www.youtube.com/watch?v=pBtC1pL7fk8
 
 ## Abstract
 
 I had my company hire "Chet Gupta," aka ChatGPT—a model software engineer with a fantastic resume and perfect answers that doesn’t exist. In this talk, we will walk through the circumstances that allowed this to happen.
+
+## How to cite this talk
+
+Daniel Pries, "How you can trick your company into hiring ChatGPT", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Daniel_Pries_chatgpt_hiring_trick
 
 ## Transcript
 

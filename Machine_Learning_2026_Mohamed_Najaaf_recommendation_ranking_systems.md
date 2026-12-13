@@ -1,12 +1,16 @@
 # Building GenAI That Doesn't Cost the Earth
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Mohamed Najaaf](https://www.conf42.com/speaker_Mohamed_Najaaf) (Solutions Architect @ AWS). Page: https://www.conf42.com/Machine_Learning_2026_Mohamed_Najaaf_recommendation_ranking_systems
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Mohamed Najaaf](https://www.conf42.com/speaker_Mohamed_Najaaf) (Solutions Architect @ AWS), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Mohamed_Najaaf_recommendation_ranking_systems
 
 Video: https://www.youtube.com/watch?v=iKuTx_0EtAk
 
 ## Abstract
 
 AI's carbon footprint is exploding—but it doesn't have to. Discover how to slash your generative AI workloads' environmental impact by up to 99% on AWS while cutting costs. Practical techniques you can implement today.
+
+## How to cite this talk
+
+Mohamed Najaaf, "Building GenAI That Doesn't Cost the Earth", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Mohamed_Najaaf_recommendation_ranking_systems
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # The Multi‑Workload Challenge: Predictable Failover Across the Stack
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Akshay Pratinav](https://www.conf42.com/speaker_Akshay_Pratinav) (Staff Software Engineer @ Intuit). Page: https://www.conf42.com/DevOps_2026_Akshay_Pratinav_failover_resilience_workloads
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Akshay Pratinav](https://www.conf42.com/speaker_Akshay_Pratinav) (Staff Software Engineer @ Intuit), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Akshay_Pratinav_failover_resilience_workloads
 
 Video: https://www.youtube.com/watch?v=q6jCz-CY6zc
 
 ## Abstract
 
 Outages happen. At Intuit, a Kubernetes-native platform makes region failover boring: services declaratively onboard; we pre-scale from live traffic, promote standby DBs, and shift routes via Route53/Istio—slashing recovery time and standardizing resilience for hundreds of microservices.
+
+## How to cite this talk
+
+Akshay Pratinav, "The Multi‑Workload Challenge: Predictable Failover Across the Stack", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Akshay_Pratinav_failover_resilience_workloads
 
 ## Transcript
 

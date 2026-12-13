@@ -1,6 +1,6 @@
 # Building Reliable LLM Systems: Managing Decision Latency and Cognitive Load in the AI Era
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Lakshmi Priya Gopalsamy](https://www.conf42.com/speaker_Lakshmi_Priya_Gopalsamy) (Senior Engineering Manager). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Lakshmi_Priya_Gopalsamy_latency_reasoning_reliability
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Lakshmi Priya Gopalsamy](https://www.conf42.com/speaker_Lakshmi_Priya_Gopalsamy) (Senior Engineering Manager), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Lakshmi_Priya_Gopalsamy_latency_reasoning_reliability
 
 Video: https://www.youtube.com/watch?v=BL81rkI3oKQ
 
@@ -17,6 +17,10 @@ Cognitive load intensifies as engineers manage model selection, evaluation metri
 Using a distributed-systems lens, this session introduces patterns such as explicit decision boundaries, clear AI platform ownership models, policy-as-code guardrails, and opinionated golden paths for LLM adoption.
 
 Attendees will gain practical strategies to convert AI acceleration into sustainable reliability, responsible governance, and high-performing AI engineering teams.
+
+## How to cite this talk
+
+Lakshmi Priya Gopalsamy, "Building Reliable LLM Systems: Managing Decision Latency and Cognitive Load in the AI Era", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Lakshmi_Priya_Gopalsamy_latency_reasoning_reliability
 
 ## Transcript
 

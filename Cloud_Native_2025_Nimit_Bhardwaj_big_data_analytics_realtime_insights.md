@@ -1,12 +1,16 @@
 # Cloud-Native Analytics: Transforming Big Data into Real-Time Product Insights
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Nimit Bhardwaj](https://www.conf42.com/speaker_Nimit_Bhardwaj) (Data Product Manager @ Booking.com). Page: https://www.conf42.com/Cloud_Native_2025_Nimit_Bhardwaj_big_data_analytics_realtime_insights
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Nimit Bhardwaj](https://www.conf42.com/speaker_Nimit_Bhardwaj) (Data Product Manager @ Booking.com), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Nimit_Bhardwaj_big_data_analytics_realtime_insights
 
 Video: https://www.youtube.com/watch?v=GBxMMxGOzPc
 
 ## Abstract
 
 See how transforming big data into real-time actionable insights becomes possible with cloud-native technologies driving smarter products and scale business success.
+
+## How to cite this talk
+
+Nimit Bhardwaj, "Cloud-Native Analytics: Transforming Big Data into Real-Time Product Insights", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Nimit_Bhardwaj_big_data_analytics_realtime_insights
 
 ## Transcript
 

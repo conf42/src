@@ -1,12 +1,16 @@
 # Focus on Core Value and Keep Cloud Infrastructure Flexible with Ports & Adapters
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Asher Sterkin](https://www.conf42.com/speaker_Asher_Sterkin) (Software Technology Expert). Page: https://www.conf42.com/Cloud_Native_2025_Asher_Sterkin_cloud_flexibility_ports__adapters
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Asher Sterkin](https://www.conf42.com/speaker_Asher_Sterkin) (Software Technology Expert), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Asher_Sterkin_cloud_flexibility_ports__adapters
 
 Video: https://www.youtube.com/watch?v=pE36L9rSsVk
 
 ## Abstract
 
 Cloud infrastructure decisions, if uncontrolled, can easily limit future flexibility, making it harder to adapt to evolving cloud vendor offerings. This talk explores how systematically applying the 'Ports & Adapters' pattern helps teams keep options open and ensure system evolution as it scales.
+
+## How to cite this talk
+
+Asher Sterkin, "Focus on Core Value and Keep Cloud Infrastructure Flexible with Ports & Adapters", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Asher_Sterkin_cloud_flexibility_ports__adapters
 
 ## Transcript
 

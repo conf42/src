@@ -1,12 +1,16 @@
 # Infinite Patterns in the Digital Canvas: Unleashing Creativity with JavaScript in Algorithmic Art
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Francisca Beatriz Medina Concha](https://www.conf42.com/speaker_Francisca_Beatriz_Medina_Concha) (Team Leader @ LATAM Airlines). Page: https://www.conf42.com/JavaScript_2024_Francisca_Beatriz_Medina_Concha_24_algorithmicart_creativity
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Francisca Beatriz Medina Concha](https://www.conf42.com/speaker_Francisca_Beatriz_Medina_Concha) (Team Leader @ LATAM Airlines), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Francisca_Beatriz_Medina_Concha_24_algorithmicart_creativity
 
 Video: https://www.youtube.com/watch?v=BI6mLiHMeco
 
 ## Abstract
 
 This talk highlights the transformative role of JavaScript in creating dynamic, self-generated artworks. Delve into how libraries like p5.js are empowering artists and programmers to push the boundaries of digital creativity.
+
+## How to cite this talk
+
+Francisca Beatriz Medina Concha, "Infinite Patterns in the Digital Canvas: Unleashing Creativity with JavaScript in Algorithmic Art", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Francisca_Beatriz_Medina_Concha_24_algorithmicart_creativity
 
 ## Transcript
 

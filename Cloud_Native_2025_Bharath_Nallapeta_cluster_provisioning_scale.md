@@ -1,6 +1,6 @@
 # Simplifying Cluster Provisioning at Scale: A Cloud-Native Tool for the mass, k0rdent
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Bharath Nallapeta](https://www.conf42.com/speaker_Bharath_Nallapeta) (Senior Software Engineer @ Mirantis). Page: https://www.conf42.com/Cloud_Native_2025_Bharath_Nallapeta_cluster_provisioning_scale
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Bharath Nallapeta](https://www.conf42.com/speaker_Bharath_Nallapeta) (Senior Software Engineer @ Mirantis), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Bharath_Nallapeta_cluster_provisioning_scale
 
 Video: https://www.youtube.com/watch?v=Cc1ztDpyim0
 
@@ -17,6 +17,10 @@ k0rdent integrates GitOps practices, making declarative, version-controlled clus
 This reinforces best practices in Kubernetes automation, improving security and consistency.
 
 Join the talk to learn how k0rdent enables scalable, GitOps-driven Kubernetes automation and helps platform engineers build secure Internal Developer Platforms (IDPs).
+
+## How to cite this talk
+
+Bharath Nallapeta, "Simplifying Cluster Provisioning at Scale: A Cloud-Native Tool for the mass, k0rdent", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Bharath_Nallapeta_cluster_provisioning_scale
 
 ## Transcript
 

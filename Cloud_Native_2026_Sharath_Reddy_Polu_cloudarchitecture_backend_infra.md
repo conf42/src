@@ -1,12 +1,16 @@
 # Behavioral Analytics for Real-Time Fraud Prevention
 
-A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Sharath Reddy Polu](https://www.conf42.com/speaker_Sharath_Reddy_Polu) (University of Southern California @ stealth). Page: https://www.conf42.com/Cloud_Native_2026_Sharath_Reddy_Polu_cloudarchitecture_backend_infra
+A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Sharath Reddy Polu](https://www.conf42.com/speaker_Sharath_Reddy_Polu) (University of Southern California @ stealth), April 23 2026. Page: https://www.conf42.com/Cloud_Native_2026_Sharath_Reddy_Polu_cloudarchitecture_backend_infra
 
 Video: https://www.youtube.com/watch?v=vE-PohH3MCY
 
 ## Abstract
 
 Traditional fraud detection systems rely heavily on static rules and thresholds, making it difficult to detect sophisticated or evolving threats. Behavioral analytics introduces a more adaptive approach by building dynamic user profiles from signals such as navigation behavior, keystroke patterns, device fingerprints, and transaction activity. By analyzing these behavioral signatures in real time, modern fraud detection platforms can identify anomalies earlier and with greater accuracy. Machine learning–driven anomaly detection continuously refines behavioral baselines, helping organizations distinguish between legitimate user behavior changes and potential fraud attempts. Recent implementations show significant improvements, including higher detection rates, reduced false alerts, and faster response times. When combined with contextual intelligence—such as device data, location patterns, and environmental signals—these systems provide strong security while maintaining a seamless user experience through adaptive authentication. This session explores how behavioral biometrics, contextual analytics, and machine learning can be integrated to build scalable, real-time fraud prevention frameworks. Attendees will gain insights into designing adaptive fraud detection systems that improve security, reduce operational costs, and enhance customer experience.
+
+## How to cite this talk
+
+Sharath Reddy Polu, "Behavioral Analytics for Real-Time Fraud Prevention", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Sharath_Reddy_Polu_cloudarchitecture_backend_infra
 
 ## Transcript
 

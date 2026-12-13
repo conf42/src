@@ -1,6 +1,6 @@
 # Writing queryable APIs with MicroProfile GraphQL
 
-A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Phillip Krüger](https://www.conf42.com/speaker_Phillip_Krger) (Principal Software Engineer @ Red Hat). Page: https://www.conf42.com/Enterprise_Software_2021_Phillip_Krger_queryable_apis_microprofile_graphql
+A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Phillip Krüger](https://www.conf42.com/speaker_Phillip_Krger) (Principal Software Engineer @ Red Hat), March 25 2021. Page: https://www.conf42.com/Enterprise_Software_2021_Phillip_Krger_queryable_apis_microprofile_graphql
 
 Video: https://www.youtube.com/watch?v=UnWnSYiGtTE
 
@@ -27,6 +27,10 @@ REST is great, except you can not ask what you really want. You get what the ser
 - We have quite a lot of integrations already with microprof on GraphQl JSONB. We've also integrated with metrics and tracing and both of those you don't have to do anything but include the extension in your application. Your methods can use genetics and that will work.
 
 - We are nearly ready with a client, or the client is actually already ready, but pulling them into caucus. The other interesting thing we're working on is subscriptions, which is one of the outstanding features that the GraphQL specification has. One of the other things that's high on our priority list is to make paging and filtering easier.
+
+## How to cite this talk
+
+Phillip Krüger, "Writing queryable APIs with MicroProfile GraphQL", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Phillip_Krger_queryable_apis_microprofile_graphql
 
 ## Transcript
 

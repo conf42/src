@@ -1,6 +1,6 @@
 # GDPR and Beyond: Demystifying Data Governance Challenges
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Antonio Murgia](https://www.conf42.com/speaker_Antonio_Murgia) (Data Architect @ Agile Lab) and [Francesco Valentini](https://www.conf42.com/speaker_Francesco_Valentini) (Business Unit Leader, Data Architect @ Agile Lab). Page: https://www.conf42.com/Machine_Learning_2024_Antonio_Murgia_Francesco_Valentini_gdpr_beyond_data
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Antonio Murgia](https://www.conf42.com/speaker_Antonio_Murgia) (Data Architect @ Agile Lab) and [Francesco Valentini](https://www.conf42.com/speaker_Francesco_Valentini) (Business Unit Leader, Data Architect @ Agile Lab), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Antonio_Murgia_Francesco_Valentini_gdpr_beyond_data
 
 Video: https://www.youtube.com/watch?v=IUcc9zAekLs
 
@@ -27,6 +27,10 @@ Explore critical aspects of data governance, compliance, and development in the 
 - We leverage the medallion architecture for our storage layer. Data at each stage get richer by increasing the intrinsic value. The encryption process becomes a mandatory step in the data lifecycle. This is going to simplify the data movement and the orchestration process between environments.
 
 -  crypto shredding is the practice of deleting data by deleting or overdriving bankruptcry. This is going to require that the data have been encrypted from deleting. This approach is very useful when you have multiple copy of data. Thank you everybody and let's get in touch from any question and answer.
+
+## How to cite this talk
+
+Antonio Murgia and Francesco Valentini, "GDPR and Beyond: Demystifying Data Governance Challenges", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Antonio_Murgia_Francesco_Valentini_gdpr_beyond_data
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Cloud Chaos Engineering with AWS Fault Injection Simulator (FIS)
 
-A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Samuel Baruffi](https://www.conf42.com/speaker_Samuel_Baruffi) (Senior Solutions Architect @ AWS). Page: https://www.conf42.com/Chaos_Engineering_2023_Samuel_Baruffi_cloud_aws_fault_injection_simulator_fis
+A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Samuel Baruffi](https://www.conf42.com/speaker_Samuel_Baruffi) (Senior Solutions Architect @ AWS), February 16 2023. Page: https://www.conf42.com/Chaos_Engineering_2023_Samuel_Baruffi_cloud_aws_fault_injection_simulator_fis
 
 Video: https://www.youtube.com/watch?v=R23q51wkvY4
 
@@ -31,6 +31,10 @@ AWS Fault Injection Simulator (FIS) is a fully managed service for running fault
 - You can look at the targets, targets are looking to terminate two instances that have this specific resource stack and having this filter. If I click on this instance, it just redirects to that one that has the specific tag that we are searching. So it's going to select one of those when I start experiment to actually go MQ.
 
 - A simple script that is generating synthetic traffic to my instance. Now it starts the experiment and then it terminates the instance. If something goes outside your control, you have the ability to stop that experiment again. But while these experiments is ongoing, it's very simple.
+
+## How to cite this talk
+
+Samuel Baruffi, "Cloud Chaos Engineering with AWS Fault Injection Simulator (FIS)", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Samuel_Baruffi_cloud_aws_fault_injection_simulator_fis
 
 ## Transcript
 

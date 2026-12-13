@@ -1,6 +1,6 @@
 # Empowering AWS DevOps with Python and Machine Learning: Real-Life Applications for Cloud Infrastructure Optimization
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Gustavo Amigo](https://www.conf42.com/speaker_Gustavo_Amigo) (Senior Software Development Engineer @ Amazon Prime Video). Page: https://www.conf42.com/Python_2024_Gustavo_Amigo_cloud_infrastructure_optimization
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Gustavo Amigo](https://www.conf42.com/speaker_Gustavo_Amigo) (Senior Software Development Engineer @ Amazon Prime Video), February 29 2024. Page: https://www.conf42.com/Python_2024_Gustavo_Amigo_cloud_infrastructure_optimization
 
 Video: https://www.youtube.com/watch?v=bUYA2c3LvJk
 
@@ -23,6 +23,10 @@ Unlock the full potential of AWS DevOps with Python and Machine Learning! Join G
 - The reason that the CPU station is so high is because here at this point here, we are already receiving a lot of traffic. So basically, our arp threshold of 25% and increment in one host at a time, it doesn't work. Some teams decide to abandon the outscaling the dynamic scaling strategy.
 
 - In a simulation, it seems to be a little bit slower than what happens in real life. But when I actually run the simulator against those parameters, things look a lot better. It does spin off hosts faster. And I apply those parameters to production.
+
+## How to cite this talk
+
+Gustavo Amigo, "Empowering AWS DevOps with Python and Machine Learning: Real-Life Applications for Cloud Infrastructure Optimization", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Gustavo_Amigo_cloud_infrastructure_optimization
 
 ## Transcript
 

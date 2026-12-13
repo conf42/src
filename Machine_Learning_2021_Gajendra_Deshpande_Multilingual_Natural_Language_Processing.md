@@ -1,6 +1,6 @@
 # Multilingual Natural Language Processing using Python
 
-A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Gajendra Deshpande](https://www.conf42.com/speaker_Gajendra_Deshpande) (Assistant Professor @ KLS Gogte Institute of Technology). Page: https://www.conf42.com/Machine_Learning_2021_Gajendra_Deshpande_Multilingual_Natural_Language_Processing
+A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Gajendra Deshpande](https://www.conf42.com/speaker_Gajendra_Deshpande) (Assistant Professor @ KLS Gogte Institute of Technology), July 29 2021. Page: https://www.conf42.com/Machine_Learning_2021_Gajendra_Deshpande_Multilingual_Natural_Language_Processing
 
 Video: https://www.youtube.com/watch?v=OZ-958Ig3kw
 
@@ -26,6 +26,10 @@ Outline
 - Google Trans 3.00 is a free and unlimited Python library that implemented Google translation API. It uses Google translate ajax API to make calls to such methods as detect and translate. Once we translate the information to one language then we can process the text.
 
 - Stanza is a Python NLP package for many human languages. InLtk is a natural language toolkit for indic languages. The libraries are limited by features.
+
+## How to cite this talk
+
+Gajendra Deshpande, "Multilingual Natural Language Processing using Python", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Gajendra_Deshpande_Multilingual_Natural_Language_Processing
 
 ## Transcript
 

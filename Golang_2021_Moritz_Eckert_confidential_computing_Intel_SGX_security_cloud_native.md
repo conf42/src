@@ -1,6 +1,6 @@
 # Confidential computing with Go
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Moritz Eckert](https://www.conf42.com/speaker_Moritz_Eckert) (Chief Architect @ Edgeless Systems). Page: https://www.conf42.com/Golang_2021_Moritz_Eckert_confidential_computing_Intel_SGX_security_cloud_native
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Moritz Eckert](https://www.conf42.com/speaker_Moritz_Eckert) (Chief Architect @ Edgeless Systems), June 24 2021. Page: https://www.conf42.com/Golang_2021_Moritz_Eckert_confidential_computing_Intel_SGX_security_cloud_native
 
 Video: https://www.youtube.com/watch?v=hCVLZ8-7_Yg
 
@@ -69,6 +69,10 @@ Most Go apps run out of the box on EGo. This includes the popular key management
 - Remote adaptation was very straightforward. We can now bring our map to disk. We need some kind of way of sharing this secrets to persistent storage. And this in terms of confidential computing is typically called seedling. And we can now deploy this application in a Kubernetes cluster.
 
 - I hope I got you excited about confidential computing and how easy it is to build confidential microservices with ego. Go to ego Dev, check out our docs, we have some samples you can try out. Same goes for Malvern, on Malvern sh, they're both open source. Hope you enjoyed the talk.
+
+## How to cite this talk
+
+Moritz Eckert, "Confidential computing with Go", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Moritz_Eckert_confidential_computing_Intel_SGX_security_cloud_native
 
 ## Transcript
 

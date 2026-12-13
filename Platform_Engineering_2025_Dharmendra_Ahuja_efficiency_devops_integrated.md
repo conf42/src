@@ -1,12 +1,16 @@
 # Platform-Native Ethical AI: 286% DevOps Efficiency Through Integrated Pipelines
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Dharmendra Ahuja](https://www.conf42.com/speaker_Dharmendra_Ahuja) (DevOps Lead @ IBM). Page: https://www.conf42.com/Platform_Engineering_2025_Dharmendra_Ahuja_efficiency_devops_integrated
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Dharmendra Ahuja](https://www.conf42.com/speaker_Dharmendra_Ahuja) (DevOps Lead @ IBM), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Dharmendra_Ahuja_efficiency_devops_integrated
 
 Video: https://www.youtube.com/watch?v=gyxc9b0xIA4
 
 ## Abstract
 
 Platform teams embedding ethical AI safeguards directly into CI/CD pipelines achieve 286% deployment efficiency gains. Learn how automated ethical testing detects 89% of bias issues pre-deployment while maintaining velocity and compliance.
+
+## How to cite this talk
+
+Dharmendra Ahuja, "Platform-Native Ethical AI: 286% DevOps Efficiency Through Integrated Pipelines", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Dharmendra_Ahuja_efficiency_devops_integrated
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Your AI Agent Passed Every Eval. What Happens When a Tool Call Times Out?
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Moeez Khan](https://www.conf42.com/speaker_Moeez_Khan) (Software Development Engineer @ AWS). Page: https://www.conf42.com/Chaos_Engineering_2026_Moeez_Khan_agent_eval_tool
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Moeez Khan](https://www.conf42.com/speaker_Moeez_Khan) (Software Development Engineer @ AWS), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Moeez_Khan_agent_eval_tool
 
 Video: https://www.youtube.com/watch?v=VkgwEm19f3s
 
@@ -35,6 +35,10 @@ Sources:
 1. agent-fault-lab (results table and method): https://github.com/MuhammadMoeezKhan/agent-fault-lab
 2. Mansoor, Phadke, Rana, "Verified Tool Calls Improve LLM Agent Reliability Under Non-Atomic Failures," arXiv:2608.02645, 2026 (fault types and rates).
 3. tau-bench, the pass^k estimator (Yao et al., 2024).
+
+## How to cite this talk
+
+Moeez Khan, "Your AI Agent Passed Every Eval. What Happens When a Tool Call Times Out?", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Moeez_Khan_agent_eval_tool
 
 ## Transcript
 

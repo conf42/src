@@ -1,6 +1,6 @@
 # How to Win Friends and Influence People with API First
 
-A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Arlemi Turpault](https://www.conf42.com/speaker_Arlemi_Turpault) (Senior Developer Advocate @ Postman). Page: https://www.conf42.com/Chaos_Engineering_2022_Arlemi_Turpault_how_to_win_friends_and_influence_people_with_api_first
+A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Arlemi Turpault](https://www.conf42.com/speaker_Arlemi_Turpault) (Senior Developer Advocate @ Postman), March 10 2022. Page: https://www.conf42.com/Chaos_Engineering_2022_Arlemi_Turpault_how_to_win_friends_and_influence_people_with_api_first
 
 Video: https://www.youtube.com/watch?v=LI8ZBjGT0YA
 
@@ -23,6 +23,10 @@ Ever got into a (virtual) fist fight with your development team? Unclear require
 - Mock servers are basically generating some mock endpoints for all your API endpoints, but they're live, anyone can call them. A good practice is to have your front end team use the mock server while you develop the backend in parallel. Once the back end is ready, you can swap the URL of the mock servers with the one from production.
 
 - Consumer driven contract testing is what stops your app from breaking at the last minute. Benefits of it include earlier validation, decoupling dependencies, faster growth and freedom from constraints. Is it apifirst for you or is API first for everyone?
+
+## How to cite this talk
+
+Arlemi Turpault, "How to Win Friends and Influence People with API First", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Arlemi_Turpault_how_to_win_friends_and_influence_people_with_api_first
 
 ## Transcript
 

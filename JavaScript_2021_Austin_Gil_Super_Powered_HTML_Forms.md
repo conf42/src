@@ -1,6 +1,6 @@
 # Building Super Powered HTML Forms with JavaScript
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Austin Gil](https://www.conf42.com/speaker_Austin_Gil) (Senior Full Stack Developer @ Reveal Biosciences). Page: https://www.conf42.com/JavaScript_2021_Austin_Gil_Super_Powered_HTML_Forms
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Austin Gil](https://www.conf42.com/speaker_Austin_Gil) (Senior Full Stack Developer @ Reveal Biosciences), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Austin_Gil_Super_Powered_HTML_Forms
 
 Video: https://www.youtube.com/watch?v=ATqDrIkA8fA
 
@@ -17,6 +17,10 @@ I spent a year writing a series of articles that explored best practices for bui
 - Now, moving on from using JavaScript to achieve feature parity in terms of validation and form submissions for better user experience. We can add additional features such as preventing data loss. Those are things that we could do to take native HTML and use JavaScript to build on top of it.
 
 - The benefit of using component frameworks such as react or view means that it simplifies. Or we can simplify the form creation process. Next, we get repeatable quality. By having component frameworks, we can implement that same component in multiple places.
+
+## How to cite this talk
+
+Austin Gil, "Building Super Powered HTML Forms with JavaScript", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Austin_Gil_Super_Powered_HTML_Forms
 
 ## Transcript
 

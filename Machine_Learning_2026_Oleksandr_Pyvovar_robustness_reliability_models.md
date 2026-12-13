@@ -1,12 +1,16 @@
 # Why Good Models Fail After Deployment
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Oleksandr Pyvovar](https://www.conf42.com/speaker_Oleksandr_Pyvovar) (Software Engineer, Machine learning @ Meta). Page: https://www.conf42.com/Machine_Learning_2026_Oleksandr_Pyvovar_robustness_reliability_models
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Oleksandr Pyvovar](https://www.conf42.com/speaker_Oleksandr_Pyvovar) (Software Engineer, Machine learning @ Meta), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Oleksandr_Pyvovar_robustness_reliability_models
 
 Video: https://www.youtube.com/watch?v=uKpS8xTtEoU
 
 ## Abstract
 
 Great models don’t usually fail because they’re wrong - they fail because the world changes after they’re deployed. This talk explains why strong offline performance is often a poor predictor of real-world success, and how feedback loops, biased data, and misaligned metrics quietly break machine learning systems in production. Learn how to build systems that survive the real world!
+
+## How to cite this talk
+
+Oleksandr Pyvovar, "Why Good Models Fail After Deployment", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Oleksandr_Pyvovar_robustness_reliability_models
 
 ## Transcript
 

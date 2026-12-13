@@ -1,12 +1,16 @@
 # Design Systems for Scalable Cloud-Native Analytics Platforms
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Sonali Priya](https://www.conf42.com/speaker_Sonali_Priya) (Creative Design Director @ Local Backhaul Networks). Page: https://www.conf42.com/Remix_2026_Sonali_Priya_data_pipelines_processing
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Sonali Priya](https://www.conf42.com/speaker_Sonali_Priya) (Creative Design Director @ Local Backhaul Networks), August 20 2026. Page: https://www.conf42.com/Remix_2026_Sonali_Priya_data_pipelines_processing
 
 Video: https://www.youtube.com/watch?v=grLK2XWaNPA
 
 ## Abstract
 
 Cloud-native analytics platforms must deliver consistency, accessibility, and performance across distributed teams, services, and interfaces. This session explores the architectural foundations required to build scalable design systems in modern cloud-native environments. It focuses on five measurable pillars: component modularity, token-driven theming, cross-platform consistency, versioning discipline, and governance maturity. We begin with component modularity, showing how decoupled UI primitives enable independent deployment, reduce duplication, and accelerate delivery across microservices-driven teams. The session then examines token-based theming, where design tokens act as a single source of truth for visual and interaction properties, enabling consistent updates across dynamically deployed applications. Next, we address cross-platform consistency, outlining patterns that ensure cohesive experiences across web dashboards, embedded analytics, mobile applications, and operational tools in distributed ecosystems. Attendees will learn how to maintain parity while supporting product-level flexibility. We also cover versioning strategies critical in cloud-native systems, including semantic versioning, release channels, and backward compatibility approaches that prevent breaking dependent services. Finally, we explore governance models that scale with organizational complexity, including contribution workflows, accessibility standards, and decision frameworks that balance autonomy with alignment.
+
+## How to cite this talk
+
+Sonali Priya, "Design Systems for Scalable Cloud-Native Analytics Platforms", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Sonali_Priya_data_pipelines_processing
 
 ## Transcript
 

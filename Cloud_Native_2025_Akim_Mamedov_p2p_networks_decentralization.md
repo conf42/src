@@ -1,12 +1,16 @@
 # Decetralized P2P networks
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Akim Mamedov](https://www.conf42.com/speaker_Akim_Mamedov) (Lead Software Engineer @ 1tab). Page: https://www.conf42.com/Cloud_Native_2025_Akim_Mamedov_p2p_networks_decentralization
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Akim Mamedov](https://www.conf42.com/speaker_Akim_Mamedov) (Lead Software Engineer @ 1tab), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Akim_Mamedov_p2p_networks_decentralization
 
 Video: https://www.youtube.com/watch?v=idJR53xQ9cQ
 
 ## Abstract
 
 Learn the core concepts of p2p networks, their main components and principles these networks are based on. The speech will help you to broaden your horisons and undertstand how popular p2p networks like BitTorrent and IPFS work.
+
+## How to cite this talk
+
+Akim Mamedov, "Decetralized P2P networks", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Akim_Mamedov_p2p_networks_decentralization
 
 ## Transcript
 

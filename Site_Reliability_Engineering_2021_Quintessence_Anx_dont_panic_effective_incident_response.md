@@ -1,6 +1,6 @@
 # Don't Panic! Effective Incident Response
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Quintessence Anx](https://www.conf42.com/speaker_Quintessence_Anx) (Developer Advocate @ PagerDuty). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Quintessence_Anx_dont_panic_effective_incident_response
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Quintessence Anx](https://www.conf42.com/speaker_Quintessence_Anx) (Developer Advocate @ PagerDuty), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Quintessence_Anx_dont_panic_effective_incident_response
 
 Video: https://www.youtube.com/watch?v=s0Cs1PkJ-UA
 
@@ -33,6 +33,10 @@ Today I'll be talking about how to do just that - by adding formalized structure
 - Some tips before new incident commanders introduce yourself on the call with your name. Avoid acronyms because you don't know what different type teams are doing. Speak slowly and with purpose on the calls. Kick people off if they're being disruptive. In summary, for the incidents commander, everyone is focused.
 
 - How do I prepare to manage incident response team? Step one, ensure explicit processes and expectations exist. Step two, practice running a major incident as a team. Don't neglect the post mortem when things are fresh.
+
+## How to cite this talk
+
+Quintessence Anx, "Don't Panic! Effective Incident Response", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Quintessence_Anx_dont_panic_effective_incident_response
 
 ## Transcript
 

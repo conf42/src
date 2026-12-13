@@ -1,6 +1,6 @@
 # Observability 101 using Generative art and Rising Wave
 
-A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Ritvi Mishra](https://www.conf42.com/speaker_Ritvi_Mishra) (MLH Coach @ Major League Hacking). Page: https://www.conf42.com/Observability_2023_Ritvi_Mishra_generative_art_rising_wave
+A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Ritvi Mishra](https://www.conf42.com/speaker_Ritvi_Mishra) (MLH Coach @ Major League Hacking), June 8 2023. Page: https://www.conf42.com/Observability_2023_Ritvi_Mishra_generative_art_rising_wave
 
 Video: https://www.youtube.com/watch?v=8bELc7axPPQ
 
@@ -31,6 +31,10 @@ Learn how to build an observability system using generative art & Rising Wave st
 - The best way to correlate a lot of data and to take out your correlated data in a separate location altogether is a streaming database. Rising wave supports real time analytics by ingesting and transforming data in real time with a variety of data sources. This is a great example to deploy if you all ever want to get started with streaming databases.
 
 - I hope you all had a lot of fun learning about observability. If you all did the intuitive exercise. Now is a good time to kind of correlate and see how much you understood on what you intuitively understood. All right folks, I shall see you hopefully at another conference soon.
+
+## How to cite this talk
+
+Ritvi Mishra, "Observability 101 using Generative art and Rising Wave", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Ritvi_Mishra_generative_art_rising_wave
 
 ## Transcript
 

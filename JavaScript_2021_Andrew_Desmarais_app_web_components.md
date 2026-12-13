@@ -1,6 +1,6 @@
 # Build your next app with web components!
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Andrew Desmarais](https://www.conf42.com/speaker_Andrew_Desmarais) (Principal Software Engineer @ Meltwater). Page: https://www.conf42.com/JavaScript_2021_Andrew_Desmarais_app_web_components
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Andrew Desmarais](https://www.conf42.com/speaker_Andrew_Desmarais) (Principal Software Engineer @ Meltwater), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Andrew_Desmarais_app_web_components
 
 Video: https://www.youtube.com/watch?v=JwnJt9XZl8s
 
@@ -37,6 +37,10 @@ Web components have matured significantly over the last several year and are def
 - Vodin has a router that's a standalone router. It gives you a lot of the features that you're used to getting with a framework. One of the biggest features is lazy loading of JavaScript bundles. It's much simpler because of the SAS rollup plugin.
 
 - State management is the last big one. I really like to keep the kiss principle in mind, keep it super simple. If you're using GraphQL, you can always use Apollo for that. I hope that you'll choose web components as your way to build your next application.
+
+## How to cite this talk
+
+Andrew Desmarais, "Build your next app with web components!", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Andrew_Desmarais_app_web_components
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Games We Play to Improve on Incident Response
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Austin King](https://www.conf42.com/speaker_Austin_King) (Founder @ OpsDrill.com). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Austin_King_games_improve_incident_response
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Austin King](https://www.conf42.com/speaker_Austin_King) (Founder @ OpsDrill.com), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Austin_King_games_improve_incident_response
 
 Video: https://www.youtube.com/watch?v=Q1AGdtD-Ox0
 
@@ -39,6 +39,10 @@ This is a talk illustrated with slides.
 - The idea of a fire drill leads us naturally into chaos testing. Netflix is famous for chaos testing their systems in production. ICS game days are typically done in production, more big scary events. I would just encourage everybody, especially if you're shifting to remote first.
 
 - Thank you so much for taking the time to join this talk with me. I'm on twitter at please follow me. My dms are open. Love to hear from you, your ideas, your thoughts.
+
+## How to cite this talk
+
+Austin King, "Games We Play to Improve on Incident Response", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Austin_King_games_improve_incident_response
 
 ## Transcript
 

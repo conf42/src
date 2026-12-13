@@ -1,6 +1,6 @@
 # Surviving a 300% Flash Crowd: State-Safe Autoscaling With Zero Split-Brain Events
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Amit Singh Negi](https://www.conf42.com/speaker_Amit_Singh_Negi) (Software & Systems Architect @ T-Mobile). Page: https://www.conf42.com/Chaos_Engineering_2026_Amit_Singh_Negi_autoscaling_crowd_brain
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Amit Singh Negi](https://www.conf42.com/speaker_Amit_Singh_Negi) (Software & Systems Architect @ T-Mobile), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Amit_Singh_Negi_autoscaling_crowd_brain
 
 Video: https://www.youtube.com/watch?v=HMBON8LS_M4
 
@@ -13,6 +13,10 @@ This talk walks through replacing the HPA loop with a Proximal Policy Optimizati
 Split-brain events fell from 14 to zero, P99 latency dropped to 1.2ms, and cold starts went from 45 seconds to zero.
 
 Attendees will learn how surge experiments expose state-safety failures, plus a scaling pattern that stays consistent under stress.
+
+## How to cite this talk
+
+Amit Singh Negi, "Surviving a 300% Flash Crowd: State-Safe Autoscaling With Zero Split-Brain Events", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Amit_Singh_Negi_autoscaling_crowd_brain
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Orchestrating data and ML workflows with Apache Airflow
 
-A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Tamara Janina Fingerlin](https://www.conf42.com/speaker_Tamara_Janina_Fingerlin) (Developer Advocate @ Astronomer). Page: https://www.conf42.com/Machine_Learning_2023_Tamara_Janina_Fingerlin_orchestrating_workflows_apache_airflow
+A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Tamara Janina Fingerlin](https://www.conf42.com/speaker_Tamara_Janina_Fingerlin) (Developer Advocate @ Astronomer), May 18 2023. Page: https://www.conf42.com/Machine_Learning_2023_Tamara_Janina_Fingerlin_orchestrating_workflows_apache_airflow
 
 Video: https://www.youtube.com/watch?v=wzA310fy0u8
 
@@ -37,6 +37,10 @@ Automate MLOps and data pipelines in one data-driven, tool agnostic workflow wit
 - This is just a very simple ML and data orchestrating pipeline. There is much more that you can do here. For example, you could use dynamic task mapping to fine tune your models. At scale, I would try to use a relational database with the option of parallel writing.
 
 - There are a lot of resources that are specific to ML use cases. The main take home message here is airflow is the one central place that can orchestrates both your data and your ML. Pipelines can have complex interdependencies and it is fully tool agnostic.
+
+## How to cite this talk
+
+Tamara Janina Fingerlin, "Orchestrating data and ML workflows with Apache Airflow", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Tamara_Janina_Fingerlin_orchestrating_workflows_apache_airflow
 
 ## Transcript
 

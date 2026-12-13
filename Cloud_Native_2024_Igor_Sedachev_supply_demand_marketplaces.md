@@ -1,6 +1,6 @@
 # Supply and demand in social marketplaces: how to solve cold-start problem?
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Igor Sedachev](https://www.conf42.com/speaker_Igor_Sedachev) (Head of Seller Experience Product @ Avito). Page: https://www.conf42.com/Cloud_Native_2024_Igor_Sedachev_supply_demand_marketplaces
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Igor Sedachev](https://www.conf42.com/speaker_Igor_Sedachev) (Head of Seller Experience Product @ Avito), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Igor_Sedachev_supply_demand_marketplaces
 
 Video: https://www.youtube.com/watch?v=nDqBI2sPbyI
 
@@ -21,6 +21,10 @@ Learn how to tackle the cold-start problem in social marketplaces! Discover stra
 - Each marketplace is a combination of isolated submarkets. The first one is a language. The second type is the thematic. And you have to understand its size. You have to measure the density on each submarket. This is the right place to focus your marketing and partnerships efforts.
 
 - When you're building the social marketplaces, there is three major things. First, find right incentives. Then increase density by these flywheels in focus submarkets. And one by one, you can close the markets. And then it started growing by itself.
+
+## How to cite this talk
+
+Igor Sedachev, "Supply and demand in social marketplaces: how to solve cold-start problem?", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Igor_Sedachev_supply_demand_marketplaces
 
 ## Transcript
 

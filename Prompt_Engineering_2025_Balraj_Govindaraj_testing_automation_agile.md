@@ -1,12 +1,16 @@
 # From Manual Testing to Prompt Mastery: How Codeless Automation and AI Prompts Empower Testers in Agile Transformation
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Balraj Govindaraj](https://www.conf42.com/speaker_Balraj_Govindaraj) (IT Specialist Expert @ MVP Plus Consulting Inc logo). Page: https://www.conf42.com/Prompt_Engineering_2025_Balraj_Govindaraj_testing_automation_agile
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Balraj Govindaraj](https://www.conf42.com/speaker_Balraj_Govindaraj) (IT Specialist Expert @ MVP Plus Consulting Inc logo), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Balraj_Govindaraj_testing_automation_agile
 
 Video: https://www.youtube.com/watch?v=fDGvgGjekDk
 
 ## Abstract
 
 Discover how codeless automation and prompt engineering transform manual testers into automation leaders. Learn a proven framework that preserves domain expertise, accelerates CI/CD, and unleashes the true potential of QA in agile organizations
+
+## How to cite this talk
+
+Balraj Govindaraj, "From Manual Testing to Prompt Mastery: How Codeless Automation and AI Prompts Empower Testers in Agile Transformation", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Balraj_Govindaraj_testing_automation_agile
 
 ## Transcript
 

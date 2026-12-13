@@ -1,6 +1,6 @@
 # Chaos Engineering alongside Litmus and Jenkins
 
-A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Akram Riahi](https://www.conf42.com/speaker_Akram_Riahi) (LitmusChaos Leader @ WeScale). Page: https://www.conf42.com/Chaos_Engineering_2022_Akram_Riahi_chaos_engineering_alongside_litmus_and_jenkins
+A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Akram Riahi](https://www.conf42.com/speaker_Akram_Riahi) (LitmusChaos Leader @ WeScale), March 10 2022. Page: https://www.conf42.com/Chaos_Engineering_2022_Akram_Riahi_chaos_engineering_alongside_litmus_and_jenkins
 
 Video: https://www.youtube.com/watch?v=yRpmKmeaweU
 
@@ -21,6 +21,10 @@ In this conference, i am  going to show you how to integrate chaos engineering u
 - Netmas chaos workflow is a very simple code. It can be easily integrated to GitHub. The demo shows how it works. We can run experiments to test different workflows. And we can scale it.
 
 - Starting chaos injection is a must in order to improve our app resilience. And also we have to keep enhancing one of the most requirements of the chaos engineering, which is the alerting systems. All of that will reveal a lot of failures and it will expose many things.
+
+## How to cite this talk
+
+Akram Riahi, "Chaos Engineering alongside Litmus and Jenkins", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Akram_Riahi_chaos_engineering_alongside_litmus_and_jenkins
 
 ## Transcript
 

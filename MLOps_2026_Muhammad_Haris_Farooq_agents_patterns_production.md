@@ -1,6 +1,6 @@
 # Running 50+ AI agents in production: the patterns that held up
 
-A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Muhammad Haris Farooq](https://www.conf42.com/speaker_Muhammad_Haris_Farooq) (AI Engineer (AI Lead) @ Ruby AI). Page: https://www.conf42.com/MLOps_2026_Muhammad_Haris_Farooq_agents_patterns_production
+A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Muhammad Haris Farooq](https://www.conf42.com/speaker_Muhammad_Haris_Farooq) (AI Engineer (AI Lead) @ Ruby AI), November 19 2026. Page: https://www.conf42.com/MLOps_2026_Muhammad_Haris_Farooq_agents_patterns_production
 
 Video: https://www.youtube.com/watch?v=Ue_LmfZOu3I
 
@@ -18,6 +18,10 @@ What I'll cover, with real traces and numbers:
 - Make it fast. Running independent agents in parallel cut the time to research a company from about 32 minutes to 11.
 
 You'll leave with a short checklist you can use on your own agents the next day.
+
+## How to cite this talk
+
+Muhammad Haris Farooq, "Running 50+ AI agents in production: the patterns that held up", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Muhammad_Haris_Farooq_agents_patterns_production
 
 ## Transcript
 

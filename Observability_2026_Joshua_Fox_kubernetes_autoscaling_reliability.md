@@ -1,6 +1,6 @@
 # Kubernetes Scaling for Savings and Stability:  Beyond HPA and VPA
 
-A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Joshua Fox](https://www.conf42.com/speaker_Joshua_Fox) (Senior Cloud Archtiect @ DoiT International). Page: https://www.conf42.com/Observability_2026_Joshua_Fox_kubernetes_autoscaling_reliability
+A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Joshua Fox](https://www.conf42.com/speaker_Joshua_Fox) (Senior Cloud Archtiect @ DoiT International), September 10 2026. Page: https://www.conf42.com/Observability_2026_Joshua_Fox_kubernetes_autoscaling_reliability
 
 Video: https://www.youtube.com/watch?v=me6U2iMklVw
 
@@ -26,6 +26,10 @@ This session explores how to build smarter, proactive scaling with a rich, multi
 **From Insight to Action: The Unified Controller**
 
 Observability is only as valuable as the actions it enables. We will demonstrate how to build a unified controller that aggregates the telemetry layers into a state machine. By weighting different application signals and validating cluster state, the controller arbitrates between horizontal and vertical scaling, eliminating HPA/VPA conflict. We will show how to feed this multi-dimensional telemetry directly into the Kubernetes **InPlacePodVerticalScaling API**. Attendees will leave with the blueprints for translating deep observability directly into cluster optimization—mutating CPU and memory allocations on the fly without dropped connections or pod restarts.
+
+## How to cite this talk
+
+Joshua Fox, "Kubernetes Scaling for Savings and Stability:  Beyond HPA and VPA", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Joshua_Fox_kubernetes_autoscaling_reliability
 
 ## Transcript
 

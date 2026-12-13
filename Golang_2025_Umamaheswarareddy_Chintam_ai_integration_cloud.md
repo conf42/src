@@ -1,12 +1,16 @@
 # Golang-Powered AI for Cloud-Native Integration: Enterprise Application Integration Reimagined
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Umamaheswarareddy Chintam](https://www.conf42.com/speaker_Umamaheswarareddy_Chintam) (Solutions Architect @ Calance). Page: https://www.conf42.com/Golang_2025_Umamaheswarareddy_Chintam_ai_integration_cloud
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Umamaheswarareddy Chintam](https://www.conf42.com/speaker_Umamaheswarareddy_Chintam) (Solutions Architect @ Calance), April 3 2025. Page: https://www.conf42.com/Golang_2025_Umamaheswarareddy_Chintam_ai_integration_cloud
 
 Video: https://www.youtube.com/watch?v=rpL4thkqjss
 
 ## Abstract
 
 Discover how Golang powers AI-enhanced cloud integration, reducing deployment time by 25% while improving reliability by 30%. Learn practical code patterns that create intelligent integration ecosystems delivering measurable business value in complex enterprise environments.
+
+## How to cite this talk
+
+Umamaheswarareddy Chintam, "Golang-Powered AI for Cloud-Native Integration: Enterprise Application Integration Reimagined", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Umamaheswarareddy_Chintam_ai_integration_cloud
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # It's My Homelab, Why Would I Want SSO?
 
-A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Matt Williams](https://www.conf42.com/speaker_Matt_Williams) (Evangelist @ Infra). Page: https://www.conf42.com/Kube_Native_2022_Matt_Williams_homelab_sso
+A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Matt Williams](https://www.conf42.com/speaker_Matt_Williams) (Evangelist @ Infra), October 20 2022. Page: https://www.conf42.com/Kube_Native_2022_Matt_Williams_homelab_sso
 
 Video: https://www.youtube.com/watch?v=dhzREpvTdpw
 
@@ -17,6 +17,10 @@ Users. Roles. Single-sign on. These are enterprise features. I don’t need them
 - Everything in Kubernetes is a resource, and there's no resource for users. To create a users, we need to create certificates and put those into a kubeconfig file. Infra is a 100% open source solution to this problem. Let's do a demo now to see how easy it is.
 
 - First step is to connect a cluster. Using Docker desktop and I'm using self signed certificates. I can also define groups. With providers you can just connect to those and we'll get all the users and groups from there.
+
+## How to cite this talk
+
+Matt Williams, "It's My Homelab, Why Would I Want SSO?", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Matt_Williams_homelab_sso
 
 ## Transcript
 

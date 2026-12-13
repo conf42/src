@@ -1,12 +1,16 @@
 # Privacy by Design for JavaScript Data Systems: Building Secure and Compliant Architectures
 
-A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Vivekananda Chittireddy](https://www.conf42.com/speaker_Vivekananda_Chittireddy) (Data Engineer @ Meta). Page: https://www.conf42.com/JavaScript_2025_Vivekananda_Chittireddy_privacy_design_building
+A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Vivekananda Chittireddy](https://www.conf42.com/speaker_Vivekananda_Chittireddy) (Data Engineer @ Meta), October 30 2025. Page: https://www.conf42.com/JavaScript_2025_Vivekananda_Chittireddy_privacy_design_building
 
 Video: https://www.youtube.com/watch?v=-Y3ZT7KfZyk
 
 ## Abstract
 
 Learn how to embed Privacy by Design into JavaScript data systems! Discover practical techniques differential privacy, anonymization, encryption to build secure, scalable, regulation-ready platforms that protect users while enabling powerful analytics and real-world innovation.
+
+## How to cite this talk
+
+Vivekananda Chittireddy, "Privacy by Design for JavaScript Data Systems: Building Secure and Compliant Architectures", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Vivekananda_Chittireddy_privacy_design_building
 
 ## Transcript
 

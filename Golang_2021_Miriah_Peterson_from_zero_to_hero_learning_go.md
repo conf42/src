@@ -1,6 +1,6 @@
 # Go from Zero to Hero: Learning Go when you don't know how to code
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Miriah Peterson](https://www.conf42.com/speaker_Miriah_Peterson) (Data Engineer @ Weave). Page: https://www.conf42.com/Golang_2021_Miriah_Peterson_from_zero_to_hero_learning_go
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Miriah Peterson](https://www.conf42.com/speaker_Miriah_Peterson) (Data Engineer @ Weave), June 24 2021. Page: https://www.conf42.com/Golang_2021_Miriah_Peterson_from_zero_to_hero_learning_go
 
 Video: https://www.youtube.com/watch?v=4cRqm8sSUjs
 
@@ -103,6 +103,10 @@ Other places to go learn pulled from the doc
 - You have to understand the idea of conditions. This is where we start to really make our programs dynamic or smart. Like using your terminal, using your command line, and becoming comfortable with the developer environment. We're trying to lower the barrier of entry.
 
 - Go modules are really easy to navigate and start up to use. Using libraries that aren't part of the standard library. The next important thing is this idea of checking your code. Get familiar with linting and unit testing. And the idea of deploying is not hard but not trivial.
+
+## How to cite this talk
+
+Miriah Peterson, "Go from Zero to Hero: Learning Go when you don't know how to code", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Miriah_Peterson_from_zero_to_hero_learning_go
 
 ## Transcript
 

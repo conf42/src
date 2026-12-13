@@ -1,6 +1,6 @@
 # Troubleshooting real-time business metrics with StarTree ThirdEye
 
-A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Madhumita Mantri](https://www.conf42.com/speaker_Madhumita_Mantri) (Product Lead @ StarTree) and [Suvodeep Pyne](https://www.conf42.com/speaker_Suvodeep_Pyne) (Founding Engineer and Lead @ StarTree). Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Madhumita_Mantri_Suvodeep_Pyne_business_metrics_startree_thirdeye
+A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Madhumita Mantri](https://www.conf42.com/speaker_Madhumita_Mantri) (Product Lead @ StarTree) and [Suvodeep Pyne](https://www.conf42.com/speaker_Suvodeep_Pyne) (Founding Engineer and Lead @ StarTree), December 14 2023. Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Madhumita_Mantri_Suvodeep_Pyne_business_metrics_startree_thirdeye
 
 Video: https://www.youtube.com/watch?v=6OupH-3bEuA
 
@@ -25,6 +25,10 @@ There is a rise in monitoring key business metrics in real-time to make informed
 - How your data is organized in Apache Pinot or any kind of these databases is important. Certain systems are capable of handling aggregations in a much more faster and more efficient way. Thirdeye is able to leverage these capabilities to stay performant across the entire vertical.
 
 - Third Eye has a very sophisticated anomaly detection flow, and this is what we use to kind of model alerts. Most of the tools that we have shared here is available in the community edition. The Enterprise version is also available for you to play with.
+
+## How to cite this talk
+
+Madhumita Mantri and Suvodeep Pyne, "Troubleshooting real-time business metrics with StarTree ThirdEye", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Madhumita_Mantri_Suvodeep_Pyne_business_metrics_startree_thirdeye
 
 ## Transcript
 

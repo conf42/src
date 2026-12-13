@@ -1,6 +1,6 @@
 # Identity-Centric Security for AI Systems: IAM as Cybersecurity Infrastructure
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Arunkumar Muthuramalingam](https://www.conf42.com/speaker_Arunkumar_Muthuramalingam) (Cyber Security and Infrastructure Operations manager @ General Reinsurance). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Arunkumar_Muthuramalingam_identity_security_iam
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Arunkumar Muthuramalingam](https://www.conf42.com/speaker_Arunkumar_Muthuramalingam) (Cyber Security and Infrastructure Operations manager @ General Reinsurance), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Arunkumar_Muthuramalingam_identity_security_iam
 
 Video: https://www.youtube.com/watch?v=OPPqrYdneOU
 
@@ -13,6 +13,10 @@ This session explores identity-centric security as a foundational architecture f
 The presentation highlights several infrastructure-level impacts. First, identity-driven least privilege reduces attack surfaces through granular, context-aware, and time-bound access controls for both human and non-human actors. Second, continuous identity verification limits lateral movement and privilege escalation across AI pipelines, APIs, vector databases, orchestration layers, and cloud workloads. Third, centralized identity governance improves resilience by enabling rapid containment, revocation, and recovery when AI systems are compromised. The session also addresses the growing dominance of non-human identities, including AI agents, automation services, and machine-to-machine workloads, which increasingly outnumber human users in modern environments.
 
 By positioning identity as the security boundary for AI ecosystems, this talk provides a strategic framework for building scalable, resilient, and trustworthy LLM-powered systems where identity, not the network perimeter, becomes the foundation of defense.
+
+## How to cite this talk
+
+Arunkumar Muthuramalingam, "Identity-Centric Security for AI Systems: IAM as Cybersecurity Infrastructure", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Arunkumar_Muthuramalingam_identity_security_iam
 
 ## Transcript
 

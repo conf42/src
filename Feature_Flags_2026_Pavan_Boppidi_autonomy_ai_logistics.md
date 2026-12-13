@@ -1,6 +1,6 @@
 # Feature-Flagged Autonomy: Confidence-Gated Human-AI Logistics Systems
 
-A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Pavan Boppidi](https://www.conf42.com/speaker_Pavan_Boppidi) (STAFF SOFTWARE ENGINEER @ WALMART). Page: https://www.conf42.com/Feature_Flags_2026_Pavan_Boppidi_autonomy_ai_logistics
+A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Pavan Boppidi](https://www.conf42.com/speaker_Pavan_Boppidi) (STAFF SOFTWARE ENGINEER @ WALMART), October 15 2026. Page: https://www.conf42.com/Feature_Flags_2026_Pavan_Boppidi_autonomy_ai_logistics
 
 Video: https://www.youtube.com/watch?v=h6ugmcYyivY
 
@@ -15,6 +15,10 @@ The session explores architectural decisions, implementation patterns, and gover
 Attendees will learn how confidence-based decision routing and feature-flag strategies can work together to govern autonomous systems, improve operational resilience, and maintain trust in human-AI collaboration. The talk also provides a practical roadmap for organizations seeking to evolve from fragmented digital operations to governed autonomous systems while balancing innovation, compliance, and business risk.
 
 Key takeaways include practical approaches for progressive rollout of AI capabilities, governance patterns for agentic systems, and lessons for managing autonomy in complex, real-world operational environments.
+
+## How to cite this talk
+
+Pavan Boppidi, "Feature-Flagged Autonomy: Confidence-Gated Human-AI Logistics Systems", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Pavan_Boppidi_autonomy_ai_logistics
 
 ## Transcript
 

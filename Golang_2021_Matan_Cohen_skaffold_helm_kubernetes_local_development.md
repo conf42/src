@@ -1,6 +1,6 @@
 # Go development on local k8s with Skaffold
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Matan Cohen](https://www.conf42.com/speaker_Matan_Cohen) (Software Development Team Lead @ Wix). Page: https://www.conf42.com/Golang_2021_Matan_Cohen_skaffold_helm_kubernetes_local_development
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Matan Cohen](https://www.conf42.com/speaker_Matan_Cohen) (Software Development Team Lead @ Wix), June 24 2021. Page: https://www.conf42.com/Golang_2021_Matan_Cohen_skaffold_helm_kubernetes_local_development
 
 Video: https://www.youtube.com/watch?v=PAiK53ucusk
 
@@ -30,6 +30,10 @@ Talk agenda:
 - Bazel in general is agnostic build tool and also by google. What actually Bazel gives us is this very efficient way that it builds the artifacts. We are using Basel a lot in wix. It changed the time that they are doing the CI of building all the artifacts from hours to minutes.
 
 - Skaffold and Basel integrate with Bazel. Bazel knows which packages and services I should build in the local development. This has improved dramatically the local experience of the way that I'm working. With Skaffold, it feels like you're writing coin production.
+
+## How to cite this talk
+
+Matan Cohen, "Go development on local k8s with Skaffold", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Matan_Cohen_skaffold_helm_kubernetes_local_development
 
 ## Transcript
 

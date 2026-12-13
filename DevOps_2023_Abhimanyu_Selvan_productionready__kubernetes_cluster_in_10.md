@@ -1,6 +1,6 @@
 # Set Up a “Production-Ready” Kubernetes Cluster in 10 Minutes
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Abhimanyu Selvan](https://www.conf42.com/speaker_Abhimanyu_Selvan) (Senior Developer Advocate @ DigitalOcean). Page: https://www.conf42.com/DevOps_2023_Abhimanyu_Selvan_productionready__kubernetes_cluster_in_10
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Abhimanyu Selvan](https://www.conf42.com/speaker_Abhimanyu_Selvan) (Senior Developer Advocate @ DigitalOcean), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Abhimanyu_Selvan_productionready__kubernetes_cluster_in_10
 
 Video: https://www.youtube.com/watch?v=PZbznVnPKqY
 
@@ -19,6 +19,10 @@ In this demo, we shall see how to set up a Production-Ready Kubernetes Cluster u
 - Robusta is an open source Kubernetes monitoring automation platform. You also have Grafana dashboards and it also has seamless integration with slack. If anything goes wrong in your cluster, you get slack notifications.
 
 - Let's head back to our project. This is the end state of our architecture. It's really simple and straightforward to set up such can infrastructure. Do try it out. Give us a star. If you have some suggestions on adding different apps to it, let us know.
+
+## How to cite this talk
+
+Abhimanyu Selvan, "Set Up a “Production-Ready” Kubernetes Cluster in 10 Minutes", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Abhimanyu_Selvan_productionready__kubernetes_cluster_in_10
 
 ## Transcript
 

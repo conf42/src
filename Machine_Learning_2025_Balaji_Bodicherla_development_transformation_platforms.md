@@ -1,12 +1,16 @@
 # Empowering Digital Transformation: Using Low-Code/No-Code Platforms to Speed Up Development
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Balaji Bodicherla](https://www.conf42.com/speaker_Balaji_Bodicherla) (Salesforce Solution Architect @ T-Mobile). Page: https://www.conf42.com/Machine_Learning_2025_Balaji_Bodicherla_development_transformation_platforms
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Balaji Bodicherla](https://www.conf42.com/speaker_Balaji_Bodicherla) (Salesforce Solution Architect @ T-Mobile), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Balaji_Bodicherla_development_transformation_platforms
 
 Video: https://www.youtube.com/watch?v=GKbfsS8rjvM
 
 ## Abstract
 
 Unlock the power of low-code/no-code platforms to boost digital transformation! Accelerate app development, reduce costs, and empower non-technical users to innovate. Learn strategies to tackle governance, security, and scalability challenges for ultimate success
+
+## How to cite this talk
+
+Balaji Bodicherla, "Empowering Digital Transformation: Using Low-Code/No-Code Platforms to Speed Up Development", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Balaji_Bodicherla_development_transformation_platforms
 
 ## Transcript
 

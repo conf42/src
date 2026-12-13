@@ -1,6 +1,6 @@
 # The Probabilities Have Flipped: Chaos Engineering for Metro-Wide and Regional Data Center Loss
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Pavel Konnikov](https://www.conf42.com/speaker_Pavel_Konnikov) (Head of IT Changes @ Novacard). Page: https://www.conf42.com/Chaos_Engineering_2026_Pavel_Konnikov_metro_center_regional
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Pavel Konnikov](https://www.conf42.com/speaker_Pavel_Konnikov) (Head of IT Changes @ Novacard), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Pavel_Konnikov_metro_center_regional
 
 Video: https://www.youtube.com/watch?v=K5I9OX8kum0
 
@@ -19,6 +19,10 @@ Testing Reserve Capacity: Validating dynamic failover agreements and cross-regio
 Autonomous Pre-emptive Failover: Exploring AI agents that monitor external telemetry (grid signals, physical threat vectors, critical zero-days) to trigger chaos-tested failover sequences before the cloud provider acknowledges the outage.
 
 Attendees will walk away with concrete patterns for structuring regional GameDays and transforming recovery assumptions into validated, production-ready chaos experiments.
+
+## How to cite this talk
+
+Pavel Konnikov, "The Probabilities Have Flipped: Chaos Engineering for Metro-Wide and Regional Data Center Loss", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Pavel_Konnikov_metro_center_regional
 
 ## Transcript
 

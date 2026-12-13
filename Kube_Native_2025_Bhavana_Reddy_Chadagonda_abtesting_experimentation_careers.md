@@ -1,12 +1,16 @@
 # Data Science Careers via A/B Testing: Scalable Experimentation in Cloud-Native Era
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Bhavana Reddy Chadagonda](https://www.conf42.com/speaker_Bhavana_Reddy_Chadagonda) (Staff Data Scientist @ Intuit). Page: https://www.conf42.com/Kube_Native_2025_Bhavana_Reddy_Chadagonda_abtesting_experimentation_careers
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Bhavana Reddy Chadagonda](https://www.conf42.com/speaker_Bhavana_Reddy_Chadagonda) (Staff Data Scientist @ Intuit), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Bhavana_Reddy_Chadagonda_abtesting_experimentation_careers
 
 Video: https://www.youtube.com/watch?v=TF6Jff_D9UQ
 
 ## Abstract
 
 Unlock your data science career by mastering A/B testing at scale! Learn how to design high-impact experiments, apply advanced statistical methods like CUPED, and stand out with cloud-native, portfolio-ready skills that drive real business value.
+
+## How to cite this talk
+
+Bhavana Reddy Chadagonda, "Data Science Careers via A/B Testing: Scalable Experimentation in Cloud-Native Era", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Bhavana_Reddy_Chadagonda_abtesting_experimentation_careers
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Why I'm moving Lerna projects to .NET projects?
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Bervianto Leo Pratama](https://www.conf42.com/speaker_Bervianto_Leo_Pratama) (Software Engineer @ Mitrais). Page: https://www.conf42.com/Cloud_Native_2023_Bervianto_Leo_Pratama_lerna_net_projects
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Bervianto Leo Pratama](https://www.conf42.com/speaker_Bervianto_Leo_Pratama) (Software Engineer @ Mitrais), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Bervianto_Leo_Pratama_lerna_net_projects
 
 Video: https://www.youtube.com/watch?v=x50kgLSLAYI
 
@@ -17,6 +17,10 @@ Leo loves to build open-source tools, applications, etc. He doesn't have enough 
 - Clean architecture is mixed between infrastructure, the few or the business context. Always step by step to migrate to be more modular. If you want to rescoping your project, it's completely fine.
 
 - All right, that's all from me. Feel free to connect with me in LinkedIn and in dev two the same name befriend. Thank you everyone for joining this session.
+
+## How to cite this talk
+
+Bervianto Leo Pratama, "Why I'm moving Lerna projects to .NET projects?", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Bervianto_Leo_Pratama_lerna_net_projects
 
 ## Transcript
 

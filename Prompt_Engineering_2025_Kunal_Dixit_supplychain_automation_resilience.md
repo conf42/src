@@ -1,12 +1,16 @@
 # Supply Chain Resilience with Partner & Field Automation: Post-COVID Lessons
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Kunal Dixit](https://www.conf42.com/speaker_Kunal_Dixit) (Delivery Manager @ Delivery Manager At Zensar Technologies Inc). Page: https://www.conf42.com/Prompt_Engineering_2025_Kunal_Dixit_supplychain_automation_resilience
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Kunal Dixit](https://www.conf42.com/speaker_Kunal_Dixit) (Delivery Manager @ Delivery Manager At Zensar Technologies Inc), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Kunal_Dixit_supplychain_automation_resilience
 
 Video: https://www.youtube.com/watch?v=GW0xKU6NUwk
 
 ## Abstract
 
 Discover how Partner & Field Automation turned pandemic disruptions into resilience. Learn practical frameworks to streamline supply chains, boost agility, and future-proof operations with digital maturity in an era of global uncertainty.
+
+## How to cite this talk
+
+Kunal Dixit, "Supply Chain Resilience with Partner & Field Automation: Post-COVID Lessons", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Kunal_Dixit_supplychain_automation_resilience
 
 ## Transcript
 

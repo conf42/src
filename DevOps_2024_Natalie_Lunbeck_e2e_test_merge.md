@@ -1,6 +1,6 @@
 # E2E Test Before Merge
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Natalie Lunbeck](https://www.conf42.com/speaker_Natalie_Lunbeck) (Software Engineer @ Shipyard). Page: https://www.conf42.com/DevOps_2024_Natalie_Lunbeck_e2e_test_merge
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Natalie Lunbeck](https://www.conf42.com/speaker_Natalie_Lunbeck) (Software Engineer @ Shipyard), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Natalie_Lunbeck_e2e_test_merge
 
 Video: https://www.youtube.com/watch?v=9QxxNRI7cUg
 
@@ -15,6 +15,10 @@ Despite countless innovations in CI/CD over the past 15 years, E2E testing remai
 - Cypress allows you to run end to end tests before merge using an ephemeral environment. Here's a real sample workflow that we're looking at right now. It will be automated on every commit and pull request.
 
 - All right. And then we have our environment here. And as expected, the first test passed, but now the moment of truth, if the next test passed with our fixed feature. Again, thank you very much for joining me today. And if you have any questions, feel free to email me.
+
+## How to cite this talk
+
+Natalie Lunbeck, "E2E Test Before Merge", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Natalie_Lunbeck_e2e_test_merge
 
 ## Transcript
 

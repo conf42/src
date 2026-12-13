@@ -1,12 +1,16 @@
 # AI-Driven Workflow Orchestration: Automating DevOps at Enterprise Scale
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Pallab Haldar](https://www.conf42.com/speaker_Pallab_Haldar) (Technical Architect @ Cognizant). Page: https://www.conf42.com/DevOps_2026_Pallab_Haldar_orchestration_workflows_ai
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Pallab Haldar](https://www.conf42.com/speaker_Pallab_Haldar) (Technical Architect @ Cognizant), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Pallab_Haldar_orchestration_workflows_ai
 
 Video: https://www.youtube.com/watch?v=HZMvsOCK_DY
 
 ## Abstract
 
 Stop fighting fires after they start. Learn how intelligent workflow orchestration predicts and prevents production incidents, automates incident response, and lets your DevOps team focus on innovation instead of toil. Real architecture from enterprise deployments.
+
+## How to cite this talk
+
+Pallab Haldar, "AI-Driven Workflow Orchestration: Automating DevOps at Enterprise Scale", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Pallab_Haldar_orchestration_workflows_ai
 
 ## Transcript
 

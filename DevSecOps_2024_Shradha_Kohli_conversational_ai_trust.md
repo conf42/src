@@ -1,12 +1,16 @@
 # Building Trust in Conversational AI: The Role of Explainable AI in Enhancing Chatbot Transparency
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Shradha Kohli](https://www.conf42.com/speaker_Shradha_Kohli) (Senior Software Engineering Manager @ Salesforce). Page: https://www.conf42.com/DevSecOps_2024_Shradha_Kohli_conversational_ai_trust
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Shradha Kohli](https://www.conf42.com/speaker_Shradha_Kohli) (Senior Software Engineering Manager @ Salesforce), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Shradha_Kohli_conversational_ai_trust
 
 Video: https://www.youtube.com/watch?v=OFOCfcfD1tk
 
 ## Abstract
 
 Unlock the future of trustworthy AI! Discover how Explainable AI (XAI) transforms chatbots into transparent, reliable systems. From boosting user trust by 35% to revolutionizing decision comprehension, we’ll unveil cutting-edge techniques.
+
+## How to cite this talk
+
+Shradha Kohli, "Building Trust in Conversational AI: The Role of Explainable AI in Enhancing Chatbot Transparency", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Shradha_Kohli_conversational_ai_trust
 
 ## Transcript
 

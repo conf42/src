@@ -1,6 +1,6 @@
 # The Freedom of Kubernetes requires Chaos Engineering to shine in production
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Henrik Rexed](https://www.conf42.com/speaker_Henrik_Rexed) (Cloud Native Advocate @ Dynatrace). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Henrik_Rexed_kubernetes_chaos_engineering_production
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Henrik Rexed](https://www.conf42.com/speaker_Henrik_Rexed) (Cloud Native Advocate @ Dynatrace), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Henrik_Rexed_kubernetes_chaos_engineering_production
 
 Video: https://www.youtube.com/watch?v=ktHxsST8fes
 
@@ -43,6 +43,10 @@ During this presentation we will use real production stories to explain:
 - What are the observerity pillars that we need to collect? Of course in observability there is plenty of pillars. But here in our particular case, because it's pretty much related to infrastructure topic, we will focus on metrics and Kubernetes events.
 
 - Captain allows you to deploy manage test similar to a CI CD process. It can also manage production use cases like automotions and so on. Captain is in a framework case on cloud events. At the end it provides a score, and at the end I have one SLA based on the score.
+
+## How to cite this talk
+
+Henrik Rexed, "The Freedom of Kubernetes requires Chaos Engineering to shine in production", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Henrik_Rexed_kubernetes_chaos_engineering_production
 
 ## Transcript
 

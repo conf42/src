@@ -1,6 +1,6 @@
 # Building more reliable product through SRE community of practices
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Jorge Luis Castro Toribio](https://www.conf42.com/speaker_Jorge_Luis_Castro_Toribio) (Lead of Transformation Strategy @ NTT DATA). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Jorge_Luis_Castro_Toribio_building_reliable_community
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Jorge Luis Castro Toribio](https://www.conf42.com/speaker_Jorge_Luis_Castro_Toribio) (Lead of Transformation Strategy @ NTT DATA), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Jorge_Luis_Castro_Toribio_building_reliable_community
 
 Video: https://www.youtube.com/watch?v=4_oyFML8INA
 
@@ -25,6 +25,10 @@ In today's fast-paced digital landscape, reliability is the cornerstone of succe
 - SRE Cop gives tips on how to create a successful SRE community. Focus on the purpose, audience, goal and expectation of the community. Please be sure to align community goals to business goals. Check topic by topic and share your experience.
 
 - SRE cop can help you to build, enable and develop SRE that replace capabilities as part of your business goals. To foster team collaboration, experimentation, outcome base, the people inside the community is going to get that. Your business grows as your communities and people grow.
+
+## How to cite this talk
+
+Jorge Luis Castro Toribio, "Building more reliable product through SRE community of practices", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Jorge_Luis_Castro_Toribio_building_reliable_community
 
 ## Transcript
 

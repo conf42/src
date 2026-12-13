@@ -1,6 +1,6 @@
 # Scalable event-driven applications with NestJS
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Dmitry Khorev](https://www.conf42.com/speaker_Dmitry_Khorev) (Senior Software Engineer @ Mero). Page: https://www.conf42.com/JavaScript_2022_Dmitry_Khorev_scalable_eventdriven_applications_nestjs
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Dmitry Khorev](https://www.conf42.com/speaker_Dmitry_Khorev) (Senior Software Engineer @ Mero), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Dmitry_Khorev_scalable_eventdriven_applications_nestjs
 
 Video: https://www.youtube.com/watch?v=TEZOZQUcplM
 
@@ -16,6 +16,10 @@ Thanks and see you.
 - NestJs is a framework for building node JS applications. It was inspired by angular and relies heavily on typescript. How does it help us build scalable applications? The common approaches are building the monolith with a modular design, microservices, event driven application, or a mixed approach.
 
 - Next, we can think about application applications that would include profiling, investigating database queries and similar activities. NestJs can help us with it's to separate the queues and prioritize some events. You can get the demo application repository at my GitHub.
+
+## How to cite this talk
+
+Dmitry Khorev, "Scalable event-driven applications with NestJS", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Dmitry_Khorev_scalable_eventdriven_applications_nestjs
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # A data-driven approach to Product Discovery
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Quoc Cuong Nguyen](https://www.conf42.com/speaker_Quoc_Cuong_Nguyen) (Product Manager @ Spotify). Page: https://www.conf42.com/Machine_Learning_2024_Quoc_Cuong_Nguyen_datadriven_product_discovery
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Quoc Cuong Nguyen](https://www.conf42.com/speaker_Quoc_Cuong_Nguyen) (Product Manager @ Spotify), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Quoc_Cuong_Nguyen_datadriven_product_discovery
 
 Video: https://www.youtube.com/watch?v=oonsb29WAUg
 
@@ -19,6 +19,10 @@ Dive into the heartbeat of product discovery! Join me in unlocking the power of 
 - The first mistake is to focus on the wrong metrics. The second mistake is actually being too reliant on data to the extent that data becomes a blocker instead of a leverage. When we use data, make sure that the data is accurate and of high quality.
 
 - Lets discuss the factors required in order for us to effectively run a data driven product discovery. The foundational factors is to have clear goals and metrics in mind. A robust data collection and validation process will ensure the accuracy and the consistency of the raw data.
+
+## How to cite this talk
+
+Quoc Cuong Nguyen, "A data-driven approach to Product Discovery", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Quoc_Cuong_Nguyen_datadriven_product_discovery
 
 ## Transcript
 

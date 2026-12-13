@@ -1,6 +1,6 @@
 # Making DevOps Friendlier for Developers
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Arsh Sharma](https://www.conf42.com/speaker_Arsh_Sharma) (Dev Experience @ Okteto). Page: https://www.conf42.com/DevOps_2023_Arsh_Sharma_devops_friendlier_for_developers
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Arsh Sharma](https://www.conf42.com/speaker_Arsh_Sharma) (Dev Experience @ Okteto), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Arsh_Sharma_devops_friendlier_for_developers
 
 Video: https://www.youtube.com/watch?v=kpSifbUkPiI
 
@@ -14,6 +14,10 @@ Everyone in the industry seems to be talking about DevOps these days and how it 
 - Arsh Sharma: My session is going to be about making DevOps friendlier for developers. The idea was to make developers more independent. He says development still took place in a local environment, which was nothing like production. Sharma: The best solution is cloud dev environments.
 
 - Whatever code we write gets synced, and how the inner dev cycle has now reduced. Developers now are much more independent and much more confident when writing code. The goal is that shipping for the cloud, then you have to develop in these cloud.
+
+## How to cite this talk
+
+Arsh Sharma, "Making DevOps Friendlier for Developers", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Arsh_Sharma_devops_friendlier_for_developers
 
 ## Transcript
 

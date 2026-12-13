@@ -1,12 +1,16 @@
 # Revolutionizing Recruitment: Leveraging AI and Microsoft Ecosystem for Enhanced Talent Acquisition
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sudeep Shanubhog](https://www.conf42.com/speaker_Sudeep_Shanubhog) (Technical Lead/Senior full stack developer @ Tential Solutions). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sudeep_Shanubhog_revolutionizing_recruitment_leveraging
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sudeep Shanubhog](https://www.conf42.com/speaker_Sudeep_Shanubhog) (Technical Lead/Senior full stack developer @ Tential Solutions), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sudeep_Shanubhog_revolutionizing_recruitment_leveraging
 
 Video: https://www.youtube.com/watch?v=msle7gi_E8s
 
 ## Abstract
 
 Unlock the future of recruitment with AI-powered systems integrated into the Microsoft ecosystem! Discover how machine learning, NLP, and automation cut hiring time by 45%, boost candidate quality by 37%, and enhance candidate satisfaction by 41%. Join us to revolutionize your hiring process!
+
+## How to cite this talk
+
+Sudeep Shanubhog, "Revolutionizing Recruitment: Leveraging AI and Microsoft Ecosystem for Enhanced Talent Acquisition", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sudeep_Shanubhog_revolutionizing_recruitment_leveraging
 
 ## Transcript
 

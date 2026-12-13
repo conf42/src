@@ -1,6 +1,6 @@
 # Lighting Up Design Blind Spots: Event‑Driven Observability for ECAD–MCAD Collaboration
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Pradeep Karanam](https://www.conf42.com/speaker_Pradeep_Karanam) (Solutions Architect @ Facebook). Page: https://www.conf42.com/Observability_2025_Pradeep_Karanam_ecad_mcad
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Pradeep Karanam](https://www.conf42.com/speaker_Pradeep_Karanam) (Solutions Architect @ Facebook), June 5 2025. Page: https://www.conf42.com/Observability_2025_Pradeep_Karanam_ecad_mcad
 
 Video: https://www.youtube.com/watch?v=is0Tja04RNU
 
@@ -12,6 +12,10 @@ problems. This talk shows how moving to an event-driven system made
 cross-domain changes visible in real time. The result: faster
 decisions and major cuts in design rework during actual production
 programs.
+
+## How to cite this talk
+
+Pradeep Karanam, "Lighting Up Design Blind Spots: Event‑Driven Observability for ECAD–MCAD Collaboration", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Pradeep_Karanam_ecad_mcad
 
 ## Transcript
 

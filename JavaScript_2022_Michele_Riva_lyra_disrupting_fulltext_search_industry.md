@@ -1,6 +1,6 @@
 # Lyra: Disrupting the full-text search industry with JavaScript
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Michele Riva](https://www.conf42.com/speaker_Michele_Riva) (Staff Engineer @ NearForm). Page: https://www.conf42.com/JavaScript_2022_Michele_Riva_lyra_disrupting_fulltext_search_industry
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Michele Riva](https://www.conf42.com/speaker_Michele_Riva) (Staff Engineer @ NearForm), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Michele_Riva_lyra_disrupting_fulltext_search_industry
 
 Video: https://www.youtube.com/watch?v=A5raon-jtTU
 
@@ -19,6 +19,10 @@ How can a JavaScript-based search engine retrieve millions of records in a matte
 -  plugin data persistence allows you to export the index from one lira instance and re import it somewhere else. This only works on can and node JS. If there's anyone wanting to implement this on Dino, I'd be super happy to help.
 
 - And before I end my speech, I'd like to thank Nearform. We are a professional service company specializing node JS DevOps react native. We maintain a lot of open source software. And we are hiring so worldwide for remote. If you are interested, please feel free to reach out.
+
+## How to cite this talk
+
+Michele Riva, "Lyra: Disrupting the full-text search industry with JavaScript", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Michele_Riva_lyra_disrupting_fulltext_search_industry
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Building Bulletproof Error Detection: A Middleware-First Approach to Reducing MTTR by 88.5%
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Sreelatha Pasuparthi](https://www.conf42.com/speaker_Sreelatha_Pasuparthi) (Principal Software Engineer @ Liberty Mutual Insurance). Page: https://www.conf42.com/Platform_Engineering_2025_Sreelatha_Pasuparthi_middleware_mttr_error
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Sreelatha Pasuparthi](https://www.conf42.com/speaker_Sreelatha_Pasuparthi) (Principal Software Engineer @ Liberty Mutual Insurance), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Sreelatha_Pasuparthi_middleware_mttr_error
 
 Video: https://www.youtube.com/watch?v=nMLdku1n7zc
 
 ## Abstract
 
 From 162-minute detection delays to instant alerts. From angry customer calls to proactive fixes. One middleware strategy saved $2.3M and cut MTTR by 88.5%. Learn the exact architecture that transformed chaos into operational excellence across 230K users.
+
+## How to cite this talk
+
+Sreelatha Pasuparthi, "Building Bulletproof Error Detection: A Middleware-First Approach to Reducing MTTR by 88.5%", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Sreelatha_Pasuparthi_middleware_mttr_error
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Protecting Sensitive Data and Machine Learning Models
 
-A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Justin Patriquin](https://www.conf42.com/speaker_Justin_Patriquin) (Software Engineer @ Cape Privacy). Page: https://www.conf42.com/Python_2023_Justin_Patriquin_sensitive_data_machine_learning_models
+A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Justin Patriquin](https://www.conf42.com/speaker_Justin_Patriquin) (Software Engineer @ Cape Privacy), March 9 2023. Page: https://www.conf42.com/Python_2023_Justin_Patriquin_sensitive_data_machine_learning_models
 
 Video: https://www.youtube.com/watch?v=q4sLggLcytc
 
@@ -25,6 +25,10 @@ The area where data is being processed and held in memory is nearly always unenc
 - Next up we can deploy with the experimental CLI package of Pykeep. It currently wraps the Golang CLI command to easily be able to deploy directly from Python. Let's see what the model thinks. So we just need to run python run prediction py.
 
 - Next up, I'll show you a demo over in quiver functionality. This can be used as standalone or we can use it to call a cape function. One last example here of how to encrypt for someone else. Hope I inspired you to give Cape a try and see how this could be helpful.
+
+## How to cite this talk
+
+Justin Patriquin, "Protecting Sensitive Data and Machine Learning Models", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Justin_Patriquin_sensitive_data_machine_learning_models
 
 ## Transcript
 

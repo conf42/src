@@ -1,6 +1,6 @@
 # Card Payments Lifecycle Explained
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Michael A Johnson](https://www.conf42.com/speaker_Michael_A_Johnson) (Software Engineer @ Meta). Page: https://www.conf42.com/Machine_Learning_2024_Michael_A_Johnson_card_payments_lifecycle
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Michael A Johnson](https://www.conf42.com/speaker_Michael_A_Johnson) (Software Engineer @ Meta), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Michael_A_Johnson_card_payments_lifecycle
 
 Video: https://www.youtube.com/watch?v=v5ukDRFwfb8
 
@@ -21,6 +21,10 @@ Unravelling the card payment process from swipe to settlement
 - In some countries, you tap your card before you buy the fuel. Also, when you go to hotels, for example, you make payments. Every merchant has a limited amount of time to send capture request. If you don't capture within seven to 15 days, then the transaction is reversed.
 
 - There's over $30 billion per year in fraud loss. Machine learning can be used for fraud detection and prevention. For customer experience, machine learning could be used to personalize the authentication experience. But there are still several challenges, including regulatory compliance.
+
+## How to cite this talk
+
+Michael A Johnson, "Card Payments Lifecycle Explained", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Michael_A_Johnson_card_payments_lifecycle
 
 ## Transcript
 

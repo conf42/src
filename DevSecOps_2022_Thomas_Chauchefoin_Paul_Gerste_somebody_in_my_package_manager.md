@@ -1,6 +1,6 @@
 # Oops, there's somebody in my package manager!
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Thomas Chauchefoin](https://www.conf42.com/speaker_Thomas_Chauchefoin) (Vulnerability Researcher @ SonarSource) and [Paul Gerste](https://www.conf42.com/speaker_Paul_Gerste) (Vulnerability Researcher @ SonarSource). Page: https://www.conf42.com/DevSecOps_2022_Thomas_Chauchefoin_Paul_Gerste_somebody_in_my_package_manager
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Thomas Chauchefoin](https://www.conf42.com/speaker_Thomas_Chauchefoin) (Vulnerability Researcher @ SonarSource) and [Paul Gerste](https://www.conf42.com/speaker_Paul_Gerste) (Vulnerability Researcher @ SonarSource), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Thomas_Chauchefoin_Paul_Gerste_somebody_in_my_package_manager
 
 Video: https://www.youtube.com/watch?v=hHDpuSEOfBM
 
@@ -27,6 +27,10 @@ What is your worst supply chain nightmare, and why is it somebody breaking into 
 - Also, the security of clients is important. One problem is that they don't have a clear threat model. Can you trust project files or other integrations that are present in this environment? Nobody really set the threat model for this.
 
 - Could we composer a good chunk of the Internet? Yes, we could. There's always lack of maintainers and lack of security reviews. If you can audit your package managers, why not see if there's a vulnerability in there? If you find something, please report it responsibly.
+
+## How to cite this talk
+
+Thomas Chauchefoin and Paul Gerste, "Oops, there's somebody in my package manager!", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Thomas_Chauchefoin_Paul_Gerste_somebody_in_my_package_manager
 
 ## Transcript
 

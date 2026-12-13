@@ -1,6 +1,6 @@
 # Let them explore! Building interactive, animated reports in Streamlit with ipyvizzu & a few lines of Python
 
-A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Peter Vidos](https://www.conf42.com/speaker_Peter_Vidos) (Founder & CEO @ Vizzu). Page: https://www.conf42.com/Python_2023_Peter_Vidos_reports_streamlit_ipyvizzu
+A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Peter Vidos](https://www.conf42.com/speaker_Peter_Vidos) (Founder & CEO @ Vizzu), March 9 2023. Page: https://www.conf42.com/Python_2023_Peter_Vidos_reports_streamlit_ipyvizzu
 
 Video: https://www.youtube.com/watch?v=mvImyJ1ttN8
 
@@ -29,6 +29,10 @@ Useful links:
 - A more complicated explorer uses music history data. You can adjust revenue for inflation or change to volume. There are plenty of different opportunities for anyone actually being really interested. There were some minor issues with some of the transitions.
 
 - If you want to join our community, you'd be, as I said in the beginning, very welcome. We have a slack workspace. Just come and join us and just test our tool or contribute to it. I'm looking forward to your questions either on Discord or on the conference.
+
+## How to cite this talk
+
+Peter Vidos, "Let them explore! Building interactive, animated reports in Streamlit with ipyvizzu & a few lines of Python", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Peter_Vidos_reports_streamlit_ipyvizzu
 
 ## Transcript
 

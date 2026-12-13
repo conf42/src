@@ -1,6 +1,6 @@
 # Debugging cluster issues as an on-call SRE
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Pravar Agrawal](https://www.conf42.com/speaker_Pravar_Agrawal) (Senior DevOps Engineer @ IBM). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pravar_Agrawal_debugging_cluster_oncall
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Pravar Agrawal](https://www.conf42.com/speaker_Pravar_Agrawal) (Senior DevOps Engineer @ IBM), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pravar_Agrawal_debugging_cluster_oncall
 
 Video: https://www.youtube.com/watch?v=tp_2ZTXLiM8
 
@@ -17,6 +17,10 @@ I have been on-call numerous times in my current SRE role in the last 5 years, a
 - Moving on to different cluster issues which are very common and we often see those. There could be issues related to multiple pods getting stuck in pending or terminating state. How we can approach towards debugging these sort of issues. Different types of automation which we might want to implement.
 
 - It's always essential to get the broader understanding of the entire architecture and the infrastructure. Keep your runbooks handy to deal with different issues, errors or warnings. If the alert auto resolves, it doesn't always mean that there is nothing wrong.
+
+## How to cite this talk
+
+Pravar Agrawal, "Debugging cluster issues as an on-call SRE", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pravar_Agrawal_debugging_cluster_oncall
 
 ## Transcript
 

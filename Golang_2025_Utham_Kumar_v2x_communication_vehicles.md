@@ -1,12 +1,16 @@
 # Building Robust V2X Communication Networks in Go: Scaling Connected Vehicle Systems for Urban Mobility
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Utham Kumar](https://www.conf42.com/speaker_Utham_Kumar) (Nanyang Technological University). Page: https://www.conf42.com/Golang_2025_Utham_Kumar_v2x_communication_vehicles
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Utham Kumar](https://www.conf42.com/speaker_Utham_Kumar) (Nanyang Technological University), April 3 2025. Page: https://www.conf42.com/Golang_2025_Utham_Kumar_v2x_communication_vehicles
 
 Video: https://www.youtube.com/watch?v=hs2pBwUnEIc
 
 ## Abstract
 
 Discover how Go powers next-gen connected vehicle systems! Learn practical techniques for building high-performance V2X networks using microservices, cloud infrastructure, and open-source tools that are transforming urban mobility today.
+
+## How to cite this talk
+
+Utham Kumar, "Building Robust V2X Communication Networks in Go: Scaling Connected Vehicle Systems for Urban Mobility", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Utham_Kumar_v2x_communication_vehicles
 
 ## Transcript
 

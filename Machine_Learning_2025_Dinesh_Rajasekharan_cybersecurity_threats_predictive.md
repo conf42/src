@@ -1,12 +1,16 @@
 # From Reactive to Predictive: AI-Powered Cybersecurity in the Age of Advanced Threats
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Dinesh Rajasekharan](https://www.conf42.com/speaker_Dinesh_Rajasekharan) (Product Management Leader: Security and Developer Experience @ Amazon). Page: https://www.conf42.com/Machine_Learning_2025_Dinesh_Rajasekharan_cybersecurity_threats_predictive
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Dinesh Rajasekharan](https://www.conf42.com/speaker_Dinesh_Rajasekharan) (Product Management Leader: Security and Developer Experience @ Amazon), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Dinesh_Rajasekharan_cybersecurity_threats_predictive
 
 Video: https://www.youtube.com/watch?v=cfnCGTx69LM
 
 ## Abstract
 
 Discover how AI is transforming cybersecurity from reactive to predictive. Learn how machine learning identifies threats before they strike, reducing false positives by 60% and cutting detection time from days to seconds. Future-proof your security strategy with AI-driven defense
+
+## How to cite this talk
+
+Dinesh Rajasekharan, "From Reactive to Predictive: AI-Powered Cybersecurity in the Age of Advanced Threats", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Dinesh_Rajasekharan_cybersecurity_threats_predictive
 
 ## Transcript
 

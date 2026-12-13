@@ -1,6 +1,6 @@
 # Transforming Content Creation with Collaborative AI: A Groundbreaking Approach
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Chris Lele](https://www.conf42.com/speaker_Chris_Lele) (Data Science and Machine Learning Fellow @ ElevateAICoaching.com). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Chris_Lele_collaborative_content_approach
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Chris Lele](https://www.conf42.com/speaker_Chris_Lele) (Data Science and Machine Learning Fellow @ ElevateAICoaching.com), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Chris_Lele_collaborative_content_approach
 
 Video: https://www.youtube.com/watch?v=3LT9pB4IB5U
 
@@ -19,6 +19,10 @@ Discover a new paradigm in content creation: collaborative AI. Learn how leverag
 -  Collaborative AI can be a huge addition to whatever AI they're currently using. Quality of content and speed is vital. High quality and engaging content that will really help people learn something.
 
 - A 9.5 out of ten for one article isn't quite the same as a corpus or a body of articles. One way around this is to feed models with high caliber human text for inspiration. To use AI speak in a world where the possibilities are limitless, collaborative AI could be a game changer.
+
+## How to cite this talk
+
+Chris Lele, "Transforming Content Creation with Collaborative AI: A Groundbreaking Approach", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Chris_Lele_collaborative_content_approach
 
 ## Transcript
 

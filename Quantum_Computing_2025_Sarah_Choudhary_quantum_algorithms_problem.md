@@ -1,12 +1,16 @@
 # Quantum Algorithms in Action: Revolutionizing Problem Solving
 
-A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Sarah Choudhary](https://www.conf42.com/speaker_Sarah_Choudhary) (Principal SME architect). Page: https://www.conf42.com/Quantum_Computing_2025_Sarah_Choudhary_quantum_algorithms_problem
+A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Sarah Choudhary](https://www.conf42.com/speaker_Sarah_Choudhary) (Principal SME architect), June 19 2025. Page: https://www.conf42.com/Quantum_Computing_2025_Sarah_Choudhary_quantum_algorithms_problem
 
 Video: https://www.youtube.com/watch?v=hLmKDz24VTo
 
 ## Abstract
 
 Explore how quantum computing is transforming traditional problem-solving methods with practical quantum algorithms. This talk unveils real-world applications, showcases breakthroughs in cryptography and optimization, and highlights the future of scalable quantum solutions.
+
+## How to cite this talk
+
+Sarah Choudhary, "Quantum Algorithms in Action: Revolutionizing Problem Solving", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Sarah_Choudhary_quantum_algorithms_problem
 
 ## Transcript
 

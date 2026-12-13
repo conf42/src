@@ -1,12 +1,16 @@
 # Optimizing Incident Management in Azure Cloud Migrations: Best Practices and Pitfalls to Avoid
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Mahesh Thoutam](https://www.conf42.com/speaker_Mahesh_Thoutam) (Senior Business Intelligence Developer @ FM Global). Page: https://www.conf42.com/Incident_Management_2024_Mahesh_Thoutam_23_incident_azure_cloud
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Mahesh Thoutam](https://www.conf42.com/speaker_Mahesh_Thoutam) (Senior Business Intelligence Developer @ FM Global), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Mahesh_Thoutam_23_incident_azure_cloud
 
 Video: https://www.youtube.com/watch?v=qW7BpWvJlT8
 
 ## Abstract
 
 Unlock the secrets to a smooth Azure cloud migration with top strategies for proactive incident management! Learn how to reduce downtime, enhance compliance, and cut costs by 50% using automation and real-time monitoring. Master your migration journey and ensure seamless cloud operations!
+
+## How to cite this talk
+
+Mahesh Thoutam, "Optimizing Incident Management in Azure Cloud Migrations: Best Practices and Pitfalls to Avoid", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Mahesh_Thoutam_23_incident_azure_cloud
 
 ## Transcript
 

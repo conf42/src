@@ -1,12 +1,16 @@
 # From Blind Spots to Insights: How Observable Identity Systems Transform Security and Performance
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Shikha Gurjar](https://www.conf42.com/speaker_Shikha_Gurjar) (Technical Project Manager, Essential Services @ Guidewire Software). Page: https://www.conf42.com/Observability_2025_Shikha_Gurjar_security_insights_identity
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Shikha Gurjar](https://www.conf42.com/speaker_Shikha_Gurjar) (Technical Project Manager, Essential Services @ Guidewire Software), June 5 2025. Page: https://www.conf42.com/Observability_2025_Shikha_Gurjar_security_insights_identity
 
 Video: https://www.youtube.com/watch?v=a2jzoU-zaRo
 
 ## Abstract
 
 Discover how observable identity systems are revolutionizing security! Learn how leading insurers achieve 87% faster threat detection, 74% quicker incident response, and near-perfect fraud prevention through instrumented biometrics and AI analytics.
+
+## How to cite this talk
+
+Shikha Gurjar, "From Blind Spots to Insights: How Observable Identity Systems Transform Security and Performance", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Shikha_Gurjar_security_insights_identity
 
 ## Transcript
 

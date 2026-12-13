@@ -1,12 +1,16 @@
 # Securing the Cloud: Multi-Layered Protection and Advanced Threat Detection for Modern Enterprises
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Venukumar Chirlawar](https://www.conf42.com/speaker_Venukumar_Chirlawar) (Senior Software Development Engineer @ Amazon). Page: https://www.conf42.com/Kube_Native_2024_Venukumar_Chirlawar_cloud_security_threat_detection_multilayered
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Venukumar Chirlawar](https://www.conf42.com/speaker_Venukumar_Chirlawar) (Senior Software Development Engineer @ Amazon), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Venukumar_Chirlawar_cloud_security_threat_detection_multilayered
 
 Video: https://www.youtube.com/watch?v=Y5ykDVG2MRU
 
 ## Abstract
 
 As cloud spending soars to $1.3 trillion by 2025, securing cloud environments is critical. Dive into cloud security fundamentals with multi-layered protection and advanced threat detection. Learn how encryption, NGFWs, WAFs, IDPS, and SIEM can protect data and reduce breach response time by 79%.
+
+## How to cite this talk
+
+Venukumar Chirlawar, "Securing the Cloud: Multi-Layered Protection and Advanced Threat Detection for Modern Enterprises", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Venukumar_Chirlawar_cloud_security_threat_detection_multilayered
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Data-Driven Warehouse Design for Scalable, Risk-Resilient 3PL RFPs
 
-A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Vivek Sander](https://www.conf42.com/speaker_Vivek_Sander) (Director of Engineering @ Sunland Logistics Solution). Page: https://www.conf42.com/Golang_2026_Vivek_Sander_data_driven_warehouse
+A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Vivek Sander](https://www.conf42.com/speaker_Vivek_Sander) (Director of Engineering @ Sunland Logistics Solution), May 21 2026. Page: https://www.conf42.com/Golang_2026_Vivek_Sander_data_driven_warehouse
 
 Video: https://www.youtube.com/watch?v=nH8oUtZK8mQ
 
@@ -13,6 +13,10 @@ The approach begins with throughput analysis, using inbound metrics such as cont
 A key component is SKU and inventory profiling through velocity-based segmentation to optimize storage placement, reduce picker travel time, and improve throughput efficiency. These insights guide warehouse layout and storage design, aligning material flow, dock configuration, and storage systems with actual operational constraints.
 
 The session also covers labor modeling, translating operational volumes into workforce requirements using engineering standards to ensure accurate planning in labor-intensive environments. Equipment and facility investments are derived directly from these models, enabling transparent and defensible cost structures. Finally, the framework emphasizes customer validation and data continuity, ensuring alignment before submission and a smooth transition from proposal to implementation.
+
+## How to cite this talk
+
+Vivek Sander, "Data-Driven Warehouse Design for Scalable, Risk-Resilient 3PL RFPs", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Vivek_Sander_data_driven_warehouse
 
 ## Transcript
 

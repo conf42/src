@@ -1,6 +1,6 @@
 # Flow Engineering - Boost velocity, quality and happiness through your entire value stream
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Steve Pereira](https://www.conf42.com/speaker_Steve_Pereira) (Founder - Transforming Software Team Value Delivery @ Visible Value Stream Consulting). Page: https://www.conf42.com/DevSecOps_2022_Steve_Pereira_flow_engineering_boost_velocity_quality_happiness_value_stream
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Steve Pereira](https://www.conf42.com/speaker_Steve_Pereira) (Founder - Transforming Software Team Value Delivery @ Visible Value Stream Consulting), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Steve_Pereira_flow_engineering_boost_velocity_quality_happiness_value_stream
 
 Video: https://www.youtube.com/watch?v=scvyet_EC8o
 
@@ -21,6 +21,10 @@ This is an introduction to 4 valuable mapping techniques and models that build c
 - People are going to start talking about this a lot now because this just showed up at the very top of the thoughtworks radar. Everyone who talks about massive performance improvements talks about looking at the end to end flow. Flow engineering is really going to ride this wave.
 
 - Mapping is so valuable and so important working together in this way on a visual medium. It's incredibly customizable and it's entirely bespoke for whatever context. It works just as well remotely where everyone's in a different time zone. There's an ebook and an email course that is entirely self guided at flow.
+
+## How to cite this talk
+
+Steve Pereira, "Flow Engineering - Boost velocity, quality and happiness through your entire value stream", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Steve_Pereira_flow_engineering_boost_velocity_quality_happiness_value_stream
 
 ## Transcript
 

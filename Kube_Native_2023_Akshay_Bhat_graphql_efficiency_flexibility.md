@@ -1,6 +1,6 @@
 # Empowering Kubernetes Workloads with GraphQL: Unleashing Efficiency and Flexibility
 
-A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Akshay Bhat](https://www.conf42.com/speaker_Akshay_Bhat) (Developer Advocate @ Hasura). Page: https://www.conf42.com/Kube_Native_2023_Akshay_Bhat_graphql_efficiency_flexibility
+A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Akshay Bhat](https://www.conf42.com/speaker_Akshay_Bhat) (Developer Advocate @ Hasura), September 28 2023. Page: https://www.conf42.com/Kube_Native_2023_Akshay_Bhat_graphql_efficiency_flexibility
 
 Video: https://www.youtube.com/watch?v=X6Gnp5syLJE
 
@@ -21,6 +21,10 @@ In this talk, we'll dive deep into the marriage of GraphQL and Kubernetes, uncov
 - Hasura is a powerful and versatile technology that serves as a graphQL engine and data platform. It's an excellent fit for Kubernetes and graphql environments. It simplifies data access and enhances developer productivity and offers real time capabilities.
 
 -  GraphQL isn't merely a technological innovation, it's a paradigm shift. Hasura plays a pivotal role in empowering Kubernetes workloads. I urge each of you to embrace this opportunity to experiment.
+
+## How to cite this talk
+
+Akshay Bhat, "Empowering Kubernetes Workloads with GraphQL: Unleashing Efficiency and Flexibility", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Akshay_Bhat_graphql_efficiency_flexibility
 
 ## Transcript
 

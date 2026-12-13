@@ -1,6 +1,6 @@
 # The changing API problem
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Julio Cesar Abalde Reyes](https://www.conf42.com/speaker_Julio_Cesar_Abalde_Reyes) (Head at Corunet @ Sngular). Page: https://www.conf42.com/JavaScript_2022_Julio_Cesar_Abalde_Reyes_changing_api_problem
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Julio Cesar Abalde Reyes](https://www.conf42.com/speaker_Julio_Cesar_Abalde_Reyes) (Head at Corunet @ Sngular), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Julio_Cesar_Abalde_Reyes_changing_api_problem
 
 Video: https://www.youtube.com/watch?v=5fpkIDuzCFQ
 
@@ -17,6 +17,10 @@ check that an API meets the indicated OpenAPI specifications, which allows us to
 ## Key takeaways
 
 - Julio Regis is head frontend developer at Singular. He talks about communication between front end and back end teams. Using open API specifications files, development teams can work in parallel. Two tools are currently in production and another is being developed.
+
+## How to cite this talk
+
+Julio Cesar Abalde Reyes, "The changing API problem", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Julio_Cesar_Abalde_Reyes_changing_api_problem
 
 ## Transcript
 

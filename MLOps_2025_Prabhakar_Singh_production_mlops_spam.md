@@ -1,12 +1,16 @@
 # Production MLOps for Spam Detection: Real-Time Multi-Modal AI at Billion-User Scale
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Prabhakar Singh](https://www.conf42.com/speaker_Prabhakar_Singh) (Software Engineer @ Meta). Page: https://www.conf42.com/MLOps_2025_Prabhakar_Singh_production_mlops_spam
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Prabhakar Singh](https://www.conf42.com/speaker_Prabhakar_Singh) (Software Engineer @ Meta), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Prabhakar_Singh_production_mlops_spam
 
 Video: https://www.youtube.com/watch?v=MZdSi1Fe1_8
 
 ## Abstract
 
 Billion-user platforms crush spam attacks in milliseconds,Discover production MLOps secrets: smart sampling that slashes labeling costs, real-time threat detection, privacy-preserving ML, and bulletproof deployments. Internet-scale AI exposed
+
+## How to cite this talk
+
+Prabhakar Singh, "Production MLOps for Spam Detection: Real-Time Multi-Modal AI at Billion-User Scale", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Prabhakar_Singh_production_mlops_spam
 
 ## Transcript
 

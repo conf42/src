@@ -1,12 +1,16 @@
 # Five Hard Lessons from Five Years of So-Called Serverless Databases
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Renato Losio](https://www.conf42.com/speaker_Renato_Losio) (Cloud architecture and scalability expert ☁️ @ cloudiamo.com). Page: https://www.conf42.com/Remix_2026_Renato_Losio_mistakes_lessons_scaling
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Renato Losio](https://www.conf42.com/speaker_Renato_Losio) (Cloud architecture and scalability expert ☁️ @ cloudiamo.com), August 20 2026. Page: https://www.conf42.com/Remix_2026_Renato_Losio_mistakes_lessons_scaling
 
 Video: https://www.youtube.com/watch?v=wGuB9vW6ZSY
 
 ## Abstract
 
 After five years of managing serverless databases, I have learned that my rollercoaster journey is very similar to the CPU usage you dream of seeing in the console. This session shares five hard-earned lessons learned while working with so-called serverless databases.
+
+## How to cite this talk
+
+Renato Losio, "Five Hard Lessons from Five Years of So-Called Serverless Databases", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Renato_Losio_mistakes_lessons_scaling
 
 ## Transcript
 

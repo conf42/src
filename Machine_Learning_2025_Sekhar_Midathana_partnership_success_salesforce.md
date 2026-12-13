@@ -1,12 +1,16 @@
 # Catalyzing Innovation and Partnership: How Salesforce’s Ecosystem Drives Collaborative Success
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sekhar Midathana](https://www.conf42.com/speaker_Sekhar_Midathana) (Salesforce Consultant @ Northern Trust Corporation). Page: https://www.conf42.com/Machine_Learning_2025_Sekhar_Midathana_partnership_success_salesforce
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sekhar Midathana](https://www.conf42.com/speaker_Sekhar_Midathana) (Salesforce Consultant @ Northern Trust Corporation), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Sekhar_Midathana_partnership_success_salesforce
 
 Video: https://www.youtube.com/watch?v=Lf0nCYUHVIA
 
 ## Abstract
 
 Unlock the power of Salesforce’s ecosystem! Learn how AppExchange, Trailhead, and the Trailblazer Community fuel innovation, accelerate partner success, and reshape the future of enterprise software. Don’t miss the chance to see how collaboration drives $3B+ in partner revenue and market leadership!
+
+## How to cite this talk
+
+Sekhar Midathana, "Catalyzing Innovation and Partnership: How Salesforce’s Ecosystem Drives Collaborative Success", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sekhar_Midathana_partnership_success_salesforce
 
 ## Transcript
 

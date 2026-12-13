@@ -1,12 +1,16 @@
 # Reimagining SerDes for Scalable AI: Architectures, Bottlenecks, and Breakthroughs
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Phani Paladugu](https://www.conf42.com/speaker_Phani_Paladugu) (Executive Director - Product Management @ Synopsys). Page: https://www.conf42.com/Kube_Native_2025_Phani_Paladugu_serdes_ai_architectures
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Phani Paladugu](https://www.conf42.com/speaker_Phani_Paladugu) (Executive Director - Product Management @ Synopsys), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Phani_Paladugu_serdes_ai_architectures
 
 Video: https://www.youtube.com/watch?v=nkDGvtQzvZg
 
 ## Abstract
 
 Explore how next-gen AI pushes SerDes design to the edge higher speeds, tighter power, and smarter tuning. Learn practical strategies, dive into real-world SoC case studies, and discover how to scale high-speed interconnects for AI at massive scale.
+
+## How to cite this talk
+
+Phani Paladugu, "Reimagining SerDes for Scalable AI: Architectures, Bottlenecks, and Breakthroughs", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Phani_Paladugu_serdes_ai_architectures
 
 ## Transcript
 

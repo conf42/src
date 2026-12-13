@@ -1,6 +1,6 @@
 # Cloud agnostic & multi tenant application challenges and solutions
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Abhay Dutt Paroha](https://www.conf42.com/speaker_Abhay_Dutt_Paroha) (Software Team Leader @ Schlumberger). Page: https://www.conf42.com/Cloud_Native_2024_Abhay_Dutt_Paroha_cloud_agnostic_application
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Abhay Dutt Paroha](https://www.conf42.com/speaker_Abhay_Dutt_Paroha) (Software Team Leader @ Schlumberger), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Abhay_Dutt_Paroha_cloud_agnostic_application
 
 Video: https://www.youtube.com/watch?v=90yH2pe5-0U
 
@@ -25,6 +25,10 @@ Building a cloud-agnostic multi-tenant Software as a Service (SaaS) application 
 - Tenant isolation is like silo model where every tenants gets their own environment. Second possible approach is like we can also isolate in a single environment using runtime policies. Data partitioning is not related to tenant solutions.
 
 - I started my talk with the cloud agnostic, why is it important and how to solve the solution. Then we moved into the multi tenant SaaS part. I mean how to why andhow to create a multi tenant saaS app. That's all for today's talk, thanks for listening, have a good day.
+
+## How to cite this talk
+
+Abhay Dutt Paroha, "Cloud agnostic & multi tenant application challenges and solutions", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Abhay_Dutt_Paroha_cloud_agnostic_application
 
 ## Transcript
 

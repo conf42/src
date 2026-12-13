@@ -1,6 +1,6 @@
 # Declarative everything: a GitOps/automation-based approach to building efficient developer platforms
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Debosmit Ray](https://www.conf42.com/speaker_Debosmit_Ray) (Founder @ DevZero). Page: https://www.conf42.com/DevOps_2024_Debosmit_Ray_gitops_automation_efficient_platforms
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Debosmit Ray](https://www.conf42.com/speaker_Debosmit_Ray) (Founder @ DevZero), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Debosmit_Ray_gitops_automation_efficient_platforms
 
 Video: https://www.youtube.com/watch?v=kwkFGvaVfpI
 
@@ -23,6 +23,10 @@ In this session, we'll uncover the power of GitOps and automation as we navigate
 - GitOps can help engineers get to having a lot more confidence a lot faster in the SDLC, right? While they are in the inner loop, instead of having to discover issues after it, back into the outer loop. The fastest way before production would be when we were writing code first.
 
 - Thanks for listening to my talk. I work at this company called Devzero. We are trying to operationalize various things that we discussed in this talk. If you're interested in checking out how any of these things can be applied to your day to day engineering workflows, check us out at www. devzerode.
+
+## How to cite this talk
+
+Debosmit Ray, "Declarative everything: a GitOps/automation-based approach to building efficient developer platforms", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Debosmit_Ray_gitops_automation_efficient_platforms
 
 ## Transcript
 

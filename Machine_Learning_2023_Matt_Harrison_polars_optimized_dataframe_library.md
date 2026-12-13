@@ -1,6 +1,6 @@
 # Polars: A highly optimized dataframe library
 
-A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Matt Harrison](https://www.conf42.com/speaker_Matt_Harrison) (Python & Data Science Corporate Trainer & Consultant @ MetaSnake). Page: https://www.conf42.com/Machine_Learning_2023_Matt_Harrison_polars_optimized_dataframe_library
+A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Matt Harrison](https://www.conf42.com/speaker_Matt_Harrison) (Python & Data Science Corporate Trainer & Consultant @ MetaSnake), May 18 2023. Page: https://www.conf42.com/Machine_Learning_2023_Matt_Harrison_polars_optimized_dataframe_library
 
 Video: https://www.youtube.com/watch?v=BBQPeLYpdLY
 
@@ -19,6 +19,10 @@ Get ready to revolutionize your data analysis with Polars - the newest, most hig
 - Use a pivot table or a grouping if you're familiar with Excel or SQL. Now, one of the things that pullers doesn't give you that pandas does is the ability to plot. Once you've got these figured out, it's really easy to change mean for standard deviation.
 
 - Polars is a super powerful library and progressing fast. It has a lot of capabilities and is a lot faster than pandas for a many operations. Check this out if you need an option for pandas.
+
+## How to cite this talk
+
+Matt Harrison, "Polars: A highly optimized dataframe library", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Matt_Harrison_polars_optimized_dataframe_library
 
 ## Transcript
 

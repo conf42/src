@@ -1,6 +1,6 @@
 # Advancements in Quantum Warfare
 
-A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Komal Pandya](https://www.conf42.com/speaker_Komal_Pandya) (Doctoral Student @ Indian Institute of Technology, Patna). Page: https://www.conf42.com/Quantum_Computing_2024_Komal_Pandya_quantum_warfare_advancements
+A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Komal Pandya](https://www.conf42.com/speaker_Komal_Pandya) (Doctoral Student @ Indian Institute of Technology, Patna), June 27 2024. Page: https://www.conf42.com/Quantum_Computing_2024_Komal_Pandya_quantum_warfare_advancements
 
 Video: https://www.youtube.com/watch?v=fk6u-vdgiWw
 
@@ -29,6 +29,10 @@ The talk signifies the progress in quantum techs in the military. It covers the 
 - China and the United States are heavily invested in quantum technologies. Technology has potential to transform industries and enhance national security. The quantum Horford market is expected to grow significantly over the next decade. There are 3000 key players in global quantum warfare market.
 
 - Many quantum technologies are still in the experimental development stages. Strategic planning and prioritization are required to maximize the impact of investment in military applications. The next few decades will be critical for advancing these technologies.
+
+## How to cite this talk
+
+Komal Pandya, "Advancements in Quantum Warfare", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Komal_Pandya_quantum_warfare_advancements
 
 ## Transcript
 

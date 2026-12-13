@@ -1,6 +1,6 @@
 # Cascade models in computer vision to boost accuracy and performance
 
-A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Argo Saakyan](https://www.conf42.com/speaker_Argo_Saakyan) (Computer Vision Engineer / Researcher). Page: https://www.conf42.com/Machine_Learning_2023_Argo_Saakyan_cascade_models_computer_vision_accuracy_performance
+A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Argo Saakyan](https://www.conf42.com/speaker_Argo_Saakyan) (Computer Vision Engineer / Researcher), May 18 2023. Page: https://www.conf42.com/Machine_Learning_2023_Argo_Saakyan_cascade_models_computer_vision_accuracy_performance
 
 Video: https://www.youtube.com/watch?v=9PD0zdxTfDo
 
@@ -15,6 +15,10 @@ Hi! I was following your events and I would be thrilled to give a talk about my 
 - You need to collect data as close to inference as possible. As a first neural network detector, I often use yellow models. I highly recommend converting your models to tensor RT. Second thing I recommend having a serving solution.
 
 - Try using a classifier as your second model which runs on the crop of the detector when it finds anything. Increase precision without sacrificing speed.
+
+## How to cite this talk
+
+Argo Saakyan, "Cascade models in computer vision to boost accuracy and performance", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Argo_Saakyan_cascade_models_computer_vision_accuracy_performance
 
 ## Transcript
 

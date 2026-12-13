@@ -1,12 +1,16 @@
 # Kube Native AI-Powered SAP Integration: Transforming M&A
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Neelima Aderu](https://www.conf42.com/speaker_Neelima_Aderu) (Senior SAP Integration Archirect Manager @ PwC). Page: https://www.conf42.com/Kube_Native_2025_Neelima_Aderu_sap_integration_mergers
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Neelima Aderu](https://www.conf42.com/speaker_Neelima_Aderu) (Senior SAP Integration Archirect Manager @ PwC), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Neelima_Aderu_sap_integration_mergers
 
 Video: https://www.youtube.com/watch?v=NqmZZ-37KIo
 
 ## Abstract
 
 Discover how Kubernetes-native AI transformed SAP M&A integration, achieving 40% faster timelines, 30% cost reduction, and 99.8% uptime through containerized automation and cloud-native orchestration architecture.
+
+## How to cite this talk
+
+Neelima Aderu, "Kube Native AI-Powered SAP Integration: Transforming M&A", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Neelima_Aderu_sap_integration_mergers
 
 ## Transcript
 

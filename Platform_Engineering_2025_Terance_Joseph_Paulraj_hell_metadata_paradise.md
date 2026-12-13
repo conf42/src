@@ -1,12 +1,16 @@
 # From Pipeline Hell to Platform Paradise: Building Self-Healing Data Infrastructure with Metadata-Driven Architecture
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Terance Joseph Paulraj](https://www.conf42.com/speaker_Terance_Joseph_Paulraj) (Western Governors University,USA). Page: https://www.conf42.com/Platform_Engineering_2025_Terance_Joseph_Paulraj_hell_metadata_paradise
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Terance Joseph Paulraj](https://www.conf42.com/speaker_Terance_Joseph_Paulraj) (Western Governors University,USA), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Terance_Joseph_Paulraj_hell_metadata_paradise
 
 Video: https://www.youtube.com/watch?v=CNZvRqPyLVs
 
 ## Abstract
 
 Tired of 3 AM pipeline alerts? Learn how metadata-driven architecture cut our deployment time by 75%, eliminated 90% of data incidents, and turned our chaotic data platform into a self-healing machine. Real production demos, battle-tested patterns, zero buzzwords.
+
+## How to cite this talk
+
+Terance Joseph Paulraj, "From Pipeline Hell to Platform Paradise: Building Self-Healing Data Infrastructure with Metadata-Driven Architecture", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Terance_Joseph_Paulraj_hell_metadata_paradise
 
 ## Transcript
 

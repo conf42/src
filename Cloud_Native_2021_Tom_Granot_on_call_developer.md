@@ -1,6 +1,6 @@
 # Getting back to sleep as soon as possible for the on-call developer
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Tom Granot](https://www.conf42.com/speaker_Tom_Granot) (Developer Advocate @ Lightrun). Page: https://www.conf42.com/Cloud_Native_2021_Tom_Granot_on_call_developer
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Tom Granot](https://www.conf42.com/speaker_Tom_Granot) (Developer Advocate @ Lightrun), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Tom_Granot_on_call_developer
 
 Video: https://www.youtube.com/watch?v=hbfBvjzPyus
 
@@ -21,6 +21,10 @@ A walk through a close-to-real life incident from the perspective of the on-call
 - A good postmortem is composed of information from all the different teams. Having them enables you to solve the problems much quicker. There's also this kind of humility that developers should take here. If there's something that relates to the underlying infrastructure, ask questions.
 
 - I'm really happy you guys joined me. Feel free again to reach out to me over Twitter over GitHub. Please make sure to check out Lightrun. I think you would be pleasantly intrigued by everything we have to offer. See you again soon.
+
+## How to cite this talk
+
+Tom Granot, "Getting back to sleep as soon as possible for the on-call developer", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Tom_Granot_on_call_developer
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # EpiRust - Building ultra large-scale epidemic simulator using Rust
 
-A talk at [Conf42 Rustlang 2022](https://www.conf42.com/rustlang2022) by [Jayanta Kshirsagar](https://www.conf42.com/speaker_Jayanta_Kshirsagar) (Application Developer @ Thoughtworks) and [Sapana Kale](https://www.conf42.com/speaker_Sapana_Kale) (Software Developer @ Thoughtworks). Page: https://www.conf42.com/Rustlang_2022_Jayanta_Kshirsagar_Sapana_Kale_epirust_ultra_largescale_epidemic_simulator
+A talk at [Conf42 Rustlang 2022](https://www.conf42.com/rustlang2022) by [Jayanta Kshirsagar](https://www.conf42.com/speaker_Jayanta_Kshirsagar) (Application Developer @ Thoughtworks) and [Sapana Kale](https://www.conf42.com/speaker_Sapana_Kale) (Software Developer @ Thoughtworks), September 1 2022. Page: https://www.conf42.com/Rustlang_2022_Jayanta_Kshirsagar_Sapana_Kale_epirust_ultra_largescale_epidemic_simulator
 
 Video: https://www.youtube.com/watch?v=LPqdiDEv6zQ
 
@@ -17,6 +17,10 @@ EpiRust is an open-source, large-scale, distributed agent-based epidemic simulat
 - Taranta: Now we will be seeing how do we optimize for the throughput performance. Our throughput is six times better as the 100 million engines. We need some sort of scale optimization for some of the infrastructure which can be used at cloud scale.
 
 - Rust is closer to the metal and it gives the performance pretty much similar to the C language. With the fearless concurrency, we could easily go with the parallel implementation. Overall ecosystem also help us the documentation, the way it's written. Now we will see how Rust helped us achieve our goals.
+
+## How to cite this talk
+
+Jayanta Kshirsagar and Sapana Kale, "EpiRust - Building ultra large-scale epidemic simulator using Rust", Conf42 Rustlang 2022, September 1 2022. https://www.conf42.com/Rustlang_2022_Jayanta_Kshirsagar_Sapana_Kale_epirust_ultra_largescale_epidemic_simulator
 
 ## Transcript
 

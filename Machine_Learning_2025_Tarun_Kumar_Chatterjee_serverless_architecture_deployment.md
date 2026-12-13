@@ -1,12 +1,16 @@
 # Serverless AI: How Modern Architecture Slashed Costs and Doubled ML Model Deployment Speed
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Tarun Kumar Chatterjee](https://www.conf42.com/speaker_Tarun_Kumar_Chatterjee) (.NET Senior Lead Developer @ Presidio). Page: https://www.conf42.com/Machine_Learning_2025_Tarun_Kumar_Chatterjee_serverless_architecture_deployment
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Tarun Kumar Chatterjee](https://www.conf42.com/speaker_Tarun_Kumar_Chatterjee) (.NET Senior Lead Developer @ Presidio), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Tarun_Kumar_Chatterjee_serverless_architecture_deployment
 
 Video: https://www.youtube.com/watch?v=l96-Wvqy_zI
 
 ## Abstract
 
 Discover how leading enterprises slashed ML costs by 40% while doubling deployment speed using serverless architecture. I'll reveal the exact patterns that transformed AI delivery across industries, with practical steps you can implement immediately.
+
+## How to cite this talk
+
+Tarun Kumar Chatterjee, "Serverless AI: How Modern Architecture Slashed Costs and Doubled ML Model Deployment Speed", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Tarun_Kumar_Chatterjee_serverless_architecture_deployment
 
 ## Transcript
 

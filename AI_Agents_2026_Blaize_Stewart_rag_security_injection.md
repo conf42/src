@@ -1,6 +1,6 @@
 # RAGged and Compromised: Hacking Retrieval-Augmented Generation Systems
 
-A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Blaize Stewart](https://www.conf42.com/speaker_Blaize_Stewart) (AVP, AI and Enterprise Architecture @ GBLI). Page: https://www.conf42.com/AI_Agents_2026_Blaize_Stewart_rag_security_injection
+A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Blaize Stewart](https://www.conf42.com/speaker_Blaize_Stewart) (AVP, AI and Enterprise Architecture @ GBLI), September 24 2026. Page: https://www.conf42.com/AI_Agents_2026_Blaize_Stewart_rag_security_injection
 
 Video: https://www.youtube.com/watch?v=b6gGDN-OtE8
 
@@ -9,6 +9,10 @@ Video: https://www.youtube.com/watch?v=b6gGDN-OtE8
 Retrieval-augmented generation makes AI applications more useful, but it also creates a new security boundary: retrieved content becomes part of the model’s working context. In this session, we will intentionally break a simple RAG application using synthetic data and safe demos. We will look at direct prompt injection, poisoned documents, broken document-level authorization, unsafe tool use, insecure output handling, and data leakage through logging and citations.
 
 Then we will rebuild the app with practical mitigations: identity-aware retrieval, document provenance, ingestion scanning, prompt isolation, source attribution, output validation, scoped tools, human approval for sensitive actions, and automated adversarial tests. The goal is not to scare people away from RAG, but to show how to design RAG apps as real enterprise systems with trust boundaries, policy enforcement, and observable controls.
+
+## How to cite this talk
+
+Blaize Stewart, "RAGged and Compromised: Hacking Retrieval-Augmented Generation Systems", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Blaize_Stewart_rag_security_injection
 
 ## Transcript
 

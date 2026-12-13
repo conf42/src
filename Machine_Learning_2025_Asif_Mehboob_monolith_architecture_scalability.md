@@ -1,12 +1,16 @@
 # Choosing the Right Architecture: Microservices vs. Monolith for Scalability and Efficiency
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Asif Mehboob](https://www.conf42.com/speaker_Asif_Mehboob) (Senior Manager, Software and Business Intelligence Engineering @ Freeport). Page: https://www.conf42.com/Machine_Learning_2025_Asif_Mehboob_monolith_architecture_scalability
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Asif Mehboob](https://www.conf42.com/speaker_Asif_Mehboob) (Senior Manager, Software and Business Intelligence Engineering @ Freeport), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Asif_Mehboob_monolith_architecture_scalability
 
 Video: https://www.youtube.com/watch?v=c2f7oWwWTqE
 
 ## Abstract
 
 Struggling to choose between microservices and monoliths? Discover how to select the best architecture for scalability, performance, and efficiency! Learn the pros, cons, and trade-offs of each to build robust, future-proof apps that match your growth and business needs.
+
+## How to cite this talk
+
+Asif Mehboob, "Choosing the Right Architecture: Microservices vs. Monolith for Scalability and Efficiency", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Asif_Mehboob_monolith_architecture_scalability
 
 ## Transcript
 

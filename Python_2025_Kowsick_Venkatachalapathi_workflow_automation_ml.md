@@ -1,12 +1,16 @@
 # Transforming Workflow Automation: Leveraging AI and ML for Intelligent Decision-Making
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Kowsick Venkatachalapathi](https://www.conf42.com/speaker_Kowsick_Venkatachalapathi) (Vice President of Software Development @ BNY). Page: https://www.conf42.com/Python_2025_Kowsick_Venkatachalapathi_workflow_automation_ml
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Kowsick Venkatachalapathi](https://www.conf42.com/speaker_Kowsick_Venkatachalapathi) (Vice President of Software Development @ BNY), February 6 2025. Page: https://www.conf42.com/Python_2025_Kowsick_Venkatachalapathi_workflow_automation_ml
 
 Video: https://www.youtube.com/watch?v=ocTU94tvX7c
 
 ## Abstract
 
 Discover how AI-driven workflow automation is revolutionizing industries! From reducing human intervention by 50% to boosting decision accuracy to 90%, explore actionable strategies that merge AI, IoT, and robotics for smarter, faster, and more adaptive operations.
+
+## How to cite this talk
+
+Kowsick Venkatachalapathi, "Transforming Workflow Automation: Leveraging AI and ML for Intelligent Decision-Making", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Kowsick_Venkatachalapathi_workflow_automation_ml
 
 ## Transcript
 

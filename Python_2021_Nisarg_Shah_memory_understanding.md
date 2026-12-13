@@ -1,6 +1,6 @@
 # Python Memory Understanding
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Nisarg Shah](https://www.conf42.com/speaker_Nisarg_Shah) (Software Developer Intern @ Fountain9). Page: https://www.conf42.com/Python_2021_Nisarg_Shah_memory_understanding
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Nisarg Shah](https://www.conf42.com/speaker_Nisarg_Shah) (Software Developer Intern @ Fountain9), May 27 2021. Page: https://www.conf42.com/Python_2021_Nisarg_Shah_memory_understanding
 
 Video: https://www.youtube.com/watch?v=K_YGDX5VhUo
 
@@ -19,6 +19,10 @@ We'll have a look at many topics of memory in this talk suck as allocation, de-a
 - The reference counting algorithm scans the reference count. If it finds any reference count equal to equal to zero, then it deallocation the memory for that object. But this algorithm can't detect the circular reference. Also, there are some performance issues and all that. This is where the generational GC algorithm comes into picture.
 
 - The processing is done by TP underscore traverse function. It marks all this temporarily unreachable tag and all that. At the end, all the objects of this unreachable container will be deleted by the algorithm. I would highly recommend you to have a look at the design of the c Python's garbage collector.
+
+## How to cite this talk
+
+Nisarg Shah, "Python Memory Understanding", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Nisarg_Shah_memory_understanding
 
 ## Transcript
 

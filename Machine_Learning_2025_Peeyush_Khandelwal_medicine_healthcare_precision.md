@@ -1,12 +1,16 @@
 # AI in Precision Medicine: Transforming Healthcare Through Data-Driven Intelligence
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Peeyush Khandelwal](https://www.conf42.com/speaker_Peeyush_Khandelwal) (University of Rajasthan). Page: https://www.conf42.com/Machine_Learning_2025_Peeyush_Khandelwal_medicine_healthcare_precision
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Peeyush Khandelwal](https://www.conf42.com/speaker_Peeyush_Khandelwal) (University of Rajasthan), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Peeyush_Khandelwal_medicine_healthcare_precision
 
 Video: https://www.youtube.com/watch?v=bcRbpsh8Ato
 
 ## Abstract
 
 Discover how AI is revolutionizing healthcare with real results - from slashing medication errors to accelerating personalized treatments. See how leading institutions are transforming patient care, streamlining operations, and achieving impressive ROI in this new medical frontier.
+
+## How to cite this talk
+
+Peeyush Khandelwal, "AI in Precision Medicine: Transforming Healthcare Through Data-Driven Intelligence", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Peeyush_Khandelwal_medicine_healthcare_precision
 
 ## Transcript
 

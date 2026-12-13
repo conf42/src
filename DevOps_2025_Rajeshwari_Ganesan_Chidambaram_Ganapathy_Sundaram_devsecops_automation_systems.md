@@ -1,12 +1,16 @@
 # DevSecOps at Scale: Multi-Agent System for Automating Build Failures with LLMs in Large Enterprise IT Ecosystems
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Rajeshwari Ganesan](https://www.conf42.com/speaker_Rajeshwari_Ganesan) (Distinguished Technologist ML/AI @ Infosys) and [Chidambaram Ganapathy Sundaram](https://www.conf42.com/speaker_Chidambaram_Ganapathy_Sundaram) (Architect @ Infosys). Page: https://www.conf42.com/DevOps_2025_Rajeshwari_Ganesan_Chidambaram_Ganapathy_Sundaram_devsecops_automation_systems
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Rajeshwari Ganesan](https://www.conf42.com/speaker_Rajeshwari_Ganesan) (Distinguished Technologist ML/AI @ Infosys) and [Chidambaram Ganapathy Sundaram](https://www.conf42.com/speaker_Chidambaram_Ganapathy_Sundaram) (Architect @ Infosys), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Rajeshwari_Ganesan_Chidambaram_Ganapathy_Sundaram_devsecops_automation_systems
 
 Video: https://www.youtube.com/watch?v=ycJKJloxIxo
 
 ## Abstract
 
 Build failures in large-scale DevSecOps environments cause costly delays. We developed a multi-agent system using LLMs to automate build failure resolution within Infosys, supporting 100+ apps. This led to a 45% reduction in MTTR, 50% less troubleshooting time, and a 40% productivity boost.
+
+## How to cite this talk
+
+Rajeshwari Ganesan and Chidambaram Ganapathy Sundaram, "DevSecOps at Scale: Multi-Agent System for Automating Build Failures with LLMs in Large Enterprise IT Ecosystems", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Rajeshwari_Ganesan_Chidambaram_Ganapathy_Sundaram_devsecops_automation_systems
 
 ## Transcript
 

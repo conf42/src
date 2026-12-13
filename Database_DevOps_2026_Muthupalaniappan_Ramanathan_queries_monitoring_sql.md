@@ -1,6 +1,6 @@
 # Operationalizing Semantic Consistency: A DevOps Framework for Reliable Cross-Engine Analytics
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Muthupalaniappan Ramanathan](https://www.conf42.com/speaker_Muthupalaniappan_Ramanathan) (Senior Software Developer @ Doordash). Page: https://www.conf42.com/Database_DevOps_2026_Muthupalaniappan_Ramanathan_queries_monitoring_sql
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Muthupalaniappan Ramanathan](https://www.conf42.com/speaker_Muthupalaniappan_Ramanathan) (Senior Software Developer @ Doordash), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Muthupalaniappan_Ramanathan_queries_monitoring_sql
 
 Video: https://www.youtube.com/watch?v=Q53T6LsIp_Y
 
@@ -11,6 +11,10 @@ Modern data platforms increasingly depend on multiple query engines to balance p
 This session presents a practical, DevOps-oriented framework for enforcing semantic consistency across heterogeneous analytics systems. By introducing analytical intent as a first-class abstraction, we demonstrate how identical queries can produce divergent results across engines such as Spark, Trino, and Snowflake. We propose a canonical semantic layer that decouples logic from execution, enabling deterministic query translation and validation.
 
 Additionally, we outline CI/CD-integrated validation workflows, semantic testing strategies, and observability patterns that help detect and prevent drift. Attendees will learn how to embed semantic guarantees into data pipelines, improving reproducibility, trust, and operational resilience in modern data platforms.
+
+## How to cite this talk
+
+Muthupalaniappan Ramanathan, "Operationalizing Semantic Consistency: A DevOps Framework for Reliable Cross-Engine Analytics", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Muthupalaniappan_Ramanathan_queries_monitoring_sql
 
 ## Transcript
 

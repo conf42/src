@@ -1,6 +1,6 @@
 # Building a real-time analytics dashboard with Streamlit, Apache Pinot, and Apache Kafka
 
-A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Mark Needham](https://www.conf42.com/speaker_Mark_Needham) (Developer Relations Engineer @ StarTree). Page: https://www.conf42.com/Python_2022_Mark_Needham_realtime_analytics_dashboard_streamlit_apache_pinot_apache_kafka
+A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Mark Needham](https://www.conf42.com/speaker_Mark_Needham) (Developer Relations Engineer @ StarTree), January 27 2022. Page: https://www.conf42.com/Python_2022_Mark_Needham_realtime_analytics_dashboard_streamlit_apache_pinot_apache_kafka
 
 Video: https://www.youtube.com/watch?v=eXg9m2TM0dE
 
@@ -25,6 +25,10 @@ This session is aimed at application developers and data engineers who want to q
 - Streamlit allows users to see changes made by different users. Can ingest rather any python libraries that we want to use. Built a sort of dashboard that we can build. Shows changes and what type of changes they've been making.
 
 - So we had this streamlit API on Wikipedia events. We then connected to Kafka using the Kafka Python driver. And then we were using a pinot Python client to then get the data out. The code used in the demo is all available on this GitHub repository.
+
+## How to cite this talk
+
+Mark Needham, "Building a real-time analytics dashboard with Streamlit, Apache Pinot, and Apache Kafka", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Mark_Needham_realtime_analytics_dashboard_streamlit_apache_pinot_apache_kafka
 
 ## Transcript
 

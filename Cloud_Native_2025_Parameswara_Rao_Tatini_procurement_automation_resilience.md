@@ -1,12 +1,16 @@
 # Cloud-Native AI in Procurement: Automating Sourcing, Reducing Costs, and Enhancing Supply Chain Resilience
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Parameswara Rao Tatini](https://www.conf42.com/speaker_Parameswara_Rao_Tatini) (Master of Technology @ SAP). Page: https://www.conf42.com/Cloud_Native_2025_Parameswara_Rao_Tatini_procurement_automation_resilience
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Parameswara Rao Tatini](https://www.conf42.com/speaker_Parameswara_Rao_Tatini) (Master of Technology @ SAP), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Parameswara_Rao_Tatini_procurement_automation_resilience
 
 Video: https://www.youtube.com/watch?v=fi9zm7NfrQQ
 
 ## Abstract
 
 Discover how cloud-native AI slashes costs, automates sourcing, and predicts disruptions with 85% accuracy. From $3.8M savings to 60% faster contracts, see how AI transforms supply chains into strategic, risk-proof powerhouses.
+
+## How to cite this talk
+
+Parameswara Rao Tatini, "Cloud-Native AI in Procurement: Automating Sourcing, Reducing Costs, and Enhancing Supply Chain Resilience", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Parameswara_Rao_Tatini_procurement_automation_resilience
 
 ## Transcript
 

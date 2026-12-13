@@ -1,12 +1,16 @@
 # Securing the Kubernetes Ecosystem: A Comprehensive Multi-Level Framework
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Thiyagarajan Aramudhan](https://www.conf42.com/speaker_Thiyagarajan_Aramudhan) (Cloud Services Manager @ GM Financial). Page: https://www.conf42.com/DevSecOps_2024_Thiyagarajan_Aramudhan_kubernetes_framework_security
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Thiyagarajan Aramudhan](https://www.conf42.com/speaker_Thiyagarajan_Aramudhan) (Cloud Services Manager @ GM Financial), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Thiyagarajan_Aramudhan_kubernetes_framework_security
 
 Video: https://www.youtube.com/watch?v=WnKxcB9D7Hw
 
 ## Abstract
 
 Explore Kubernetes security on multiple levels: Start with the Infrastructure, using firewalls and patches. Move to the Cluster with RBAC and Calico. Containers with images scan for vulnerabilities. Secure applications with Istio, and ensure code compliance through reviews and Open Policy Agent.
+
+## How to cite this talk
+
+Thiyagarajan Aramudhan, "Securing the Kubernetes Ecosystem: A Comprehensive Multi-Level Framework", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Thiyagarajan_Aramudhan_kubernetes_framework_security
 
 ## Transcript
 

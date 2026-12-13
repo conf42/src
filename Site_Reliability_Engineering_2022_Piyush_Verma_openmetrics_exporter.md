@@ -1,6 +1,6 @@
 # Building Openmetrics Exporter
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Piyush Verma](https://www.conf42.com/speaker_Piyush_Verma) (Founder & CTO @ last9.io). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Piyush_Verma_openmetrics_exporter
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Piyush Verma](https://www.conf42.com/speaker_Piyush_Verma) (Founder & CTO @ last9.io), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Piyush_Verma_openmetrics_exporter
 
 Video: https://www.youtube.com/watch?v=5lrjegQCZUw
 
@@ -19,6 +19,10 @@ The talk is mainly about what you can solve using OME. But it also takes a conci
 - An openmetrics exporter can connect to a cloud source and use it as an engine. It pulls data from Cloudwatch and from PromQL and emits it together. We want to write code once and reuse it as many times as possible. The fundamental principle is about reusability.
 
 - Openmetrics exporter was born at last nine. It allows people to ship reliable software. The first step is building a consolidated metric layer. You can club these metrics together and emit them as unified, homogeneous under the same label set.
+
+## How to cite this talk
+
+Piyush Verma, "Building Openmetrics Exporter", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Piyush_Verma_openmetrics_exporter
 
 ## Transcript
 

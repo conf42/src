@@ -1,12 +1,16 @@
 # Ensuring IT Infrastructure Reliability Through Robust Monitoring and Actionable Alerting
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sanjeev Kumar](https://www.conf42.com/speaker_Sanjeev_Kumar) (DevOps Specialist @ Delta Dental Insurance). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sanjeev_Kumar_monitoring_alerting
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sanjeev Kumar](https://www.conf42.com/speaker_Sanjeev_Kumar) (DevOps Specialist @ Delta Dental Insurance), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sanjeev_Kumar_monitoring_alerting
 
 Video: https://www.youtube.com/watch?v=B5hBWUTyGYo
 
 ## Abstract
 
 Learn how robust monitoring and actionable alerting drive system reliability. Discover best practices, essential metrics, and real-world tools that reduce downtime, prevent alert fatigue, and keep systems running smoothly. Master the art of detecting issues before they impact users!
+
+## How to cite this talk
+
+Sanjeev Kumar, "Ensuring IT Infrastructure Reliability Through Robust Monitoring and Actionable Alerting", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sanjeev_Kumar_monitoring_alerting
 
 ## Transcript
 

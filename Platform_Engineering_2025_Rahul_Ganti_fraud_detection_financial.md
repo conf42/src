@@ -1,12 +1,16 @@
 # Building Resilient AI Platforms: Engineering Financial Fraud Detection at Scale
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Rahul Ganti](https://www.conf42.com/speaker_Rahul_Ganti) (Financial Institution). Page: https://www.conf42.com/Platform_Engineering_2025_Rahul_Ganti_fraud_detection_financial
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Rahul Ganti](https://www.conf42.com/speaker_Rahul_Ganti) (Financial Institution), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Rahul_Ganti_fraud_detection_financial
 
 Video: https://www.youtube.com/watch?v=bC_CVJOvmpE
 
 ## Abstract
 
 Build AI platforms that catch fraudsters in milliseconds! Learn how we engineered systems processing millions of transactions daily with 85% better fraud detection. From federated learning to multi-cloud orchestration—real patterns for high-stakes AI at scale.
+
+## How to cite this talk
+
+Rahul Ganti, "Building Resilient AI Platforms: Engineering Financial Fraud Detection at Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Rahul_Ganti_fraud_detection_financial
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Let your Kubernetes environment flourish with just the right amount of resources
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Eli Birger](https://www.conf42.com/speaker_Eli_Birger) (Co-Founder & CTO @ PerfectScale) and [Amir Banet](https://www.conf42.com/speaker_Amir_Banet) (Co-Founder & CEO @ PerfectScale). Page: https://www.conf42.com/DevSecOps_2022_Eli_Birger_Amir_Banet_kubernetes_environment_flourish_resources
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Eli Birger](https://www.conf42.com/speaker_Eli_Birger) (Co-Founder & CTO @ PerfectScale) and [Amir Banet](https://www.conf42.com/speaker_Amir_Banet) (Co-Founder & CEO @ PerfectScale), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Eli_Birger_Amir_Banet_kubernetes_environment_flourish_resources
 
 Video: https://www.youtube.com/watch?v=pW2gw_F1Wqo
 
@@ -15,6 +15,10 @@ Keeping K8s environments optimized is a complex and time consuming task that onl
 - We need to provision as few resources as possible, but without compromising our performance. The request should guarantee enough resources for a proper operation and limit should protect our nodes from overutilization. Switching from data to actionable intelligence will streamline the decision making process.
 
 - Perfect scale approach can help with right sizing kubernetes. We detected 131 different resilience issues related to the missing or misconfigured resources. Those recommendations are combined into a convenient YaML file that you can use to fix the problem.
+
+## How to cite this talk
+
+Eli Birger and Amir Banet, "Let your Kubernetes environment flourish with just the right amount of resources", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Eli_Birger_Amir_Banet_kubernetes_environment_flourish_resources
 
 ## Transcript
 

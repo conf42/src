@@ -1,6 +1,6 @@
 # String Comparison In Real Life
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Naomi Kriger](https://www.conf42.com/speaker_Naomi_Kriger) (Software Developer @ Behalf). Page: https://www.conf42.com/Python_2021_Naomi_Kriger_data_string_matching
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Naomi Kriger](https://www.conf42.com/speaker_Naomi_Kriger) (Software Developer @ Behalf), May 27 2021. Page: https://www.conf42.com/Python_2021_Naomi_Kriger_data_string_matching
 
 Video: https://www.youtube.com/watch?v=mAs-l0L90k0
 
@@ -37,6 +37,10 @@ By the end of the talk, you should have a good basis to start comparing texts ef
 - Fuzzywazi produces similarity scores on scale of zero to 100 for pairs of strings. It also has tolerance for what we would call as typos, which is minor changes in the strings. Another thing about fuzzywazi is that it simplifies the data preprocessing step for us.
 
 - Today we learn about two python libraries. The first is called jellyfish and the second is called fuzzywazi. If you have any questions, comments, or simply want to keep in touch, I invite you to reach out to me using my LinkedIn profile. That's all for today.
+
+## How to cite this talk
+
+Naomi Kriger, "String Comparison In Real Life", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Naomi_Kriger_data_string_matching
 
 ## Transcript
 

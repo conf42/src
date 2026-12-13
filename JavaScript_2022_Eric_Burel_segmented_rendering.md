@@ -1,6 +1,6 @@
 # Treat your users right with segmented rendering
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Eric Burel](https://www.conf42.com/speaker_Eric_Burel) (Computer Science Engineer @ LBKE - Vulcan). Page: https://www.conf42.com/JavaScript_2022_Eric_Burel_segmented_rendering
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Eric Burel](https://www.conf42.com/speaker_Eric_Burel) (Computer Science Engineer @ LBKE - Vulcan), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Eric_Burel_segmented_rendering
 
 Video: https://www.youtube.com/watch?v=jay495FvTCk
 
@@ -31,6 +31,10 @@ Based on this corrected definition of SSR, I'll show you how you can solve the "
 - Segmented rendering will be translated as edge personalized at the costs level. Because it happens at the edge. The idea is that the personalized is very fast and because it happens near the end users. This is typically useful if you have a global company.
 
 - Nextjs 13 changes the way next JS server side rendering is structured. Segmented rendering is about avoiding to call those functions when it's not needed. In the future we will have a unified API that encompasses static, perrequest and everything in between.
+
+## How to cite this talk
+
+Eric Burel, "Treat your users right with segmented rendering", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Eric_Burel_segmented_rendering
 
 ## Transcript
 

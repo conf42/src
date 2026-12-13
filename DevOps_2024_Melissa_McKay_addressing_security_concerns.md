@@ -1,6 +1,6 @@
 # Addressing Security Concerns in Every Stage of the Software Supply Chain
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Melissa McKay](https://www.conf42.com/speaker_Melissa_McKay) (Developer Advocate @ JFrog). Page: https://www.conf42.com/DevOps_2024_Melissa_McKay_addressing_security_concerns
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Melissa McKay](https://www.conf42.com/speaker_Melissa_McKay) (Developer Advocate @ JFrog), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Melissa_McKay_addressing_security_concerns
 
 Video: https://www.youtube.com/watch?v=tFC_xKIyB7g
 
@@ -32,6 +32,10 @@ Over 80% of code used in enterprise applications comes from open source dependen
 - In 2022, cystic puts out this report every year. Out of 3 million containers they were observing, 76% were run as root. There's now 83%. Is there any hope? Let's talk about some solutions.
 
 - Don't rely solely on public repos. Save every artifact that you need for your builds in a local artifact management system. Manage permissions so important. New vulnerabilities are discovered all of the time. It's important to stay up with the latest.
+
+## How to cite this talk
+
+Melissa McKay, "Addressing Security Concerns in Every Stage of the Software Supply Chain", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Melissa_McKay_addressing_security_concerns
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Production MLOps in Finance: Scaling AI Systems for High-Volume Transaction Processing
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Naresh Karri](https://www.conf42.com/speaker_Naresh_Karri) (Group Product Manager - Money Platform @ Intuit). Page: https://www.conf42.com/MLOps_2025_Naresh_Karri_production_mlops_finance
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Naresh Karri](https://www.conf42.com/speaker_Naresh_Karri) (Group Product Manager - Money Platform @ Intuit), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Naresh_Karri_production_mlops_finance
 
 Video: https://www.youtube.com/watch?v=FxFGlyEdHeo
 
 ## Abstract
 
 Financial ML systems crash and burn when they hit production scale. Learn battle-tested MLOps strategies that keep fraud detection models alive under extreme load, handle model drift in compliance-heavy environments, and deploy credit systems that regulators actually approve.
+
+## How to cite this talk
+
+Naresh Karri, "Production MLOps in Finance: Scaling AI Systems for High-Volume Transaction Processing", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Naresh_Karri_production_mlops_finance
 
 ## Transcript
 

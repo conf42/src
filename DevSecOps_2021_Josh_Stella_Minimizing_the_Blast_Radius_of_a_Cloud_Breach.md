@@ -1,6 +1,6 @@
 # Minimizing the Blast Radius of a Cloud Breach
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Josh Stella](https://www.conf42.com/speaker_Josh_Stella) (CEO & CTO @ Fugue). Page: https://www.conf42.com/DevSecOps_2021_Josh_Stella_Minimizing_the_Blast_Radius_of_a_Cloud_Breach
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Josh Stella](https://www.conf42.com/speaker_Josh_Stella) (CEO & CTO @ Fugue), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Josh_Stella_Minimizing_the_Blast_Radius_of_a_Cloud_Breach
 
 Video: https://www.youtube.com/watch?v=ddBbKQHlFpU
 
@@ -42,6 +42,10 @@ You’ll walk away from this session with an understanding of how to:
 - The first thing is understand what you have that's valuable. Understand potential blast radius or potential damage. Segment, segment access segment, important things. And worry about Dev as well. Hackers like getting into Dev.
 
 - Josh Stella: If you want to reach out and talk to me or ask a question or get a conversation going, feel free. Enjoy the rest of your conference and thank you for your time.
+
+## How to cite this talk
+
+Josh Stella, "Minimizing the Blast Radius of a Cloud Breach", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Josh_Stella_Minimizing_the_Blast_Radius_of_a_Cloud_Breach
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # AI-Driven Engineering Quality: How We Use Machine Learning to Predict Delivery Time and Improve Code Reliability
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Tim Markin](https://www.conf42.com/speaker_Tim_Markin) (Technical Product Manager @ GiftHorse). Page: https://www.conf42.com/Machine_Learning_2026_Tim_Markin_feature_stores_management
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Tim Markin](https://www.conf42.com/speaker_Tim_Markin) (Technical Product Manager @ GiftHorse), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Tim_Markin_feature_stores_management
 
 Video: https://www.youtube.com/watch?v=cRKS3K1bOTo
 
 ## Abstract
 
 Shipping breaks when planning is guesswork. I’ll show a production ML system that scores pull requests for risk, estimates delivery time before coding starts, and flags bottlenecks, using repo metadata, AST features, test/CI signals, and LLM-based code smells, fully integrated into CI.
+
+## How to cite this talk
+
+Tim Markin, "AI-Driven Engineering Quality: How We Use Machine Learning to Predict Delivery Time and Improve Code Reliability", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Tim_Markin_feature_stores_management
 
 ## Transcript
 

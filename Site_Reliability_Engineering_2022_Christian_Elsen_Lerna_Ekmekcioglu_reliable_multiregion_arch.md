@@ -1,6 +1,6 @@
 # Optimize end user connectivity for multi-region architectures
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Christian Elsen](https://www.conf42.com/speaker_Christian_Elsen) (Principal Solutions Architect @ AWS) and [Lerna Ekmekcioglu](https://www.conf42.com/speaker_Lerna_Ekmekcioglu) (Senior Solutions Architect @ AWS). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Christian_Elsen_Lerna_Ekmekcioglu_reliable_multiregion_arch
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Christian Elsen](https://www.conf42.com/speaker_Christian_Elsen) (Principal Solutions Architect @ AWS) and [Lerna Ekmekcioglu](https://www.conf42.com/speaker_Lerna_Ekmekcioglu) (Senior Solutions Architect @ AWS), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Christian_Elsen_Lerna_Ekmekcioglu_reliable_multiregion_arch
 
 Video: https://www.youtube.com/watch?v=EyHejt7WUTI
 
@@ -23,6 +23,10 @@ The session is targeted for cloud teams who are looking to build performant and 
 - Next, Chris is going to show a demo on bluegreen deployments for multi region applications. In this demo, we will look at AWS global accelerator for a multi region blue green software deployment scenario. Let's take a look at disaster recovery in multiregion architectures.
 
 - Route 53 application recovery controller routing controls are like a circuit breaker. With this, we can open the circuit breaker for the US east one region and thereby initiate a failover to the US west two region. Consider manual failover mechanisms by using route 53 applications recovery controller as a big red emergency button.
+
+## How to cite this talk
+
+Christian Elsen and Lerna Ekmekcioglu, "Optimize end user connectivity for multi-region architectures", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Christian_Elsen_Lerna_Ekmekcioglu_reliable_multiregion_arch
 
 ## Transcript
 

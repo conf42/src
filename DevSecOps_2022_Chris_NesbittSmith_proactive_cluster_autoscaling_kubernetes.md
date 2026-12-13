@@ -1,6 +1,6 @@
 # Proactive cluster autoscaling in Kubernetes
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Chris Nesbitt-Smith](https://www.conf42.com/speaker_Chris_NesbittSmith) (Consultant @ UK Government). Page: https://www.conf42.com/DevSecOps_2022_Chris_NesbittSmith_proactive_cluster_autoscaling_kubernetes
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Chris Nesbitt-Smith](https://www.conf42.com/speaker_Chris_NesbittSmith) (Consultant @ UK Government), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Chris_NesbittSmith_proactive_cluster_autoscaling_kubernetes
 
 Video: https://www.youtube.com/watch?v=AF2FjGTBRUQ
 
@@ -25,6 +25,10 @@ TL;DR; Scaling nodes in a Kubernetes cluster could take several minutes with the
 - As the traffic builds up, that placeholder quickly becomes evicted and our workload pods become scheduled. Your plan is to always have extra capacity ready and waiting for your workload to require it. You can tune your workload in order to make sure that you're not leaving gaps.
 
 - I've been Chris Nesbittsmith thank you again for joining me today. Like subscribe, whatever the kids do on LinkedIn, GitHub, whatever you can be. Rest assured there'll be little to no spam since I'm much content.
+
+## How to cite this talk
+
+Chris Nesbitt-Smith, "Proactive cluster autoscaling in Kubernetes", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Chris_NesbittSmith_proactive_cluster_autoscaling_kubernetes
 
 ## Transcript
 

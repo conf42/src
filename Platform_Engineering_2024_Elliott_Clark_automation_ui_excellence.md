@@ -1,12 +1,16 @@
 # Building Developer-Driven Platforms: Automation and UI Excellence
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Elliott Clark](https://www.conf42.com/speaker_Elliott_Clark) (CEO @ Batteries Included). Page: https://www.conf42.com/Platform_Engineering_2024_Elliott_Clark_automation_ui_excellence
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Elliott Clark](https://www.conf42.com/speaker_Elliott_Clark) (CEO @ Batteries Included), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Elliott_Clark_automation_ui_excellence
 
 Video: https://www.youtube.com/watch?v=7Q41zlz_8Io
 
 ## Abstract
 
 Unlock the secrets to seamless developer experiences with insights from Facebook/Meta and Cloudera. This session will reveal strategies for intuitive UI design and effective automation, covering tools like deployment pipelines and orchestration frameworks.
+
+## How to cite this talk
+
+Elliott Clark, "Building Developer-Driven Platforms: Automation and UI Excellence", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Elliott_Clark_automation_ui_excellence
 
 ## Transcript
 

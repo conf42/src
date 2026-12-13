@@ -1,12 +1,16 @@
 # Optimizing AEM Performance and User Experience with Single Page Applications in JavaScript
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Bhanu Gogula](https://www.conf42.com/speaker_Bhanu_Gogula) (University of Central Missouri). Page: https://www.conf42.com/JavaScript_2024_Bhanu_Gogula_aem_performance_single_page_app
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Bhanu Gogula](https://www.conf42.com/speaker_Bhanu_Gogula) (University of Central Missouri), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Bhanu_Gogula_aem_performance_single_page_app
 
 Video: https://www.youtube.com/watch?v=SfjRY-Vtc-s
 
 ## Abstract
 
 Unlock the power of JavaScript to automate seamless content migration from Salesforce to AEM Guides! In this talk, you'll learn how to extract data, create dynamic HTML, and clean up your content with real-world code examples. Say goodbye to manual migration headaches and boost your efficiency!
+
+## How to cite this talk
+
+Bhanu Gogula, "Optimizing AEM Performance and User Experience with Single Page Applications in JavaScript", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Bhanu_Gogula_aem_performance_single_page_app
 
 ## Transcript
 

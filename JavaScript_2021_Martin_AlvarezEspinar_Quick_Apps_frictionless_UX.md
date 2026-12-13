@@ -1,6 +1,6 @@
 # Quick Apps: easy coding, frictionless UX
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Martin Alvarez-Espinar](https://www.conf42.com/speaker_Martin_AlvarezEspinar) (Web Standards Manager @ Huawei Technologies). Page: https://www.conf42.com/JavaScript_2021_Martin_AlvarezEspinar_Quick_Apps_frictionless_UX
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Martin Alvarez-Espinar](https://www.conf42.com/speaker_Martin_AlvarezEspinar) (Web Standards Manager @ Huawei Technologies), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Martin_AlvarezEspinar_Quick_Apps_frictionless_UX
 
 Video: https://www.youtube.com/watch?v=R-DoJx6AfOg
 
@@ -13,6 +13,10 @@ Video: https://www.youtube.com/watch?v=R-DoJx6AfOg
 - Quick apps is a new platform to create mini or light apps for Android. These mini apps can help us to create better user experiences for our customers. We are trying to reduce the fragmentation of the market with a common w three c miniapp specification.
 
 - Quickap is a framework that allows you to create a quick app. It uses a domain specific language, something similar to HTML. The two main engines, the JavaScript engine and the rendering engine, are running in separate threads. You can create your user interfaces very quickly and intuitively with prebuilt components.
+
+## How to cite this talk
+
+Martin Alvarez-Espinar, "Quick Apps: easy coding, frictionless UX", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Martin_AlvarezEspinar_Quick_Apps_frictionless_UX
 
 ## Transcript
 

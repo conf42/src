@@ -1,6 +1,6 @@
 # Green IoT: Transforming the World for Sustainability and Smart Living
 
-A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Dr. Anubha Jain](https://www.conf42.com/speaker_Dr_Anubha_Jain) (Director, School of Computer Science & IT @ IIS University). Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Dr_Anubha_Jain_green_sustainability_smart_living
+A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Dr. Anubha Jain](https://www.conf42.com/speaker_Dr_Anubha_Jain) (Director, School of Computer Science & IT @ IIS University), December 14 2023. Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Dr_Anubha_Jain_green_sustainability_smart_living
 
 Video: https://www.youtube.com/watch?v=ArI9QsjGVLs
 
@@ -19,6 +19,10 @@ IoT's growth cost in terms of energy consumption and carbon emissions. Firms mus
 - In future, IoT will be integrating with artificial intelligence to build more intuitive and more smarter solutions. Leading opinion makers think that the future pattern of development will be largely influenced by renewable sources of energy. These are the few points which we can delve for future research for making IoT more greener.
 
 - With this, we come to an end of my presentation, which I usually end by saying this quotation that we should go green. As there is no planet b, we all should put in our own bit, which will definitely be small. Let's all join hands to make this planet greener and safer for our future generations to come.
+
+## How to cite this talk
+
+Dr. Anubha Jain, "Green IoT: Transforming the World for Sustainability and Smart Living", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Dr_Anubha_Jain_green_sustainability_smart_living
 
 ## Transcript
 

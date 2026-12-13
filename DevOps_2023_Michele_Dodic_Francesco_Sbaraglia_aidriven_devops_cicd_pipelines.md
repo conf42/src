@@ -1,6 +1,6 @@
 # AI-driven DevOps CI/CD pipelines
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Michele Dodic](https://www.conf42.com/speaker_Michele_Dodic) (SRE DevOps Specialist @ Accenture) and [Francesco Sbaraglia](https://www.conf42.com/speaker_Francesco_Sbaraglia) (SRE Tech Lead ASG @ Accenture). Page: https://www.conf42.com/DevOps_2023_Michele_Dodic_Francesco_Sbaraglia_aidriven_devops_cicd_pipelines
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Michele Dodic](https://www.conf42.com/speaker_Michele_Dodic) (SRE DevOps Specialist @ Accenture) and [Francesco Sbaraglia](https://www.conf42.com/speaker_Francesco_Sbaraglia) (SRE Tech Lead ASG @ Accenture), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Michele_Dodic_Francesco_Sbaraglia_aidriven_devops_cicd_pipelines
 
 Video: https://www.youtube.com/watch?v=Xi6bZ4tl-Qk
 
@@ -36,6 +36,10 @@ For this session, we have prepared and analyzed several use cases, followed main
 - We're talking about a critical platform that requires endtoend monitoring. We applied AI to all this data in order to create some predictions and derive actionable insights. Start simple and scale fast.
 
 - Well, it seems it's time to close the curtains. I really hope you got something from this session. Until next time. Cheers.
+
+## How to cite this talk
+
+Michele Dodic and Francesco Sbaraglia, "AI-driven DevOps CI/CD pipelines", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Michele_Dodic_Francesco_Sbaraglia_aidriven_devops_cicd_pipelines
 
 ## Transcript
 

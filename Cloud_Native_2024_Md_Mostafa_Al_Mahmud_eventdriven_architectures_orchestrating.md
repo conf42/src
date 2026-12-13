@@ -1,6 +1,6 @@
 # Event-Driven Architectures: Orchestrating Cloud Native Workflows
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Md. Mostafa Al Mahmud](https://www.conf42.com/speaker_Md_Mostafa_Al_Mahmud) (Software Engineer @ Brain Station 23). Page: https://www.conf42.com/Cloud_Native_2024_Md_Mostafa_Al_Mahmud_eventdriven_architectures_orchestrating
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Md. Mostafa Al Mahmud](https://www.conf42.com/speaker_Md_Mostafa_Al_Mahmud) (Software Engineer @ Brain Station 23), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Md_Mostafa_Al_Mahmud_eventdriven_architectures_orchestrating
 
 Video: https://www.youtube.com/watch?v=PXiE6AE30nM
 
@@ -29,6 +29,10 @@ Unlock the power of event-driven architectures in the cloud! Join me on a journe
 - State functions allows you to incorporate decision making into your workflows. In the human integration can even integrate human integration. Mappyset empowers us to process collections of items in the parallel using lambda functions. It works with Mapistet.
 
 - Event storming helps us visually map out a system behavior. Best practice is the OHS, I mean shared language for communication. Some scenarios require a guaranteed order for events to be processed correctly. Here are some helpful resources to keep your planning journey on event event architectures going.
+
+## How to cite this talk
+
+Md. Mostafa Al Mahmud, "Event-Driven Architectures: Orchestrating Cloud Native Workflows", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Md_Mostafa_Al_Mahmud_eventdriven_architectures_orchestrating
 
 ## Transcript
 

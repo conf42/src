@@ -1,12 +1,16 @@
 # Python + UX Teams: Supporting Research and Innovation Smartly
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Liv McFarlin](https://www.conf42.com/speaker_Liv_McFarlin) (Principal UX Architect @ Wheels). Page: https://www.conf42.com/Python_2025_Liv_McFarlin_python_ux_innovation
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Liv McFarlin](https://www.conf42.com/speaker_Liv_McFarlin) (Principal UX Architect @ Wheels), February 6 2025. Page: https://www.conf42.com/Python_2025_Liv_McFarlin_python_ux_innovation
 
 Video: https://www.youtube.com/watch?v=3HN5_EPdnV0
 
 ## Abstract
 
 Python skills aren't just for engineers--it's a powerful ally for UX teams, too. At Wheels, we've integrated python into our workflows to better support product development and innovation. This talk will discuss how the UX team uses python to enable better research, prototyping, and collaboration.
+
+## How to cite this talk
+
+Liv McFarlin, "Python + UX Teams: Supporting Research and Innovation Smartly", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Liv_McFarlin_python_ux_innovation
 
 ## Transcript
 

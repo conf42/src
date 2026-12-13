@@ -1,12 +1,16 @@
 # Scaling Reinforcement Learning with Human Feedback in Distributed Cloud Systems
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Jyotirmoy Sundi](https://www.conf42.com/speaker_Jyotirmoy_Sundi) (Co-Founder & CTO @ Votal.ai). Page: https://www.conf42.com/Kube_Native_2025_Jyotirmoy_Sundi_reinforcement_learning_distributed
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Jyotirmoy Sundi](https://www.conf42.com/speaker_Jyotirmoy_Sundi) (Co-Founder & CTO @ Votal.ai), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Jyotirmoy_Sundi_reinforcement_learning_distributed
 
 Video: https://www.youtube.com/watch?v=IniG11g2KeU
 
 ## Abstract
 
 Discover how Reinforcement Learning and Human Feedback are powering the next wave of intelligent, distributed systems. From aligning large language models to scaling agents across the cloud, this talk delivers real-world strategies for building adaptive, production-grade AI.
+
+## How to cite this talk
+
+Jyotirmoy Sundi, "Scaling Reinforcement Learning with Human Feedback in Distributed Cloud Systems", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Jyotirmoy_Sundi_reinforcement_learning_distributed
 
 ## Transcript
 

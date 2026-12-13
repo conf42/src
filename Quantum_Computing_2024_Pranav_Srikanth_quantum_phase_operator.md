@@ -1,6 +1,6 @@
 # The Elusive Phase Operator: Unraveling Quantum Mysteries
 
-A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Pranav Srikanth](https://www.conf42.com/speaker_Pranav_Srikanth) (Co-Founder @ QuGain Quantum Technologies). Page: https://www.conf42.com/Quantum_Computing_2024_Pranav_Srikanth_quantum_phase_operator
+A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Pranav Srikanth](https://www.conf42.com/speaker_Pranav_Srikanth) (Co-Founder @ QuGain Quantum Technologies), June 27 2024. Page: https://www.conf42.com/Quantum_Computing_2024_Pranav_Srikanth_quantum_phase_operator
 
 Video: https://www.youtube.com/watch?v=x2s0THeqm38
 
@@ -19,6 +19,10 @@ The elusive phase operator for oscillators has puzzled scientists since quantum 
 - A perfect phase operator satisfying all the desired criteria is still eluding us. To determine the effectiveness of any proposed phase operator, it is important to consider certain desired properties. Meeting these criteria is crucial for the phase operator to be physically meaningful and mathematically consistent.
 
 - The journey to define a phase operator for quantum harmonic oscillators has been both challenging and enlightening. Many open questions remain, particularly regarding the extension of these concepts to more complex quantum systems. Future research will likely focus on resolving these issues and exploring new applications in emerging quantum technologies.
+
+## How to cite this talk
+
+Pranav Srikanth, "The Elusive Phase Operator: Unraveling Quantum Mysteries", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Pranav_Srikanth_quantum_phase_operator
 
 ## Transcript
 

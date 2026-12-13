@@ -1,12 +1,16 @@
 # Cloud-Native MDM: Kubernetes Orchestration for Enterprise Data Quality at Scale
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Rahul Ameria](https://www.conf42.com/speaker_Rahul_Ameria) (Data Analyst @ Meta Platforms). Page: https://www.conf42.com/Kube_Native_2025_Rahul_Ameria_mdm_quality_orchestration
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Rahul Ameria](https://www.conf42.com/speaker_Rahul_Ameria) (Data Analyst @ Meta Platforms), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Rahul_Ameria_mdm_quality_orchestration
 
 Video: https://www.youtube.com/watch?v=l7N532UDDck
 
 ## Abstract
 
 Transform your enterprise data chaos into Kubernetes-powered excellence! Learn how cloud-native MDM leverages K8s orchestration, Helm charts & microservices to achieve 99.9% uptime while processing millions of records. Real-world patterns for stateful data services at scale.
+
+## How to cite this talk
+
+Rahul Ameria, "Cloud-Native MDM: Kubernetes Orchestration for Enterprise Data Quality at Scale", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Rahul_Ameria_mdm_quality_orchestration
 
 ## Transcript
 

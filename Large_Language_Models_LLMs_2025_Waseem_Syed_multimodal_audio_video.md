@@ -1,12 +1,16 @@
 # LLM-Enhanced Multimodal AI: Revolutionizing Audio & Video Interaction Technologies
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Waseem Syed](https://www.conf42.com/speaker_Waseem_Syed) (Senior Staff Software Engineer). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Waseem_Syed_multimodal_audio_video
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Waseem Syed](https://www.conf42.com/speaker_Waseem_Syed) (Senior Staff Software Engineer), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Waseem_Syed_multimodal_audio_video
 
 Video: https://www.youtube.com/watch?v=03HizoTNHmM
 
 ## Abstract
 
 Discover how LLM-enhanced AI revolutionizes audio/video media, boosting engagement with advanced speaker diarization and topic segmentation. Experience precise navigation and personalized content through sophisticated multimodal technologies to enhance user engagement and accessibility.
+
+## How to cite this talk
+
+Waseem Syed, "LLM-Enhanced Multimodal AI: Revolutionizing Audio & Video Interaction Technologies", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Waseem_Syed_multimodal_audio_video
 
 ## Transcript
 

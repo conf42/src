@@ -1,6 +1,6 @@
 # Secure coding in iOS
 
-A talk at [Conf42 Mobile 2022](https://www.conf42.com/mobile2022) by [Julio Cesar Fernandez Munoz](https://www.conf42.com/speaker_Julio_Cesar_Fernandez_Munoz) (Swift Developer Evangelist & Podcaster @ Apple Coding Academy). Page: https://www.conf42.com/Mobile_2022_Julio_Cesar_Fernandez_Munoz_secure_coding
+A talk at [Conf42 Mobile 2022](https://www.conf42.com/mobile2022) by [Julio Cesar Fernandez Munoz](https://www.conf42.com/speaker_Julio_Cesar_Fernandez_Munoz) (Swift Developer Evangelist & Podcaster @ Apple Coding Academy), February 17 2022. Page: https://www.conf42.com/Mobile_2022_Julio_Cesar_Fernandez_Munoz_secure_coding
 
 Video: https://www.youtube.com/watch?v=9TMor_Yqypw
 
@@ -37,6 +37,10 @@ In this talk, we will learn more about how iOS security works and how to improve
 - Next step, we are trying to make encryption, okay. AES 2056 GCM encryption. It requires two keys, a cryptographic key as well as an encryption authentication data. GCM can take full advantage of parallel processing if we have many threads.
 
 - Next step, swiftui code security best practices. Try not to show any sensitive data when your app goes to background. Avoid backup copies of key files. Being responsible for security, data and good development practice will make our developments better and more efficient.
+
+## How to cite this talk
+
+Julio Cesar Fernandez Munoz, "Secure coding in iOS", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Julio_Cesar_Fernandez_Munoz_secure_coding
 
 ## Transcript
 

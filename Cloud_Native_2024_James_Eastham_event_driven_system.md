@@ -1,6 +1,6 @@
 # So You Want To Build An Event Driven System?
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [James Eastham](https://www.conf42.com/speaker_James_Eastham) (Senior Cloud Consultant @ AWS). Page: https://www.conf42.com/Cloud_Native_2024_James_Eastham_event_driven_system
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [James Eastham](https://www.conf42.com/speaker_James_Eastham) (Senior Cloud Consultant @ AWS), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_James_Eastham_event_driven_system
 
 Video: https://www.youtube.com/watch?v=rD-Q-U_X5EA
 
@@ -25,6 +25,10 @@ The term event-driven is becoming ubiquitous in modern software development, but
 - An example of an eventually consistent transaction. All the different services in your system will converge on the same view of the world. Eventually consistency is one of the trade offs you make when you build eventor and systems. You simply need to embrace it and architect for it correctly.
 
 - The crux of your business logic happens using events asynchronously. Commands are typically at the boundaries of your system, where it interacts with the external world API request coming in. Don't try to make your entire system driven by events, start small.
+
+## How to cite this talk
+
+James Eastham, "So You Want To Build An Event Driven System?", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_James_Eastham_event_driven_system
 
 ## Transcript
 

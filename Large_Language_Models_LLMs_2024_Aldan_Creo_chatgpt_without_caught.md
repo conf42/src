@@ -1,6 +1,6 @@
 # How to use ChatGPT without getting caught
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Aldan Creo](https://www.conf42.com/speaker_Aldan_Creo) (Technology Research Specialist @ Accenture). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Aldan_Creo_chatgpt_without_caught
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Aldan Creo](https://www.conf42.com/speaker_Aldan_Creo) (Technology Research Specialist @ Accenture), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Aldan_Creo_chatgpt_without_caught
 
 Video: https://www.youtube.com/watch?v=IZSGBQd702A
 
@@ -25,6 +25,10 @@ Explore the detection of AI-generated text! Learn from scratch how AI text gener
 - Deeper. write allows you to just select what you want us, your rewritten version interactively. Also, it's nice to use the active voice. Don't let the system choose for you. If you tell the system everything that you want and are very specific, it will pick up that way.
 
 - But I'd love to leave you with something which is a QR code to rate the session. If you could give me some positive feedback, I really appreciate it. And if you have things that you think that I could improve, that's also very helpful.
+
+## How to cite this talk
+
+Aldan Creo, "How to use ChatGPT without getting caught", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Aldan_Creo_chatgpt_without_caught
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Role of Quality Engineers in SRE
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Reuben Rajan George](https://www.conf42.com/speaker_Reuben_Rajan_George) (Cloud Reliability Architect @ Accenture). Page: https://www.conf42.com/Chaos_Engineering_2021_Reuben_Rajan_George_sre_quality_engineers
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Reuben Rajan George](https://www.conf42.com/speaker_Reuben_Rajan_George) (Cloud Reliability Architect @ Accenture), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Reuben_Rajan_George_sre_quality_engineers
 
 Video: https://www.youtube.com/watch?v=urCJ53iqGSM
 
@@ -25,6 +25,10 @@ This talk would cover the following points:
 -  Continuous performance optimization is to automatically configure applications, runtimes, databases, cloud environments individually. Quality engineers will also be evolved in determining potential single points of failures and fault modes. There are cost benefits to any sort of performance optimization.
 
 - So that's all I has for today. You are free to ping me on LinkedIn with my name, Ruben Rajan George, or on Twitter. See you later.
+
+## How to cite this talk
+
+Reuben Rajan George, "Role of Quality Engineers in SRE", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Reuben_Rajan_George_sre_quality_engineers
 
 ## Transcript
 

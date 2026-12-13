@@ -1,6 +1,6 @@
 # AI Systems Are Distributed Systems Now
 
-A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Princewill Kalio](https://www.conf42.com/speaker_Princewill_Kalio) (Senior Software Engineer @ Dockie). Page: https://www.conf42.com/Observability_2026_Princewill_Kalio_llms_rag_distributedsystems
+A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Princewill Kalio](https://www.conf42.com/speaker_Princewill_Kalio) (Senior Software Engineer @ Dockie), September 10 2026. Page: https://www.conf42.com/Observability_2026_Princewill_Kalio_llms_rag_distributedsystems
 
 Video: https://www.youtube.com/watch?v=LrKiXKhgf6c
 
@@ -13,6 +13,10 @@ This talk explores how to apply distributed systems principles to AI application
 We will also discuss the growing role of automated evaluation pipelines in production AI systems. These systems continuously measure hallucinations, groundedness, and regression in model behavior, providing the reliability layer that modern AI infrastructure needs.
 
 Attendees will leave with a clear architecture for building observable AI systems, practical instrumentation strategies, and a deeper understanding of why the future of AI engineering looks much more like distributed systems than prompt engineering.
+
+## How to cite this talk
+
+Princewill Kalio, "AI Systems Are Distributed Systems Now", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Princewill_Kalio_llms_rag_distributedsystems
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Building Resilient AI Platforms at Scale: Engineering Infrastructure for Real-Time Computer Vision Deployments
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Manoj Sai Jayakannan](https://www.conf42.com/speaker_Manoj_Sai_Jayakannan) (George Mason University). Page: https://www.conf42.com/Platform_Engineering_2025_Manoj_Sai_Jayakannan_vision_computer_deployments
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Manoj Sai Jayakannan](https://www.conf42.com/speaker_Manoj_Sai_Jayakannan) (George Mason University), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Manoj_Sai_Jayakannan_vision_computer_deployments
 
 Video: https://www.youtube.com/watch?v=s35rksKHhyI
 
 ## Abstract
 
 Tired of ML deployments Discover how we engineered a self-healing AI platform handling massive scale with zero downtime. GPU orchestration, automated rollbacks, and bulletproof monitoring - the complete playbook for platform engineers who want to sleep at night.
+
+## How to cite this talk
+
+Manoj Sai Jayakannan, "Building Resilient AI Platforms at Scale: Engineering Infrastructure for Real-Time Computer Vision Deployments", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Manoj_Sai_Jayakannan_vision_computer_deployments
 
 ## Transcript
 

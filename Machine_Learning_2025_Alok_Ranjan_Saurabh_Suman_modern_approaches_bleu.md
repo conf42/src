@@ -1,12 +1,16 @@
 # Beyond BLEU and ROUGE — Modern Approaches to Evaluating LLMs and AI Systems
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Alok Ranjan](https://www.conf42.com/speaker_Alok_Ranjan) (Engineering Manager @ Dropbox) and [Saurabh Suman](https://www.conf42.com/speaker_Saurabh_Suman) (Instructional Student Assistant @ San José State University). Page: https://www.conf42.com/Machine_Learning_2025_Alok_Ranjan_Saurabh_Suman_modern_approaches_bleu
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Alok Ranjan](https://www.conf42.com/speaker_Alok_Ranjan) (Engineering Manager @ Dropbox) and [Saurabh Suman](https://www.conf42.com/speaker_Saurabh_Suman) (Instructional Student Assistant @ San José State University), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Alok_Ranjan_Saurabh_Suman_modern_approaches_bleu
 
 Video: https://www.youtube.com/watch?v=Q4iyw1miXaY
 
 ## Abstract
 
 Traditional metrics like BLEU and ROUGE fall short in capturing advanced LLM capabilities. In this talk, discover modern methods—from benchmarks like MMLU and TruthfulQA to real-world evaluations and human-in-the-loop insights—that better assess AI performance. Join us to rethink AI evaluation—now!
+
+## How to cite this talk
+
+Alok Ranjan and Saurabh Suman, "Beyond BLEU and ROUGE — Modern Approaches to Evaluating LLMs and AI Systems", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Alok_Ranjan_Saurabh_Suman_modern_approaches_bleu
 
 ## Transcript
 

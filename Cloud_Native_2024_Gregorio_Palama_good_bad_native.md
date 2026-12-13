@@ -1,6 +1,6 @@
 # The good, the bad, the native
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Gregorio Palama](https://www.conf42.com/speaker_Gregorio_Palama) (Senior Cloud Engineer & DevOps @ Lutech). Page: https://www.conf42.com/Cloud_Native_2024_Gregorio_Palama_good_bad_native
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Gregorio Palama](https://www.conf42.com/speaker_Gregorio_Palama) (Senior Cloud Engineer & DevOps @ Lutech), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Gregorio_Palama_good_bad_native
 
 Video: https://www.youtube.com/watch?v=HMME5H4VH2Y
 
@@ -23,6 +23,10 @@ Come discover my personal journey in the native compilation of a JVM-based appli
 -  native image generates metadata performing static analysis. Some dynamic features require additional configuration. To be sure that everything is collected we have to manually create those metadata and give them to the native image generation.
 
 - Using ralbm native image we have to remember to use the tracing agent. And test the native executable or perform native tests. Everything that we've seen with the demo application using spring is exactly the same and is valid for every microservices framework built with a language on the JVM.
+
+## How to cite this talk
+
+Gregorio Palama, "The good, the bad, the native", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Gregorio_Palama_good_bad_native
 
 ## Transcript
 

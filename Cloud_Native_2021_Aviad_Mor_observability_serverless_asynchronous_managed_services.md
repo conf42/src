@@ -1,6 +1,6 @@
 # Observability across serverless asynchronous managed services
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Aviad Mor](https://www.conf42.com/speaker_Aviad_Mor) (CTO @ Lumigo). Page: https://www.conf42.com/Cloud_Native_2021_Aviad_Mor_observability_serverless_asynchronous_managed_services
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Aviad Mor](https://www.conf42.com/speaker_Aviad_Mor) (CTO @ Lumigo), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Aviad_Mor_observability_serverless_asynchronous_managed_services
 
 Video: https://www.youtube.com/watch?v=KllUCYd9QPA
 
@@ -33,6 +33,10 @@ Let’s have an async observability discussion, to be continued on Discord.
 - So now let's talk about option number two, homebrewed solutions. These solutions are the ability to add to your own code different data points. In the end this will allow you to correlate all that information on your own.
 
 - Third option is serverless monitoring platforms. These are SaaS platforms focused on these kinds of solutions. Instead of doing all of this on your own, you get it just integrating to these platforms. It automates the distributed tracing.
+
+## How to cite this talk
+
+Aviad Mor, "Observability across serverless asynchronous managed services", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Aviad_Mor_observability_serverless_asynchronous_managed_services
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Designing Staging Environments: A Blueprint for Pre-production
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Lucas da Costa](https://www.conf42.com/speaker_Lucas_da_Costa) (Founder, Engineer, and Published Author @ Ergomake). Page: https://www.conf42.com/Cloud_Native_2023_Lucas_da_Costa_staging_environments_blueprint_preproduction
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Lucas da Costa](https://www.conf42.com/speaker_Lucas_da_Costa) (Founder, Engineer, and Published Author @ Ergomake), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Lucas_da_Costa_staging_environments_blueprint_preproduction
 
 Video: https://www.youtube.com/watch?v=mcsXn-mWvjk
 
@@ -16,6 +16,10 @@ From setting up stable pre-production environments to nailing testing, managing 
 - Most people use staging for three reasons. The first is to ensure that features match specs. The second is to perform representative tasks and catch bugs before they get to preproduction. The third is for sharing context among technical and non technical team members. But there are better ways to get all of these benefits than what we currently do.
 
 - It is important to allocate a resource pool for teams that not only prevents you from worrying about excessive costs, but also empowers the team to use the resources. Depending on what you're doing, you can have lighter weight environments, like when developing or validating the product. For testing, infrastructure equivalents is important.
+
+## How to cite this talk
+
+Lucas da Costa, "Designing Staging Environments: A Blueprint for Pre-production", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Lucas_da_Costa_staging_environments_blueprint_preproduction
 
 ## Transcript
 

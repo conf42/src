@@ -1,6 +1,6 @@
 # Build ML Enhanced Event Streaming Apps with Python Microservices
 
-A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Principal Developer Advocate @ StreamNative) and [David Kjerrumgaard](https://www.conf42.com/speaker_David_Kjerrumgaard) (Developer Advocate @ StreamNative). Page: https://www.conf42.com/Python_2023_Tim_Spann_David_Kjerrumgaard_ml_enhanced_event_streaming_apps_microservices
+A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Principal Developer Advocate @ StreamNative) and [David Kjerrumgaard](https://www.conf42.com/speaker_David_Kjerrumgaard) (Developer Advocate @ StreamNative), March 9 2023. Page: https://www.conf42.com/Python_2023_Tim_Spann_David_Kjerrumgaard_ml_enhanced_event_streaming_apps_microservices
 
 Video: https://www.youtube.com/watch?v=ptjRobC1FSw
 
@@ -25,6 +25,10 @@ The easy way to build and scale machine learning apps.
 - Now we could use a lot of different ways to deploy things. One way is command line and that could be interactive. This could also be done through rest endpoints or through different cloud uis. Great way to communicate between systems. Do that asynchronously and apply ML in different pieces.
 
 - Tim Spann: Nifi is a great way to get data in, apply some machine learning, get data between different systems. New features coming out in the next release that lets you integrate Python and extend Nifi using Python apps.
+
+## How to cite this talk
+
+Tim Spann and David Kjerrumgaard, "Build ML Enhanced Event Streaming Apps with Python Microservices", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Tim_Spann_David_Kjerrumgaard_ml_enhanced_event_streaming_apps_microservices
 
 ## Transcript
 

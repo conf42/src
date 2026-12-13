@@ -1,6 +1,6 @@
 # Secure by Default: Building Confidence in AI-Driven Delivery
 
-A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Dewan Ahmed](https://www.conf42.com/speaker_Dewan_Ahmed) (Principal Developer Advocate @ Harness). Page: https://www.conf42.com/DevSecOps_2025_Dewan_Ahmed_secure_ai_delivery
+A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Dewan Ahmed](https://www.conf42.com/speaker_Dewan_Ahmed) (Principal Developer Advocate @ Harness), December 4 2025. Page: https://www.conf42.com/DevSecOps_2025_Dewan_Ahmed_secure_ai_delivery
 
 Video: https://www.youtube.com/watch?v=1LKjaIYYqPU
 
@@ -11,6 +11,10 @@ The fastest way to break trust in DevSecOps is to automate insecurity at scale. 
 In this keynote, Dewan Ahmed will challenge the audience to look beyond vulnerability scanners and compliance gates. He will share a vision for intelligent security by design, where native intelligence within the delivery platform detects not only vulnerable code but risky delivery behavior such as misconfigured environments, suspicious artifact provenance, and drift between source and runtime.
 
 You will walk away with a framework for balancing automation with human oversight and examples from Harness’ work on building verifiable, auditable, AI-native delivery systems. In the new world of DevSecOps, safety is not a step; it is an outcome we continuously learn to improve.
+
+## How to cite this talk
+
+Dewan Ahmed, "Secure by Default: Building Confidence in AI-Driven Delivery", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Dewan_Ahmed_secure_ai_delivery
 
 ## Transcript
 

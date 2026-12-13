@@ -1,6 +1,6 @@
 # Designing a Robust Architecture for Seamless and Efficient Migration from On-Premises Infrastructure to Azure Cloud
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Harikrishna Madathala](https://www.conf42.com/speaker_Harikrishna_Madathala) (Senior Customer Engineer @ Microsoft). Page: https://www.conf42.com/Python_2025_Harikrishna_Madathala_migration_onpremises_azure
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Harikrishna Madathala](https://www.conf42.com/speaker_Harikrishna_Madathala) (Senior Customer Engineer @ Microsoft), February 6 2025. Page: https://www.conf42.com/Python_2025_Harikrishna_Madathala_migration_onpremises_azure
 
 Video: https://www.youtube.com/watch?v=WZeYOj9cerA
 
@@ -11,6 +11,10 @@ In today’s digital era, migrating on-premises infrastructure to the cloud has 
 This presentation, "Designing a Robust Architecture for Seamless and Efficient Migration from On-Premises Infrastructure to Azure Cloud," explores key considerations for creating a migration strategy that balances performance, security, and cost-efficiency. We will delve into Microsoft’s Cloud Adoption Framework (CAF), a structured methodology that guides organizations through planning, readiness, adoption, and optimization phases. Additionally, we will highlight the Azure tools—such as Azure Migrate, Azure Site Recovery, Azure Database Migration Service, and Azure Security Center—that support the migration process by automating tasks, enhancing security, and ensuring business continuity.
 
 By the end of the session, participants will gain actionable insights into designing a robust architecture that not only simplifies migration but also prepares their organizations for the dynamic, cloud-driven future. This presentation is suitable for IT professionals, cloud architects, and decision-makers involved in cloud adoption and migration initiatives.
+
+## How to cite this talk
+
+Harikrishna Madathala, "Designing a Robust Architecture for Seamless and Efficient Migration from On-Premises Infrastructure to Azure Cloud", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Harikrishna_Madathala_migration_onpremises_azure
 
 ## Transcript
 

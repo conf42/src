@@ -1,12 +1,16 @@
 # Hallucination by Design: How Embedding Models Misunderstand Language
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Ritesh Modi](https://www.conf42.com/speaker_Ritesh_Modi) (Principal AI Engineer @ Microsoft). Page: https://www.conf42.com/Machine_Learning_2025_Ritesh_Modi_embedding_models_language
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Ritesh Modi](https://www.conf42.com/speaker_Ritesh_Modi) (Principal AI Engineer @ Microsoft), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Ritesh_Modi_embedding_models_language
 
 Video: https://www.youtube.com/watch?v=tzk4sQD-l3U
 
 ## Abstract
 
 Join me to discover how embedding models misunderstand human language. I'll reveal test results where models think "take medication" and "don't take medication" are identical. Learn the patterns and techniques to make GenAI systems more reliable. If you're using LLM's, you can't afford to miss this.
+
+## How to cite this talk
+
+Ritesh Modi, "Hallucination by Design: How Embedding Models Misunderstand Language", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Ritesh_Modi_embedding_models_language
 
 ## Transcript
 

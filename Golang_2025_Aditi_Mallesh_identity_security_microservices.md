@@ -1,12 +1,16 @@
 # Go-Powered Identity Orchestration: Building High-Performance Security Microservices for Multi-Cloud Environments
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Aditi Mallesh](https://www.conf42.com/speaker_Aditi_Mallesh) (Software Engineer @ MIcrosoft). Page: https://www.conf42.com/Golang_2025_Aditi_Mallesh_identity_security_microservices
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Aditi Mallesh](https://www.conf42.com/speaker_Aditi_Mallesh) (Software Engineer @ MIcrosoft), April 3 2025. Page: https://www.conf42.com/Golang_2025_Aditi_Mallesh_identity_security_microservices
 
 Video: https://www.youtube.com/watch?v=NkVnghYhp_Q
 
 ## Abstract
 
 Discover how we built lightning-fast security microservices with Go! Learn practical techniques for handling 1000+ requests/second across multi-cloud environments while slashing latency by 70%. Code examples included—walk away ready to supercharge your own cloud-native security architecture.
+
+## How to cite this talk
+
+Aditi Mallesh, "Go-Powered Identity Orchestration: Building High-Performance Security Microservices for Multi-Cloud Environments", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Aditi_Mallesh_identity_security_microservices
 
 ## Transcript
 

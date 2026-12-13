@@ -1,12 +1,16 @@
 # Dynamic Rebranding in DITA: Scaling Content for Co-Branded Experiences
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Rakesh Konda](https://www.conf42.com/speaker_Rakesh_Konda) (Engineering Team Lead @ RingCentral). Page: https://www.conf42.com/Machine_Learning_2025_Rakesh_Konda_dynamic_rebranding_dita
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Rakesh Konda](https://www.conf42.com/speaker_Rakesh_Konda) (Engineering Team Lead @ RingCentral), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Rakesh_Konda_dynamic_rebranding_dita
 
 Video: https://www.youtube.com/watch?v=zhvk33VO1mY
 
 ## Abstract
 
 In this talk, I’ll walk through how we architected a single-source, structured documentation system using DITA, AEM Guides, and conditional publishing workflows to power co-branded product documentation for global partners. This includes delivering content across multiple channels—web, PDF, and JSON—while accommodating branding and feature set differences, all without duplicating source content.
+
+## How to cite this talk
+
+Rakesh Konda, "Dynamic Rebranding in DITA: Scaling Content for Co-Branded Experiences", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Rakesh_Konda_dynamic_rebranding_dita
 
 ## Transcript
 

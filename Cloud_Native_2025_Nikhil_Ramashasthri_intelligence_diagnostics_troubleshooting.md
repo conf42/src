@@ -1,12 +1,16 @@
 # AI-Powered Root Cause Analysis: Transforming Problem-Solving with Data-Driven Insights
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Nikhil Ramashasthri](https://www.conf42.com/speaker_Nikhil_Ramashasthri) (Staff Software Engineer @ Turo). Page: https://www.conf42.com/Cloud_Native_2025_Nikhil_Ramashasthri_intelligence_diagnostics_troubleshooting
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Nikhil Ramashasthri](https://www.conf42.com/speaker_Nikhil_Ramashasthri) (Staff Software Engineer @ Turo), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Nikhil_Ramashasthri_intelligence_diagnostics_troubleshooting
 
 Video: https://www.youtube.com/watch?v=MyV0JLQN7w4
 
 ## Abstract
 
 Discover how AI-powered Root Cause Analysis slashes downtime costs by 50%, detects system faults with 99% accuracy, and predicts failures before they happen. Don't miss this game-changing talk on AI's role in next-gen automation and business resilience
+
+## How to cite this talk
+
+Nikhil Ramashasthri, "AI-Powered Root Cause Analysis: Transforming Problem-Solving with Data-Driven Insights", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Nikhil_Ramashasthri_intelligence_diagnostics_troubleshooting
 
 ## Transcript
 

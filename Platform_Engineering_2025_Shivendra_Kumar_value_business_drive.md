@@ -1,12 +1,16 @@
 # Platform-First Forecasting: Engineering Scalable ML Systems That Drive Business Value
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Shivendra Kumar](https://www.conf42.com/speaker_Shivendra_Kumar) (Software Dev Engineer @ Amazon). Page: https://www.conf42.com/Platform_Engineering_2025_Shivendra_Kumar_value_business_drive
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Shivendra Kumar](https://www.conf42.com/speaker_Shivendra_Kumar) (Software Dev Engineer @ Amazon), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Shivendra_Kumar_value_business_drive
 
 Video: https://www.youtube.com/watch?v=aelVxuOUL-8
 
 ## Abstract
 
 Stop building isolated ML models! Learn how Amazon's platform engineering transformed forecasting into $80MM revenue driver. Discover microservices architecture, containerization & API-first design patterns that enable strategic forecast consumption & auto-scaling. Build ML platforms that scale now!
+
+## How to cite this talk
+
+Shivendra Kumar, "Platform-First Forecasting: Engineering Scalable ML Systems That Drive Business Value", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Shivendra_Kumar_value_business_drive
 
 ## Transcript
 

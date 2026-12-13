@@ -1,12 +1,16 @@
 # Unlocking Operational Efficiency & Collaboration in Nonprofits with Salesforce Nonprofit Cloud
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Sekhar Midathana](https://www.conf42.com/speaker_Sekhar_Midathana) (Salesforce Consultant @ Northern Trust Corporation). Page: https://www.conf42.com/Observability_2025_Sekhar_Midathana_salesforce_nonprofits_efficiency
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Sekhar Midathana](https://www.conf42.com/speaker_Sekhar_Midathana) (Salesforce Consultant @ Northern Trust Corporation), June 5 2025. Page: https://www.conf42.com/Observability_2025_Sekhar_Midathana_salesforce_nonprofits_efficiency
 
 Video: https://www.youtube.com/watch?v=WX_RNuA9mas
 
 ## Abstract
 
 Unlock your nonprofit's potential with Salesforce Nonprofit Cloud! Streamline operations, boost collaboration, and enhance fundraising. Automate tasks, centralize data, and gain real-time insights to improve efficiency. Achieve mission success faster with seamless teamwork and data.
+
+## How to cite this talk
+
+Sekhar Midathana, "Unlocking Operational Efficiency & Collaboration in Nonprofits with Salesforce Nonprofit Cloud", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Sekhar_Midathana_salesforce_nonprofits_efficiency
 
 ## Transcript
 

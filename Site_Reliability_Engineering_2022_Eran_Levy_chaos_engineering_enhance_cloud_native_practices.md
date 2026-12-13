@@ -1,6 +1,6 @@
 # On Call Like a King - How do we utilize Chaos Engineering to become better cloud native engineers?
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Eran Levy](https://www.conf42.com/speaker_Eran_Levy) (Director of Engineering @ Cyren). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Eran_Levy_chaos_engineering_enhance_cloud_native_practices
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Eran Levy](https://www.conf42.com/speaker_Eran_Levy) (Director of Engineering @ Cyren), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Eran_Levy_chaos_engineering_enhance_cloud_native_practices
 
 Video: https://www.youtube.com/watch?v=7FvQ1N40k94
 
@@ -26,6 +26,10 @@ In this talk I will share how we got there, what we are doing and how it improve
 - The workshop sessions are composed into three parts. The session starts with a quick introduction and motivation. Make sure that the audience are aligned on the flow and the agenda. The overall session shouldn't be longer than 60 minutes.
 
 - Our oncology being workshop sessions are usually trying to be close to real life production scenarios as possible. By simulating real production scenarios, such real life scenarios enables the engineers to build confidence while taking care of real production incident. The discussions around the incidents is a great place for knowledge sharing.
+
+## How to cite this talk
+
+Eran Levy, "On Call Like a King - How do we utilize Chaos Engineering to become better cloud native engineers?", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Eran_Levy_chaos_engineering_enhance_cloud_native_practices
 
 ## Transcript
 

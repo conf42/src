@@ -1,12 +1,16 @@
 # Serverless AI's Rise: Revolutionizing ML Deployment with Scalability & Cost Efficiency
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Shreya Gupta](https://www.conf42.com/speaker_Shreya_Gupta) (University of Southern California). Page: https://www.conf42.com/Observability_2025_Shreya_Gupta_scalability_efficiency_ml
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Shreya Gupta](https://www.conf42.com/speaker_Shreya_Gupta) (University of Southern California), June 5 2025. Page: https://www.conf42.com/Observability_2025_Shreya_Gupta_scalability_efficiency_ml
 
 Video: https://www.youtube.com/watch?v=HF35ZCP17_I
 
 ## Abstract
 
 Unlock the future of AI with serverless computing! Cut costs, boost scalability, and simplify deployment by eliminating server management. Businesses reduce TCO by 42%, accelerate innovation, and drive efficiency in AI-driven industries. #AI #Serverless #Innovation #Efficiency
+
+## How to cite this talk
+
+Shreya Gupta, "Serverless AI's Rise: Revolutionizing ML Deployment with Scalability & Cost Efficiency", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Shreya_Gupta_scalability_efficiency_ml
 
 ## Transcript
 

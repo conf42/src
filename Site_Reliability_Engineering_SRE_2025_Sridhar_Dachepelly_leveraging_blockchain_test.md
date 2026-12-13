@@ -1,12 +1,16 @@
 # Leveraging Blockchain for Test Data Integrity and Regulatory Compliance in Healthcare, Finance, and Pharmaceuticals
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sridhar Dachepelly](https://www.conf42.com/speaker_Sridhar_Dachepelly) (Senior Principal Software Engineer @ Dell Technologies). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sridhar_Dachepelly_leveraging_blockchain_test
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sridhar Dachepelly](https://www.conf42.com/speaker_Sridhar_Dachepelly) (Senior Principal Software Engineer @ Dell Technologies), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sridhar_Dachepelly_leveraging_blockchain_test
 
 Video: https://www.youtube.com/watch?v=nYlsC0DpEwY
 
 ## Abstract
 
 Unlock the power of blockchain to revolutionize test data integrity and regulatory compliance in healthcare, finance, and pharmaceuticals. Learn how this game-changing technology is slashing compliance costs, preventing data breaches, and ensuring regulatory success across industries. Don’t miss out
+
+## How to cite this talk
+
+Sridhar Dachepelly, "Leveraging Blockchain for Test Data Integrity and Regulatory Compliance in Healthcare, Finance, and Pharmaceuticals", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sridhar_Dachepelly_leveraging_blockchain_test
 
 ## Transcript
 

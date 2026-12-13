@@ -1,6 +1,6 @@
 # Chaos Engineering: When The Network Breaks
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Tammy Bryant (Butow)](https://www.conf42.com/speaker_Tammy_Bryant_Butow) (Principal SRE @ Gremlin). Page: https://www.conf42.com/Chaos_Engineering_2021_Tammy_Bryant_Butow_breaking_network
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Tammy Bryant (Butow)](https://www.conf42.com/speaker_Tammy_Bryant_Butow) (Principal SRE @ Gremlin), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Tammy_Bryant_Butow_breaking_network
 
 Video: https://www.youtube.com/watch?v=vslg-W-ox-k
 
@@ -31,6 +31,10 @@ This talk will share how you can accelerate your understanding of how your netwo
 - The last one that we want to run is a packet loss attack on the cart service. This is definitely another outages situation. What happens here is gremlin is going to abort that attack because it realized there's a problem. But we did learn a lot.
 
 - Gremlin offers free bootcamps to train people in chaos engineering. Use chaos engineering more as a shift left practice. Measure the results of your chaos engineering scenario. Prepare an executive summary of what you learned and what you fixed.
+
+## How to cite this talk
+
+Tammy Bryant (Butow), "Chaos Engineering: When The Network Breaks", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Tammy_Bryant_Butow_breaking_network
 
 ## Transcript
 

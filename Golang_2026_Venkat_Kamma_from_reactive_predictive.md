@@ -1,6 +1,6 @@
 # From Reactive to Predictive: Building an AI-Embedded Project Financial Governance Framework with Go
 
-A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Venkat Kamma](https://www.conf42.com/speaker_Venkat_Kamma) (Senior Oracle Cloud PPM - Solution Architect @ StarGroup Innovations LLC). Page: https://www.conf42.com/Golang_2026_Venkat_Kamma_from_reactive_predictive
+A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Venkat Kamma](https://www.conf42.com/speaker_Venkat_Kamma) (Senior Oracle Cloud PPM - Solution Architect @ StarGroup Innovations LLC), May 21 2026. Page: https://www.conf42.com/Golang_2026_Venkat_Kamma_from_reactive_predictive
 
 Video: https://www.youtube.com/watch?v=CaRathEkzY0
 
@@ -13,6 +13,10 @@ At the core of the framework is a set of high-performance, concurrent Go microse
 The solution integrates five intelligent layers working together within an event-driven architecture. An Allowability Intelligence Engine evaluates transactions before posting to prevent non-compliant costs. A Forecast Drift Learning Engine continuously improves forecast accuracy through historical behavioral pattern modeling. Funding-to-Forecast Intelligence predicts burn-rate risk across multi-award portfolios. A Revenue Leakage Sentinel performs streaming transaction analysis to detect missed billing opportunities in real time. Finally, a Decision Intelligence layer provides scenario modeling and predictive portfolio simulations for executive planning.
 
 Built with Go-based APIs, concurrent validation pipelines, and scalable inference services, this framework supports high-throughput financial ecosystems operating under federal grant regulations, ASC 606 compliance requirements, and complex contract structures. Implementation across large-scale portfolios demonstrates measurable improvements in billing acceleration, revenue capture, forecast accuracy, financial close efficiency, and proactive compliance management. Most importantly, the architectural patterns are portable and vendor-agnostic, enabling organizations to embed AI-driven governance capabilities without invasive ERP customization.
+
+## How to cite this talk
+
+Venkat Kamma, "From Reactive to Predictive: Building an AI-Embedded Project Financial Governance Framework with Go", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Venkat_Kamma_from_reactive_predictive
 
 ## Transcript
 

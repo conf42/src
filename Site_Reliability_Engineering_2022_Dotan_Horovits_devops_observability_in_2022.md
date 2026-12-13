@@ -1,6 +1,6 @@
 # The State of DevOps and Observability in 2022
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Dotan Horovits](https://www.conf42.com/speaker_Dotan_Horovits) (Principal Developer Advocate @ Logz.io). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Dotan_Horovits_devops_observability_in_2022
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Dotan Horovits](https://www.conf42.com/speaker_Dotan_Horovits) (Principal Developer Advocate @ Logz.io), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Dotan_Horovits_devops_observability_in_2022
 
 Video: https://www.youtube.com/watch?v=os_cJuTn8eQ
 
@@ -31,6 +31,10 @@ The survey analyzes topics such as:
 -  Logging metrics are still the most common. Nearly half of the companies doing something with distributed tracing. One fifth of the people use all of the above. 70% are planning to start using distributed tracing in the coming one or two years.
 
 - Survey: 68% say they're getting better with MTTR, the meantime to resolution or meantime to recovery. But the actual MTTR numbers are less optimistic. Nearly two thirds of the people take more than an hour to reach the full recovery. Top challenges were with security and with monitoring and troubleshooting.
+
+## How to cite this talk
+
+Dotan Horovits, "The State of DevOps and Observability in 2022", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Dotan_Horovits_devops_observability_in_2022
 
 ## Transcript
 

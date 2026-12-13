@@ -1,12 +1,16 @@
 # Harnessing Blockchain for Data Integrity and Security in Modern Enterprises
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sharath Chandra Adupa](https://www.conf42.com/speaker_Sharath_Chandra_Adupa) (Osmania University). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sharath_Chandra_Adupa_harnessing_blockchain_data
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sharath Chandra Adupa](https://www.conf42.com/speaker_Sharath_Chandra_Adupa) (Osmania University), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sharath_Chandra_Adupa_harnessing_blockchain_data
 
 Video: https://www.youtube.com/watch?v=0t6yWagOwyA
 
 ## Abstract
 
 Unlock the power of blockchain to revolutionize data security and integrity! Discover how decentralized systems, smart contracts, and advanced cryptography can transform industries like finance, healthcare, and IoT, driving cost reduction, boosting efficiency, and future-proofing enterprise security
+
+## How to cite this talk
+
+Sharath Chandra Adupa, "Harnessing Blockchain for Data Integrity and Security in Modern Enterprises", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sharath_Chandra_Adupa_harnessing_blockchain_data
 
 ## Transcript
 

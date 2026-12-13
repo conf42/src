@@ -1,12 +1,16 @@
 # Threat Modeling for Observability: From Blind Spots to Actionable Insight
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Srikanth Potla](https://www.conf42.com/speaker_Srikanth_Potla) (Senior Product Security Engineer @ Sofi). Page: https://www.conf42.com/Observability_2025_Srikanth_Potla_modeling_insight_spots
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Srikanth Potla](https://www.conf42.com/speaker_Srikanth_Potla) (Senior Product Security Engineer @ Sofi), June 5 2025. Page: https://www.conf42.com/Observability_2025_Srikanth_Potla_modeling_insight_spots
 
 Video: https://www.youtube.com/watch?v=6_b8I6AtEcg
 
 ## Abstract
 
 Think your observability stack is secure? Think again. This talk shows how threat modeling reveals hidden risks in logs, metrics, and traces. Learn to spot blind spots, think like an attacker, and build observability systems that are not just insightful—but secure by design.
+
+## How to cite this talk
+
+Srikanth Potla, "Threat Modeling for Observability: From Blind Spots to Actionable Insight", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Srikanth_Potla_modeling_insight_spots
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Building Robust GPU Performance Validation into CI/CD Pipelines for AI Infrastructure
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Mohit Gupta](https://www.conf42.com/speaker_Mohit_Gupta) (Intel Corporation logo @ Intel Inc). Page: https://www.conf42.com/DevOps_2026_Mohit_Gupta_gpu_ci_validation
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Mohit Gupta](https://www.conf42.com/speaker_Mohit_Gupta) (Intel Corporation logo @ Intel Inc), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Mohit_Gupta_gpu_ci_validation
 
 Video: https://www.youtube.com/watch?v=ASEXeHpSypM
 
 ## Abstract
 
 Stop discovering GPU performance issues in production. Learn to embed systematic validation into your CI/CD pipelines, catching compute and memory bottlenecks before deployment. Real metrics, automated gates, and platform engineering strategies for AI infrastructure.
+
+## How to cite this talk
+
+Mohit Gupta, "Building Robust GPU Performance Validation into CI/CD Pipelines for AI Infrastructure", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Mohit_Gupta_gpu_ci_validation
 
 ## Transcript
 

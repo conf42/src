@@ -1,12 +1,16 @@
 # Responsible AI with Amazon Bedrock Guardrails
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Mohamed Najaaf](https://www.conf42.com/speaker_Mohamed_Najaaf) (Solutions Architect @ AWS). Page: https://www.conf42.com/Machine_Learning_2025_Mohamed_Najaaf_guardrails_responsible_bedrock
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Mohamed Najaaf](https://www.conf42.com/speaker_Mohamed_Najaaf) (Solutions Architect @ AWS), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Mohamed_Najaaf_guardrails_responsible_bedrock
 
 Video: https://www.youtube.com/watch?v=F1KR6PpxCjY
 
 ## Abstract
 
 Discover how Amazon Bedrock Guardrails empower organizations to build AI responsibly! In this session, we'll explore strategies to enforce ethical AI practices, mitigate risks, and ensure compliance—without compromising innovation. Join me to learn how to keep AI safe, fair, and reliable!
+
+## How to cite this talk
+
+Mohamed Najaaf, "Responsible AI with Amazon Bedrock Guardrails", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Mohamed_Najaaf_guardrails_responsible_bedrock
 
 ## Transcript
 

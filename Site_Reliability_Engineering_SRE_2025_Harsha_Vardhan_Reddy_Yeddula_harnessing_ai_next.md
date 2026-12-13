@@ -1,12 +1,16 @@
 # Harnessing AI for Next-Gen Underwriting in Insurance: Boosting Efficiency, Precision, and Innovation
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Harsha Vardhan Reddy Yeddula](https://www.conf42.com/speaker_Harsha_Vardhan_Reddy_Yeddula) (Osmania University Hyderabad.). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Harsha_Vardhan_Reddy_Yeddula_harnessing_ai_next
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Harsha Vardhan Reddy Yeddula](https://www.conf42.com/speaker_Harsha_Vardhan_Reddy_Yeddula) (Osmania University Hyderabad.), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Harsha_Vardhan_Reddy_Yeddula_harnessing_ai_next
 
 Video: https://www.youtube.com/watch?v=Cx3nH_oc5hE
 
 ## Abstract
 
 Unlock the future of insurance underwriting with AI! Machine learning, NLP, and computer vision are driving faster, more accurate risk assessments, reducing costs, and improving customer satisfaction. AI is reshaping the industry, enhancing fraud detection, and creating personalized products!
+
+## How to cite this talk
+
+Harsha Vardhan Reddy Yeddula, "Harnessing AI for Next-Gen Underwriting in Insurance: Boosting Efficiency, Precision, and Innovation", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Harsha_Vardhan_Reddy_Yeddula_harnessing_ai_next
 
 ## Transcript
 

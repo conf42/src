@@ -1,12 +1,16 @@
 # AI-Powered Payment Systems: Balancing Security and Experience Through Intelligent Fraud Prevention
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Arpit Mittal](https://www.conf42.com/speaker_Arpit_Mittal) (Staff Software Engineer @ PayPal). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Arpit_Mittal_payment_security_fraud
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Arpit Mittal](https://www.conf42.com/speaker_Arpit_Mittal) (Staff Software Engineer @ PayPal), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Arpit_Mittal_payment_security_fraud
 
 Video: https://www.youtube.com/watch?v=NnLfDPa3coc
 
 ## Abstract
 
 Discover how AI is revolutionizing payment security, processing 1B+ daily transactions with 76% less fraud and 92% fewer false positives. Learn how we achieved 41% higher conversion rates and 99.7% accuracy in risk scoring, all while keeping transaction decisions under 100ms.
+
+## How to cite this talk
+
+Arpit Mittal, "AI-Powered Payment Systems: Balancing Security and Experience Through Intelligent Fraud Prevention", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Arpit_Mittal_payment_security_fraud
 
 ## Transcript
 

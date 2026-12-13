@@ -1,6 +1,6 @@
 # Event-driven applications: Apache Kafka and Python
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Francesco Tisiot](https://www.conf42.com/speaker_Francesco_Tisiot) (Developer Advocate @ Aiven.io). Page: https://www.conf42.com/Python_2021_Francesco_Tisiot_Apache_Kafka_event_driven_applications_streaming_platform_data_streamin
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Francesco Tisiot](https://www.conf42.com/speaker_Francesco_Tisiot) (Developer Advocate @ Aiven.io), May 27 2021. Page: https://www.conf42.com/Python_2021_Francesco_Tisiot_Apache_Kafka_event_driven_applications_streaming_platform_data_streamin
 
 Video: https://www.youtube.com/watch?v=LCXyBzHEqFM
 
@@ -31,6 +31,10 @@ I've been blogging and speaking around the world since 2014 about various aspect
 - Kafka Connect allows you to event driven applications. When they read a message, the message is not deleted from Kafka. This makes it available for other applications to read. You will probably want to integrate Kafka with an existing set of data tools, databases, data stores.
 
 - Kafka Connect allows you to send data from a Kafka topic to any other data target. Here we show you how to do that with Ivan web UI. In less than an hour we saw how to produce and consume data, how to use partitions and how to define multiple applications via multiple consumer groups.
+
+## How to cite this talk
+
+Francesco Tisiot, "Event-driven applications: Apache Kafka and Python", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Francesco_Tisiot_Apache_Kafka_event_driven_applications_streaming_platform_data_streamin
 
 ## Transcript
 

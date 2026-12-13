@@ -1,6 +1,6 @@
 # Self-Optimizing Infrastructure: Putting AI Inside the SDLC at 200K Requests per Second
 
-A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Naveen Goel](https://www.conf42.com/speaker_Naveen_Goel) (Senior Program Manager @ Amazon). Page: https://www.conf42.com/Feature_Flags_2026_Naveen_Goel_infrastructure_ai_sdlc
+A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Naveen Goel](https://www.conf42.com/speaker_Naveen_Goel) (Senior Program Manager @ Amazon), October 15 2026. Page: https://www.conf42.com/Feature_Flags_2026_Naveen_Goel_infrastructure_ai_sdlc
 
 Video: https://www.youtube.com/watch?v=vz6vGSsSMpc
 
@@ -11,6 +11,10 @@ Most teams treat AI in operations as a dashboard — something a human checks af
 This session makes the case for AI as an operator rather than an observer, and walks through the closed loop that makes it work: performance-aware code review at development time, payload replay and resource-signature profiling in CI, phased canary→cell→region deployment, baseline-learned anomaly detection that correlates a code or payload change to a CPU/memory/IO spike, and a remediation agent that proposes and applies a fix — then re-proves it through the same phased pipeline before the system trusts it.
 
 We'll cover the guardrails that make autonomous action safe in production: contained blast radius, reversibility, logged and reviewable actions, and where the human stays in the loop for high-stakes calls. Drawn from running service operations for a large-scale consumer IoT platform, where reliability isn't an SLA credit — it's whether the camera at someone's front door is working.
+
+## How to cite this talk
+
+Naveen Goel, "Self-Optimizing Infrastructure: Putting AI Inside the SDLC at 200K Requests per Second", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Naveen_Goel_infrastructure_ai_sdlc
 
 ## Transcript
 

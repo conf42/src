@@ -1,6 +1,6 @@
 # Pitfalls of Infrastructure as Code (And how to avoid them!)
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Tim Davis](https://www.conf42.com/speaker_Tim_Davis) (DevOps Advocate @ env0). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Tim_Davis_pitfalls_Infrastructure_as_Code
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Tim Davis](https://www.conf42.com/speaker_Tim_Davis) (DevOps Advocate @ env0), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Tim_Davis_pitfalls_Infrastructure_as_Code
 
 Video: https://www.youtube.com/watch?v=tM0irJwS_zM
 
@@ -28,6 +28,10 @@ We'll go over all kinds of things that you may or may not have even thought of y
 - Cloud formation is a great infrastructure as code framework. Pulumi will allow you to use the languages that you're already writing in. These are more of not a cloud specific framework, but a cloud agnostic or a multi cloud framework. What is your cloud going to look like in the future?
 
 - Every single time you build and test your code, you're building and testing your security policy as well. Open policy agent is great for some security, but also for some compliance. Don't repeat yourself if you are using infrastructure as code.
+
+## How to cite this talk
+
+Tim Davis, "Pitfalls of Infrastructure as Code (And how to avoid them!)", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Tim_Davis_pitfalls_Infrastructure_as_Code
 
 ## Transcript
 

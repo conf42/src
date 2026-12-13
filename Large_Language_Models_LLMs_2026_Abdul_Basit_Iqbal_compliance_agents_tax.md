@@ -1,6 +1,6 @@
 # Agentic AI for Autonomous Compliance in Enterprise Tax Systems Using LLM-Driven Tax-to-Code Pipelines
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Abdul Basit Iqbal](https://www.conf42.com/speaker_Abdul_Basit_Iqbal) (Senior Software Development Engineer @ Amazon). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Abdul_Basit_Iqbal_compliance_agents_tax
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Abdul Basit Iqbal](https://www.conf42.com/speaker_Abdul_Basit_Iqbal) (Senior Software Development Engineer @ Amazon), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Abdul_Basit_Iqbal_compliance_agents_tax
 
 Video: https://www.youtube.com/watch?v=Om4un3fTh7Q
 
@@ -13,6 +13,10 @@ This talk presents an LLM-driven Autonomous Compliance Infrastructure (ACI) that
 The session focuses on practical system design decisions, explainability mechanisms, human-in-the-loop governance, and deployment validation strategies used to ensure reliability in legally critical environments. It also covers lessons learned while integrating large language models into enterprise-grade compliance workflows, including uncertainty handling, rollback strategies, observability, and scalability challenges.
 
 Attendees will gain insight into how agentic LLM systems can reduce compliance update cycles from months to hours while maintaining governance, auditability, and operational trust in real-world enterprise platforms.
+
+## How to cite this talk
+
+Abdul Basit Iqbal, "Agentic AI for Autonomous Compliance in Enterprise Tax Systems Using LLM-Driven Tax-to-Code Pipelines", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Abdul_Basit_Iqbal_compliance_agents_tax
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # When Compliance Meets Crisis: Managing Regulatory Incidents in HIPAA, GDPR, and DMA Environments
 
-A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Nisheedh Raveendran](https://www.conf42.com/speaker_Nisheedh_Raveendran) (Senior Staff Engineer @ LinkedIn). Page: https://www.conf42.com/Incident_Management_2025_Nisheedh_Raveendran_compliance_hipaa_gdpr
+A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Nisheedh Raveendran](https://www.conf42.com/speaker_Nisheedh_Raveendran) (Senior Staff Engineer @ LinkedIn), October 2 2025. Page: https://www.conf42.com/Incident_Management_2025_Nisheedh_Raveendran_compliance_hipaa_gdpr
 
 Video: https://www.youtube.com/watch?v=2qtmwfZKdVI
 
 ## Abstract
 
 System down. Regulators calling. Patients waiting. When compliance meets crisis, normal incident response fails spectacularly. Learn the battle-tested playbooks that prevented regulatory disasters at healthcare, fintech, and big tech companies.
+
+## How to cite this talk
+
+Nisheedh Raveendran, "When Compliance Meets Crisis: Managing Regulatory Incidents in HIPAA, GDPR, and DMA Environments", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Nisheedh_Raveendran_compliance_hipaa_gdpr
 
 ## Transcript
 

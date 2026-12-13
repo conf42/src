@@ -1,12 +1,16 @@
 # AI and Human Expertise: Transforming Utility Operations with JavaScript-Driven Innovations
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Rajesh Kolli](https://www.conf42.com/speaker_Rajesh_Kolli) (ykunt inc). Page: https://www.conf42.com/JavaScript_2024_Rajesh_Kolli_53_ai_utilityoperations
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Rajesh Kolli](https://www.conf42.com/speaker_Rajesh_Kolli) (ykunt inc), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Rajesh_Kolli_53_ai_utilityoperations
 
 Video: https://www.youtube.com/watch?v=X1yBqzpnd28
 
 ## Abstract
 
 Discover how AI and JavaScript are revolutionizing utility operations! In this talk, we’ll explore AI-powered predictive analytics, real-time data processing, and customer service solutions, driving efficiency, reducing downtime, and boosting engagement.
+
+## How to cite this talk
+
+Rajesh Kolli, "AI and Human Expertise: Transforming Utility Operations with JavaScript-Driven Innovations", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Rajesh_Kolli_53_ai_utilityoperations
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # The Role of Machine Learning in Today’s Payment Ecosystems
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Balakumaran Sugumar](https://www.conf42.com/speaker_Balakumaran_Sugumar) (AVP, Principal Engineer Digital Servicing @ Synchrony). Page: https://www.conf42.com/Machine_Learning_2026_Balakumaran_Sugumar_anomaly_detection_signals
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Balakumaran Sugumar](https://www.conf42.com/speaker_Balakumaran_Sugumar) (AVP, Principal Engineer Digital Servicing @ Synchrony), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Balakumaran_Sugumar_anomaly_detection_signals
 
 Video: https://www.youtube.com/watch?v=-7tXg8Apc0Y
 
 ## Abstract
 
 The Role of Machine Learning in Today’s Payment Ecosystems covers how machine learning is used across modern payment platforms to support intelligent transaction processing, operational efficiency, and system adaptability. The session explains where machine learning fits within payment flows.
+
+## How to cite this talk
+
+Balakumaran Sugumar, "The Role of Machine Learning in Today’s Payment Ecosystems", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Balakumaran_Sugumar_anomaly_detection_signals
 
 ## Transcript
 

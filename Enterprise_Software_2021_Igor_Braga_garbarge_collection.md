@@ -1,6 +1,6 @@
 # Demystifying Garbage Collection in Java
 
-A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Igor Braga](https://www.conf42.com/speaker_Igor_Braga) (Software Developer @ IBM). Page: https://www.conf42.com/Enterprise_Software_2021_Igor_Braga_garbarge_collection
+A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Igor Braga](https://www.conf42.com/speaker_Igor_Braga) (Software Developer @ IBM), March 25 2021. Page: https://www.conf42.com/Enterprise_Software_2021_Igor_Braga_garbarge_collection
 
 Video: https://www.youtube.com/watch?v=yAIb6GM3b5k
 
@@ -27,6 +27,10 @@ Are you curious to know whats happening under the rood of a Java application in 
 - This is a quick GC policy guide. Different policies are going to have different throughput and different gcpuzzles. There's no perfect fits, no perfect GC that fits all workloads. If you want a GC that has perfect throughput and you don't care about puzzles at all, you should go with the perfect stop.
 
 - Verbose GC option is that you can actually visualize how your memory is behaving under an application with a tool called GcMV. If you're running with Openj nine, you can capture the lock of the GC and visualize that with GcMB. I'll stop here and check it out for any questions.
+
+## How to cite this talk
+
+Igor Braga, "Demystifying Garbage Collection in Java", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Igor_Braga_garbarge_collection
 
 ## Transcript
 

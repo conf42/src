@@ -1,6 +1,6 @@
 # Using Quix, Hugging Face, and InfluxDB for Anomaly Detection and Forecasting
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Anais Dotis-Georgiou](https://www.conf42.com/speaker_Anais_DotisGeorgiou) (Developer Advocate @ InfluxData). Page: https://www.conf42.com/Machine_Learning_2024_Anais_DotisGeorgiou_quix_hugging_face
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Anais Dotis-Georgiou](https://www.conf42.com/speaker_Anais_DotisGeorgiou) (Developer Advocate @ InfluxData), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Anais_DotisGeorgiou_quix_hugging_face
 
 Video: https://www.youtube.com/watch?v=sHOtzylG3zo
 
@@ -25,6 +25,10 @@ In this talk, we will learn about how to build a data streaming pipeline that pe
 - The mean squared error is a way to define the difference between our actual data and our predicted data. High errors indicate anomalies. If we have a high MSc, that means that we has a deviation from our predicted or reconstructed data.
 
 - This is how we use Quic's, influxdB, HivemQ and hugging face to operationalize anomaly detection in the Iot space. The cool thing about this stack is just how scalable it is too. All you need to do in order to try out this demo is to create a free account.
+
+## How to cite this talk
+
+Anais Dotis-Georgiou, "Using Quix, Hugging Face, and InfluxDB for Anomaly Detection and Forecasting", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Anais_DotisGeorgiou_quix_hugging_face
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Leveraging Golang for Serverless SaaS Migration: Scalability, Cost Efficiency, and Agility on AWS
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Srikar Kompella](https://www.conf42.com/speaker_Srikar_Kompella) (Software Engineer @ Prime Video & Amazon Studios). Page: https://www.conf42.com/Golang_2025_Srikar_Kompella_serverless_migration_aws
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Srikar Kompella](https://www.conf42.com/speaker_Srikar_Kompella) (Software Engineer @ Prime Video & Amazon Studios), April 3 2025. Page: https://www.conf42.com/Golang_2025_Srikar_Kompella_serverless_migration_aws
 
 Video: https://www.youtube.com/watch?v=cUJ3sEp3-Uo
 
 ## Abstract
 
 Unlock the power of Golang for your serverless SaaS migration! Learn how to cut infrastructure costs by 80%, supercharge scalability, and accelerate development with AWS Lambda and cloud-native microservices. Get real-world insights to optimize performance, boost agility, and drive business growth!
+
+## How to cite this talk
+
+Srikar Kompella, "Leveraging Golang for Serverless SaaS Migration: Scalability, Cost Efficiency, and Agility on AWS", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Srikar_Kompella_serverless_migration_aws
 
 ## Transcript
 

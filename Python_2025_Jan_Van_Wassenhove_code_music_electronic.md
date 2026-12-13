@@ -1,6 +1,6 @@
 # Harmonizing Code and Melody: Making Electronic Music Creatively
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Jan Van Wassenhove](https://www.conf42.com/speaker_Jan_Van_Wassenhove) (Backend Pythonista @ Sopra Steria). Page: https://www.conf42.com/Python_2025_Jan_Van_Wassenhove_code_music_electronic
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Jan Van Wassenhove](https://www.conf42.com/speaker_Jan_Van_Wassenhove) (Backend Pythonista @ Sopra Steria), February 6 2025. Page: https://www.conf42.com/Python_2025_Jan_Van_Wassenhove_code_music_electronic
 
 Video: https://www.youtube.com/watch?v=z81O_iZQBQs
 
@@ -8,6 +8,10 @@ Video: https://www.youtube.com/watch?v=z81O_iZQBQs
 
 Experience the fusion of code & creativity with MusicAgent! 
 Discover how with Gen AI, Python, and Sonic Pi we seamlessly compose, arrange & produce music live. From concept to recording, including album art, I'll show you how to create programmable songs effortlessly. Let's make electronical music!
+
+## How to cite this talk
+
+Jan Van Wassenhove, "Harmonizing Code and Melody: Making Electronic Music Creatively", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Jan_Van_Wassenhove_code_music_electronic
 
 ## Transcript
 

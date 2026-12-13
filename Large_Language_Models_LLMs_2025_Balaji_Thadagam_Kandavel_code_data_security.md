@@ -1,12 +1,16 @@
 # LLMs Without Leaks: Keep Your Code, Data & IP Where They Belong
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Balaji Thadagam Kandavel](https://www.conf42.com/speaker_Balaji_Thadagam_Kandavel) (Cloud Engineering @ Cox Automotive). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Balaji_Thadagam_Kandavel_code_data_security
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Balaji Thadagam Kandavel](https://www.conf42.com/speaker_Balaji_Thadagam_Kandavel) (Cloud Engineering @ Cox Automotive), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Balaji_Thadagam_Kandavel_code_data_security
 
 Video: https://www.youtube.com/watch?v=Ow79HcviWXM
 
 ## Abstract
 
 AI is great—until your code, data, and IP become Big Tech’s next model update. Public LLMs? Risky. Vendor lock-in? No thanks. Learn how to deploy LLMs securely in-house, fine-tune without leaks, and keep AI working for you—not the other way around. Stay in control. Stay ahead
+
+## How to cite this talk
+
+Balaji Thadagam Kandavel, "LLMs Without Leaks: Keep Your Code, Data & IP Where They Belong", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Balaji_Thadagam_Kandavel_code_data_security
 
 ## Transcript
 

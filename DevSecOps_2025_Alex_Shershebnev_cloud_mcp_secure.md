@@ -1,12 +1,16 @@
 # Supercharging DevOps with MCP (Without Opening a Security Hole)
 
-A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Alex Shershebnev](https://www.conf42.com/speaker_Alex_Shershebnev) (ML/DevOps Lead, DevRel @ Zencoder). Page: https://www.conf42.com/DevSecOps_2025_Alex_Shershebnev_cloud_mcp_secure
+A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Alex Shershebnev](https://www.conf42.com/speaker_Alex_Shershebnev) (ML/DevOps Lead, DevRel @ Zencoder), December 4 2025. Page: https://www.conf42.com/DevSecOps_2025_Alex_Shershebnev_cloud_mcp_secure
 
 Video: https://www.youtube.com/watch?v=rYIeY6yPgeI
 
 ## Abstract
 
 MCP lets LLMs trigger CI jobs, query Grafana, or debug from Sentry—right from your IDE. This talk shows how to build secure, powerful MCP workflows for DevOps, and what risks to watch as you plug LLMs into your stack without opening a security hole.
+
+## How to cite this talk
+
+Alex Shershebnev, "Supercharging DevOps with MCP (Without Opening a Security Hole)", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Alex_Shershebnev_cloud_mcp_secure
 
 ## Transcript
 

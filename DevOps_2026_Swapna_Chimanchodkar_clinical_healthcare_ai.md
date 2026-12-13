@@ -1,12 +1,16 @@
 # DevOps Pipelines for Clinical AI: Deploying Real-Time Sepsis Detection at Scale
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Swapna Chimanchodkar](https://www.conf42.com/speaker_Swapna_Chimanchodkar) (Senior Consultant, Manager, Cognizant Business Consulting @ Osmania University). Page: https://www.conf42.com/DevOps_2026_Swapna_Chimanchodkar_clinical_healthcare_ai
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Swapna Chimanchodkar](https://www.conf42.com/speaker_Swapna_Chimanchodkar) (Senior Consultant, Manager, Cognizant Business Consulting @ Osmania University), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Swapna_Chimanchodkar_clinical_healthcare_ai
 
 Video: https://www.youtube.com/watch?v=bk-cddFdoSI
 
 ## Abstract
 
 Deploy AI that saves lives. Learn how DevOps practices power real-time sepsis detection in production healthcare environments. Kubernetes, observability, and CI/CD patterns for mission-critical ML systems where downtime means mortality. Healthcare DevOps challenges mirror fintech complexity.
+
+## How to cite this talk
+
+Swapna Chimanchodkar, "DevOps Pipelines for Clinical AI: Deploying Real-Time Sepsis Detection at Scale", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Swapna_Chimanchodkar_clinical_healthcare_ai
 
 ## Transcript
 

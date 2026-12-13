@@ -1,12 +1,16 @@
 # Optimizing High Availability & Disaster Recovery for Cloud SAP Systems: Strategies for Continuity
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Naveen Karuturi](https://www.conf42.com/speaker_Naveen_Karuturi) (Senior SAP Basis Administrator @ Pacific Gas and Electric Company). Page: https://www.conf42.com/Machine_Learning_2025_Naveen_Karuturi_recovery_strategies_availability
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Naveen Karuturi](https://www.conf42.com/speaker_Naveen_Karuturi) (Senior SAP Basis Administrator @ Pacific Gas and Electric Company), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Naveen_Karuturi_recovery_strategies_availability
 
 Video: https://www.youtube.com/watch?v=ZxD8gPvOiP8
 
 ## Abstract
 
 Learn how to safeguard your cloud-based SAP systems with advanced High Availability & Disaster Recovery strategies. Discover cutting-edge techniques to eliminate downtime, protect critical data, and ensure business continuity, even in the face of cyberattacks, outages, or disasters. Don't miss it!
+
+## How to cite this talk
+
+Naveen Karuturi, "Optimizing High Availability & Disaster Recovery for Cloud SAP Systems: Strategies for Continuity", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Naveen_Karuturi_recovery_strategies_availability
 
 ## Transcript
 

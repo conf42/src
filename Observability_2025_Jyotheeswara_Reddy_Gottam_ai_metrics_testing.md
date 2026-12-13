@@ -1,12 +1,16 @@
 # The Triple Threat: How AI Technologies Reduce Testing Costs While Improving Quality Metrics
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Jyotheeswara Reddy Gottam](https://www.conf42.com/speaker_Jyotheeswara_Reddy_Gottam) (Senior Software Engineer @ Walmart Global Tech). Page: https://www.conf42.com/Observability_2025_Jyotheeswara_Reddy_Gottam_ai_metrics_testing
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Jyotheeswara Reddy Gottam](https://www.conf42.com/speaker_Jyotheeswara_Reddy_Gottam) (Senior Software Engineer @ Walmart Global Tech), June 5 2025. Page: https://www.conf42.com/Observability_2025_Jyotheeswara_Reddy_Gottam_ai_metrics_testing
 
 Video: https://www.youtube.com/watch?v=187lGEp3LK4
 
 ## Abstract
 
 Transform QA costs with our AI trifecta: generative test creation, predictive analytics, and self-healing automation. Real-world results prove dramatic efficiency gains while improving quality across industries.
+
+## How to cite this talk
+
+Jyotheeswara Reddy Gottam, "The Triple Threat: How AI Technologies Reduce Testing Costs While Improving Quality Metrics", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Jyotheeswara_Reddy_Gottam_ai_metrics_testing
 
 ## Transcript
 

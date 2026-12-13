@@ -1,6 +1,6 @@
 # Data science and machine learning in wastewater intelligence
 
-A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Alex Smolyak](https://www.conf42.com/speaker_Alex_Smolyak) (Data Director @ Kando). Page: https://www.conf42.com/Python_2023_Alex_Smolyak_data_science_machine_learning_wastewater_intelligence
+A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Alex Smolyak](https://www.conf42.com/speaker_Alex_Smolyak) (Data Director @ Kando), March 9 2023. Page: https://www.conf42.com/Python_2023_Alex_Smolyak_data_science_machine_learning_wastewater_intelligence
 
 Video: https://www.youtube.com/watch?v=luDKzk56EF4
 
@@ -17,6 +17,10 @@ To protect our primary resource, water, we need to maximize its usage. Kando wil
 - For that, we combine information about the wastewater network and a lot of open source data. Once we figure out where we need to be and we trade it off, the resolution versus the cost of deployment, et cetera, we start monitoring. In real time, we're able to classify events to belong to different sources of pollution.
 
 - The next point I'd like to get to, of course, is localization. At those locations, we typically have distribution of our sensors such that we have very broad coverage closer to the wastewater treatment facility. Kando, get to the point where we're able to point the specific or most likely source of our pollution to our user.
+
+## How to cite this talk
+
+Alex Smolyak, "Data science and machine learning in wastewater intelligence", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Alex_Smolyak_data_science_machine_learning_wastewater_intelligence
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # History of Software Engineering & how it applies to Infrastructure
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Adarsh Shah](https://www.conf42.com/speaker_Adarsh_Shah) (CEO @ zLifecycle). Page: https://www.conf42.com/Cloud_Native_2022_Adarsh_Shah_history_application_development_infrastructure
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Adarsh Shah](https://www.conf42.com/speaker_Adarsh_Shah) (CEO @ zLifecycle), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Adarsh_Shah_history_application_development_infrastructure
 
 Video: https://www.youtube.com/watch?v=HNdF8wlwL34
 
@@ -25,6 +25,10 @@ In this presentation, we will talk about how the history of Software Engineering
 - The adoption of microservices made managing individual services easier, but added complexity to application dependencies. Environment as code applies the same concept to an entire environment by packaging all components within an environment, along with the dependencies between those components. This allows you to push things desired state to source control.
 
 - Gitops makes the entire deployment process configurable in code. It uses the git pull request workflow. Similarly you can apply Gitops for environment has code. Infrastructure has code has already piqued the interest of many teams.
+
+## How to cite this talk
+
+Adarsh Shah, "History of Software Engineering & how it applies to Infrastructure", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Adarsh_Shah_history_application_development_infrastructure
 
 ## Transcript
 

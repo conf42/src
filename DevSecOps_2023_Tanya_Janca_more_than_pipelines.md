@@ -1,6 +1,6 @@
 # DevSecOps: More Than Just Pipelines
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Tanya Janca](https://www.conf42.com/speaker_Tanya_Janca) (Founder, CEO & Security Trainer @ We Hack Purple). Page: https://www.conf42.com/DevSecOps_2023_Tanya_Janca_more_than_pipelines
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Tanya Janca](https://www.conf42.com/speaker_Tanya_Janca) (Founder, CEO & Security Trainer @ We Hack Purple), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Tanya_Janca_more_than_pipelines
 
 Video: https://www.youtube.com/watch?v=wUoZ4OK7yEM
 
@@ -31,6 +31,10 @@ Although DevSecOps is currently a favourite industry buzzword many of us have li
 - We should think outside the box and do appsec in many ways, not just one way. Appsec is not a tool that you can buy. It's not a button you can press. If you want sense, and DevOps is more than just pipelines.
 
 - You can join the Wehack Purple community. Every Monday on Twitter, on Blue sky, and on Mastodon, on the infosec exchange server, I run a mentoring matching program. Use this hashtag on Mondays, tag me and I'll retweet you to the whole world. Let me help you find a mentor.
+
+## How to cite this talk
+
+Tanya Janca, "DevSecOps: More Than Just Pipelines", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Tanya_Janca_more_than_pipelines
 
 ## Transcript
 

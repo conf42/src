@@ -1,12 +1,16 @@
 # Transforming Supply Chain: Smart Logistics & Fleet Management through Event-Driven Microservices
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Venkata Anil Kumar Nilisetty](https://www.conf42.com/speaker_Venkata_Anil_Kumar_Nilisetty) (Java Full Stack Lead Developer | Manager - Projects @ Cognizant). Page: https://www.conf42.com/Machine_Learning_2025_Venkata_Anil_Kumar_Nilisetty_logistics_chain_services
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Venkata Anil Kumar Nilisetty](https://www.conf42.com/speaker_Venkata_Anil_Kumar_Nilisetty) (Java Full Stack Lead Developer | Manager - Projects @ Cognizant), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Venkata_Anil_Kumar_Nilisetty_logistics_chain_services
 
 Video: https://www.youtube.com/watch?v=LTlBTCeYQz0
 
 ## Abstract
 
 Unlock the future of logistics with event-driven microservices! Discover how AI, Kafka, and Kubernetes transform fleet management by reducing deployment times, cutting delivery costs, and boosting efficiency. See how smart logistics is reshaping supply chains for a sustainable tomorrow!
+
+## How to cite this talk
+
+Venkata Anil Kumar Nilisetty, "Transforming Supply Chain: Smart Logistics & Fleet Management through Event-Driven Microservices", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Venkata_Anil_Kumar_Nilisetty_logistics_chain_services
 
 ## Transcript
 

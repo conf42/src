@@ -1,6 +1,6 @@
 # Human-Governed Automation Loops for Reliable AI at Planet Scale
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Suganya Nagarajan](https://www.conf42.com/speaker_Suganya_Nagarajan) (Software Development Manager @ Amazon.com LLC). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Suganya_Nagarajan_human_governed_automation
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Suganya Nagarajan](https://www.conf42.com/speaker_Suganya_Nagarajan) (Software Development Manager @ Amazon.com LLC), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Suganya_Nagarajan_human_governed_automation
 
 Video: https://www.youtube.com/watch?v=rT-XNpxYvlc
 
@@ -22,6 +22,10 @@ Attendees will learn how to:
 - Embed governance into control planes without blocking execution
 - Apply HGAL to real-world platforms such as experimentation, recommendations, and notifications
 - Scale AI automation while preserving reliability, trust, and operational resilience
+
+## How to cite this talk
+
+Suganya Nagarajan, "Human-Governed Automation Loops for Reliable AI at Planet Scale", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Suganya_Nagarajan_human_governed_automation
 
 ## Transcript
 

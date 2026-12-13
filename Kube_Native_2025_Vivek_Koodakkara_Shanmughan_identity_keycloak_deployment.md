@@ -1,12 +1,16 @@
 # Scaling Identity for Global SASE with Keycloak: The Regional Hub Deployment Model
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Vivek Koodakkara Shanmughan](https://www.conf42.com/speaker_Vivek_Koodakkara_Shanmughan) (Senior Engineering Manager @ Aryaka Networks). Page: https://www.conf42.com/Kube_Native_2025_Vivek_Koodakkara_Shanmughan_identity_keycloak_deployment
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Vivek Koodakkara Shanmughan](https://www.conf42.com/speaker_Vivek_Koodakkara_Shanmughan) (Senior Engineering Manager @ Aryaka Networks), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Vivek_Koodakkara_Shanmughan_identity_keycloak_deployment
 
 Video: https://www.youtube.com/watch?v=aWZxmQ5RFPE
 
 ## Abstract
 
 Discover how to scale identity for global SASE deployments with Keycloak. Learn a Regional Hub strategy that slashes latency, boosts resilience, and ensures Zero Trust while simplifying multi-cloud, multi-tenant environments. Build secure, high-performance IAM at global scale.
+
+## How to cite this talk
+
+Vivek Koodakkara Shanmughan, "Scaling Identity for Global SASE with Keycloak: The Regional Hub Deployment Model", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Vivek_Koodakkara_Shanmughan_identity_keycloak_deployment
 
 ## Transcript
 

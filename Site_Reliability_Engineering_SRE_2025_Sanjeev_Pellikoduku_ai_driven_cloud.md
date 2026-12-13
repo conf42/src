@@ -1,12 +1,16 @@
 # AI-Driven Cloud Solutions: Overcoming Challenges and Ensuring Ethical Deployment in Site Reliability Engineering
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sanjeev Pellikoduku](https://www.conf42.com/speaker_Sanjeev_Pellikoduku) (Senior Cloud Software Engineer @ SLB). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sanjeev_Pellikoduku_ai_driven_cloud
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sanjeev Pellikoduku](https://www.conf42.com/speaker_Sanjeev_Pellikoduku) (Senior Cloud Software Engineer @ SLB), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sanjeev_Pellikoduku_ai_driven_cloud
 
 Video: https://www.youtube.com/watch?v=EPPlnrgrfnY
 
 ## Abstract
 
 Unlock the future of cloud computing with AI-driven solutions! Learn how to tackle security, integration, and operational challenges while ensuring ethical AI deployment. Discover proven strategies, cutting-edge technologies, and real-world solutions to boost efficiency
+
+## How to cite this talk
+
+Sanjeev Pellikoduku, "AI-Driven Cloud Solutions: Overcoming Challenges and Ensuring Ethical Deployment in Site Reliability Engineering", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sanjeev_Pellikoduku_ai_driven_cloud
 
 ## Transcript
 

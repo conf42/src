@@ -1,6 +1,6 @@
 # Securing Generative AI Workloads: A Framework for Safe and Scalable Enterprise Implementation
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Kalyan Madicharla](https://www.conf42.com/speaker_Kalyan_Madicharla) (Senior Technical Account Manager @ AWS). Page: https://www.conf42.com/Machine_Learning_2025_Kalyan_Madicharla_securing_genai
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Kalyan Madicharla](https://www.conf42.com/speaker_Kalyan_Madicharla) (Senior Technical Account Manager @ AWS), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Kalyan_Madicharla_securing_genai
 
 Video: https://www.youtube.com/watch?v=LiYrJbxf-Rk
 
@@ -17,6 +17,10 @@ In parallel, it recommends evolving compliance strategies that proactively addre
 Particular attention is given to API security, a growing threat vector in AI systems, and strategies for mitigating it through rate limiting, authentication, and continuous monitoring.
 This presentation offers actionable guidance for enterprise architects, security leaders, and cloud strategists looking to safely deploy generative AI at scale.
 Attendees will walk away with a clear roadmap to assess their current posture, implement scalable security controls, and maintain innovation without compromising compliance or trust.
+
+## How to cite this talk
+
+Kalyan Madicharla, "Securing Generative AI Workloads: A Framework for Safe and Scalable Enterprise Implementation", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Kalyan_Madicharla_securing_genai
 
 ## Transcript
 

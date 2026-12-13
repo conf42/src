@@ -1,12 +1,16 @@
 # Go-Powered Banking: Modernizing iSeries Systems for the FinTech Era
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Srinivas Allam](https://www.conf42.com/speaker_Srinivas_Allam) (IBM iSeries Senior Program Analyst @ Core ITS). Page: https://www.conf42.com/Golang_2025_Srinivas_Allam_banking_modernization_fintech
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Srinivas Allam](https://www.conf42.com/speaker_Srinivas_Allam) (IBM iSeries Senior Program Analyst @ Core ITS), April 3 2025. Page: https://www.conf42.com/Golang_2025_Srinivas_Allam_banking_modernization_fintech
 
 Video: https://www.youtube.com/watch?v=LwOgwRwdW7E
 
 ## Abstract
 
 Discover how Go transformed a tier-1 bank's legacy iSeries infrastructure, enabling faster transactions through innovative concurrency patterns. Learn battle-tested strategies for zero-downtime migrations and see real microservice architectures that process millions of daily banking transactions.
+
+## How to cite this talk
+
+Srinivas Allam, "Go-Powered Banking: Modernizing iSeries Systems for the FinTech Era", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Srinivas_Allam_banking_modernization_fintech
 
 ## Transcript
 

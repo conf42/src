@@ -1,6 +1,6 @@
 # The Perfect Code Review
 
-A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Victor Rentea](https://www.conf42.com/speaker_Victor_Rentea) (Technical Trainer & Consultant). Page: https://www.conf42.com/Enterprise_Software_2021_Victor_Rentea_code_review
+A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Victor Rentea](https://www.conf42.com/speaker_Victor_Rentea) (Technical Trainer & Consultant), March 25 2021. Page: https://www.conf42.com/Enterprise_Software_2021_Victor_Rentea_code_review
 
 Video: https://www.youtube.com/watch?v=62rNT-bo1G0
 
@@ -19,6 +19,10 @@ Teaching one another and looking for issues along the way. Whenever regular Pair
 - The goal of a code review is to understand. You shouldn't start off reviewing code with this attitude of finding some terrible bug in there. One typical idea is to include those topics in a team design meeting.
 
 - Be kind and be humble on both sides. Don't take it personal, never take it. Always focus on learning. More important to keep a team straight than to have the best coding style. Do find me on the social media.
+
+## How to cite this talk
+
+Victor Rentea, "The Perfect Code Review", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Victor_Rentea_code_review
 
 ## Transcript
 

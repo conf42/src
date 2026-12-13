@@ -1,6 +1,6 @@
 # Canvas pixels transformation: beauty comes slowly
 
-A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Victor Lebrun](https://www.conf42.com/speaker_Victor_Lebrun) (Web Developer @ Theodo). Page: https://www.conf42.com/JavaScript_2020_Victor_Lebrun_canvas_pixel_transformation
+A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Victor Lebrun](https://www.conf42.com/speaker_Victor_Lebrun) (Web Developer @ Theodo), September 30 2020. Page: https://www.conf42.com/JavaScript_2020_Victor_Lebrun_canvas_pixel_transformation
 
 Video: https://www.youtube.com/watch?v=L6rQtGDxCXk
 
@@ -17,6 +17,10 @@ However, my algorithm runs through all the pixels of the canvas, which takes a l
 - In order to copy mapbox pixels we need to get Mapbox pixels. We are going to apply our detection algorithm. We iterate over all pixels of the image. And we have a threshold to work very well with full colored images.
 
 - Web workers are a simple means for web content to run scripts in background threads. The worker thread can perform tasks without interfering with the user interface. How to ease user interaction with a web worker.
+
+## How to cite this talk
+
+Victor Lebrun, "Canvas pixels transformation: beauty comes slowly", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Victor_Lebrun_canvas_pixel_transformation
 
 ## Transcript
 

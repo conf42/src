@@ -1,6 +1,6 @@
 # E-commerce: is there any future for traditional shopping?
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Dmitry Bardysh](https://www.conf42.com/speaker_Dmitry_Bardysh) (Head of B2B Operations @ Yandex Delivery). Page: https://www.conf42.com/Cloud_Native_2024_Dmitry_Bardysh_ecommerce_future_shopping
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Dmitry Bardysh](https://www.conf42.com/speaker_Dmitry_Bardysh) (Head of B2B Operations @ Yandex Delivery), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Dmitry_Bardysh_ecommerce_future_shopping
 
 Video: https://www.youtube.com/watch?v=15SIYRvKo0c
 
@@ -19,6 +19,10 @@ Explore the future of shopping as I explain the changing environment of e-commer
 - Despite the conveniences of ecommerce, many still favor in store shopping for its tangible and experiential nature. Successful retailers will use online and in store experiences to define the unique and successful brand differentiation.
 
 - Future trends in retail include personalization, mobile tech and sustainability. Future success depends on defining the ideal balance between in person and digital experiences. Traditional retail's future relies on adaptable, creative brands. Retail will remain vibrant if retailers listen carefully.
+
+## How to cite this talk
+
+Dmitry Bardysh, "E-commerce: is there any future for traditional shopping?", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Dmitry_Bardysh_ecommerce_future_shopping
 
 ## Transcript
 

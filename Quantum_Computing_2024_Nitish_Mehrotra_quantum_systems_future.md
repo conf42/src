@@ -1,6 +1,6 @@
 # Quantum Computing: Building Responsive and Adaptive Systems for the Future
 
-A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Nitish Mehrotra](https://www.conf42.com/speaker_Nitish_Mehrotra) (Software Engineer @ Meta). Page: https://www.conf42.com/Quantum_Computing_2024_Nitish_Mehrotra_quantum_systems_future
+A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Nitish Mehrotra](https://www.conf42.com/speaker_Nitish_Mehrotra) (Software Engineer @ Meta), June 27 2024. Page: https://www.conf42.com/Quantum_Computing_2024_Nitish_Mehrotra_quantum_systems_future
 
 Video: https://www.youtube.com/watch?v=0F-Y2qsz6z8
 
@@ -15,6 +15,10 @@ Explore the future of adaptive systems in the era of quantum computing! Learn ho
 - Achieving responsive universal web experiences requires architectural shifts from client side scripting to universal delivery. Modern web development trends such as server side rendering and static site generation are becoming more popular. Incorporating usability research and usage analytics is key to elevating fragmented experiences.
 
 - The best practices to adopt a design system are a collection of reusable components guided by clear standards. Another best practice is to ensure cross browser compatibility. Key to successful responsive design lies in understanding users, embracing new technologies, and continuously iterating on your designs.
+
+## How to cite this talk
+
+Nitish Mehrotra, "Quantum Computing: Building Responsive and Adaptive Systems for the Future", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Nitish_Mehrotra_quantum_systems_future
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Exploring the Latest Features of Python 3.12
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Dmitrii Ivashchenko](https://www.conf42.com/speaker_Dmitrii_Ivashchenko) (Software Engineer @ MY.GAMES). Page: https://www.conf42.com/Python_2024_Dmitrii_Ivashchenko_latest_features_python_312
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Dmitrii Ivashchenko](https://www.conf42.com/speaker_Dmitrii_Ivashchenko) (Software Engineer @ MY.GAMES), February 29 2024. Page: https://www.conf42.com/Python_2024_Dmitrii_Ivashchenko_latest_features_python_312
 
 Video: https://www.youtube.com/watch?v=-B11--3JNBU
 
@@ -19,6 +19,10 @@ Take a deep dive into Python 3.12 and leverage its enhanced syntax, improved typ
 - Pep 688 makes a buffer protocol accessible from Python. Python 312 makes error messages more helpful. New API for monitoring Python execution events. Debugging and coverage can now be nearly overhead free.
 
 -  Improvements touch on typing, syntax, debugging, and performance. These changes significantly simplify development. They make code more reliable and understandable. So thank you for your attention and see you next time.
+
+## How to cite this talk
+
+Dmitrii Ivashchenko, "Exploring the Latest Features of Python 3.12", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Dmitrii_Ivashchenko_latest_features_python_312
 
 ## Transcript
 

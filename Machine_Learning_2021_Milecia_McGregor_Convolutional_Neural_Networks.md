@@ -1,6 +1,6 @@
 # Convolutional Neural Networks in Action
 
-A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Milecia McGregor](https://www.conf42.com/speaker_Milecia_McGregor) (Developer Advocate @ Iterative). Page: https://www.conf42.com/Machine_Learning_2021_Milecia_McGregor_Convolutional_Neural_Networks
+A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Milecia McGregor](https://www.conf42.com/speaker_Milecia_McGregor) (Developer Advocate @ Iterative), July 29 2021. Page: https://www.conf42.com/Machine_Learning_2021_Milecia_McGregor_Convolutional_Neural_Networks
 
 Video: https://www.youtube.com/watch?v=MUOrumcZvKo
 
@@ -17,6 +17,10 @@ In this talk, you will learn some use cases for CNNs, how they work under the ho
 -  neural networks are basically just algorithms that can be used to make predictions. They're made of these multiple layers of nodes. The goal of a neural network is to take advantage of deep learning to try and imitate the way our brain works. There are a lot of different types of CNNs.
 
 - You don't have to use visual studio code to do any of the things that I'm doing. You can even run all of these commands in a regular old console. Let's break down this convolutional neural net. Pretty much much all of this is making a machine learning model.
+
+## How to cite this talk
+
+Milecia McGregor, "Convolutional Neural Networks in Action", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Milecia_McGregor_Convolutional_Neural_Networks
 
 ## Transcript
 

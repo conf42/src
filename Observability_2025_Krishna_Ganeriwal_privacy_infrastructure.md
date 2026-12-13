@@ -1,6 +1,6 @@
 # Observability in Privacy Infrastructure: Building Trustworthy and Compliant Software Systems at Scale
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Krishna Ganeriwal](https://www.conf42.com/speaker_Krishna_Ganeriwal) (Software Engineer @ Meta). Page: https://www.conf42.com/Observability_2025_Krishna_Ganeriwal_privacy_infrastructure
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Krishna Ganeriwal](https://www.conf42.com/speaker_Krishna_Ganeriwal) (Software Engineer @ Meta), June 5 2025. Page: https://www.conf42.com/Observability_2025_Krishna_Ganeriwal_privacy_infrastructure
 
 Video: https://www.youtube.com/watch?v=VtyToTO8cRM
 
@@ -19,6 +19,10 @@ Drawing from real-world experience at Meta and insights from building privacy-aw
 - Quantified impact on audit readiness, fine reduction, and system reliability
 
 Attendees will walk away with a blueprint for embedding observability into their privacy stack—enabling accountable, auditable, and ethically sound data systems.
+
+## How to cite this talk
+
+Krishna Ganeriwal, "Observability in Privacy Infrastructure: Building Trustworthy and Compliant Software Systems at Scale", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Krishna_Ganeriwal_privacy_infrastructure
 
 ## Transcript
 

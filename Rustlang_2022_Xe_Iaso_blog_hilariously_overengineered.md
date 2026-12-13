@@ -1,6 +1,6 @@
 # My Blog is Hilariously Overengineered to the Point People Think it's a Static Site
 
-A talk at [Conf42 Rustlang 2022](https://www.conf42.com/rustlang2022) by [Xe Iaso](https://www.conf42.com/speaker_Xe_Iaso) (Archmage of Infrastructure @ Tailscale). Page: https://www.conf42.com/Rustlang_2022_Xe_Iaso_blog_hilariously_overengineered
+A talk at [Conf42 Rustlang 2022](https://www.conf42.com/rustlang2022) by [Xe Iaso](https://www.conf42.com/speaker_Xe_Iaso) (Archmage of Infrastructure @ Tailscale), September 1 2022. Page: https://www.conf42.com/Rustlang_2022_Xe_Iaso_blog_hilariously_overengineered
 
 Video: https://www.youtube.com/watch?v=6m6FUsi4kGc
 
@@ -15,6 +15,10 @@ Blog engines are a fantastic opportunity for self-expression and overengineering
 - My website is stateless and it farms out its state to a stateful microservice. This allows me to move it around to any server I want very easily. I can also take all this data in RAM and then transform it into whatever kind of feed I want.
 
 - The biggest thing that you can take away from this is that dynamic web apps can be very fast. I'm going to stick around in the chat to answer any questions I haven't answered already. If you have questions, please speak up. I love answering them.
+
+## How to cite this talk
+
+Xe Iaso, "My Blog is Hilariously Overengineered to the Point People Think it's a Static Site", Conf42 Rustlang 2022, September 1 2022. https://www.conf42.com/Rustlang_2022_Xe_Iaso_blog_hilariously_overengineered
 
 ## Transcript
 

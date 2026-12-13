@@ -1,12 +1,16 @@
 # Green Code: Transforming DevOps for a Sustainable Future
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Clifton Reddy](https://www.conf42.com/speaker_Clifton_Reddy) (Web Consultant - Manager @ American National). Page: https://www.conf42.com/DevSecOps_2024_Clifton_Reddy_green_code_sustainable
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Clifton Reddy](https://www.conf42.com/speaker_Clifton_Reddy) (Web Consultant - Manager @ American National), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Clifton_Reddy_green_code_sustainable
 
 Video: https://www.youtube.com/watch?v=dELeVv-ibKM
 
 ## Abstract
 
 Join me for an electrifying exploration of how sustainable software practices can revolutionize DevOps! In this engaging session, we’ll delve into strategies aimed at enhancing code efficiency, minimizing resource consumption, and aligning your organization with vital corporate social responsibility goals.
+
+## How to cite this talk
+
+Clifton Reddy, "Green Code: Transforming DevOps for a Sustainable Future", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Clifton_Reddy_green_code_sustainable
 
 ## Transcript
 

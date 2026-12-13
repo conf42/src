@@ -1,12 +1,16 @@
 # Cloud-Native Retail at Scale: Agility, Resilience, and Cost Efficiency
 
-A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Maruti Pradeep Pakalapati](https://www.conf42.com/speaker_Maruti_Pradeep_Pakalapati) (Software Engineer Technical Lead @ Capital One). Page: https://www.conf42.com/Incident_Management_2025_Maruti_Pradeep_Pakalapati_retail_cloudnative_scalability
+A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Maruti Pradeep Pakalapati](https://www.conf42.com/speaker_Maruti_Pradeep_Pakalapati) (Software Engineer Technical Lead @ Capital One), October 2 2025. Page: https://www.conf42.com/Incident_Management_2025_Maruti_Pradeep_Pakalapati_retail_cloudnative_scalability
 
 Video: https://www.youtube.com/watch?v=ZPVNHoJ3c-A
 
 ## Abstract
 
 Discover how top retailers achieve 99.99% uptime, 50% lower infra costs, and real-time personalization at scale. This session dives into cloud-native strategies, incident resilience, and DevOps practices that drive agility, reliability, and customer loyalty.
+
+## How to cite this talk
+
+Maruti Pradeep Pakalapati, "Cloud-Native Retail at Scale: Agility, Resilience, and Cost Efficiency", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Maruti_Pradeep_Pakalapati_retail_cloudnative_scalability
 
 ## Transcript
 

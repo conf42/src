@@ -1,6 +1,6 @@
 # DevOpsSup - Extended DevOps approach within one, competency-diverse team
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Grzegorz Sztandera](https://www.conf42.com/speaker_Grzegorz_Sztandera) (Operations Manager, Service Owner, Project Manager @ MakoLab). Page: https://www.conf42.com/DevSecOps_2023_Grzegorz_Sztandera_devopssup_extended_devops_one_team
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Grzegorz Sztandera](https://www.conf42.com/speaker_Grzegorz_Sztandera) (Operations Manager, Service Owner, Project Manager @ MakoLab), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Grzegorz_Sztandera_devopssup_extended_devops_one_team
 
 Video: https://www.youtube.com/watch?v=4wPq5EtcYE8
 
@@ -20,6 +20,10 @@ There is no standard scope of DevOps activities. Every project, environment, dep
 - How to integrate the remote team? I joined during the pandemic for building this team. We work on a daily basis with each other. We have a trust for each other inside the team. This process is critical for delivering the high quality and being able to scale up very quickly.
 
 - Macaulay: The most important things that I believe drives us to the point that we are and being able to rapidly expand the operations team. The personality at the very beginning is more important for the team success than technical level. Small teams of course are more flexible and are being more able to be integrated.
+
+## How to cite this talk
+
+Grzegorz Sztandera, "DevOpsSup - Extended DevOps approach within one, competency-diverse team", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Grzegorz_Sztandera_devopssup_extended_devops_one_team
 
 ## Transcript
 

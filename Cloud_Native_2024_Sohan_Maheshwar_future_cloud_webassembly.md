@@ -1,6 +1,6 @@
 # The Future of the Cloud is WebAssembly
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Sohan Maheshwar](https://www.conf42.com/speaker_Sohan_Maheshwar) (Developer Relations Lead @ Fermyon). Page: https://www.conf42.com/Cloud_Native_2024_Sohan_Maheshwar_future_cloud_webassembly
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Sohan Maheshwar](https://www.conf42.com/speaker_Sohan_Maheshwar) (Developer Relations Lead @ Fermyon), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Sohan_Maheshwar_future_cloud_webassembly
 
 Video: https://www.youtube.com/watch?v=S8v1qg56GRo
 
@@ -22,6 +22,10 @@ This talk illustrates the hype behind WebAssembly and why it may be the future o
 - 2023, everyone said, is going to be the year of Webassembly. You can really pack and have dense workloads with multiple functions running in the same piece of hardware. The key to success for cloud computing is multitenancy.
 
 - Spincube is a completely open source project with contributions from companies like Microsoft, Liquid Reply, souser and Fermion. It gives you hyper efficient serverless on kubernetes, completely powered by Webassembly. With this, you can actually run 5000 serverless apps in one Kubernetes node.
+
+## How to cite this talk
+
+Sohan Maheshwar, "The Future of the Cloud is WebAssembly", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Sohan_Maheshwar_future_cloud_webassembly
 
 ## Transcript
 

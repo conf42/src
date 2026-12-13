@@ -1,6 +1,6 @@
 # Improve observability and operational performance for your container workloads
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Suraj Muraleedharan](https://www.conf42.com/speaker_Suraj_Muraleedharan) (Senior DevOps Consultant @ AWS). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Suraj_Muraleedharan_performance_container_workloads
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Suraj Muraleedharan](https://www.conf42.com/speaker_Suraj_Muraleedharan) (Senior DevOps Consultant @ AWS), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Suraj_Muraleedharan_performance_container_workloads
 
 Video: https://www.youtube.com/watch?v=m4DjN-VkeAY
 
@@ -33,6 +33,10 @@ In this session we will see how to improve observability of container workloads 
 - The importance of service level indicators, objective and agreement. Make sure these are incorporated in your sare practice. Not meeting a particular SLA or meeting an SLA determines the success or failure of a service. Some of the guidance which you can follow.
 
 - Make sure you implement the SLIs, SLOs and SLAs for your application in consultation with the stakeholders. If you're running your services on AWS, try and leverage the native tooling that is already available. Hop over to observability workshop AWS and get a hands on experience of all the features which are there.
+
+## How to cite this talk
+
+Suraj Muraleedharan, "Improve observability and operational performance for your container workloads", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Suraj_Muraleedharan_performance_container_workloads
 
 ## Transcript
 

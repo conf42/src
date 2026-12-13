@@ -1,12 +1,16 @@
 # From Monoliths to Microminds: Building Resilient AI Platforms with Multi-Agentic Architecture
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Sidhanta Panigrahy](https://www.conf42.com/speaker_Sidhanta_Panigrahy) (Director Business Technology @ Okta). Page: https://www.conf42.com/Platform_Engineering_2025_Sidhanta_Panigrahy_microminds_monoliths_multi
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Sidhanta Panigrahy](https://www.conf42.com/speaker_Sidhanta_Panigrahy) (Director Business Technology @ Okta), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Sidhanta_Panigrahy_microminds_monoliths_multi
 
 Video: https://www.youtube.com/watch?v=NZvl0xFQBJg
 
 ## Abstract
 
 89% of AI platforms fail at scale—but what if your system got SMARTER under pressure? I'll reveal the multi-agent architecture that's delivering 40% faster performance while traditional systems crash. Real Fortune 500 data, live demos, actionable blueprints. This changes everything.
+
+## How to cite this talk
+
+Sidhanta Panigrahy, "From Monoliths to Microminds: Building Resilient AI Platforms with Multi-Agentic Architecture", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Sidhanta_Panigrahy_microminds_monoliths_multi
 
 ## Transcript
 

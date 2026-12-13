@@ -1,6 +1,6 @@
 # Mastering OpenTelemetry Collector Configuration
 
-A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Steve Flanders](https://www.conf42.com/speaker_Steve_Flanders) (Engineering Leader @ Splunk) and [Curtis Robert](https://www.conf42.com/speaker_Curtis_Robert) (Software Engineer @ Splunk). Page: https://www.conf42.com/Observability_2024_Steve_Flanders_Curtis_Robert_mastering_collector_configuration
+A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Steve Flanders](https://www.conf42.com/speaker_Steve_Flanders) (Engineering Leader @ Splunk) and [Curtis Robert](https://www.conf42.com/speaker_Curtis_Robert) (Software Engineer @ Splunk), June 13 2024. Page: https://www.conf42.com/Observability_2024_Steve_Flanders_Curtis_Robert_mastering_collector_configuration
 
 Video: https://www.youtube.com/watch?v=2rlAUkSNxVE
 
@@ -29,6 +29,10 @@ Are you struggling to make sense of your telemetry data or overwhelmed by your s
 - The opensymmetry collector is able to handle pretty much any use case that you can think of today. It can be deployed in a variety of different form factors that allows you to ingest, process and export your telemetry data. There's plenty of documentation out there. Feel free to contribute and add more.
 
 - We hope you learned a few things about how the collector can be used in your environment environment. If you have any questions, feel free to ping us on the CNCF slack instance. Thank you so much and we'll be chatting soon.
+
+## How to cite this talk
+
+Steve Flanders and Curtis Robert, "Mastering OpenTelemetry Collector Configuration", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Steve_Flanders_Curtis_Robert_mastering_collector_configuration
 
 ## Transcript
 

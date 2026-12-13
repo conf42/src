@@ -1,12 +1,16 @@
 # Transforming Fleet Management with AI, IoT, and Kubernetes: Scalable, Smart, and Sustainable Solutions
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Vamsi Anumolu](https://www.conf42.com/speaker_Vamsi_Anumolu) (Senior Devops Engineer @ iCrossing). Page: https://www.conf42.com/Cloud_Native_2025_Vamsi_Anumolu_fleet_iot_optimization
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Vamsi Anumolu](https://www.conf42.com/speaker_Vamsi_Anumolu) (Senior Devops Engineer @ iCrossing), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Vamsi_Anumolu_fleet_iot_optimization
 
 Video: https://www.youtube.com/watch?v=NPXIGFgVTUM
 
 ## Abstract
 
 Discover how AI, IoT, and Kubernetes are revolutionizing fleet management! Learn how predictive analytics, real-time IoT insights, and scalable cloud-native platforms can slash costs, boost efficiency, and scale operations by 300%. Unleash smarter, greener, and safer fleets in this must-attend!
+
+## How to cite this talk
+
+Vamsi Anumolu, "Transforming Fleet Management with AI, IoT, and Kubernetes: Scalable, Smart, and Sustainable Solutions", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Vamsi_Anumolu_fleet_iot_optimization
 
 ## Transcript
 

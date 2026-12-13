@@ -1,6 +1,6 @@
 # Why are people developing inside containers? How Codespaces takes containerization to the next level
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Rizel Scarlett](https://www.conf42.com/speaker_Rizel_Scarlett) (Developer Advocate & Open Source Advocate @ GitHub). Page: https://www.conf42.com/DevOps_2023_Rizel_Scarlett_developing_inside_containers_codespaces_containerization
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Rizel Scarlett](https://www.conf42.com/speaker_Rizel_Scarlett) (Developer Advocate & Open Source Advocate @ GitHub), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Rizel_Scarlett_developing_inside_containers_codespaces_containerization
 
 Video: https://www.youtube.com/watch?v=Q-64335Gbwc
 
@@ -33,6 +33,10 @@ In this talk, we'll explore the answers to a few questions: - What are container
 - GitHub codespaces allows you to do port forwarding. You can also manage code spaces from the command line. Next up, we're going to use GitHub code spaces to generate some AI art.
 
 - You need to make a GPU powered code space. Then you want to sign up for a hugging face account and generate an API token. Once you do that, you can open up a Jupyter notebook and you're going to run each of these lines. It's really fun to use GitHub code spaces.
+
+## How to cite this talk
+
+Rizel Scarlett, "Why are people developing inside containers? How Codespaces takes containerization to the next level", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Rizel_Scarlett_developing_inside_containers_codespaces_containerization
 
 ## Transcript
 

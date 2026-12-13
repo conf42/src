@@ -1,6 +1,6 @@
 # Staring into the data abyss: Achieving a higher level of cloud security so you can sleep better
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Chris Webber](https://www.conf42.com/speaker_Chris_Webber) (Engineering Director, IT and Operations @ Open Raven). Page: https://www.conf42.com/DevSecOps_2022_Chris_Webber_data_abyss_cloud_security
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Chris Webber](https://www.conf42.com/speaker_Chris_Webber) (Engineering Director, IT and Operations @ Open Raven), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Chris_Webber_data_abyss_cloud_security
 
 Video: https://www.youtube.com/watch?v=b3QhdUJWQX0
 
@@ -28,6 +28,10 @@ Chris Webber, Engineering Director, IT and Operations at Open Raven, will cover 
 - Don't protect data that doesn't need protecting, right. If it isn't there, you don't have to do anything with it. Use intelligent tiering to save money. The next thing is applying lifecycle rules. This ties really closely with using data retention rules.
 
 - Manage your riskiest buckets first. Look for broad write permissions. Focus on large numbers of small files. Classify your data, go figure out what you've got. Ultimately, that's really going to be what is the game changer for you going forward.
+
+## How to cite this talk
+
+Chris Webber, "Staring into the data abyss: Achieving a higher level of cloud security so you can sleep better", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Chris_Webber_data_abyss_cloud_security
 
 ## Transcript
 

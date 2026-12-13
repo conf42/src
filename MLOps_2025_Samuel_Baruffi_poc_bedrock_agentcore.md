@@ -1,12 +1,16 @@
 # From PoC to Production: Shipping Enterprise AI Agents with Amazon Bedrock AgentCore
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Samuel Baruffi](https://www.conf42.com/speaker_Samuel_Baruffi) (Principal Global Solutions Architect @ AWS). Page: https://www.conf42.com/MLOps_2025_Samuel_Baruffi_poc_bedrock_agentcore
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Samuel Baruffi](https://www.conf42.com/speaker_Samuel_Baruffi) (Principal Global Solutions Architect @ AWS), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Samuel_Baruffi_poc_bedrock_agentcore
 
 Video: https://www.youtube.com/watch?v=ZAqZDBADoKY
 
 ## Abstract
 
 Many AI agent projects stall at proof-of-concept because production demands security, scalability, and integration. Amazon Bedrock AgentCore changes this by providing managed services for identity, gateway-based tool access, runtime isolation, memory, and observability. In this talk, you’ll learn how to operationalize agents beyond chatbots: securely connecting to enterprise systems, handling long-running tasks, and migrating PoCs into production-ready deployments. We’ll explore patterns for authentication, memory, and monitoring—plus a blueprint you can apply to ship your next enterprise AI agent with confidence.
+
+## How to cite this talk
+
+Samuel Baruffi, "From PoC to Production: Shipping Enterprise AI Agents with Amazon Bedrock AgentCore", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Samuel_Baruffi_poc_bedrock_agentcore
 
 ## Transcript
 

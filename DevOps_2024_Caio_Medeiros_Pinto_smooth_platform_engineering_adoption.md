@@ -1,6 +1,6 @@
 # 3 Practices to Ensure a Smooth Platform Engineering Adoption
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Caio Medeiros Pinto](https://www.conf42.com/speaker_Caio_Medeiros_Pinto) (DevOps & EE Lead @ Citi). Page: https://www.conf42.com/DevOps_2024_Caio_Medeiros_Pinto_smooth_platform_engineering_adoption
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Caio Medeiros Pinto](https://www.conf42.com/speaker_Caio_Medeiros_Pinto) (DevOps & EE Lead @ Citi), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Caio_Medeiros_Pinto_smooth_platform_engineering_adoption
 
 Video: https://www.youtube.com/watch?v=pjwmSKQpV5g
 
@@ -21,6 +21,10 @@ Enhance your chances of success by implementing three proven practices that addr
 - Adopting DevOps and platform engineering is not something that is easy to do, right? There are ways to face out the challenges we usually will have. Some of them are related to any transformation process.
 
 -  platform engineering is useful to support the DevOps adoption and ensure that the whole organization the IT organization. All the different roles we have inside work together to make the organization succeed. There are some mistakes in the platform engineering adoption you can avoid.
+
+## How to cite this talk
+
+Caio Medeiros Pinto, "3 Practices to Ensure a Smooth Platform Engineering Adoption", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Caio_Medeiros_Pinto_smooth_platform_engineering_adoption
 
 ## Transcript
 

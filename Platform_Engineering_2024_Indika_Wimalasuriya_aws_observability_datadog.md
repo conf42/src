@@ -1,12 +1,16 @@
 # AWS Observability as Code: Leveraging Datadog for Advanced Platform Engineering
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Indika Wimalasuriya](https://www.conf42.com/speaker_Indika_Wimalasuriya) (Associate Director, Senior Systems Engineering Manager @ Virtusa). Page: https://www.conf42.com/Platform_Engineering_2024_Indika_Wimalasuriya_aws_observability_datadog
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Indika Wimalasuriya](https://www.conf42.com/speaker_Indika_Wimalasuriya) (Associate Director, Senior Systems Engineering Manager @ Virtusa), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Indika_Wimalasuriya_aws_observability_datadog
 
 Video: https://www.youtube.com/watch?v=kSm8FWnOU30
 
 ## Abstract
 
 Observability is a core challenge in modern platform engineering, complicated by diverse tools and dynamic environments. Leveraging AWS and Datadog as code can resolve these issues, creating a streamlined observability platform that enhances monitoring, reliability, and system management.
+
+## How to cite this talk
+
+Indika Wimalasuriya, "AWS Observability as Code: Leveraging Datadog for Advanced Platform Engineering", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Indika_Wimalasuriya_aws_observability_datadog
 
 ## Transcript
 

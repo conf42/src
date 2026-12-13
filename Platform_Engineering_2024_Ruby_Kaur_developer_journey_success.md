@@ -1,12 +1,16 @@
 # Navigating the Developer's Journey: Crafting an Effective Roadmap for Success
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Ruby Kaur](https://www.conf42.com/speaker_Ruby_Kaur) (Senior Director Product Manager @ Best Egg). Page: https://www.conf42.com/Platform_Engineering_2024_Ruby_Kaur_developer_journey_success
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Ruby Kaur](https://www.conf42.com/speaker_Ruby_Kaur) (Senior Director Product Manager @ Best Egg), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Ruby_Kaur_developer_journey_success
 
 Video: https://www.youtube.com/watch?v=ranMsqzaD58
 
 ## Abstract
 
 Don’t miss this conference session for practical insights into crafting your developer roadmap. We’ll start by discussing pain points and exploring challenges developers encounter. Learn valuable strategies to work backward and propel your technical product forward.
+
+## How to cite this talk
+
+Ruby Kaur, "Navigating the Developer's Journey: Crafting an Effective Roadmap for Success", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Ruby_Kaur_developer_journey_success
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # The CTO DevOps Handbook: Simple Principles and Examples
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Michael Zion](https://www.conf42.com/speaker_Michael_Zion) (Founder & CEO @ MeteorOps). Page: https://www.conf42.com/DevOps_2024_Michael_Zion_cto_handbook_principles_examples
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Michael Zion](https://www.conf42.com/speaker_Michael_Zion) (Founder & CEO @ MeteorOps), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Michael_Zion_cto_handbook_principles_examples
 
 Video: https://www.youtube.com/watch?v=zm3_tonsdeM
 
@@ -27,6 +27,10 @@ Nail the DevOps part as your company's CTO:
 - The next thing is choose the right tools. The tool should have native state management built inside. Second thing, it has a big community and good docs. The more common a tool is, the more likely you are to have solutions or common problems somewhere.
 
 - Set useful goals. What do I mean by set useful goals? I mean you want to do DevOps. Split shared and end specific resources deployment. Don't complicate things, just keep it simple and make it easier for you to work.
+
+## How to cite this talk
+
+Michael Zion, "The CTO DevOps Handbook: Simple Principles and Examples", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Michael_Zion_cto_handbook_principles_examples
 
 ## Transcript
 

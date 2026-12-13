@@ -1,6 +1,6 @@
 # Getting Reactive with Relational Databases and R2DBC
 
-A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Rob Hedgpeth](https://www.conf42.com/speaker_Rob_Hedgpeth) (Director, Developer Relations @ MariaDB). Page: https://www.conf42.com/Enterprise_Software_2021_Rob_Hedgpeth_relational_databases_r2dbc
+A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Rob Hedgpeth](https://www.conf42.com/speaker_Rob_Hedgpeth) (Director, Developer Relations @ MariaDB), March 25 2021. Page: https://www.conf42.com/Enterprise_Software_2021_Rob_Hedgpeth_relational_databases_r2dbc
 
 Video: https://www.youtube.com/watch?v=MF7UItjxDWA
 
@@ -35,6 +35,10 @@ In this session, we’ll briefly go over the fundamentals that make R2DBC so pow
 - Using spring data RDBC, we really want to take advantage of the idea of repository. A repository allows us to communicate in a very simple way to a repository of information underneath. This information is actually going to be tied directly to our task table.
 
 -  RDBC IO is now a part of the. reactive foundation of the R two DBC. It's expected to be completely. implemented in GA or one year. If you'd like to check out the code for mariadb. com's implementation, please go and check out more examples.
+
+## How to cite this talk
+
+Rob Hedgpeth, "Getting Reactive with Relational Databases and R2DBC", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Rob_Hedgpeth_relational_databases_r2dbc
 
 ## Transcript
 

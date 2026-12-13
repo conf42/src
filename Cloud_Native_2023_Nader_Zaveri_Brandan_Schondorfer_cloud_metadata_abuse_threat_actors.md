@@ -1,6 +1,6 @@
 # Old Services, New Tricks: Cloud Metadata Abuse by Threat Actors
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Nader Zaveri](https://www.conf42.com/speaker_Nader_Zaveri) (Senior Manager - Incident Response & Remediation @ Mandiant (Google Cloud)) and [Brandan Schondorfer](https://www.conf42.com/speaker_Brandan_Schondorfer) (Principal Consultant @ Mandiant (Google Cloud)). Page: https://www.conf42.com/Cloud_Native_2023_Nader_Zaveri_Brandan_Schondorfer_cloud_metadata_abuse_threat_actors
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Nader Zaveri](https://www.conf42.com/speaker_Nader_Zaveri) (Senior Manager - Incident Response & Remediation @ Mandiant (Google Cloud)) and [Brandan Schondorfer](https://www.conf42.com/speaker_Brandan_Schondorfer) (Principal Consultant @ Mandiant (Google Cloud)), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Nader_Zaveri_Brandan_Schondorfer_cloud_metadata_abuse_threat_actors
 
 Video: https://www.youtube.com/watch?v=1W7Ss9AaOn0
 
@@ -25,6 +25,10 @@ This presentation covers how threat actors performed the exploitation and IMDS a
 - There's obviously not a vulnerability, it's a misconfiguration. A vulnerability scanner will not catch this. This is where you need to expand your vulnerability scanners to have something like an attack service management.
 
 - If you guys have any questions for Brandon or Nader, they will be outside those doors to my right, your left in about 5 minutes. If you want to chat, we'll be back here at 245 in about 15 minutes.
+
+## How to cite this talk
+
+Nader Zaveri and Brandan Schondorfer, "Old Services, New Tricks: Cloud Metadata Abuse by Threat Actors", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Nader_Zaveri_Brandan_Schondorfer_cloud_metadata_abuse_threat_actors
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Scaling MLOps with Self-Service Platforms: Architectures for Automation, Governance, and Velocity
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Rajeev Chevuri](https://www.conf42.com/speaker_Rajeev_Chevuri) (Sr. Cloud Devops Engineer @ Freddie Mac). Page: https://www.conf42.com/MLOps_2025_Rajeev_Chevuri_scaling_mlops_self
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Rajeev Chevuri](https://www.conf42.com/speaker_Rajeev_Chevuri) (Sr. Cloud Devops Engineer @ Freddie Mac), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Rajeev_Chevuri_scaling_mlops_self
 
 Video: https://www.youtube.com/watch?v=4U1PCM8oYBw
 
 ## Abstract
 
 Discover how self-service ML platforms are transforming MLOps—enabling faster deployments, robust governance, and cost-efficient scaling. Learn how to architect automated, developer-friendly pipelines that power real-time, enterprise-grade AI from cloud to edge.
+
+## How to cite this talk
+
+Rajeev Chevuri, "Scaling MLOps with Self-Service Platforms: Architectures for Automation, Governance, and Velocity", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Rajeev_Chevuri_scaling_mlops_self
 
 ## Transcript
 

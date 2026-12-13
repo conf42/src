@@ -1,6 +1,6 @@
 # Destructuring frontend monoliths with Microfrontends
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Trishul Goel](https://www.conf42.com/speaker_Trishul_Goel) (Principal Engineer @ Westwing). Page: https://www.conf42.com/JavaScript_2021_Trishul_Goel_monolith_Microfrontends
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Trishul Goel](https://www.conf42.com/speaker_Trishul_Goel) (Principal Engineer @ Westwing), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Trishul_Goel_monolith_Microfrontends
 
 Video: https://www.youtube.com/watch?v=frregZU6ck0
 
@@ -21,6 +21,10 @@ In this talk, we will discuss the complete Microfrontends architecture pattern, 
 - We have implemented microfrontend and investing in in our shop. The biggest challenge was keeping design consistent throughout all the micro front ends. Instead of doing it manually for every micro frontend, what we use is a templating engine. Another challenge was decoupling code from app shell.
 
 - Westwing broke its huge monolith into small micro front ends and app shell. Instead of copying this logic into every micro front end, we created small utility NPM packages. This helped us to have a smooth and more productive developer experience.
+
+## How to cite this talk
+
+Trishul Goel, "Destructuring frontend monoliths with Microfrontends", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Trishul_Goel_monolith_Microfrontends
 
 ## Transcript
 

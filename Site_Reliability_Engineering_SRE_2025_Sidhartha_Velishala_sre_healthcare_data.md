@@ -1,12 +1,16 @@
 # SRE and Healthcare Data Compliance: Balancing Security and Reliability
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sidhartha Velishala](https://www.conf42.com/speaker_Sidhartha_Velishala) (Technical SME @ Humana). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sidhartha_Velishala_sre_healthcare_data
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sidhartha Velishala](https://www.conf42.com/speaker_Sidhartha_Velishala) (Technical SME @ Humana), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sidhartha_Velishala_sre_healthcare_data
 
 Video: https://www.youtube.com/watch?v=1j_byywYEGo
 
 ## Abstract
 
 Site Reliability Engineering (SRE) is transforming how healthcare organizations maintain uptime, security, and performance in critical systems. In this talk,
+
+## How to cite this talk
+
+Sidhartha Velishala, "SRE and Healthcare Data Compliance: Balancing Security and Reliability", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sidhartha_Velishala_sre_healthcare_data
 
 ## Transcript
 

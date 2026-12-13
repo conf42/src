@@ -1,12 +1,16 @@
 # AI Infrastructure over Ethernet: Secure, Scalable, High-Performance Design
 
-A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Nazim Khan](https://www.conf42.com/speaker_Nazim_Khan) (Technical Solutions Architect @ Cisco Systems). Page: https://www.conf42.com/DevSecOps_2025_Nazim_Khan_ethernet_ai_infra
+A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Nazim Khan](https://www.conf42.com/speaker_Nazim_Khan) (Technical Solutions Architect @ Cisco Systems), December 4 2025. Page: https://www.conf42.com/DevSecOps_2025_Nazim_Khan_ethernet_ai_infra
 
 Video: https://www.youtube.com/watch?v=J09-1CSmOns
 
 ## Abstract
 
 Discover how Ethernet is transforming AI infrastructure. From RoCEv2 to UEC-driven standards, learn how to build secure, scalable, and high-performance networks that rival InfiniBand empowering AI training, inference, and DevSecOps at scale.
+
+## How to cite this talk
+
+Nazim Khan, "AI Infrastructure over Ethernet: Secure, Scalable, High-Performance Design", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Nazim_Khan_ethernet_ai_infra
 
 ## Transcript
 

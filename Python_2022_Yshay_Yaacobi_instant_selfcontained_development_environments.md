@@ -1,6 +1,6 @@
 # Using development containers for instant developer onboarding
 
-A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Yshay Yaacobi](https://www.conf42.com/speaker_Yshay_Yaacobi) (Co-Founder & CTO @ Livecycle). Page: https://www.conf42.com/Python_2022_Yshay_Yaacobi_instant_selfcontained_development_environments
+A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Yshay Yaacobi](https://www.conf42.com/speaker_Yshay_Yaacobi) (Co-Founder & CTO @ Livecycle), January 27 2022. Page: https://www.conf42.com/Python_2022_Yshay_Yaacobi_instant_selfcontained_development_environments
 
 Video: https://www.youtube.com/watch?v=crQAm7-dTh8
 
@@ -29,6 +29,10 @@ Using several patterns & developer containers we can create an amazing developer
 - The last project I'm going to show is a protocol cost model, is a tool to manage Kubernetes cost. Deployments can really be complex. Using dev container maybe we use a single kubernetes distorted version and it can make the life much more easy.
 
 - In the future every repository will be self contained. Everything will be controlled with source history. The time to onboard new developers so far is less than 3 hours. Do we have alternative to vs code when using dev containers?
+
+## How to cite this talk
+
+Yshay Yaacobi, "Using development containers for instant developer onboarding", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Yshay_Yaacobi_instant_selfcontained_development_environments
 
 ## Transcript
 

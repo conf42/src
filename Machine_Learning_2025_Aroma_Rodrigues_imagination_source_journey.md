@@ -1,12 +1,16 @@
 # The Limits of Imagination : An Open Source journey
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Aroma Rodrigues](https://www.conf42.com/speaker_Aroma_Rodrigues) (Software Engineer @ Microsoft). Page: https://www.conf42.com/Machine_Learning_2025_Aroma_Rodrigues_imagination_source_journey
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Aroma Rodrigues](https://www.conf42.com/speaker_Aroma_Rodrigues) (Software Engineer @ Microsoft), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Aroma_Rodrigues_imagination_source_journey
 
 Video: https://www.youtube.com/watch?v=mBOzULTcWlg
 
 ## Abstract
 
 A journey filled with bold ideas, epic failures, brilliance. Started in 2016, I built a shoe to help the visually impaired navigate the world. Armed with an Arduino, an Android phone, and an unreasonable amount of optimism, I hacked together an obstruction-sensing prototype that actually worked!
+
+## How to cite this talk
+
+Aroma Rodrigues, "The Limits of Imagination : An Open Source journey", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Aroma_Rodrigues_imagination_source_journey
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Taming the spatio-temporal-causal uncertainty in Chaos Engineering and Observability
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Mahesh Venkataraman](https://www.conf42.com/speaker_Mahesh_Venkataraman) (Managing Director @ Accenture). Page: https://www.conf42.com/Chaos_Engineering_2021_Mahesh_Venkataraman_spatio_temporal_causal_uncertainty_observability
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Mahesh Venkataraman](https://www.conf42.com/speaker_Mahesh_Venkataraman) (Managing Director @ Accenture), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Mahesh_Venkataraman_spatio_temporal_causal_uncertainty_observability
 
 Video: https://www.youtube.com/watch?v=QrdhysXUiJQ
 
@@ -17,6 +17,10 @@ Another challenge in prognosis and diagnosis is determining causality and connec
 ## Key takeaways
 
 - Distributed systems are complex and prone to failures. The challenge is to digest massive quantities of data to find patterns and correlate seemingly unrelated events for performing prognosis and prognosis. There are multiple challenges in proactively discovering failure modes and performing diagnosis.
+
+## How to cite this talk
+
+Mahesh Venkataraman, "Taming the spatio-temporal-causal uncertainty in Chaos Engineering and Observability", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Mahesh_Venkataraman_spatio_temporal_causal_uncertainty_observability
 
 ## Transcript
 

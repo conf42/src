@@ -1,6 +1,6 @@
 # Bridging the Gap: Leveraging Incidents to Align Platform and Product Engineering
 
-A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Gonzalo Maldonado](https://www.conf42.com/speaker_Gonzalo_Maldonado) (Staff Engineer @ FireHydrant). Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Gonzalo_Maldonado_incidents_align_platform_product_engineering
+A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Gonzalo Maldonado](https://www.conf42.com/speaker_Gonzalo_Maldonado) (Staff Engineer @ FireHydrant), May 4 2023. Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Gonzalo_Maldonado_incidents_align_platform_product_engineering
 
 Video: https://www.youtube.com/watch?v=CKv3o9oBu-M
 
@@ -21,6 +21,10 @@ Incidents can be a real eye-opener when it comes to the flaws in your infrastruc
 -  implementing business value proxy metrics, bpms for short. Bpms are objective measures on how well your system is performing business wise. This allows us to build a lot of alignment between different parts of our business.
 
 - Make sure that you're using some sort of incident management software to capture your learnings. Just utilize the learnings to create BPM backed alerts. The most successful way to introduce bpms is to have alignment with the rest of your company.
+
+## How to cite this talk
+
+Gonzalo Maldonado, "Bridging the Gap: Leveraging Incidents to Align Platform and Product Engineering", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Gonzalo_Maldonado_incidents_align_platform_product_engineering
 
 ## Transcript
 

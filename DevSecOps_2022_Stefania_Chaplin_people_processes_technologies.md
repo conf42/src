@@ -1,6 +1,6 @@
 # Implementing True DevSecOps with People, Processes, and Technologies
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Stefania Chaplin](https://www.conf42.com/speaker_Stefania_Chaplin) (Solutions Architect @ GitLab). Page: https://www.conf42.com/DevSecOps_2022_Stefania_Chaplin_people_processes_technologies
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Stefania Chaplin](https://www.conf42.com/speaker_Stefania_Chaplin) (Solutions Architect @ GitLab), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Stefania_Chaplin_people_processes_technologies
 
 Video: https://www.youtube.com/watch?v=ir0qo9mdiuw
 
@@ -21,6 +21,10 @@ This will bring benefits to security, development and the entire DevSecOps pipel
 - GitLab. wants to empower developers, we want to lower our overall security exposure. Scan results, allow developers give them their security information and do it when they're committing code. You end up with predictable costs with all your security scanning within the pipeline and also integrated within as well.
 
 - When you have people, process and technology, that's when you can drive true business value. You can improve your operational efficiencies, reduce your security and compliance risk and fundamentally deliver better software faster. Thank you everyone for listening and look forward to catching up in the future.
+
+## How to cite this talk
+
+Stefania Chaplin, "Implementing True DevSecOps with People, Processes, and Technologies", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Stefania_Chaplin_people_processes_technologies
 
 ## Transcript
 

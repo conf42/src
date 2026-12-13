@@ -1,6 +1,6 @@
 # Play with KinD, nGinx Ingress Controller and Secured gRPC server
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Mahendra Bagul](https://www.conf42.com/speaker_Mahendra_Bagul) (Software Engineer @ InfraCloud Technologies). Page: https://www.conf42.com/Golang_2021_Mahendra_Bagul_KinD_nGinx_Ingress_Controller_Secured_gRPC_server
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Mahendra Bagul](https://www.conf42.com/speaker_Mahendra_Bagul) (Software Engineer @ InfraCloud Technologies), June 24 2021. Page: https://www.conf42.com/Golang_2021_Mahendra_Bagul_KinD_nGinx_Ingress_Controller_Secured_gRPC_server
 
 Video: https://www.youtube.com/watch?v=1Jbmtdjxhjs
 
@@ -32,6 +32,10 @@ NodeJs gRPC Client (possesses its own client-certificates)
 - Let me walk you through the Golang GrPC server. In the protobops folder I have employee proto, okay, so this is the way to define the contract. The next thing would be the Kubernetes folder. Here I have two config maps to store the server data. And in the deployment I have just one container running.
 
 - Golang server is up and running inside a Kubernetes cluster. Now we will move to node JrPC client and we will try to run it. It will talk to the Golang GrPC server running behind the ingress. Let's walk through the code.
+
+## How to cite this talk
+
+Mahendra Bagul, "Play with KinD, nGinx Ingress Controller and Secured gRPC server", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Mahendra_Bagul_KinD_nGinx_Ingress_Controller_Secured_gRPC_server
 
 ## Transcript
 

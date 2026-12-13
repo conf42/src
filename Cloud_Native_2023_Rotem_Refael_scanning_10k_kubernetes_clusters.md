@@ -1,6 +1,6 @@
 # What We've Learned from Scanning 10K+ Kubernetes Clusters
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Rotem Refael](https://www.conf42.com/speaker_Rotem_Refael) (Director of Engineering @ ARMO). Page: https://www.conf42.com/Cloud_Native_2023_Rotem_Refael_scanning_10k_kubernetes_clusters
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Rotem Refael](https://www.conf42.com/speaker_Rotem_Refael) (Director of Engineering @ ARMO), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Rotem_Refael_scanning_10k_kubernetes_clusters
 
 Video: https://www.youtube.com/watch?v=qkyoMCV9PwU
 
@@ -15,6 +15,10 @@ Kubernetes security is still hard, and it is possible to get a better understand
 - 63% of clusters have workloads that are exposed outside the cluster without any ingress block. 23% of the cluster had like application running with dangerous Linux capabilities. 46 of container had one or more critical vulnerabilities specifically. If you have any critical vulnerability is mandatory to fix.
 
 - Most of companies already run like Kubernetes clusters and security is a big pain, but no one really wants to deal or handle it. And as I said, DevOps are the new security personas. And we are overwhelmed with misconfiguration and vulnerabilities.
+
+## How to cite this talk
+
+Rotem Refael, "What We've Learned from Scanning 10K+ Kubernetes Clusters", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Rotem_Refael_scanning_10k_kubernetes_clusters
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Embracing Hexagonal Architecture with Serverless
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Luca Mezzalira](https://www.conf42.com/speaker_Luca_Mezzalira) (Principal Solutions Architect @ AWS). Page: https://www.conf42.com/JavaScript_2021_Luca_Mezzalira_hexagonal_architecture_serverless
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Luca Mezzalira](https://www.conf42.com/speaker_Luca_Mezzalira) (Principal Solutions Architect @ AWS), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Luca_Mezzalira_hexagonal_architecture_serverless
 
 Video: https://www.youtube.com/watch?v=V6v6nnD1qZE
 
@@ -21,6 +21,10 @@ AWS Lambda provided the perfect environment to work with this architecture, more
 - Another approach is web application modernization. Using a modular approach, you can extract pieces from a lambda or from a microservice very quickly. Another approach could be hired strategies. Despite it, only a new concept is evolving through different and used through different architectures.
 
 - Thank you very much for your time. If you have any questions you can draw me a line that is on the bottom left of this slide. Feel free to to contact me and I hope that you have a great rest of the office.
+
+## How to cite this talk
+
+Luca Mezzalira, "Embracing Hexagonal Architecture with Serverless", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Luca_Mezzalira_hexagonal_architecture_serverless
 
 ## Transcript
 

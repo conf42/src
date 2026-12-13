@@ -1,12 +1,16 @@
 # Shaping next generations of architectures with Dapr
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Christophe Gigax](https://www.conf42.com/speaker_Christophe_Gigax) (Cloud Solution Architect @ Hager Group). Page: https://www.conf42.com/Kube_Native_2025_Christophe_Gigax_dapr_architectures_cloudnative
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Christophe Gigax](https://www.conf42.com/speaker_Christophe_Gigax) (Cloud Solution Architect @ Hager Group), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Christophe_Gigax_dapr_architectures_cloudnative
 
 Video: https://www.youtube.com/watch?v=avKQI0V9rGg
 
 ## Abstract
 
 Building distributed microservices is tough. Dapr, an open‑source app abstraction layer, streamlines microservice development by exposing features like state management, pub/sub, and more via standard APIs. Tech‑agnostic and Kubernetes‑friendly, it simplifies orchestration and delivery.
+
+## How to cite this talk
+
+Christophe Gigax, "Shaping next generations of architectures with Dapr", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Christophe_Gigax_dapr_architectures_cloudnative
 
 ## Transcript
 

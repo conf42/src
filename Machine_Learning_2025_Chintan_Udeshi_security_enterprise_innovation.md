@@ -1,12 +1,16 @@
 # Beyond the Hype: Implementing Robust AI Security for Enterprise Innovation
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Chintan Udeshi](https://www.conf42.com/speaker_Chintan_Udeshi) (Principal Product Manager @ Palo Alto Networks). Page: https://www.conf42.com/Machine_Learning_2025_Chintan_Udeshi_security_enterprise_innovation
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Chintan Udeshi](https://www.conf42.com/speaker_Chintan_Udeshi) (Principal Product Manager @ Palo Alto Networks), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Chintan_Udeshi_security_enterprise_innovation
 
 Video: https://www.youtube.com/watch?v=JUVZXO9swIY
 
 ## Abstract
 
 Unlock the secret to AI security mastery: learn how top companies slash security incidents by 47% while deploying AI 3.4x faster. Protect your innovation, outpace competitors, and build stakeholder trust—all with proven strategies you can implement tomorrow.
+
+## How to cite this talk
+
+Chintan Udeshi, "Beyond the Hype: Implementing Robust AI Security for Enterprise Innovation", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Chintan_Udeshi_security_enterprise_innovation
 
 ## Transcript
 

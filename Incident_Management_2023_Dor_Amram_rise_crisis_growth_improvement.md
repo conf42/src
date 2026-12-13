@@ -1,6 +1,6 @@
 # A Team That Rises From Crisis: Leveraging Incidents for Growth and Improvement
 
-A talk at [Conf42 Incident Management 2023](https://www.conf42.com/im2023) by [Dor Amram](https://www.conf42.com/speaker_Dor_Amram) (Data / Server Engineer @ SimilarWeb). Page: https://www.conf42.com/Incident_Management_2023_Dor_Amram_rise_crisis_growth_improvement
+A talk at [Conf42 Incident Management 2023](https://www.conf42.com/im2023) by [Dor Amram](https://www.conf42.com/speaker_Dor_Amram) (Data / Server Engineer @ SimilarWeb), October 19 2023. Page: https://www.conf42.com/Incident_Management_2023_Dor_Amram_rise_crisis_growth_improvement
 
 Video: https://www.youtube.com/watch?v=V1IIQuBT4_0
 
@@ -43,6 +43,10 @@ In a rapidly changing business landscape, survival isn't enough; it's time to th
 - Increase your resiliency. First of all, you can upgrade it. Do that before something happens, not after. Also invest in your transparency and discoverability. Share your knowledge. Make other people rise from your incidents.
 
 - So let's recap. You want to increase your resiliency. You don't want any tiny bug to disrupt your system entirely. When the winds of change blow, build walls while other build windmills. Use it as your tool. Look for it. Evolve from it.
+
+## How to cite this talk
+
+Dor Amram, "A Team That Rises From Crisis: Leveraging Incidents for Growth and Improvement", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Dor_Amram_rise_crisis_growth_improvement
 
 ## Transcript
 

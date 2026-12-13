@@ -1,12 +1,16 @@
 # AI-Driven Platform Engineering: Automating Infrastructure at Scale for Enhanced Developer Experience
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Anbarasu Aladiyan](https://www.conf42.com/speaker_Anbarasu_Aladiyan) (Lead Java Full Stack Engineer @ Compunnel). Page: https://www.conf42.com/Platform_Engineering_2025_Anbarasu_Aladiyan_automating_enhanced_experience
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Anbarasu Aladiyan](https://www.conf42.com/speaker_Anbarasu_Aladiyan) (Lead Java Full Stack Engineer @ Compunnel), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Anbarasu_Aladiyan_automating_enhanced_experience
 
 Video: https://www.youtube.com/watch?v=rs3_kJ75xiE
 
 ## Abstract
 
 AI transforms platform engineering: 58% faster deployments, 67% reduced provisioning time, 78% improved developer satisfaction. Learn practical strategies for intelligent automation, self-healing systems, and scalable platforms that cut costs by 56%.
+
+## How to cite this talk
+
+Anbarasu Aladiyan, "AI-Driven Platform Engineering: Automating Infrastructure at Scale for Enhanced Developer Experience", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Anbarasu_Aladiyan_automating_enhanced_experience
 
 ## Transcript
 

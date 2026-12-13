@@ -1,6 +1,6 @@
 # Peek into Observability from testers lens
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Parveen Khan](https://www.conf42.com/speaker_Parveen_Khan) (Senior QA Consultant @ ThoughtWorks). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Parveen_Khan_peek_into_observability_testers_lens
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Parveen Khan](https://www.conf42.com/speaker_Parveen_Khan) (Senior QA Consultant @ ThoughtWorks), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Parveen_Khan_peek_into_observability_testers_lens
 
 Video: https://www.youtube.com/watch?v=nQxd9CrmXo4
 
@@ -33,6 +33,10 @@ Key takeaways
 - If you're talking about distributed systems, we don't want to get into each different services and try to look at these logs. So rather than having, we should have them centralized at one place so it's easier.
 
 - Testers are really very curious explorers and great at asking questions. Trace is kind of like telling you a story which gives more low level details. Having access to these kind of tools allows the testers to look under the hood. It's not just about finding the information, but it could help us uncover understanding of our product.
+
+## How to cite this talk
+
+Parveen Khan, "Peek into Observability from testers lens", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Parveen_Khan_peek_into_observability_testers_lens
 
 ## Transcript
 

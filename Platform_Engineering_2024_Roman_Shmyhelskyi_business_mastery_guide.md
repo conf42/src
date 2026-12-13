@@ -1,12 +1,16 @@
 # The Engineer’s Guide to Business Mastery: Thinking Beyond the Blueprint
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Roman Shmyhelskyi](https://www.conf42.com/speaker_Roman_Shmyhelskyi) (Software Engineering Manager @ Hitachi Vantara). Page: https://www.conf42.com/Platform_Engineering_2024_Roman_Shmyhelskyi_business_mastery_guide
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Roman Shmyhelskyi](https://www.conf42.com/speaker_Roman_Shmyhelskyi) (Software Engineering Manager @ Hitachi Vantara), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Roman_Shmyhelskyi_business_mastery_guide
 
 Video: https://www.youtube.com/watch?v=pC_WqExEc0s
 
 ## Abstract
 
 Discover how to elevate your engineering career by mastering business skills. I’ll show you how to communicate effectively with stakeholders and strategically advance using real-world examples.
+
+## How to cite this talk
+
+Roman Shmyhelskyi, "The Engineer’s Guide to Business Mastery: Thinking Beyond the Blueprint", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Roman_Shmyhelskyi_business_mastery_guide
 
 ## Transcript
 

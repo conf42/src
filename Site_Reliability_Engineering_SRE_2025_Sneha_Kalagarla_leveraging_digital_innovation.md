@@ -1,12 +1,16 @@
 # Leveraging Digital Innovation for Environmental Compliance: A Path to Sustainability & Excellence
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sneha Kalagarla](https://www.conf42.com/speaker_Sneha_Kalagarla) (Cleveland State University). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sneha_Kalagarla_leveraging_digital_innovation
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sneha Kalagarla](https://www.conf42.com/speaker_Sneha_Kalagarla) (Cleveland State University), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sneha_Kalagarla_leveraging_digital_innovation
 
 Video: https://www.youtube.com/watch?v=sYqkAv__Mko
 
 ## Abstract
 
 Discover how digital platforms are transforming environmental protection! From AI-driven tools to real-time monitoring, this talk unveils strategies that enhance efficiency, cut costs, and drive sustainability. Join us to explore the future of smarter, greener regulatory systems!
+
+## How to cite this talk
+
+Sneha Kalagarla, "Leveraging Digital Innovation for Environmental Compliance: A Path to Sustainability & Excellence", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sneha_Kalagarla_leveraging_digital_innovation
 
 ## Transcript
 

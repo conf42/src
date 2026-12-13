@@ -1,6 +1,6 @@
 # Sketching Algorithms: Making Sense of Big Data in a Single Stroke
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Tun Shwe](https://www.conf42.com/speaker_Tun_Shwe) (VP of Data / DevRel @ Quix). Page: https://www.conf42.com/Python_2024_Tun_Shwe_sketching_algorithms_big_data
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Tun Shwe](https://www.conf42.com/speaker_Tun_Shwe) (VP of Data / DevRel @ Quix), February 29 2024. Page: https://www.conf42.com/Python_2024_Tun_Shwe_sketching_algorithms_big_data
 
 Video: https://www.youtube.com/watch?v=d8d9orr7WQQ
 
@@ -21,6 +21,10 @@ What if you could take all your big data problems and shrink them down into smal
 - The Apache data sketches project was started at Yahoo in 2019. It's available in Java, C Plus plus, and you'll be happy to know it's also available in Python. It has a really active community and it's got a good roadmap for implementing sketches.
 
 - You can get started with streaming data using Python today. You may already have sketching algorithms available to you if you use certain database technologies or processing engines. Here are the links to the Quickstream's open source library in GitHub, where you can start the project.
+
+## How to cite this talk
+
+Tun Shwe, "Sketching Algorithms: Making Sense of Big Data in a Single Stroke", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Tun_Shwe_sketching_algorithms_big_data
 
 ## Transcript
 

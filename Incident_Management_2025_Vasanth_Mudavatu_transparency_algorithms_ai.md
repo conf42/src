@@ -1,12 +1,16 @@
 # Algorithmic Transparency in Action: Strengthening AI-Driven Incident Management
 
-A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Vasanth Mudavatu](https://www.conf42.com/speaker_Vasanth_Mudavatu) (Senior Principal Software Engineer - Gen AI, ML & Application Security Products @ Dell Technologies). Page: https://www.conf42.com/Incident_Management_2025_Vasanth_Mudavatu_transparency_algorithms_ai
+A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Vasanth Mudavatu](https://www.conf42.com/speaker_Vasanth_Mudavatu) (Senior Principal Software Engineer - Gen AI, ML & Application Security Products @ Dell Technologies), October 2 2025. Page: https://www.conf42.com/Incident_Management_2025_Vasanth_Mudavatu_transparency_algorithms_ai
 
 Video: https://www.youtube.com/watch?v=yZW-FjoXOqQ
 
 ## Abstract
 
 Can you trust your AI during a breach? Learn how algorithmic transparency boosts incident resolution, reduces false positives, and streamlines forensics. Discover practical tools and frameworks that make your AI-driven response both powerful and explainable.
+
+## How to cite this talk
+
+Vasanth Mudavatu, "Algorithmic Transparency in Action: Strengthening AI-Driven Incident Management", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Vasanth_Mudavatu_transparency_algorithms_ai
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Beyond Ambilight: Pre-Computed Surround Lighting for Sub-100ms Reactive Immersion
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Chandan Kumar](https://www.conf42.com/speaker_Chandan_Kumar) (Software Engineer @ Google). Page: https://www.conf42.com/Kube_Native_2025_Chandan_Kumar_lighting_immersion_responsive
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Chandan Kumar](https://www.conf42.com/speaker_Chandan_Kumar) (Software Engineer @ Google), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Chandan_Kumar_lighting_immersion_responsive
 
 Video: https://www.youtube.com/watch?v=ziBZmNXIlW4
 
 ## Abstract
 
 Discover how predictive algorithms and sub-100ms lighting control deliver 82% more immersion in gaming and entertainment. Learn the tech behind pre-computed surround lighting that scales across content formats bringing next-level realism to your smart home experience.
+
+## How to cite this talk
+
+Chandan Kumar, "Beyond Ambilight: Pre-Computed Surround Lighting for Sub-100ms Reactive Immersion", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Chandan_Kumar_lighting_immersion_responsive
 
 ## Transcript
 

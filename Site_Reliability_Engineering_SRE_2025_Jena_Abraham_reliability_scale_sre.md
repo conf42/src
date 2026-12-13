@@ -1,12 +1,16 @@
 # Reliability at Scale: SRE Principles for High-Speed Infrastructure Monitoring and Incident Prevention
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Jena Abraham](https://www.conf42.com/speaker_Jena_Abraham) (Senior Design Verification Engineer / Technical Program Manager @ Intel Corporation). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Jena_Abraham_reliability_scale_sre
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Jena Abraham](https://www.conf42.com/speaker_Jena_Abraham) (Senior Design Verification Engineer / Technical Program Manager @ Intel Corporation), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Jena_Abraham_reliability_scale_sre
 
 Video: https://www.youtube.com/watch?v=pSmWD9NQ3qw
 
 ## Abstract
 
 Discover how to transform high-speed infrastructure monitoring from reactive to predictive! Learn battle-tested SRE techniques that slash MTTR by 60%, eliminate alert fatigue, and prevent outages before they happen. See real-world cases and ML strategies you can deploy today.
+
+## How to cite this talk
+
+Jena Abraham, "Reliability at Scale: SRE Principles for High-Speed Infrastructure Monitoring and Incident Prevention", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Jena_Abraham_reliability_scale_sre
 
 ## Transcript
 

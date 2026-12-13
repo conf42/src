@@ -1,12 +1,16 @@
 # Shaping Tomorrow: Designing Scalable AR-VR Solutions
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Gunjan Agarwal](https://www.conf42.com/speaker_Gunjan_Agarwal) (Engineering Leadership @ Meta). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Gunjan_Agarwal_ar_vr_scalable
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Gunjan Agarwal](https://www.conf42.com/speaker_Gunjan_Agarwal) (Engineering Leadership @ Meta), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Gunjan_Agarwal_ar_vr_scalable
 
 Video: https://www.youtube.com/watch?v=KNCPuOAlyq8
 
 ## Abstract
 
 Explore how scalable AR-VR solutions are revolutionizing user engagement. Learn about designing resilient, adaptable systems for seamless, immersive experiences that evolve with technology, enhancing industries from gaming to education.
+
+## How to cite this talk
+
+Gunjan Agarwal, "Shaping Tomorrow: Designing Scalable AR-VR Solutions", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Gunjan_Agarwal_ar_vr_scalable
 
 ## Transcript
 

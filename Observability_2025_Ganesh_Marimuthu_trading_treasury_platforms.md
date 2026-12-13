@@ -1,6 +1,6 @@
 # Observability in Modern Treasury Trading Platforms: Monitoring High-Frequency Systems at Scale
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Ganesh Marimuthu](https://www.conf42.com/speaker_Ganesh_Marimuthu) (Anna University). Page: https://www.conf42.com/Observability_2025_Ganesh_Marimuthu_trading_treasury_platforms
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Ganesh Marimuthu](https://www.conf42.com/speaker_Ganesh_Marimuthu) (Anna University), June 5 2025. Page: https://www.conf42.com/Observability_2025_Ganesh_Marimuthu_trading_treasury_platforms
 
 Video: https://www.youtube.com/watch?v=f3V7rHKOcfY
 
@@ -13,6 +13,10 @@ Creates urgency by mentioning the high financial stakes
 Highlights the two most compelling technical elements (ML anomaly detection and distributed tracing)
 
 Includes an impressive metric (78% reduction in resolution time)
+
+## How to cite this talk
+
+Ganesh Marimuthu, "Observability in Modern Treasury Trading Platforms: Monitoring High-Frequency Systems at Scale", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Ganesh_Marimuthu_trading_treasury_platforms
 
 ## Transcript
 

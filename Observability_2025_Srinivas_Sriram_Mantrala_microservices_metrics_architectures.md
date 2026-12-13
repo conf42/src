@@ -1,6 +1,6 @@
 # Beyond Metrics: AI-Powered Observability in Microservices Architectures
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Srinivas Sriram Mantrala](https://www.conf42.com/speaker_Srinivas_Sriram_Mantrala). Page: https://www.conf42.com/Observability_2025_Srinivas_Sriram_Mantrala_microservices_metrics_architectures
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Srinivas Sriram Mantrala](https://www.conf42.com/speaker_Srinivas_Sriram_Mantrala), June 5 2025. Page: https://www.conf42.com/Observability_2025_Srinivas_Sriram_Mantrala_microservices_metrics_architectures
 
 Video: https://www.youtube.com/watch?v=f6uiLfF9gsE
 
@@ -10,6 +10,10 @@ The transformation from reactive to predictive observability
 Concrete metrics (73% MTTR reduction) that demonstrate business value
 Practical applications that attendees will learn
 A competitive advantage angle that will appeal to decision-makers
+
+## How to cite this talk
+
+Srinivas Sriram Mantrala, "Beyond Metrics: AI-Powered Observability in Microservices Architectures", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Srinivas_Sriram_Mantrala_microservices_metrics_architectures
 
 ## Transcript
 

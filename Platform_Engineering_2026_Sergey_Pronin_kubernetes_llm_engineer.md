@@ -1,6 +1,6 @@
 # Kubernetes, LLM and Platform Engineer walk into a bar
 
-A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Sergey Pronin](https://www.conf42.com/speaker_Sergey_Pronin) (Founder @ Solanica). Page: https://www.conf42.com/Platform_Engineering_2026_Sergey_Pronin_kubernetes_llm_engineer
+A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Sergey Pronin](https://www.conf42.com/speaker_Sergey_Pronin) (Founder @ Solanica), November 5 2026. Page: https://www.conf42.com/Platform_Engineering_2026_Sergey_Pronin_kubernetes_llm_engineer
 
 Video: https://www.youtube.com/watch?v=Ncaxm6AESt4
 
@@ -11,6 +11,10 @@ A platform engineer, an LLM, and Kubernetes walk into a bar. The platform engine
 This talk is about what it actually takes to build Model-as-a-Service on top of OpenEverest: serving models with KServe and vLLM, routing through a unified AI gateway with per-model keys and token quotas, splitting models across multiple nodes when they don't fit on one GPU, and autoscaling inference based on real traffic. We'll show the architecture, the failure modes we hit, and the parts that turned out to be harder than expected.
 
 If you're a platform engineer who's been handed "we need to run LLMs on our cluster" and told to figure it out, this is the talk we wish we'd had.
+
+## How to cite this talk
+
+Sergey Pronin, "Kubernetes, LLM and Platform Engineer walk into a bar", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Sergey_Pronin_kubernetes_llm_engineer
 
 ## Transcript
 

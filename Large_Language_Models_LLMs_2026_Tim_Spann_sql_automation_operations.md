@@ -1,6 +1,6 @@
 # Automating Database Operations with Cortex Code
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Senior Solution Engineer @ Snowflake). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Tim_Spann_sql_automation_operations
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Senior Solution Engineer @ Snowflake), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Tim_Spann_sql_automation_operations
 
 Video: https://www.youtube.com/watch?v=pWt1_bmnPZ8
 
@@ -9,6 +9,10 @@ Video: https://www.youtube.com/watch?v=pWt1_bmnPZ8
 With Cortex Code and the power of DBT, SQL, Python and autonomous agents we can easily manage and build advanced automation, continuous integration, continuous deployment and version control.
 
 By using Snowflake authored skills, Cortex Code CLI allows for natural language to manage schema creation and change, with full testing and automated deployments.
+
+## How to cite this talk
+
+Tim Spann, "Automating Database Operations with Cortex Code", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Tim_Spann_sql_automation_operations
 
 ## Transcript
 

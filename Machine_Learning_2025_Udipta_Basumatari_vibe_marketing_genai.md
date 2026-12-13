@@ -1,12 +1,16 @@
 # ML & GenAI for Vibe Marketing: Designing the Future of Audience Connection
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Udipta Basumatari](https://www.conf42.com/speaker_Udipta_Basumatari) (Chief Marketing Officer @ Thravos.io). Page: https://www.conf42.com/Machine_Learning_2025_Udipta_Basumatari_vibe_marketing_genai
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Udipta Basumatari](https://www.conf42.com/speaker_Udipta_Basumatari) (Chief Marketing Officer @ Thravos.io), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Udipta_Basumatari_vibe_marketing_genai
 
 Video: https://www.youtube.com/watch?v=TnICIQ208wg
 
 ## Abstract
 
 Marketing is no longer just data and funnels—it’s vibes. This talk explores how ML and GenAI are transforming audience engagement through emotionally intelligent content, real-time personalization, and agile, in-house creativity.
+
+## How to cite this talk
+
+Udipta Basumatari, "ML & GenAI for Vibe Marketing: Designing the Future of Audience Connection", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Udipta_Basumatari_vibe_marketing_genai
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # 15 NGINX Metrics to Monitor
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Dave McAllister](https://www.conf42.com/speaker_Dave_McAllister) (Senior OSS Technologist @ NGINX). Page: https://www.conf42.com/DevOps_2025_Dave_McAllister_nginx_metrics_monitor
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Dave McAllister](https://www.conf42.com/speaker_Dave_McAllister) (Senior OSS Technologist @ NGINX), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Dave_McAllister_nginx_metrics_monitor
 
 Video: https://www.youtube.com/watch?v=ZdhIWieJqzQ
 
 ## Abstract
 
 Let's take a look at some of the basic NGINX metrics to monitor and what they indicate. We start with the application layer and move down through process, server, hosting provider, external services, and user activity. With these metrics, you get coverage for active and incipient problems with NGINX
+
+## How to cite this talk
+
+Dave McAllister, "15 NGINX Metrics to Monitor", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Dave_McAllister_nginx_metrics_monitor
 
 ## Transcript
 

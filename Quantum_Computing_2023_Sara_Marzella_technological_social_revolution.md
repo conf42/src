@@ -1,6 +1,6 @@
 # Quantum computing: a technological and social revolution
 
-A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Sara Marzella](https://www.conf42.com/speaker_Sara_Marzella) (Applied Mathematician). Page: https://www.conf42.com/Quantum_Computing_2023_Sara_Marzella_technological_social_revolution
+A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Sara Marzella](https://www.conf42.com/speaker_Sara_Marzella) (Applied Mathematician), June 29 2023. Page: https://www.conf42.com/Quantum_Computing_2023_Sara_Marzella_technological_social_revolution
 
 Video: https://www.youtube.com/watch?v=JppfbhkKov0
 
@@ -11,6 +11,10 @@ Why should you approach Quantum Computing even if you are not a physicist? How w
 ## Key takeaways
 
 - In the three years that I've been involved in quantum computing, I collaborated with, learned from, and tutored people of all ages, genders, cultures, religions and backgrounds. We need to develop technologies in a more inclusive environment, respectful of others. Quantum technologies will have a massive impact on our reality.
+
+## How to cite this talk
+
+Sara Marzella, "Quantum computing: a technological and social revolution", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Sara_Marzella_technological_social_revolution
 
 ## Transcript
 

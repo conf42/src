@@ -1,12 +1,16 @@
 # Decoupling Legacy Banking: Modular Core Strategies for Speed, Scale, and Innovation
 
-A talk at [Conf42 Internet of Things (IoT) 2025](https://www.conf42.com/iot2025) by [Swetha Lakkaraju](https://www.conf42.com/speaker_Swetha_Lakkaraju) (Independent Research). Page: https://www.conf42.com/Internet_of_Things_IoT_2025_Swetha_Lakkaraju_banking_modular_modernization
+A talk at [Conf42 Internet of Things (IoT) 2025](https://www.conf42.com/iot2025) by [Swetha Lakkaraju](https://www.conf42.com/speaker_Swetha_Lakkaraju) (Independent Research), December 18 2025. Page: https://www.conf42.com/Internet_of_Things_IoT_2025_Swetha_Lakkaraju_banking_modular_modernization
 
 Video: https://www.youtube.com/watch?v=8VP8lZ5pX4I
 
 ## Abstract
 
 Legacy banking systems drain budgets and block innovation. Learn how modular core architectures slash costs, cut outages by 70%+, and triple feature delivery quipping banks to scale, innovate, and thrive in the digital era.
+
+## How to cite this talk
+
+Swetha Lakkaraju, "Decoupling Legacy Banking: Modular Core Strategies for Speed, Scale, and Innovation", Conf42 Internet of Things (IoT) 2025, December 18 2025. https://www.conf42.com/Internet_of_Things_IoT_2025_Swetha_Lakkaraju_banking_modular_modernization
 
 ## Transcript
 

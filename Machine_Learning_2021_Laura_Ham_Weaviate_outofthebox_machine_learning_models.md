@@ -1,6 +1,6 @@
 # Search through your data with Weaviate and out-of-the-box machine learning models
 
-A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Laura Ham](https://www.conf42.com/speaker_Laura_Ham) (Community Solution Engineer @ SeMI Technologies). Page: https://www.conf42.com/Machine_Learning_2021_Laura_Ham_Weaviate_outofthebox_machine_learning_models
+A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Laura Ham](https://www.conf42.com/speaker_Laura_Ham) (Community Solution Engineer @ SeMI Technologies), July 29 2021. Page: https://www.conf42.com/Machine_Learning_2021_Laura_Ham_Weaviate_outofthebox_machine_learning_models
 
 Video: https://www.youtube.com/watch?v=e2jeukR8ZaA
 
@@ -19,6 +19,10 @@ Weaviate is completely [open source](https://github.com/semi-technologies/weavia
 - Weaviate uses semantics and the context rather than exact matching keywords. With VV you can combine these kind of factor searches with traditional scalar search. We can also ask for how certain we feel is to show certain results.
 
 - You can use weaviate for a big variety of use cases due to the flexibility of choosing your own machine learning model. In this presentation you learned that with the open source search factor engine vv eight you can search through unstructured data. Thank you and see you.
+
+## How to cite this talk
+
+Laura Ham, "Search through your data with Weaviate and out-of-the-box machine learning models", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Laura_Ham_Weaviate_outofthebox_machine_learning_models
 
 ## Transcript
 

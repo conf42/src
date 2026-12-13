@@ -1,12 +1,16 @@
 # Precision Metrics Framework: Context-Aware Evaluation for Search and Recommendation Systems
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Aditya Singh](https://www.conf42.com/speaker_Aditya_Singh) (MS in Computer Science @ UW - Madison). Page: https://www.conf42.com/Python_2025_Aditya_Singh_precision_metrics_framework
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Aditya Singh](https://www.conf42.com/speaker_Aditya_Singh) (MS in Computer Science @ UW - Madison), February 6 2025. Page: https://www.conf42.com/Python_2025_Aditya_Singh_precision_metrics_framework
 
 Video: https://www.youtube.com/watch?v=z9b1F5h6V8M
 
 ## Abstract
 
 Discover how to revolutionize search and recommendation systems with a cutting-edge metrics framework! Learn to tackle position bias, creative interactions, and attention decay using advanced normalization techniques, boosting engagement accuracy by 20%+ and optimization success by 28%.
+
+## How to cite this talk
+
+Aditya Singh, "Precision Metrics Framework: Context-Aware Evaluation for Search and Recommendation Systems", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Aditya_Singh_precision_metrics_framework
 
 ## Transcript
 

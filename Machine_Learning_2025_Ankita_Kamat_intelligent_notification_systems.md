@@ -1,12 +1,16 @@
 # Intelligent Notification Systems at Scale: Combining Machine Learning with High-Performance Architecture
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Ankita Kamat](https://www.conf42.com/speaker_Ankita_Kamat) (Senior Software Engineer @ Microsoft). Page: https://www.conf42.com/Machine_Learning_2025_Ankita_Kamat_intelligent_notification_systems
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Ankita Kamat](https://www.conf42.com/speaker_Ankita_Kamat) (Senior Software Engineer @ Microsoft), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Ankita_Kamat_intelligent_notification_systems
 
 Video: https://www.youtube.com/watch?v=fdVl3L6Vf0w
 
 ## Abstract
 
 Discover how leading platforms process millions of notifications per second while using ML to deliver personalized experiences. Learn architectural patterns and AI strategies that transform basic alerts into engagement drivers with millisecond latency at massive scale.
+
+## How to cite this talk
+
+Ankita Kamat, "Intelligent Notification Systems at Scale: Combining Machine Learning with High-Performance Architecture", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Ankita_Kamat_intelligent_notification_systems
 
 ## Transcript
 

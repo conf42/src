@@ -1,6 +1,6 @@
 # Sustainable API Management
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Akshata Sawant](https://www.conf42.com/speaker_Akshata_Sawant) (Developer Advocate @ MuleSoft). Page: https://www.conf42.com/DevSecOps_2022_Akshata_Sawant_sustainable_api_management
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Akshata Sawant](https://www.conf42.com/speaker_Akshata_Sawant) (Developer Advocate @ MuleSoft), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Akshata_Sawant_sustainable_api_management
 
 Video: https://www.youtube.com/watch?v=ek-xNIdhbn0
 
@@ -26,6 +26,10 @@ By the end of the presentation, you’ll have a fair idea about API Management a
 - The flex gateway is the fastest gateway. You can manage your API instance from using the Flex gateway. It's fast, because it's lightweight and it's super easy to configure as well. We have also seen Flexgateware using which we can manage our APIs and application on different platforms.
 
 - Mulesoft is working to make the APIs more reusable and available across different communities, both internal and external. Using the universal API managing and endpoint platform, Mulesoft can achieve sustainability. What are the next steps?
+
+## How to cite this talk
+
+Akshata Sawant, "Sustainable API Management", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Akshata_Sawant_sustainable_api_management
 
 ## Transcript
 

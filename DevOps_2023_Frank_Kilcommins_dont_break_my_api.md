@@ -1,6 +1,6 @@
 # Let's Make a Pact - Don't Break my API!
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Frank Kilcommins](https://www.conf42.com/speaker_Frank_Kilcommins) (API Technical Evangelist @ SmartBear). Page: https://www.conf42.com/DevOps_2023_Frank_Kilcommins_dont_break_my_api
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Frank Kilcommins](https://www.conf42.com/speaker_Frank_Kilcommins) (API Technical Evangelist @ SmartBear), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Frank_Kilcommins_dont_break_my_api
 
 Video: https://www.youtube.com/watch?v=Q0hp6meYi48
 
@@ -38,6 +38,10 @@ Walk away with?
 - Bi directional contract testing is a way of testing microservices. It captures the interaction expectations between software component pairs. It supports a design first provider workflow, so it's well suited to starting on the provider side. It can help avoid many of the pitfalls that we have discussed up until now.
 
 - Bi directional contract testing can reduce your need for end to end testing and integration testing. It can significantly rebalance your costs with regards to testing and enables you to really safely evolve microservices. Hopefully you enjoyed my talk.
+
+## How to cite this talk
+
+Frank Kilcommins, "Let's Make a Pact - Don't Break my API!", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Frank_Kilcommins_dont_break_my_api
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Edge MLOps: Building a Pipeline from PyTorch Training to On-Device Inference with ExecuTorch
 
-A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [RanjithKumar Ragavan](https://www.conf42.com/speaker_RanjithKumar_Ragavan) (Member of Technical Staff @ T-Mobile). Page: https://www.conf42.com/MLOps_2026_RanjithKumar_Ragavan_executorch_pytorch_edge
+A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [RanjithKumar Ragavan](https://www.conf42.com/speaker_RanjithKumar_Ragavan) (Member of Technical Staff @ T-Mobile), November 19 2026. Page: https://www.conf42.com/MLOps_2026_RanjithKumar_Ragavan_executorch_pytorch_edge
 
 Video: https://www.youtube.com/watch?v=o2X4f-LQnqk
 
@@ -15,6 +15,10 @@ Most MLOps pipelines end at a cloud endpoint. When the target is a phone, the pi
 - Fitting models within binary-size and thermal constraints before release
 
 Attendees leave with a reference pipeline for taking models from training to production on consumer mobile devices.
+
+## How to cite this talk
+
+RanjithKumar Ragavan, "Edge MLOps: Building a Pipeline from PyTorch Training to On-Device Inference with ExecuTorch", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_RanjithKumar_Ragavan_executorch_pytorch_edge
 
 ## Transcript
 

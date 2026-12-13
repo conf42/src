@@ -1,6 +1,6 @@
 # Frontend unchained: how to develop your APIs without a backend
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Daniele Fontani](https://www.conf42.com/speaker_Daniele_Fontani) (CTO @ Sintra Digital Business) and [Daniele Ciulli](https://www.conf42.com/speaker_Daniele_Ciulli) (Software Developer @ Sintra Digital Business). Page: https://www.conf42.com/JavaScript_2023_Daniele_Fontani_Daniele_Ciulli_frontend_unchained_develop_apis
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Daniele Fontani](https://www.conf42.com/speaker_Daniele_Fontani) (CTO @ Sintra Digital Business) and [Daniele Ciulli](https://www.conf42.com/speaker_Daniele_Ciulli) (Software Developer @ Sintra Digital Business), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Daniele_Fontani_Daniele_Ciulli_frontend_unchained_develop_apis
 
 Video: https://www.youtube.com/watch?v=_QPC8f_B4EM
 
@@ -19,6 +19,10 @@ In this talk, we will learn how to implement an application with only a frontend
 - Crude is a JavaScript library that can be used in every node JS runtime. In a low code cloudless environment can enable developer to create applications focusing on the front end. Can be used to manipulate existing data on a Mongo database easily and fast.
 
 - We want to add import from YamL and JSoN of configuration. We would like to add sports for many assets without creating an endpoint. We are open to suggestions from future implementation. Also contributions are open.
+
+## How to cite this talk
+
+Daniele Fontani and Daniele Ciulli, "Frontend unchained: how to develop your APIs without a backend", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Daniele_Fontani_Daniele_Ciulli_frontend_unchained_develop_apis
 
 ## Transcript
 

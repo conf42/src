@@ -1,6 +1,6 @@
 # Making Logs Work for you with Fluentd
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Phil Wilkins](https://www.conf42.com/speaker_Phil_Wilkins) (Senior Consultant & Tech Evangelist @ Capgemini). Page: https://www.conf42.com/Cloud_Native_2021_Phil_Wilkins_logs_fluentd
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Phil Wilkins](https://www.conf42.com/speaker_Phil_Wilkins) (Senior Consultant & Tech Evangelist @ Capgemini), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Phil_Wilkins_logs_fluentd
 
 Video: https://www.youtube.com/watch?v=-HbNuEAT6BA
 
@@ -29,6 +29,10 @@ In this session, we’ll explore the challenges of modern log management.  We’
 - Graff: In the real world we've got to deal with things like scaling. We want to bring logs together from logs of different sources to be able to analyze it properly end to end. There is a modern piece of thinking around what's known as open tracing. This could address some of our operational monitoring challenges.
 
 - Everybody. If you want to know more then please visit my website. There's plenty more information there. The slides will be available and I can be contacted through the site if you're interested in allowing more. Otherwise, thank you very much.
+
+## How to cite this talk
+
+Phil Wilkins, "Making Logs Work for you with Fluentd", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Phil_Wilkins_logs_fluentd
 
 ## Transcript
 

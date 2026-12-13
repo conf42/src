@@ -1,12 +1,16 @@
 # How typescript improves Developer Experience
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Kacper Szewczyk](https://www.conf42.com/speaker_Kacper_Szewczyk) (React Native Developer @ RST Software Master). Page: https://www.conf42.com/JavaScript_2024_Kacper_Szewczyk_31_typescript_developerexperience_improvement
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Kacper Szewczyk](https://www.conf42.com/speaker_Kacper_Szewczyk) (React Native Developer @ RST Software Master), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Kacper_Szewczyk_31_typescript_developerexperience_improvement
 
 Video: https://www.youtube.com/watch?v=wSyLmDjMG84
 
 ## Abstract
 
 Regardless of whether you're working on a Greenfield project or a Legacy project, TypeScript is key to effectively managing complexities, especially compared to plain JavaScript. How much trust can we place in code with static type analysis? Can the TypeScript type system be considered "strong"?
+
+## How to cite this talk
+
+Kacper Szewczyk, "How typescript improves Developer Experience", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Kacper_Szewczyk_31_typescript_developerexperience_improvement
 
 ## Transcript
 

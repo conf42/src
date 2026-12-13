@@ -1,6 +1,6 @@
 # Kubernetes Monitoring and Observability
 
-A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Michael Levan](https://www.conf42.com/speaker_Michael_Levan) (Trainer, Consultant & Content Creator). Page: https://www.conf42.com/Observability_2024_Michael_Levan_kubernetes_monitoring_observability
+A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Michael Levan](https://www.conf42.com/speaker_Michael_Levan) (Trainer, Consultant & Content Creator), June 13 2024. Page: https://www.conf42.com/Observability_2024_Michael_Levan_kubernetes_monitoring_observability
 
 Video: https://www.youtube.com/watch?v=QOC6-a80EHs
 
@@ -15,6 +15,10 @@ Learn how to utilize monitoring and observability for any Kubernetes environment
 -  Cube Prometheus is a combination of Prometheus and grafana. It gives you a bunch of dashboards out of the box that are all kubernetes related. You can also write your own dashboards. It's open source, but there are still costs.
 
 - Mark: First thing you're going to want to do is sign up for Datadog. This sets us up for high availability. We have everything under one roof. If you want that enterprise grade feel, you can use a SaaS solution.
+
+## How to cite this talk
+
+Michael Levan, "Kubernetes Monitoring and Observability", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Michael_Levan_kubernetes_monitoring_observability
 
 ## Transcript
 

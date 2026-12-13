@@ -1,12 +1,16 @@
 # Harnessing Cloud-Native AI for Real-Time Surveillance of Antibiotic Resistance: Insights from a Phase 3 UTI Treatment Trial
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Karthik Akinapelli](https://www.conf42.com/speaker_Karthik_Akinapelli) (Associate Director, Statistical Programing @ Takeda). Page: https://www.conf42.com/Cloud_Native_2025_Karthik_Akinapelli_intelligence_computation_monitoring
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Karthik Akinapelli](https://www.conf42.com/speaker_Karthik_Akinapelli) (Associate Director, Statistical Programing @ Takeda), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Karthik_Akinapelli_intelligence_computation_monitoring
 
 Video: https://www.youtube.com/watch?v=kKneZdbrHMs
 
 ## Abstract
 
 Antibiotic resistance is a ticking time bomb what if AI and cloud-native tech could predict and combat it in real time Discover how cutting-edge analytics transformed a Phase 3 UTI trial, exposing resistance trends and redefining drug efficacy. Don't miss this game-changing fusion of AI and medicine
+
+## How to cite this talk
+
+Karthik Akinapelli, "Harnessing Cloud-Native AI for Real-Time Surveillance of Antibiotic Resistance: Insights from a Phase 3 UTI Treatment Trial", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Karthik_Akinapelli_intelligence_computation_monitoring
 
 ## Transcript
 

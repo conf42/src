@@ -1,6 +1,6 @@
 # Practical AI with Machine Learning for Observability in Netdata
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Costa Tsaousis](https://www.conf42.com/speaker_Costa_Tsaousis) (Founder & CEO @ Netdata). Page: https://www.conf42.com/Cloud_Native_2024_Costa_Tsaousis_practical_ai_machine
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Costa Tsaousis](https://www.conf42.com/speaker_Costa_Tsaousis) (Founder & CEO @ Netdata), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Costa_Tsaousis_practical_ai_machine
 
 Video: https://www.youtube.com/watch?v=A5l-K5IunIA
 
@@ -19,6 +19,10 @@ At SreCON19, Todd Underwood from Google gave a presentation with the title “Al
 - One query does everything, both samples and anomalies. Needle stands for nodes, instances, dimensions, and labels. You can change the aggregation across time. The same information is available as a tooltip.
 
 - Netdata also has a scoring engine. A scoring engine allows Netdata to traverse the entire list of metrics on a server and score them based on anomaly rate or similarity. This allows you to see the spread of an anomaly across your systems.
+
+## How to cite this talk
+
+Costa Tsaousis, "Practical AI with Machine Learning for Observability in Netdata", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Costa_Tsaousis_practical_ai_machine
 
 ## Transcript
 

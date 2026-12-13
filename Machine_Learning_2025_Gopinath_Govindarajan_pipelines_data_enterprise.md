@@ -1,12 +1,16 @@
 # Beyond Automation: How AI is Transforming Enterprise Data Pipelines with 85% Gains
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Gopinath Govindarajan](https://www.conf42.com/speaker_Gopinath_Govindarajan) (Senior Solutions Specialist , Cloud Managed Services (AWS/Azure) @ Deloitte Consulting). Page: https://www.conf42.com/Machine_Learning_2025_Gopinath_Govindarajan_pipelines_data_enterprise
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Gopinath Govindarajan](https://www.conf42.com/speaker_Gopinath_Govindarajan) (Senior Solutions Specialist , Cloud Managed Services (AWS/Azure) @ Deloitte Consulting), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Gopinath_Govindarajan_pipelines_data_enterprise
 
 Video: https://www.youtube.com/watch?v=NnLDPQCJctM
 
 ## Abstract
 
 Discover how AI is revolutionizing data pipelines with 85% efficiency gains! Learn proven techniques that reduce development time by 62%, automatically detect 95% of anomalies, and boost deployments by 3.5x. See how top enterprises transformed operations with effective AI automation!
+
+## How to cite this talk
+
+Gopinath Govindarajan, "Beyond Automation: How AI is Transforming Enterprise Data Pipelines with 85% Gains", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Gopinath_Govindarajan_pipelines_data_enterprise
 
 ## Transcript
 

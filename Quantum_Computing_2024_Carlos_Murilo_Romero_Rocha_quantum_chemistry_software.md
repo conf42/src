@@ -1,6 +1,6 @@
 # Introducing QC2: A Modular Open-Source Software for Quantum Chemistry with Quantum Computers
 
-A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Carlos Murilo Romero Rocha](https://www.conf42.com/speaker_Carlos_Murilo_Romero_Rocha) (Research Software Engineer @ Netherlands eScience Center). Page: https://www.conf42.com/Quantum_Computing_2024_Carlos_Murilo_Romero_Rocha_quantum_chemistry_software
+A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Carlos Murilo Romero Rocha](https://www.conf42.com/speaker_Carlos_Murilo_Romero_Rocha) (Research Software Engineer @ Netherlands eScience Center), June 27 2024. Page: https://www.conf42.com/Quantum_Computing_2024_Carlos_Murilo_Romero_Rocha_quantum_chemistry_software
 
 Video: https://www.youtube.com/watch?v=UODQCrXN2qE
 
@@ -15,6 +15,10 @@ This presentation features QC2, an open-source software that seamlessly integrat
 - Atoms and molecules are indeed true manifestation of quantum offsets. They show discrete characterized by discrete energy levels. This can be naturally described by solving the corresponding Schrodinger equation. Among the most popular strategies to perform these approximate solutions in quantum chemistry is by researching through the so called variational principle.
 
 -  QC two uses popular quantum computing libraries like Qskit, Nature and Benellan Qgan. QC two is also designed to be highly modular and features are built in algorithm package. It's also very user friendly and has a very intuitive interface.
+
+## How to cite this talk
+
+Carlos Murilo Romero Rocha, "Introducing QC2: A Modular Open-Source Software for Quantum Chemistry with Quantum Computers", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Carlos_Murilo_Romero_Rocha_quantum_chemistry_software
 
 ## Transcript
 

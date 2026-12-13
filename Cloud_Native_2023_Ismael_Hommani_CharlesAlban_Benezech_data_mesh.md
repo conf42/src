@@ -1,6 +1,6 @@
 # What is a Data mesh for god's sake !?
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Ismael Hommani](https://www.conf42.com/speaker_Ismael_Hommani) (Cloud Native Developer & GDE & Manager & Podcast Host @ Wescale) and [Charles-Alban Benezech](https://www.conf42.com/speaker_CharlesAlban_Benezech) (Cloud Solutions Architect @ Wescale). Page: https://www.conf42.com/Cloud_Native_2023_Ismael_Hommani_CharlesAlban_Benezech_data_mesh
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Ismael Hommani](https://www.conf42.com/speaker_Ismael_Hommani) (Cloud Native Developer & GDE & Manager & Podcast Host @ Wescale) and [Charles-Alban Benezech](https://www.conf42.com/speaker_CharlesAlban_Benezech) (Cloud Solutions Architect @ Wescale), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Ismael_Hommani_CharlesAlban_Benezech_data_mesh
 
 Video: https://www.youtube.com/watch?v=mB631adSjK4
 
@@ -23,6 +23,10 @@ Data Mesh is the new black in analytics domain. But hold on, what is a Data Mesh
 - Charles: The orchestrator will be in charge of managing the data from the moment we pull it from the data sources. Also, the orchestrator can provide an administration panel. This is helpful when you want to debug and see what is happening into the pipeline. Charles: Google is aiming to provide all those services under the hood.
 
 - GCP Dataplex is a product self services platform and federated computational governance. It will offer you logical layer that will federate the different services on GCP. Each asset will benefit from by design technical metadata. The real problem is not technical but more like organizational.
+
+## How to cite this talk
+
+Ismael Hommani and Charles-Alban Benezech, "What is a Data mesh for god's sake !?", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Ismael_Hommani_CharlesAlban_Benezech_data_mesh
 
 ## Transcript
 

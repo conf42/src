@@ -1,6 +1,6 @@
 # Go - Best practices
 
-A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Ranjan Mohan](https://www.conf42.com/speaker_Ranjan_Mohan) (Senior Software Engineer @ Menlo Security). Page: https://www.conf42.com/Golang_2022_Ranjan_Mohan_best_practices
+A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Ranjan Mohan](https://www.conf42.com/speaker_Ranjan_Mohan) (Senior Software Engineer @ Menlo Security), March 31 2022. Page: https://www.conf42.com/Golang_2022_Ranjan_Mohan_best_practices
 
 Video: https://www.youtube.com/watch?v=jKKJ_yXhXVg
 
@@ -29,6 +29,10 @@ Even Golang beginners can attend and a GitHub repository containing the sample c
 - You cannot recover panics from panics by just calling recover in the same context of a panic or even after it. The approach to take is by recovering in a defer call.
 
 - I'll be uploading this to a git repository, GitHub specifically on GitHub, and I'll share the link. So it'll containing all the sample codes you could play around with it. Eventually I'll add a lot more go gotchas and best practices. So please feel free to take a look, reach out to me and I would love to hear from you.
+
+## How to cite this talk
+
+Ranjan Mohan, "Go - Best practices", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Ranjan_Mohan_best_practices
 
 ## Transcript
 

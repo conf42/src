@@ -1,6 +1,6 @@
 # Chaos Engineering Community Tales and Future
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Prithvi Raj](https://www.conf42.com/speaker_Prithvi_Raj) (Community Manager and Developer Advocate @ Mirantis). Page: https://www.conf42.com/Cloud_Native_2025_Prithvi_Raj_community_tales_future
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Prithvi Raj](https://www.conf42.com/speaker_Prithvi_Raj) (Community Manager and Developer Advocate @ Mirantis), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Prithvi_Raj_community_tales_future
 
 Video: https://www.youtube.com/watch?v=jPtEHaA_Ze4
 
@@ -15,6 +15,10 @@ Speaker Bio: Prithvi Raj is working as a Community Manager & Developer Advocate 
 He is also a CNCF Ambassador and has closely worked with the CNCF community to run LFX Mentorship programs and helped build a Chaos Engineering community in the CNCF ecosystem.
 
 He has worked on global events, conferences, and meetups such as Chaos Carnival, Kubernetes Community Days Bengaluru & Chennai, CNCF Kubernetes Chaos Engineering Meetups, and more to help grow various communities in the DevOps ecosystem.
+
+## How to cite this talk
+
+Prithvi Raj, "Chaos Engineering Community Tales and Future", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Prithvi_Raj_community_tales_future
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Building Internal Developer Platforms with Kubernetes Operators
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [George Hantzaras](https://www.conf42.com/speaker_George_Hantzaras) (Director of Engineering - Kubernetes @ MongoDB) and [Dan Mckean](https://www.conf42.com/speaker_Dan_Mckean) (Senior Product Manager @ MongoDB). Page: https://www.conf42.com/Cloud_Native_2024_George_Hantzaras_Dan_Mckean_internal_developer_kubernetes
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [George Hantzaras](https://www.conf42.com/speaker_George_Hantzaras) (Director of Engineering - Kubernetes @ MongoDB) and [Dan Mckean](https://www.conf42.com/speaker_Dan_Mckean) (Senior Product Manager @ MongoDB), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_George_Hantzaras_Dan_Mckean_internal_developer_kubernetes
 
 Video: https://www.youtube.com/watch?v=ogGYa_6Usd0
 
@@ -29,6 +29,10 @@ In this presentation, we will dive deep into the world of Kubernetes operators a
 - An operator generally can be installed in a few different ways through Kubectl helm charts automation scripts. In this case, we'll use an automated way. We consider having installed the Atlas CLI and this makes installation and configuration super simple. Let's see now an operator in action and how managing external resources really works.
 
 - We'll be using a new custom resource called Atlas database user in order to manage database access. In the next slide, Dan will show you a QR code where we can help enable you build an IDP through operators. Or you can even take the next step and build your own IDP database as a service using MongoDB Atlas.
+
+## How to cite this talk
+
+George Hantzaras and Dan Mckean, "Building Internal Developer Platforms with Kubernetes Operators", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_George_Hantzaras_Dan_Mckean_internal_developer_kubernetes
 
 ## Transcript
 

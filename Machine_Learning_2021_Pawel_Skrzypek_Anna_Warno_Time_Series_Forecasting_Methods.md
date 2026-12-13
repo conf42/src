@@ -1,6 +1,6 @@
 # Advanced machine learning time series forecasting methods review
 
-A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Pawel Skrzypek](https://www.conf42.com/speaker_Pawel_Skrzypek) (CTO @ 7bulls.com) and [Anna Warno](https://www.conf42.com/speaker_Anna_Warno) (Data Scientist @ 7bulls.com). Page: https://www.conf42.com/Machine_Learning_2021_Pawel_Skrzypek_Anna_Warno_Time_Series_Forecasting_Methods
+A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Pawel Skrzypek](https://www.conf42.com/speaker_Pawel_Skrzypek) (CTO @ 7bulls.com) and [Anna Warno](https://www.conf42.com/speaker_Anna_Warno) (Data Scientist @ 7bulls.com), July 29 2021. Page: https://www.conf42.com/Machine_Learning_2021_Pawel_Skrzypek_Anna_Warno_Time_Series_Forecasting_Methods
 
 Video: https://www.youtube.com/watch?v=ng8i5KPf6d0
 
@@ -23,6 +23,10 @@ We will provide also tips and tricks for forecasting difficult, noisy, and nonst
 - I would like to present how we struggle with time series data on a daily basis. I will talk shortly about the data processing models, choice models, evaluation, boosting accuracy and explainable AI which can be used with such data.
 
 - Ensembling even models with the same architecture trained with different loss function, input length training, hyperparameters or transformation can contribute to score improvement in assembling. Both TFT and nbeats aim to give explainable predictions.
+
+## How to cite this talk
+
+Pawel Skrzypek and Anna Warno, "Advanced machine learning time series forecasting methods review", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Pawel_Skrzypek_Anna_Warno_Time_Series_Forecasting_Methods
 
 ## Transcript
 

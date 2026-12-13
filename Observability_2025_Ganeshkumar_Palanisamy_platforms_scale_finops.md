@@ -1,12 +1,16 @@
 # Observability at Scale: Optimizing Multi-Cloud Data Platforms with AI Ops and FinOps
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Ganeshkumar Palanisamy](https://www.conf42.com/speaker_Ganeshkumar_Palanisamy) (Principal Software Architect @ Reltio). Page: https://www.conf42.com/Observability_2025_Ganeshkumar_Palanisamy_platforms_scale_finops
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Ganeshkumar Palanisamy](https://www.conf42.com/speaker_Ganeshkumar_Palanisamy) (Principal Software Architect @ Reltio), June 5 2025. Page: https://www.conf42.com/Observability_2025_Ganeshkumar_Palanisamy_platforms_scale_finops
 
 Video: https://www.youtube.com/watch?v=y4j1xTwSvNo
 
 ## Abstract
 
 Unlock the secrets to building high-performance, cost-efficient multi-cloud data platforms with AI Ops and FinOps. Learn how observability-driven strategies boost uptime, accelerate incident response, and cut cloud costs by up to 37%.
+
+## How to cite this talk
+
+Ganeshkumar Palanisamy, "Observability at Scale: Optimizing Multi-Cloud Data Platforms with AI Ops and FinOps", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Ganeshkumar_Palanisamy_platforms_scale_finops
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Resilient by Design: Cloud-Native Architectures for Crisis Response and Recovery
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Dhruvesh Talati](https://www.conf42.com/speaker_Dhruvesh_Talati) (Senior Software Engineer @ Ally). Page: https://www.conf42.com/Kube_Native_2025_Dhruvesh_Talati_resilience_design_recovery
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Dhruvesh Talati](https://www.conf42.com/speaker_Dhruvesh_Talati) (Senior Software Engineer @ Ally), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Dhruvesh_Talati_resilience_design_recovery
 
 Video: https://www.youtube.com/watch?v=plB_WOmLlNw
 
 ## Abstract
 
 Discover how cloud-native architectures revolutionize crisis response. Learn strategies to build resilient systems that scale instantly, integrate AI and edge, and ensure continuity when it matters most. Turn infrastructure into a cornerstone of national resilience.
+
+## How to cite this talk
+
+Dhruvesh Talati, "Resilient by Design: Cloud-Native Architectures for Crisis Response and Recovery", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Dhruvesh_Talati_resilience_design_recovery
 
 ## Transcript
 

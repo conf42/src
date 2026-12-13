@@ -1,6 +1,6 @@
 # Rethinking Supply Chain Security in the Age of Agentic AI
 
-A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Roshan Piyush](https://www.conf42.com/speaker_Roshan_Piyush) (Head of Security Research @ Harness). Page: https://www.conf42.com/DevSecOps_2026_Roshan_Piyush_supply_chain_security
+A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Roshan Piyush](https://www.conf42.com/speaker_Roshan_Piyush) (Head of Security Research @ Harness), October 1 2026. Page: https://www.conf42.com/DevSecOps_2026_Roshan_Piyush_supply_chain_security
 
 Video: https://www.youtube.com/watch?v=9-n30eWZ8pY
 
@@ -13,6 +13,10 @@ The AI stack is becoming increasingly interconnected. Agents now invoke tools, i
 This session examines the new attack surface created by agent ecosystems, tool integrations, memory layers, and autonomous workflows. As AI systems become more interconnected and autonomous, trust extends far beyond code and infrastructure, shaping how agents access tools, retain context, make decisions, and interact with one another. The result is a new set of security and governance challenges that traditional software supply chain models were never designed to address.
 
 From agent frameworks to runtime interactions, this talk provides a security-first view of the emerging AI supply chain and the controls needed to govern it.
+
+## How to cite this talk
+
+Roshan Piyush, "Rethinking Supply Chain Security in the Age of Agentic AI", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Roshan_Piyush_supply_chain_security
 
 ## Transcript
 

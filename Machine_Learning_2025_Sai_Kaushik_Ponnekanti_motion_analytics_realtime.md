@@ -1,12 +1,16 @@
 # Real-Time ML in Motion: Architecting Sub-Second Analytics Pipelines for Predictive Business Value
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sai Kaushik Ponnekanti](https://www.conf42.com/speaker_Sai_Kaushik_Ponnekanti) (Software Engineer @ Meta). Page: https://www.conf42.com/Machine_Learning_2025_Sai_Kaushik_Ponnekanti_motion_analytics_realtime
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sai Kaushik Ponnekanti](https://www.conf42.com/speaker_Sai_Kaushik_Ponnekanti) (Software Engineer @ Meta), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Sai_Kaushik_Ponnekanti_motion_analytics_realtime
 
 Video: https://www.youtube.com/watch?v=Fv7tv1fs6sM
 
 ## Abstract
 
 Discover how sub-second streaming analytics delivers 35% faster insights and 42% better efficiency. Learn how financial firms cut fraud losses by $15M, e-commerce boosted conversions 18%, and manufacturers reduced downtime 31%. Transform your data strategy from reactive to revolutionary.
+
+## How to cite this talk
+
+Sai Kaushik Ponnekanti, "Real-Time ML in Motion: Architecting Sub-Second Analytics Pipelines for Predictive Business Value", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sai_Kaushik_Ponnekanti_motion_analytics_realtime
 
 ## Transcript
 

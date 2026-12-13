@@ -1,6 +1,6 @@
 # Beyond Kubernetes Ingress (with Gateway API)
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Shane Utt](https://www.conf42.com/speaker_Shane_Utt) (Staff Software Engineer @ Kong). Page: https://www.conf42.com/Cloud_Native_2023_Shane_Utt_beyondkubernetes_ingress_gateway_api
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Shane Utt](https://www.conf42.com/speaker_Shane_Utt) (Staff Software Engineer @ Kong), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Shane_Utt_beyondkubernetes_ingress_gateway_api
 
 Video: https://www.youtube.com/watch?v=c-w-WbRrQ9s
 
@@ -27,6 +27,10 @@ Kubernetes has provided basic controls for ingress traffic to your applications 
 - One of the things that we're kind of interested in doing is being a replacement for Kubernetes service. We'd like to see gateway itself be a possible replacement for load balancer type services in the future. We want to keep its scope clean.
 
 -  Gateway API has 20 plus implementations and there's like three integrations. There are multiple subprojects within Gateway API. There's a lot of things going on in the ecosystem. We would love to have you join our community.
+
+## How to cite this talk
+
+Shane Utt, "Beyond Kubernetes Ingress (with Gateway API)", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Shane_Utt_beyondkubernetes_ingress_gateway_api
 
 ## Transcript
 

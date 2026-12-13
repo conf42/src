@@ -1,6 +1,6 @@
 # Streamlit: The Fastest Way to build Data Apps
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Steven Kolawole](https://www.conf42.com/speaker_Steven_Kolawole) (Data Scientist @ SCITYLANA). Page: https://www.conf42.com/Python_2021_Steven_Kolawole_Streamlit_DataApp_PyData_DevOps
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Steven Kolawole](https://www.conf42.com/speaker_Steven_Kolawole) (Data Scientist @ SCITYLANA), May 27 2021. Page: https://www.conf42.com/Python_2021_Steven_Kolawole_Streamlit_DataApp_PyData_DevOps
 
 Video: https://www.youtube.com/watch?v=IeVS8Y6wpKg
 
@@ -26,6 +26,10 @@ In this talk, we'll go through how to build a very simple Streamlit app step-by-
 - Streamlit might not be the ultimate solution to all our web problems, but there, number one is the convenience. There is a cap on the size of data impute and it's 50 megabytes. Also there's limited support for video and animation. You can build an app with functionalities with complex functionalities.
 
 - Streamlit is simple enough to use for every Python program. It's superb if you want an interactive data very quickly. I could spin up a web app in less than 30 minutes. Also you can buy.
+
+## How to cite this talk
+
+Steven Kolawole, "Streamlit: The Fastest Way to build Data Apps", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Steven_Kolawole_Streamlit_DataApp_PyData_DevOps
 
 ## Transcript
 

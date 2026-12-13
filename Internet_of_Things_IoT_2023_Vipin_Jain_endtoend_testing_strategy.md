@@ -1,6 +1,6 @@
 # End-to-end testing strategy for IoT systems
 
-A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Vipin Jain](https://www.conf42.com/speaker_Vipin_Jain) (QA Head & Project Delivery Manager @ Metacube Software). Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Vipin_Jain_endtoend_testing_strategy
+A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Vipin Jain](https://www.conf42.com/speaker_Vipin_Jain) (QA Head & Project Delivery Manager @ Metacube Software), December 14 2023. Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Vipin_Jain_endtoend_testing_strategy
 
 Video: https://www.youtube.com/watch?v=4DFHN2w9mzw
 
@@ -17,6 +17,10 @@ IoT solutions are evolving, hence a comprehensive thought process is required to
 - A test plan should include a combination of unit testing, integration testing, and endtoend testing. The more complex the solutions is, the more important unit tests become. Use a blended approach for testing IoT, deconstruct the system into layers.
 
 - IoT testing is challenging, but it is not difficult. You have to upgrade yourself from your normal testings to IoT testing. You also have to upskill yourself from testing softwares to testing hardwares. I'm open to any kind of questions.
+
+## How to cite this talk
+
+Vipin Jain, "End-to-end testing strategy for IoT systems", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Vipin_Jain_endtoend_testing_strategy
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # AI in Healthcare: Predictive Analytics Transforming Patient Care with 37.5% CAGR Growth by 2030
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Veda Swaroop Meduri](https://www.conf42.com/speaker_Veda_Swaroop_Meduri) (Full stack SDET @ Labcorp). Page: https://www.conf42.com/Python_2025_Veda_Swaroop_Meduri_ai_healthcare_analytics
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Veda Swaroop Meduri](https://www.conf42.com/speaker_Veda_Swaroop_Meduri) (Full stack SDET @ Labcorp), February 6 2025. Page: https://www.conf42.com/Python_2025_Veda_Swaroop_Meduri_ai_healthcare_analytics
 
 Video: https://www.youtube.com/watch?v=rCzRdzcyA4E
 
 ## Abstract
 
 Discover how AI is transforming healthcare! From cutting-edge diagnostics with 98.3% sensitivity to predictive analytics reducing readmissions by 28%, our talk unveils strategies to process 1.5PB of data, boost efficiency by 78%, and tackle challenges like data breaches and ethical disparities.
+
+## How to cite this talk
+
+Veda Swaroop Meduri, "AI in Healthcare: Predictive Analytics Transforming Patient Care with 37.5% CAGR Growth by 2030", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Veda_Swaroop_Meduri_ai_healthcare_analytics
 
 ## Transcript
 

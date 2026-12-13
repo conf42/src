@@ -1,6 +1,6 @@
 # Building Near Real-time Fully Managed Analytics Solution with Minimum to No Coding on AWS
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Shubhankar Sumar](https://www.conf42.com/speaker_Shubhankar_Sumar) (Senior Solutions Architect @ AWS). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Shubhankar_Sumar_ecommerce_data_analytics_solution_no_coding
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Shubhankar Sumar](https://www.conf42.com/speaker_Shubhankar_Sumar) (Senior Solutions Architect @ AWS), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Shubhankar_Sumar_ecommerce_data_analytics_solution_no_coding
 
 Video: https://www.youtube.com/watch?v=rkfcYDwK_bs
 
@@ -39,6 +39,10 @@ In this session, we’ll discuss and demo on how you can leverage AWS stack to c
 - Real time basically takes the click stream, which whatever request goes through the cloud front, it can capture that. We have decided to go with 100% subliminates every request we considered coming in. And of course it is getting delivered to this kinesis data stream. Now let's go to the architecture bank and see how much you have covered.
 
 - In Athena, you can get data from different sources. You can create a workflow, and then use the workflow to create a real data set for your analytics tools to pick up. Every time the workflow runs, your s three data lake will get populated with the latest data. And then you can pull it from the quicksight.
+
+## How to cite this talk
+
+Shubhankar Sumar, "Building Near Real-time Fully Managed Analytics Solution with Minimum to No Coding on AWS", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Shubhankar_Sumar_ecommerce_data_analytics_solution_no_coding
 
 ## Transcript
 

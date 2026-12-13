@@ -1,6 +1,6 @@
 # Prompt Engineering for Agentic Safety Assurance in Physical AI
 
-A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Vraj Patel](https://www.conf42.com/speaker_Vraj_Patel) (Staff Systems Engineer @ Apptronik | Ex-May Mobility). Page: https://www.conf42.com/Prompt_Engineering_2026_Vraj_Patel_safety_physical_assurance
+A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Vraj Patel](https://www.conf42.com/speaker_Vraj_Patel) (Staff Systems Engineer @ Apptronik | Ex-May Mobility), October 29 2026. Page: https://www.conf42.com/Prompt_Engineering_2026_Vraj_Patel_safety_physical_assurance
 
 Video: https://www.youtube.com/watch?v=BMnD5wXO0mc
 
@@ -15,6 +15,10 @@ Attendees will learn how to design prompt templates for evidence retrieval, requ
 The result is a practical architecture for using prompts and bounded agents to strengthen continuous engineering assurance for next-generation Physical AI platforms.
 
 Disclaimer: Presenting in an individual professional capacity. Views expressed are my own.
+
+## How to cite this talk
+
+Vraj Patel, "Prompt Engineering for Agentic Safety Assurance in Physical AI", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Vraj_Patel_safety_physical_assurance
 
 ## Transcript
 

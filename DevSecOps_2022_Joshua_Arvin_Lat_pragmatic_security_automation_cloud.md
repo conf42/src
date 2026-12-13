@@ -1,6 +1,6 @@
 # Pragmatic Security Automation and DevSecOps in the Cloud
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs). Page: https://www.conf42.com/DevSecOps_2022_Joshua_Arvin_Lat_pragmatic_security_automation_cloud
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Joshua_Arvin_Lat_pragmatic_security_automation_cloud
 
 Video: https://www.youtube.com/watch?v=6DsJ01gEkQc
 
@@ -21,6 +21,10 @@ Manually performing security operations and auditing procedures on a regular bas
 - Do we need to automate everything? The answer to this one is whenever it makes sense. It may be a good idea to automate certain parts of your processes. But as mentioned, make sure that we automate the right stuff.
 
 - Is it a good idea to use automated pipelines, especially when trying CTO secure the output of the development team? A lot of companies forget that automated pipelines need to be secured. An attacker will take advantage of the weaknesses of the CI CD pipelines.
+
+## How to cite this talk
+
+Joshua Arvin Lat, "Pragmatic Security Automation and DevSecOps in the Cloud", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Joshua_Arvin_Lat_pragmatic_security_automation_cloud
 
 ## Transcript
 

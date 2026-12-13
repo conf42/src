@@ -1,6 +1,6 @@
 # Enhancing Hypothesis Development Through Resilience Modeling
 
-A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Gunnar Grosch](https://www.conf42.com/speaker_Gunnar_Grosch) (Principal Developer Advocate @ AWS). Page: https://www.conf42.com/Chaos_Engineering_2024_Gunnar_Grosch_hypothesis_development_resilience_modeling
+A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Gunnar Grosch](https://www.conf42.com/speaker_Gunnar_Grosch) (Principal Developer Advocate @ AWS), February 15 2024. Page: https://www.conf42.com/Chaos_Engineering_2024_Gunnar_Grosch_hypothesis_development_resilience_modeling
 
 Video: https://www.youtube.com/watch?v=Ed6g6yFUE5E
 
@@ -19,6 +19,10 @@ In this session, you will learn how to build a resilience model to create valuab
 - An architecture diagram for an online storefront based on Kubernetes running in Amazon eks. What are the failure modes, what scenarios would cause the failure, and what controls are in place to mitigate these scenarios? With these hypothesis, you're able to design and run high quality chaos engineering experiments.
 
 - Gunnar Grosch: Please check out the new resilience space we have over at community AWS. We keep adding resources for how to build and operate resilient applications on AWS. I'd be happy to connect with all of you on social media.
+
+## How to cite this talk
+
+Gunnar Grosch, "Enhancing Hypothesis Development Through Resilience Modeling", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Gunnar_Grosch_hypothesis_development_resilience_modeling
 
 ## Transcript
 

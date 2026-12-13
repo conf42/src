@@ -1,12 +1,16 @@
 # Driving Digital Transformation in Insurance with SAP and Machine Learning: A Leadership Perspective
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Satish Puram](https://www.conf42.com/speaker_Satish_Puram) (Specialist Leader @ Deloitte). Page: https://www.conf42.com/Machine_Learning_2025_Satish_Puram_insurance_leadership_transformation
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Satish Puram](https://www.conf42.com/speaker_Satish_Puram) (Specialist Leader @ Deloitte), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Satish_Puram_insurance_leadership_transformation
 
 Video: https://www.youtube.com/watch?v=UcznoO89xKk
 
 ## Abstract
 
 Unlock the future of insurance with SAP and Machine Learning! Discover how strategic leadership and cutting-edge technologies are revolutionizing claims management, underwriting, and customer experience. Learn actionable insights to reduce costs, boost efficiency, and stay ahead of the competition
+
+## How to cite this talk
+
+Satish Puram, "Driving Digital Transformation in Insurance with SAP and Machine Learning: A Leadership Perspective", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Satish_Puram_insurance_leadership_transformation
 
 ## Transcript
 

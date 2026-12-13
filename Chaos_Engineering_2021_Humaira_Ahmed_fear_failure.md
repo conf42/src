@@ -1,6 +1,6 @@
 # Embracing the Fear of Failure
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Humaira Ahmed](https://www.conf42.com/speaker_Humaira_Ahmed) (CEO @ Locelle). Page: https://www.conf42.com/Chaos_Engineering_2021_Humaira_Ahmed_fear_failure
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Humaira Ahmed](https://www.conf42.com/speaker_Humaira_Ahmed) (CEO @ Locelle), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Humaira_Ahmed_fear_failure
 
 Video: https://www.youtube.com/watch?v=6-MOtJPpves
 
@@ -31,6 +31,10 @@ Top three themes to be covered in this presentation include:
 - So with all these three stories, I want to share. the common three lessons. One, challenge the status quo. Two, persevere. Persevere with all your might for the right things in your life. And the last lesson that I can share with you today is to commit to yourself.
 
 - And today, I also want you to think of something you really, really want for yourself. Write it down and focus on it. Something you'll regret in life if you don't go for your dreams. Do not let the fear of failure stop you from shaping your life.
+
+## How to cite this talk
+
+Humaira Ahmed, "Embracing the Fear of Failure", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Humaira_Ahmed_fear_failure
 
 ## Transcript
 

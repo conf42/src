@@ -1,12 +1,16 @@
 # Python-Powered Fraud Detection: High-Performance ML Systems with NumPy, PyTorch, and Ray
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Vinod Upputuri](https://www.conf42.com/speaker_Vinod_Upputuri) (Senior Software Engineer @ Mastercard). Page: https://www.conf42.com/Python_2025_Vinod_Upputuri_fraud_ml_numpy
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Vinod Upputuri](https://www.conf42.com/speaker_Vinod_Upputuri) (Senior Software Engineer @ Mastercard), February 6 2025. Page: https://www.conf42.com/Python_2025_Vinod_Upputuri_fraud_ml_numpy
 
 Video: https://www.youtube.com/watch?v=iwGPzDzRVmE
 
 ## Abstract
 
 We'll dive into real-world code showing how to process 100K transactions/second using PyTorch, Ray, and asyncio. Walk away with hands-on examples for building distributed ML pipelines that catch fraudsters before they strike.
+
+## How to cite this talk
+
+Vinod Upputuri, "Python-Powered Fraud Detection: High-Performance ML Systems with NumPy, PyTorch, and Ray", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Vinod_Upputuri_fraud_ml_numpy
 
 ## Transcript
 

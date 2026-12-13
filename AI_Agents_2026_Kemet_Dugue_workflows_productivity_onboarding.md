@@ -1,6 +1,6 @@
 # Integrating Agentic Workflows: Scaling Engineering Productivity for Uber's Driver Onboarding Team
 
-A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Kemet Dugue](https://www.conf42.com/speaker_Kemet_Dugue) (Software Engineer @ Uber). Page: https://www.conf42.com/AI_Agents_2026_Kemet_Dugue_workflows_productivity_onboarding
+A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Kemet Dugue](https://www.conf42.com/speaker_Kemet_Dugue) (Software Engineer @ Uber), September 24 2026. Page: https://www.conf42.com/AI_Agents_2026_Kemet_Dugue_workflows_productivity_onboarding
 
 Video: https://www.youtube.com/watch?v=G7W5sQMq5Uk
 
@@ -14,6 +14,10 @@ The session will include:
 - How the team transitioned those workflows into agentic-based ones
 - Overview of the AI-based tools and landscape at Uber
 - Best practices for integrated agentic workflows
+
+## How to cite this talk
+
+Kemet Dugue, "Integrating Agentic Workflows: Scaling Engineering Productivity for Uber's Driver Onboarding Team", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Kemet_Dugue_workflows_productivity_onboarding
 
 ## Transcript
 

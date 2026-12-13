@@ -1,6 +1,6 @@
 # Your AI Has Too Much Access: Deterministic Authorization for Coding Agents
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Sohan Maheshwar](https://www.conf42.com/speaker_Sohan_Maheshwar) (Lead Developer Advocate @ AuthZed). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Sohan_Maheshwar_deterministic_authorization_agents
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Sohan Maheshwar](https://www.conf42.com/speaker_Sohan_Maheshwar) (Lead Developer Advocate @ AuthZed), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Sohan_Maheshwar_deterministic_authorization_agents
 
 Video: https://www.youtube.com/watch?v=-kv_hqNIJfs
 
@@ -13,6 +13,10 @@ AI Agents without explicit boundaries can take actions outside their mandate. A 
 This session walks through how you can add explicit, enforceable permission boundaries to your coding agent using SpiceBox, an open-source tool built on SpiceDB. SpiceBox is built on the Google Zanzibar model of authorization which uses Relationship-Based Access Control (ReBAC). This talk explains how this tool secures your agent, and why traditional models such as Role-Based Access Control break down when you need to scope permissions by path, command prefix, or domain. There’s a deep-dive into how the tool can prevent common threat vectors such as prompt injection, data exfiltration, Multi-tenant MCP tool access, and more.
 
 The talk includes a live demo that will show scoping a coding agent to not write outside its allowed paths, and see what network isolation actually looks like in practice. We’ll also show how an agent can request more access and a human can grant it cryptographically. Learnings from this talk could prevent a big data breach!
+
+## How to cite this talk
+
+Sohan Maheshwar, "Your AI Has Too Much Access: Deterministic Authorization for Coding Agents", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Sohan_Maheshwar_deterministic_authorization_agents
 
 ## Transcript
 

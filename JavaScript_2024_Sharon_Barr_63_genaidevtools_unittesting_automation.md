@@ -1,12 +1,16 @@
 # Who likes unit testing? You code, let GenAI DevTools worry about the test
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Sharon Barr](https://www.conf42.com/speaker_Sharon_Barr) (Co-founder & CEO @ Early). Page: https://www.conf42.com/JavaScript_2024_Sharon_Barr_63_genaidevtools_unittesting_automation
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Sharon Barr](https://www.conf42.com/speaker_Sharon_Barr) (Co-founder & CEO @ Early), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Sharon_Barr_63_genaidevtools_unittesting_automation
 
 Video: https://www.youtube.com/watch?v=MsT_CCSlGJ0
 
 ## Abstract
 
 How can developers harness GenAI code generation tools to build better software? Learn how to automate tedious tasks of writing test code. Gain insights into leveraging AI-driven tools to make test generation easier, faster and create higher-quality software. Be the testing hero your team needs!
+
+## How to cite this talk
+
+Sharon Barr, "Who likes unit testing? You code, let GenAI DevTools worry about the test", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Sharon_Barr_63_genaidevtools_unittesting_automation
 
 ## Transcript
 

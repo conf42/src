@@ -1,6 +1,6 @@
 # Why don’t browser dev tools understand your code?
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Steven Schkolne](https://www.conf42.com/speaker_Steven_Schkolne) (Founder @ MightyMeld). Page: https://www.conf42.com/JavaScript_2023_Steven_Schkolne_browser_dev_tools_code
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Steven Schkolne](https://www.conf42.com/speaker_Steven_Schkolne) (Founder @ MightyMeld), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Steven_Schkolne_browser_dev_tools_code
 
 Video: https://www.youtube.com/watch?v=xax7Dt7MauA
 
@@ -17,6 +17,10 @@ Learn how to connect the living DOM to your React codebase for a seamless, power
 - Mightymeld gives you a way of inspecting your app that's code aware. Everything is component aware and also sort of JSX aware. Super useful for hopping into a new project and trying to understand what component drives what.
 
 - The envoy is a tool that sits next to your app on your local machine or wherever your development environment is, and basically runs your app. Studio uses information provided by scribe to show this nice JSX tree and styles. And so we can have some very standardized functionality in that app, even though you can run it in a myriad of different ways.
+
+## How to cite this talk
+
+Steven Schkolne, "Why don’t browser dev tools understand your code?", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Steven_Schkolne_browser_dev_tools_code
 
 ## Transcript
 

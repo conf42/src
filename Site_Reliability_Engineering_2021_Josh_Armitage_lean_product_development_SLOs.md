@@ -1,6 +1,6 @@
 # Lean Product Development Through SLOs
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Josh Armitage](https://www.conf42.com/speaker_Josh_Armitage) (AWS Practice Lead @ Contino). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Josh_Armitage_lean_product_development_SLOs
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Josh Armitage](https://www.conf42.com/speaker_Josh_Armitage) (AWS Practice Lead @ Contino), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Josh_Armitage_lean_product_development_SLOs
 
 Video: https://www.youtube.com/watch?v=R_Uz5nkigdQ
 
@@ -52,6 +52,10 @@ You'll learn:
 - Another thing that comes with SLOS is we're ever inflating expectations. When you have this error budget, take risks. Make sure you remind people that systems can fail and your systems will fail. By making these things explicit, you can make these things real.
 
 - So eliminated waste drives better outcomes. The second is that implicit expectations exist. Slos are not only for the googles of the world, they're for everyone. Make sure you're building products that are fit for purpose.
+
+## How to cite this talk
+
+Josh Armitage, "Lean Product Development Through SLOs", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Josh_Armitage_lean_product_development_SLOs
 
 ## Transcript
 

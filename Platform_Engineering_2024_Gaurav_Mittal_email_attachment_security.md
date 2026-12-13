@@ -1,12 +1,16 @@
 # Implementing Email Attachment Security
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Gaurav Mittal](https://www.conf42.com/speaker_Gaurav_Mittal) (ThermoFisher Scientific). Page: https://www.conf42.com/Platform_Engineering_2024_Gaurav_Mittal_email_attachment_security
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Gaurav Mittal](https://www.conf42.com/speaker_Gaurav_Mittal) (ThermoFisher Scientific), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Gaurav_Mittal_email_attachment_security
 
 Video: https://www.youtube.com/watch?v=VWVP6PTq0SU
 
 ## Abstract
 
 In our everyday experience, we frequently receive emails with attachments containing personal information. If these emails are mistakenly forwarded to the wrong person, it could compromise our data. To prevent such risks, I am keen to discuss implementing security measures for email attachments.
+
+## How to cite this talk
+
+Gaurav Mittal, "Implementing Email Attachment Security", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Gaurav_Mittal_email_attachment_security
 
 ## Transcript
 

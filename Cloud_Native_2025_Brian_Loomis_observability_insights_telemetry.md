@@ -1,12 +1,16 @@
 # Unlocking Business Insights with OpenTelemetry: Beyond Logging for Cloud-Native Applications like Chef360™
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Brian Loomis](https://www.conf42.com/speaker_Brian_Loomis) (Director Of Architecture @ Progress). Page: https://www.conf42.com/Cloud_Native_2025_Brian_Loomis_observability_insights_telemetry
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Brian Loomis](https://www.conf42.com/speaker_Brian_Loomis) (Director Of Architecture @ Progress), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Brian_Loomis_observability_insights_telemetry
 
 Video: https://www.youtube.com/watch?v=ToNCxx8Ljgk
 
 ## Abstract
 
 Logs and tracing are fine for debugging but fall short when trying to manage multiple customers operationally in software-as-a-service. We added OTEL to allow the business to price services on a consumption basis, show customers what they were using, and manage clusters for performance.
+
+## How to cite this talk
+
+Brian Loomis, "Unlocking Business Insights with OpenTelemetry: Beyond Logging for Cloud-Native Applications like Chef360™", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Brian_Loomis_observability_insights_telemetry
 
 ## Transcript
 

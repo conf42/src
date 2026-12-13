@@ -1,6 +1,6 @@
 # How to implement Security as Code?
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Christoph Hartmann](https://www.conf42.com/speaker_Christoph_Hartmann) (Co-Founder & CTO @ Mondoo). Page: https://www.conf42.com/Cloud_Native_2023_Christoph_Hartmann_security_as_code
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Christoph Hartmann](https://www.conf42.com/speaker_Christoph_Hartmann) (Co-Founder & CTO @ Mondoo), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Christoph_Hartmann_security_as_code
 
 Video: https://www.youtube.com/watch?v=KkbWQKzc2Xw
 
@@ -17,6 +17,10 @@ The talk will discuss the implementation of Security as Code in a large-scale De
 - Security starts with local development, is applied in source code, CI CD. The next part that we are looking at is package vulnerabilities from container perspective, but also from runtime perspective. We need to really focusing on securing every layer and every phase.
 
 -  GraphQl can query the whole infrastructure, ranging from Windows, Linux, AWS, Kubernetes, and even terraform. CN spec is essentially securing everything from development to production. Open source policies and query packs available that really like you can apply it.
+
+## How to cite this talk
+
+Christoph Hartmann, "How to implement Security as Code?", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Christoph_Hartmann_security_as_code
 
 ## Transcript
 

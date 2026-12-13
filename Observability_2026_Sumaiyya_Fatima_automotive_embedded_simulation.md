@@ -1,6 +1,6 @@
 # Scalable HIL Architecture: Observability-Driven Validation in Software-Defined Vehicles
 
-A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Sumaiyya Fatima](https://www.conf42.com/speaker_Sumaiyya_Fatima) (Senior Software Engineer @ General Motors). Page: https://www.conf42.com/Observability_2026_Sumaiyya_Fatima_automotive_embedded_simulation
+A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Sumaiyya Fatima](https://www.conf42.com/speaker_Sumaiyya_Fatima) (Senior Software Engineer @ General Motors), September 10 2026. Page: https://www.conf42.com/Observability_2026_Sumaiyya_Fatima_automotive_embedded_simulation
 
 Video: https://www.youtube.com/watch?v=t99cbVdhtYM
 
@@ -13,6 +13,10 @@ This presentation introduces a scalable, architecture-driven approach that redef
 A key contribution lies in the native integration of diagnostics and automation, enabling deterministic scenario execution, real-time signal observability, and closed-loop validation workflows. This approach eliminates operator-dependent variability, improves signal integrity, and enhances the ability to capture transient system behaviors that are typically missed in legacy frameworks. The modular design supports reuse across platforms and configurations, allowing validation systems to scale without proportional increases in engineering effort.
 
 The session will highlight how embedded observability advances validation reliability, accelerates defect detection, and enables sustainable scaling in increasingly complex embedded environments. It also outlines the foundation for future intelligent validation ecosystems, where data-driven insights and adaptive workflows further enhance system verification in software-defined vehicles.
+
+## How to cite this talk
+
+Sumaiyya Fatima, "Scalable HIL Architecture: Observability-Driven Validation in Software-Defined Vehicles", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Sumaiyya_Fatima_automotive_embedded_simulation
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Generative AI in Fintech: From Transactional Data to Personalized Financial Experiences
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Pushpalika Chatterjee](https://www.conf42.com/speaker_Pushpalika_Chatterjee) (Senior Software Engineering Manager, Enterprise Payments @ The Huntington National Bank). Page: https://www.conf42.com/MLOps_2025_Pushpalika_Chatterjee_generative_ai_fintech
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Pushpalika Chatterjee](https://www.conf42.com/speaker_Pushpalika_Chatterjee) (Senior Software Engineering Manager, Enterprise Payments @ The Huntington National Bank), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Pushpalika_Chatterjee_generative_ai_fintech
 
 Video: https://www.youtube.com/watch?v=6bheymmeh48
 
 ## Abstract
 
 Discover how Generative AI is transforming fintech by turning transactional data into personalized financial journeys. Learn how LLMs and behavioral insights are creating smarter, more intuitive banking, investing, and customer experiences."
+
+## How to cite this talk
+
+Pushpalika Chatterjee, "Generative AI in Fintech: From Transactional Data to Personalized Financial Experiences", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Pushpalika_Chatterjee_generative_ai_fintech
 
 ## Transcript
 

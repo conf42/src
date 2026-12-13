@@ -1,6 +1,6 @@
 # Migrating to Multi Cluster Managed Kafka with 0 Downtime
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Natan Silnitsky](https://www.conf42.com/speaker_Natan_Silnitsky) (Senior Software Engineer @ Wix). Page: https://www.conf42.com/Cloud_Native_2022_Natan_Silnitsky_migrating_multi_cluster_managed_kafka_0_downtime
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Natan Silnitsky](https://www.conf42.com/speaker_Natan_Silnitsky) (Senior Software Engineer @ Wix), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Natan_Silnitsky_migrating_multi_cluster_managed_kafka_0_downtime
 
 Video: https://www.youtube.com/watch?v=nELuSb_MsYY
 
@@ -25,6 +25,10 @@ These lessons include:
 - Migration to a multicluster and managed environment. Migrating with traffic incoming to producers and consumers must be seamless. If in case some rollback is needed these should be readily available and really easy to do.
 
 - Our replicator service started replicating more and more topics. Something completely unexpected happened. Kafka records started getting deleted from the Kafka brokers much faster than expected. Now we have the migration infrastructure in place, we knew that this can actually help us in a lot of non migrating related features.
+
+## How to cite this talk
+
+Natan Silnitsky, "Migrating to Multi Cluster Managed Kafka with 0 Downtime", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Natan_Silnitsky_migrating_multi_cluster_managed_kafka_0_downtime
 
 ## Transcript
 

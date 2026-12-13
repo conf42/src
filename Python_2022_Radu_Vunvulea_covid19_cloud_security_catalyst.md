@@ -1,6 +1,6 @@
 # COVID-19 is a cloud security catalyst
 
-A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Radu Vunvulea](https://www.conf42.com/speaker_Radu_Vunvulea) (Group Head of Cloud Delivery @ Endava). Page: https://www.conf42.com/Python_2022_Radu_Vunvulea_covid19_cloud_security_catalyst
+A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Radu Vunvulea](https://www.conf42.com/speaker_Radu_Vunvulea) (Group Head of Cloud Delivery @ Endava), January 27 2022. Page: https://www.conf42.com/Python_2022_Radu_Vunvulea_covid19_cloud_security_catalyst
 
 Video: https://www.youtube.com/watch?v=YXE_iLR8If8
 
@@ -23,6 +23,10 @@ It’s a hands-on session, limited to 10 slides and a lot of demos.
 - The first thing that we can do is limit the use of the cloud preview services and features. The most stronger thing is to educate all the organization about cloud security. Try to educate at a minimal level.
 
 - Using Azure site access signature or AWS signature together with them we can have the power to limit the access to anonymous users to our storage. This combined with firewall rules can create a system that is more robust, more secure. How can we ensure that default security features of cloud services are active all the time?
+
+## How to cite this talk
+
+Radu Vunvulea, "COVID-19 is a cloud security catalyst", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Radu_Vunvulea_covid19_cloud_security_catalyst
 
 ## Transcript
 

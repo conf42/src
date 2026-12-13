@@ -1,12 +1,16 @@
 # Scaling AI: Fault-Tolerant GenAI Solutions for Millions
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Dennis Nerush](https://www.conf42.com/speaker_Dennis_Nerush) (Director of AI Engineering @ Elementor). Page: https://www.conf42.com/MLOps_2025_Dennis_Nerush_scaling_ai_fault
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Dennis Nerush](https://www.conf42.com/speaker_Dennis_Nerush) (Director of AI Engineering @ Elementor), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Dennis_Nerush_scaling_ai_fault
 
 Video: https://www.youtube.com/watch?v=CRWCevLsi7w
 
 ## Abstract
 
 Building GenAI products at scale is hard! Serving millions of users demands fault tolerance, DX, and flexibility. This talk will explain how we built a scalable infra that integrates multiple AI vendors and switches between them as needed. This talk will prepare you for scaling GenAI products
+
+## How to cite this talk
+
+Dennis Nerush, "Scaling AI: Fault-Tolerant GenAI Solutions for Millions", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Dennis_Nerush_scaling_ai_fault
 
 ## Transcript
 

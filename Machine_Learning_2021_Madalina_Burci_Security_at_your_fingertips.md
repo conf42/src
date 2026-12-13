@@ -1,6 +1,6 @@
 # Security at your fingertips: from Theory to Practice!
 
-A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Madalina Burci](https://www.conf42.com/speaker_Madalina_Burci) (Developer Ambassador @ TypingDNA). Page: https://www.conf42.com/Machine_Learning_2021_Madalina_Burci_Security_at_your_fingertips
+A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Madalina Burci](https://www.conf42.com/speaker_Madalina_Burci) (Developer Ambassador @ TypingDNA), July 29 2021. Page: https://www.conf42.com/Machine_Learning_2021_Madalina_Burci_Security_at_your_fingertips
 
 Video: https://www.youtube.com/watch?v=25IY3PZruvQ
 
@@ -22,6 +22,10 @@ The session will have a theoretical part, covering some basics of Multi-Factor A
 - There are various startups and companies around the globe which are investigating and researching into how you can apply type in biometrics for e health purposes. Focus is an app for improving your productivity. I'm looking forward to see where this will go in the future.
 
 -  Typingdna. com conf 42. Here we're going to find demos, contests, challenges. With every contest that you're participating in, you are closer to winning some limited edition cool flag. We are always available for questions, so don't hesitate to write to us.
+
+## How to cite this talk
+
+Madalina Burci, "Security at your fingertips: from Theory to Practice!", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Madalina_Burci_Security_at_your_fingertips
 
 ## Transcript
 

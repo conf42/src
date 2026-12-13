@@ -1,6 +1,6 @@
 # The future of search
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Ben Fistein](https://www.conf42.com/speaker_Ben_Fistein) (Co-Founder @ Semantee.ai). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Ben_Fistein_future_search
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Ben Fistein](https://www.conf42.com/speaker_Ben_Fistein) (Co-Founder @ Semantee.ai), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Ben_Fistein_future_search
 
 Video: https://www.youtube.com/watch?v=lDUMDr4gL_U
 
@@ -15,6 +15,10 @@ Vector databases and semantic search have been around for a while, but the rise 
 - There are a lot of pitfalls when you set this stuff up. The most important aspect of them all by far is how to handle large datasets. You have to choose the one that fits your use case best.
 
 -  semantic search is a database that has roughly 100 bmws. You can search in it using human language. Here, cheap car is suitable for my dog. What about extravagant cars for successful managers? That's the idea behind semantic search.
+
+## How to cite this talk
+
+Ben Fistein, "The future of search", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Ben_Fistein_future_search
 
 ## Transcript
 

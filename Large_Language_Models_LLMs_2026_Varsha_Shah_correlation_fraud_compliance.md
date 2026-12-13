@@ -1,6 +1,6 @@
 # LLM Enabled Multi Document Correlation for Financial Compliance and Fraud Detection
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Varsha Shah](https://www.conf42.com/speaker_Varsha_Shah) (Individual Researcher). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Varsha_Shah_correlation_fraud_compliance
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Varsha Shah](https://www.conf42.com/speaker_Varsha_Shah) (Individual Researcher), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Varsha_Shah_correlation_fraud_compliance
 
 Video: https://www.youtube.com/watch?v=Kr4V2ehzueI
 
@@ -13,6 +13,10 @@ This session presents an AI driven multi document correlation framework enhanced
 The framework was evaluated on approximately 3 million anonymized records across four jurisdictions over five years, reflecting real world enterprise conditions. Results demonstrate strong performance with high precision and recall, a significant reduction in false positives compared to rule based systems, and measurable decreases in manual audit workload.
 
 By enabling continuous cross document analysis and learning from audit feedback, this approach shifts compliance from a reactive validation process to a predictive and intelligence driven model. The session will highlight architectural design, evaluation insights, and practical considerations for applying large language models in scalable enterprise compliance systems.
+
+## How to cite this talk
+
+Varsha Shah, "LLM Enabled Multi Document Correlation for Financial Compliance and Fraud Detection", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Varsha_Shah_correlation_fraud_compliance
 
 ## Transcript
 

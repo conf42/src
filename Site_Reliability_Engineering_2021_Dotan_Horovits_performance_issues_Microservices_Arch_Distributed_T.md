@@ -1,6 +1,6 @@
 # Investigating Performance Issues In Microservices Arch. With Distributed Tracing
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Dotan Horovits](https://www.conf42.com/speaker_Dotan_Horovits) (Product Evangelist @ Logz.io). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Dotan_Horovits_performance_issues_Microservices_Arch_Distributed_T
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Dotan Horovits](https://www.conf42.com/speaker_Dotan_Horovits) (Product Evangelist @ Logz.io), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Dotan_Horovits_performance_issues_Microservices_Arch_Distributed_T
 
 Video: https://www.youtube.com/watch?v=04uoYLtFI78
 
@@ -21,6 +21,10 @@ In this talk I’ll share our journey to distributed tracing and Jaeger open sou
 - Use minimum duration filtering to hone in on problematic traces. Next, combine and correlate traces with logs. The last advice around investigation is to look for common patterns in your timeline.
 
 - So this is really the last part of this talk. I would like to look into a few common patterns to look for when inspecting your traces in the timeline view. If you're looking into how to go about it, then Yeager is a great open source option for the tracing analytics backend and for instrumented.
+
+## How to cite this talk
+
+Dotan Horovits, "Investigating Performance Issues In Microservices Arch. With Distributed Tracing", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Dotan_Horovits_performance_issues_Microservices_Arch_Distributed_T
 
 ## Transcript
 

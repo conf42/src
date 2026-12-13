@@ -1,6 +1,6 @@
 # Transformation & Cultural Shift using Site Reliability Engineering (SRE) & Data Science
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Rohit Sinha](https://www.conf42.com/speaker_Rohit_Sinha) (Director- Cloud Application Services @ T-Systems International). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Rohit_Sinha_transformation_cultural_shift_data_science
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Rohit Sinha](https://www.conf42.com/speaker_Rohit_Sinha) (Director- Cloud Application Services @ T-Systems International), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Rohit_Sinha_transformation_cultural_shift_data_science
 
 Video: https://www.youtube.com/watch?v=SQ1esrAJk9g
 
@@ -54,6 +54,10 @@ New addition, usage and definition of Error Budget definition, how proper , guid
 - SRE penetration is so important in the organization. We wanted to ensure that there are sres identified in each and every squad. This was the visibility engineering architecture at a very quick level. We are still implementing for some of the logs part.
 
 - CIS: You have to inculcate the culture of failure. We have to take error budget concept seriously. It is one of the key ingredients of site reliability engineering. Industry is changing and it's time to take some bold decisions.
+
+## How to cite this talk
+
+Rohit Sinha, "Transformation & Cultural Shift using Site Reliability Engineering (SRE) & Data Science", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Rohit_Sinha_transformation_cultural_shift_data_science
 
 ## Transcript
 

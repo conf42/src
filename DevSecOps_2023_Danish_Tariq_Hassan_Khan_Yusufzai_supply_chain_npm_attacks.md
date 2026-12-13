@@ -1,6 +1,6 @@
 # Supply Chain Attacks: Focused on NPM attacks
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Danish Tariq](https://www.conf42.com/speaker_Danish_Tariq) (Security engineer & Security Researcher) and [Hassan Khan Yusufzai](https://www.conf42.com/speaker_Hassan_Khan_Yusufzai). Page: https://www.conf42.com/DevSecOps_2023_Danish_Tariq_Hassan_Khan_Yusufzai_supply_chain_npm_attacks
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Danish Tariq](https://www.conf42.com/speaker_Danish_Tariq) (Security engineer & Security Researcher) and [Hassan Khan Yusufzai](https://www.conf42.com/speaker_Hassan_Khan_Yusufzai), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Danish_Tariq_Hassan_Khan_Yusufzai_supply_chain_npm_attacks
 
 Video: https://www.youtube.com/watch?v=hzzA9HoTbBo
 
@@ -27,6 +27,10 @@ Supply chain attacks are spreading like no other disease. This talk would be foc
 - So we have talked about the problem of account takeover and the vulnerability and dependency confusion. What are the solutions to these problems? MFA, MFA has been around for many, many times now. SBOM has been standing out into the market right now.
 
 - If anyone want to connect with us, they can just scan these QR codes. They can just come to our LinkedIn and ask any questions or just simply stay connected. Stay tuned for our upcoming research.
+
+## How to cite this talk
+
+Danish Tariq and Hassan Khan Yusufzai, "Supply Chain Attacks: Focused on NPM attacks", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Danish_Tariq_Hassan_Khan_Yusufzai_supply_chain_npm_attacks
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Blockchain-Powered Incident Management: Immutable Security in Cloud-Native Environments
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Jugnu Misal](https://www.conf42.com/speaker_Jugnu_Misal) (Incident Management Engineer). Page: https://www.conf42.com/Cloud_Native_2025_Jugnu_Misal_incident_management_blockchain
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Jugnu Misal](https://www.conf42.com/speaker_Jugnu_Misal) (Incident Management Engineer), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Jugnu_Misal_incident_management_blockchain
 
 Video: https://www.youtube.com/watch?v=EIQhn34BivM
 
 ## Abstract
 
 Transform security operations with blockchain-powered incident management! Learn how immutable audit trails, AI-driven threat detection (94% accuracy), and zero-trust security slash response times by 92% and cut costs by $1.2M/year.
+
+## How to cite this talk
+
+Jugnu Misal, "Blockchain-Powered Incident Management: Immutable Security in Cloud-Native Environments", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Jugnu_Misal_incident_management_blockchain
 
 ## Transcript
 

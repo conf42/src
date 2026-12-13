@@ -1,6 +1,6 @@
 # Journey To Resilience: Building the Ramp to accelerate The Adoption of Chaos Engineering Practices
 
-A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [Vilas Veeraraghavan](https://www.conf42.com/speaker_Vilas_Veeraraghavan) (Director of Engineering @ Walmart Labs). Page: https://www.conf42.com/Chaos_Engineering_2020_Vilas_Veeraraghavan_resilience_adoption
+A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [Vilas Veeraraghavan](https://www.conf42.com/speaker_Vilas_Veeraraghavan) (Director of Engineering @ Walmart Labs), January 23 2020. Page: https://www.conf42.com/Chaos_Engineering_2020_Vilas_Veeraraghavan_resilience_adoption
 
 Video: https://www.youtube.com/watch?v=4VosMeJlvWA
 
@@ -23,6 +23,10 @@ In this talk, we talk about the challenges that we encountered at Walmart and th
 - The last thing is carrots, not sticks, which teams, you treat them with rewards, not punishments. The exercises cannot be conducted without complete participation. Resiliency is crucial. Every team does not see it the same way.
 
 - The report card reads really good. The application teams are eager to run these tests. Management confidence is good because management invests in this. The goal is resiliency, but the way to get to that is chaos. Going forward, what we want to do is build on these models.
+
+## How to cite this talk
+
+Vilas Veeraraghavan, "Journey To Resilience: Building the Ramp to accelerate The Adoption of Chaos Engineering Practices", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Vilas_Veeraraghavan_resilience_adoption
 
 ## Transcript
 

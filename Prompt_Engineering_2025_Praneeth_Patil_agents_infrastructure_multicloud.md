@@ -1,12 +1,16 @@
 # From Reactive Prompts to Autonomous Agents: LLMs for Multi-Cloud Infrastructure
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Praneeth Patil](https://www.conf42.com/speaker_Praneeth_Patil) (Senior Staff Engineer @ Equinix Inc). Page: https://www.conf42.com/Prompt_Engineering_2025_Praneeth_Patil_agents_infrastructure_multicloud
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Praneeth Patil](https://www.conf42.com/speaker_Praneeth_Patil) (Senior Staff Engineer @ Equinix Inc), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Praneeth_Patil_agents_infrastructure_multicloud
 
 Video: https://www.youtube.com/watch?v=Y_8vRkJsbZA
 
 ## Abstract
 
 Discover how LLMs can move beyond generating snippets of code to become autonomous agents for multi-cloud infrastructure, balancing opportunity with the risks of hallucinations, misconfigurations, and cost. Learn practical architectures for safe, scalable orchestration.
+
+## How to cite this talk
+
+Praneeth Patil, "From Reactive Prompts to Autonomous Agents: LLMs for Multi-Cloud Infrastructure", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Praneeth_Patil_agents_infrastructure_multicloud
 
 ## Transcript
 

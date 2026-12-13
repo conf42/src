@@ -1,12 +1,16 @@
 # Engineering Failure-Resilient Systems: Proactive Strategies for Distributed Network Reliability
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Onyebuchi Mark Irozuru](https://www.conf42.com/speaker_Onyebuchi_Mark_Irozuru) (DevOps Lead @ Botanixlabs). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Onyebuchi_Mark_Irozuru_engineering_failure_resilient
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Onyebuchi Mark Irozuru](https://www.conf42.com/speaker_Onyebuchi_Mark_Irozuru) (DevOps Lead @ Botanixlabs), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Onyebuchi_Mark_Irozuru_engineering_failure_resilient
 
 Video: https://www.youtube.com/watch?v=y0ZcloLq-4U
 
 ## Abstract
 
 When systems fail, millions lose access, companies lose millions, and engineers lose sleep. Strategies to build self-healing systems that survive failures. Learn practical chaos engineering techniques, recovery automation, and architecture that keep systems running when—not if—components fail.
+
+## How to cite this talk
+
+Onyebuchi Mark Irozuru, "Engineering Failure-Resilient Systems: Proactive Strategies for Distributed Network Reliability", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Onyebuchi_Mark_Irozuru_engineering_failure_resilient
 
 ## Transcript
 

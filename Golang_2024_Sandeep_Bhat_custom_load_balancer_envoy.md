@@ -1,6 +1,6 @@
 # Developing custom Load Balancer using Envoy
 
-A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Sandeep Bhat](https://www.conf42.com/speaker_Sandeep_Bhat) (Staff Software Engineer @ Harness). Page: https://www.conf42.com/Golang_2024_Sandeep_Bhat_custom_load_balancer_envoy
+A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Sandeep Bhat](https://www.conf42.com/speaker_Sandeep_Bhat) (Staff Software Engineer @ Harness), April 25 2024. Page: https://www.conf42.com/Golang_2024_Sandeep_Bhat_custom_load_balancer_envoy
 
 Video: https://www.youtube.com/watch?v=TCGsSSHPYUw
 
@@ -25,6 +25,10 @@ I will be talking about developing a custom Load Balancer using Envoy and Go:
 - We are able to bring up our custom load balancer using cloud init. We can distribute traffic among multiple different back end targets by orchestrating one and dynamically without any downtime. And we can be cloud agnostic by using cloudinit and in terms of scalability customization.
 
 - Thus, I would like to conclude my demo. Hope you had as much fun as I had while doing this. Thanks for listening.
+
+## How to cite this talk
+
+Sandeep Bhat, "Developing custom Load Balancer using Envoy", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Sandeep_Bhat_custom_load_balancer_envoy
 
 ## Transcript
 

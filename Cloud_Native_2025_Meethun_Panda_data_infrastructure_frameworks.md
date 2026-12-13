@@ -1,12 +1,16 @@
 # Building Scalable Data and AI Solutions with Cloud-Native Architecture
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Meethun Panda](https://www.conf42.com/speaker_Meethun_Panda) (Associate Partner @ Bain & Company). Page: https://www.conf42.com/Cloud_Native_2025_Meethun_Panda_data_infrastructure_frameworks
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Meethun Panda](https://www.conf42.com/speaker_Meethun_Panda) (Associate Partner @ Bain & Company), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Meethun_Panda_data_infrastructure_frameworks
 
 Video: https://www.youtube.com/watch?v=xQS0Ew9oe4w
 
 ## Abstract
 
 Introduction to Cloud-Native: Explain what cloud-native means and how it differs from traditional architectures. Benefits for Data and AI: Discuss how cloud-native technologies enable flexibility, scalability, and automation for data processing, machine learning models, and AI workflows.
+
+## How to cite this talk
+
+Meethun Panda, "Building Scalable Data and AI Solutions with Cloud-Native Architecture", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Meethun_Panda_data_infrastructure_frameworks
 
 ## Transcript
 

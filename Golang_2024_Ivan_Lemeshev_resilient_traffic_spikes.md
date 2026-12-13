@@ -1,6 +1,6 @@
 # How to make your service more resilient in case of traffic spikes
 
-A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Ivan Lemeshev](https://www.conf42.com/speaker_Ivan_Lemeshev) (Senior Software Engineer, International Team @ Unity). Page: https://www.conf42.com/Golang_2024_Ivan_Lemeshev_resilient_traffic_spikes
+A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Ivan Lemeshev](https://www.conf42.com/speaker_Ivan_Lemeshev) (Senior Software Engineer, International Team @ Unity), April 25 2024. Page: https://www.conf42.com/Golang_2024_Ivan_Lemeshev_resilient_traffic_spikes
 
 Video: https://www.youtube.com/watch?v=H5a6psrN0GM
 
@@ -21,6 +21,10 @@ I want to talk about server overload, why it happens, and what happens with a se
 - The last algorithm for today is leaky bucket algorithm. It also uses the concept of a bucket, but in a different way. The bucket can hold a specific number of requests representing its maximum capacity. Each algorithm has pros and cons, so you should consider trade offs.
 
 -  load shedding is another technique that is used to prevent server overload. It is like a controlled shutdown to prevent a total crash during a traffic overload. Users might experience delays or errors for some requests during shedding. Understanding and implementing these techniques ensures your services stay healthy and responsive even under heavy load.
+
+## How to cite this talk
+
+Ivan Lemeshev, "How to make your service more resilient in case of traffic spikes", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Ivan_Lemeshev_resilient_traffic_spikes
 
 ## Transcript
 

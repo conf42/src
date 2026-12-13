@@ -1,6 +1,6 @@
 # How to detect silent failures in ML models
 
-A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Wojtek Kuberski](https://www.conf42.com/speaker_Wojtek_Kuberski) (Co-Founder @ NannyML). Page: https://www.conf42.com/Machine_Learning_2022_Wojtek_Kuberski_detect_silent_failures_ml_models
+A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Wojtek Kuberski](https://www.conf42.com/speaker_Wojtek_Kuberski) (Co-Founder @ NannyML), May 19 2022. Page: https://www.conf42.com/Machine_Learning_2022_Wojtek_Kuberski_detect_silent_failures_ml_models
 
 Video: https://www.youtube.com/watch?v=UUZmYlTdG2A
 
@@ -19,6 +19,10 @@ We'll cover the taxonomy of failures based on use cases, data, characteristics o
 - We want to figure out what features or sets of features or segments of the data can be responsible for the drop in performance. The simplest and most interpretable option is of course the univariate data drift. To alleviate this problem, we can look at the multivariable data drift detection approaches.
 
 - Data drift and concept drift are two main reasons why performance can drop in machine learning models deployed in production. Performance estimation of our target data is key to machine learning monitoring. Visit our website or add me on LinkedIn to learn more about detection of silent machine learning failures.
+
+## How to cite this talk
+
+Wojtek Kuberski, "How to detect silent failures in ML models", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Wojtek_Kuberski_detect_silent_failures_ml_models
 
 ## Transcript
 

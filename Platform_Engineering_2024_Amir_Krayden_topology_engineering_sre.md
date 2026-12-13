@@ -1,12 +1,16 @@
 # Bridging the Gap: Real-Time Topology as the Connective Tissue Between Platform Engineering and SRE
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Amir Krayden](https://www.conf42.com/speaker_Amir_Krayden) (Co-founder & CEO @ Senser). Page: https://www.conf42.com/Platform_Engineering_2024_Amir_Krayden_topology_engineering_sre
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Amir Krayden](https://www.conf42.com/speaker_Amir_Krayden) (Co-founder & CEO @ Senser), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Amir_Krayden_topology_engineering_sre
 
 Video: https://www.youtube.com/watch?v=c4r9d8RLOXg
 
 ## Abstract
 
 Discover how real-time topology graphs can enhance platform engineering by creating a shared framework between SRE and engineering teams, improving reliability and providing crucial runtime context for internal developer platforms – plus what cybersecurity teaches us about closing the loop.
+
+## How to cite this talk
+
+Amir Krayden, "Bridging the Gap: Real-Time Topology as the Connective Tissue Between Platform Engineering and SRE", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Amir_Krayden_topology_engineering_sre
 
 ## Transcript
 

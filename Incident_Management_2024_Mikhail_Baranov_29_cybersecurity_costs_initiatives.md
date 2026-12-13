@@ -1,12 +1,16 @@
 # The Financial Impact of Cybersecurity: How We Reduced Costs by Millions with Strategic Security Initiatives
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Mikhail Baranov](https://www.conf42.com/speaker_Mikhail_Baranov) (CyberSecurity Team Lead @ ZFX). Page: https://www.conf42.com/Incident_Management_2024_Mikhail_Baranov_29_cybersecurity_costs_initiatives
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Mikhail Baranov](https://www.conf42.com/speaker_Mikhail_Baranov) (CyberSecurity Team Lead @ ZFX), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Mikhail_Baranov_29_cybersecurity_costs_initiatives
 
 Video: https://www.youtube.com/watch?v=vL9trJIS8eQ
 
 ## Abstract
 
 Want to slash cybersecurity costs by millions while boosting protection by 45%? Join me in discovering what strategic security initiatives I have implemented to protect financial transactions exceeding $500 million annually. Learn to reduce risks and optimize your budget!
+
+## How to cite this talk
+
+Mikhail Baranov, "The Financial Impact of Cybersecurity: How We Reduced Costs by Millions with Strategic Security Initiatives", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Mikhail_Baranov_29_cybersecurity_costs_initiatives
 
 ## Transcript
 

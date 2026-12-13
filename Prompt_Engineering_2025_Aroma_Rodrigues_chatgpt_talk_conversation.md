@@ -1,12 +1,16 @@
 # I talk to ChatGPT about things
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Aroma Rodrigues](https://www.conf42.com/speaker_Aroma_Rodrigues) (Software Engineer @ Microsoft). Page: https://www.conf42.com/Prompt_Engineering_2025_Aroma_Rodrigues_chatgpt_talk_conversation
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Aroma Rodrigues](https://www.conf42.com/speaker_Aroma_Rodrigues) (Software Engineer @ Microsoft), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Aroma_Rodrigues_chatgpt_talk_conversation
 
 Video: https://www.youtube.com/watch?v=r3c9Gcu4lkw
 
 ## Abstract
 
 The word ChatGPT has captured the imagination and the internet, but does ChatGPT truly know everything, is it truly AGI?
+
+## How to cite this talk
+
+Aroma Rodrigues, "I talk to ChatGPT about things", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Aroma_Rodrigues_chatgpt_talk_conversation
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Benchmarking the Warm-Up Performance of HotSpot VM, GraalVM and OpenJ9 -- A Learner's Journey
 
-A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Frank Kriegl](https://www.conf42.com/speaker_Frank_Kriegl) (Software Developer & Java Enthusiast). Page: https://www.conf42.com/Enterprise_Software_2021_Frank_Kriegl_hotspot_vm_graalvm_openj9
+A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Frank Kriegl](https://www.conf42.com/speaker_Frank_Kriegl) (Software Developer & Java Enthusiast), March 25 2021. Page: https://www.conf42.com/Enterprise_Software_2021_Frank_Kriegl_hotspot_vm_graalvm_openj9
 
 Video: https://www.youtube.com/watch?v=KcEDAMHvpis
 
@@ -31,6 +31,10 @@ Are you new to the JVM? Did you just run your Java programs but never cared what
 - The benchmark measurements were done for JDK version eleven for all the mentioned jvms. Opengenine's benefit is definitely its Aot mode. Many other JVM also deserve to be benchmarked on warmup performance.
 
 - It was the first talk I ever held in public. You can find many more details on my blog post about that topic. If you have any questions about my measurements, my talk, my learnings, or want to discuss something, just send me an email.
+
+## How to cite this talk
+
+Frank Kriegl, "Benchmarking the Warm-Up Performance of HotSpot VM, GraalVM and OpenJ9 -- A Learner's Journey", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Frank_Kriegl_hotspot_vm_graalvm_openj9
 
 ## Transcript
 

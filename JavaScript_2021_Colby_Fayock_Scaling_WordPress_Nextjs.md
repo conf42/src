@@ -1,6 +1,6 @@
 # Scaling WordPress with Next.js
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Colby Fayock](https://www.conf42.com/speaker_Colby_Fayock) (Developer Advocate @ Applitools). Page: https://www.conf42.com/JavaScript_2021_Colby_Fayock_Scaling_WordPress_Nextjs
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Colby Fayock](https://www.conf42.com/speaker_Colby_Fayock) (Developer Advocate @ Applitools), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Colby_Fayock_Scaling_WordPress_Nextjs
 
 Video: https://www.youtube.com/watch?v=8QDxFmm0y50
 
@@ -25,6 +25,10 @@ We’ll walk through how we can take advantage of Next.js, utilizing its APIs, t
 - Using graphql we can query for our WordPress data. Let's take this and use it in practice to spin up a new website. Here we're going to use GitHub's nextjs WordPress starter to easily create a new next js site with WordPress.
 
 - NextJs allows us to easily get started with a new simple blog using Wp graphql on WordPress and nextjs. We use a react component that's going to render the page exactly how we want. On top of that, we also want to render a page for every single post.
+
+## How to cite this talk
+
+Colby Fayock, "Scaling WordPress with Next.js", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Colby_Fayock_Scaling_WordPress_Nextjs
 
 ## Transcript
 

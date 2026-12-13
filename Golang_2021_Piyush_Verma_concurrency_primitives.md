@@ -1,6 +1,6 @@
 # Concurrency primitives of Golang - how to use and how not to
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Piyush Verma](https://www.conf42.com/speaker_Piyush_Verma) (CTO @ last9.io). Page: https://www.conf42.com/Golang_2021_Piyush_Verma_concurrency_primitives
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Piyush Verma](https://www.conf42.com/speaker_Piyush_Verma) (CTO @ last9.io), June 24 2021. Page: https://www.conf42.com/Golang_2021_Piyush_Verma_concurrency_primitives
 
 Video: https://www.youtube.com/watch?v=BeFLnQF78ik
 
@@ -30,6 +30,10 @@ The talk is not limited to the above scenarios. It intends to cover a few of the
 - Channels are used for everything, which is other than that. Control, handoff, serialization, data sharing. It's surprising how much you can actually start doing with channels. I'm going to cover a lot of these fun mistakes.
 
 - Lockless data structures are very hard to implement. A simple solution is actually way better than a smart solution. Designing lock free data structures is relatively easier.
+
+## How to cite this talk
+
+Piyush Verma, "Concurrency primitives of Golang - how to use and how not to", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Piyush_Verma_concurrency_primitives
 
 ## Transcript
 

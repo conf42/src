@@ -1,12 +1,16 @@
 # PostgreSQL on Kubernetes: Dos and Don'ts
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Chris Engelbert](https://www.conf42.com/speaker_Chris_Engelbert) (Chief Developer Advocate @ simplyblock). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Chris_Engelbert_kubernetes_postgresql_cluster
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Chris Engelbert](https://www.conf42.com/speaker_Chris_Engelbert) (Chief Developer Advocate @ simplyblock), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Chris_Engelbert_kubernetes_postgresql_cluster
 
 Video: https://www.youtube.com/watch?v=2Eg2cf7aHA0
 
 ## Abstract
 
 Running a database in Kubernetes isn’t easy. That’s true for PostgreSQL itself. Optimizing it for performance and latency is even harder. Let’s find the Dos and Don’ts for Postgres on Kubernetes. And yes, there is more than using an operator, but it's a good start.
+
+## How to cite this talk
+
+Chris Engelbert, "PostgreSQL on Kubernetes: Dos and Don'ts", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Chris_Engelbert_kubernetes_postgresql_cluster
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # AI Coded It, AI Shipped It, Who Owns It?
 
-A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Ralph Bird](https://www.conf42.com/speaker_Ralph_Bird) (Principal Machine Learning Engineer @ PagerDuty). Page: https://www.conf42.com/Observability_2026_Ralph_Bird_sre_agents_incidentresponse
+A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Ralph Bird](https://www.conf42.com/speaker_Ralph_Bird) (Principal Machine Learning Engineer @ PagerDuty), September 10 2026. Page: https://www.conf42.com/Observability_2026_Ralph_Bird_sre_agents_incidentresponse
 
 Video: https://www.youtube.com/watch?v=EEnSxa4_vzo
 
@@ -13,6 +13,10 @@ Coding agents have already changed how software gets built. The next shift is co
 We've faced this kind of transition before. Civil aviation automated huge parts of flying decades ago, and the answer wasn't to remove pilots, it was to mandate simulator time, so pilots stay sharp for the moments autopilot can't handle. On-call engineers need the same: practiced reps in low-stakes scenarios, not hope that expertise survives on its own once agents take the routine work.
 
 This talk looks at what "owning" an incident means when you didn't write the code and an agent already tried and failed to fix it, and lays out what observability and incident tooling needs to provide to make that ownership possible, from helping you to train for the big one, to providing you with support when it happens.
+
+## How to cite this talk
+
+Ralph Bird, "AI Coded It, AI Shipped It, Who Owns It?", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Ralph_Bird_sre_agents_incidentresponse
 
 ## Transcript
 

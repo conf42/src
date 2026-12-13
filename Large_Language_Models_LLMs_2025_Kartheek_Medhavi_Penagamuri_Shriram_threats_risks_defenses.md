@@ -1,12 +1,16 @@
 # Security Threats in Modern LLM Applications: Risks & Defenses
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Kartheek Medhavi Penagamuri Shriram](https://www.conf42.com/speaker_Kartheek_Medhavi_Penagamuri_Shriram) (Senior Software Engineer @ Microsoft). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Kartheek_Medhavi_Penagamuri_Shriram_threats_risks_defenses
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Kartheek Medhavi Penagamuri Shriram](https://www.conf42.com/speaker_Kartheek_Medhavi_Penagamuri_Shriram) (Senior Software Engineer @ Microsoft), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Kartheek_Medhavi_Penagamuri_Shriram_threats_risks_defenses
 
 Video: https://www.youtube.com/watch?v=1dD5Bi-cx90
 
 ## Abstract
 
 LLMs power modern AI but pose serious risks—prompt injection, data leaks, model poisoning, and misinformation. My talk covers OWASP’s Top 10 LLM threats, real-world attacks, and defensive strategies to secure AI systems. Learn how to mitigate risks and build safer, resilient LLM applications.
+
+## How to cite this talk
+
+Kartheek Medhavi Penagamuri Shriram, "Security Threats in Modern LLM Applications: Risks & Defenses", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Kartheek_Medhavi_Penagamuri_Shriram_threats_risks_defenses
 
 ## Transcript
 

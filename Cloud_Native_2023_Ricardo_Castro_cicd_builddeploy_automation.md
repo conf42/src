@@ -1,6 +1,6 @@
 # CI/CD > Build/Deploy Automation
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Ricardo Castro](https://www.conf42.com/speaker_Ricardo_Castro) (Principal Engineer, SRE @ FanDuel/Blip.pt). Page: https://www.conf42.com/Cloud_Native_2023_Ricardo_Castro_cicd_builddeploy_automation
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Ricardo Castro](https://www.conf42.com/speaker_Ricardo_Castro) (Principal Engineer, SRE @ FanDuel/Blip.pt), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Ricardo_Castro_cicd_builddeploy_automation
 
 Video: https://www.youtube.com/watch?v=L5fnmRG9zdw
 
@@ -19,6 +19,10 @@ Many organizations set up an automation server, build a few pipelines and advert
 - CI CD is not about a tool, it's about a practice. The why of CICD is for us to build better software. What can we do to achieve faster feedback is to have build servers, pipelines, et cetera. Before I leave you, I'll leave you with some reading material.
 
 -  CI is the idea that we merge changes from all the engineers into some sort of branch, at least daily. CD is the process that we get those changes in front of our users and iterate quickly. CI CD is a lot more powerful than just having build and deploy automation.
+
+## How to cite this talk
+
+Ricardo Castro, "CI/CD > Build/Deploy Automation", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Ricardo_Castro_cicd_builddeploy_automation
 
 ## Transcript
 

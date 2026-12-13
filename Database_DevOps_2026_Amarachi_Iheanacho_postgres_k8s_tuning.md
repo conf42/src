@@ -1,6 +1,6 @@
 # Can a Kubernetes Operator Replace a DBA? A 30-Day Experiment
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Amarachi Iheanacho](https://www.conf42.com/speaker_Amarachi_Iheanacho) (Technical writer/developer advocate @ SideroLabs). Page: https://www.conf42.com/Database_DevOps_2026_Amarachi_Iheanacho_postgres_k8s_tuning
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Amarachi Iheanacho](https://www.conf42.com/speaker_Amarachi_Iheanacho) (Technical writer/developer advocate @ SideroLabs), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Amarachi_Iheanacho_postgres_k8s_tuning
 
 Video: https://www.youtube.com/watch?v=8IkNVlfrt9I
 
@@ -27,6 +27,10 @@ Attendees will learn:
 - Where manual operational knowledge is still required
 - The operational trade-offs of running databases in Kubernetes
 - Practical lessons from a month-long real-world experiment
+
+## How to cite this talk
+
+Amarachi Iheanacho, "Can a Kubernetes Operator Replace a DBA? A 30-Day Experiment", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Amarachi_Iheanacho_postgres_k8s_tuning
 
 ## Transcript
 

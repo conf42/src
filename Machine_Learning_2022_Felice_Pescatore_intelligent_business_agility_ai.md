@@ -1,6 +1,6 @@
 # Intelligent Business Agility: Artificial Intelligence at the service of Business Agility
 
-A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Felice Pescatore](https://www.conf42.com/speaker_Felice_Pescatore) (Agile Coach @ Inspearit). Page: https://www.conf42.com/Machine_Learning_2022_Felice_Pescatore_intelligent_business_agility_ai
+A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Felice Pescatore](https://www.conf42.com/speaker_Felice_Pescatore) (Agile Coach @ Inspearit), May 19 2022. Page: https://www.conf42.com/Machine_Learning_2022_Felice_Pescatore_intelligent_business_agility_ai
 
 Video: https://www.youtube.com/watch?v=idRzj8hiFXU
 
@@ -21,6 +21,10 @@ In the time available we will explore just how artificial intelligence can concr
 - Business agility is built on process agility, enterprise agility and technical agility. You need to find a way to align, to create a bridge between the strategy and the execution. These are a set of eight steps, but the most important for starting a new transformation is the sense of urgency.
 
 - The idea of the intelligent business agility is to use all of the data that you can collect inside your company to support an organization achieve its business agility. Two principles are at the basis of IBA, empowering and inclusive and data driven. Four Edel steps to go ahead with your implementational journey in relation to ABA.
+
+## How to cite this talk
+
+Felice Pescatore, "Intelligent Business Agility: Artificial Intelligence at the service of Business Agility", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Felice_Pescatore_intelligent_business_agility_ai
 
 ## Transcript
 

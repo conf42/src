@@ -1,6 +1,6 @@
 # Go Serverless!
 
-A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Savas Ziplies](https://www.conf42.com/speaker_Savas_Ziplies) (Managing Director & Founder @ elipZis). Page: https://www.conf42.com/Golang_2022_Savas_Ziplies_serverless
+A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Savas Ziplies](https://www.conf42.com/speaker_Savas_Ziplies) (Managing Director & Founder @ elipZis), March 31 2022. Page: https://www.conf42.com/Golang_2022_Savas_Ziplies_serverless
 
 Video: https://www.youtube.com/watch?v=dO6hM1PsyZk
 
@@ -37,6 +37,10 @@ Everything is possible, without caring about scaling on a Cloud level, while bei
 - Everything that AWS offers you can configure in a cloud formation based template. Everything is handled by AWS Sam and also injected accordingly. So you're now deploying apps instead of functions. And this is the important part is you can have multiple deployments.
 
 - But with memory size you again pay more money. You are forced to optimize your application to reduce the memory and execution time. I cannot give you a decisive answer if you should go serverless. The only thing I could say is just go, just try it out.
+
+## How to cite this talk
+
+Savas Ziplies, "Go Serverless!", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Savas_Ziplies_serverless
 
 ## Transcript
 

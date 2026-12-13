@@ -1,12 +1,16 @@
 # AI-Driven Financial Reconciliation: Enhancing Accuracy, Speed, and Compliance Through Human-AI Synergy
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Naveen Gowda](https://www.conf42.com/speaker_Naveen_Gowda) (Director, Data Engineering @ Couchbase). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Naveen_Gowda_financial_reconciliation_compliance
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Naveen Gowda](https://www.conf42.com/speaker_Naveen_Gowda) (Director, Data Engineering @ Couchbase), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Naveen_Gowda_financial_reconciliation_compliance
 
 Video: https://www.youtube.com/watch?v=9b2IaZxyJvI
 
 ## Abstract
 
 Unlock financial reconciliation's future! 🚀 AI slashes discrepancies, cuts reconciliation time by 50%, and boosts accuracy. But human expertise is vital! Discover AI-human synergy for compliance, efficiency, and trust. Transform your financial operations today!
+
+## How to cite this talk
+
+Naveen Gowda, "AI-Driven Financial Reconciliation: Enhancing Accuracy, Speed, and Compliance Through Human-AI Synergy", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Naveen_Gowda_financial_reconciliation_compliance
 
 ## Transcript
 

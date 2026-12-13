@@ -1,12 +1,16 @@
 # Machine Learning as the Intelligence Layer for Adaptive, Self-Optimizing Systems
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Aditi Namdeo](https://www.conf42.com/speaker_Aditi_Namdeo) (Business Intelligence Engineer, AMZL Automation Planning @ Business Intel Engineer I at Amazon). Page: https://www.conf42.com/Machine_Learning_2026_Aditi_Namdeo_intelligence_optimizing_adaptive
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Aditi Namdeo](https://www.conf42.com/speaker_Aditi_Namdeo) (Business Intelligence Engineer, AMZL Automation Planning @ Business Intel Engineer I at Amazon), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Aditi_Namdeo_intelligence_optimizing_adaptive
 
 Video: https://www.youtube.com/watch?v=LCtCKpAL8nk
 
 ## Abstract
 
 Discover how machine learning becomes the intelligence layer for automation enabling adaptive, self-healing systems that boost throughput, cut downtime, and transform operations. Learn practical frameworks to deploy scalable, ML-driven industrial intelligence.
+
+## How to cite this talk
+
+Aditi Namdeo, "Machine Learning as the Intelligence Layer for Adaptive, Self-Optimizing Systems", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Aditi_Namdeo_intelligence_optimizing_adaptive
 
 ## Transcript
 

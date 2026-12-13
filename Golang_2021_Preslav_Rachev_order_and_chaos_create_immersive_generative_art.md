@@ -1,6 +1,6 @@
 # Between Order and Chaos: Creating Immersive Generative Art With Go
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Preslav Rachev](https://www.conf42.com/speaker_Preslav_Rachev) (Founder @ PSV). Page: https://www.conf42.com/Golang_2021_Preslav_Rachev_order_and_chaos_create_immersive_generative_art
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Preslav Rachev](https://www.conf42.com/speaker_Preslav_Rachev) (Founder @ PSV), June 24 2021. Page: https://www.conf42.com/Golang_2021_Preslav_Rachev_order_and_chaos_create_immersive_generative_art
 
 Video: https://www.youtube.com/watch?v=Z9mRyM6eihI
 
@@ -31,6 +31,10 @@ I am hoping that my talk will give the audience a new perspective about their fa
 - In generative art, we source random images from the Internet. On every iteration, we call the sketch update, the sketches update method. It's essentially a bunch of iterations on top of simple steps. Here's a sample output of the sketch.
 
 - The sketch is based on a concept called Perla Noise. It will imitate randomly scattered brushes. I'm looking forward to seeing more and more people taking the goal language for a spin.
+
+## How to cite this talk
+
+Preslav Rachev, "Between Order and Chaos: Creating Immersive Generative Art With Go", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Preslav_Rachev_order_and_chaos_create_immersive_generative_art
 
 ## Transcript
 

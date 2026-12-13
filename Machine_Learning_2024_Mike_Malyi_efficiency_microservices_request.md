@@ -1,6 +1,6 @@
 # Efficiency through Stateless Microservices: Streamlining Request Handling
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Mike Malyi](https://www.conf42.com/speaker_Mike_Malyi) (Senior Software Engineer @ Youhodler). Page: https://www.conf42.com/Machine_Learning_2024_Mike_Malyi_efficiency_microservices_request
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Mike Malyi](https://www.conf42.com/speaker_Mike_Malyi) (Senior Software Engineer @ Youhodler), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Mike_Malyi_efficiency_microservices_request
 
 Video: https://www.youtube.com/watch?v=phD-V0uUsW8
 
@@ -17,6 +17,10 @@ Discover how stateless microservices streamline request handling in distributed 
 - Rate condition occurs when two or more components compete foxes to a shared resource. If the stateful component does not properly manage access to the data, it can lead to incorrect updates. You can use message queues to ensure reliable message delivery between stateless and stateful components.
 
 - Stateless microservices significantly simplify with tau scaling as it does not retain the state between requests. Hybrid microservices in turn enable efficient state management and scaling by dividing the services functionality into stateful and stateless components.
+
+## How to cite this talk
+
+Mike Malyi, "Efficiency through Stateless Microservices: Streamlining Request Handling", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Mike_Malyi_efficiency_microservices_request
 
 ## Transcript
 

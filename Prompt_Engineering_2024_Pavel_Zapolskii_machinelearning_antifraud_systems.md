@@ -1,12 +1,16 @@
 # Leveraging Machine Learning to Create a Reliable Anti-Fraud System
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Pavel Zapolskii](https://www.conf42.com/speaker_Pavel_Zapolskii) (Senior Quantitative Researcher @ Exness). Page: https://www.conf42.com/Prompt_Engineering_2024_Pavel_Zapolskii_machinelearning_antifraud_systems
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Pavel Zapolskii](https://www.conf42.com/speaker_Pavel_Zapolskii) (Senior Quantitative Researcher @ Exness), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Pavel_Zapolskii_machinelearning_antifraud_systems
 
 Video: https://www.youtube.com/watch?v=XbwDFsVD7go
 
 ## Abstract
 
 For FinTech companies with high turnover, fraud and abusive customer behavior are common challenges that degrade product quality or exploit vulnerabilities. I propose a framework with key strategies that achieve 80% success with just 20% effort, effectively combating unwanted user actions.
+
+## How to cite this talk
+
+Pavel Zapolskii, "Leveraging Machine Learning to Create a Reliable Anti-Fraud System", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Pavel_Zapolskii_machinelearning_antifraud_systems
 
 ## Transcript
 

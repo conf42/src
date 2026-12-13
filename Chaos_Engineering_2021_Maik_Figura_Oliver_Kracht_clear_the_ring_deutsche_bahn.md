@@ -1,6 +1,6 @@
 # Clear the ring for Chaos Engineering at Vertrieb Deutsche Bahn! One year sensations and attractions!
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Maik Figura](https://www.conf42.com/speaker_Maik_Figura) (IT Consultant @ codecentric AG) and [Oliver Kracht](https://www.conf42.com/speaker_Oliver_Kracht) (Implementation Lead @ Deutsche Bahn). Page: https://www.conf42.com/Chaos_Engineering_2021_Maik_Figura_Oliver_Kracht_clear_the_ring_deutsche_bahn
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Maik Figura](https://www.conf42.com/speaker_Maik_Figura) (IT Consultant @ codecentric AG) and [Oliver Kracht](https://www.conf42.com/speaker_Oliver_Kracht) (Implementation Lead @ Deutsche Bahn), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Maik_Figura_Oliver_Kracht_clear_the_ring_deutsche_bahn
 
 Video: https://www.youtube.com/watch?v=aTs7Rspyb4I
 
@@ -26,6 +26,10 @@ Whatever your role is, product owner or developer, we will share our experience 
 - Five top five excuses not to start with chaos engineering. Invest in a great application performance monitoring solution. Stress out the value of chaos engineering for the product. Host some game days.
 
 - Get stakeholders together in game days to test the system and to learn more about it. Start small and aim for production. Share your findings with other teams. Even big organizations can do chaos engineering if they want to.
+
+## How to cite this talk
+
+Maik Figura and Oliver Kracht, "Clear the ring for Chaos Engineering at Vertrieb Deutsche Bahn! One year sensations and attractions!", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Maik_Figura_Oliver_Kracht_clear_the_ring_deutsche_bahn
 
 ## Transcript
 

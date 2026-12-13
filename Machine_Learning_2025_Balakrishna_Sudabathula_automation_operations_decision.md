@@ -1,12 +1,16 @@
 # AI-Driven Transformation: Revolutionizing Operations with Intelligent Automation & Decision Support
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Balakrishna Sudabathula](https://www.conf42.com/speaker_Balakrishna_Sudabathula) (Expert Software Engineer - Technology @ Delta Dental Ins.). Page: https://www.conf42.com/Machine_Learning_2025_Balakrishna_Sudabathula_automation_operations_decision
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Balakrishna Sudabathula](https://www.conf42.com/speaker_Balakrishna_Sudabathula) (Expert Software Engineer - Technology @ Delta Dental Ins.), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Balakrishna_Sudabathula_automation_operations_decision
 
 Video: https://www.youtube.com/watch?v=pALyUpBuoy0
 
 ## Abstract
 
 Unlock the future of enterprise operations with AI! Discover how intelligent automation, decision support, and cutting-edge technologies like MLOps and explainable AI are reshaping industries. Learn how to drive innovation, boost efficiency, and stay ahead with AI-driven solutions across sectors.
+
+## How to cite this talk
+
+Balakrishna Sudabathula, "AI-Driven Transformation: Revolutionizing Operations with Intelligent Automation & Decision Support", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Balakrishna_Sudabathula_automation_operations_decision
 
 ## Transcript
 

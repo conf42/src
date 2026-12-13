@@ -1,12 +1,16 @@
 # DevOps, 12-Factor, and Platform Engineering
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Justin Reock](https://www.conf42.com/speaker_Justin_Reock) (Head of DevRel @ Cortex). Page: https://www.conf42.com/Platform_Engineering_2024_Justin_Reock_devops_12factor_engineering
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Justin Reock](https://www.conf42.com/speaker_Justin_Reock) (Head of DevRel @ Cortex), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Justin_Reock_devops_12factor_engineering
 
 Video: https://www.youtube.com/watch?v=4Vh76B4t6SE
 
 ## Abstract
 
 Learn about the business wisdom of the 70s and 80s and how it laid the foundation for modern, cloud-native systems incorporating DevOps practices. Get a glimpse into what's next by exploring internal developer portals.
+
+## How to cite this talk
+
+Justin Reock, "DevOps, 12-Factor, and Platform Engineering", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Justin_Reock_devops_12factor_engineering
 
 ## Transcript
 

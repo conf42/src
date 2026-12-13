@@ -1,12 +1,16 @@
 # Empowering SRE teams and incident management with AI
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Spiros Economakis](https://www.conf42.com/speaker_Spiros_Economakis) (Director of Product Operations @ Mattermost). Page: https://www.conf42.com/Incident_Management_2024_Spiros_Economakis_44_sre_ai_empowering
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Spiros Economakis](https://www.conf42.com/speaker_Spiros_Economakis) (Director of Product Operations @ Mattermost), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Spiros_Economakis_44_sre_ai_empowering
 
 Video: https://www.youtube.com/watch?v=b1pWOoFgLEE
 
 ## Abstract
 
 In today’s fast-changing tech world, GenAI helps improve incident management by making it easier to detect, respond to, and resolve problems quickly. This session focuses on how GenAI empowers SRE teams to identify issues, automate tasks, and reduce downtime, leading to faster incident resolution.
+
+## How to cite this talk
+
+Spiros Economakis, "Empowering SRE teams and incident management with AI", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Spiros_Economakis_44_sre_ai_empowering
 
 ## Transcript
 

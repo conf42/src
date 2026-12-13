@@ -1,6 +1,6 @@
 # Beyond Observability: Proactive SRE for AI-Driven Personalisation
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Yury Lysak](https://www.conf42.com/speaker_Yury_Lysak) (Head of Strategic Projects @ Lionsoul Global). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Yury_Lysak_beyond_observability_proactive
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Yury Lysak](https://www.conf42.com/speaker_Yury_Lysak) (Head of Strategic Projects @ Lionsoul Global), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Yury_Lysak_beyond_observability_proactive
 
 Video: https://www.youtube.com/watch?v=vuWZ9RMlQrg
 
@@ -23,6 +23,10 @@ Key patterns:
 Real impact: 25% LTV uplift sustained across model versions; 15% incremental revenue from telco-scale patterns adapted to fintech. Code frameworks + alerting configs included.
 
 Walk away with SRE patterns that keep AI personalisation profitable when the models inevitably start decaying.
+
+## How to cite this talk
+
+Yury Lysak, "Beyond Observability: Proactive SRE for AI-Driven Personalisation", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Yury_Lysak_beyond_observability_proactive
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Building High-Performance Healthcare AI Systems in Rust: A Senior Travel Safety Platform
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Raphael Shobi Thomas](https://www.conf42.com/speaker_Raphael_Shobi_Thomas) (Independent Researcher). Page: https://www.conf42.com/Rustlang_2025_Raphael_Shobi_Thomas_memory_safety_code
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Raphael Shobi Thomas](https://www.conf42.com/speaker_Raphael_Shobi_Thomas) (Independent Researcher), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Raphael_Shobi_Thomas_memory_safety_code
 
 Video: https://www.youtube.com/watch?v=Ms-vcA_96sI
 
 ## Abstract
 
 Watch Rust save lives! Real-time AI on wearables, WASM medical translation, blockchain patient records—all in production serving 703M+ seniors. See how memory safety becomes life safety in mission-critical healthcare systems. Code demos + benchmarks included!
+
+## How to cite this talk
+
+Raphael Shobi Thomas, "Building High-Performance Healthcare AI Systems in Rust: A Senior Travel Safety Platform", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Raphael_Shobi_Thomas_memory_safety_code
 
 ## Transcript
 

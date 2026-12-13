@@ -1,6 +1,6 @@
 # Unpacking Open Source Security in Public Repos & Registries
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Yiscah Levy-Silas](https://www.conf42.com/speaker_Yiscah_LevySilas) (Software Engineer @ ARMO). Page: https://www.conf42.com/Cloud_Native_2023_Yiscah_LevySilas_unpacking_open_source_security
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Yiscah Levy-Silas](https://www.conf42.com/speaker_Yiscah_LevySilas) (Software Engineer @ ARMO), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Yiscah_LevySilas_unpacking_open_source_security
 
 Video: https://www.youtube.com/watch?v=yiE0K3ZUmmk
 
@@ -19,6 +19,10 @@ The container ecosystem has exploded in the decade since it's been introduced an
 - Kubescape uses controls which are tests of different properties of kubernetes objects. A lot of workloads don't use immutable file systems, which kind of makes sense. But a lot are not configuring memory limits, resource limits, common label usage.
 
 - CNCF graduate projects are only slightly better in terms of vulnerabilities. In general, there's a lot of work to be done to make vulnerability scanners more effective and more relevant.
+
+## How to cite this talk
+
+Yiscah Levy-Silas, "Unpacking Open Source Security in Public Repos & Registries", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Yiscah_LevySilas_unpacking_open_source_security
 
 ## Transcript
 

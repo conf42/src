@@ -1,12 +1,16 @@
 # To observe or Not, is not the question
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Swapnil Kulkarni](https://www.conf42.com/speaker_Swapnil_Kulkarni) (Founding Member - Customer Success and Solutions Architect @ Kloudfuse). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Swapnil_Kulkarni_observe_or_not
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Swapnil Kulkarni](https://www.conf42.com/speaker_Swapnil_Kulkarni) (Founding Member - Customer Success and Solutions Architect @ Kloudfuse), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Swapnil_Kulkarni_observe_or_not
 
 Video: https://www.youtube.com/watch?v=07azTRE4Pos
 
 ## Abstract
 
 Observability, is the top of mind from developers to executives for different contexts ranging from application to business metrics. So Whether to observe or not is not the question but whether I am getting the right use cases solved with the observability.
+
+## How to cite this talk
+
+Swapnil Kulkarni, "To observe or Not, is not the question", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Swapnil_Kulkarni_observe_or_not
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Translator Words App on Javascript
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Anton Kalik](https://www.conf42.com/speaker_Anton_Kalik) (Senior Software Engineer @ Amenitiz). Page: https://www.conf42.com/JavaScript_2022_Anton_Kalik_words_translation_multilanguages
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Anton Kalik](https://www.conf42.com/speaker_Anton_Kalik) (Senior Software Engineer @ Amenitiz), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Anton_Kalik_words_translation_multilanguages
 
 Video: https://www.youtube.com/watch?v=aEaRQaSEP20
 
@@ -17,6 +17,10 @@ This is the story of my experience about application from scratch till fully wor
 - Nice to struct all of your components views in the same structure. I want to show my own personal rule how to struct independent components. atomic components which you can use across the all application on the react applications.
 
 - Using everybody Amazon web services for sure now is a really big benefit to serving your data services databases. It's just very easy and very fast to build up your application over there. Very important to keep good structure in your applications. Price is actually for the starting 65 $70 month for the application.
+
+## How to cite this talk
+
+Anton Kalik, "Translator Words App on Javascript", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Anton_Kalik_words_translation_multilanguages
 
 ## Transcript
 

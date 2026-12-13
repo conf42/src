@@ -1,6 +1,6 @@
 # Maximize CI/CD Efficiency: Reusable Templates with Azure Pipelines
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Travis Gosselin](https://www.conf42.com/speaker_Travis_Gosselin) (Distinguished Software Engineer, Developer Experience @ SPS Commerce). Page: https://www.conf42.com/DevOps_2024_Travis_Gosselin_cicd_efficiency_templates_azure
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Travis Gosselin](https://www.conf42.com/speaker_Travis_Gosselin) (Distinguished Software Engineer, Developer Experience @ SPS Commerce), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Travis_Gosselin_cicd_efficiency_templates_azure
 
 Video: https://www.youtube.com/watch?v=z4PCeUdiC2c
 
@@ -29,6 +29,10 @@ With services and pipelines everywhere and the rise of internal developer platfo
 - You don't want to start with the great pyramid. Some questions we're still figuring out, how far do you abstract some of these templates. Is abstracting too much knowledge a bad thing? There's lots of components inside Azure DevOps that you can take advantage of.
 
 - The progression towards yaML templates and workflows that you can reuse not just within your team but across your organization are pivotal. When done well, software is invisible and your templates can be invisible to your teams that need to use them.
+
+## How to cite this talk
+
+Travis Gosselin, "Maximize CI/CD Efficiency: Reusable Templates with Azure Pipelines", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Travis_Gosselin_cicd_efficiency_templates_azure
 
 ## Transcript
 

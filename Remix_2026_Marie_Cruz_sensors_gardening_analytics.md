@@ -1,6 +1,6 @@
 # STEM in the Garden: How to Monitor Plants with IoT Sensors and Grafana Cloud
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Marie Cruz](https://www.conf42.com/speaker_Marie_Cruz) (Senior Developer Advocate @ Grafana Labs). Page: https://www.conf42.com/Remix_2026_Marie_Cruz_sensors_gardening_analytics
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Marie Cruz](https://www.conf42.com/speaker_Marie_Cruz) (Senior Developer Advocate @ Grafana Labs), August 20 2026. Page: https://www.conf42.com/Remix_2026_Marie_Cruz_sensors_gardening_analytics
 
 Video: https://www.youtube.com/watch?v=M5BerP-gpws
 
@@ -9,6 +9,10 @@ Video: https://www.youtube.com/watch?v=M5BerP-gpws
 Are you a parent who wants to do a fun project with your kids? Are you trying to keep your plants alive? Or are you considering using an IoT device to monitor your plant's soil moisture level?
 
 If any of the following resonates, this talk is for you!
+
+## How to cite this talk
+
+Marie Cruz, "STEM in the Garden: How to Monitor Plants with IoT Sensors and Grafana Cloud", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Marie_Cruz_sensors_gardening_analytics
 
 ## Transcript
 

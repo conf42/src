@@ -1,12 +1,16 @@
 # Unified Multi-Cloud Monitoring: Achieving Seamless Observability Across Cloud Providers
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Arun Pandiyan Perumal](https://www.conf42.com/speaker_Arun_Pandiyan_Perumal) (Site Reliability Engineer). Page: https://www.conf42.com/Cloud_Native_2025_Arun_Pandiyan_Perumal_monitoring_multicloud_observability
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Arun Pandiyan Perumal](https://www.conf42.com/speaker_Arun_Pandiyan_Perumal) (Site Reliability Engineer), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Arun_Pandiyan_Perumal_monitoring_multicloud_observability
 
 Video: https://www.youtube.com/watch?v=naWe9a3loWk
 
 ## Abstract
 
 Unlock unparalleled observability across cloud landscapes. Discover how unified monitoring integrates robust security, real-time analytics, and resilient architectures. Explore cutting-edge strategies to gain deep insights, proactively mitigate risks, and ensure high-performance cloud operations.
+
+## How to cite this talk
+
+Arun Pandiyan Perumal, "Unified Multi-Cloud Monitoring: Achieving Seamless Observability Across Cloud Providers", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Arun_Pandiyan_Perumal_monitoring_multicloud_observability
 
 ## Transcript
 

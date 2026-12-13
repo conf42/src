@@ -1,12 +1,16 @@
 # Empowering Healthcare with AI-Driven IoT: Enhancing Accessibility, Personalization, and Data Integrity
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Abhishek Vajpayee](https://www.conf42.com/speaker_Abhishek_Vajpayee) (Senior Analytics Engineer/Product Owner @ Metropolis Technologies) and [Rathish Mohan](https://www.conf42.com/speaker_Rathish_Mohan) (Senior Applied ML Scientist @ Lore | Contagious Health). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Abhishek_Vajpayee_Rathish_Mohan_ai_healthcare
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Abhishek Vajpayee](https://www.conf42.com/speaker_Abhishek_Vajpayee) (Senior Analytics Engineer/Product Owner @ Metropolis Technologies) and [Rathish Mohan](https://www.conf42.com/speaker_Rathish_Mohan) (Senior Applied ML Scientist @ Lore | Contagious Health), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Abhishek_Vajpayee_Rathish_Mohan_ai_healthcare
 
 Video: https://www.youtube.com/watch?v=j3FdrrV1uyM
 
 ## Abstract
 
 Discover how IoT-powered AI chatbots are reshaping healthcare! By blending real-time data from wearables and EHRs with generative AI, these bots deliver 24/7, personalized care that breaks geographic barriers, eases emergency loads, and enhances patient outcomes—all while safeguarding data privacy.
+
+## How to cite this talk
+
+Abhishek Vajpayee and Rathish Mohan, "Empowering Healthcare with AI-Driven IoT: Enhancing Accessibility, Personalization, and Data Integrity", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Abhishek_Vajpayee_Rathish_Mohan_ai_healthcare
 
 ## Transcript
 

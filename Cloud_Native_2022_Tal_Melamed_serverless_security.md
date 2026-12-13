@@ -1,6 +1,6 @@
 # Serverless Security Top 10
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Tal Melamed](https://www.conf42.com/speaker_Tal_Melamed) (Senior Director, Cloud Native Security Research @ Contrast Security). Page: https://www.conf42.com/Cloud_Native_2022_Tal_Melamed_serverless_security
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Tal Melamed](https://www.conf42.com/speaker_Tal_Melamed) (Senior Director, Cloud Native Security Research @ Contrast Security), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Tal_Melamed_serverless_security
 
 Video: https://www.youtube.com/watch?v=9UX7oPPqc8E
 
@@ -23,6 +23,10 @@ The OWASP Serverless Top 10 project recently launched. In this talk, I will exam
 - Hacker sends a malicious file into the CFP system. The vulnerability causes the function to run malicious code and change the security configuration of the bucket, as well as submit emails to other destinations. Here is a demo of how the attack works.
 
 - Tal: We've covered six of the top ten. We have four more. One is open resources. The next is denial of service versus denial of wallet. And the last one is insecure secret management. Tal: Use DVSH to learn more about security in serverless environment.
+
+## How to cite this talk
+
+Tal Melamed, "Serverless Security Top 10", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Tal_Melamed_serverless_security
 
 ## Transcript
 

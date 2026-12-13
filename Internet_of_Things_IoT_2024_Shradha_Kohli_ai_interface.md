@@ -1,12 +1,16 @@
 # Leveraging Explainable AI for Trustworthy Conversational Interfaces in IoT Ecosystems
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Shradha Kohli](https://www.conf42.com/speaker_Shradha_Kohli) (Engineering Management @ Salesforce). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Shradha_Kohli_ai_interface
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Shradha Kohli](https://www.conf42.com/speaker_Shradha_Kohli) (Engineering Management @ Salesforce), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Shradha_Kohli_ai_interface
 
 Video: https://www.youtube.com/watch?v=4QlclkePPHQ
 
 ## Abstract
 
 Discover how Explainable AI (XAI) is transforming chatbot interactions in IoT! Learn how cutting-edge techniques like LIME, SHAP, and counterfactuals boost trust and usability, making connected devices smarter and more transparent.
+
+## How to cite this talk
+
+Shradha Kohli, "Leveraging Explainable AI for Trustworthy Conversational Interfaces in IoT Ecosystems", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Shradha_Kohli_ai_interface
 
 ## Transcript
 

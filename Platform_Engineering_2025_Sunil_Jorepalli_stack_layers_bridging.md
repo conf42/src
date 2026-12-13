@@ -1,12 +1,16 @@
 # Bridging the Layers: Platform Engineering in the Modern Network Stack
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Sunil Jorepalli](https://www.conf42.com/speaker_Sunil_Jorepalli) (JPMorgan Chase). Page: https://www.conf42.com/Platform_Engineering_2025_Sunil_Jorepalli_stack_layers_bridging
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Sunil Jorepalli](https://www.conf42.com/speaker_Sunil_Jorepalli) (JPMorgan Chase), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Sunil_Jorepalli_stack_layers_bridging
 
 Video: https://www.youtube.com/watch?v=5j1uKBJ57hw
 
 ## Abstract
 
 As apps grow complex, the lines between infrastructure, platform engineering, and networking blur. "Bridging the Layers" explores how platform engineers abstract and automate networks via service meshes, API gateways, and zero-trust models, unifying operations.
+
+## How to cite this talk
+
+Sunil Jorepalli, "Bridging the Layers: Platform Engineering in the Modern Network Stack", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Sunil_Jorepalli_stack_layers_bridging
 
 ## Transcript
 

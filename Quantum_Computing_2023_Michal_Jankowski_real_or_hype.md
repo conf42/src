@@ -1,6 +1,6 @@
 # Quantum computing — is it real or just hype?
 
-A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Michal Jankowski](https://www.conf42.com/speaker_Michal_Jankowski) (Quantum Computing Enabler @ Objectivity, part of Accenture). Page: https://www.conf42.com/Quantum_Computing_2023_Michal_Jankowski_real_or_hype
+A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Michal Jankowski](https://www.conf42.com/speaker_Michal_Jankowski) (Quantum Computing Enabler @ Objectivity, part of Accenture), June 29 2023. Page: https://www.conf42.com/Quantum_Computing_2023_Michal_Jankowski_real_or_hype
 
 Video: https://www.youtube.com/watch?v=KH-fPbummfI
 
@@ -25,6 +25,10 @@ Discover the power of quantum computing in our engaging session! Learn its poten
 - How to prepare your organization for the quantum revolution from our perspective, we divided this process into four stages. First of all, you need to build awareness in your organization. The next stage is POC. And at the end, think about delivering the application to the production.
 
 - We can see a huge hype on the topics related to quantum computing. From my perspective, we should probably think about waiting like additional two, four to five years to get this technology enough mature to be ready for the universal purposes. Let's together unlock the potential of the quantum technology in your business operation.
+
+## How to cite this talk
+
+Michal Jankowski, "Quantum computing — is it real or just hype?", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Michal_Jankowski_real_or_hype
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Don't get out of bed for anything less than an SLO
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Joe Blubaugh](https://www.conf42.com/speaker_Joe_Blubaugh) (Principal Software Engineer @ Grafana Labs). Page: https://www.conf42.com/DevOps_2023_Joe_Blubaugh_bed_less_slo
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Joe Blubaugh](https://www.conf42.com/speaker_Joe_Blubaugh) (Principal Software Engineer @ Grafana Labs), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Joe_Blubaugh_bed_less_slo
 
 Video: https://www.youtube.com/watch?v=LpOskhXZMWQ
 
@@ -14,6 +14,10 @@ __Service Level Objectives__ make alerts meaningful by measuring what __really m
 - A tool called a service level objective helps you understand what really matters in your system and how to alert on that. Burnout is a big topic in software engineering these days. A useful, good on call shift looks like having the right people on call for the right systems.
 
 - Alerting is not about maintaining systems. It's not about looking for underlying causes before something goes wrong. Alerting is for dealing with emergencies. So you need to be alerted not too early when there's some problem. To avoid sending alerts that cares resolved by the time somebody wakes up.
+
+## How to cite this talk
+
+Joe Blubaugh, "Don't get out of bed for anything less than an SLO", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Joe_Blubaugh_bed_less_slo
 
 ## Transcript
 

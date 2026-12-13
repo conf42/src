@@ -1,12 +1,16 @@
 # Prompt-Driven Infrastructure: Sharding AI Services for Scale & Resilience
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Rahul Thakur](https://www.conf42.com/speaker_Rahul_Thakur) (Lead Member of Technical Staff at Salesforce @ Salesforce). Page: https://www.conf42.com/Prompt_Engineering_2025_Rahul_Thakur_infrastructure_resilience_scale
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Rahul Thakur](https://www.conf42.com/speaker_Rahul_Thakur) (Lead Member of Technical Staff at Salesforce @ Salesforce), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Rahul_Thakur_infrastructure_resilience_scale
 
 Video: https://www.youtube.com/watch?v=jIqiojcliTQ
 
 ## Abstract
 
 Learn how to scale AI infrastructure using proven sharding strategies. Discover techniques for distributing prompt processing across zones, achieving 99.99% uptime, and building fault-tolerant systems that handle enterprise AI workloads efficiently.
+
+## How to cite this talk
+
+Rahul Thakur, "Prompt-Driven Infrastructure: Sharding AI Services for Scale & Resilience", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Rahul_Thakur_infrastructure_resilience_scale
 
 ## Transcript
 

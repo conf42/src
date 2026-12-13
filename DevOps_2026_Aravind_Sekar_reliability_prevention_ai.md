@@ -1,12 +1,16 @@
 # AI-Powered Reliability: Stop Fighting Fires, Start Preventing Them
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Aravind Sekar](https://www.conf42.com/speaker_Aravind_Sekar) (Director of Engineering @ Twilio Inc). Page: https://www.conf42.com/DevOps_2026_Aravind_Sekar_reliability_prevention_ai
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Aravind Sekar](https://www.conf42.com/speaker_Aravind_Sekar) (Director of Engineering @ Twilio Inc), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Aravind_Sekar_reliability_prevention_ai
 
 Video: https://www.youtube.com/watch?v=BkTlfUfygTM
 
 ## Abstract
 
 Transform your DevOps from firefighting to fire prevention. Discover how AI/ML reduce MTTR by 40-60%, predict failures before they happen, and automate incident resolution—so your team can focus on shipping, not scrambling. Real-world insights from teams already winning.
+
+## How to cite this talk
+
+Aravind Sekar, "AI-Powered Reliability: Stop Fighting Fires, Start Preventing Them", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Aravind_Sekar_reliability_prevention_ai
 
 ## Transcript
 

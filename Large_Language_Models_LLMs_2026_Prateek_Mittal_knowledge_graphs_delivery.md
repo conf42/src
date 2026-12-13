@@ -1,6 +1,6 @@
 # Shipping with Context: Knowledge Graphs as the Backbone of AI-First Software Delivery
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Prateek Mittal](https://www.conf42.com/speaker_Prateek_Mittal) (Director of Product Management @ Harness). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Prateek_Mittal_knowledge_graphs_delivery
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Prateek Mittal](https://www.conf42.com/speaker_Prateek_Mittal) (Director of Product Management @ Harness), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Prateek_Mittal_knowledge_graphs_delivery
 
 Video: https://www.youtube.com/watch?v=qLVncVc9Qg4
 
@@ -13,6 +13,10 @@ In this talk, we’ll explore why knowledge graphs are becoming a foundational l
 We’ll discuss how knowledge graphs differ from traditional observability platforms, how they help AI agents reason across the software delivery lifecycle, and why shared context is becoming essential for DevOps, SecOps, FinOps, and platform engineering. We’ll also cover the role of RBAC, policy guardrails, and governance in making enterprise AI systems trustworthy.
 
 The next bottleneck in AI adoption will not be model capability. It will be context.
+
+## How to cite this talk
+
+Prateek Mittal, "Shipping with Context: Knowledge Graphs as the Backbone of AI-First Software Delivery", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Prateek_Mittal_knowledge_graphs_delivery
 
 ## Transcript
 

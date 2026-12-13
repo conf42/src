@@ -1,12 +1,16 @@
 # How to Start a Successful DevSecOps Program
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Josh Hankins](https://www.conf42.com/speaker_Josh_Hankins) (Consulting CISO @ CBTS). Page: https://www.conf42.com/DevOps_2025_Josh_Hankins_devsecops_program_start
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Josh Hankins](https://www.conf42.com/speaker_Josh_Hankins) (Consulting CISO @ CBTS), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Josh_Hankins_devsecops_program_start
 
 Video: https://www.youtube.com/watch?v=9sUvLoaj4Sg
 
 ## Abstract
 
 This presentation walks through the patterns of successfully starting of a DevSecOps program from scratch. It focuses on the strategies to be successful and the lessons learned along the way. Lastly, this talk concludes how the recent EO of SBOM shapes the next steps of DevSecOps maturity.
+
+## How to cite this talk
+
+Josh Hankins, "How to Start a Successful DevSecOps Program", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Josh_Hankins_devsecops_program_start
 
 ## Transcript
 

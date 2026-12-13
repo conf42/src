@@ -1,12 +1,16 @@
 # AI-Driven Rate Limiting for Resilient and Cost-Efficient Cloud API Protection
 
-A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Rehana Sultana Khan](https://www.conf42.com/speaker_Rehana_Sultana_Khan) (Software Engineer @ Versa Networks). Page: https://www.conf42.com/Incident_Management_2025_Rehana_Sultana_Khan_ratelimiting_api_protection
+A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Rehana Sultana Khan](https://www.conf42.com/speaker_Rehana_Sultana_Khan) (Software Engineer @ Versa Networks), October 2 2025. Page: https://www.conf42.com/Incident_Management_2025_Rehana_Sultana_Khan_ratelimiting_api_protection
 
 Video: https://www.youtube.com/watch?v=7tRgh5Yyvec
 
 ## Abstract
 
 Discover how AI-powered rate limiting transforms API security! Learn to dynamically detect malicious traffic, cut false positives by 68%, and reduce infrastructure costs by 27%. Gain a proven, cloud-ready roadmap for resilient, scalable, and cost-efficient API protection.
+
+## How to cite this talk
+
+Rehana Sultana Khan, "AI-Driven Rate Limiting for Resilient and Cost-Efficient Cloud API Protection", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Rehana_Sultana_Khan_ratelimiting_api_protection
 
 ## Transcript
 

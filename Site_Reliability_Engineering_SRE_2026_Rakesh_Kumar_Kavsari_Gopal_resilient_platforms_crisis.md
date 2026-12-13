@@ -1,6 +1,6 @@
 # Resilient AI Platforms for Crisis-Ready Health and Financial Systems
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Rakesh Kumar Kavsari Gopal](https://www.conf42.com/speaker_Rakesh_Kumar_Kavsari_Gopal) (Technical Architect @ Osmania University, India). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Rakesh_Kumar_Kavsari_Gopal_resilient_platforms_crisis
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Rakesh Kumar Kavsari Gopal](https://www.conf42.com/speaker_Rakesh_Kumar_Kavsari_Gopal) (Technical Architect @ Osmania University, India), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Rakesh_Kumar_Kavsari_Gopal_resilient_platforms_crisis
 
 Video: https://www.youtube.com/watch?v=x5eH3WPSg1M
 
@@ -13,6 +13,10 @@ The platform applies AI-driven predictive load balancing, context-aware service 
 From an SRE perspective, the architecture emphasizes dynamic capacity planning to handle millions of concurrent users, decentralized and encrypted data storage across cloud and edge nodes, and compliance with global data protection standards. Migration from legacy systems follows a staged hybrid approach, enabling offline-first systems to run alongside existing platforms while AI-driven modules progressively assume mission-critical workloads. Fallback protocols and service-level agreements reinforce reliability during unpredictable disruptions.
 
 Organizations adopting this approach can reduce service delivery times by up to 60 percent during crises and achieve financial improvements of 20 to 30 percent through optimized resource allocation and reduced disruption costs. By aligning reliability engineering practices with disaster resilience frameworks, these platforms establish a dependable foundation for crisis-ready healthcare and financial ecosystems.
+
+## How to cite this talk
+
+Rakesh Kumar Kavsari Gopal, "Resilient AI Platforms for Crisis-Ready Health and Financial Systems", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Rakesh_Kumar_Kavsari_Gopal_resilient_platforms_crisis
 
 ## Transcript
 

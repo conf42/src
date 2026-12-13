@@ -1,6 +1,6 @@
 # APIs - Refactoring to Patterns
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Gil Zilberfeld](https://www.conf42.com/speaker_Gil_Zilberfeld) (CEO & CTO @ TestinGil). Page: https://www.conf42.com/JavaScript_2023_Gil_Zilberfeld_apis_refactoring_patterns
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Gil Zilberfeld](https://www.conf42.com/speaker_Gil_Zilberfeld) (CEO & CTO @ TestinGil), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Gil_Zilberfeld_apis_refactoring_patterns
 
 Video: https://www.youtube.com/watch?v=p-Tsw_QhXtg
 
@@ -25,6 +25,10 @@ API code can get messy. If we want to maintain it easily for a long time, we sho
 - Adapters are basically interface change like you see on the screen here. This comes from an actual design pattern from the Django four book. Allows the interface of an existing class to be used as another interface. All adapters repositories can be unit tested because they don't have much code.
 
 - Factory basically is a pattern, again from the Django folk book, a mechanism for encapsulating complex creation logic. It allows you to change things on the fly. With factories, we have a guidance of how to access external services. We know where to put the next feature in.
+
+## How to cite this talk
+
+Gil Zilberfeld, "APIs - Refactoring to Patterns", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Gil_Zilberfeld_apis_refactoring_patterns
 
 ## Transcript
 

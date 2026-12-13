@@ -1,12 +1,16 @@
 # Beyond Sequential Agents: Orchestrating Hierarchical LLM-Based Agents for Complex Task Decomposition
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Aleksandr Khramogin](https://www.conf42.com/speaker_Aleksandr_Khramogin) (AI Engineer @ LogicBoost). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Aleksandr_Khramogin_sequential_agents_hierarchical
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Aleksandr Khramogin](https://www.conf42.com/speaker_Aleksandr_Khramogin) (AI Engineer @ LogicBoost), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Aleksandr_Khramogin_sequential_agents_hierarchical
 
 Video: https://www.youtube.com/watch?v=-VIsJfPngh8
 
 ## Abstract
 
 In the emerging field of LLM-based agent systems, coordinating multiple agents to solve complex tasks remains a significant challenge. This presentation demonstrates a practical implementation of hierarchical planning using Python and modern LLM APIs, drawing from real-world experience in building multi-agent task automation systems. By utilizing tools like LangChain, CrewAI, OpenAI's API, and custom prompt engineering techniques, we showcase how to create a robust hierarchy of specialized agents that can decompose complex tasks, manage dependencies, and adapt to changing requirements. The talk delves into implementing manager-worker agent patterns, handling inter-agent communication through structured prompts, and maintaining coherent long-term planning across multiple agents.
+
+## How to cite this talk
+
+Aleksandr Khramogin, "Beyond Sequential Agents: Orchestrating Hierarchical LLM-Based Agents for Complex Task Decomposition", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Aleksandr_Khramogin_sequential_agents_hierarchical
 
 ## Transcript
 

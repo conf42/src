@@ -1,12 +1,16 @@
 # How to build your own green observability pipeline
 
-A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Diana Todea](https://www.conf42.com/speaker_Diana_Todea) (DevRel Engineer @ VictoriaMetrics). Page: https://www.conf42.com/Observability_2026_Diana_Todea_opensource_observability_sustainability
+A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Diana Todea](https://www.conf42.com/speaker_Diana_Todea) (DevRel Engineer @ VictoriaMetrics), September 10 2026. Page: https://www.conf42.com/Observability_2026_Diana_Todea_opensource_observability_sustainability
 
 Video: https://www.youtube.com/watch?v=YInhHfUZsLc
 
 ## Abstract
 
 As a developer, staying curious is the most important trait. Next is getting motivated to build your own projects. In this talk, I guide you throughout my journey of setting up a green observability pipeline, built entirely from open source projects. I'll explain to the audience how to start contributing to open source projects, communicate with maintainers, overcome technical hurdles and complete the mission. A technical talk referenced by a blog post and a GitHub repository.
+
+## How to cite this talk
+
+Diana Todea, "How to build your own green observability pipeline", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Diana_Todea_opensource_observability_sustainability
 
 ## Transcript
 

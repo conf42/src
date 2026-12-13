@@ -1,6 +1,6 @@
 # Going from Quarterly to Weekly Releases in a Small Startup Company
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Daniel Paulus](https://www.conf42.com/speaker_Daniel_Paulus) (Director of Engineering @ Checkly). Page: https://www.conf42.com/DevOps_2024_Daniel_Paulus_releases_weekly_small_startup
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Daniel Paulus](https://www.conf42.com/speaker_Daniel_Paulus) (Director of Engineering @ Checkly), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Daniel_Paulus_releases_weekly_small_startup
 
 Video: https://www.youtube.com/watch?v=MAk97bq_nBY
 
@@ -21,6 +21,10 @@ As a technical leader, I think the DORA metrics are very relevant as a tool to g
 - The question is how much should we deploy and how frequent? That depends on where you are in, right. If you're coming from a very low DevOps maturity space, weekly deploys are actually perfectly fine. Investing into DevOps is also opportunity cost.
 
 - The next step that you could take is organizational change. You need to have stream aligned cross functional teams who can deliver themselves. Test automation and exploratory testing is important. If you are interested to nerd out about synthetic monitoring or all things DevOps, come seek me out in the czech slack community.
+
+## How to cite this talk
+
+Daniel Paulus, "Going from Quarterly to Weekly Releases in a Small Startup Company", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Daniel_Paulus_releases_weekly_small_startup
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Resource Management Innovation for AI Workloads in Cloud Computing: Challenges & Future
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Shreya Gupta](https://www.conf42.com/speaker_Shreya_Gupta) (University of Southern California). Page: https://www.conf42.com/Machine_Learning_2025_Shreya_Gupta_innovation_challenges_workloads
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Shreya Gupta](https://www.conf42.com/speaker_Shreya_Gupta) (University of Southern California), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Shreya_Gupta_innovation_challenges_workloads
 
 Video: https://www.youtube.com/watch?v=D4nUV4n0NRE
 
 ## Abstract
 
 Unlock the future of AI cloud computing! Discover techniques to optimize resource allocation, boost efficiency, and cut costs by 35%. Learn how AI-driven systems, intelligent scheduling, and advanced autoscaling are revolutionizing cloud infrastructure. Transform your AI ops today!
+
+## How to cite this talk
+
+Shreya Gupta, "Resource Management Innovation for AI Workloads in Cloud Computing: Challenges & Future", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Shreya_Gupta_innovation_challenges_workloads
 
 ## Transcript
 

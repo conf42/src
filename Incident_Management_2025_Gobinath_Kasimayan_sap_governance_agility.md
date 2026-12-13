@@ -1,12 +1,16 @@
 # AI-Driven Master Data Governance for Agile Incident Management in SAP
 
-A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Gobinath Kasimayan](https://www.conf42.com/speaker_Gobinath_Kasimayan) (Specialist Master @ Deloitte Consulting). Page: https://www.conf42.com/Incident_Management_2025_Gobinath_Kasimayan_sap_governance_agility
+A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Gobinath Kasimayan](https://www.conf42.com/speaker_Gobinath_Kasimayan) (Specialist Master @ Deloitte Consulting), October 2 2025. Page: https://www.conf42.com/Incident_Management_2025_Gobinath_Kasimayan_sap_governance_agility
 
 Video: https://www.youtube.com/watch?v=_1QTklKZZuk
 
 ## Abstract
 
 Discover how AI-powered Master Data Governance in SAP can revolutionize incident detection and resolution. Learn proven strategies to cut response times, boost data accuracy, and drive operational resilience turning data governance into a proactive enabler of agility and business success.
+
+## How to cite this talk
+
+Gobinath Kasimayan, "AI-Driven Master Data Governance for Agile Incident Management in SAP", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Gobinath_Kasimayan_sap_governance_agility
 
 ## Transcript
 

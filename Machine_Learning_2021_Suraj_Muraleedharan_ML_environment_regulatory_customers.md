@@ -1,6 +1,6 @@
 # Building ML environment for regulatory customers
 
-A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Suraj Muraleedharan](https://www.conf42.com/speaker_Suraj_Muraleedharan) (Senior DevOps Consultant @ AWS). Page: https://www.conf42.com/Machine_Learning_2021_Suraj_Muraleedharan_ML_environment_regulatory_customers
+A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Suraj Muraleedharan](https://www.conf42.com/speaker_Suraj_Muraleedharan) (Senior DevOps Consultant @ AWS), July 29 2021. Page: https://www.conf42.com/Machine_Learning_2021_Suraj_Muraleedharan_ML_environment_regulatory_customers
 
 Video: https://www.youtube.com/watch?v=OXIgCFaCD2c
 
@@ -35,6 +35,10 @@ This talk will focus on the setting up guardrails, deployment and monitoring of 
 - We are trying to enforce certain guardrails, especially when it comes to building a secure machine learning environment for regulated customers. In that case, you want to run everything within a private VPC. All these things are encrypted as per the standards that you would be having within that organization.
 
 - Finally, it comes to monitoring, monitoring the deployed models. And this is where we are using cloud watch. You can also look at the model latency and the overhead latency. The best practice would be to monitoring these cloud trail events.
+
+## How to cite this talk
+
+Suraj Muraleedharan, "Building ML environment for regulatory customers", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Suraj_Muraleedharan_ML_environment_regulatory_customers
 
 ## Transcript
 

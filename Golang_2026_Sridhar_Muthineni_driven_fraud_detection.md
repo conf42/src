@@ -1,6 +1,6 @@
 # AI-Driven Fraud Detection & Personalization in Scalable Go Fintech Systems
 
-A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Sridhar Muthineni](https://www.conf42.com/speaker_Sridhar_Muthineni) (Product Tech Lead @ Capgemini). Page: https://www.conf42.com/Golang_2026_Sridhar_Muthineni_driven_fraud_detection
+A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Sridhar Muthineni](https://www.conf42.com/speaker_Sridhar_Muthineni) (Product Tech Lead @ Capgemini), May 21 2026. Page: https://www.conf42.com/Golang_2026_Sridhar_Muthineni_driven_fraud_detection
 
 Video: https://www.youtube.com/watch?v=waDLRZSDqQA
 
@@ -15,6 +15,10 @@ On the personalization side, we cover recommendation systems, reinforcement lear
 We also address real-world challenges including class imbalance, concept drift, explainability under regulations (GDPR, PSD2, EU AI Act), and fairness in lending. Privacy-preserving techniques such as federated learning, differential privacy, and on-device inference are discussed in the context of secure Go-based deployments.
 
 Through industry case studies, attendees will see how AI systems improve fraud detection while enhancing customer experience. We conclude with emerging challenges in adversarial robustness, real-time graph analytics, and responsible AI adoption in financial systems.
+
+## How to cite this talk
+
+Sridhar Muthineni, "AI-Driven Fraud Detection & Personalization in Scalable Go Fintech Systems", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Sridhar_Muthineni_driven_fraud_detection
 
 ## Transcript
 

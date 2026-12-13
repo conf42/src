@@ -1,12 +1,16 @@
 # Practical Coding Principles for Sustainable Development
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Denis Ermakov](https://www.conf42.com/speaker_Denis_Ermakov) (Lead Software Engineer @ Techflow). Page: https://www.conf42.com/DevOps_2025_Denis_Ermakov_coding_sustainable_development
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Denis Ermakov](https://www.conf42.com/speaker_Denis_Ermakov) (Lead Software Engineer @ Techflow), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Denis_Ermakov_coding_sustainable_development
 
 Video: https://www.youtube.com/watch?v=-p6PHr7ZUxU
 
 ## Abstract
 
 Learn how "less is more" in coding: sustainable principles to create maintainable, quality codebases that stand the test of time and evolve with ease.
+
+## How to cite this talk
+
+Denis Ermakov, "Practical Coding Principles for Sustainable Development", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Denis_Ermakov_coding_sustainable_development
 
 ## Transcript
 

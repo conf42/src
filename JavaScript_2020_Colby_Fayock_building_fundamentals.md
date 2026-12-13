@@ -1,6 +1,6 @@
 # Put Down Javascript - How Building Fundamentals Will Help You Level Up
 
-A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Colby Fayock](https://www.conf42.com/speaker_Colby_Fayock) (Front End Developer @ Element 84). Page: https://www.conf42.com/JavaScript_2020_Colby_Fayock_building_fundamentals
+A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Colby Fayock](https://www.conf42.com/speaker_Colby_Fayock) (Front End Developer @ Element 84), September 30 2020. Page: https://www.conf42.com/JavaScript_2020_Colby_Fayock_building_fundamentals
 
 Video: https://www.youtube.com/watch?v=nn-4BzMd0Eg
 
@@ -27,6 +27,10 @@ Seasoned and beginner alike, developers have a habit of jumping right into a fra
 - We don't always need extravagant solutions to get our code to work the way we want it to. Sometimes there's a simpler way to do things that we're struggling to do with JavaScript. People are also building out some awesome things with just some HTML and CSS.
 
 - Freecodecamp is a huge community of learners who are trying to teach themselves to code. YouTube also has a ton of great content that's ready to watch. There's a ton you can do without diving headfirst right into JavaScript.
+
+## How to cite this talk
+
+Colby Fayock, "Put Down Javascript - How Building Fundamentals Will Help You Level Up", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Colby_Fayock_building_fundamentals
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # LLM SecOps
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Omer Farooq](https://www.conf42.com/speaker_Omer_Farooq) (Generative AI, AI/ML Architect, MLOps, and Security @ Auxin). Page: https://www.conf42.com/Platform_Engineering_2024_Omer_Farooq_llm_secops
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Omer Farooq](https://www.conf42.com/speaker_Omer_Farooq) (Generative AI, AI/ML Architect, MLOps, and Security @ Auxin), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Omer_Farooq_llm_secops
 
 Video: https://www.youtube.com/watch?v=UYXCPvNbVhw
 
 ## Abstract
 
 LLMs like ChatGPT and Bard revolutionize language processing but face security risks. My talk covers SecOps best practices, automation for data hygiene, and DevSecOps collaboration to secure LLMs and ensure a trustworthy AI ecosystem.
+
+## How to cite this talk
+
+Omer Farooq, "LLM SecOps", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Omer_Farooq_llm_secops
 
 ## Transcript
 

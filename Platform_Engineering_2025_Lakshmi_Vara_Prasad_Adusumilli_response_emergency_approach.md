@@ -1,12 +1,16 @@
 # Building Resilient Emergency Response Platforms: A Cloud-Native Platform Engineering Approach
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Lakshmi Vara Prasad Adusumilli](https://www.conf42.com/speaker_Lakshmi_Vara_Prasad_Adusumilli) (Senior Devops Lead/Cloud Lead @ Conduent). Page: https://www.conf42.com/Platform_Engineering_2025_Lakshmi_Vara_Prasad_Adusumilli_response_emergency_approach
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Lakshmi Vara Prasad Adusumilli](https://www.conf42.com/speaker_Lakshmi_Vara_Prasad_Adusumilli) (Senior Devops Lead/Cloud Lead @ Conduent), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Lakshmi_Vara_Prasad_Adusumilli_response_emergency_approach
 
 Video: https://www.youtube.com/watch?v=U1py0sXQijY
 
 ## Abstract
 
 When seconds save lives, platform engineering becomes life-or-death. See how a 12-person team built self-service infrastructure that deploys emergency apps in 3 minutes, handles 800% traffic spikes automatically, and supports 80+ developers—all while maintaining 99.99% uptime during disasters.
+
+## How to cite this talk
+
+Lakshmi Vara Prasad Adusumilli, "Building Resilient Emergency Response Platforms: A Cloud-Native Platform Engineering Approach", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Lakshmi_Vara_Prasad_Adusumilli_response_emergency_approach
 
 ## Transcript
 

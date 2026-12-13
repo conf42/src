@@ -1,6 +1,6 @@
 # Policy as [versioned] Code - you're doing it wrong
 
-A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Chris Nesbitt-Smith](https://www.conf42.com/speaker_Chris_NesbittSmith) (Consultant @ UK Government). Page: https://www.conf42.com/Incident_Management_2022_Chris_NesbittSmith_policy_as_versioned_code
+A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Chris Nesbitt-Smith](https://www.conf42.com/speaker_Chris_NesbittSmith) (Consultant @ UK Government), September 29 2022. Page: https://www.conf42.com/Incident_Management_2022_Chris_NesbittSmith_policy_as_versioned_code
 
 Video: https://www.youtube.com/watch?v=uYX8ffoiE5Y
 
@@ -31,6 +31,10 @@ Key take aways:
 - The way the policies is actually designed and written and distributed lends itself well to coexist with itself in a Kubernetes cluster. When the risk landscape changes, your policy can move with it. The real culture change is needed, and the exemptions of that is likely a long series of talks.
 
 - Chris Esbet Smith wants to start building test cases with other willing organizations. Purposeless policy is potentially practically pointless policy. Questions are very welcome on this or anything else. Be around in the comments for a while.
+
+## How to cite this talk
+
+Chris Nesbitt-Smith, "Policy as [versioned] Code - you're doing it wrong", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Chris_NesbittSmith_policy_as_versioned_code
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # AI-Enhanced Code Review and Quality Assurance in JavaScript: Accelerating Development with Intelligent Automation
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Prakash Ojha](https://www.conf42.com/speaker_Prakash_Ojha) (Software Architect Technical Lead @ BNY). Page: https://www.conf42.com/JavaScript_2024_Prakash_Ojha_49_aicodereview_automation
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Prakash Ojha](https://www.conf42.com/speaker_Prakash_Ojha) (Software Architect Technical Lead @ BNY), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Prakash_Ojha_49_aicodereview_automation
 
 Video: https://www.youtube.com/watch?v=JEpYsIyEhpA
 
 ## Abstract
 
 Discover how AI is revolutionizing JavaScript development! This talk unveils cutting-edge AI tools that slash code review time, enhance bug detection, and supercharge testing. Learn how to integrate these intelligent solutions into your workflow to build faster, better, and more innovative software.
+
+## How to cite this talk
+
+Prakash Ojha, "AI-Enhanced Code Review and Quality Assurance in JavaScript: Accelerating Development with Intelligent Automation", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Prakash_Ojha_49_aicodereview_automation
 
 ## Transcript
 

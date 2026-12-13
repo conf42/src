@@ -1,6 +1,6 @@
 # Create a learning culture
 
-A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Amir Shaked](https://www.conf42.com/speaker_Amir_Shaked) (Senior VP R&D @ HUMAN). Page: https://www.conf42.com/Incident_Management_2022_Amir_Shaked_create_learning_culture
+A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Amir Shaked](https://www.conf42.com/speaker_Amir_Shaked) (Senior VP R&D @ HUMAN), September 29 2022. Page: https://www.conf42.com/Incident_Management_2022_Amir_Shaked_create_learning_culture
 
 Video: https://www.youtube.com/watch?v=bo6-aI37Wq8
 
@@ -19,6 +19,10 @@ In this talk, we will discuss how to create a learning culture using debriefs, w
 - Any culture change takes time. A lack of trust could be in the process. Not following up on action items can also be annoying. Another critical move was implementing proper communication on a wide scale.
 
 - The key in creating a process and proving you really do mean what you say is consistency on the process, the questions and everything. Establish crisis mode processes ahead of time really helps everyone understand what they should do at the moment. Treat config as code.
+
+## How to cite this talk
+
+Amir Shaked, "Create a learning culture", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Amir_Shaked_create_learning_culture
 
 ## Transcript
 

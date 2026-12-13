@@ -1,6 +1,6 @@
 # CMS and JAMstack: A Tale of Innovation in Web Development
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Juan Felipe Gomez](https://www.conf42.com/speaker_Juan_Felipe_Gomez) (Full-stack Developer @ Make it Real). Page: https://www.conf42.com/JavaScript_2023_Juan_Felipe_Gomez_cms_jamstack_innovation_web_dev
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Juan Felipe Gomez](https://www.conf42.com/speaker_Juan_Felipe_Gomez) (Full-stack Developer @ Make it Real), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Juan_Felipe_Gomez_cms_jamstack_innovation_web_dev
 
 Video: https://www.youtube.com/watch?v=v8l2wwveOOI
 
@@ -15,6 +15,10 @@ Discover the dynamic evolution of CMS, from early technologies to WordPress domi
 - And finally I want to share some resources with you if you are starting with this approach of building application. You can go to the repository which is incredible because you can download this code, you can run it locally and start to analyze the code.
 
 - NextJs is considered the react framework and it's powered by Bursell. You're going to find a lot of resources here. Building e commerce sites with next JS and Shopify. This one is with headless WordPress and net JS. All those things are following this jam architecture.
+
+## How to cite this talk
+
+Juan Felipe Gomez, "CMS and JAMstack: A Tale of Innovation in Web Development", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Juan_Felipe_Gomez_cms_jamstack_innovation_web_dev
 
 ## Transcript
 

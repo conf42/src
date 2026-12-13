@@ -1,6 +1,6 @@
 # Teaching JavaScript to the uninterested
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Marcell Endrey](https://www.conf42.com/speaker_Marcell_Endrey) (Frontend Developer @ Wise). Page: https://www.conf42.com/JavaScript_2022_Marcell_Endrey_teaching_the_uninterested
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Marcell Endrey](https://www.conf42.com/speaker_Marcell_Endrey) (Frontend Developer @ Wise), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Marcell_Endrey_teaching_the_uninterested
 
 Video: https://www.youtube.com/watch?v=FHM0WToMnSE
 
@@ -17,6 +17,10 @@ In this talk, I am sharing my learnings from these classes and invite the audien
 - The course was designed to teach programming to hungarian students. It was based on a port of processing which was written in Java and p five js written in JavaScript. Javascript is much more concise and expressive than Java. Curly found that understanding variable scope was a big hurdle.
 
 - I fired up JS being, which is an online coding sandbox, like JS fiddle and some others. This was the one that fit the purpose the best. It's stupid easy and stupid streamlined. I am somewhat sorry of using a floppy icon for saving.
+
+## How to cite this talk
+
+Marcell Endrey, "Teaching JavaScript to the uninterested", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Marcell_Endrey_teaching_the_uninterested
 
 ## Transcript
 

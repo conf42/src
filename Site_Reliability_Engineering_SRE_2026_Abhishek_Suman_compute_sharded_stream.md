@@ -1,6 +1,6 @@
 # Compute-Sharded Stream Processing for Petabyte-Scale Real-Time Cybersecurity Analytics
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Abhishek Suman](https://www.conf42.com/speaker_Abhishek_Suman) (Senior Software Engineer @ Microsoft Corporation). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Abhishek_Suman_compute_sharded_stream
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Abhishek Suman](https://www.conf42.com/speaker_Abhishek_Suman) (Senior Software Engineer @ Microsoft Corporation), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Abhishek_Suman_compute_sharded_stream
 
 Video: https://www.youtube.com/watch?v=2JW7cLLQ4QU
 
@@ -15,6 +15,10 @@ Continuous stream processing replaces scheduled batch cycles, enabling near-real
 Validation results described in the work demonstrate major reductions in detection and response latency compared to batch-based architectures, along with improved throughput sustainability and resource utilization under increasing workloads. Deployment case studies across multiple industry sectors further demonstrate operational viability and measurable improvements in incident response effectiveness.
 
 Attendees will gain practical SRE-focused insights into architecture design principles, implementation trade-offs, scalability strategies, and operational lessons learned for building reliable real-time cybersecurity analytics pipelines at petabyte scale.
+
+## How to cite this talk
+
+Abhishek Suman, "Compute-Sharded Stream Processing for Petabyte-Scale Real-Time Cybersecurity Analytics", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Abhishek_Suman_compute_sharded_stream
 
 ## Transcript
 

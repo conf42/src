@@ -1,12 +1,16 @@
 # Autonomous FinOps for Cloud-Native Financial Services: Engineering Cost Governance at Scale
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Manoj Kalakoti](https://www.conf42.com/speaker_Manoj_Kalakoti) (Senior Site Reliability Engineer @ Apple). Page: https://www.conf42.com/Kube_Native_2025_Manoj_Kalakoti_finops_costgovernance_autonomous
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Manoj Kalakoti](https://www.conf42.com/speaker_Manoj_Kalakoti) (Senior Site Reliability Engineer @ Apple), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Manoj_Kalakoti_finops_costgovernance_autonomous
 
 Video: https://www.youtube.com/watch?v=72toD2I_P-4
 
 ## Abstract
 
 Learn how to embed FinOps into your cloud-native delivery pipeline! Discover how Kubernetes, IaC, and ML-driven automation enable proactive cost control, compliance, and optimization, turning FinOps into an engineering superpower for financial services.
+
+## How to cite this talk
+
+Manoj Kalakoti, "Autonomous FinOps for Cloud-Native Financial Services: Engineering Cost Governance at Scale", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Manoj_Kalakoti_finops_costgovernance_autonomous
 
 ## Transcript
 

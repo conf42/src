@@ -1,6 +1,6 @@
 # How we used Open-Source tools to create Puerta, a gating service for Flagger
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Or Elimelech](https://www.conf42.com/speaker_Or_Elimelech) (SRE Lead @ StackPulse) and [Eldad Rudich](https://www.conf42.com/speaker_Eldad_Rudich) (Director of Engineering @ StackPulse). Page: https://www.conf42.com/Cloud_Native_2021_Or_Elimelech_Eldad_Rudich_open_source_gating_service_flagger
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Or Elimelech](https://www.conf42.com/speaker_Or_Elimelech) (SRE Lead @ StackPulse) and [Eldad Rudich](https://www.conf42.com/speaker_Eldad_Rudich) (Director of Engineering @ StackPulse), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Or_Elimelech_Eldad_Rudich_open_source_gating_service_flagger
 
 Video: https://www.youtube.com/watch?v=Vs_kTJ8rOBw
 
@@ -24,6 +24,10 @@ In this session, we’ll discuss why and how we built Puerta and dig into three 
 - We added an event webhook in Puerta, which took every event verbosely and pushed it to a central channel. We decided to keep the channel and copy the messages to be able to audit and transparency in the organization. The feedback loop is much shorter and the DM is more curated at the developer.
 
 - At Stackpulse we create a SaaS platform for sres and for reliability. We relied heavily on our continuous deployment pipeline to do that safely and to deliver fast value for our customers. Puerta is a gating service for Kubernetes native CD.
+
+## How to cite this talk
+
+Or Elimelech and Eldad Rudich, "How we used Open-Source tools to create Puerta, a gating service for Flagger", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Or_Elimelech_Eldad_Rudich_open_source_gating_service_flagger
 
 ## Transcript
 

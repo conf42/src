@@ -1,6 +1,6 @@
 # Using AI to help Energy Industry to Accelerate the Smart Green Transition
 
-A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Harika Chebrolu](https://www.conf42.com/speaker_Harika_Chebrolu) (Senior Software Engineer @ Red Hat). Page: https://www.conf42.com/Machine_Learning_2022_Harika_Chebrolu_ai_help_energy_Industry_accelerate_smart_green_transition
+A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Harika Chebrolu](https://www.conf42.com/speaker_Harika_Chebrolu) (Senior Software Engineer @ Red Hat), May 19 2022. Page: https://www.conf42.com/Machine_Learning_2022_Harika_Chebrolu_ai_help_energy_Industry_accelerate_smart_green_transition
 
 Video: https://www.youtube.com/watch?v=WGmhVr-FLRI
 
@@ -21,6 +21,10 @@ Here, in the present idea, we will spot optimal locations for solar panels insta
 - Harika Chebrolu: How AI can be leveraged by energy industry to accelerate the smart green transition. Using training and production ML pipeline and the sample solution architecture to solve this problem.
 
 - There is no proper knowledge and viable information on installing solar panels on the rooftops. This has resulted to the cost of sales taking up to 30% to 40% of the total project cost. If we come up with a smart system that can help to improve the integration of renewables it will decrease the global warming.
+
+## How to cite this talk
+
+Harika Chebrolu, "Using AI to help Energy Industry to Accelerate the Smart Green Transition", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Harika_Chebrolu_ai_help_energy_Industry_accelerate_smart_green_transition
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Hosting Applications on VPS vs Docker: Key Differences and Best Practices
 
-A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Vivek Kumar](https://www.conf42.com/speaker_Vivek_Kumar) (Software Engineer @ FAANG). Page: https://www.conf42.com/Chaos_Engineering_2025_Vivek_Kumar_apps_vps_docker
+A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Vivek Kumar](https://www.conf42.com/speaker_Vivek_Kumar) (Software Engineer @ FAANG), February 20 2025. Page: https://www.conf42.com/Chaos_Engineering_2025_Vivek_Kumar_apps_vps_docker
 
 Video: https://www.youtube.com/watch?v=I_NX6O4pDOM
 
 ## Abstract
 
 In this talk, I'll compare traditional VPS hosting with Docker’s container-based approach, focusing on key factors like deployment, team productivity, resource efficiency, application management, and scalability. I’ll share how migrating to Docker cut AWS costs by 20% for the Swoo App and explore orchestration tools like Kubernetes for managing containers efficiently. This session will offer practical insights into how Docker can transform your hosting strategy and optimize performance
+
+## How to cite this talk
+
+Vivek Kumar, "Hosting Applications on VPS vs Docker: Key Differences and Best Practices", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Vivek_Kumar_apps_vps_docker
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Integrating LLMs into Front-End Applications for Enhanced User Experience
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Poornakumar Rasiraju](https://www.conf42.com/speaker_Poornakumar_Rasiraju) (Senior Software Engineer @ Highspot). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Poornakumar_Rasiraju_frontend_applications_experience
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Poornakumar Rasiraju](https://www.conf42.com/speaker_Poornakumar_Rasiraju) (Senior Software Engineer @ Highspot), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Poornakumar_Rasiraju_frontend_applications_experience
 
 Video: https://www.youtube.com/watch?v=rPxyZrzk5xc
 
 ## Abstract
 
 As AI shapes the digital world, there’s a huge opportunity to enhance user engagement with Large Language Models (LLMs). This talk covers integrating LLMs into web and mobile apps—from smart search to conversational UIs—while tackling performance, API handling, and seamless user interactions.
+
+## How to cite this talk
+
+Poornakumar Rasiraju, "Integrating LLMs into Front-End Applications for Enhanced User Experience", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Poornakumar_Rasiraju_frontend_applications_experience
 
 ## Transcript
 

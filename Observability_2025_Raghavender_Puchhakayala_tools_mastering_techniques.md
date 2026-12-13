@@ -1,12 +1,16 @@
 # Mastering Observability in Distributed Systems: Tools, Techniques, and Lessons Learned
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Raghavender Puchhakayala](https://www.conf42.com/speaker_Raghavender_Puchhakayala) (Senior Member IEEE @ JPMorgan Chase). Page: https://www.conf42.com/Observability_2025_Raghavender_Puchhakayala_tools_mastering_techniques
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Raghavender Puchhakayala](https://www.conf42.com/speaker_Raghavender_Puchhakayala) (Senior Member IEEE @ JPMorgan Chase), June 5 2025. Page: https://www.conf42.com/Observability_2025_Raghavender_Puchhakayala_tools_mastering_techniques
 
 Video: https://www.youtube.com/watch?v=zmSi2jdtPLo
 
 ## Abstract
 
 Learn how to build and maintain observable distributed systems! Discover innovative tools, frameworks, and strategies to monitor, troubleshoot, and optimize complex architectures effectively.
+
+## How to cite this talk
+
+Raghavender Puchhakayala, "Mastering Observability in Distributed Systems: Tools, Techniques, and Lessons Learned", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Raghavender_Puchhakayala_tools_mastering_techniques
 
 ## Transcript
 

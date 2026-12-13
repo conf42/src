@@ -1,6 +1,6 @@
 # Building Blockchains on the Go
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Luis Cardoza Bird](https://www.conf42.com/speaker_Luis_Cardoza_Bird) (Founder @ DEVotion). Page: https://www.conf42.com/Golang_2021_Luis_Cardoza_Bird_building_blockchains
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Luis Cardoza Bird](https://www.conf42.com/speaker_Luis_Cardoza_Bird) (Founder @ DEVotion), June 24 2021. Page: https://www.conf42.com/Golang_2021_Luis_Cardoza_Bird_building_blockchains
 
 Video: https://www.youtube.com/watch?v=HARyWxc6TZg
 
@@ -27,6 +27,10 @@ We will learn about how to create your own blockchain distribution with GO, lear
 - Main logic of the blockchain resides on this file name Chainer Go. We need to create a new structure to handle requests inside on a custom structure. There are missing methods to be implemented. To solve that issue it's just needed to add proto and automatically detect the changes.
 
 - Start streaming is basically a copy and paste. We have an implementation of a custom implementation using GRPC and a custom streaming service to fetch data. However, the information is being updated as you can see, and the hash is being retrieved by the client.
+
+## How to cite this talk
+
+Luis Cardoza Bird, "Building Blockchains on the Go", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Luis_Cardoza_Bird_building_blockchains
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Just don’t do it – Databases in Kubernetes
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Jan Karremans](https://www.conf42.com/speaker_Jan_Karremans) (Sales Leader @ CYBERTEC). Page: https://www.conf42.com/Cloud_Native_2024_Jan_Karremans_databases_kubernetes
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Jan Karremans](https://www.conf42.com/speaker_Jan_Karremans) (Sales Leader @ CYBERTEC), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Jan_Karremans_databases_kubernetes
 
 Video: https://www.youtube.com/watch?v=CnlvlA5jnh0
 
@@ -23,6 +23,10 @@ You are not really crazy, are you? Running your beloved database in Kubernetes? 
 - The cloud native PG project was created, now part of CNCF. It's run postgres, the Kubernetes way. How can we start bringing data management in this cloud native mindset? Become part of the project again, a community governed open source project.
 
 -  Kubernetes and postgres together gives you two very strong tools that allow you to take your journey exactly there where you need it to go. We would love to hear, come back and get in touch with you and hear your thoughts.
+
+## How to cite this talk
+
+Jan Karremans, "Just don’t do it – Databases in Kubernetes", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Jan_Karremans_databases_kubernetes
 
 ## Transcript
 

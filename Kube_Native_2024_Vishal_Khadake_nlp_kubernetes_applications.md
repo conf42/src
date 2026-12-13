@@ -1,12 +1,16 @@
 # Unlocking the Power of NLP: Transformative Techniques in Kubernetes-Native Applications
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Vishal Khadake](https://www.conf42.com/speaker_Vishal_Khadake) (Data Scientist @ HYR Global Source Inc). Page: https://www.conf42.com/Kube_Native_2024_Vishal_Khadake_nlp_kubernetes_applications
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Vishal Khadake](https://www.conf42.com/speaker_Vishal_Khadake) (Data Scientist @ HYR Global Source Inc), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Vishal_Khadake_nlp_kubernetes_applications
 
 Video: https://www.youtube.com/watch?v=Jj6Ja-3xAYE
 
 ## Abstract
 
 Discover how NLP can transform Kubernetes-native applications! From boosting customer satisfaction with Sentiment Analysis to revolutionizing virtual assistants with Language Generation, learn how these cutting-edge techniques can drive innovation and efficiency in your organization. Don't miss out
+
+## How to cite this talk
+
+Vishal Khadake, "Unlocking the Power of NLP: Transformative Techniques in Kubernetes-Native Applications", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Vishal_Khadake_nlp_kubernetes_applications
 
 ## Transcript
 

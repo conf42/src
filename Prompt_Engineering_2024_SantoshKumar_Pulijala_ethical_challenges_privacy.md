@@ -1,12 +1,16 @@
 # Ethical Dimensions of AI in Educational Technology: Navigating Innovation with Accountability, Privacy, and Equity
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [SantoshKumar Pulijala](https://www.conf42.com/speaker_SantoshKumar_Pulijala) (Senior .Net Developer @ HCL Global Systems Inc). Page: https://www.conf42.com/Prompt_Engineering_2024_SantoshKumar_Pulijala_ethical_challenges_privacy
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [SantoshKumar Pulijala](https://www.conf42.com/speaker_SantoshKumar_Pulijala) (Senior .Net Developer @ HCL Global Systems Inc), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_SantoshKumar_Pulijala_ethical_challenges_privacy
 
 Video: https://www.youtube.com/watch?v=GfK9OMI3aUE
 
 ## Abstract
 
 Join me in exploring the ethical frontier of AI in education! Discover how innovative technologies can revolutionize learning while addressing critical issues like privacy, equity and accountability. Together, we’ll uncover actionable strategies to ensure a fair and transparent educational landscape
+
+## How to cite this talk
+
+SantoshKumar Pulijala, "Ethical Dimensions of AI in Educational Technology: Navigating Innovation with Accountability, Privacy, and Equity", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_SantoshKumar_Pulijala_ethical_challenges_privacy
 
 ## Transcript
 

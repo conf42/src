@@ -1,6 +1,6 @@
 # Glorious Monolith: Scaling an application without microfrontends
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Maksim Zemskov](https://www.conf42.com/speaker_Maksim_Zemskov) (Lead Software Engineer @ Yandex). Page: https://www.conf42.com/JavaScript_2023_Maksim_Zemskov_glorious_monolith_scaling_application_microfrontends
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Maksim Zemskov](https://www.conf42.com/speaker_Maksim_Zemskov) (Lead Software Engineer @ Yandex), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Maksim_Zemskov_glorious_monolith_scaling_application_microfrontends
 
 Video: https://www.youtube.com/watch?v=d56HS4iQAtM
 
@@ -23,6 +23,10 @@ Microfrontend is not the only way to scale a project. In this talk, we will disc
 - When it comes to data isolation, things can get a bit trickier. Each module should have its own data storage. If one module needs some data from another module, it should only obtain it through a public API. This overall isolation allows us to avoid any unexpected visual breaks in an application.
 
 - A good monolith is built on three key principles: highly isolated modules, runtime for convenient module development, and rules for predictable decomposition of the system into modules. Developing a monolith like this requires some additional effort, but it's still a lot less effort compared to adapting a microfrontend architecture.
+
+## How to cite this talk
+
+Maksim Zemskov, "Glorious Monolith: Scaling an application without microfrontends", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Maksim_Zemskov_glorious_monolith_scaling_application_microfrontends
 
 ## Transcript
 

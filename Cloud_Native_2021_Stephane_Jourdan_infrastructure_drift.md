@@ -1,6 +1,6 @@
 # Why you should take care of infrastructure drift
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Stephane Jourdan](https://www.conf42.com/speaker_Stephane_Jourdan) (CTO @ CloudSkiff). Page: https://www.conf42.com/Cloud_Native_2021_Stephane_Jourdan_infrastructure_drift
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Stephane Jourdan](https://www.conf42.com/speaker_Stephane_Jourdan) (CTO @ CloudSkiff), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Stephane_Jourdan_infrastructure_drift
 
 Video: https://www.youtube.com/watch?v=--DgCAQwFVY
 
@@ -23,6 +23,10 @@ In this talk, we will show how minor infrastructure drift can cause issues. We w
 - Third and final story for this talk is the AWS s free terrible story. A team in the UK in London, reported to me a few months ago. This kind of mistake can cost a lot as well. Real life also includes different ways of managing that kind of drift.
 
 -  drift control has support for this file, drift ignore. It's pretty much like the git ignore file that you already know. Once you have your initial reports cleaned, you can deploy drift control in your CI pipeline. More is to come.
+
+## How to cite this talk
+
+Stephane Jourdan, "Why you should take care of infrastructure drift", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Stephane_Jourdan_infrastructure_drift
 
 ## Transcript
 

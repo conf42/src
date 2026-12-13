@@ -1,12 +1,16 @@
 # Hack the Future: Mastering Pre-Mortem Analysis for Success
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Laurent Parenteau](https://www.conf42.com/speaker_Laurent_Parenteau) (Software Engineering Coach & Mentor @ Grow Great). Page: https://www.conf42.com/Platform_Engineering_2024_Laurent_Parenteau_hack_premortem_success
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Laurent Parenteau](https://www.conf42.com/speaker_Laurent_Parenteau) (Software Engineering Coach & Mentor @ Grow Great), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Laurent_Parenteau_hack_premortem_success
 
 Video: https://www.youtube.com/watch?v=WBufyPvZq7U
 
 ## Abstract
 
 Discover powerful strategies for anticipating and avoiding project pitfalls with the proven Pre-Mortem Analysis method. Unleash your team's potential to innovate, excel, and elevate your tech projects to unprecedented success!
+
+## How to cite this talk
+
+Laurent Parenteau, "Hack the Future: Mastering Pre-Mortem Analysis for Success", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Laurent_Parenteau_hack_premortem_success
 
 ## Transcript
 

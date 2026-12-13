@@ -1,6 +1,6 @@
 # How the magic of open source helps our project
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Daniel Espino Garcia](https://www.conf42.com/speaker_Daniel_Espino_Garcia) (Software Design Engineer @ Mattermost). Page: https://www.conf42.com/JavaScript_2023_Daniel_Espino_Garcia_magic_oss_project
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Daniel Espino Garcia](https://www.conf42.com/speaker_Daniel_Espino_Garcia) (Software Design Engineer @ Mattermost), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Daniel_Espino_Garcia_magic_oss_project
 
 Video: https://www.youtube.com/watch?v=nIbJ6NnkAio
 
@@ -18,6 +18,10 @@ Learn more about this in this talk!
 - Open source is great, and it will be great to use it on our project. But how do we do that? That is where package managers come into place. NPM tracks all your dependencies and helps you install all the different things you need to make your code work.
 
 - When you decide to become open source, you open the door to a community that will help your project to improve in many ways. Being open source helps you to achieve better security and security contributions. The next best thing is to go out there and contribute.
+
+## How to cite this talk
+
+Daniel Espino Garcia, "How the magic of open source helps our project", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Daniel_Espino_Garcia_magic_oss_project
 
 ## Transcript
 

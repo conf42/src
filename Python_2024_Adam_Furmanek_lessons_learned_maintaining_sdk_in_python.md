@@ -1,6 +1,6 @@
 # Lessons Learned From Maintaining SDK in Python for Three Years
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Adam Furmanek](https://www.conf42.com/speaker_Adam_Furmanek) (Head of Engineering @ Metis). Page: https://www.conf42.com/Python_2024_Adam_Furmanek_lessons_learned_maintaining_sdk_in_python
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Adam Furmanek](https://www.conf42.com/speaker_Adam_Furmanek) (Head of Engineering @ Metis), February 29 2024. Page: https://www.conf42.com/Python_2024_Adam_Furmanek_lessons_learned_maintaining_sdk_in_python
 
 Video: https://www.youtube.com/watch?v=PLgKAeRkawI
 
@@ -23,6 +23,10 @@ Let's explore how to build an SDK that stands the test of time and garners adopt
 - Can you represent your data structures the same way between languages? Do you have specific proprietary protocol support in all the languages? How do you write a documentation for different sdks in different languages? To keep it maintainable over time, you need to keep it simple.
 
 - Next thingy is version management. Do I bump their versions consistently or do I just bump the version independently? Consider sdks for all the languages as one single SDK. Be explicit about your dependencies. Run your lets constantly and have them uniform and as easy as possible.
+
+## How to cite this talk
+
+Adam Furmanek, "Lessons Learned From Maintaining SDK in Python for Three Years", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Adam_Furmanek_lessons_learned_maintaining_sdk_in_python
 
 ## Transcript
 

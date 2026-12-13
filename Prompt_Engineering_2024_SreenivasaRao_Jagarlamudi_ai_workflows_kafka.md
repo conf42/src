@@ -1,12 +1,16 @@
 # Optimizing AI Workflows with Kafka, Secure Proxies, and Modern Architectures in Prompt Engineering
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [SreenivasaRao Jagarlamudi](https://www.conf42.com/speaker_SreenivasaRao_Jagarlamudi) (Software Engineer @ JPMorgan Chase & Co). Page: https://www.conf42.com/Prompt_Engineering_2024_SreenivasaRao_Jagarlamudi_ai_workflows_kafka
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [SreenivasaRao Jagarlamudi](https://www.conf42.com/speaker_SreenivasaRao_Jagarlamudi) (Software Engineer @ JPMorgan Chase & Co), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_SreenivasaRao_Jagarlamudi_ai_workflows_kafka
 
 Video: https://www.youtube.com/watch?v=zYndNpm5558
 
 ## Abstract
 
 Unlock the full potential of prompt engineering with real-time AI workflows powered by Apache Kafka! Discover how to process millions of prompts per second, ensure top-tier security with zero-trust architecture, and optimize your AI pipelines.
+
+## How to cite this talk
+
+SreenivasaRao Jagarlamudi, "Optimizing AI Workflows with Kafka, Secure Proxies, and Modern Architectures in Prompt Engineering", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_SreenivasaRao_Jagarlamudi_ai_workflows_kafka
 
 ## Transcript
 

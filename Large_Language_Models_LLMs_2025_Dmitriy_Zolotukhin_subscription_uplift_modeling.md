@@ -1,12 +1,16 @@
 # Optimizing Subscription Services with Uplift Modeling
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Dmitriy Zolotukhin](https://www.conf42.com/speaker_Dmitriy_Zolotukhin) (Chief Data Officer @ START). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Dmitriy_Zolotukhin_subscription_uplift_modeling
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Dmitriy Zolotukhin](https://www.conf42.com/speaker_Dmitriy_Zolotukhin) (Chief Data Officer @ START), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Dmitriy_Zolotukhin_subscription_uplift_modeling
 
 Video: https://www.youtube.com/watch?v=jrmknl4rGf4
 
 ## Abstract
 
 The talk explores how ML-based uplift modeling and Thompson Sampling can improve customer retention, marketing efficiency, and AI-driven decision-making in subscription businesses. He’ll share insights on how LLMs and AI-enhanced analytics can refine user targeting, personalization, and engagement strategies.
+
+## How to cite this talk
+
+Dmitriy Zolotukhin, "Optimizing Subscription Services with Uplift Modeling", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Dmitriy_Zolotukhin_subscription_uplift_modeling
 
 ## Transcript
 

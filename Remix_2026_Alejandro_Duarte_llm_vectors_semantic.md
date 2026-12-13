@@ -1,12 +1,16 @@
 # RAG in production: challenges, techniques and solutions
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Alejandro Duarte](https://www.conf42.com/speaker_Alejandro_Duarte) (Developer Relations Engineer @ MariaDB plc). Page: https://www.conf42.com/Remix_2026_Alejandro_Duarte_llm_vectors_semantic
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Alejandro Duarte](https://www.conf42.com/speaker_Alejandro_Duarte) (Developer Relations Engineer @ MariaDB plc), August 20 2026. Page: https://www.conf42.com/Remix_2026_Alejandro_Duarte_llm_vectors_semantic
 
 Video: https://www.youtube.com/watch?v=CBn_Cqno8BA
 
 ## Abstract
 
 You may have seen reports of AI models suggesting eating rocks or putting glue on pizza. RAG (retrieval-augmented generation) is an architecture designed to prevent these kinds of hallucinations. RAG contains two elements: a “retriever” (vector database) to obtain contextual information, and a generator (LLM) to produce the final response. It sounds simple, but implementing and deploying RAG in production has its own challenges. In this talk, you’ll learn about some of these challenges, as well as techniques to mitigate or eliminate them.
+
+## How to cite this talk
+
+Alejandro Duarte, "RAG in production: challenges, techniques and solutions", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Alejandro_Duarte_llm_vectors_semantic
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Cloud-Native Observability at Scale: Why Distributed Architectures are Here to Stay
 
-A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Shahar Azulay](https://www.conf42.com/speaker_Shahar_Azulay) (Co-Founder & CEO @ groundcover). Page: https://www.conf42.com/Kube_Native_2022_Shahar_Azulay_cloudnative_observability_distributed_architectures
+A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Shahar Azulay](https://www.conf42.com/speaker_Shahar_Azulay) (Co-Founder & CEO @ groundcover), October 20 2022. Page: https://www.conf42.com/Kube_Native_2022_Shahar_Azulay_cloudnative_observability_distributed_architectures
 
 Video: https://www.youtube.com/watch?v=YofLXDGn2KI
 
@@ -17,6 +17,10 @@ Gaining affordable, in-depth insights is always the first observability task of 
 - EVPF is a technology that's basically a revolutionary technology. It allows you to run complex business logs inside the Linux kernel. It's a very interesting technology for many different use cases, from networking to security, to monitoring and observability.
 
 - This may sound like theory of trying to take the centralized approach into the edge observability approach. But this is current reality and this is the current reality of ground cover. The industry is definitely shifting from one approach to a completely new modern approach. We would love to answer any questions or keep talking about it in different discussions.
+
+## How to cite this talk
+
+Shahar Azulay, "Cloud-Native Observability at Scale: Why Distributed Architectures are Here to Stay", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Shahar_Azulay_cloudnative_observability_distributed_architectures
 
 ## Transcript
 

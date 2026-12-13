@@ -1,6 +1,6 @@
 # Terminal Emulator Basics in Golang
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Ishuah Kariuki](https://www.conf42.com/speaker_Ishuah_Kariuki) (Principal Backend Engineer @ Hover Developer Services). Page: https://www.conf42.com/Golang_2021_Ishuah_Kariuki_tty_linux_terminal_emulator_basics
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Ishuah Kariuki](https://www.conf42.com/speaker_Ishuah_Kariuki) (Principal Backend Engineer @ Hover Developer Services), June 24 2021. Page: https://www.conf42.com/Golang_2021_Ishuah_Kariuki_tty_linux_terminal_emulator_basics
 
 Video: https://www.youtube.com/watch?v=A90IyuRkrPs
 
@@ -31,6 +31,10 @@ Talk outline:
 - Instead of reading from. pseudo terminal master, we created a go routine to do that above. Second go routine reads everything from this buffer and then prints everything to the screen. The user interface is refreshing. We can type commands from the keyboard. Foreground programs remain in the foreground.
 
 - Yes, and that has been my time. My handle is at issuer. Understand on Twitter. If you have any questions or any comments about this talk, best way to reach out to me is via Twitter.
+
+## How to cite this talk
+
+Ishuah Kariuki, "Terminal Emulator Basics in Golang", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Ishuah_Kariuki_tty_linux_terminal_emulator_basics
 
 ## Transcript
 

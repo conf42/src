@@ -1,6 +1,6 @@
 # Role of SRE in DevSecOps
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Kalyan Dhokte](https://www.conf42.com/speaker_Kalyan_Dhokte) (Practice Head - SRE, Digital Engineering, Pune @ Cognizant Technology Solutions). Page: https://www.conf42.com/DevSecOps_2022_Kalyan_Dhokte_role_of_sre
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Kalyan Dhokte](https://www.conf42.com/speaker_Kalyan_Dhokte) (Practice Head - SRE, Digital Engineering, Pune @ Cognizant Technology Solutions), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Kalyan_Dhokte_role_of_sre
 
 Video: https://www.youtube.com/watch?v=97ugw8qXkis
 
@@ -25,6 +25,10 @@ Large enterprise customers are on a journey to modernisation of products and pla
 - This is one of the case study where building security and reliability in devsecops pipeline. From the plan and develop you start with the threat modeling. And then before going to the production, there are chaos engineering and security experiments. This greatly reduces the total cost of deployment and then also the development.
 
 - Hope you enjoyed this session and then I will leave with you. Two quotes so SRE work is like being a part of the world's most intense pit crew. What's dangerous is not to evolve. And then it's very important to understand and then continuously evolve with the new changes.
+
+## How to cite this talk
+
+Kalyan Dhokte, "Role of SRE in DevSecOps", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Kalyan_Dhokte_role_of_sre
 
 ## Transcript
 

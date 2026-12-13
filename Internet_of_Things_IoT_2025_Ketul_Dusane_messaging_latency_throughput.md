@@ -1,12 +1,16 @@
 # Optimizing IoT Messaging at Scale: Data-Driven Strategies for Low Latency, High Throughput, and Resilience
 
-A talk at [Conf42 Internet of Things (IoT) 2025](https://www.conf42.com/iot2025) by [Ketul Dusane](https://www.conf42.com/speaker_Ketul_Dusane) (Software Development Engineer @ AWS). Page: https://www.conf42.com/Internet_of_Things_IoT_2025_Ketul_Dusane_messaging_latency_throughput
+A talk at [Conf42 Internet of Things (IoT) 2025](https://www.conf42.com/iot2025) by [Ketul Dusane](https://www.conf42.com/speaker_Ketul_Dusane) (Software Development Engineer @ AWS), December 18 2025. Page: https://www.conf42.com/Internet_of_Things_IoT_2025_Ketul_Dusane_messaging_latency_throughput
 
 Video: https://www.youtube.com/watch?v=H1qmgvXrcjc
 
 ## Abstract
 
 Learn how IoT platforms achieve sub-100ms latency and scale to millions of devices with data-driven strategies in caching, load balancing, and anomaly detection delivering resilient, energy-efficient messaging at global scale.
+
+## How to cite this talk
+
+Ketul Dusane, "Optimizing IoT Messaging at Scale: Data-Driven Strategies for Low Latency, High Throughput, and Resilience", Conf42 Internet of Things (IoT) 2025, December 18 2025. https://www.conf42.com/Internet_of_Things_IoT_2025_Ketul_Dusane_messaging_latency_throughput
 
 ## Transcript
 

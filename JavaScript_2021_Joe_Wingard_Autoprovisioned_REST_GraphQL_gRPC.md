@@ -1,6 +1,6 @@
 # Service Engine: Auto-provisioned REST, GraphQL & gRPC Services
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Joe Wingard](https://www.conf42.com/speaker_Joe_Wingard) (Associate Director, Engineering @ CMI/Compas). Page: https://www.conf42.com/JavaScript_2021_Joe_Wingard_Autoprovisioned_REST_GraphQL_gRPC
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Joe Wingard](https://www.conf42.com/speaker_Joe_Wingard) (Associate Director, Engineering @ CMI/Compas), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Joe_Wingard_Autoprovisioned_REST_GraphQL_gRPC
 
 Video: https://www.youtube.com/watch?v=8raNZ-kvpvE
 
@@ -58,6 +58,10 @@ The [README on GitHub](https://github.com/sudowing/service-engine) has  extensiv
 - A reverse proxy enables you to virtualize your data access layer. Project feedback feedback and recommendations are best received with pull requests and GitHub issues. I hope this project is useful to you and your team.
 
 - NPM services engine is my first NPM package. It's available as a docker container and there's plenty of documentation. I think you can use it right now, today.
+
+## How to cite this talk
+
+Joe Wingard, "Service Engine: Auto-provisioned REST, GraphQL & gRPC Services", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Joe_Wingard_Autoprovisioned_REST_GraphQL_gRPC
 
 ## Transcript
 

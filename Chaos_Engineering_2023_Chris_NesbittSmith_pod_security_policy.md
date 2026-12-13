@@ -1,6 +1,6 @@
 # Pod Security Policy is Dead, Long Live...?
 
-A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Chris Nesbitt-Smith](https://www.conf42.com/speaker_Chris_NesbittSmith) (Consultant @ UK Government). Page: https://www.conf42.com/Chaos_Engineering_2023_Chris_NesbittSmith_pod_security_policy
+A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Chris Nesbitt-Smith](https://www.conf42.com/speaker_Chris_NesbittSmith) (Consultant @ UK Government), February 16 2023. Page: https://www.conf42.com/Chaos_Engineering_2023_Chris_NesbittSmith_pod_security_policy
 
 Video: https://www.youtube.com/watch?v=bpj5bRAJ2J0
 
@@ -19,6 +19,10 @@ What are Pod Security Policies? What do you mean, they are deprecated? What am I
 - Using a cluster enforced policy does not guarantee any real security. You may well find that the cure is actually worse than the disease. The good news is there are answers. They are simple, but not necessarily easy.
 
 - Thanks for your time. Please do follow me on LinkedIn, Twitter, all the other nonsense at GitHub. The original content for this talk and some of the solutions are available on the Appia blog at the minute questions, as Graham said, we can tackle later.
+
+## How to cite this talk
+
+Chris Nesbitt-Smith, "Pod Security Policy is Dead, Long Live...?", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Chris_NesbittSmith_pod_security_policy
 
 ## Transcript
 

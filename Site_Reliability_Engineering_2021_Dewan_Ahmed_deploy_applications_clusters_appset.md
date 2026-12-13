@@ -1,6 +1,6 @@
 # Deploy N applications to N clusters using Argo CD ApplicationSet
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Dewan Ahmed](https://www.conf42.com/speaker_Dewan_Ahmed) (Developer Advocate @ Red Hat). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Dewan_Ahmed_deploy_applications_clusters_appset
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Dewan Ahmed](https://www.conf42.com/speaker_Dewan_Ahmed) (Developer Advocate @ Red Hat), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Dewan_Ahmed_deploy_applications_clusters_appset
 
 Video: https://www.youtube.com/watch?v=Lx2hd_lbhxY
 
@@ -19,6 +19,10 @@ You will leave the talk with the necessary resources and knowledge on Argo CD, A
 - First demo is on Argo CD. This is based on OpenShift, but if you'd like to follow a Kubernetes based demo, you can go to this GitHub repository. All we need to do is hit sync, synchronize and the application will go in sync.
 
 - In the second part of the demo we'll use argo CD application set to deploy applications to multiple clusters. To add the remote cluster, we have to add it through Argo CD Cli. Both apps are synced and healthy. If you try to delete these applications, the applications will be out of sync.
+
+## How to cite this talk
+
+Dewan Ahmed, "Deploy N applications to N clusters using Argo CD ApplicationSet", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Dewan_Ahmed_deploy_applications_clusters_appset
 
 ## Transcript
 

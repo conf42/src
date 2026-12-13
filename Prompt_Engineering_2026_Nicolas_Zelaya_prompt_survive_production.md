@@ -1,6 +1,6 @@
 # Your Agent Passed the Prompt Test. Will It Survive Production?
 
-A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Nicolas Zelaya](https://www.conf42.com/speaker_Nicolas_Zelaya) (Director, Product Management @ Harness). Page: https://www.conf42.com/Prompt_Engineering_2026_Nicolas_Zelaya_prompt_survive_production
+A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Nicolas Zelaya](https://www.conf42.com/speaker_Nicolas_Zelaya) (Director, Product Management @ Harness), October 29 2026. Page: https://www.conf42.com/Prompt_Engineering_2026_Nicolas_Zelaya_prompt_survive_production
 
 Video: https://www.youtube.com/watch?v=HDsv3o9Pk54
 
@@ -9,6 +9,10 @@ Video: https://www.youtube.com/watch?v=HDsv3o9Pk54
 A great prompt doesn't guarantee a reliable AI agent. What happens when your agent encounters unexpected inputs, real users, changing environments, or failures in production?
 
 In this session, we'll explore why prompt testing alone isn't enough and how developers can test, monitor, and improve AI agents for real-world conditions. Learn how to move beyond getting the right response to ensuring your agents behave reliably, safely, and predictably in production.
+
+## How to cite this talk
+
+Nicolas Zelaya, "Your Agent Passed the Prompt Test. Will It Survive Production?", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Nicolas_Zelaya_prompt_survive_production
 
 ## Transcript
 

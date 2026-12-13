@@ -1,12 +1,16 @@
 # Revolutionizing Business Intelligence with AI-Powered Data Quality: Metrics, Case Studies, and Strategies for Success
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Shashank Reddy Beeravelly](https://www.conf42.com/speaker_Shashank_Reddy_Beeravelly) (Software Engineer @ Walmart). Page: https://www.conf42.com/DevOps_2025_Shashank_Reddy_Beeravelly_ai_data_strategies
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Shashank Reddy Beeravelly](https://www.conf42.com/speaker_Shashank_Reddy_Beeravelly) (Software Engineer @ Walmart), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Shashank_Reddy_Beeravelly_ai_data_strategies
 
 Video: https://www.youtube.com/watch?v=TG7tBjuy8gw
 
 ## Abstract
 
 Unlock the power of AI to transform data quality! Learn how cutting-edge techniques boost accuracy by 42%, slash costs by 35%, and process data 250x faster. Packed with real-world case studies and actionable strategies, this session will revolutionize your approach to business intelligence.
+
+## How to cite this talk
+
+Shashank Reddy Beeravelly, "Revolutionizing Business Intelligence with AI-Powered Data Quality: Metrics, Case Studies, and Strategies for Success", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Shashank_Reddy_Beeravelly_ai_data_strategies
 
 ## Transcript
 

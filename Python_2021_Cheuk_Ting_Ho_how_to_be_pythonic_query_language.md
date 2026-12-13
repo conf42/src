@@ -1,6 +1,6 @@
 # How to be Pythonic? Design a Query Language in Python
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Cheuk Ting Ho](https://www.conf42.com/speaker_Cheuk_Ting_Ho) (Developer Relations Lead @ TerminusDB). Page: https://www.conf42.com/Python_2021_Cheuk_Ting_Ho_how_to_be_pythonic_query_language
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Cheuk Ting Ho](https://www.conf42.com/speaker_Cheuk_Ting_Ho) (Developer Relations Lead @ TerminusDB), May 27 2021. Page: https://www.conf42.com/Python_2021_Cheuk_Ting_Ho_how_to_be_pythonic_query_language
 
 Video: https://www.youtube.com/watch?v=WwneEVRVeOE
 
@@ -32,6 +32,10 @@ This talk is for Pythonista at all levels who are interested in starting to desi
 - This is about the extra things that we float in for the Python client. The integration with Jupyter notebook. The schema checker. What we still want to do, but not quite there yet. We just want to make life much more easier for pandas user.
 
 - TerminusDB Pythonista. There's more to explore, of course, if you're interested in how we created the python client. We heres planning to organize more workshops for people to learn how to do the model build. Join our discord server.
+
+## How to cite this talk
+
+Cheuk Ting Ho, "How to be Pythonic? Design a Query Language in Python", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Cheuk_Ting_Ho_how_to_be_pythonic_query_language
 
 ## Transcript
 

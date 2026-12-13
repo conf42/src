@@ -1,6 +1,6 @@
 # Leveraging the crowd power to regain faith in Internet’s zero trust architecture
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Thibault Koechlin](https://www.conf42.com/speaker_Thibault_Koechlin) (CTO @ CrowdSec). Page: https://www.conf42.com/Chaos_Engineering_2021_Thibault_Koechlin_crowd_power_internets_zero_trust_architecture
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Thibault Koechlin](https://www.conf42.com/speaker_Thibault_Koechlin) (CTO @ CrowdSec), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Thibault_Koechlin_crowd_power_internets_zero_trust_architecture
 
 Video: https://www.youtube.com/watch?v=CpcJhMyCw3M
 
@@ -23,6 +23,10 @@ Join us for this talk so we can explore why a collaborative approach to security
 - CrowdSec never ever sends your log to the platform. Your logs are never exported to us. People that want to be able to access the reputation database without contribute to it. And most of all, and this is the corner case here, it's API access.
 
 - Thank you very much for your time. Hope you enjoyed the presentation and hope to see you soon. Either hop into the GitHub on its course on GitHub. com. See you, bye.
+
+## How to cite this talk
+
+Thibault Koechlin, "Leveraging the crowd power to regain faith in Internet’s zero trust architecture", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Thibault_Koechlin_crowd_power_internets_zero_trust_architecture
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Scale or Fail as Spotify's Growth Exposed the Abstraction Paradox
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Stuart Clark](https://www.conf42.com/speaker_Stuart_Clark) (Senior Developer Advocate @ Spotify). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Stuart_Clark_scale_fail_spotify
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Stuart Clark](https://www.conf42.com/speaker_Stuart_Clark) (Senior Developer Advocate @ Spotify), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Stuart_Clark_scale_fail_spotify
 
 Video: https://www.youtube.com/watch?v=toV7iOCfERg
 
 ## Abstract
 
 At Spotify, serving 675M users, hyper-growth in 2014 created system fragmentation that made onboarding engineers difficult. Our abstractions oversimplified complexity, hindering incident response. We learned effective abstraction teaches complexity rather than hiding it.
+
+## How to cite this talk
+
+Stuart Clark, "Scale or Fail as Spotify's Growth Exposed the Abstraction Paradox", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Stuart_Clark_scale_fail_spotify
 
 ## Transcript
 

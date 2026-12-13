@@ -1,6 +1,6 @@
 # We can’t all be Shaq: why it’s time for the SRE hero to pass the ball and how to make it happen
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Malcolm Preston](https://www.conf42.com/speaker_Malcolm_Preston) (Staff Software Engineer @ FireHydrant). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Malcolm_Preston_We_cant_all_be_shaq_pass_the_ball_make_it_happen
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Malcolm Preston](https://www.conf42.com/speaker_Malcolm_Preston) (Staff Software Engineer @ FireHydrant), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Malcolm_Preston_We_cant_all_be_shaq_pass_the_ball_make_it_happen
 
 Video: https://www.youtube.com/watch?v=FDHQJrtShM4
 
@@ -17,6 +17,10 @@ Although that might win games and resolve incidents, it’s not setting your tea
 - In a post Covid world, most of us are working under further siloed environments. Take the first step toward formalizing an incident management runbook. Become an incidents commander and give the other team the opportunity to learn to expand their own skills.
 
 - Step three question the status quo. What does on call look like at your company? What tools are you using to manage your incidents? By helping our companies shift toward a better incident management posture, we can improve things for our customers, for our teammates, and for ourselves.
+
+## How to cite this talk
+
+Malcolm Preston, "We can’t all be Shaq: why it’s time for the SRE hero to pass the ball and how to make it happen", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Malcolm_Preston_We_cant_all_be_shaq_pass_the_ball_make_it_happen
 
 ## Transcript
 

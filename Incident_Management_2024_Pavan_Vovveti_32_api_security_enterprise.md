@@ -1,12 +1,16 @@
 # Enhancing API Security in Modern Enterprise Platforms: Strategies, Challenges, and Future Trends
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Pavan Vovveti](https://www.conf42.com/speaker_Pavan_Vovveti) (Staffordshire University). Page: https://www.conf42.com/Incident_Management_2024_Pavan_Vovveti_32_api_security_enterprise
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Pavan Vovveti](https://www.conf42.com/speaker_Pavan_Vovveti) (Staffordshire University), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Pavan_Vovveti_32_api_security_enterprise
 
 Video: https://www.youtube.com/watch?v=qZilbNCoKbg
 
 ## Abstract
 
 Discover how to safeguard your enterprise's digital backbone! With API-related breaches soaring by 40%, this session unravels cutting-edge security tactics like OAuth 2.0,Zero Trust Architecture, and AI-driven defenses. Learn from realworld cases to future-proof your APIs and protect sensitive data.
+
+## How to cite this talk
+
+Pavan Vovveti, "Enhancing API Security in Modern Enterprise Platforms: Strategies, Challenges, and Future Trends", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Pavan_Vovveti_32_api_security_enterprise
 
 ## Transcript
 

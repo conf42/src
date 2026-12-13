@@ -1,12 +1,16 @@
 # Cloud-Native Data Engineering in Healthcare: Powering Precision Medicine and AI-Driven Diagnosis
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Santhosh Kumar Rai](https://www.conf42.com/speaker_Santhosh_Kumar_Rai) (SAP Lead Consultant @ Xpress Global IT Solutions). Page: https://www.conf42.com/Cloud_Native_2025_Santhosh_Kumar_Rai_data_engineering_healthcare_precision
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Santhosh Kumar Rai](https://www.conf42.com/speaker_Santhosh_Kumar_Rai) (SAP Lead Consultant @ Xpress Global IT Solutions), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Santhosh_Kumar_Rai_data_engineering_healthcare_precision
 
 Video: https://www.youtube.com/watch?v=Djwdo55AIC4
 
 ## Abstract
 
 Harness cloud-native data engineering to transform healthcare! Discover how AI-driven analytics, real-time pipelines, and scalable architectures enable precision medicine, early disease detection, and smarter diagnostics. Explore the future of AI-powered, data-driven healthcare with us!
+
+## How to cite this talk
+
+Santhosh Kumar Rai, "Cloud-Native Data Engineering in Healthcare: Powering Precision Medicine and AI-Driven Diagnosis", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Santhosh_Kumar_Rai_data_engineering_healthcare_precision
 
 ## Transcript
 

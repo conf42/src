@@ -1,6 +1,6 @@
 # Microservices and API Design: Best Practices for Scalable, Agile, and Resilient Systems
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Himaja Sabbineni](https://www.conf42.com/speaker_Himaja_Sabbineni) (Senior Software Engineer @ Expedia Group). Page: https://www.conf42.com/Golang_2025_Himaja_Sabbineni_microservices_api
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Himaja Sabbineni](https://www.conf42.com/speaker_Himaja_Sabbineni) (Senior Software Engineer @ Expedia Group), April 3 2025. Page: https://www.conf42.com/Golang_2025_Himaja_Sabbineni_microservices_api
 
 Video: https://www.youtube.com/watch?v=TsNIarMy21M
 
@@ -11,6 +11,10 @@ Microservices architecture and API design are foundational to building scalable,
 Effective microservices design begins with clearly defining bounded contexts using Domain-Driven Design (DDD), ensuring each service focuses on a specific business function and avoids overlapping responsibilities. In addition, 76% of companies favor independent deployment for each microservice, allowing teams to update, scale, and troubleshoot services without affecting others. Data isolation, with each service having its own database, is key to maintaining loose coupling and preventing cascading failures. By following error handling patterns like circuit breakers and retries, teams can ensure resilient systems that remain operational during partial failures.
 
 For APIs, following REST or GraphQL best practices enhances system flexibility. REST is perfect for simplicity and broad compatibility, while GraphQL excels in dynamic data queries for complex use cases. API versioning ensures backward compatibility, while adopting tools like Swagger or OpenAPI facilitates effective documentation, reducing friction for developers. With security at the forefront, enforcing HTTPS, authentication mechanisms, and input validation prevents breaches and vulnerabilities. Additionally, optimizing performance with strategies like caching, pagination, and gRPC guarantees faster, more efficient services.
+
+## How to cite this talk
+
+Himaja Sabbineni, "Microservices and API Design: Best Practices for Scalable, Agile, and Resilient Systems", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Himaja_Sabbineni_microservices_api
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # A Deep Dive Into Kubernetes Schema Validation
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Eyar Zilberman](https://www.conf42.com/speaker_Eyar_Zilberman) (CPO @ Datree). Page: https://www.conf42.com/DevSecOps_2021_Eyar_Zilberman_kubernetes_schema_validation
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Eyar Zilberman](https://www.conf42.com/speaker_Eyar_Zilberman) (CPO @ Datree), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Eyar_Zilberman_kubernetes_schema_validation
 
 Video: https://www.youtube.com/watch?v=qM5blt2JL00
 
@@ -21,6 +21,10 @@ In this talk, we will review how to overcome this challenge with OSS tooling tha
 - The first thing that you want to consider is shifting left. Remember the extra validation that we talked about that are happening on the server side. There's alternative to running a fake cluster locally or in your CI machines. There are a lot of open source tools to implement to overcome those challenges.
 
 - Inside this repository you're going to find this presentation. This is the only repository all over GitHub that has this name. If you have any questions you can open an issue inside this repository. Everything that I discussed is also listed there.
+
+## How to cite this talk
+
+Eyar Zilberman, "A Deep Dive Into Kubernetes Schema Validation", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Eyar_Zilberman_kubernetes_schema_validation
 
 ## Transcript
 

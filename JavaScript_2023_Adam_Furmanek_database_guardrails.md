@@ -1,6 +1,6 @@
 # Database Guardrails - new age for developers and databases
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Adam Furmanek](https://www.conf42.com/speaker_Adam_Furmanek) (DevRel @ Metis). Page: https://www.conf42.com/JavaScript_2023_Adam_Furmanek_database_guardrails
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Adam Furmanek](https://www.conf42.com/speaker_Adam_Furmanek) (DevRel @ Metis), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Adam_Furmanek_database_guardrails
 
 Video: https://www.youtube.com/watch?v=GKHs-C-3TZg
 
@@ -25,6 +25,10 @@ You can’t deploy blindly and let your application fail. You need to prevent th
 - There are open source standardized solutions for capturing the telemetry. Once we capture signals from everywhere, we can say that we have visibility. Then we can start building the APM application performance management. Observability lets you connect the dots from like CI, CD, from your application code.
 
 - Matis lets you see the stuff and protects you from breaking your production. Prevent bad code from reaching production and push all your checks to the left as early as possible. Monitor your solution constantly to understand what is going on. Finally troubleshoot all of that automatically to give you the big picture.
+
+## How to cite this talk
+
+Adam Furmanek, "Database Guardrails - new age for developers and databases", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Adam_Furmanek_database_guardrails
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Mobile as a Platform: How Five Autonomous Teams Ship into One 53-Million-User App
 
-A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [RanjithKumar Ragavan](https://www.conf42.com/speaker_RanjithKumar_Ragavan) (Member of Technical Staff @ T-Mobile). Page: https://www.conf42.com/Platform_Engineering_2026_RanjithKumar_Ragavan_mobile_teams_app
+A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [RanjithKumar Ragavan](https://www.conf42.com/speaker_RanjithKumar_Ragavan) (Member of Technical Staff @ T-Mobile), November 5 2026. Page: https://www.conf42.com/Platform_Engineering_2026_RanjithKumar_Ragavan_mobile_teams_app
 
 Video: https://www.youtube.com/watch?v=aoLaOOL-tys
 
@@ -17,6 +17,10 @@ This talk shows how the core app shell was treated as an internal platform with 
 - Reactive MVI/MVVM state patterns that keep data consistent without tight coupling
 
 The approach delivered zero build regression across teams and helps sustain a crash-free session rate above 99.9%. Attendees leave with patterns for building an internal mobile platform that scales with the organization.
+
+## How to cite this talk
+
+RanjithKumar Ragavan, "Mobile as a Platform: How Five Autonomous Teams Ship into One 53-Million-User App", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_RanjithKumar_Ragavan_mobile_teams_app
 
 ## Transcript
 

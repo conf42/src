@@ -1,12 +1,16 @@
 # Ethical AI in Healthcare: Bias, Privacy, and Trust in Kube-Native Systems
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Venus Garg](https://www.conf42.com/speaker_Venus_Garg) (Boston University). Page: https://www.conf42.com/Kube_Native_2025_Venus_Garg_ethical_ai_trust
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Venus Garg](https://www.conf42.com/speaker_Venus_Garg) (Boston University), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Venus_Garg_ethical_ai_trust
 
 Video: https://www.youtube.com/watch?v=3yoUOWXoyVg
 
 ## Abstract
 
 AI is transforming healthcare—but are your Kube-native stacks ready to handle bias, privacy, and trust? Learn how to scale ethical, explainable AI on Kubernetes using real-world tools and patterns that align innovation with responsibility.
+
+## How to cite this talk
+
+Venus Garg, "Ethical AI in Healthcare: Bias, Privacy, and Trust in Kube-Native Systems", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Venus_Garg_ethical_ai_trust
 
 ## Transcript
 

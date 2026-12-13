@@ -1,6 +1,6 @@
 # OpenTelemetry 101: A Beginner's Guide to Tracing, Metrics, and Logs on Observability
 
-A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Zameer Fouzan](https://www.conf42.com/speaker_Zameer_Fouzan) (Senior Developer Relations Engineer @ New Relic). Page: https://www.conf42.com/Observability_2024_Zameer_Fouzan_opentelemetry_beginners_tracing
+A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Zameer Fouzan](https://www.conf42.com/speaker_Zameer_Fouzan) (Senior Developer Relations Engineer @ New Relic), June 13 2024. Page: https://www.conf42.com/Observability_2024_Zameer_Fouzan_opentelemetry_beginners_tracing
 
 Video: https://www.youtube.com/watch?v=awTp7rF_1PE
 
@@ -29,6 +29,10 @@ OpenTelemetry is a powerful framework that enables the collection and management
 - Open telemetry collector is a very important piece of open elementary. It helps you capture information from your infrastructure as well as your microservices and different applications. The collector is built with three different components, receivers, processors and exporters. You can get started with collector by running it simply in a docker container.
 
 - Open elementary is growing and being adopted at a very rapid pace. Start with automatic instrumentation and then advance towards manual instrumentation. There is a lot of active investment going on with open telemetry. It helps engineers work based on data and not opinion.
+
+## How to cite this talk
+
+Zameer Fouzan, "OpenTelemetry 101: A Beginner's Guide to Tracing, Metrics, and Logs on Observability", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Zameer_Fouzan_opentelemetry_beginners_tracing
 
 ## Transcript
 

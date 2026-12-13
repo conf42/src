@@ -1,12 +1,16 @@
 # Future-Ready Cloud: Microservices, Edge, and Emerging Tech at Scale
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Surya Prabha Busi](https://www.conf42.com/speaker_Surya_Prabha_Busi) (Technical Lead @ Ford Credit). Page: https://www.conf42.com/Kube_Native_2025_Surya_Prabha_Busi_microservices_edge_future
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Surya Prabha Busi](https://www.conf42.com/speaker_Surya_Prabha_Busi) (Technical Lead @ Ford Credit), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Surya_Prabha_Busi_microservices_edge_future
 
 Video: https://www.youtube.com/watch?v=vAhZSDP5BRg
 
 ## Abstract
 
 Discover how microservices, edge, quantum, and serverless tech are redefining cloud-native architectures. Packed with real-world data and practical takeaways, this talk equips you to build scalable, secure, and future-ready systems in the Kubernetes era.
+
+## How to cite this talk
+
+Surya Prabha Busi, "Future-Ready Cloud: Microservices, Edge, and Emerging Tech at Scale", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Surya_Prabha_Busi_microservices_edge_future
 
 ## Transcript
 

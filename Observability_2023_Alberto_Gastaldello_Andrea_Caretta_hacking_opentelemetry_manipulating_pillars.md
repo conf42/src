@@ -1,6 +1,6 @@
 # Hacking OpenTelemetry: manipulating the observability pillars
 
-A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Alberto Gastaldello](https://www.conf42.com/speaker_Alberto_Gastaldello) (Observability & Reliability Engineer @ Liquid Reply IT) and [Andrea Caretta](https://www.conf42.com/speaker_Andrea_Caretta) (Senior Consultant @ Liquid Reply IT). Page: https://www.conf42.com/Observability_2023_Alberto_Gastaldello_Andrea_Caretta_hacking_opentelemetry_manipulating_pillars
+A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Alberto Gastaldello](https://www.conf42.com/speaker_Alberto_Gastaldello) (Observability & Reliability Engineer @ Liquid Reply IT) and [Andrea Caretta](https://www.conf42.com/speaker_Andrea_Caretta) (Senior Consultant @ Liquid Reply IT), June 8 2023. Page: https://www.conf42.com/Observability_2023_Alberto_Gastaldello_Andrea_Caretta_hacking_opentelemetry_manipulating_pillars
 
 Video: https://www.youtube.com/watch?v=aKgOt3rG8lo
 
@@ -17,6 +17,10 @@ Thank to OpenTelemetry, you're allowed to welcome data from different platforms 
 - A trace is composed of spans that are like a measure unit in this field. Each span represents a step in the request timeline. Can we make the system observable in some way? Fortunately, the answer is yes. We use Otel collector for those Andor how it can be manipulated.
 
 - Opentelemetry allows you to define pipelines and move data wherever you prefer. Become agnostic from every type of data. For any question about this session or our offer, feel free to reach us through socials or via email.
+
+## How to cite this talk
+
+Alberto Gastaldello and Andrea Caretta, "Hacking OpenTelemetry: manipulating the observability pillars", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Alberto_Gastaldello_Andrea_Caretta_hacking_opentelemetry_manipulating_pillars
 
 ## Transcript
 

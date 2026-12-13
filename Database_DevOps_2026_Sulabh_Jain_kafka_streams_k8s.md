@@ -1,6 +1,6 @@
 # Cloud-Native Core Systems: Database & DevOps for Insurance
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Sulabh Jain](https://www.conf42.com/speaker_Sulabh_Jain) (Business Applications Supervisor @ Business Applications Supervisor). Page: https://www.conf42.com/Database_DevOps_2026_Sulabh_Jain_kafka_streams_k8s
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Sulabh Jain](https://www.conf42.com/speaker_Sulabh_Jain) (Business Applications Supervisor @ Business Applications Supervisor), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Sulabh_Jain_kafka_streams_k8s
 
 Video: https://www.youtube.com/watch?v=ICxBDSlkd3M
 
@@ -15,6 +15,10 @@ Event-driven architectures using platforms such as Kafka or EventBridge improve 
 The session also addresses operational challenges including distributed data consistency, schema evolution, and organizational change, outlining approaches such as service mesh adoption, upskilling programs, blameless postmortems, and sustained executive commitment.
 
 Attendees will gain a research-backed roadmap for modernizing legacy insurance platforms into scalable, resilient, DevOps-driven cloud-native systems.
+
+## How to cite this talk
+
+Sulabh Jain, "Cloud-Native Core Systems: Database & DevOps for Insurance", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Sulabh_Jain_kafka_streams_k8s
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Observability-Driven Intelligence: AI-Powered Anomaly Detection for Telecom Service Reliability
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Ajay Averineni](https://www.conf42.com/speaker_Ajay_Averineni) (Lead Application Developer @ IBM). Page: https://www.conf42.com/Observability_2025_Ajay_Averineni_service_telecom_reliability
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Ajay Averineni](https://www.conf42.com/speaker_Ajay_Averineni) (Lead Application Developer @ IBM), June 5 2025. Page: https://www.conf42.com/Observability_2025_Ajay_Averineni_service_telecom_reliability
 
 Video: https://www.youtube.com/watch?v=WfxRXjcf6Bk
 
 ## Abstract
 
 Discover how AI-powered observability is revolutionizing telecom networks! Learn how we achieved 73% better anomaly detection, slashed downtime by 41%, and saved millions in operational costs. Get actionable strategies to transform your monitoring from reactive to predictive day!
+
+## How to cite this talk
+
+Ajay Averineni, "Observability-Driven Intelligence: AI-Powered Anomaly Detection for Telecom Service Reliability", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Ajay_Averineni_service_telecom_reliability
 
 ## Transcript
 

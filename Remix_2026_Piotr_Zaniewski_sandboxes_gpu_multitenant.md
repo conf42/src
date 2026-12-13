@@ -1,12 +1,16 @@
 # Instant KAI Sandboxes with vCluster: Multi-Tenant, Multi-Scheduler GPU Sharing
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Piotr Zaniewski](https://www.conf42.com/speaker_Piotr_Zaniewski) (Head of Engineering Enablement @ vCluster). Page: https://www.conf42.com/Remix_2026_Piotr_Zaniewski_sandboxes_gpu_multitenant
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Piotr Zaniewski](https://www.conf42.com/speaker_Piotr_Zaniewski) (Head of Engineering Enablement @ vCluster), August 20 2026. Page: https://www.conf42.com/Remix_2026_Piotr_Zaniewski_sandboxes_gpu_multitenant
 
 Video: https://www.youtube.com/watch?v=FGLb4xDZ2VY
 
 ## Abstract
 
 Sick of GPU deadlocks and cluster sprawl? In 30 min we’ll spin up vCluster sandboxes, drop NVIDIA’s open-source KAI Scheduler inside, and watch fractional GPUs push utilization from 40 % → 90 %. Multi-tenant, multi-scheduler, zero downtime—copy the YAML and go.
+
+## How to cite this talk
+
+Piotr Zaniewski, "Instant KAI Sandboxes with vCluster: Multi-Tenant, Multi-Scheduler GPU Sharing", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Piotr_Zaniewski_sandboxes_gpu_multitenant
 
 ## Transcript
 

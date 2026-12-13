@@ -1,12 +1,16 @@
 # Fail Fast, Recover Faster: Harnessing Cascading Timeouts for Scalable System Resilience
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Madhavi Bhairavabhatla](https://www.conf42.com/speaker_Madhavi_Bhairavabhatla) (Director, Software Engineering @ Mastercard). Page: https://www.conf42.com/MLOps_2025_Madhavi_Bhairavabhatla_fail_fast_recover
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Madhavi Bhairavabhatla](https://www.conf42.com/speaker_Madhavi_Bhairavabhatla) (Director, Software Engineering @ Mastercard), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Madhavi_Bhairavabhatla_fail_fast_recover
 
 Video: https://www.youtube.com/watch?v=6_kUviHU6cU
 
 ## Abstract
 
 Struggling with slow failures and system crashes at scale? Learn how cascading timeouts transformed our infrastructure into a high-speed, failure-resilient machine. Walk away with proven tactics to boost throughput, cut latency, and build bulletproof MLOps systems.
+
+## How to cite this talk
+
+Madhavi Bhairavabhatla, "Fail Fast, Recover Faster: Harnessing Cascading Timeouts for Scalable System Resilience", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Madhavi_Bhairavabhatla_fail_fast_recover
 
 ## Transcript
 

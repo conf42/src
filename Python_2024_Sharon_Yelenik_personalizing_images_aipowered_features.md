@@ -1,6 +1,6 @@
 # Personalizing Your Images with AI-Powered Features
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Sharon Yelenik](https://www.conf42.com/speaker_Sharon_Yelenik) (API and Devex Content Writer @ Cloudinary). Page: https://www.conf42.com/Python_2024_Sharon_Yelenik_personalizing_images_aipowered_features
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Sharon Yelenik](https://www.conf42.com/speaker_Sharon_Yelenik) (API and Devex Content Writer @ Cloudinary), February 29 2024. Page: https://www.conf42.com/Python_2024_Sharon_Yelenik_personalizing_images_aipowered_features
 
 Video: https://www.youtube.com/watch?v=g9fiU7lIEso
 
@@ -17,6 +17,10 @@ Use AI for bulk image personalization, including smart crop and resize, backgrou
 - How do we use AI to handle our images better on our websites and apps? The solution that I want to talk to you about today is with cloudinary. Cloudinary handles your images from end to end, meaning from uploading, analyzing, storing, managing, editing, all the way to delivering your images and videos.
 
 - The upload preset enables me to upload all of the images from the client side without any signatures. The parameters that I'm passing are actually activating the analysis. On success I'm going to display the images that were uploaded and then the next button that will bring me to my output.
+
+## How to cite this talk
+
+Sharon Yelenik, "Personalizing Your Images with AI-Powered Features", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Sharon_Yelenik_personalizing_images_aipowered_features
 
 ## Transcript
 

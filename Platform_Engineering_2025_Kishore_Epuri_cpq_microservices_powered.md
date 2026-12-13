@@ -1,12 +1,16 @@
 # Building Scalable AI-Powered Platforms: Microservices Architecture for Enterprise CPQ Systems
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Kishore Epuri](https://www.conf42.com/speaker_Kishore_Epuri) (OSMANIA UNIVERSITY). Page: https://www.conf42.com/Platform_Engineering_2025_Kishore_Epuri_cpq_microservices_powered
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Kishore Epuri](https://www.conf42.com/speaker_Kishore_Epuri) (OSMANIA UNIVERSITY), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Kishore_Epuri_cpq_microservices_powered
 
 Video: https://www.youtube.com/watch?v=OmePnDW1JhM
 
 ## Abstract
 
 See how we built an AI platform processing 100K+ requests with 99.9% uptime! Live demos of auto-scaling ML pipelines, self-healing systems, and developer tools that cut deployment time 65%. Real architecture patterns for enterprise AI platforms that actually work in production.
+
+## How to cite this talk
+
+Kishore Epuri, "Building Scalable AI-Powered Platforms: Microservices Architecture for Enterprise CPQ Systems", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Kishore_Epuri_cpq_microservices_powered
 
 ## Transcript
 

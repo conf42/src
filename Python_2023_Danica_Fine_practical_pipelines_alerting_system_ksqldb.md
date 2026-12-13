@@ -1,6 +1,6 @@
 # Practical Pipelines: A Houseplant Soil Alerting System with ksqlDB
 
-A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Danica Fine](https://www.conf42.com/speaker_Danica_Fine) (Senior Developer Advocate @ Confluent). Page: https://www.conf42.com/Python_2023_Danica_Fine_practical_pipelines_alerting_system_ksqldb
+A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Danica Fine](https://www.conf42.com/speaker_Danica_Fine) (Senior Developer Advocate @ Confluent), March 9 2023. Page: https://www.conf42.com/Python_2023_Danica_Fine_practical_pipelines_alerting_system_ksqldb
 
 Video: https://www.youtube.com/watch?v=Sj5E_L2BMxo
 
@@ -31,6 +31,10 @@ Be a better plant parent and build a practical, event-driven pipeline with Raspb
 - Whenever a house plant has enough low moisture readings telling me that it needs to be watered, I want to receive an alert on my phone. The KSQldb query is designed to aggregate over non overlapping six hour windows. Once we reach 120, we output a result.
 
 - All right, so now you have the tools to get started on your own. I hope that I have planted the seeds in your mind that you're now curious and you would want to try out Kafka maybe for something in your own home. If you have any questions at all, feel free to reach out to me.
+
+## How to cite this talk
+
+Danica Fine, "Practical Pipelines: A Houseplant Soil Alerting System with ksqlDB", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Danica_Fine_practical_pipelines_alerting_system_ksqldb
 
 ## Transcript
 

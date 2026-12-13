@@ -1,6 +1,6 @@
 # Building Cloud-Native Insurance Core Systems with Go
 
-A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Sulabh Jain](https://www.conf42.com/speaker_Sulabh_Jain) (Business Applications Supervisor @ Business Applications Supervisor). Page: https://www.conf42.com/Golang_2026_Sulabh_Jain_building_cloud_native
+A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Sulabh Jain](https://www.conf42.com/speaker_Sulabh_Jain) (Business Applications Supervisor @ Business Applications Supervisor), May 21 2026. Page: https://www.conf42.com/Golang_2026_Sulabh_Jain_building_cloud_native
 
 Video: https://www.youtube.com/watch?v=kseP88V4MpM
 
@@ -15,6 +15,10 @@ Infrastructure-as-code improves repeatability and disaster recovery by enabling 
 Modern observability—centralized logging, distributed tracing, and metrics—provides visibility across ecosystems of distributed services. The session also addresses challenges including distributed data consistency, operational complexity, and cultural change, outlining practical solutions grounded in the research.
 
 Attendees will gain a research-backed roadmap for transforming legacy insurance platforms into agile, scalable cloud-native systems using Go.
+
+## How to cite this talk
+
+Sulabh Jain, "Building Cloud-Native Insurance Core Systems with Go", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Sulabh_Jain_building_cloud_native
 
 ## Transcript
 

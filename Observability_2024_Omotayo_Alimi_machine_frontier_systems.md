@@ -1,6 +1,6 @@
 # The Next Frontier: Observability in Machine Learning Systems
 
-A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Omotayo Alimi](https://www.conf42.com/speaker_Omotayo_Alimi) (Senior Software Engineer @ Ceedees Investments). Page: https://www.conf42.com/Observability_2024_Omotayo_Alimi_machine_frontier_systems
+A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Omotayo Alimi](https://www.conf42.com/speaker_Omotayo_Alimi) (Senior Software Engineer @ Ceedees Investments), June 13 2024. Page: https://www.conf42.com/Observability_2024_Omotayo_Alimi_machine_frontier_systems
 
 Video: https://www.youtube.com/watch?v=TA9Vh7Ug3vw
 
@@ -25,6 +25,10 @@ Discover the power of observability in machine learning systems! Learn how real-
 - So let's talk about explainability techniques in standard ML systems. Explainability is the capability of observability tools to provide clear, understandable insight into system behavior and performance. There are two techniques one can use to interpret the models decision making process.
 
 - We talked about model observability, which is the validation and, you know, measuring and ensuring the performance of our models. And we also talked about the degree to which our model can be explained and to which insights can be gotten from the model. And this brings us to the end of the presentation.
+
+## How to cite this talk
+
+Omotayo Alimi, "The Next Frontier: Observability in Machine Learning Systems", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Omotayo_Alimi_machine_frontier_systems
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # The 2024 Kubernetes Benchmark Report
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Joe Pelletier](https://www.conf42.com/speaker_Joe_Pelletier) (Vice President, Product Strategy @ Fairwinds). Page: https://www.conf42.com/DevOps_2024_Joe_Pelletier_kubernetes_benchmark_report
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Joe Pelletier](https://www.conf42.com/speaker_Joe_Pelletier) (Vice President, Product Strategy @ Fairwinds), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Joe_Pelletier_kubernetes_benchmark_report
 
 Video: https://www.youtube.com/watch?v=9BqNSWGQlmk
 
@@ -23,6 +23,10 @@ Benchmark yourself against others, see what you are doing well and what you need
 - About 28% of organizations are running about 90% of their workloads with insecure capabilities. One positive, though trend coming out of this year's report is that we're actually seeing fewer containers set to run as root.
 
 - Almost 84% of organizations getting almost complete scan coverage of containers in their runtime. Almost a third of organizations have less than 10% of their workloads without a network policy. Fairwinds can provide guardrails to help you solve your business problems.
+
+## How to cite this talk
+
+Joe Pelletier, "The 2024 Kubernetes Benchmark Report", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Joe_Pelletier_kubernetes_benchmark_report
 
 ## Transcript
 

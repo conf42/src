@@ -1,6 +1,6 @@
 # Say Goodbye to Manual Kubernetes User Access Onboarding
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Kenneth DuMez](https://www.conf42.com/speaker_Kenneth_DuMez) (Developer Relations Engineer @ Teleport). Page: https://www.conf42.com/DevSecOps_2022_Kenneth_DuMez_goodbye_manual_kubernetes_user_access_onboarding
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Kenneth DuMez](https://www.conf42.com/speaker_Kenneth_DuMez) (Developer Relations Engineer @ Teleport), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Kenneth_DuMez_goodbye_manual_kubernetes_user_access_onboarding
 
 Video: https://www.youtube.com/watch?v=mFxVAI-NOew
 
@@ -17,6 +17,10 @@ Below the surface however, you get other problems quickly: infrastructure securi
 - Open source teleport is a secure control accessing platform. It helps you manage all of your infrastructure access in a single place. In order to have secure access, you need authentication, authorization, connectivity and audit.
 
 - In teleport eleven, which we just released, we added support for GitHub actions. This means that you can interact with teleport protected resources directly from GitHub actions workflows. We also added Kate support for automatic service discovery. It's easy to scale up and down Kate's resources using teleport.
+
+## How to cite this talk
+
+Kenneth DuMez, "Say Goodbye to Manual Kubernetes User Access Onboarding", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Kenneth_DuMez_goodbye_manual_kubernetes_user_access_onboarding
 
 ## Transcript
 

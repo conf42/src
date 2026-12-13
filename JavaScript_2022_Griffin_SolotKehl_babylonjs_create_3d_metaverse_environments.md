@@ -1,6 +1,6 @@
 # Learn BabylonJS to Create Your Own 3D Metaverse Environments
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Griffin Solot-Kehl](https://www.conf42.com/speaker_Griffin_SolotKehl) (Developer Advocate @ Dolby.io). Page: https://www.conf42.com/JavaScript_2022_Griffin_SolotKehl_babylonjs_create_3d_metaverse_environments
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Griffin Solot-Kehl](https://www.conf42.com/speaker_Griffin_SolotKehl) (Developer Advocate @ Dolby.io), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Griffin_SolotKehl_babylonjs_create_3d_metaverse_environments
 
 Video: https://www.youtube.com/watch?v=WLu6NKYqFQs
 
@@ -31,6 +31,10 @@ Additional hands-on sections explore extending this environment to include live 
 - Dolby IO live streaming allows you to be able to stream live content in extremely low latency. It enables real time broadcasting directly in metaverses, which we've seen a lot of very good use cases for. Once again, using an HTML five interface as long as it's accepted in your web browser.
 
 - You also have the ability to add in spatial audio via Dolby as well. There are a lot of web based ways that you're able to do live communications between different people. Make sure to check out the community resources like Babylonjs community. If you have any questions, please feel free to tweet me.
+
+## How to cite this talk
+
+Griffin Solot-Kehl, "Learn BabylonJS to Create Your Own 3D Metaverse Environments", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Griffin_SolotKehl_babylonjs_create_3d_metaverse_environments
 
 ## Transcript
 

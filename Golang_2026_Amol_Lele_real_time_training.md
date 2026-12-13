@@ -1,6 +1,6 @@
 # Real-Time ML Training Profiling in Go: Cut Costs by 50%
 
-A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Amol Lele](https://www.conf42.com/speaker_Amol_Lele) (Sr. Principal Cloud Developer @ Hewlett Packard Enterprises, USA). Page: https://www.conf42.com/Golang_2026_Amol_Lele_real_time_training
+A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Amol Lele](https://www.conf42.com/speaker_Amol_Lele) (Sr. Principal Cloud Developer @ Hewlett Packard Enterprises, USA), May 21 2026. Page: https://www.conf42.com/Golang_2026_Amol_Lele_real_time_training
 
 Video: https://www.youtube.com/watch?v=jAwyoLLRWIk
 
@@ -13,6 +13,10 @@ This talk shares lessons learned building a multi-layer profiling system in Go t
 The session walks through the three most costly performance failure modes we encountered: data pipeline bottlenecks (responsible for 40-50% of GPU underutilization cases), communication overhead in distributed training (accounting for 20-45% of total training time at scale), and straggler workers in heterogeneous environments (causing 30-40% of compute time to be wasted waiting for slower workers). For each, we explain what we tried, what worked, and what we would do differently.
 
 Beyond detection, the talk covers an automated recommendation layer that achieved 85% accuracy in root-cause identification and delivered an average 32% throughput improvement without requiring deep performance engineering expertise. The concrete outcomes: training costs reduced by 30-50%, energy consumption cut by 40-60%, and total training time reduced by 20-35% while maintaining convergence quality.
+
+## How to cite this talk
+
+Amol Lele, "Real-Time ML Training Profiling in Go: Cut Costs by 50%", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Amol_Lele_real_time_training
 
 ## Transcript
 

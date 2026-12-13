@@ -1,12 +1,16 @@
 # Exploring Copilot Capabilities
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Peter De Tender](https://www.conf42.com/speaker_Peter_De_Tender) (Business Program Manager - Azure Technical Trainer @ Microsoft). Page: https://www.conf42.com/Prompt_Engineering_2024_Peter_De_Tender_copilot_capabilities_microsoft
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Peter De Tender](https://www.conf42.com/speaker_Peter_De_Tender) (Business Program Manager - Azure Technical Trainer @ Microsoft), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Peter_De_Tender_copilot_capabilities_microsoft
 
 Video: https://www.youtube.com/watch?v=Il5D8EvQojU
 
 ## Abstract
 
 Copilot is the big announcement of 2024 within Microsoft. For some, it's just a fancy Bing search; for others, it's their new friend, colleague, and peer tutor. Learn in this session from Peter De Tender, Technical Trainer at Microsoft Redmond, what Copilot can do for you in your day-to-day job.
+
+## How to cite this talk
+
+Peter De Tender, "Exploring Copilot Capabilities", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Peter_De_Tender_copilot_capabilities_microsoft
 
 ## Transcript
 

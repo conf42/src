@@ -1,6 +1,6 @@
 # Safer TypeScript
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Serhii Bilyk](https://www.conf42.com/speaker_Serhii_Bilyk) (catchts.com). Page: https://www.conf42.com/JavaScript_2022_Serhii_Bilyk_safer_typescript
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Serhii Bilyk](https://www.conf42.com/speaker_Serhii_Bilyk) (catchts.com), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Serhii_Bilyk_safer_typescript
 
 Video: https://www.youtube.com/watch?v=V9GkqlyoeGs
 
@@ -23,6 +23,10 @@ You will learn how to write safer typescript:
 - In previous typescript versions, you were not allowed to compute range of numbers. Currently, after optimization of tail recursion, you are allowed to create up to 1000 numbers. How to create repeated string which matches some pattern?
 
 - A valid hex value can consist of either three chars or six chars. It is from zero to nine and from a to f, uppercase and lowercase. You need to write a function in Javascript which will validate it. For bit validation, let's just stick with raw string.
+
+## How to cite this talk
+
+Serhii Bilyk, "Safer TypeScript", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Serhii_Bilyk_safer_typescript
 
 ## Transcript
 

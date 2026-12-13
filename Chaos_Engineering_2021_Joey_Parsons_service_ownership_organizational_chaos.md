@@ -1,6 +1,6 @@
 # Organizational Chaos and recipes for Service Ownership
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Joey Parsons](https://www.conf42.com/speaker_Joey_Parsons) (CEO @ effx.com). Page: https://www.conf42.com/Chaos_Engineering_2021_Joey_Parsons_service_ownership_organizational_chaos
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Joey Parsons](https://www.conf42.com/speaker_Joey_Parsons) (CEO @ effx.com), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Joey_Parsons_service_ownership_organizational_chaos
 
 Video: https://www.youtube.com/watch?v=iUYdO2ZNgms
 
@@ -24,6 +24,10 @@ With stories from his new startup effx, and previous companies Airbnb, Flipboard
 - A service cannot be owned by two teams. You need the single team to contact. Every engineer of a team is part of the ownership, not just the sres or the ops. You should be tracking production operational readiness constantly.
 
 - A goal for every reorg should be to reassign, assign, or reassign every service or piece of software in existence. Always think about how to do service ownership. The folks on your team are the most precious part of your organization and company. Don't forget them.
+
+## How to cite this talk
+
+Joey Parsons, "Organizational Chaos and recipes for Service Ownership", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Joey_Parsons_service_ownership_organizational_chaos
 
 ## Transcript
 

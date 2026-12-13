@@ -1,6 +1,6 @@
 # The Complete Handbook to OpenTelemetry Metrics
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Prathamesh Sonpatki](https://www.conf42.com/speaker_Prathamesh_Sonpatki) (Developer Evangelist @ Last9). Page: https://www.conf42.com/DevOps_2024_Prathamesh_Sonpatki_handbook_opentelemetry_metrics
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Prathamesh Sonpatki](https://www.conf42.com/speaker_Prathamesh_Sonpatki) (Developer Evangelist @ Last9), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Prathamesh_Sonpatki_handbook_opentelemetry_metrics
 
 Video: https://www.youtube.com/watch?v=4k2WHfq_OF0
 
@@ -26,6 +26,10 @@ This talk will demystify everything about Otel Metrics, the data model, and the 
 -  Prometheus is also working on adding lot of other capabilities for hotel support and making it first class for hotel metrics. Some of these issues are also slated to be completed by Prometheus 3.0.
 
 - So, to recap, what we discussed was we touched upon how they are different from Prometheus. What are the plans of Prometheus project to make the experience of using opentelemetry metrics in a more seamless and native way. Check out levitate which is our hotel and Prometheus compatible TSDB to manage high cardinality workloads.
+
+## How to cite this talk
+
+Prathamesh Sonpatki, "The Complete Handbook to OpenTelemetry Metrics", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Prathamesh_Sonpatki_handbook_opentelemetry_metrics
 
 ## Transcript
 

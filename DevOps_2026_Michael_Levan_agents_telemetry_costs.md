@@ -1,12 +1,16 @@
 # Observing Agentic/MCP Traffic & Keeping Costs Low
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Michael Levan](https://www.conf42.com/speaker_Michael_Levan) (AI Architect / Solutions Engineer @ Solo.io). Page: https://www.conf42.com/DevOps_2026_Michael_Levan_agents_telemetry_costs
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Michael Levan](https://www.conf42.com/speaker_Michael_Levan) (AI Architect / Solutions Engineer @ Solo.io), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Michael_Levan_agents_telemetry_costs
 
 Video: https://www.youtube.com/watch?v=OAwmnmY-IO0
 
 ## Abstract
 
 Agentic Workloads and MCP are at the forefront of every engineering organization in the cloud-native realm. That's why there are two major questions coming up. 1) How can we observe metrics. 2) How can we control costs. In this session, you'll learn how to produce Agentic and MCP traffic
+
+## How to cite this talk
+
+Michael Levan, "Observing Agentic/MCP Traffic & Keeping Costs Low", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Michael_Levan_agents_telemetry_costs
 
 ## Transcript
 

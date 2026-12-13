@@ -1,6 +1,6 @@
 # Cloud-Native Data Architectures for Real-Time Marketing Analytics in Database DevOps
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Kamini Murugaboopathy](https://www.conf42.com/speaker_Kamini_Murugaboopathy) (Director @ Wonderbow Analytics Private Ltd.). Page: https://www.conf42.com/Database_DevOps_2026_Kamini_Murugaboopathy_agents_pipelines_o11y
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Kamini Murugaboopathy](https://www.conf42.com/speaker_Kamini_Murugaboopathy) (Director @ Wonderbow Analytics Private Ltd.), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Kamini_Murugaboopathy_agents_pipelines_o11y
 
 Video: https://www.youtube.com/watch?v=_ilGTMTK56o
 
@@ -15,6 +15,10 @@ We will walk through practical architecture decisions, including the use of data
 The talk will cover lessons learned from building and operating these systems in production—what worked, what failed, and how teams addressed challenges in observability, data consistency, and cost optimization. We will also explore emerging trends such as federated learning for privacy-aware analytics and AutoML integration within data pipelines.
 
 This session is ideal for engineers and architects looking to bridge the gap between database systems and DevOps practices, with concrete examples of how to build reliable, scalable, and high-performance real-time analytics platforms.
+
+## How to cite this talk
+
+Kamini Murugaboopathy, "Cloud-Native Data Architectures for Real-Time Marketing Analytics in Database DevOps", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Kamini_Murugaboopathy_agents_pipelines_o11y
 
 ## Transcript
 

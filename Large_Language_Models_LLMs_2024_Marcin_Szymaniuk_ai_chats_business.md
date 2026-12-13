@@ -1,6 +1,6 @@
 # AI Chats: What Nobody Told You - The Conundrums of Business Integration
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Marcin Szymaniuk](https://www.conf42.com/speaker_Marcin_Szymaniuk) (CEO @ TantusData). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Marcin_Szymaniuk_ai_chats_business
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Marcin Szymaniuk](https://www.conf42.com/speaker_Marcin_Szymaniuk) (CEO @ TantusData), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Marcin_Szymaniuk_ai_chats_business
 
 Video: https://www.youtube.com/watch?v=kmVB_-NmEkw
 
@@ -21,6 +21,10 @@ Explore the intricacies of integrating ChatGPT into business systems with data p
 - Even if you provide it with very, very relevant information, it's still can make a mistake. There is no guarantee that the information produced by the chatbot is correct. Here is one technique which you could use in your project to prevent the hallucination.
 
 - Another important consideration when starting a project and deciding which LLM to use is cost. Cloud is cheaper for input but more expensive for output. Be prepared for extra effort if you want to tune specific use case with open source LLM.
+
+## How to cite this talk
+
+Marcin Szymaniuk, "AI Chats: What Nobody Told You - The Conundrums of Business Integration", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Marcin_Szymaniuk_ai_chats_business
 
 ## Transcript
 

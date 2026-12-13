@@ -1,12 +1,16 @@
 # AI-Powered Integration Testing: Transforming Enterprise Reliability Through Adaptive Automation
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Siva Yachamaneni](https://www.conf42.com/speaker_Siva_Yachamaneni) (Infosys @ Quality Engineering Manager). Page: https://www.conf42.com/Machine_Learning_2025_Siva_Yachamaneni_testing_integration_automation
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Siva Yachamaneni](https://www.conf42.com/speaker_Siva_Yachamaneni) (Infosys @ Quality Engineering Manager), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Siva_Yachamaneni_testing_integration_automation
 
 Video: https://www.youtube.com/watch?v=UD1PMy_r9vo
 
 ## Abstract
 
 Discover how AI transforms integration testing from bottleneck to competitive advantage. Our self-healing framework slashes testing time by 70% while catching critical issues traditional methods miss. See the future of enterprise reliability in action.
+
+## How to cite this talk
+
+Siva Yachamaneni, "AI-Powered Integration Testing: Transforming Enterprise Reliability Through Adaptive Automation", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Siva_Yachamaneni_testing_integration_automation
 
 ## Transcript
 

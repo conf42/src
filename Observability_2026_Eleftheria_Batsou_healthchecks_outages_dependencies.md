@@ -1,6 +1,6 @@
 # Your App Is Up. Your Business Is Down.
 
-A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Eleftheria Batsou](https://www.conf42.com/speaker_Eleftheria_Batsou) (Developer Advocate @ UptimeRobot). Page: https://www.conf42.com/Observability_2026_Eleftheria_Batsou_healthchecks_outages_dependencies
+A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Eleftheria Batsou](https://www.conf42.com/speaker_Eleftheria_Batsou) (Developer Advocate @ UptimeRobot), September 10 2026. Page: https://www.conf42.com/Observability_2026_Eleftheria_Batsou_healthchecks_outages_dependencies
 
 Video: https://www.youtube.com/watch?v=3kp5FpqwTv0
 
@@ -15,6 +15,10 @@ I work on monitoring, and this talk is about the gap between "is my service resp
 I'll also make an argument I'm happy to defend: you can't trust a platform to report its own outage. The party with the incentive to under-report is the same party doing the reporting, which is why an outside observer still matters no matter how good your internal telemetry gets.
 
 Practical takeaways for anyone who owns an on-call rotation and has ever watched a dashboard stay green through an incident.
+
+## How to cite this talk
+
+Eleftheria Batsou, "Your App Is Up. Your Business Is Down.", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Eleftheria_Batsou_healthchecks_outages_dependencies
 
 ## Transcript
 

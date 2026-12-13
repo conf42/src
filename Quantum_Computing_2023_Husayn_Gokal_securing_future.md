@@ -1,6 +1,6 @@
 # Quantum Cybersecurity: Securing the Future in the Age of Quantum Computing
 
-A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Husayn Gokal](https://www.conf42.com/speaker_Husayn_Gokal) (Ambassador @ CodersHQ). Page: https://www.conf42.com/Quantum_Computing_2023_Husayn_Gokal_securing_future
+A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Husayn Gokal](https://www.conf42.com/speaker_Husayn_Gokal) (Ambassador @ CodersHQ), June 29 2023. Page: https://www.conf42.com/Quantum_Computing_2023_Husayn_Gokal_securing_future
 
 Video: https://www.youtube.com/watch?v=e2ZfDrlZahc
 
@@ -19,6 +19,10 @@ As quantum computers continue to advance, traditional encryption methods that pr
 - NIST has held a competition to find the most efficient post quantum encryption algorithms. Crystals does key encapsulation as well as digital signature. Falcon is specifically for compact digital signatures. Sphinx is a hash based digital signature algorithm.
 
 - QuAE is an organization that I'm leading alongside a few other people here in the UAE. Our mission is to democratize and advance quantum computing education. We envision a future where quantum technologies revolutionize industries. I invite all of you guys to join us for our initiatives.
+
+## How to cite this talk
+
+Husayn Gokal, "Quantum Cybersecurity: Securing the Future in the Age of Quantum Computing", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Husayn_Gokal_securing_future
 
 ## Transcript
 

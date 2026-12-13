@@ -1,6 +1,6 @@
 # Incident Response, Incident Management, and Alerts - Where do they fit in CloudOps
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Chris Riley](https://www.conf42.com/speaker_Chris_Riley) (Senior Technology Advocate @ Splunk). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Chris_Riley_incident_response_incident_management_alerts_CloudOps
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Chris Riley](https://www.conf42.com/speaker_Chris_Riley) (Senior Technology Advocate @ Splunk), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Chris_Riley_incident_response_incident_management_alerts_CloudOps
 
 Video: https://www.youtube.com/watch?v=XBteMAAPfGo
 
@@ -26,6 +26,10 @@ We will also talk about on-call scheduling, shift-left, and how machine learning
 -  Incident management is an entire architecture of the lifecycle of an alert. From the alert to mobilizing a responder and potentially taking action within side the incident itself. What we get with an incident over alerts is less noise.
 
 - Join me at another virtual event. The content here is fantastic. For you to take a little bit of your time and spend it with me means a lot. So I hope to see you at another event and have a great day.
+
+## How to cite this talk
+
+Chris Riley, "Incident Response, Incident Management, and Alerts - Where do they fit in CloudOps", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Chris_Riley_incident_response_incident_management_alerts_CloudOps
 
 ## Transcript
 

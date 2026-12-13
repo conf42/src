@@ -1,12 +1,16 @@
 # AI-Driven Integration: Revolutionizing Data Management in Multi-Cloud Enterprise Environments
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Prakash Vanga](https://www.conf42.com/speaker_Prakash_Vanga) (Sriven technologies LLC). Page: https://www.conf42.com/Machine_Learning_2025_Prakash_Vanga_integration_enterprise_management
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Prakash Vanga](https://www.conf42.com/speaker_Prakash_Vanga) (Sriven technologies LLC), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Prakash_Vanga_integration_enterprise_management
 
 Video: https://www.youtube.com/watch?v=m84wlUZcjrs
 
 ## Abstract
 
 Discover how AI is revolutionizing multi-cloud data integration, slashing manual efforts while boosting accuracy. Learn how leading enterprises achieve remarkable ROI with intelligent automation across cloud ecosystems—and how you can implement these game-changing solutions immediately.
+
+## How to cite this talk
+
+Prakash Vanga, "AI-Driven Integration: Revolutionizing Data Management in Multi-Cloud Enterprise Environments", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Prakash_Vanga_integration_enterprise_management
 
 ## Transcript
 

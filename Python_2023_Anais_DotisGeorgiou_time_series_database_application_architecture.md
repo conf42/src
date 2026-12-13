@@ -1,6 +1,6 @@
 # Time series database: Should I use one in my application architecture?
 
-A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Anais Dotis-Georgiou](https://www.conf42.com/speaker_Anais_DotisGeorgiou) (Developer Advocate @ InfluxData). Page: https://www.conf42.com/Python_2023_Anais_DotisGeorgiou_time_series_database_application_architecture
+A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Anais Dotis-Georgiou](https://www.conf42.com/speaker_Anais_DotisGeorgiou) (Developer Advocate @ InfluxData), March 9 2023. Page: https://www.conf42.com/Python_2023_Anais_DotisGeorgiou_time_series_database_application_architecture
 
 Video: https://www.youtube.com/watch?v=9j-oDghxc30
 
@@ -25,6 +25,10 @@ Why do you need a specialized database for time-series data? How do I know if a 
 - Time series databases are especially good at being able to handle really high ingest volumes. Because time series database records are organized by time, this means that time ranges of information are stored together. Another typical benefit of time series databases is the reduced storage size.
 
 -  timeseries is definitely growing category for IoT use cases and for anything that has events and metrics. I recommend using the free tier cloud option first. I also want to make you aware of resources that you can use to learn more about influxdata.
+
+## How to cite this talk
+
+Anais Dotis-Georgiou, "Time series database: Should I use one in my application architecture?", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Anais_DotisGeorgiou_time_series_database_application_architecture
 
 ## Transcript
 

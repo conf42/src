@@ -1,12 +1,16 @@
 # Prompt Engineering for Data Engineering Unlocking Natural Language Access to Cloud Data
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Jimish Kadakia](https://www.conf42.com/speaker_Jimish_Kadakia) (Solutions Architect @ Snowflake). Page: https://www.conf42.com/Prompt_Engineering_2025_Jimish_Kadakia_data_cloud_access
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Jimish Kadakia](https://www.conf42.com/speaker_Jimish_Kadakia) (Solutions Architect @ Snowflake), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Jimish_Kadakia_data_cloud_access
 
 Video: https://www.youtube.com/watch?v=CgZVZ7Jhmn0
 
 ## Abstract
 
 Discover how prompt engineering and LLMs are reshaping data engineering. I’ll show how natural language interfaces let anyone build queries, trigger pipelines, and unlock real time insights without deep technical skills. Smarter data, simpler access, faster decisions.
+
+## How to cite this talk
+
+Jimish Kadakia, "Prompt Engineering for Data Engineering Unlocking Natural Language Access to Cloud Data", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Jimish_Kadakia_data_cloud_access
 
 ## Transcript
 

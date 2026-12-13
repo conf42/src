@@ -1,6 +1,6 @@
 # I am only dreaming. Right?
 
-A talk at [Conf42 Mobile 2022](https://www.conf42.com/mobile2022) by [Nicola Zaghini](https://www.conf42.com/speaker_Nicola_Zaghini) (Engineering Manager @ Phorest Salon Software). Page: https://www.conf42.com/Mobile_2022_Nicola_Zaghini_dreaming_reactnative_crossplatform
+A talk at [Conf42 Mobile 2022](https://www.conf42.com/mobile2022) by [Nicola Zaghini](https://www.conf42.com/speaker_Nicola_Zaghini) (Engineering Manager @ Phorest Salon Software), February 17 2022. Page: https://www.conf42.com/Mobile_2022_Nicola_Zaghini_dreaming_reactnative_crossplatform
 
 Video: https://www.youtube.com/watch?v=fEjsyMJwBm8
 
@@ -37,6 +37,10 @@ In this talk I am sharing my experience on how to successfully do cross platform
 - Experienced mobile native developer in the team. Strong native background experience iOS and Android. Engineers that buy in and want to learn. Perfect mixture to make a team able to be successful in reality.
 
 - If you want talk with me, just get in touch. Here is the Twitter handle and the email. Thanks a lot. Till next time.
+
+## How to cite this talk
+
+Nicola Zaghini, "I am only dreaming. Right?", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Nicola_Zaghini_dreaming_reactnative_crossplatform
 
 ## Transcript
 

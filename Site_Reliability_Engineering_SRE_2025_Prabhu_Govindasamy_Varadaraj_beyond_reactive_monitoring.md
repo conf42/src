@@ -1,12 +1,16 @@
 # Beyond Reactive Monitoring: Implementing AI-Powered Observability with Splunk for Sub-Minute Incident Resolution
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Prabhu Govindasamy Varadaraj](https://www.conf42.com/speaker_Prabhu_Govindasamy_Varadaraj) (Anna University). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Prabhu_Govindasamy_Varadaraj_beyond_reactive_monitoring
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Prabhu Govindasamy Varadaraj](https://www.conf42.com/speaker_Prabhu_Govindasamy_Varadaraj) (Anna University), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Prabhu_Govindasamy_Varadaraj_beyond_reactive_monitoring
 
 Video: https://www.youtube.com/watch?v=06Q3PANzLpA
 
 ## Abstract
 
 Discover how we slashed incident resolution time by 87% using Splunk's AI capabilities. Learn practical strategies that transformed our e-commerce platform from reactive firefighting to automated remediation, even during 3x traffic spikes. Real solutions, real results.
+
+## How to cite this talk
+
+Prabhu Govindasamy Varadaraj, "Beyond Reactive Monitoring: Implementing AI-Powered Observability with Splunk for Sub-Minute Incident Resolution", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Prabhu_Govindasamy_Varadaraj_beyond_reactive_monitoring
 
 ## Transcript
 

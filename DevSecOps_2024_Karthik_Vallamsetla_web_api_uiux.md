@@ -1,12 +1,16 @@
 # Leveraging Modern Web APIs for Secure and Transparent UI/UX Enhancements
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Karthik Vallamsetla](https://www.conf42.com/speaker_Karthik_Vallamsetla) (Software Engineer @ Cisco). Page: https://www.conf42.com/DevSecOps_2024_Karthik_Vallamsetla_web_api_uiux
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Karthik Vallamsetla](https://www.conf42.com/speaker_Karthik_Vallamsetla) (Software Engineer @ Cisco), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Karthik_Vallamsetla_web_api_uiux
 
 Video: https://www.youtube.com/watch?v=2NfLqX2szrk
 
 ## Abstract
 
 Discover how to supercharge your web applications using cutting-edge APIs while ensuring airtight security! This talk reveals strategies to boost engagement by 50%, optimize performance, and safeguard user data—all using Web APIs and Explainable AI. Stay ahead in DevSecOps and revolutionize UI/UX!
+
+## How to cite this talk
+
+Karthik Vallamsetla, "Leveraging Modern Web APIs for Secure and Transparent UI/UX Enhancements", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Karthik_Vallamsetla_web_api_uiux
 
 ## Transcript
 

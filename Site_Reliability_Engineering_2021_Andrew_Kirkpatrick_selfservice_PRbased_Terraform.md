@@ -1,6 +1,6 @@
 # Self-service PR-based automated Terraform
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Andrew Kirkpatrick](https://www.conf42.com/speaker_Andrew_Kirkpatrick) (Staff Engineer @ PartnerStack). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Andrew_Kirkpatrick_selfservice_PRbased_Terraform
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Andrew Kirkpatrick](https://www.conf42.com/speaker_Andrew_Kirkpatrick) (Staff Engineer @ PartnerStack), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Andrew_Kirkpatrick_selfservice_PRbased_Terraform
 
 Video: https://www.youtube.com/watch?v=_8eFg8dDcjk
 
@@ -25,6 +25,10 @@ However what if you could offload the execution of those changes to a centralise
 - A PR based workflow allows people to dip in and out of making infrastructure contributions. It also adds a proper peer review process before execution, which is nice. Some of the disadvantages though is that feedback cycle can be slow.
 
 - If anybody's interested in engineering at Partnerstack, please take a look at our job vacancies. If you have any questions I'm at magic, but on the Internet, just come and ping me and ask me a question.
+
+## How to cite this talk
+
+Andrew Kirkpatrick, "Self-service PR-based automated Terraform", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Andrew_Kirkpatrick_selfservice_PRbased_Terraform
 
 ## Transcript
 

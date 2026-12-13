@@ -1,12 +1,16 @@
 # Scaling Prompt Engineering: How Ultra Ethernet and UALink Accelerate Token-to-Token Performance
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Rajesh Arsid](https://www.conf42.com/speaker_Rajesh_Arsid) (ASIC Physical Design, Principal Engineer @ Synopsys Inc). Page: https://www.conf42.com/Prompt_Engineering_2025_Rajesh_Arsid_ethernet_performance_scaling
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Rajesh Arsid](https://www.conf42.com/speaker_Rajesh_Arsid) (ASIC Physical Design, Principal Engineer @ Synopsys Inc), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Rajesh_Arsid_ethernet_performance_scaling
 
 Video: https://www.youtube.com/watch?v=XVwTw5oj94g
 
 ## Abstract
 
 Prompt engineering at scale needs more than clever text it needs blazing-fast infrastructure. Learn how Ultra Ethernet and UALink boost throughput, reduce inference latency, and accelerate real-time LLM performance across distributed AI systems.
+
+## How to cite this talk
+
+Rajesh Arsid, "Scaling Prompt Engineering: How Ultra Ethernet and UALink Accelerate Token-to-Token Performance", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Rajesh_Arsid_ethernet_performance_scaling
 
 ## Transcript
 

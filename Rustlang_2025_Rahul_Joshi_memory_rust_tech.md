@@ -1,12 +1,16 @@
 # Rust-Powered Data Lakes: Building High-Performance Infrastructure for the Modern Lakehouse Era
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Rahul Joshi](https://www.conf42.com/speaker_Rahul_Joshi) (Distinguished Data Engineer | Director @ Capital One). Page: https://www.conf42.com/Rustlang_2025_Rahul_Joshi_memory_rust_tech
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Rahul Joshi](https://www.conf42.com/speaker_Rahul_Joshi) (Distinguished Data Engineer | Director @ Capital One), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Rahul_Joshi_memory_rust_tech
 
 Video: https://www.youtube.com/watch?v=_ik05WKiMnE
 
 ## Abstract
 
 See how Rust is crushing JVM performance in data processing! Learn why Apache Arrow, DataFusion & modern lakehouses choose Rust, and discover practical ways to build blazing-fast, memory-safe data infrastructure.
+
+## How to cite this talk
+
+Rahul Joshi, "Rust-Powered Data Lakes: Building High-Performance Infrastructure for the Modern Lakehouse Era", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Rahul_Joshi_memory_rust_tech
 
 ## Transcript
 

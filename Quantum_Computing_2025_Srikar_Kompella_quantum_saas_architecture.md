@@ -1,12 +1,16 @@
 # Quantum-Enhanced SaaS Architecture: Convergence of Quantum Computing, Edge Processing, and Multi-Tenancy
 
-A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Srikar Kompella](https://www.conf42.com/speaker_Srikar_Kompella) (Senior Software Engineer @ Twilio). Page: https://www.conf42.com/Quantum_Computing_2025_Srikar_Kompella_quantum_saas_architecture
+A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Srikar Kompella](https://www.conf42.com/speaker_Srikar_Kompella) (Senior Software Engineer @ Twilio), June 19 2025. Page: https://www.conf42.com/Quantum_Computing_2025_Srikar_Kompella_quantum_saas_architecture
 
 Video: https://www.youtube.com/watch?v=ilAoY7neTJA
 
 ## Abstract
 
 Discover how quantum computing is revolutionizing SaaS platforms! Unlock exponential performance gains, achieve real-time processing at the edge, and deploy hyper-personalized AI across tenant boundaries—all while slashing costs.
+
+## How to cite this talk
+
+Srikar Kompella, "Quantum-Enhanced SaaS Architecture: Convergence of Quantum Computing, Edge Processing, and Multi-Tenancy", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Srikar_Kompella_quantum_saas_architecture
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # The Race You Don't Want to Win - The Hidden Danger in Financial Transactions
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Paul Edward](https://www.conf42.com/speaker_Paul_Edward) (Senior Fullstack Engineer @ Compado). Page: https://www.conf42.com/DevSecOps_2024_Paul_Edward_race_financial_transactions
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Paul Edward](https://www.conf42.com/speaker_Paul_Edward) (Senior Fullstack Engineer @ Compado), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Paul_Edward_race_financial_transactions
 
 Video: https://www.youtube.com/watch?v=Rs4wlPzyCgg
 
 ## Abstract
 
 As the CTO of a fast-growing financial app, I never imagined that a tiny flaw in our system could open the door to attackers. But one day, a hidden issue called a race condition allowed hackers to drain over 70 million in just minutes. We were blindsided.
+
+## How to cite this talk
+
+Paul Edward, "The Race You Don't Want to Win - The Hidden Danger in Financial Transactions", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Paul_Edward_race_financial_transactions
 
 ## Transcript
 

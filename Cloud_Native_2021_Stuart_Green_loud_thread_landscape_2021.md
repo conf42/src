@@ -1,6 +1,6 @@
 # Cloud Threat Landscape - 2021
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Stuart Green](https://www.conf42.com/speaker_Stuart_Green) (Cloud Security Architect @ Check Point Software Technologies). Page: https://www.conf42.com/Cloud_Native_2021_Stuart_Green_loud_thread_landscape_2021
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Stuart Green](https://www.conf42.com/speaker_Stuart_Green) (Cloud Security Architect @ Check Point Software Technologies), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Stuart_Green_loud_thread_landscape_2021
 
 Video: https://www.youtube.com/watch?v=tDq2viQr5ZU
 
@@ -35,6 +35,10 @@ The session will also include global threat intelligence stats related to COVID-
 - Make sure at least to get the bare minimum covered and then on to IAM. There are numerous tools in the platforms, each of them are very diverse and very different. It is a worthwhile investment to get these right, because they can save you a lot of pain and suffering.
 
 - Not everyone is a cloud expert. Businesses are very different levels when it comes to cloud adoption. Don't look too unkindly on people who are new to cloud. There's no right or wrong.
+
+## How to cite this talk
+
+Stuart Green, "Cloud Threat Landscape - 2021", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Stuart_Green_loud_thread_landscape_2021
 
 ## Transcript
 

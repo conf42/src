@@ -1,12 +1,16 @@
 # Transforming Knowledge Systems with Embedded Analytics and JavaScript Insights
 
-A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Harshita Dubey](https://www.conf42.com/speaker_Harshita_Dubey) (Senior Technical Program Manager @ Apex Fintech Solutions). Page: https://www.conf42.com/JavaScript_2025_Harshita_Dubey_transforming_knowledge_embedded
+A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Harshita Dubey](https://www.conf42.com/speaker_Harshita_Dubey) (Senior Technical Program Manager @ Apex Fintech Solutions), October 30 2025. Page: https://www.conf42.com/JavaScript_2025_Harshita_Dubey_transforming_knowledge_embedded
 
 Video: https://www.youtube.com/watch?v=_gkw2ZYf7VA
 
 ## Abstract
 
 Turn static knowledge systems into dynamic, data-driven ecosystems! Learn how JavaScript-powered analytics slashed retrieval time, boosted self-service by 22 points, and saved $3.7M annually real-world lessons from a global transformation you can replicate.
+
+## How to cite this talk
+
+Harshita Dubey, "Transforming Knowledge Systems with Embedded Analytics and JavaScript Insights", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Harshita_Dubey_transforming_knowledge_embedded
 
 ## Transcript
 

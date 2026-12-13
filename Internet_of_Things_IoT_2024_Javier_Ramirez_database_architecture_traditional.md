@@ -1,12 +1,16 @@
 # Beyond Traditional Databases: Introducing the Type III Architecture
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Javier Ramirez](https://www.conf42.com/speaker_Javier_Ramirez) (Developer Advocate - Developer Relations Lead @ QuestDB). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Javier_Ramirez_database_architecture_traditional
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Javier Ramirez](https://www.conf42.com/speaker_Javier_Ramirez) (Developer Advocate - Developer Relations Lead @ QuestDB), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Javier_Ramirez_database_architecture_traditional
 
 Video: https://www.youtube.com/watch?v=kCEzpq4MbrE
 
 ## Abstract
 
 For years, databases have acted as gatekeepers to your data. In the name of performance, they typically store data in proprietary formats, making it difficult to extract for use with other tools. In this talk I will show you how Apache Parquet and Arrow can power the new generation of databases
+
+## How to cite this talk
+
+Javier Ramirez, "Beyond Traditional Databases: Introducing the Type III Architecture", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Javier_Ramirez_database_architecture_traditional
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # From Prompts to Protection: How Security Copilot Reinvents Cyber Defense
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Cynthia Akiotu](https://www.conf42.com/speaker_Cynthia_Akiotu) (Cyber Security Analyst). Page: https://www.conf42.com/Prompt_Engineering_2025_Cynthia_Akiotu_security_defense_cyber
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Cynthia Akiotu](https://www.conf42.com/speaker_Cynthia_Akiotu) (Cyber Security Analyst), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Cynthia_Akiotu_security_defense_cyber
 
 Video: https://www.youtube.com/watch?v=GRMUiGIMVrM
 
 ## Abstract
 
 Cyber defense is no longer just written in code or policy, it’s spoken in prompts. I’ll explore how Security Copilot turns those prompts into protection by optimizing Conditional Access, enforcing Zero Trust, and transforming AI insights. Join me to see how words become your line of defense.
+
+## How to cite this talk
+
+Cynthia Akiotu, "From Prompts to Protection: How Security Copilot Reinvents Cyber Defense", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Cynthia_Akiotu_security_defense_cyber
 
 ## Transcript
 

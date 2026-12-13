@@ -1,12 +1,16 @@
 # Go-Powered Microservice Architecture: Optimizing Performance in Cloud-Native Applications
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Krishna Rao Vemula](https://www.conf42.com/speaker_Krishna_Rao_Vemula) (Lead Java Developer @ Verizon). Page: https://www.conf42.com/Golang_2025_Krishna_Rao_Vemula_microservices_performance_cloud
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Krishna Rao Vemula](https://www.conf42.com/speaker_Krishna_Rao_Vemula) (Lead Java Developer @ Verizon), April 3 2025. Page: https://www.conf42.com/Golang_2025_Krishna_Rao_Vemula_microservices_performance_cloud
 
 Video: https://www.youtube.com/watch?v=kZgD1jpBHtc
 
 ## Abstract
 
 Discover essential Go tools that transform microservice development, slashing build times while maximizing performance. Learn production-tested techniques powering cloud-native systems at scale, with real benchmarks and implementation strategies you can apply immediately
+
+## How to cite this talk
+
+Krishna Rao Vemula, "Go-Powered Microservice Architecture: Optimizing Performance in Cloud-Native Applications", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Krishna_Rao_Vemula_microservices_performance_cloud
 
 ## Transcript
 

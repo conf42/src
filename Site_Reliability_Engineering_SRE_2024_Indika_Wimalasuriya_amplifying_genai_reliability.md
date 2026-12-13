@@ -1,6 +1,6 @@
 # SRE 2.0: Amplifying Reliability with GenAI
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Indika Wimalasuriya](https://www.conf42.com/speaker_Indika_Wimalasuriya) (Associate Director, Senior Systems Engineering Manager @ Virtusa). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Indika_Wimalasuriya_amplifying_genai_reliability
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Indika Wimalasuriya](https://www.conf42.com/speaker_Indika_Wimalasuriya) (Associate Director, Senior Systems Engineering Manager @ Virtusa), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Indika_Wimalasuriya_amplifying_genai_reliability
 
 Video: https://www.youtube.com/watch?v=PaA5I4lkvxo
 
@@ -33,6 +33,10 @@ Elevate your SRE 2.0 practices with GenAI integration. Discover how GenAI addres
 - Jennai can definitely come up with a big bandwidth here. It can have chatbots which can improve their knowledge and awareness. One of the use case is analyze historical postmortem data to identify recurrent patterns and trends in incident. These are some of the great use cases you can go.
 
 - Once you embrace genai and you embrace it to amplify your SRE implementations, then you must be able to improve your service level objectives aligned to area budgets. You have to be very careful and consider about the ethical considerations and ensuring that you understand the ethical generative AI implementation as well.
+
+## How to cite this talk
+
+Indika Wimalasuriya, "SRE 2.0: Amplifying Reliability with GenAI", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Indika_Wimalasuriya_amplifying_genai_reliability
 
 ## Transcript
 

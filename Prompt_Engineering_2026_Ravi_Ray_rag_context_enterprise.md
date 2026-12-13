@@ -1,6 +1,6 @@
 # Beyond Basic RAG: Better Context for More Reliable Enterprise AI
 
-A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Ravi Ray](https://www.conf42.com/speaker_Ravi_Ray) (Software Engineering PMTS @ Software Engineering PMTS). Page: https://www.conf42.com/Prompt_Engineering_2026_Ravi_Ray_rag_context_enterprise
+A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Ravi Ray](https://www.conf42.com/speaker_Ravi_Ray) (Software Engineering PMTS @ Software Engineering PMTS), October 29 2026. Page: https://www.conf42.com/Prompt_Engineering_2026_Ravi_Ray_rag_context_enterprise
 
 Video: https://www.youtube.com/watch?v=RMJcX3EOFFU
 
@@ -11,6 +11,10 @@ Prompt quality is only one part of building reliable AI systems. In enterprise e
 This session presents a practical five-axis framework for enterprise RAG systems covering ingestion, indexing, retrieval composition, grounding strategies, and governance. Based on a comparative study of approximately 25 academic, open source, and commercial implementations, including eight major enterprise platforms, the session examines how production systems differ from research prototypes and why capabilities such as ACL-aware retrieval, provenance tracking, and time-aware evaluation are increasingly important for trustworthy AI.
 
 Attendees will also explore seven engineering challenges that continue to shape enterprise AI, including long-document grounding, retrieval across heterogeneous content, freshness through change data capture, confidentiality-preserving evaluation, multi-agent retrieval, and balancing latency with operational cost. Rather than focusing on prompt templates or a specific framework, the session provides a vendor-neutral perspective on designing knowledge systems that consistently deliver higher-quality context for enterprise AI applications.
+
+## How to cite this talk
+
+Ravi Ray, "Beyond Basic RAG: Better Context for More Reliable Enterprise AI", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Ravi_Ray_rag_context_enterprise
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Beyond AI Coding: The New Bottlenecks of Software Delivery
 
-A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Lucas Mateus Mazei Sobrinho](https://www.conf42.com/speaker_Lucas_Mateus_Mazei_Sobrinho) (Software Engineer Exec Manager @ MEMED S.A.). Page: https://www.conf42.com/Platform_Engineering_2026_Lucas_Mateus_Mazei_Sobrinho_delivery_bottlenecks_coding
+A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Lucas Mateus Mazei Sobrinho](https://www.conf42.com/speaker_Lucas_Mateus_Mazei_Sobrinho) (Software Engineer Exec Manager @ MEMED S.A.), November 5 2026. Page: https://www.conf42.com/Platform_Engineering_2026_Lucas_Mateus_Mazei_Sobrinho_delivery_bottlenecks_coding
 
 Video: https://www.youtube.com/watch?v=lFWPxq_xt1g
 
@@ -9,6 +9,10 @@ Video: https://www.youtube.com/watch?v=lFWPxq_xt1g
 AI coding tools radically change one part of software delivery: producing code. But when code reaches pull requests and pipelines faster, teams often discover that their real constraints are elsewhere: environments, tests, security controls, reviews, approvals, service ownership, deployment practices, and production feedback. The result is a familiar failure mode: more activity, more work in progress, and not necessarily more value shipped.
 
 This talk shows how platform teams can make those constraints visible before AI turns speed into larger queues. We will map the delivery path, identify signals that work is waiting rather than moving, and use platform capabilities—golden paths, paved CI/CD, policy as code, self-service environments, and delivery telemetry—to remove friction at the current constraint. AI is not the enemy; it is a stress test for the delivery system.
+
+## How to cite this talk
+
+Lucas Mateus Mazei Sobrinho, "Beyond AI Coding: The New Bottlenecks of Software Delivery", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Lucas_Mateus_Mazei_Sobrinho_delivery_bottlenecks_coding
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Predicting the Blast Radius, Then Spending Your One Experiment
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Kevin Brown](https://www.conf42.com/speaker_Kevin_Brown) (Founder @ Cloud World Model). Page: https://www.conf42.com/Chaos_Engineering_2026_Kevin_Brown_blast_radius_experiment
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Kevin Brown](https://www.conf42.com/speaker_Kevin_Brown) (Founder @ Cloud World Model), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Kevin_Brown_blast_radius_experiment
 
 Video: https://www.youtube.com/watch?v=u_6s67Dt1Gg
 
@@ -13,6 +13,10 @@ This talk argues for a cheaper first move. Predict the blast radius of a change 
 I'll show it on a real infrastructure change rather than a diagram: what a modelled run says about p99, error rate and cost before anything is applied, and what it deliberately refuses to say. Then the harder half, which is knowing when a prediction is lying to you. A report that infers a pass from incomplete evidence is worse than no report, and a prediction that can't tell you which of its conclusions are estimated is theatre.
 
 The useful position is neither. Predict what you can, mark what you can't, and let the experiment pay for itself by answering the one question the model couldn't.
+
+## How to cite this talk
+
+Kevin Brown, "Predicting the Blast Radius, Then Spending Your One Experiment", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Kevin_Brown_blast_radius_experiment
 
 ## Transcript
 

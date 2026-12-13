@@ -1,12 +1,16 @@
 # Azure Landing Zone: Accelerating Your Cloud Transformation
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Srinivasarao Thumala](https://www.conf42.com/speaker_Srinivasarao_Thumala) (Sr. Customer Engineer @ Microsoft). Page: https://www.conf42.com/Cloud_Native_2025_Srinivasarao_Thumala_azure_cloud_transformation
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Srinivasarao Thumala](https://www.conf42.com/speaker_Srinivasarao_Thumala) (Sr. Customer Engineer @ Microsoft), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Srinivasarao_Thumala_azure_cloud_transformation
 
 Video: https://www.youtube.com/watch?v=5y5xystzKuI
 
 ## Abstract
 
 Azure Landing Zones provide a scalable foundation for cloud transformation, ensuring governance, security, and operational excellence. Aligned with the Microsoft Cloud Adoption Framework, provides seamless workload deployment, cost efficiency, and compliance, setting the stage for sustainable growth
+
+## How to cite this talk
+
+Srinivasarao Thumala, "Azure Landing Zone: Accelerating Your Cloud Transformation", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Srinivasarao_Thumala_azure_cloud_transformation
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Building Real-Time Graph Analytics Platforms: Architectural Patterns for High-Performance Relationship Processing
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Muthuselvam Chandramohan](https://www.conf42.com/speaker_Muthuselvam_Chandramohan) (Senior Software Engineer @ Intuit MailChimp). Page: https://www.conf42.com/Platform_Engineering_2025_Muthuselvam_Chandramohan_relationship_architectural_graph
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Muthuselvam Chandramohan](https://www.conf42.com/speaker_Muthuselvam_Chandramohan) (Senior Software Engineer @ Intuit MailChimp), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Muthuselvam_Chandramohan_relationship_architectural_graph
 
 Video: https://www.youtube.com/watch?v=9I5KzzaShZ4
 
 ## Abstract
 
 Your relational database is struggling with complex relationships. Discover how platform engineers build graph systems processing queries 100x faster, handling millions of entities in real-time. Battle-tested architectural patterns included.
+
+## How to cite this talk
+
+Muthuselvam Chandramohan, "Building Real-Time Graph Analytics Platforms: Architectural Patterns for High-Performance Relationship Processing", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Muthuselvam_Chandramohan_relationship_architectural_graph
 
 ## Transcript
 

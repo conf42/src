@@ -1,12 +1,16 @@
 # Algorithmic Trading with Python: AI-Driven Techniques in Financial Markets
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Sunny Guntuka](https://www.conf42.com/speaker_Sunny_Guntuka) (University of Dallas). Page: https://www.conf42.com/Python_2025_Sunny_Guntuka_trading_algorithmic_python
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Sunny Guntuka](https://www.conf42.com/speaker_Sunny_Guntuka) (University of Dallas), February 6 2025. Page: https://www.conf42.com/Python_2025_Sunny_Guntuka_trading_algorithmic_python
 
 Video: https://www.youtube.com/watch?v=NuSkiZr_FCc
 
 ## Abstract
 
 Discover how Python is revolutionizing algorithmic trading with cutting-edge AI. From reinforcement learning to sentiment analysis, learn how these technologies boost returns and enhance decision-making. Get ahead with practical insights into the future of trading!
+
+## How to cite this talk
+
+Sunny Guntuka, "Algorithmic Trading with Python: AI-Driven Techniques in Financial Markets", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Sunny_Guntuka_trading_algorithmic_python
 
 ## Transcript
 

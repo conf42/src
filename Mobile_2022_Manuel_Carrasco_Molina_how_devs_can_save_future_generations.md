@@ -1,6 +1,6 @@
 # How Devs can save the future generations
 
-A talk at [Conf42 Mobile 2022](https://www.conf42.com/mobile2022) by [Manuel Carrasco Molina](https://www.conf42.com/speaker_Manuel_Carrasco_Molina) (Senior SwiftUI Dev & Ethical (H)ac(k)tivist @ StuFF mc). Page: https://www.conf42.com/Mobile_2022_Manuel_Carrasco_Molina_how_devs_can_save_future_generations
+A talk at [Conf42 Mobile 2022](https://www.conf42.com/mobile2022) by [Manuel Carrasco Molina](https://www.conf42.com/speaker_Manuel_Carrasco_Molina) (Senior SwiftUI Dev & Ethical (H)ac(k)tivist @ StuFF mc), February 17 2022. Page: https://www.conf42.com/Mobile_2022_Manuel_Carrasco_Molina_how_devs_can_save_future_generations
 
 Video: https://www.youtube.com/watch?v=DWg5iKLywZA
 
@@ -29,6 +29,10 @@ We're the new dinosaurs, let's try to survive instead of writing the next featur
 - You should be 200% renewable and they should say, hey, we're carbon negative. Another thing, go vegan again. Offer breakfast at your company would be also a way to go kind of packaging free. The downside is that each one is taking their own decision, for example in electricity wise.
 
 - Try to reduce or quit flying. Make an app that does good for the world, not just the next useless app. Turn off your tv, use a power switch. Stop automatic updates. Keep it small and so you generate less co2.
+
+## How to cite this talk
+
+Manuel Carrasco Molina, "How Devs can save the future generations", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Manuel_Carrasco_Molina_how_devs_can_save_future_generations
 
 ## Transcript
 

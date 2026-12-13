@@ -1,6 +1,6 @@
 # QML - The next big thing
 
-A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Karthiganesh Durai](https://www.conf42.com/speaker_Karthiganesh_Durai) (Chief Quantum Architect @ BosonQ Psi (BQP)). Page: https://www.conf42.com/Quantum_Computing_2023_Karthiganesh_Durai_qml_next_big_thing
+A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Karthiganesh Durai](https://www.conf42.com/speaker_Karthiganesh_Durai) (Chief Quantum Architect @ BosonQ Psi (BQP)), June 29 2023. Page: https://www.conf42.com/Quantum_Computing_2023_Karthiganesh_Durai_qml_next_big_thing
 
 Video: https://www.youtube.com/watch?v=HqDYZ-66p7I
 
@@ -15,6 +15,10 @@ Thus the application of QML is helping the Quantum computing professionals to bu
 ## Key takeaways
 
 - Quantum machine learning is a research area that explores the interplay of ideas from quantum computing and machine learning. QML is becoming a base building block for many scientific solutions on built on quantum computing. There may be more framework or software tools available to build QML systems.
+
+## How to cite this talk
+
+Karthiganesh Durai, "QML - The next big thing", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Karthiganesh_Durai_qml_next_big_thing
 
 ## Transcript
 

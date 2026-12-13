@@ -1,6 +1,6 @@
 # Quantum Computing: Revolutionizing Network Management with AI
 
-A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Chaitanya Kadiyala](https://www.conf42.com/speaker_Chaitanya_Kadiyala) (Director Product Marketing @ Arm) and [Sadha Chilukoori](https://www.conf42.com/speaker_Sadha_Chilukoori) (Data Engineer - Marketing Decision Science @ Meta). Page: https://www.conf42.com/Quantum_Computing_2024_Chaitanya_Kadiyala_Sadha_Chilukoori_quantum_network_management
+A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Chaitanya Kadiyala](https://www.conf42.com/speaker_Chaitanya_Kadiyala) (Director Product Marketing @ Arm) and [Sadha Chilukoori](https://www.conf42.com/speaker_Sadha_Chilukoori) (Data Engineer - Marketing Decision Science @ Meta), June 27 2024. Page: https://www.conf42.com/Quantum_Computing_2024_Chaitanya_Kadiyala_Sadha_Chilukoori_quantum_network_management
 
 Video: https://www.youtube.com/watch?v=FVP-wFzJzA4
 
@@ -17,6 +17,10 @@ Unlock the future of network management with quantum computing! Discover how int
 - Quantum computing will be key in the world's future, providing competition power needed to tackle the most complex challenges. Businesses can expect improved network reliability and performance, reduce operational costs at a significant competitive advantage. While still in its early stages, quantum computing is rapidly advancing and its impact on network management is poised to be profiled.
 
 - The convergence of Bi and quantum computing is set to redefine the landscape of network management. Hwanda contributing promises to amplify these benefits and unlock new possibilities for network optimization, security, and innovation. By embracing these transformation to technologies, organizations can build intelligent, resilient, and future ready networks.
+
+## How to cite this talk
+
+Chaitanya Kadiyala and Sadha Chilukoori, "Quantum Computing: Revolutionizing Network Management with AI", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Chaitanya_Kadiyala_Sadha_Chilukoori_quantum_network_management
 
 ## Transcript
 

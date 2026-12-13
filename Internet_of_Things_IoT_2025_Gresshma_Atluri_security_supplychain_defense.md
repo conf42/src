@@ -1,12 +1,16 @@
 # IoT Supply Chain Security: Defending Connected Device Ecosystems from Cyberattacks
 
-A talk at [Conf42 Internet of Things (IoT) 2025](https://www.conf42.com/iot2025) by [Gresshma Atluri](https://www.conf42.com/speaker_Gresshma_Atluri) (Cybersecurity Risk Analyst). Page: https://www.conf42.com/Internet_of_Things_IoT_2025_Gresshma_Atluri_security_supplychain_defense
+A talk at [Conf42 Internet of Things (IoT) 2025](https://www.conf42.com/iot2025) by [Gresshma Atluri](https://www.conf42.com/speaker_Gresshma_Atluri) (Cybersecurity Risk Analyst), December 18 2025. Page: https://www.conf42.com/Internet_of_Things_IoT_2025_Gresshma_Atluri_security_supplychain_defense
 
 Video: https://www.youtube.com/watch?v=xXIjY2Bo2PM
 
 ## Abstract
 
 Learn proven strategies to defend IoT ecosystems from supply chain cyberattacks. Discover how hardware attestation, network segmentation, and behavioral analytics can reduce IoT security incidents by 60%+ based on real-world data
+
+## How to cite this talk
+
+Gresshma Atluri, "IoT Supply Chain Security: Defending Connected Device Ecosystems from Cyberattacks", Conf42 Internet of Things (IoT) 2025, December 18 2025. https://www.conf42.com/Internet_of_Things_IoT_2025_Gresshma_Atluri_security_supplychain_defense
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Beyond Better Prompts: Designing Reliable Prompt Engineering Workflows for Production AI
 
-A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Emmanuela Opurum](https://www.conf42.com/speaker_Emmanuela_Opurum) (Solutions Architect @ SoftNet Technologies). Page: https://www.conf42.com/Prompt_Engineering_2026_Emmanuela_Opurum_workflows_production_reliable
+A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Emmanuela Opurum](https://www.conf42.com/speaker_Emmanuela_Opurum) (Solutions Architect @ SoftNet Technologies), October 29 2026. Page: https://www.conf42.com/Prompt_Engineering_2026_Emmanuela_Opurum_workflows_production_reliable
 
 Video: https://www.youtube.com/watch?v=tgmh_ecPkh0
 
@@ -15,6 +15,10 @@ The talk will also cover common mistakes teams make when deploying prompt-driven
 Attendees will gain practical guidance on moving beyond isolated prompts and designing prompt engineering workflows that support scalable and maintainable AI applications.
 
 Whether you're experimenting with generative AI or deploying LLM-powered systems in production, this session provides practical lessons and architectural insights that can be applied immediately.
+
+## How to cite this talk
+
+Emmanuela Opurum, "Beyond Better Prompts: Designing Reliable Prompt Engineering Workflows for Production AI", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Emmanuela_Opurum_workflows_production_reliable
 
 ## Transcript
 

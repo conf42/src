@@ -1,6 +1,6 @@
 # Kubernetes monitoring - why it is difficult and how to improve it
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Aliaksandr Valialkin](https://www.conf42.com/speaker_Aliaksandr_Valialkin) (Founder & CTO @ VictoriaMetrics). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Aliaksandr_Valialkin_kubernetes_monitoring
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Aliaksandr Valialkin](https://www.conf42.com/speaker_Aliaksandr_Valialkin) (Founder & CTO @ VictoriaMetrics), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Aliaksandr_Valialkin_kubernetes_monitoring
 
 Video: https://www.youtube.com/watch?v=YvDKNpvom90
 
@@ -18,6 +18,10 @@ how modern monitoring solutions are designed specifically to address these chall
 - There is no established standards for metrics at the moment. Community and different companies try to invent own standard and promote them. This leads to big amounts of metrics in every application. This also leads to outdated dashboards for kubernetes Grafana. New entities like distributed traces needs to be invented.
 
 - Kubernetes increases complexity and metrics footprint of current monitoring solutions. Most complexities are active time series churn rate and huge volumes of metrics for each layer. Victoria Matrix believes there must be a standard for kubernete monitoring.
+
+## How to cite this talk
+
+Aliaksandr Valialkin, "Kubernetes monitoring - why it is difficult and how to improve it", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Aliaksandr_Valialkin_kubernetes_monitoring
 
 ## Transcript
 

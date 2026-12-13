@@ -1,12 +1,16 @@
 # Synthetic Data in AI: Enhancing Privacy, Efficiency, and Accuracy for Future-Ready Solutions
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Pradeep Kumar Vattumilli](https://www.conf42.com/speaker_Pradeep_Kumar_Vattumilli) (JNTU, Kakinada, Andhra Pradesh, India.). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Pradeep_Kumar_Vattumilli_synthetic_data_ai
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Pradeep Kumar Vattumilli](https://www.conf42.com/speaker_Pradeep_Kumar_Vattumilli) (JNTU, Kakinada, Andhra Pradesh, India.), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Pradeep_Kumar_Vattumilli_synthetic_data_ai
 
 Video: https://www.youtube.com/watch?v=7iXmBQ8E110
 
 ## Abstract
 
 Unlock the future of AI with synthetic data! Revolutionizing privacy, efficiency, and accuracy in industries like healthcare and autonomous vehicles. This game-changing tech cuts costs, speeds up development, and enhances AI models for tomorrow’s innovations.
+
+## How to cite this talk
+
+Pradeep Kumar Vattumilli, "Synthetic Data in AI: Enhancing Privacy, Efficiency, and Accuracy for Future-Ready Solutions", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Pradeep_Kumar_Vattumilli_synthetic_data_ai
 
 ## Transcript
 

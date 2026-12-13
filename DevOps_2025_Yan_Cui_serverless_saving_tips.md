@@ -1,6 +1,6 @@
 # Money-saving tips for the frugal serverless developer
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Yan Cui](https://www.conf42.com/speaker_Yan_Cui) (Developer Advocate @ Lumigo). Page: https://www.conf42.com/DevOps_2025_Yan_Cui_serverless_saving_tips
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Yan Cui](https://www.conf42.com/speaker_Yan_Cui) (Developer Advocate @ Lumigo), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Yan_Cui_serverless_saving_tips
 
 Video: https://www.youtube.com/watch?v=oiLPU2DwiDM
 
@@ -8,6 +8,10 @@ Video: https://www.youtube.com/watch?v=oiLPU2DwiDM
 
 Let's explore some common costly mistakes in AWS and serverless and learn actionable tips for cutting down waste and reducing your AWS bill.
 Whether you're looking to cut down on CloudWatch costs or improve cost-efficiency for your serverless application, we've got some helpful tips for you.
+
+## How to cite this talk
+
+Yan Cui, "Money-saving tips for the frugal serverless developer", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Yan_Cui_serverless_saving_tips
 
 ## Transcript
 

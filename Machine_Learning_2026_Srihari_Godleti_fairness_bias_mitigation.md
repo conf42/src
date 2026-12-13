@@ -1,12 +1,16 @@
 # Taming Data Skew in Production ML Pipelines: Practical Apache Spark Optimization Techniques
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Srihari Godleti](https://www.conf42.com/speaker_Srihari_Godleti) (Data/ML Engineering Leader @ Roku). Page: https://www.conf42.com/Machine_Learning_2026_Srihari_Godleti_fairness_bias_mitigation
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Srihari Godleti](https://www.conf42.com/speaker_Srihari_Godleti) (Data/ML Engineering Leader @ Roku), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Srihari_Godleti_fairness_bias_mitigation
 
 Video: https://www.youtube.com/watch?v=3v0HBn70M3Q
 
 ## Abstract
 
 Your ML models train slowly because of data skew, not bad code. Learn three proven Spark optimization techniques that cut pipeline times by 40% and reduce costs—battle-tested in production at scale.
+
+## How to cite this talk
+
+Srihari Godleti, "Taming Data Skew in Production ML Pipelines: Practical Apache Spark Optimization Techniques", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Srihari_Godleti_fairness_bias_mitigation
 
 ## Transcript
 

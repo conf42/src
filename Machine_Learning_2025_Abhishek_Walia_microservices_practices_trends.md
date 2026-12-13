@@ -1,12 +1,16 @@
 # Harnessing Microservices for Scalable, Fault-Tolerant ML Systems: Trends, Challenges & Best Practices
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Abhishek Walia](https://www.conf42.com/speaker_Abhishek_Walia) (Staff Customer Success Technical Architect @ Confluent). Page: https://www.conf42.com/Machine_Learning_2025_Abhishek_Walia_microservices_practices_trends
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Abhishek Walia](https://www.conf42.com/speaker_Abhishek_Walia) (Staff Customer Success Technical Architect @ Confluent), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Abhishek_Walia_microservices_practices_trends
 
 Video: https://www.youtube.com/watch?v=da5aC8aIJfc
 
 ## Abstract
 
 Unlock the power of microservices to create scalable, fault-tolerant ML systems! Learn strategies for resilient apps, tackle challenges like data consistency & performance overhead, and explore trends like AI-driven orchestration & serverless computing. Don’t miss out!
+
+## How to cite this talk
+
+Abhishek Walia, "Harnessing Microservices for Scalable, Fault-Tolerant ML Systems: Trends, Challenges & Best Practices", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Abhishek_Walia_microservices_practices_trends
 
 ## Transcript
 

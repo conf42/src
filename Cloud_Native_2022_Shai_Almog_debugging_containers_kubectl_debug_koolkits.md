@@ -1,6 +1,6 @@
 # Debugging at Scale in Production - Deep into your Containers with kubectl debug, KoolKits and Continuous Observability
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Shai Almog](https://www.conf42.com/speaker_Shai_Almog) (Developer Advocate @ Lightrun). Page: https://www.conf42.com/Cloud_Native_2022_Shai_Almog_debugging_containers_kubectl_debug_koolkits
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Shai Almog](https://www.conf42.com/speaker_Shai_Almog) (Developer Advocate @ Lightrun), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Shai_Almog_debugging_containers_kubectl_debug_koolkits
 
 Video: https://www.youtube.com/watch?v=eY4hyuaJEWI
 
@@ -31,6 +31,10 @@ This session will go back and forth between explanation slides and demonstration
 - The next thing I want to talk about is metrics. Here we can count the number of times a line of code was reached using a cluster. We also have a method duration, which tells us how long a method took to execute. All these measurements can be piped to stacksd and Prometheus.
 
 - Koolkits made Kubectl debug easier to use with preinstalled tools. Lightrun made keeps secure, readonly real time debugging at scale easy. If you have any questions, my email is listed were and I'll be happy to help.
+
+## How to cite this talk
+
+Shai Almog, "Debugging at Scale in Production - Deep into your Containers with kubectl debug, KoolKits and Continuous Observability", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Shai_Almog_debugging_containers_kubectl_debug_koolkits
 
 ## Transcript
 

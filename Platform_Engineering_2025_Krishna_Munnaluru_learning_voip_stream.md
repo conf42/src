@@ -1,12 +1,16 @@
 # Building Resilient Platform Infrastructure: Automated VoIP Monitoring with Stream-Processing and Machine Learning Integration
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Krishna Munnaluru](https://www.conf42.com/speaker_Krishna_Munnaluru) (Senior Principal Architect @ Oracle). Page: https://www.conf42.com/Platform_Engineering_2025_Krishna_Munnaluru_learning_voip_stream
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Krishna Munnaluru](https://www.conf42.com/speaker_Krishna_Munnaluru) (Senior Principal Architect @ Oracle), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Krishna_Munnaluru_learning_voip_stream
 
 Video: https://www.youtube.com/watch?v=dNldCVyG3g0
 
 ## Abstract
 
 Emphasizes the compelling metrics (75% faster fault detection, 35% cost savings) and promises production-ready architecture blueprints.
+
+## How to cite this talk
+
+Krishna Munnaluru, "Building Resilient Platform Infrastructure: Automated VoIP Monitoring with Stream-Processing and Machine Learning Integration", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Krishna_Munnaluru_learning_voip_stream
 
 ## Transcript
 

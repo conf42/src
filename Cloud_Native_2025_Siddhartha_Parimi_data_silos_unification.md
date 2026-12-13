@@ -1,12 +1,16 @@
 # Breaking Data Silos: How Lakehouse Architectures Are Transforming Exabyte-Scale Enterprise Data Management
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Siddhartha Parimi](https://www.conf42.com/speaker_Siddhartha_Parimi) (Product Manager @ Dell Technologies). Page: https://www.conf42.com/Cloud_Native_2025_Siddhartha_Parimi_data_silos_unification
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Siddhartha Parimi](https://www.conf42.com/speaker_Siddhartha_Parimi) (Product Manager @ Dell Technologies), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Siddhartha_Parimi_data_silos_unification
 
 Video: https://www.youtube.com/watch?v=Y6CDlq89kbM
 
 ## Abstract
 
 Struggling with data chaos? Learn how data lakehouse architectures unify data lakes & warehouses for better management. Explore Apache Iceberg, Delta Lake & Spark to cut costs, eliminate silos & enable real-time analytics. Future-proof your data—don’t miss this talk!
+
+## How to cite this talk
+
+Siddhartha Parimi, "Breaking Data Silos: How Lakehouse Architectures Are Transforming Exabyte-Scale Enterprise Data Management", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Siddhartha_Parimi_data_silos_unification
 
 ## Transcript
 

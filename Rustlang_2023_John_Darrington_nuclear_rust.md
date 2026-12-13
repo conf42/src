@@ -1,6 +1,6 @@
 # Nuclear Rust
 
-A talk at [Conf42 Rustlang 2023](https://www.conf42.com/rustlang2023) by [John Darrington](https://www.conf42.com/speaker_John_Darrington) (Lead Digital Systems Architect @ Idaho National Laboratory). Page: https://www.conf42.com/Rustlang_2023_John_Darrington_nuclear_rust
+A talk at [Conf42 Rustlang 2023](https://www.conf42.com/rustlang2023) by [John Darrington](https://www.conf42.com/speaker_John_Darrington) (Lead Digital Systems Architect @ Idaho National Laboratory), August 24 2023. Page: https://www.conf42.com/Rustlang_2023_John_Darrington_nuclear_rust
 
 Video: https://www.youtube.com/watch?v=LekPIu5h3QM
 
@@ -19,6 +19,10 @@ The operation and control of Nuclear Reactors is highly regulated and controlled
 - Rust has a steeper learning curve, but it has a lot of powerful features. The interop with other languages is excellent. Right now we are in a massive refactor of deep links where Rust is going to drive our new tabular and time series data support.
 
 - Drive your innovation. Have a game plan, but leave wiggle room for all the people that you have working for you working in rust to experiment and try their own things. Let them prototype early and quickly and often, and you'll be amazed about what you can develop with Rust.
+
+## How to cite this talk
+
+John Darrington, "Nuclear Rust", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_John_Darrington_nuclear_rust
 
 ## Transcript
 

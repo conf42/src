@@ -1,6 +1,6 @@
 # Threat Modelling in CI/CD environments
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Darren Richardson](https://www.conf42.com/speaker_Darren_Richardson) (Cloud Security Architect @ Eficode). Page: https://www.conf42.com/DevSecOps_2022_Darren_Richardson_threat_modelling_cicd_environments
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Darren Richardson](https://www.conf42.com/speaker_Darren_Richardson) (Cloud Security Architect @ Eficode), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Darren_Richardson_threat_modelling_cicd_environments
 
 Video: https://www.youtube.com/watch?v=Qki3nMIzcR4
 
@@ -27,6 +27,10 @@ Unfortunately, as STRIDE is from 1999, may contain references to Friends, Frasie
 - If you're able to spoof the domains or download the wrong tools, this would give you a lot of power inside the pipeline. Tampering obviously this is the build step, so any tampering could lead to corrupted software. Information disclosure here might be through reverse engineering the binaries or examining the images.
 
 - Stride, in my opinion, has been built to look externally. Most of those issues are problems with configuration or some kind of mishandling. Make sure you aim the threat model internally, too. As your service evolves, you continue to visit this threat modeling.
+
+## How to cite this talk
+
+Darren Richardson, "Threat Modelling in CI/CD environments", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Darren_Richardson_threat_modelling_cicd_environments
 
 ## Transcript
 

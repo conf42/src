@@ -1,12 +1,16 @@
 # Cross-Language Library Design: Lessons from Building JVM Data Connectors That Translate to Rust Crate Development
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Venkata Appalapuram](https://www.conf42.com/speaker_Venkata_Appalapuram) (Ritepros Inc). Page: https://www.conf42.com/Rustlang_2025_Venkata_Appalapuram_systems_architecture_ai
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Venkata Appalapuram](https://www.conf42.com/speaker_Venkata_Appalapuram) (Ritepros Inc), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Venkata_Appalapuram_systems_architecture_ai
 
 Video: https://www.youtube.com/watch?v=IXu91eoXL1I
 
 ## Abstract
 
 Battle-tested JVM patterns → Rust crate design! Learn how Capital One's production library architecture translates: provider interfaces→traits, error handling→Results. Bridge ecosystems & build better Rust libraries!
+
+## How to cite this talk
+
+Venkata Appalapuram, "Cross-Language Library Design: Lessons from Building JVM Data Connectors That Translate to Rust Crate Development", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Venkata_Appalapuram_systems_architecture_ai
 
 ## Transcript
 

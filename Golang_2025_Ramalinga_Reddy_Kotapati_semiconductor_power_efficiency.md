@@ -1,12 +1,16 @@
 # Unlocking the Future of Power Efficiency in Semiconductor Design with Backside Power Delivery
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Ramalinga Reddy Kotapati](https://www.conf42.com/speaker_Ramalinga_Reddy_Kotapati) (Technical Lead Physical Design Engineer @ Intel Corporation). Page: https://www.conf42.com/Golang_2025_Ramalinga_Reddy_Kotapati_semiconductor_power_efficiency
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Ramalinga Reddy Kotapati](https://www.conf42.com/speaker_Ramalinga_Reddy_Kotapati) (Technical Lead Physical Design Engineer @ Intel Corporation), April 3 2025. Page: https://www.conf42.com/Golang_2025_Ramalinga_Reddy_Kotapati_semiconductor_power_efficiency
 
 Video: https://www.youtube.com/watch?v=_rmxRErGpN4
 
 ## Abstract
 
 Backside Power Delivery Networks (BSPDN) are transforming semiconductor design! Discover how advanced nano-Through Silicon Vias (nTSVs) enhance performance, reduce power use, and unlock the future of high-performance computing, offering improved power efficiency and design flexibility.
+
+## How to cite this talk
+
+Ramalinga Reddy Kotapati, "Unlocking the Future of Power Efficiency in Semiconductor Design with Backside Power Delivery", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Ramalinga_Reddy_Kotapati_semiconductor_power_efficiency
 
 ## Transcript
 

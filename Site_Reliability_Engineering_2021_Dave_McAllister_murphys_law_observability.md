@@ -1,6 +1,6 @@
 # The Murphy's Laws of Observability
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Dave McAllister](https://www.conf42.com/speaker_Dave_McAllister) (Senior Technical Evangelist @ Splunk). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Dave_McAllister_murphys_law_observability
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Dave McAllister](https://www.conf42.com/speaker_Dave_McAllister) (Senior Technical Evangelist @ Splunk), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Dave_McAllister_murphys_law_observability
 
 Video: https://www.youtube.com/watch?v=qNL1mFxcoOA
 
@@ -36,6 +36,10 @@ We’ll look into examples of the laws in practice and highlight practices that 
 - Open telemetry covers traces, metrics, and is in the process of covering logs. The collector architecture allows us to tie those together. This means if you already got solutions in place, it's very easy to pull to an open telemetry without disrupting your current work.
 
 - Numbers are tools. They are not rules. Prediction is only as good as the data. Extrapolation is better closer to the point of contact. Make sure that your use of observability brings into the capability of sharing the data, not just a result.
+
+## How to cite this talk
+
+Dave McAllister, "The Murphy's Laws of Observability", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Dave_McAllister_murphys_law_observability
 
 ## Transcript
 

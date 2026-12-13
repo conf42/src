@@ -1,6 +1,6 @@
 # Introduction to Ansible for Network Engineers
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Jason Belk](https://www.conf42.com/speaker_Jason_Belk) (Senior Technical Advocate @ Cisco). Page: https://www.conf42.com/Cloud_Native_2022_Jason_Belk_ansible_network_engineers
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Jason Belk](https://www.conf42.com/speaker_Jason_Belk) (Senior Technical Advocate @ Cisco), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Jason_Belk_ansible_network_engineers
 
 Video: https://www.youtube.com/watch?v=AnX7sC01ut4
 
@@ -19,6 +19,10 @@ Ansible was originally designed for compute and cloud engineers, so this session
 - Ansible Playbook iOS XC configure interface using the cLI config yAML. Using the YAML format and it has just one device, sandbox iosxe recommended one, cisco. com. Now we're going to execute the ansible playbook that is going to configure those loopback interfaces.
 
 - All this code is going to be freely available on GitHub. And Cisco's learning certifications also has a lot of neat resources for you to help your network automation journey. Well, thanks a lot and I hope you really enjoyed this session.
+
+## How to cite this talk
+
+Jason Belk, "Introduction to Ansible for Network Engineers", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Jason_Belk_ansible_network_engineers
 
 ## Transcript
 

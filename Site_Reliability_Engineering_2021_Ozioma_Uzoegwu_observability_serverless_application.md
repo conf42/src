@@ -1,6 +1,6 @@
 # Observability in Serverless Application
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Ozioma Uzoegwu](https://www.conf42.com/speaker_Ozioma_Uzoegwu) (Solutions Architect @ AWS). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Ozioma_Uzoegwu_observability_serverless_application
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Ozioma Uzoegwu](https://www.conf42.com/speaker_Ozioma_Uzoegwu) (Solutions Architect @ AWS), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Ozioma_Uzoegwu_observability_serverless_application
 
 Video: https://www.youtube.com/watch?v=PVCsOPzpJgY
 
@@ -31,6 +31,10 @@ We will cover the key services and tools and how to implement observability at b
 -  AWS distlow for open telemetry, which you could use for collection. We've also got the Amazon managed service for Prometheus. And finally, Grafana is another popular open source project to help you to visualize your metrics.
 
 - Open telemetry is an open source project. It's basically an observability framework for your cloud native software. Customers can integrate open telemetry in their lambda function via one click deploys. Another tool you can use is the Lambda Power Tool to implement availability within your serverless application.
+
+## How to cite this talk
+
+Ozioma Uzoegwu, "Observability in Serverless Application", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Ozioma_Uzoegwu_observability_serverless_application
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Platform Engineering Meets SCM: Unified Policies, Access, and Automation Across Git Systems
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Vasdev Gullapalli](https://www.conf42.com/speaker_Vasdev_Gullapalli) (Senior Staff DevOps Engineer/Manager @ Qualcomm Inc). Page: https://www.conf42.com/Platform_Engineering_2025_Vasdev_Gullapalli_scm_git_policies
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Vasdev Gullapalli](https://www.conf42.com/speaker_Vasdev_Gullapalli) (Senior Staff DevOps Engineer/Manager @ Qualcomm Inc), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Vasdev_Gullapalli_scm_git_policies
 
 Video: https://www.youtube.com/watch?v=JjRDwRTinKo
 
 ## Abstract
 
 Managing GitHub, GitLab, and Gerrit for 50K+ engineers isn’t just infrastructure—it’s platform engineering. Learn how we unified access, security, and automation across SCMs to deliver scalable, developer-first experiences in a multi-Git world.
+
+## How to cite this talk
+
+Vasdev Gullapalli, "Platform Engineering Meets SCM: Unified Policies, Access, and Automation Across Git Systems", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Vasdev_Gullapalli_scm_git_policies
 
 ## Transcript
 

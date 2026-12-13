@@ -1,12 +1,16 @@
 # Scaling Enterprise Development with Cloud IDEs: Security and Performance at Scale
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Jayant Tyagi](https://www.conf42.com/speaker_Jayant_Tyagi) (Software Engineer @ Salesforce). Page: https://www.conf42.com/Platform_Engineering_2025_Jayant_Tyagi_development_ides_performance
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Jayant Tyagi](https://www.conf42.com/speaker_Jayant_Tyagi) (Software Engineer @ Salesforce), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Jayant_Tyagi_development_ides_performance
 
 Video: https://www.youtube.com/watch?v=d_QkKuPDuH0
 
 ## Abstract
 
 Learn how cloud IDEs and remote development environments can help businesses safely increase developer productivity. Discover practical methods to integrate with enterprise systems, expedite onboarding, and maximize performance, all without sacrificing velocity or control.
+
+## How to cite this talk
+
+Jayant Tyagi, "Scaling Enterprise Development with Cloud IDEs: Security and Performance at Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Jayant_Tyagi_development_ides_performance
 
 ## Transcript
 

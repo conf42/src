@@ -1,6 +1,6 @@
 # 10 Things That Can Go Wrong with ML Projects (and what you can do about it)
 
-A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Karl Weinmeister](https://www.conf42.com/speaker_Karl_Weinmeister) (Engineering Manager - Cloud/AI/ML @ Google). Page: https://www.conf42.com/Machine_Learning_2021_Karl_Weinmeister_10_Things_That_Go_Wrong_with_ML_Projects
+A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Karl Weinmeister](https://www.conf42.com/speaker_Karl_Weinmeister) (Engineering Manager - Cloud/AI/ML @ Google), July 29 2021. Page: https://www.conf42.com/Machine_Learning_2021_Karl_Weinmeister_10_Things_That_Go_Wrong_with_ML_Projects
 
 Video: https://www.youtube.com/watch?v=LiRMZSlBzW0
 
@@ -35,6 +35,10 @@ The good news is that there are solutions. Attendees will hear about best practi
 - On Google Cloud, we support explainability across multiple layers of the platform. From your notebook and model cards allow you to document your model. And explainable AI can tell you which features are driving the decisions.
 
 - Pipelines allow you to build a custom machine learning pipeline. Next issue, your model accuracy is drifting downward. Vertex model monitoring can help around detecting these issues. Finally, how do you handle spiky workloads that may result?
+
+## How to cite this talk
+
+Karl Weinmeister, "10 Things That Can Go Wrong with ML Projects (and what you can do about it)", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Karl_Weinmeister_10_Things_That_Go_Wrong_with_ML_Projects
 
 ## Transcript
 

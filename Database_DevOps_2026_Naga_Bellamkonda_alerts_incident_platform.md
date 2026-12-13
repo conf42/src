@@ -1,6 +1,6 @@
 # AI-Driven Database Tuning in DevOps: Real-World Lessons from Self-Optimizing Systems
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Naga Bellamkonda](https://www.conf42.com/speaker_Naga_Bellamkonda) (Sr.Database Adminstrator @ Gartner). Page: https://www.conf42.com/Database_DevOps_2026_Naga_Bellamkonda_alerts_incident_platform
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Naga Bellamkonda](https://www.conf42.com/speaker_Naga_Bellamkonda) (Sr.Database Adminstrator @ Gartner), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Naga_Bellamkonda_alerts_incident_platform
 
 Video: https://www.youtube.com/watch?v=ru5AFziYRrg
 
@@ -13,6 +13,10 @@ Drawing from production case studies across finance, e-commerce, and healthcare,
 The talk also covers architectural decisions, including how to safely deploy self-tuning mechanisms in live environments, ensure observability, and maintain control over automated changes. We will demonstrate an open-source toolkit that analyzes query logs in real time and evolves database configurations with minimal human intervention.
 
 This session provides actionable guidance for engineers and teams looking to integrate intelligent automation into their database DevOps workflows while avoiding common pitfalls.
+
+## How to cite this talk
+
+Naga Bellamkonda, "AI-Driven Database Tuning in DevOps: Real-World Lessons from Self-Optimizing Systems", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Naga_Bellamkonda_alerts_incident_platform
 
 ## Transcript
 

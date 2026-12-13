@@ -1,12 +1,16 @@
 # Machine Learning at the Edge: Maximizing ROI Through Distributed Computing and Multi-Cloud Integration
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Ravi Kumar Amaresam](https://www.conf42.com/speaker_Ravi_Kumar_Amaresam) (Senior Lead Software Engineer @ Minisoft Technologies). Page: https://www.conf42.com/Machine_Learning_2025_Ravi_Kumar_Amaresam_computing_edge_roi
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Ravi Kumar Amaresam](https://www.conf42.com/speaker_Ravi_Kumar_Amaresam) (Senior Lead Software Engineer @ Minisoft Technologies), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Ravi_Kumar_Amaresam_computing_edge_roi
 
 Video: https://www.youtube.com/watch?v=iZSgjnw36ME
 
 ## Abstract
 
 Discover how leading organizations achieve 70% faster insights and 40% cost savings by strategically deploying ML across edge devices and multi-cloud environments. Learn practical frameworks for optimizing model placement and turning theoretical advantages into measurable ROI.
+
+## How to cite this talk
+
+Ravi Kumar Amaresam, "Machine Learning at the Edge: Maximizing ROI Through Distributed Computing and Multi-Cloud Integration", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Ravi_Kumar_Amaresam_computing_edge_roi
 
 ## Transcript
 

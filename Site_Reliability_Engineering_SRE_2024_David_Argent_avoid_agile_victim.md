@@ -1,6 +1,6 @@
 # How to Avoid Being an Agile Victim
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [David Argent](https://www.conf42.com/speaker_David_Argent) (Senior SRE @ Salesforce). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_David_Argent_avoid_agile_victim
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [David Argent](https://www.conf42.com/speaker_David_Argent) (Senior SRE @ Salesforce), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_David_Argent_avoid_agile_victim
 
 Video: https://www.youtube.com/watch?v=_eWEfXOs51M
 
@@ -29,6 +29,10 @@ Agile's planning cycles can easily emphasize short-term deliverables at the expe
 - Even in agile, planning is necessary. But this isn't the same as waterfall. Code is not your only deliverable online services really are more than just code. Integrate non code deliverables into your planning and execution cycles.
 
 - Dave Argent: My email is dargentmail. com. I work at salesforce. I also have a LinkedIn. I believe I'm the only David Argent out there. And again, thank you everyone.
+
+## How to cite this talk
+
+David Argent, "How to Avoid Being an Agile Victim", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_David_Argent_avoid_agile_victim
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Your System Is Resilient. Is Your Organization?
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Ruby Agarwal](https://www.conf42.com/speaker_Ruby_Agarwal) (VP of Engineering @ Avaya). Page: https://www.conf42.com/Chaos_Engineering_2026_Ruby_Agarwal_resilient_organization_system
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Ruby Agarwal](https://www.conf42.com/speaker_Ruby_Agarwal) (VP of Engineering @ Avaya), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Ruby_Agarwal_resilient_organization_system
 
 Video: https://www.youtube.com/watch?v=vZEjCVR98Gc
 
@@ -17,6 +17,10 @@ This session explores resilience at that boundary between technical degradation 
 Chaos engineering is designed to expose assumptions before production does.
 
 One of the most important assumptions to test is whether the organization can act while there is still time.
+
+## How to cite this talk
+
+Ruby Agarwal, "Your System Is Resilient. Is Your Organization?", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Ruby_Agarwal_resilient_organization_system
 
 ## Transcript
 

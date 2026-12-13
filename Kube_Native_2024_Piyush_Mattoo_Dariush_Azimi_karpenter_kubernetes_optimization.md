@@ -1,6 +1,6 @@
 # The Frugal k8s Engineer: Strategies for Amazon EKS
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Piyush Mattoo](https://www.conf42.com/speaker_Piyush_Mattoo) (Senior Solutions Architect @ AWS) and [Dariush Azimi](https://www.conf42.com/speaker_Dariush_Azimi) (Senior Solutions Architect @ AWS). Page: https://www.conf42.com/Kube_Native_2024_Piyush_Mattoo_Dariush_Azimi_karpenter_kubernetes_optimization
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Piyush Mattoo](https://www.conf42.com/speaker_Piyush_Mattoo) (Senior Solutions Architect @ AWS) and [Dariush Azimi](https://www.conf42.com/speaker_Dariush_Azimi) (Senior Solutions Architect @ AWS), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Piyush_Mattoo_Dariush_Azimi_karpenter_kubernetes_optimization
 
 Video: https://www.youtube.com/watch?v=YeWxAjUFHQ8
 
@@ -15,6 +15,10 @@ Viewers will gain insights into:
 - Using Spot Instances and Reserved Instances to Reduce Compute Costs
 - Best Practices for Storage and Networking Cost Optimization 
 - Monitoring and Controlling Costs with AWS Cost Explorer and Third-Party Tools
+
+## How to cite this talk
+
+Piyush Mattoo and Dariush Azimi, "The Frugal k8s Engineer: Strategies for Amazon EKS", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Piyush_Mattoo_Dariush_Azimi_karpenter_kubernetes_optimization
 
 ## Transcript
 

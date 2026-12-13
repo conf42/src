@@ -1,6 +1,6 @@
 # The Art & Science of AB Test Development
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Bill Coloe](https://www.conf42.com/speaker_Bill_Coloe) (Front End Optimization Engineer @ Lovevery). Page: https://www.conf42.com/JavaScript_2021_Bill_Coloe_Art_Science_AB_Test_Development
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Bill Coloe](https://www.conf42.com/speaker_Bill_Coloe) (Front End Optimization Engineer @ Lovevery), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Bill_Coloe_Art_Science_AB_Test_Development
 
 Video: https://www.youtube.com/watch?v=uev8MdVZj_o
 
@@ -46,6 +46,10 @@ In this talk, I'll chat about:
 - Software development has leaned heavily on architecture analogies. Experimentation, however, is the art of building sandcastles. What we're doing here is we want to make quick, iterative experiments. velocity is key.
 
 - A B test development is a separate work stream from your regular sites development. Avoid concurrent tests on the same page. Small iterative changes are usually best. Having enough traffic for your test to reach a statistical significance is important.
+
+## How to cite this talk
+
+Bill Coloe, "The Art & Science of AB Test Development", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Bill_Coloe_Art_Science_AB_Test_Development
 
 ## Transcript
 

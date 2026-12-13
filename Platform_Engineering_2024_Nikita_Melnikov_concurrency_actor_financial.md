@@ -1,12 +1,16 @@
 # Effortless Concurrency: Leveraging the Actor Model in Financial Transaction Systems
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Nikita Melnikov](https://www.conf42.com/speaker_Nikita_Melnikov) (VP of Engineering @ Atlantic Money). Page: https://www.conf42.com/Platform_Engineering_2024_Nikita_Melnikov_concurrency_actor_financial
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Nikita Melnikov](https://www.conf42.com/speaker_Nikita_Melnikov) (VP of Engineering @ Atlantic Money), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Nikita_Melnikov_concurrency_actor_financial
 
 Video: https://www.youtube.com/watch?v=F7P_NuoFYsk
 
 ## Abstract
 
 Discover how our startup leverages the Actor model with Golang and Kafka to revolutionize financial transaction processing. Dive into real-world applications and learn how to simplify and scale systems effortlessly, proving that the best concurrency is no concurrency.
+
+## How to cite this talk
+
+Nikita Melnikov, "Effortless Concurrency: Leveraging the Actor Model in Financial Transaction Systems", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Nikita_Melnikov_concurrency_actor_financial
 
 ## Transcript
 

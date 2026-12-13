@@ -1,12 +1,16 @@
 # AI-Ready EDI 837 Validation: Automating Claims with Modular JS Frameworks
 
-A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Nachi Gudipudi](https://www.conf42.com/speaker_Nachi_Gudipudi) (Principal Software Data Engineer @ Inovalon). Page: https://www.conf42.com/JavaScript_2025_Nachi_Gudipudi_edi_validation_automating
+A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Nachi Gudipudi](https://www.conf42.com/speaker_Nachi_Gudipudi) (Principal Software Data Engineer @ Inovalon), October 30 2025. Page: https://www.conf42.com/JavaScript_2025_Nachi_Gudipudi_edi_validation_automating
 
 Video: https://www.youtube.com/watch?v=5HmkGbF74qE
 
 ## Abstract
 
 Discover how modern JavaScript frameworks are revolutionizing healthcare claims! Learn to automate EDI 837 validation, boost accuracy, and build AI-ready systems that cut costs, reduce errors, and future-proof revenue ops—all in one powerful session.
+
+## How to cite this talk
+
+Nachi Gudipudi, "AI-Ready EDI 837 Validation: Automating Claims with Modular JS Frameworks", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Nachi_Gudipudi_edi_validation_automating
 
 ## Transcript
 

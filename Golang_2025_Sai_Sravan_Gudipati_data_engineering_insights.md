@@ -1,12 +1,16 @@
 # Optimizing Cloud Data Engineering with Golang: Scaling, Cost Efficiency, and Real-Time Insights
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Sai Sravan Gudipati](https://www.conf42.com/speaker_Sai_Sravan_Gudipati). Page: https://www.conf42.com/Golang_2025_Sai_Sravan_Gudipati_data_engineering_insights
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Sai Sravan Gudipati](https://www.conf42.com/speaker_Sai_Sravan_Gudipati), April 3 2025. Page: https://www.conf42.com/Golang_2025_Sai_Sravan_Gudipati_data_engineering_insights
 
 Video: https://www.youtube.com/watch?v=BF31rUJozl0
 
 ## Abstract
 
 Discover how leveraging Golang's performance boosts scalability, reduces costs, and powers real-time analytics. Learn how cloud technologies, from IaC to MLOps and edge computing, are revolutionizing data management for unmatched efficiency and innovation.
+
+## How to cite this talk
+
+Sai Sravan Gudipati, "Optimizing Cloud Data Engineering with Golang: Scaling, Cost Efficiency, and Real-Time Insights", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Sai_Sravan_Gudipati_data_engineering_insights
 
 ## Transcript
 

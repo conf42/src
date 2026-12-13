@@ -1,6 +1,6 @@
 # Data Integration Mastery: How Tool Proficiency Drives Higher Career Outcomes in Modern Data Engineering
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sudhakar Guduri](https://www.conf42.com/speaker_Sudhakar_Guduri) (Senior ETL Data Quality Engineer @ Jawaharlal Nehru Technological University). Page: https://www.conf42.com/Machine_Learning_2025_Sudhakar_Guduri_data_integration_mastery
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sudhakar Guduri](https://www.conf42.com/speaker_Sudhakar_Guduri) (Senior ETL Data Quality Engineer @ Jawaharlal Nehru Technological University), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Sudhakar_Guduri_data_integration_mastery
 
 Video: https://www.youtube.com/watch?v=yjOCNXwWCGg
 
@@ -11,6 +11,10 @@ This presentation provides a strategic roadmap for developing expertise across t
 We'll dissect the critical capabilities that deliver maximum ROI: advanced ETL processes that reduce integration time, data quality management frameworks that decrease error rates, and workflow automation techniques that improve productivity according to our industry benchmarking study.
 Attendees will gain practical insights through real-world case studies demonstrating how tool mastery directly correlates with project success - including a fintech implementation that reduced integration costs annually and a healthcare solution that accelerated data processing.
 The session concludes with a structured learning framework that has helped professionals transition from novice to expert across multiple platforms within months, focusing on high-impact skills that deliver immediate career value. Participants will leave with actionable strategies for navigating the complex data integration ecosystem and positioning themselves at the forefront of this high-growth field.
+
+## How to cite this talk
+
+Sudhakar Guduri, "Data Integration Mastery: How Tool Proficiency Drives Higher Career Outcomes in Modern Data Engineering", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sudhakar_Guduri_data_integration_mastery
 
 ## Transcript
 

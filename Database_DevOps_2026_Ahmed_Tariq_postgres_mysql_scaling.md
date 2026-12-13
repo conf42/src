@@ -1,6 +1,6 @@
 # Schema Migrations in CI/CD: When AI Helps, When It Hurts, and How to Tell the Difference
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Ahmed Tariq](https://www.conf42.com/speaker_Ahmed_Tariq) (Cloud DevOps Engineer). Page: https://www.conf42.com/Database_DevOps_2026_Ahmed_Tariq_postgres_mysql_scaling
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Ahmed Tariq](https://www.conf42.com/speaker_Ahmed_Tariq) (Cloud DevOps Engineer), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Ahmed_Tariq_postgres_mysql_scaling
 
 Video: https://www.youtube.com/watch?v=dFUmB4zZnp4
 
@@ -15,6 +15,10 @@ I'll also be direct about where AI breaks down. Hallucinated database syntax, li
 The framework, three axes for scoring any migration workflow on blast radius, reversibility, and human-in-loop requirement, gives engineers a defensible way to decide where automation and AI belong in their pipeline, and where they don't.
 
 Attendees leave with concrete CI/CD patterns they can adopt next sprint, the specific failure modes to design around, and a practical decision rule for keeping engineering judgement in control of production data.
+
+## How to cite this talk
+
+Ahmed Tariq, "Schema Migrations in CI/CD: When AI Helps, When It Hurts, and How to Tell the Difference", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Ahmed_Tariq_postgres_mysql_scaling
 
 ## Transcript
 

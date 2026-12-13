@@ -1,6 +1,6 @@
 # Deserializing Python objects in Go with GoPickle
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Marco Nicola](https://www.conf42.com/speaker_Marco_Nicola) (Software Developer @ EXOP). Page: https://www.conf42.com/Golang_2021_Marco_Nicola_deserializing_python_objects_with_GoPickle
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Marco Nicola](https://www.conf42.com/speaker_Marco_Nicola) (Software Developer @ EXOP), June 24 2021. Page: https://www.conf42.com/Golang_2021_Marco_Nicola_deserializing_python_objects_with_GoPickle
 
 Video: https://www.youtube.com/watch?v=dm8cyB2k32g
 
@@ -23,6 +23,10 @@ I'll also show you some examples of pickle serialization in the wild, and a prac
 - The Gopickle library is a library for loading pythonista data serialized with the Pico module. It turns out that mapping basic data types from Python to Go was a fairly easy process. The main goal was to quickly have a working implementation of the whole unpickling machine.
 
 - In go the plan is to somehow emulate the greeter class and objects here in go. A fairly natural way to port in go the original Pythonista Greeter class. Of course, in go we don't even have the object oriented concept of classes. So we somehow had to emulate that as well.
+
+## How to cite this talk
+
+Marco Nicola, "Deserializing Python objects in Go with GoPickle", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Marco_Nicola_deserializing_python_objects_with_GoPickle
 
 ## Transcript
 

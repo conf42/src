@@ -1,12 +1,16 @@
 # System-Level Experimentation at Scale: Pricing, Supply, A/B and Switchback Testing in FoodTech
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Sergei Nasibian](https://www.conf42.com/speaker_Sergei_Nasibian) (Quantitative Strategist @ Rothesay). Page: https://www.conf42.com/Machine_Learning_2026_Sergei_Nasibian_knowledge_graphs_reasoning
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Sergei Nasibian](https://www.conf42.com/speaker_Sergei_Nasibian) (Quantitative Strategist @ Rothesay), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Sergei_Nasibian_knowledge_graphs_reasoning
 
 Video: https://www.youtube.com/watch?v=iDFQ9bEu9Yo
 
 ## Abstract
 
 Traditional A/B tests often fail in complex platforms when interventions like dynamic pricing affect the entire ecosystem, causing supply constraints and cross-user effects. Sergei Nasibian will introduce Switchback testing, a time-based alternative to user-level randomization that enables reliable system-level experimentation. Using real-world FoodTech examples, he will show how this framework optimizes metrics like Cost Per Order, courier efficiency, and order growth while aligning with operations and growth strategy.
+
+## How to cite this talk
+
+Sergei Nasibian, "System-Level Experimentation at Scale: Pricing, Supply, A/B and Switchback Testing in FoodTech", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Sergei_Nasibian_knowledge_graphs_reasoning
 
 ## Transcript
 

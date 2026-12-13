@@ -1,6 +1,6 @@
 # Intro to Solid.js for React Developers (or anyone else)
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Travis Waith-Mair](https://www.conf42.com/speaker_Travis_WaithMair) (Senior Software Engineer @ Plex). Page: https://www.conf42.com/JavaScript_2022_Travis_WaithMair_solidjs_react
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Travis Waith-Mair](https://www.conf42.com/speaker_Travis_WaithMair) (Senior Software Engineer @ Plex), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Travis_WaithMair_solidjs_react
 
 Video: https://www.youtube.com/watch?v=cEbEYSN8o1U
 
@@ -15,6 +15,10 @@ Solid.js has an API that feels very familiar to React developers, but under the 
 - Don't return early in solidjs components. What you want to use instead are control flow components to help us do the things that we normally would have done otherwise in react without breaking reactivity. SolidJs has its own linter for reactJsdools.
 
 - Travis Waithmair: Great place to learn all about Solidjs is solidjs. com. The tutorial goes through all the basics. There is also a playground where you can play around with the reactivity. It's a fantastic community of developers who support each other.
+
+## How to cite this talk
+
+Travis Waith-Mair, "Intro to Solid.js for React Developers (or anyone else)", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Travis_WaithMair_solidjs_react
 
 ## Transcript
 

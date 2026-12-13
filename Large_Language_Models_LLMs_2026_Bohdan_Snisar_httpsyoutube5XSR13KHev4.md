@@ -1,6 +1,6 @@
 # Voice Agents That Think While They Talk: From STT–LLM–TTS Pipelines to Realtime Parallel Reasoning
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Bohdan Snisar](https://www.conf42.com/speaker_Bohdan_Snisar) (Founding engineer @ Solea AI). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Bohdan_Snisar_httpsyoutube5XSR13KHev4
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Bohdan Snisar](https://www.conf42.com/speaker_Bohdan_Snisar) (Founding engineer @ Solea AI), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Bohdan_Snisar_httpsyoutube5XSR13KHev4
 
 Video: https://www.youtube.com/watch?v=5XSR13KHev4
 
@@ -13,6 +13,10 @@ This talk builds a production voice pipeline layer by layer — from naive chain
 We then extend LTS from one Thinker into a multi-agent sidecar architecture. Standard LLM patterns — intent classification, retrieval, policy checking, tool planning, and evaluation — run as parallel sidecars over the live transcript stream. A reducer merges their outputs, resolves conflicts, and predicts the next action, producing one compact state object for the voice agent.
 
 The user hears one agent. Internally, multiple LLM workflows reason in parallel while the conversation unfolds.
+
+## How to cite this talk
+
+Bohdan Snisar, "Voice Agents That Think While They Talk: From STT–LLM–TTS Pipelines to Realtime Parallel Reasoning", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Bohdan_Snisar_httpsyoutube5XSR13KHev4
 
 ## Transcript
 

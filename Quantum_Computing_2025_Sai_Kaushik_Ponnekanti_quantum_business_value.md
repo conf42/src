@@ -1,12 +1,16 @@
 # Quantum Advantage: Unlocking Business Value from Quantum Computing in the NISQ Era
 
-A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Sai Kaushik Ponnekanti](https://www.conf42.com/speaker_Sai_Kaushik_Ponnekanti) (Software Engineer @ Meta). Page: https://www.conf42.com/Quantum_Computing_2025_Sai_Kaushik_Ponnekanti_quantum_business_value
+A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Sai Kaushik Ponnekanti](https://www.conf42.com/speaker_Sai_Kaushik_Ponnekanti) (Software Engineer @ Meta), June 19 2025. Page: https://www.conf42.com/Quantum_Computing_2025_Sai_Kaushik_Ponnekanti_quantum_business_value
 
 Video: https://www.youtube.com/watch?v=TsX2D5U1iiY
 
 ## Abstract
 
 Quantum advantage isn't coming—it's here! Discover how today's noisy quantum computers are delivering 20-30% business gains across finance, pharma, and logistics. Get actionable implementation strategies your competitors don't have yet.
+
+## How to cite this talk
+
+Sai Kaushik Ponnekanti, "Quantum Advantage: Unlocking Business Value from Quantum Computing in the NISQ Era", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Sai_Kaushik_Ponnekanti_quantum_business_value
 
 ## Transcript
 

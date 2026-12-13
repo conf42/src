@@ -1,6 +1,6 @@
 # Have your head in the clouds while keeping your feet firmly on the ground
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Radoslaw Piliszek](https://www.conf42.com/speaker_Radoslaw_Piliszek) (SysAdmin & Programmer @ 7bulls.com). Page: https://www.conf42.com/DevOps_2023_Radoslaw_Piliszek_head_in_the_clouds_feet_firmly_on_the_ground
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Radoslaw Piliszek](https://www.conf42.com/speaker_Radoslaw_Piliszek) (SysAdmin & Programmer @ 7bulls.com), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Radoslaw_Piliszek_head_in_the_clouds_feet_firmly_on_the_ground
 
 Video: https://www.youtube.com/watch?v=MciOBgMySns
 
@@ -36,6 +36,10 @@ The talk will shed light on the goals of the NebulOus project and its approach t
 - Nebulous will be developed in open and it will be offered as open source software. The development platform is yet to be discussed again. The open call that I mentioned earlier is that we have this amount of euro in the fund for nine grants and this open call will open in 2024.
 
 - On all the sites of the site of the public cloud, the private cloud, and also the edge fog nodes, we consider that there will be another local Kubernetes cluster that will be somehow federated with the main cluster. Furthermore, we are discussing considering various elements of fault tolerance.
+
+## How to cite this talk
+
+Radoslaw Piliszek, "Have your head in the clouds while keeping your feet firmly on the ground", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Radoslaw_Piliszek_head_in_the_clouds_feet_firmly_on_the_ground
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Applied Security: Crafting Secure and Resilient Distributed Systems using Chaos Engineering
 
-A talk at [Conf42 Site Reliability Engineering 2020](https://www.conf42.com/sre2020) by [Aaron Rinehart](https://www.conf42.com/speaker_Aaron_Rinehart) (CTO @ Verica) and [Jamie Dicken](https://www.conf42.com/speaker_Jamie_Dicken) (Manager of Security Engineering @ Cardinal Health). Page: https://www.conf42.com/Site_Reliability_Engineering_2020_Aaron_Rinehart_Jamie_Dicken_applied_security_resilient_distributed
+A talk at [Conf42 Site Reliability Engineering 2020](https://www.conf42.com/sre2020) by [Aaron Rinehart](https://www.conf42.com/speaker_Aaron_Rinehart) (CTO @ Verica) and [Jamie Dicken](https://www.conf42.com/speaker_Jamie_Dicken) (Manager of Security Engineering @ Cardinal Health), August 27 2020. Page: https://www.conf42.com/Site_Reliability_Engineering_2020_Aaron_Rinehart_Jamie_Dicken_applied_security_resilient_distributed
 
 Video: https://www.youtube.com/watch?v=Sb7T997maRw
 
@@ -29,6 +29,10 @@ In this session Jamie and Aaron will introduce a new concept known as Security C
 - Cardinal Health began its security chaos engineering journey in the summer of last year. The name comes from bringing continuous verification and validation to Cardinal health. The process includes five steps to identify technical security gaps.
 
 - O'Reilly report coming later this year about the discipline. Security chaos engineering is about testing your own systems. You can practice this on a system that's either a giant monolith or that's radically distributed with tons of microservices. Once you understand security chaos engineering, it's really possible to start.
+
+## How to cite this talk
+
+Aaron Rinehart and Jamie Dicken, "Applied Security: Crafting Secure and Resilient Distributed Systems using Chaos Engineering", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Aaron_Rinehart_Jamie_Dicken_applied_security_resilient_distributed
 
 ## Transcript
 

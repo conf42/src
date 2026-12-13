@@ -1,6 +1,6 @@
 # Using Rust for Numerical Applications
 
-A talk at [Conf42 Rustlang 2023](https://www.conf42.com/rustlang2023) by [Felipe Zapata](https://www.conf42.com/speaker_Felipe_Zapata) (Software Engineer @ Altas Technologies). Page: https://www.conf42.com/Rustlang_2023_Felipe_Zapata_numerical_applications
+A talk at [Conf42 Rustlang 2023](https://www.conf42.com/rustlang2023) by [Felipe Zapata](https://www.conf42.com/speaker_Felipe_Zapata) (Software Engineer @ Altas Technologies), August 24 2023. Page: https://www.conf42.com/Rustlang_2023_Felipe_Zapata_numerical_applications
 
 Video: https://www.youtube.com/watch?v=4MKQmnfWAzs
 
@@ -28,6 +28,10 @@ In this talk we will explore the world of Rust for numerical applications and it
 - Some libraries that are using every day are fantastic for numerical applications. They are used for array manipulation, statistics, linear algebra, for array. With that I think that I have covered some of the perks that I consider in Amus Health for the medical applications.
 
 - Most of the numerical algorithms are going to be implemented in Python. Materin is a tool that facilitates the creation of python models that wrap ras code. By exposing our APIs, our libraries to the Python community, we're going to accelerate calculations. I think this is a win, a win situation for us and python communities.
+
+## How to cite this talk
+
+Felipe Zapata, "Using Rust for Numerical Applications", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Felipe_Zapata_numerical_applications
 
 ## Transcript
 

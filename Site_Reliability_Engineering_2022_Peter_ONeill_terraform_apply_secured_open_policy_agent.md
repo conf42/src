@@ -1,6 +1,6 @@
 # Terraform apply secured by Open Policy Agent
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Peter ONeill](https://www.conf42.com/speaker_Peter_ONeill) (Community Advocate @ Styra). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Peter_ONeill_terraform_apply_secured_open_policy_agent
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Peter ONeill](https://www.conf42.com/speaker_Peter_ONeill) (Community Advocate @ Styra), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Peter_ONeill_terraform_apply_secured_open_policy_agent
 
 Video: https://www.youtube.com/watch?v=bRyDk5IFB2Q
 
@@ -23,6 +23,10 @@ Implementing policy can be challenging, but it doesn’t have to be. OPA comes p
 - How to do some organizations on a terraform manifest file using OPA. First test case we're going to create 16 resources or 16 instances. The first one will fail. The second one will pass based on the policy that we have.
 
 - In the slideshow you'll see a couple of links here to help you get started with OPA. Using the OPA exec command, using another tool that you could use. Also have an integration with AWS cloudformation hooks if you are an AWS shop. So with that, say thank you for joining and I look forward to connecting with everyone.
+
+## How to cite this talk
+
+Peter ONeill, "Terraform apply secured by Open Policy Agent", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Peter_ONeill_terraform_apply_secured_open_policy_agent
 
 ## Transcript
 

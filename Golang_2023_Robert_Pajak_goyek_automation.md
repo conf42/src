@@ -1,6 +1,6 @@
 # goyek - using Go for automation
 
-A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Robert Pajak](https://www.conf42.com/speaker_Robert_Pajak) (Senior Software Engineer @ Splunk). Page: https://www.conf42.com/Golang_2023_Robert_Pajak_goyek_automation
+A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Robert Pajak](https://www.conf42.com/speaker_Robert_Pajak) (Senior Software Engineer @ Splunk), April 20 2023. Page: https://www.conf42.com/Golang_2023_Robert_Pajak_goyek_automation
 
 Video: https://www.youtube.com/watch?v=g6l7gbrmObo
 
@@ -15,6 +15,10 @@ Are you tired of using Bash and Makefiles for automation? How about using Go ins
 - Make file is the facto standard for automating builds in go. I wanted to explore the possibility of creating build pipelines in Go. Mage is a makerake like tool using go. You write plain old goat functions and Mage automatically uses them as make file write runnable targets.
 
 - Goyek is a tool that lets you build applications using Go. It can be used to create reusable, customizable, build pipelines. It logging the execution and logging and using error to report a problem. Easy to debug and develop like regular boring go code.
+
+## How to cite this talk
+
+Robert Pajak, "goyek - using Go for automation", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Robert_Pajak_goyek_automation
 
 ## Transcript
 

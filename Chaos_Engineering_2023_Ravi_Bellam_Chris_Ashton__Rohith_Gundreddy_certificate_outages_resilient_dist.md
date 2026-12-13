@@ -1,6 +1,6 @@
 # How Microsoft Shift left using Chaos Engineering practices to prevent outages and improve services quality?
 
-A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Ravi Bellam, Chris Ashton & Rohith Gundreddy](https://www.conf42.com/speaker_Ravi_Bellam_Chris_Ashton__Rohith_Gundreddy). Page: https://www.conf42.com/Chaos_Engineering_2023_Ravi_Bellam_Chris_Ashton__Rohith_Gundreddy_certificate_outages_resilient_dist
+A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Ravi Bellam, Chris Ashton & Rohith Gundreddy](https://www.conf42.com/speaker_Ravi_Bellam_Chris_Ashton__Rohith_Gundreddy), February 16 2023. Page: https://www.conf42.com/Chaos_Engineering_2023_Ravi_Bellam_Chris_Ashton__Rohith_Gundreddy_certificate_outages_resilient_dist
 
 Video: https://www.youtube.com/watch?v=4ZClzWwNbhM
 
@@ -21,6 +21,10 @@ Reach out to [Ravi Bellam](https://www.linkedin.com/in/ravi-teja-71819946), [Chr
 - Rohit Gundadi: The expected outages of investing in chaos engineering are twofold. First, to enhance the customer experience by accelerating the delivery of top quality features. Second, to continuously test chaos scenarios across the entire application stack. By following these steps, we were able to implement chaos engineering in a methodical and controlled way.
 
 - We have developed some nominal and disaster scenario standards. These standards are stack specific but we have tested combination of these stacks. By incorporating technology and processes with standards and nominal disaster scenarios, we have initiated a journey of continuous verification of our services secrets and reliability resiliency.
+
+## How to cite this talk
+
+Ravi Bellam, Chris Ashton & Rohith Gundreddy, "How Microsoft Shift left using Chaos Engineering practices to prevent outages and improve services quality?", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Ravi_Bellam_Chris_Ashton__Rohith_Gundreddy_certificate_outages_resilient_dist
 
 ## Transcript
 

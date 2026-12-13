@@ -1,6 +1,6 @@
 # Journey towards Secure Architecture in the Cloud
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Vandana Verma](https://www.conf42.com/speaker_Vandana_Verma) (Security Architect @ IBM). Page: https://www.conf42.com/Cloud_Native_2021_Vandana_Verma_secure_architecture
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Vandana Verma](https://www.conf42.com/speaker_Vandana_Verma) (Security Architect @ IBM), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Vandana_Verma_secure_architecture
 
 Video: https://www.youtube.com/watch?v=7qNlwtiY43I
 
@@ -33,6 +33,10 @@ This talk will cover the following aspects around Cloud Services.
 - In public cloud, there is a shared responsibility model wherein how cloud security provider and we are going to manage it and security for things like data classification, network controls, physical security and whatnot. Making cloud security more important than ever.
 
 - Casp is cloud access security broker which can be there at cloud edge. Another thing would be data user behavior and activity monitoring within and across the authorized and unauthorized SaaS cloud providers. Building a security in the cloud is not an easy task, but not a difficult task.
+
+## How to cite this talk
+
+Vandana Verma, "Journey towards Secure Architecture in the Cloud", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Vandana_Verma_secure_architecture
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Memory Management in Go: The good, the bad and the ugly
 
-A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Liam Conroy Hampton](https://www.conf42.com/speaker_Liam_Conroy_Hampton) (Senior Regional Cloud Advocate @ Microsoft). Page: https://www.conf42.com/Golang_2023_Liam_Conroy_Hampton_memory_management
+A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Liam Conroy Hampton](https://www.conf42.com/speaker_Liam_Conroy_Hampton) (Senior Regional Cloud Advocate @ Microsoft), April 20 2023. Page: https://www.conf42.com/Golang_2023_Liam_Conroy_Hampton_memory_management
 
 Video: https://www.youtube.com/watch?v=xDrvwMK9BmQ
 
@@ -27,6 +27,10 @@ Memory management will always be a contention point for certain projects when wo
 - In vs code, we can see how much memory is being used in our programs. We can see leaky function right at the top with a use rate of 91%. And of course we could see a lot more of it.
 
 - So let's head back to the slides and we will just finish off with that. I would like to say a massive thank you to everybody for joining my talk today. And if you have any questions, please do reach out to me on social media.
+
+## How to cite this talk
+
+Liam Conroy Hampton, "Memory Management in Go: The good, the bad and the ugly", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Liam_Conroy_Hampton_memory_management
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Hundreds of Microservices without breaking your APIs
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Michael Haberman](https://www.conf42.com/speaker_Michael_Haberman) (CTO @ Aspecto). Page: https://www.conf42.com/Cloud_Native_2021_Michael_Haberman_microservice_apis
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Michael Haberman](https://www.conf42.com/speaker_Michael_Haberman) (CTO @ Aspecto), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Michael_Haberman_microservice_apis
 
 Video: https://www.youtube.com/watch?v=IV2KHDxy7dQ
 
@@ -31,6 +31,10 @@ By relying on production behavior we can automatically generate tests that are m
 - Yeager shows diagram of dependencies between services. It doesn't answer important question of when in which endpoint they are going to start to communicate with one another. This is kind of the resolution that the developer is looking for.
 
 - Let's assume that you started to collect distributed tracing data. You need to start to introduce some tools that allows you to do that if you want to generate mocks. CTo: Get familiar with open telemetry, get to know distributed tracing, understand how to implement it.
+
+## How to cite this talk
+
+Michael Haberman, "Hundreds of Microservices without breaking your APIs", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Michael_Haberman_microservice_apis
 
 ## Transcript
 

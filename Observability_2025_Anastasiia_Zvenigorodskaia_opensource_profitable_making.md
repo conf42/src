@@ -1,12 +1,16 @@
 # Making Open Source Profitable
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Anastasiia Zvenigorodskaia](https://www.conf42.com/speaker_Anastasiia_Zvenigorodskaia) (Chief Operating Officer @ Epicmax). Page: https://www.conf42.com/Observability_2025_Anastasiia_Zvenigorodskaia_opensource_profitable_making
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Anastasiia Zvenigorodskaia](https://www.conf42.com/speaker_Anastasiia_Zvenigorodskaia) (Chief Operating Officer @ Epicmax), June 5 2025. Page: https://www.conf42.com/Observability_2025_Anastasiia_Zvenigorodskaia_opensource_profitable_making
 
 Video: https://www.youtube.com/watch?v=MGKHOiEoPr8
 
 ## Abstract
 
 Open source is powerful - but can it be profitable? Many projects thrive, while others vanish. What makes the difference? In this talk, I’ll reveal real-world strategies, mistakes, and lessons from launching and scaling an open-source project. Learn how to turn GitHub stars ⭐ into revenue!
+
+## How to cite this talk
+
+Anastasiia Zvenigorodskaia, "Making Open Source Profitable", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Anastasiia_Zvenigorodskaia_opensource_profitable_making
 
 ## Transcript
 

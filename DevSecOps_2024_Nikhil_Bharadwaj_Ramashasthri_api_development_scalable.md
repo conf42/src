@@ -1,12 +1,16 @@
 # API-First Development: Building Scalable, Secure, and Future-Ready Systems
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Nikhil Bharadwaj Ramashasthri](https://www.conf42.com/speaker_Nikhil_Bharadwaj_Ramashasthri) (Staff Software Engineer @ Turo). Page: https://www.conf42.com/DevSecOps_2024_Nikhil_Bharadwaj_Ramashasthri_api_development_scalable
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Nikhil Bharadwaj Ramashasthri](https://www.conf42.com/speaker_Nikhil_Bharadwaj_Ramashasthri) (Staff Software Engineer @ Turo), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Nikhil_Bharadwaj_Ramashasthri_api_development_scalable
 
 Video: https://www.youtube.com/watch?v=pa-mzfFHkV8
 
 ## Abstract
 
 Discover how API-first development is reshaping software architecture to deliver scalable, secure, and future-proof systems. Learn best practices, tackle security challenges, and explore real-world examples from leaders like Uber and GitHub.
+
+## How to cite this talk
+
+Nikhil Bharadwaj Ramashasthri, "API-First Development: Building Scalable, Secure, and Future-Ready Systems", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Nikhil_Bharadwaj_Ramashasthri_api_development_scalable
 
 ## Transcript
 

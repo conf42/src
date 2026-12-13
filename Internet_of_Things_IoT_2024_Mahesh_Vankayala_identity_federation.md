@@ -1,12 +1,16 @@
 # Identity Federation in IoT: Securing Seamless Digital Identities Across Connected Ecosystems
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Mahesh Vankayala](https://www.conf42.com/speaker_Mahesh_Vankayala) (Oracle). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Mahesh_Vankayala_identity_federation
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Mahesh Vankayala](https://www.conf42.com/speaker_Mahesh_Vankayala) (Oracle), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Mahesh_Vankayala_identity_federation
 
 Video: https://www.youtube.com/watch?v=m22xoA_O9Ho
 
 ## Abstract
 
 Unlock the future of IoT with Identity Federation! Imagine seamless, secure access across devices and services—no more password chaos or security risks. Discover how Identity Federation transforms IoT, enhancing security, reducing breaches, and boosting interoperability.
+
+## How to cite this talk
+
+Mahesh Vankayala, "Identity Federation in IoT: Securing Seamless Digital Identities Across Connected Ecosystems", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Mahesh_Vankayala_identity_federation
 
 ## Transcript
 

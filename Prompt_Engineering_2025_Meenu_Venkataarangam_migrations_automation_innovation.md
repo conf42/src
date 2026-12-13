@@ -1,12 +1,16 @@
 # Driving Enterprise Migrations with Process Automation and AI Innovation
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Meenu Venkataarangam](https://www.conf42.com/speaker_Meenu_Venkataarangam) (Program Manager @ Recode Solutions). Page: https://www.conf42.com/Prompt_Engineering_2025_Meenu_Venkataarangam_migrations_automation_innovation
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Meenu Venkataarangam](https://www.conf42.com/speaker_Meenu_Venkataarangam) (Program Manager @ Recode Solutions), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Meenu_Venkataarangam_migrations_automation_innovation
 
 Video: https://www.youtube.com/watch?v=EyA_5eKKHWc
 
 ## Abstract
 
 Discover how automation and AI are redefining enterprise migrations. Learn proven frameworks that cut timelines, reduce risk, and boost agility plus emerging trends like AI-driven planning and zero-downtime cutovers that transform migrations into a strategic advantage.
+
+## How to cite this talk
+
+Meenu Venkataarangam, "Driving Enterprise Migrations with Process Automation and AI Innovation", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Meenu_Venkataarangam_migrations_automation_innovation
 
 ## Transcript
 

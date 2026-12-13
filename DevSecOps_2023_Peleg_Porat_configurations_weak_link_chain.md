@@ -1,6 +1,6 @@
 # Configurations: The Weak Link in the Security Chain
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Peleg Porat](https://www.conf42.com/speaker_Peleg_Porat) (Co-Founder & CEO @ Configu). Page: https://www.conf42.com/DevSecOps_2023_Peleg_Porat_configurations_weak_link_chain
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Peleg Porat](https://www.conf42.com/speaker_Peleg_Porat) (Co-Founder & CEO @ Configu), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Peleg_Porat_configurations_weak_link_chain
 
 Video: https://www.youtube.com/watch?v=kmPRZ7ahw4k
 
@@ -31,6 +31,10 @@ Modern development involves thousands of configurations across environments stor
 - Unencrypted data is like leaving money on the table in a crowd place. It's an open invitation for cybercriminals. Think of encryption tools like hashcore vault or AWS secret manager as your digital locksmiths. By implementing robust encryption practices, we not only protect data, but also build trust.
 
 - Using configu, you can automate the entire configurations process from the developer to production. It deploys configurations, manage updates, and ensure consistency across environments. As we step into an era where speed and agility are paramount, automation stands out as a key enabler.
+
+## How to cite this talk
+
+Peleg Porat, "Configurations: The Weak Link in the Security Chain", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Peleg_Porat_configurations_weak_link_chain
 
 ## Transcript
 

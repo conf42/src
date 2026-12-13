@@ -1,6 +1,6 @@
 # Attacking Bluetooth LE design and implementation in mobile + wearables ecosystems
 
-A talk at [Conf42 Web 3.0 2022](https://www.conf42.com/web2022) by [Meghana Rao](https://www.conf42.com/speaker_Meghana_Rao) (Security Analyst @ Deep Armor) and [Ananya M Gowda](https://www.conf42.com/speaker_Ananya_M_Gowda) (Security Analyst @ Deep Armor). Page: https://www.conf42.com/Web_30_2022_Meghana_Rao_Ananya_M_Gowda_bluetooth_mobile_wearables_ecosystems
+A talk at [Conf42 Web 3.0 2022](https://www.conf42.com/web2022) by [Meghana Rao](https://www.conf42.com/speaker_Meghana_Rao) (Security Analyst @ Deep Armor) and [Ananya M Gowda](https://www.conf42.com/speaker_Ananya_M_Gowda) (Security Analyst @ Deep Armor), December 15 2022. Page: https://www.conf42.com/Web_30_2022_Meghana_Rao_Ananya_M_Gowda_bluetooth_mobile_wearables_ecosystems
 
 Video: https://www.youtube.com/watch?v=FqJfXaAGogI
 
@@ -23,6 +23,10 @@ Consumer IoT devices manifest in many forms, including fitness bands. We deep-di
 -  Bluetooth security mainly depends on pairing mechanism. There are like four of them, four methods. Once the pairing is done, the network traffic between the two will be encrypted via AdS 128 algorithm. The fourth one and the most important one is the app on the fourth.
 
 - We are going to attack wearables device with the help of mobile ecosystems. For today's demo we'll be using Mi bands. The problem mainly occurs when we have a malicious application residing on our phone. The root cause of this issue is app trust.
+
+## How to cite this talk
+
+Meghana Rao and Ananya M Gowda, "Attacking Bluetooth LE design and implementation in mobile + wearables ecosystems", Conf42 Web 3.0 2022, December 15 2022. https://www.conf42.com/Web_30_2022_Meghana_Rao_Ananya_M_Gowda_bluetooth_mobile_wearables_ecosystems
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Low-Level Computing in a Cloud Native World
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Rob Zuber](https://www.conf42.com/speaker_Rob_Zuber) (CTO @ CircleCI). Page: https://www.conf42.com/Cloud_Native_2021_Rob_Zuber_cs_fundamentals_fail_us
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Rob Zuber](https://www.conf42.com/speaker_Rob_Zuber) (CTO @ CircleCI), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Rob_Zuber_cs_fundamentals_fail_us
 
 Video: https://www.youtube.com/watch?v=9hD3AQGP8k4
 
@@ -19,6 +19,10 @@ Join CircleCI’s CTO, Rob Zuber as he uncovers a few instances when CS fundamen
 - In 2015, Circleci switched to using EBS as the disk storage. EBS is elastic block store within AWS. Throughput is unbelievable inside of EBS, and the latency was good enough. Also, backups got a lot easier by using snapshots.
 
 - Concurrency has always been hard from a programming perspective. And the great news is distributed systems are also very hard, and these days we are piling them together. Here's an example of how Circleci has dealt with its own challenges while building out in a cloud native way.
+
+## How to cite this talk
+
+Rob Zuber, "Low-Level Computing in a Cloud Native World", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Rob_Zuber_cs_fundamentals_fail_us
 
 ## Transcript
 

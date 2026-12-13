@@ -1,12 +1,16 @@
 # AI-Powered Observability in Semiconductor Design: Achieving Real-Time Insights and 40% Faster Design Cycles Through Advanced Monitoring and Analytics
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Naveen Desai](https://www.conf42.com/speaker_Naveen_Desai) (Principal Engineer @ Marvell Technology). Page: https://www.conf42.com/Observability_2025_Naveen_Desai_design_semiconductor_40
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Naveen Desai](https://www.conf42.com/speaker_Naveen_Desai) (Principal Engineer @ Marvell Technology), June 5 2025. Page: https://www.conf42.com/Observability_2025_Naveen_Desai_design_semiconductor_40
 
 Video: https://www.youtube.com/watch?v=_Txiw4hr3pQ
 
 ## Abstract
 
 Uncover how AI-powered observability is revolutionizing semiconductor design, slashing design cycles by 40% and boosting yields by 22%. Learn how leading chip makers implement real-time monitoring and predictive analytics to transform development workflows, overcome billion-transistor complexity
+
+## How to cite this talk
+
+Naveen Desai, "AI-Powered Observability in Semiconductor Design: Achieving Real-Time Insights and 40% Faster Design Cycles Through Advanced Monitoring and Analytics", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Naveen_Desai_design_semiconductor_40
 
 ## Transcript
 

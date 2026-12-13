@@ -1,12 +1,16 @@
 # Scaling production grade Kubernetes Multi-Cluster environments using GitOps
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Yuriy Bezsonov](https://www.conf42.com/speaker_Yuriy_Bezsonov) (Senior Solutions Architect @ AWS). Page: https://www.conf42.com/Kube_Native_2024_Yuriy_Bezsonov_multicluster_kubernetes_gitops
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Yuriy Bezsonov](https://www.conf42.com/speaker_Yuriy_Bezsonov) (Senior Solutions Architect @ AWS), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Yuriy_Bezsonov_multicluster_kubernetes_gitops
 
 Video: https://www.youtube.com/watch?v=IVk7NPUYhMA
 
 ## Abstract
 
 Learn how to manage and scale productive applications deployments in a multi cluster environment easily and securely using GitOps patterns. We will discuss the deployment of applications across multiple Kubernetes clusters, explore the best practices for managing highly available and reliable.
+
+## How to cite this talk
+
+Yuriy Bezsonov, "Scaling production grade Kubernetes Multi-Cluster environments using GitOps", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Yuriy_Bezsonov_multicluster_kubernetes_gitops
 
 ## Transcript
 

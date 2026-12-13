@@ -1,12 +1,16 @@
 # Mastering Kubernetes Security: From Containers to Cluster Fortresses
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Deepu K Sasidharan](https://www.conf42.com/speaker_Deepu_K_Sasidharan) (Senior Developer Advocate @ Okta). Page: https://www.conf42.com/DevSecOps_2024_Deepu_K_Sasidharan_kubernetes_security_containers
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Deepu K Sasidharan](https://www.conf42.com/speaker_Deepu_K_Sasidharan) (Senior Developer Advocate @ Okta), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Deepu_K_Sasidharan_kubernetes_security_containers
 
 Video: https://www.youtube.com/watch?v=y0jrcNUw2nQ
 
 ## Abstract
 
 Kubernetes is everywhere, but it brings security headaches. We'll turn those headaches into headway. Learn best practices for securing clusters, Docker containers, and apps. Discover how to use OAuth for secure access and master secret management. Get ready to elevate your Kubernetes security game!
+
+## How to cite this talk
+
+Deepu K Sasidharan, "Mastering Kubernetes Security: From Containers to Cluster Fortresses", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Deepu_K_Sasidharan_kubernetes_security_containers
 
 ## Transcript
 

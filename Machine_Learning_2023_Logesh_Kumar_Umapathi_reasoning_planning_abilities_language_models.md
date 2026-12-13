@@ -1,6 +1,6 @@
 # Unlocking reasoning and planning abilities in Large language models
 
-A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Logesh Kumar Umapathi](https://www.conf42.com/speaker_Logesh_Kumar_Umapathi) (Lead ML Research Engineer @ Saama Technologies). Page: https://www.conf42.com/Machine_Learning_2023_Logesh_Kumar_Umapathi_reasoning_planning_abilities_language_models
+A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Logesh Kumar Umapathi](https://www.conf42.com/speaker_Logesh_Kumar_Umapathi) (Lead ML Research Engineer @ Saama Technologies), May 18 2023. Page: https://www.conf42.com/Machine_Learning_2023_Logesh_Kumar_Umapathi_reasoning_planning_abilities_language_models
 
 Video: https://www.youtube.com/watch?v=1K6M7o7FTy4
 
@@ -23,6 +23,10 @@ We will explore the latest breakthroughs and discuss how LLMs can be used to sol
 - Another paper that implemented the recursive or iterative prompting is plan, eliminate and track. They have tried to evaluate and embodied the agent on a data set called as half world data set. And these the actor does the action and the tracker tracks whether a given task is finished or not.
 
 - Another interesting paper that does this iterative prompting is describe, explain, plan and select. Another paper uses plug and play tools for answering science questions. Recent advancements have enabled LLMs to use tools to make the model even more accurate when it comes to reasoning and planning.
+
+## How to cite this talk
+
+Logesh Kumar Umapathi, "Unlocking reasoning and planning abilities in Large language models", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Logesh_Kumar_Umapathi_reasoning_planning_abilities_language_models
 
 ## Transcript
 

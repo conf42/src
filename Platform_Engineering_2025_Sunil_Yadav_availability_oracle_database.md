@@ -1,12 +1,16 @@
 # Building Bulletproof Database Platforms: Engineering 99.98% Availability in Oracle Cloud
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Sunil Yadav](https://www.conf42.com/speaker_Sunil_Yadav) (University of Pune). Page: https://www.conf42.com/Platform_Engineering_2025_Sunil_Yadav_availability_oracle_database
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Sunil Yadav](https://www.conf42.com/speaker_Sunil_Yadav) (University of Pune), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Sunil_Yadav_availability_oracle_database
 
 Video: https://www.youtube.com/watch?v=uMhtdke-w9c
 
 ## Abstract
 
 Database failures cost $9,375/minute. I'll show you the battle-tested framework that achieved 99.98% uptime across 750+ enterprises—including sub-3-second failovers, predictive monitoring that prevents 83% of outages, and cost cuts of 60%. Real engineering, real results
+
+## How to cite this talk
+
+Sunil Yadav, "Building Bulletproof Database Platforms: Engineering 99.98% Availability in Oracle Cloud", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Sunil_Yadav_availability_oracle_database
 
 ## Transcript
 

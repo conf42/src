@@ -1,12 +1,16 @@
 # Cross-Cloud Campaign Analytics Meets JavaScript: Building Scalable Frontends for Big Data Insights
 
-A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Sruthi Erra Hareram](https://www.conf42.com/speaker_Sruthi_Erra_Hareram) (Data Engineer @ TELUS Engineer). Page: https://www.conf42.com/JavaScript_2025_Sruthi_Erra_Hareram_cross_campaign_analytics
+A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Sruthi Erra Hareram](https://www.conf42.com/speaker_Sruthi_Erra_Hareram) (Data Engineer @ TELUS Engineer), October 30 2025. Page: https://www.conf42.com/JavaScript_2025_Sruthi_Erra_Hareram_cross_campaign_analytics
 
 Video: https://www.youtube.com/watch?v=GIdxSuuEbhg
 
 ## Abstract
 
 Explore how JavaScript and big data come together to build responsive, cloud-native analytics dashboards. From API orchestration to sleek React interfaces, learn how we turned backend complexity into front-end clarity for campaign intelligence.
+
+## How to cite this talk
+
+Sruthi Erra Hareram, "Cross-Cloud Campaign Analytics Meets JavaScript: Building Scalable Frontends for Big Data Insights", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Sruthi_Erra_Hareram_cross_campaign_analytics
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # 0 to 60 on Day 1: The Promise of Software Factories
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Murali Mallina](https://www.conf42.com/speaker_Murali_Mallina) (CTO @ Softrams). Page: https://www.conf42.com/DevOps_2024_Murali_Mallina_060_on_day1
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Murali Mallina](https://www.conf42.com/speaker_Murali_Mallina) (CTO @ Softrams), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Murali_Mallina_060_on_day1
 
 Video: https://www.youtube.com/watch?v=-isNp3F8Gh4
 
@@ -23,6 +23,10 @@ What does it take in your organization for an idea to go from 0 (idea) to 60 (de
 - First look for managed services within your cloud before you venture into bringing them onto your own surface. The more you use matured products or managed products in this ecosystem, you will be the better off. Every single service that you bring you is just increasing your total cost of ownership exponentially.
 
 - Do not try to build your own cloud. Make sure that you use as many serverless services as possible. Build a new model that makes the existing model obsolete. Appreciate if you take a minute to share your thoughts and questions.
+
+## How to cite this talk
+
+Murali Mallina, "0 to 60 on Day 1: The Promise of Software Factories", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Murali_Mallina_060_on_day1
 
 ## Transcript
 

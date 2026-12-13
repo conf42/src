@@ -1,12 +1,16 @@
 # Ensuring Reliability in Healthcare Data Engineering: Building Scalable and Resilient Systems for Precision Medicine
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Santhosh Kumar Rai](https://www.conf42.com/speaker_Santhosh_Kumar_Rai) (SAP Lead Consultant @ Xpress Global IT Solutions, Hayward, CA .). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Santhosh_Kumar_Rai_ensuring_reliability_healthcare
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Santhosh Kumar Rai](https://www.conf42.com/speaker_Santhosh_Kumar_Rai) (SAP Lead Consultant @ Xpress Global IT Solutions, Hayward, CA .), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Santhosh_Kumar_Rai_ensuring_reliability_healthcare
 
 Video: https://www.youtube.com/watch?v=0HCD94VWu5k
 
 ## Abstract
 
 Transform Healthcare with SRE! With 10,000 exabytes of medical data by 2025, reliability is life-saving. Learn how SRE principles power AI-driven diagnostics, real-time monitoring & precision medicine while tackling compliance, scalability & security. Build the future of resilient healthcare!
+
+## How to cite this talk
+
+Santhosh Kumar Rai, "Ensuring Reliability in Healthcare Data Engineering: Building Scalable and Resilient Systems for Precision Medicine", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Santhosh_Kumar_Rai_ensuring_reliability_healthcare
 
 ## Transcript
 

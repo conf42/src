@@ -1,12 +1,16 @@
 # AI as a Force Multiplier for Cloud Native Enterprise Development
 
-A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Dreema Patel](https://www.conf42.com/speaker_Dreema_Patel) (Software Engineer 4 @ Adobe). Page: https://www.conf42.com/Cloud_Native_2026_Dreema_Patel_ai_llm_inference
+A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Dreema Patel](https://www.conf42.com/speaker_Dreema_Patel) (Software Engineer 4 @ Adobe), April 23 2026. Page: https://www.conf42.com/Cloud_Native_2026_Dreema_Patel_ai_llm_inference
 
 Video: https://www.youtube.com/watch?v=sOgppF3gxIQ
 
 ## Abstract
 
 Cloud native enterprise systems built on microservices, container orchestration, and API driven platforms have significantly increased the scale and complexity of modern software development. Large organizations now operate hundreds of services, distributed data platforms, and multi cloud CI/CD pipelines. While these architectures enable scalability and rapid innovation, they also introduce substantial cognitive overhead for engineering teams that must navigate evolving service dependencies, documentation ecosystems, compliance requirements, and architectural standards. This session explores how artificial intelligence can act as a practical productivity multiplier within cloud native enterprise development environments. The presentation first examines AI powered knowledge intelligence systems that consolidate fragmented documentation across repositories, architecture diagrams, ticketing systems, and internal knowledge bases. Through semantic search and retrieval augmented generation, developers can query institutional knowledge conversationally and quickly obtain contextual insights from distributed documentation sources. The talk then analyzes AI augmented development workflows where coding assistants support engineers by generating service scaffolding, validating API contracts, recommending refactoring strategies, and identifying potential security vulnerabilities. These capabilities help automate repetitive engineering tasks such as boilerplate code generation, syntax validation, and dependency analysis, allowing developers to focus on system design, reliability engineering, and performance optimization. Finally, the session highlights AI assisted testing and onboarding workflows. Machine learning driven QA platforms can analyze historical defect patterns to generate targeted test scenarios and prioritize high risk modules in CI pipelines, while AI guided onboarding assistants help new engineers interpret complex platform architectures. Together, these capabilities demonstrate how human AI collaboration can accelerate delivery within cloud native engineering teams while preserving strong architectural governance.
+
+## How to cite this talk
+
+Dreema Patel, "AI as a Force Multiplier for Cloud Native Enterprise Development", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Dreema_Patel_ai_llm_inference
 
 ## Transcript
 

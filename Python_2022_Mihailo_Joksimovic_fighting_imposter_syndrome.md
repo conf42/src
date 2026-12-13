@@ -1,6 +1,6 @@
 # Fighting the Imposter Syndrome
 
-A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Mihailo Joksimovic](https://www.conf42.com/speaker_Mihailo_Joksimovic) (Head of JD Platform Development @ JAGGAER). Page: https://www.conf42.com/Python_2022_Mihailo_Joksimovic_fighting_imposter_syndrome
+A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Mihailo Joksimovic](https://www.conf42.com/speaker_Mihailo_Joksimovic) (Head of JD Platform Development @ JAGGAER), January 27 2022. Page: https://www.conf42.com/Python_2022_Mihailo_Joksimovic_fighting_imposter_syndrome
 
 Video: https://www.youtube.com/watch?v=N_q8JZgVIIs
 
@@ -33,6 +33,10 @@ As someone who has spent years in therapy and has been exploring the causes, eff
 - Four books to consider if you are not feeling like doing something that you suck at or going for a therapy. Tim Ferriss, extreme ownership. There is just no replacement for thinking fast and slow. Four books, absolutely highly recommended by myself and many people around me.
 
 - You can find this QR code on the right hand side of the screen. If you scan it with your mobile phone, it will take you to a Google form where it's like a 1 minute survey. I'll join you on the Discord channel and let's discuss more if there is anything more to be discussed.
+
+## How to cite this talk
+
+Mihailo Joksimovic, "Fighting the Imposter Syndrome", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Mihailo_Joksimovic_fighting_imposter_syndrome
 
 ## Transcript
 

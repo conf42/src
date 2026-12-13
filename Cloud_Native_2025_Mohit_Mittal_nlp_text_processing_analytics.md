@@ -1,12 +1,16 @@
 # Revolutionizing Cloud-Native Applications with NLP: The Future of Text Analytics and AI-Driven Language Generation
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Mohit Mittal](https://www.conf42.com/speaker_Mohit_Mittal) (Lead System Architect' @ NASCO LLP). Page: https://www.conf42.com/Cloud_Native_2025_Mohit_Mittal_nlp_text_processing_analytics
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Mohit Mittal](https://www.conf42.com/speaker_Mohit_Mittal) (Lead System Architect' @ NASCO LLP), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Mohit_Mittal_nlp_text_processing_analytics
 
 Video: https://www.youtube.com/watch?v=WG1M3caWOpA
 
 ## Abstract
 
 Unlock the power of NLP to revolutionize cloud-native applications! Learn how cutting-edge models like GPT-4, BERT, and advanced tokenization techniques are reshaping industries like healthcare, finance, and customer service. Discover deployment strategies, optimization tips
+
+## How to cite this talk
+
+Mohit Mittal, "Revolutionizing Cloud-Native Applications with NLP: The Future of Text Analytics and AI-Driven Language Generation", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Mohit_Mittal_nlp_text_processing_analytics
 
 ## Transcript
 

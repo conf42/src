@@ -1,6 +1,6 @@
 # Relia...bility?
 
-A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Ricardo Castro](https://www.conf42.com/speaker_Ricardo_Castro) (Lead SRE @ Anova). Page: https://www.conf42.com/Incident_Management_2022_Ricardo_Castro_reliability
+A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Ricardo Castro](https://www.conf42.com/speaker_Ricardo_Castro) (Lead SRE @ Anova), September 29 2022. Page: https://www.conf42.com/Incident_Management_2022_Ricardo_Castro_reliability
 
 Video: https://www.youtube.com/watch?v=Q3raBvmtBy4
 
@@ -23,6 +23,10 @@ Reliability for systems means that they are doing what their users need them to 
 - Can error budget is what it's left from an SLO. It's effectively the percentage of reliability left. It can help us make educated decisions on whether, for example, to release a new feature. We can set alerts when available error budget reaches a critical level.
 
 - So now we have a framework that will help us assess, measure and define reliability. And of course this facilitates prioritization. This help us facilitate, prioritize work and makes it easier to make decisions. I hope you enjoyed my talk and have a great conference.
+
+## How to cite this talk
+
+Ricardo Castro, "Relia...bility?", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Ricardo_Castro_reliability
 
 ## Transcript
 

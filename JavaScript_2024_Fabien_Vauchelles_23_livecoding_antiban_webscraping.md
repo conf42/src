@@ -1,12 +1,16 @@
 # Live-Coding: Master Anti-Ban & Web Scraping Techniques with Scrapoxy
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Fabien Vauchelles](https://www.conf42.com/speaker_Fabien_Vauchelles) (Creator and main contributor @ Scrapoxy). Page: https://www.conf42.com/JavaScript_2024_Fabien_Vauchelles_23_livecoding_antiban_webscraping
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Fabien Vauchelles](https://www.conf42.com/speaker_Fabien_Vauchelles) (Creator and main contributor @ Scrapoxy), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Fabien_Vauchelles_23_livecoding_antiban_webscraping
 
 Video: https://www.youtube.com/watch?v=gtQSNuWgDDg
 
 ## Abstract
 
 Join me for an incredible **live-coding** masterclass to unlock the full potential of **Anti-Ban** & **Web Scraping**! From novice to virtuoso, you’ll learn the **latest legal techniques** for collecting crucial datasets to train AI models.
+
+## How to cite this talk
+
+Fabien Vauchelles, "Live-Coding: Master Anti-Ban & Web Scraping Techniques with Scrapoxy", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Fabien_Vauchelles_23_livecoding_antiban_webscraping
 
 ## Transcript
 

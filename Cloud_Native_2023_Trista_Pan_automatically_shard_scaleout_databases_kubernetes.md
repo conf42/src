@@ -1,6 +1,6 @@
 # Automatically shard and scale-out your traditional databases on Kubernetes for true digital transformation
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Trista Pan](https://www.conf42.com/speaker_Trista_Pan) (Co-Founder & CTO @ SphereEx). Page: https://www.conf42.com/Cloud_Native_2023_Trista_Pan_automatically_shard_scaleout_databases_kubernetes
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Trista Pan](https://www.conf42.com/speaker_Trista_Pan) (Co-Founder & CTO @ SphereEx), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Trista_Pan_automatically_shard_scaleout_databases_kubernetes
 
 Video: https://www.youtube.com/watch?v=ndg5GT4j5Dk
 
@@ -25,6 +25,10 @@ Find a solution to go cloud native and tackle the pain points and difficulties.
 - Sharding Sophia is a lightweight GDBC driver for your Java application. It's deployed between your application and your databases. Shortening Sophia can help you do all of the encryption work and decryption work. Can be deployed anywhere thanks to cloud computing and storage architecture.
 
 - Sharding table is not a single table or standard table in a postgresql database. It's made up of many shards or many subtables or many physical tables. The demo show will include the following steps and I do it by myself.
+
+## How to cite this talk
+
+Trista Pan, "Automatically shard and scale-out your traditional databases on Kubernetes for true digital transformation", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Trista_Pan_automatically_shard_scaleout_databases_kubernetes
 
 ## Transcript
 

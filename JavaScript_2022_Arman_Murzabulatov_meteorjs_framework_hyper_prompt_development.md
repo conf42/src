@@ -1,6 +1,6 @@
 # MeteorJS as a framework for hyper prompt development
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Arman Murzabulatov](https://www.conf42.com/speaker_Arman_Murzabulatov) (Senior Software Engineer @ Rabobank). Page: https://www.conf42.com/JavaScript_2022_Arman_Murzabulatov_meteorjs_framework_hyper_prompt_development
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Arman Murzabulatov](https://www.conf42.com/speaker_Arman_Murzabulatov) (Senior Software Engineer @ Rabobank), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Arman_Murzabulatov_meteorjs_framework_hyper_prompt_development
 
 Video: https://www.youtube.com/watch?v=bME9Yux-z-0
 
@@ -21,6 +21,10 @@ I discovered MeteorJS when I was a co-founder/CTO of an early-stage startup and 
 - Let's take a look on how we can update and remove tasks by interacting by the UI. Since we are building a to do list, we need our checkbox to check the tasks that we have done that are completed. Here we can successfully read from our collection and insert documents.
 
 - First of all let's create a filter. This would be extra logic for the filtering height height completed filter. Let's also quickly implement our hide completed button that would hide completed task and show. I skipped the methods and publications you can read on the tutorial or in the documentation.
+
+## How to cite this talk
+
+Arman Murzabulatov, "MeteorJS as a framework for hyper prompt development", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Arman_Murzabulatov_meteorjs_framework_hyper_prompt_development
 
 ## Transcript
 

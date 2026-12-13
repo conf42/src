@@ -1,6 +1,6 @@
 # Git those secrets out your repos!
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Daniel Oates-Lee](https://www.conf42.com/speaker_Daniel_OatesLee) (Director & DevSecOps Evangelist @ Punk Security Limited). Page: https://www.conf42.com/DevSecOps_2023_Daniel_OatesLee_git_secrets_repos
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Daniel Oates-Lee](https://www.conf42.com/speaker_Daniel_OatesLee) (Director & DevSecOps Evangelist @ Punk Security Limited), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Daniel_OatesLee_git_secrets_repos
 
 Video: https://www.youtube.com/watch?v=QxU3Bh_QUYc
 
@@ -20,6 +20,10 @@ With our lessons learnt while helping clients manage the detection at scale and 
 - Alex: One of my pain points is around secret management and using secret vaults. He says these secrets should be rotated regularly as well. When implementing CI pipelines with secret scanning, he says. Alex: We should think about the encryption around those secrets.
 
 - Secret Magpie can be used in multiple ways. It can integrate with GitHub, GitLab, Azure DevOps, or a flat file system. It scans a repository called wrong secrets. By default we limit the number of branches to 20. But if you got more than 20, you can push that up.
+
+## How to cite this talk
+
+Daniel Oates-Lee, "Git those secrets out your repos!", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Daniel_OatesLee_git_secrets_repos
 
 ## Transcript
 

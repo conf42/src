@@ -1,6 +1,6 @@
 # Continuous Reliability. How?
 
-A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Ana Margarita Medina](https://www.conf42.com/speaker_Ana_Margarita_Medina) (Senior Chaos Engineer @ Gremlin). Page: https://www.conf42.com/Chaos_Engineering_2022_Ana_Margarita_Medina_continuous_reliability
+A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Ana Margarita Medina](https://www.conf42.com/speaker_Ana_Margarita_Medina) (Senior Chaos Engineer @ Gremlin), March 10 2022. Page: https://www.conf42.com/Chaos_Engineering_2022_Ana_Margarita_Medina_continuous_reliability
 
 Video: https://www.youtube.com/watch?v=5NJk7wc5WII
 
@@ -23,6 +23,10 @@ One of the ways we can go about this is by implementing solutions like CNCF's sa
 - Captain has three stages: Development, staging and production. You can also do chaos engineering alongside performance testing. Captain allows for you to define these as their own Yaml files. This allows for continuous reliability.
 
 - We have to remember that we can't just build reliability overnight. The way to do that is by establishing processes, automating them, and continuous reliability. If you're interested in taking the next step in your learning journey, check out Gremlin certification.
+
+## How to cite this talk
+
+Ana Margarita Medina, "Continuous Reliability. How?", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Ana_Margarita_Medina_continuous_reliability
 
 ## Transcript
 

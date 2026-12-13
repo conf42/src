@@ -1,12 +1,16 @@
 # Transforming Enterprise Frontends with Micro-Frontend Architectures: ADP’s Client Engagement Hub Journey
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Nasir Sayed](https://www.conf42.com/speaker_Nasir_Sayed) (Senior Software Engineer @ Finra). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Nasir_Sayed_transforming_enterprise_frontends
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Nasir Sayed](https://www.conf42.com/speaker_Nasir_Sayed) (Senior Software Engineer @ Finra), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Nasir_Sayed_transforming_enterprise_frontends
 
 Video: https://www.youtube.com/watch?v=dYXkP-nmHCQ
 
 ## Abstract
 
 Discover how ADP transformed their enterprise apps with micro-frontend architectures, achieving 40% faster time-to-market, tripling deployment frequency, and enhancing performance. Join us for actionable insights on scaling, integrating, and optimizing micro-frontends for modern enterprise apps!
+
+## How to cite this talk
+
+Nasir Sayed, "Transforming Enterprise Frontends with Micro-Frontend Architectures: ADP’s Client Engagement Hub Journey", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Nasir_Sayed_transforming_enterprise_frontends
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Falling in love with Unit Testing!
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Joe Skeen](https://www.conf42.com/speaker_Joe_Skeen) (Owner & Mentor @ World-Class Engineers). Page: https://www.conf42.com/DevOps_2024_Joe_Skeen_love_unit_testing
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Joe Skeen](https://www.conf42.com/speaker_Joe_Skeen) (Owner & Mentor @ World-Class Engineers), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Joe_Skeen_love_unit_testing
 
 Video: https://www.youtube.com/watch?v=Yx1iL8NBpJM
 
@@ -26,6 +26,10 @@ First, they agree that unit testing is important. Second, they HATE unit testing
 - You should test empty string as kind of a test boundary case. Make sure that performance wise, it doesn't have problems. You can also throw in a string with complex unit code characters like emoji or other languages. Don't over test, making superfluous test cases that don't add any actual value to your confidence level.
 
 - What I really wanted to do today was help you to understand how unit testing can actually be an exciting and fun thing to do. Just keep on practicing and you'll get better and your code will get better. Again, thank you for Conf 42, for letting me speak here.
+
+## How to cite this talk
+
+Joe Skeen, "Falling in love with Unit Testing!", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Joe_Skeen_love_unit_testing
 
 ## Transcript
 

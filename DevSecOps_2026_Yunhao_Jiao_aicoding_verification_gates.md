@@ -1,6 +1,6 @@
 # Verification Timing: Why Checking AI-Written Code at the Gate Is Already Too Late
 
-A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Yunhao Jiao](https://www.conf42.com/speaker_Yunhao_Jiao) (CEO & Co-founder @ TestSprite). Page: https://www.conf42.com/DevSecOps_2026_Yunhao_Jiao_aicoding_verification_gates
+A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Yunhao Jiao](https://www.conf42.com/speaker_Yunhao_Jiao) (CEO & Co-founder @ TestSprite), October 1 2026. Page: https://www.conf42.com/DevSecOps_2026_Yunhao_Jiao_aicoding_verification_gates
 
 Video: https://www.youtube.com/watch?v=FKRzJSMkLe8
 
@@ -13,6 +13,10 @@ AI coding agents broke that assumption. They run unattended for hours, produce m
 This talk is about verification timing. Not whether to verify, but when. Across CoderCup, agents got the task right on the first attempt about 80% of the time and reached 94% once a verification loop caught the failure and drove the fix. That gain happened inside the agent's own loop, before anything reached a pipeline. Verification that runs only at the gate arrives after the mess is already made. Give the agent those same checks while it works, so it finds each break and fixes each one before moving on.
 
 Attendees will leave with a way to think about where verification belongs in an agent-driven pipeline, which two numbers are worth putting on a dashboard, and what evidence to demand from any tool claiming to check an agent's work.
+
+## How to cite this talk
+
+Yunhao Jiao, "Verification Timing: Why Checking AI-Written Code at the Gate Is Already Too Late", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Yunhao_Jiao_aicoding_verification_gates
 
 ## Transcript
 

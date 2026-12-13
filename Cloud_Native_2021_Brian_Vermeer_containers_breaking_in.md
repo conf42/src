@@ -1,6 +1,6 @@
 # Securing Containers by Breaking In
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Brian Vermeer](https://www.conf42.com/speaker_Brian_Vermeer) (Developer Advocate @ Snyk). Page: https://www.conf42.com/Cloud_Native_2021_Brian_Vermeer_containers_breaking_in
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Brian Vermeer](https://www.conf42.com/speaker_Brian_Vermeer) (Developer Advocate @ Snyk), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Brian_Vermeer_containers_breaking_in
 
 Video: https://www.youtube.com/watch?v=YVUDklRY9m4
 
@@ -25,6 +25,10 @@ This session further provides the audience with security best practices when bui
 - Your application should also be secure. It's not only your application or only your container, it's both. Most of the problems are in the indirect dependencies, so we should take care of that as well.
 
 - Docker allows you to split builds in different steps. You can divide your build image from your production image. Separating these two is a very good practice and something you should be doing. If a large open source package or container is vulnerable and compromised, there are a lot of victims.
+
+## How to cite this talk
+
+Brian Vermeer, "Securing Containers by Breaking In", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Brian_Vermeer_containers_breaking_in
 
 ## Transcript
 

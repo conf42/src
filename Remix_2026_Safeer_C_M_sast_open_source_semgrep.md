@@ -1,6 +1,6 @@
 # Understanding SAST Foundations with Open-Source Semgrep
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Safeer C M](https://www.conf42.com/speaker_Safeer_C_M) (Principal Engineer @ MoEngage). Page: https://www.conf42.com/Remix_2026_Safeer_C_M_sast_open_source_semgrep
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Safeer C M](https://www.conf42.com/speaker_Safeer_C_M) (Principal Engineer @ MoEngage), August 20 2026. Page: https://www.conf42.com/Remix_2026_Safeer_C_M_sast_open_source_semgrep
 
 Video: https://www.youtube.com/watch?v=_RRV8SY2ED0
 
@@ -11,6 +11,10 @@ Static Application Security Testing (SAST) is a fundamental practice for securin
 On that foundation, we will start with Semgrep (semgrep.dev), a fast, open-source SAST engine that matches code shapes across many languages. You’ll learn Semgrep’s minimal building blocks: YAML rules, patterns, and pattern combinators, metavariables and constraints, severity and metadata, and autofix for developer-friendly guidance. We’ll also cover when to switch from simple structural matching to taint mode (sources, sinks, sanitizers) for data-flow findings. Finally, we outline the basics of adopting Semgrep, including running it locally and in CI, as well as starting with community rule packs and testing rules.
 
 Attendees leave with a clear mental model of how SAST works and a practical, open-source starting point to add precise, maintainable code checks to their DevSecOps workflows.
+
+## How to cite this talk
+
+Safeer C M, "Understanding SAST Foundations with Open-Source Semgrep", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Safeer_C_M_sast_open_source_semgrep
 
 ## Transcript
 

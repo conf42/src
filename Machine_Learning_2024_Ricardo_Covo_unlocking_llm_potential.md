@@ -1,6 +1,6 @@
 # Unlocking LLM Potential: A Journey with APIs
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Ricardo Covo](https://www.conf42.com/speaker_Ricardo_Covo) (Principal Consultant @ Centrilogic). Page: https://www.conf42.com/Machine_Learning_2024_Ricardo_Covo_unlocking_llm_potential
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Ricardo Covo](https://www.conf42.com/speaker_Ricardo_Covo) (Principal Consultant @ Centrilogic), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Ricardo_Covo_unlocking_llm_potential
 
 Video: https://www.youtube.com/watch?v=tLHli0K594g
 
@@ -21,6 +21,10 @@ For years we have been creating APIs, opening our systems to other applications 
 - Get projects remains the same, but I have added a second function, a second tool definition. What this does is add hours to projects. The required fields are hours, description and entry date. I am now giving multiple tools for it to be able to determine what to call.
 
 - Before I go though, I did promise to talk about assistant, so this came into preview when I was preparing for these demos. New way of doing it would be that you request an instance of your assistant, aid your assistant by providing the assistant id. This is something that I think will be the future for this kind of implementation.
+
+## How to cite this talk
+
+Ricardo Covo, "Unlocking LLM Potential: A Journey with APIs", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Ricardo_Covo_unlocking_llm_potential
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # LLM-Driven Financial Ledgers: Building Intelligent, Real-Time Accounting Systems at Scale
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Rakesh Jha](https://www.conf42.com/speaker_Rakesh_Jha) (Manager Application Delivery @ DXC Technology). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Rakesh_Jha_ledgers_finance_accounting
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Rakesh Jha](https://www.conf42.com/speaker_Rakesh_Jha) (Manager Application Delivery @ DXC Technology), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Rakesh_Jha_ledgers_finance_accounting
 
 Video: https://www.youtube.com/watch?v=UQahnXR6_7Q
 
@@ -11,6 +11,10 @@ The rise of Large Language Models (LLMs) is reshaping how financial systems are 
 Beyond theory, this session dives into what actually works in production: combining LLMs with structured ML models (such as LSTM and Random Forests), implementing retrieval-augmented generation (RAG) for auditability, and addressing latency, cost, and reliability challenges in high-throughput environments. We also discuss lessons learned—failure modes, prompt engineering pitfalls, and observability strategies that made complex AI systems manageable.
 
 Attendees will gain actionable insights into designing scalable, compliant, and efficient LLM-driven financial platforms, including security considerations and performance tuning. This talk is ideal for engineers and architects looking to move beyond experimentation and build robust, real-world LLM applications in fintech.
+
+## How to cite this talk
+
+Rakesh Jha, "LLM-Driven Financial Ledgers: Building Intelligent, Real-Time Accounting Systems at Scale", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Rakesh_Jha_ledgers_finance_accounting
 
 ## Transcript
 

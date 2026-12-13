@@ -1,12 +1,16 @@
 # DataOps: Accelerating Digital Transformation Through Data-Centric Methodologies
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Lakshmi Narayana Gupta Koralla](https://www.conf42.com/speaker_Lakshmi_Narayana_Gupta_Koralla) (Senior Data Engineer @ Starbucks). Page: https://www.conf42.com/Observability_2025_Lakshmi_Narayana_Gupta_Koralla_dataops_transformation_datacentric
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Lakshmi Narayana Gupta Koralla](https://www.conf42.com/speaker_Lakshmi_Narayana_Gupta_Koralla) (Senior Data Engineer @ Starbucks), June 5 2025. Page: https://www.conf42.com/Observability_2025_Lakshmi_Narayana_Gupta_Koralla_dataops_transformation_datacentric
 
 Video: https://www.youtube.com/watch?v=aBws9lQwyKk
 
 ## Abstract
 
 Unlock the power of DataOps to transform your data management! Reduce delivery time by 70%, boost collaboration, and accelerate business outcomes. Optimize pipelines, improve quality, and drive innovation. Don’t miss out on this game-changing methodology! #DataOps #Innovation
+
+## How to cite this talk
+
+Lakshmi Narayana Gupta Koralla, "DataOps: Accelerating Digital Transformation Through Data-Centric Methodologies", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Lakshmi_Narayana_Gupta_Koralla_dataops_transformation_datacentric
 
 ## Transcript
 

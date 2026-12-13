@@ -1,6 +1,6 @@
 # Unleashing Innovation: Mastering AI Product Management for Enterprises
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Pramod Nammi](https://www.conf42.com/speaker_Pramod_Nammi) (Product Manager @ Meta). Page: https://www.conf42.com/Machine_Learning_2024_Pramod_Nammi_unleashing_innovation_mastering
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Pramod Nammi](https://www.conf42.com/speaker_Pramod_Nammi) (Product Manager @ Meta), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Pramod_Nammi_unleashing_innovation_mastering
 
 Video: https://www.youtube.com/watch?v=QMjNMqyYKfk
 
@@ -23,6 +23,10 @@ Join me as I unveil the strategies and insights behind Product Management for En
 - First, evaluate the LLM model that you have selected. Always good to think about accuracy and bias. Next, define the use cases and user journeys very clearly. Deploy Genei in a responsible fashion in a way that ensures transparency, accountability and user control.
 
 - When using Genei in your experiences, you have to make sure that you're not actually logging the user's sensitive information. You should also provide controls for the admins of your customers. This has been a high level introduction about product management in the Genai space.
+
+## How to cite this talk
+
+Pramod Nammi, "Unleashing Innovation: Mastering AI Product Management for Enterprises", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Pramod_Nammi_unleashing_innovation_mastering
 
 ## Transcript
 

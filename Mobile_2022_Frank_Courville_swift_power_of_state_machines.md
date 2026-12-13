@@ -1,6 +1,6 @@
 # Leveraging the power of State Machines in Swift
 
-A talk at [Conf42 Mobile 2022](https://www.conf42.com/mobile2022) by [Frank Courville](https://www.conf42.com/speaker_Frank_Courville) (Chief Instructor & Content Director @ School of Swift). Page: https://www.conf42.com/Mobile_2022_Frank_Courville_swift_power_of_state_machines
+A talk at [Conf42 Mobile 2022](https://www.conf42.com/mobile2022) by [Frank Courville](https://www.conf42.com/speaker_Frank_Courville) (Chief Instructor & Content Director @ School of Swift), February 17 2022. Page: https://www.conf42.com/Mobile_2022_Frank_Courville_swift_power_of_state_machines
 
 Video: https://www.youtube.com/watch?v=DXSWUkXUFPw
 
@@ -27,6 +27,10 @@ It also touches upon how we can keep complexity manageable by creating state mac
 - In some use cases, state machines tend to grow in complexity over time. If we want our state machines to remain easy to work with, they need to be composable. We need a solution that allows us to build big state machines out of smaller state machines.
 
 - Presentation ends with some examples of state machines that you may have in your application. If you want the sample code and resources for this talk, go to bitly state machines comp 42. Here are a few additional resources for learning more about state machines.
+
+## How to cite this talk
+
+Frank Courville, "Leveraging the power of State Machines in Swift", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Frank_Courville_swift_power_of_state_machines
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Revolutionizing Healthcare Data Processing with Kubernetes: Enhancing Reliability and Efficiency
 
-A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Shiva Kumar Chinnam](https://www.conf42.com/speaker_Shiva_Kumar_Chinnam) (Senior Cloud Engineer @ Rialtic). Page: https://www.conf42.com/Kube_Native_2024_Shiva_Kumar_Chinnam_healthcare_kubernetes_data_processing
+A talk at [Conf42 Kube Native 2024](https://www.conf42.com/kubenative2024) by [Shiva Kumar Chinnam](https://www.conf42.com/speaker_Shiva_Kumar_Chinnam) (Senior Cloud Engineer @ Rialtic), September 26 2024. Page: https://www.conf42.com/Kube_Native_2024_Shiva_Kumar_Chinnam_healthcare_kubernetes_data_processing
 
 Video: https://www.youtube.com/watch?v=cbdqw-X0ZXg
 
 ## Abstract
 
 Discover how Kubernetes is transforming healthcare data processing! Learn how it cuts downtime by 50%, boosts reliability by 40%, and handles terabytes of data with ease. Join us to explore practical strategies for revolutionizing patient care and operational efficiency with Kubernetes
+
+## How to cite this talk
+
+Shiva Kumar Chinnam, "Revolutionizing Healthcare Data Processing with Kubernetes: Enhancing Reliability and Efficiency", Conf42 Kube Native 2024, September 26 2024. https://www.conf42.com/Kube_Native_2024_Shiva_Kumar_Chinnam_healthcare_kubernetes_data_processing
 
 ## Transcript
 

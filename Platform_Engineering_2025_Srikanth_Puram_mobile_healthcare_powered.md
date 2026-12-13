@@ -1,12 +1,16 @@
 # Platform Engineering for AI-Powered Healthcare: Native Mobile Architecture
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Srikanth Puram](https://www.conf42.com/speaker_Srikanth_Puram) (Senior Software Engineer @ General Motors). Page: https://www.conf42.com/Platform_Engineering_2025_Srikanth_Puram_mobile_healthcare_powered
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Srikanth Puram](https://www.conf42.com/speaker_Srikanth_Puram) (Senior Software Engineer @ General Motors), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Srikanth_Puram_mobile_healthcare_powered
 
 Video: https://www.youtube.com/watch?v=2jXid_Sqja0
 
 ## Abstract
 
 Healthcare platforms need rock-solid engineering. I'll show how native mobile architecture + embedded AI creates scalable, HIPAA-compliant systems that process patient data locally, integrate with medical hardware, and deliver real-time care—even offline.
+
+## How to cite this talk
+
+Srikanth Puram, "Platform Engineering for AI-Powered Healthcare: Native Mobile Architecture", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Srikanth_Puram_mobile_healthcare_powered
 
 ## Transcript
 

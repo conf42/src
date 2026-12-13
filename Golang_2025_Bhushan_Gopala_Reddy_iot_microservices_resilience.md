@@ -1,12 +1,16 @@
 # Go-Powered Self-Healing IoT: Building Resilient Microservices for Distributed Fault Recovery
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Bhushan Gopala Reddy](https://www.conf42.com/speaker_Bhushan_Gopala_Reddy). Page: https://www.conf42.com/Golang_2025_Bhushan_Gopala_Reddy_iot_microservices_resilience
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Bhushan Gopala Reddy](https://www.conf42.com/speaker_Bhushan_Gopala_Reddy), April 3 2025. Page: https://www.conf42.com/Golang_2025_Bhushan_Gopala_Reddy_iot_microservices_resilience
 
 Video: https://www.youtube.com/watch?v=s2Tusa94gZU
 
 ## Abstract
 
 Discover how we built resilient IoT networks using Go's concurrency model to create self-healing microservices that slash recovery time by 71% while maintaining 98% uptime. Code samples and architecture insights you can implement immediately!
+
+## How to cite this talk
+
+Bhushan Gopala Reddy, "Go-Powered Self-Healing IoT: Building Resilient Microservices for Distributed Fault Recovery", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Bhushan_Gopala_Reddy_iot_microservices_resilience
 
 ## Transcript
 

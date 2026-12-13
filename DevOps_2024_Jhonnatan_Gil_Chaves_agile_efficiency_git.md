@@ -1,6 +1,6 @@
 # Unlocking Agile Efficiency: DevOps Speedup with GIT
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Jhonnatan Gil Chaves](https://www.conf42.com/speaker_Jhonnatan_Gil_Chaves) (DevOps Engineer @ Globant). Page: https://www.conf42.com/DevOps_2024_Jhonnatan_Gil_Chaves_agile_efficiency_git
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Jhonnatan Gil Chaves](https://www.conf42.com/speaker_Jhonnatan_Gil_Chaves) (DevOps Engineer @ Globant), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Jhonnatan_Gil_Chaves_agile_efficiency_git
 
 Video: https://www.youtube.com/watch?v=VBNL7-Za-SM
 
@@ -27,6 +27,10 @@ In this presentation, we will explore how to unlock agile efficiency by leveragi
 - So we talk in a big scope about the agile, about DevOps, about what is bcs and CDLC. What kind of features we can enable using exactly the IAC concepts behind of the DevOps and how to base it on these tools. That is the biggest challenge here.
 
 - So that for today. I appreciate if you will be contact for me. You can follow me on this social network that you able to check for that. Thank you for your time and see you on the next one.
+
+## How to cite this talk
+
+Jhonnatan Gil Chaves, "Unlocking Agile Efficiency: DevOps Speedup with GIT", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Jhonnatan_Gil_Chaves_agile_efficiency_git
 
 ## Transcript
 

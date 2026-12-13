@@ -1,12 +1,16 @@
 # Site Reliability at the Quantum Frontier: Ensuring Robustness in Hybrid Quantum-Classical Neural Networks
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Karthikeyan Rajamani](https://www.conf42.com/speaker_Karthikeyan_Rajamani) (Lead SRE @ Thomson Reuters). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Karthikeyan_Rajamani_site_reliability_quantum
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Karthikeyan Rajamani](https://www.conf42.com/speaker_Karthikeyan_Rajamani) (Lead SRE @ Thomson Reuters), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Karthikeyan_Rajamani_site_reliability_quantum
 
 Video: https://www.youtube.com/watch?v=GsR69tPgC20
 
 ## Abstract
 
 Experience the quantum edge! Learn how Hybrid Quantum-Classical Neural Networks fuse superposition with proven AI to conquer complex tasks. Unlock unstoppable, scalable performance while bridging science and production reliability—your chance to redefine the future of computing awaits! ​​
+
+## How to cite this talk
+
+Karthikeyan Rajamani, "Site Reliability at the Quantum Frontier: Ensuring Robustness in Hybrid Quantum-Classical Neural Networks", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Karthikeyan_Rajamani_site_reliability_quantum
 
 ## Transcript
 

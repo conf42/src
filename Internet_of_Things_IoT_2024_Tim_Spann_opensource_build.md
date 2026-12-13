@@ -1,12 +1,16 @@
 # Building IoT Applications With Open Source
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Principal Developer Advocate @ Zilliz). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Tim_Spann_opensource_build
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Principal Developer Advocate @ Zilliz), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Tim_Spann_opensource_build
 
 Video: https://www.youtube.com/watch?v=Vgr1wnzxxB8
 
 ## Abstract
 
 Utilizing open-source software, we can easily build open-source IoT applications that run on commercial and enterprise hardware anywhere.
+
+## How to cite this talk
+
+Tim Spann, "Building IoT Applications With Open Source", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Tim_Spann_opensource_build
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Architectural Caching Patterns for Kubernetes
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Rafal Leszko](https://www.conf42.com/speaker_Rafal_Leszko) (Cloud-Native Team Lead @ Hazelcast). Page: https://www.conf42.com/Cloud_Native_2021_Rafal_Leszko_architectural_caching_patterns_kubernetes
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Rafal Leszko](https://www.conf42.com/speaker_Rafal_Leszko) (Cloud-Native Team Lead @ Hazelcast), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Rafal_Leszko_architectural_caching_patterns_kubernetes
 
 Video: https://www.youtube.com/watch?v=3FE1wMMfw2w
 
@@ -28,6 +28,10 @@ In this session you'll see:
 - Last caching topology will be reverse proxy sidecar caching. Application will be not even aware that such a thing as a cache exists. Nginx is a good solution but has some problems. You can do it in a declarative manner at the functionality of caching.
 
 - A simple decision tree can help you decide which caching pattern is for you. Do my applications need to be aware of caching? If no, use reverse proxy with Nginx. If yes, use sidecar caching. Last question is is my deployment cloud and if no run your own on premises client server?
+
+## How to cite this talk
+
+Rafal Leszko, "Architectural Caching Patterns for Kubernetes", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Rafal_Leszko_architectural_caching_patterns_kubernetes
 
 ## Transcript
 

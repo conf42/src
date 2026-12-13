@@ -1,6 +1,6 @@
 # Cloud Native Chaos Engineering
 
-A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [Uma Mukkara](https://www.conf42.com/speaker_Uma_Mukkara) (CEO @ Chaos Native). Page: https://www.conf42.com/Chaos_Engineering_2020_Uma_Mukkara_cloud_native
+A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [Uma Mukkara](https://www.conf42.com/speaker_Uma_Mukkara) (CEO @ Chaos Native), January 23 2020. Page: https://www.conf42.com/Chaos_Engineering_2020_Uma_Mukkara_cloud_native
 
 Video: https://www.youtube.com/watch?v=KUyIjjgYhl0
 
@@ -21,6 +21,10 @@ In Cloud Native Chaos engineering, the developers develop chaos tests as an exte
 - You can orchestrate all your experiments using litmus. The way they are written, you just need to convert them into a Docker image. And then these community is developing more tools to observe chaos. You will slowly see that the entire Kubernetes chaos engineering can be practiced just by installinglitmus.
 
 - So that's summary of how a cloud native chaos engineering framework can work. It's on the Kubernetes slack itself. And then hopefully more contributions will come from the community.
+
+## How to cite this talk
+
+Uma Mukkara, "Cloud Native Chaos Engineering", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Uma_Mukkara_cloud_native
 
 ## Transcript
 

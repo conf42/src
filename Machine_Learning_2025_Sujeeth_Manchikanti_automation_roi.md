@@ -1,6 +1,6 @@
 # Rethinking Test Automation: A Modern Approach to Managing Complexity and Enhancing ROI
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sujeeth Manchikanti](https://www.conf42.com/speaker_Sujeeth_Manchikanti) (Test Architect @ Capgemini). Page: https://www.conf42.com/Machine_Learning_2025_Sujeeth_Manchikanti_automation_roi
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sujeeth Manchikanti](https://www.conf42.com/speaker_Sujeeth_Manchikanti) (Test Architect @ Capgemini), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Sujeeth_Manchikanti_automation_roi
 
 Video: https://www.youtube.com/watch?v=zQp8vZAc3FM
 
@@ -32,6 +32,10 @@ In many enterprises, automation initiatives suffer from the **"White Elephant" s
 This session will provide practical strategies for adopting and scaling a **sustainable test automation strategy**. Attendees will learn how to:
 - **Reduce costs** - **Improve testing efficiency** - **Boost quality and ROI**
 Join us to discover how this innovative approach can drive better results in your test automation efforts.
+
+## How to cite this talk
+
+Sujeeth Manchikanti, "Rethinking Test Automation: A Modern Approach to Managing Complexity and Enhancing ROI", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sujeeth_Manchikanti_automation_roi
 
 ## Transcript
 

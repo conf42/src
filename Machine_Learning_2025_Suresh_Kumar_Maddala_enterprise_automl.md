@@ -1,6 +1,6 @@
 # Democratizing Enterprise AI: How AutoML Is Transforming Predictive Analytics with 60–80% Faster Development
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Suresh Kumar Maddala](https://www.conf42.com/speaker_Suresh_Kumar_Maddala) (Senior Data Scientist @ Walmart). Page: https://www.conf42.com/Machine_Learning_2025_Suresh_Kumar_Maddala_enterprise_automl
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Suresh Kumar Maddala](https://www.conf42.com/speaker_Suresh_Kumar_Maddala) (Senior Data Scientist @ Walmart), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Suresh_Kumar_Maddala_enterprise_automl
 
 Video: https://www.youtube.com/watch?v=V_dEHUKmsOw
 
@@ -11,6 +11,10 @@ Our findings show that organizations adopting AutoML often achieve 60–80% redu
 While the advantages are substantial, implementation is not without challenges. These include model interpretability, data quality constraints, domain-specific customization needs, and organizational readiness. We will discuss proven strategies for addressing these barriers, drawing on successful deployments in financial services, healthcare, and manufacturing.
 The talk will also look ahead to the convergence of AutoML with explainable AI, edge computing, and federated learning—technologies that are poised to expand enterprise capabilities while introducing new governance requirements in response to emerging regulatory frameworks.
 Attendees will gain strategic insights and practical guidance for integrating AutoML into their data-driven decision-making infrastructure, emphasizing an approach that balances innovation with human oversight and domain expertise.
+
+## How to cite this talk
+
+Suresh Kumar Maddala, "Democratizing Enterprise AI: How AutoML Is Transforming Predictive Analytics with 60–80% Faster Development", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Suresh_Kumar_Maddala_enterprise_automl
 
 ## Transcript
 

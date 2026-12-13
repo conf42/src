@@ -1,6 +1,6 @@
 # Building a business-critical data platform to process over £34bn in card transactions
 
-A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Sandeep Mehta](https://www.conf42.com/speaker_Sandeep_Mehta) (Engineering Manager, Data Platforms @ Dojo). Page: https://www.conf42.com/Kube_Native_2023_Sandeep_Mehta_businesscritical_data_platform_process_card_transactions
+A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Sandeep Mehta](https://www.conf42.com/speaker_Sandeep_Mehta) (Engineering Manager, Data Platforms @ Dojo), September 28 2023. Page: https://www.conf42.com/Kube_Native_2023_Sandeep_Mehta_businesscritical_data_platform_process_card_transactions
 
 Video: https://www.youtube.com/watch?v=wjcWbRczujw
 
@@ -19,6 +19,10 @@ This talk is about building Highly Scalable Self Serve Data Platform to support 
 - A bit more about auto scaling. Auto scaling is a crucial part of our platform. There are two types of scaling available, right? High level two types. Vertical auto scaling means assigning more resources to the pods that are already running. Multiple ways to trigger this auto scaling you can trigger based on resource usage.
 
 - We use Kubernetes cluster autoscaler to scale the size of kubernetes. It works by automatically scaling up or down by adding or removing nodes. Files processing can become very scalable all of a sudden. This is where it becomes more like a self serve data platform.
+
+## How to cite this talk
+
+Sandeep Mehta, "Building a business-critical data platform to process over £34bn in card transactions", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Sandeep_Mehta_businesscritical_data_platform_process_card_transactions
 
 ## Transcript
 

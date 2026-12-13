@@ -1,12 +1,16 @@
 # Bridging the MLOps Gap: From AI Research to Production-Ready Systems
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Bharath Reddy Baddam](https://www.conf42.com/speaker_Bharath_Reddy_Baddam) (Senior Salesforce Developer @ Senior Salesforce Developer New York Life Insurance Company). Page: https://www.conf42.com/MLOps_2025_Bharath_Reddy_Baddam_bridging_mlops_gap
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Bharath Reddy Baddam](https://www.conf42.com/speaker_Bharath_Reddy_Baddam) (Senior Salesforce Developer @ Senior Salesforce Developer New York Life Insurance Company), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Bharath_Reddy_Baddam_bridging_mlops_gap
 
 Video: https://www.youtube.com/watch?v=gAltdyeaI1U
 
 ## Abstract
 
 Turn your ML experiments into bulletproof production systems! Discover battle-tested MLOps patterns that get 80% more models to production. From automated pipelines to real-time monitoring—learn the cloud-native secrets that Fortune 500 teams use to scale AI without the headaches.
+
+## How to cite this talk
+
+Bharath Reddy Baddam, "Bridging the MLOps Gap: From AI Research to Production-Ready Systems", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Bharath_Reddy_Baddam_bridging_mlops_gap
 
 ## Transcript
 

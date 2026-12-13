@@ -1,12 +1,16 @@
 # Quantum CloudOps: Architecting Future-Ready Digital Ecosystems through Quantum-Enhanced DevOps and Hybrid Cloud Integration
 
-A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Srinivas Sriram Mantrala](https://www.conf42.com/speaker_Srinivas_Sriram_Mantrala). Page: https://www.conf42.com/Quantum_Computing_2025_Srinivas_Sriram_Mantrala_quantum_cloudops_devops
+A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Srinivas Sriram Mantrala](https://www.conf42.com/speaker_Srinivas_Sriram_Mantrala), June 19 2025. Page: https://www.conf42.com/Quantum_Computing_2025_Srinivas_Sriram_Mantrala_quantum_cloudops_devops
 
 Video: https://www.youtube.com/watch?v=krpU5lveOIc
 
 ## Abstract
 
 Unlock exponential computational power where quantum meets cloud! Discover how Quantum CloudOps transforms impossible problems into competitive advantages.
+
+## How to cite this talk
+
+Srinivas Sriram Mantrala, "Quantum CloudOps: Architecting Future-Ready Digital Ecosystems through Quantum-Enhanced DevOps and Hybrid Cloud Integration", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Srinivas_Sriram_Mantrala_quantum_cloudops_devops
 
 ## Transcript
 

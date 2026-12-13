@@ -1,12 +1,16 @@
 # Spring Boot Observability: Building Self-Healing Microservices for Modern SRE Practices
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Krishna Rao Vemula](https://www.conf42.com/speaker_Krishna_Rao_Vemula) (Ikon Tech Services LLC). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Krishna_Rao_Vemula_spring_boot_observability
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Krishna Rao Vemula](https://www.conf42.com/speaker_Krishna_Rao_Vemula) (Ikon Tech Services LLC), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Krishna_Rao_Vemula_spring_boot_observability
 
 Video: https://www.youtube.com/watch?v=mDxi4JQC2hg
 
 ## Abstract
 
 Discover how Spring Boot transforms SRE practices by enabling self-healing microservices with built-in observability. Learn to slash MTTR, implement chaos engineering, and create resilient systems that prevent cascading failures—all while reducing on-call burdens.
+
+## How to cite this talk
+
+Krishna Rao Vemula, "Spring Boot Observability: Building Self-Healing Microservices for Modern SRE Practices", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Krishna_Rao_Vemula_spring_boot_observability
 
 ## Transcript
 

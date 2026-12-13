@@ -1,6 +1,6 @@
 # Humana DevOps Journey - The Road Less Traveled
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Rupesh Kumar](https://www.conf42.com/speaker_Rupesh_Kumar) (Principal DevOps @ Humana, Inc.) and [Andrew Foster](https://www.conf42.com/speaker_Andrew_Foster) (Director - DevOps Engineering @ Humana, Inc.). Page: https://www.conf42.com/DevOps_2023_Rupesh_Kumar_Andrew_Foster_humana_devops_journey
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Rupesh Kumar](https://www.conf42.com/speaker_Rupesh_Kumar) (Principal DevOps @ Humana, Inc.) and [Andrew Foster](https://www.conf42.com/speaker_Andrew_Foster) (Director - DevOps Engineering @ Humana, Inc.), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Rupesh_Kumar_Andrew_Foster_humana_devops_journey
 
 Video: https://www.youtube.com/watch?v=YJ-AW7hwKhQ
 
@@ -30,6 +30,10 @@ We are working hard each day to challenge the routine and pioneer simplicity and
 - Humana has over 1600 applications and components with over 300 teams. We have over 10 million lines of code with over 17,000 CI CD pipelines. Over 56% of automation releases over manual releases. 97% of our releases are eligible for releases in production.
 
 - Rapesh: As we all know, DevOps is certainly a journey and not a destination. Hopefully next year Andrew and I will come back again to share new challenges and opportunities. With that, I would say thank you for tuning in and joining our session.
+
+## How to cite this talk
+
+Rupesh Kumar and Andrew Foster, "Humana DevOps Journey - The Road Less Traveled", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Rupesh_Kumar_Andrew_Foster_humana_devops_journey
 
 ## Transcript
 

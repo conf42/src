@@ -1,12 +1,16 @@
 # Building Intelligent Platform Infrastructure: AI-Driven Observability and Self-Healing Systems at Scale
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Ajay Averineni](https://www.conf42.com/speaker_Ajay_Averineni) (Lead Application Developer @ IBM). Page: https://www.conf42.com/Platform_Engineering_2025_Ajay_Averineni_observability_healing_intelligent
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Ajay Averineni](https://www.conf42.com/speaker_Ajay_Averineni) (Lead Application Developer @ IBM), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Ajay_Averineni_observability_healing_intelligent
 
 Video: https://www.youtube.com/watch?v=s1Q9xbnEn1Q
 
 ## Abstract
 
 Turn your infrastructure into a self-healing machine! Learn how AI cut our downtime from 4.38 hours to 5 minutes yearly, saved $3.2M in ops costs, and made deployments 3x faster. Real code, real metrics, zero hype - just battle-tested ML that actually works in production.
+
+## How to cite this talk
+
+Ajay Averineni, "Building Intelligent Platform Infrastructure: AI-Driven Observability and Self-Healing Systems at Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Ajay_Averineni_observability_healing_intelligent
 
 ## Transcript
 

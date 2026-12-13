@@ -1,6 +1,6 @@
 # Intentional Delivery in AI-Driven Database DevOps
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Muthu Saravanan](https://www.conf42.com/speaker_Muthu_Saravanan) (Director- UX Design @ Mind-Pros Inc). Page: https://www.conf42.com/Database_DevOps_2026_Muthu_Saravanan_alerts_telemetry_platform
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Muthu Saravanan](https://www.conf42.com/speaker_Muthu_Saravanan) (Director- UX Design @ Mind-Pros Inc), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Muthu_Saravanan_alerts_telemetry_platform
 
 Video: https://www.youtube.com/watch?v=4w9uV6vhQzQ
 
@@ -11,6 +11,10 @@ AI-assisted development is transforming Database DevOps, shifting the core const
 HAX (Human & AI Experience), conceptualized by Muthu and developed by Esperia, offers a structured approach to this shift. It integrates two complementary systems: HX (Human Experience), which preserves essential human judgment in areas like system design, data modeling, governance, and reasoning, and AX (AI Experience), which applies AI intentionally across six capability areas: detect, predict, scale, synthesize, execute, and ethics. Together, they ensure that automation enhances—not compromises—data integrity, performance, and reliability.
 
 The framework operates through a six-stage delivery methodology spanning Discovery, Design, and Development, clarifying where human oversight is critical and where AI can safely accelerate tasks such as query optimization, migration workflows, and observability insights. HAX supports both lightweight adoption within existing DevOps pipelines and scaled implementation through reusable knowledge artifacts that standardize AI interactions across tools like ChatGPT and Gemini.
+
+## How to cite this talk
+
+Muthu Saravanan, "Intentional Delivery in AI-Driven Database DevOps", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Muthu_Saravanan_alerts_telemetry_platform
 
 ## Transcript
 

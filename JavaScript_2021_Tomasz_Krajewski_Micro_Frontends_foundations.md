@@ -1,6 +1,6 @@
 # Micro Frontends - foundations
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Tomasz Krajewski](https://www.conf42.com/speaker_Tomasz_Krajewski) (Tech Lead @ Frontend House). Page: https://www.conf42.com/JavaScript_2021_Tomasz_Krajewski_Micro_Frontends_foundations
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Tomasz Krajewski](https://www.conf42.com/speaker_Tomasz_Krajewski) (Tech Lead @ Frontend House), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Tomasz_Krajewski_Micro_Frontends_foundations
 
 Video: https://www.youtube.com/watch?v=ydG6j83DTnU
 
@@ -17,6 +17,10 @@ First I will speak about software architecture and present two approaches - the 
 - Micro frontends are the adaptation of the distributed architecture for the web applications. Each module is a separate self contained app with on ecosystem. Modularization makes it easy to scale. Independent development teams can collaborate on the front end app easily performance optimization opportunities.
 
 - The separate development teams can work on different areas of our platform, each specialized in a different technology. One of the benefits is that we can easily compose the new apps by reuse of the currently existing modules or adding a new one. Some big players also trust in the micro frontends architecture.
+
+## How to cite this talk
+
+Tomasz Krajewski, "Micro Frontends - foundations", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Tomasz_Krajewski_Micro_Frontends_foundations
 
 ## Transcript
 

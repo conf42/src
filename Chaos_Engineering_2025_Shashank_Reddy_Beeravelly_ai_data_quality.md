@@ -1,12 +1,16 @@
 # Harnessing AI for Chaos-Resilient Data Quality: Ensuring Accuracy, Speed, and Real-World Impact
 
-A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Shashank Reddy Beeravelly](https://www.conf42.com/speaker_Shashank_Reddy_Beeravelly) (Software Engineer @ Walmart). Page: https://www.conf42.com/Chaos_Engineering_2025_Shashank_Reddy_Beeravelly_ai_data_quality
+A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Shashank Reddy Beeravelly](https://www.conf42.com/speaker_Shashank_Reddy_Beeravelly) (Software Engineer @ Walmart), February 20 2025. Page: https://www.conf42.com/Chaos_Engineering_2025_Shashank_Reddy_Beeravelly_ai_data_quality
 
 Video: https://www.youtube.com/watch?v=Bx7p-z8Mhkc
 
 ## Abstract
 
 Struggling with chaotic, unreliable data? Discover how AI slashes data errors, boosts accuracy by 42%, and processes 850K records/min with 99% precision. Learn real-world strategies to transform your data ecosystem, cut costs, and drive smarter decisions—faster. AI is your chaos-proof advantage!
+
+## How to cite this talk
+
+Shashank Reddy Beeravelly, "Harnessing AI for Chaos-Resilient Data Quality: Ensuring Accuracy, Speed, and Real-World Impact", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Shashank_Reddy_Beeravelly_ai_data_quality
 
 ## Transcript
 

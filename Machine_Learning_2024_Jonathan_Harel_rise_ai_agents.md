@@ -1,6 +1,6 @@
 # The Rise of AI Agents
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Jonathan Harel](https://www.conf42.com/speaker_Jonathan_Harel) (Co-founder, VP R&D @ Fine). Page: https://www.conf42.com/Machine_Learning_2024_Jonathan_Harel_rise_ai_agents
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Jonathan Harel](https://www.conf42.com/speaker_Jonathan_Harel) (Co-founder, VP R&D @ Fine), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Jonathan_Harel_rise_ai_agents
 
 Video: https://www.youtube.com/watch?v=E2hZlNE5oo8
 
@@ -19,6 +19,10 @@ Video: https://www.youtube.com/watch?v=E2hZlNE5oo8
 - The most interesting part about agents planning is the way that we take a task and break it into sub tasks. Chain of thoughts, self critiques, reflection, all of these aspects make up for our ability to take a big task that is pretty unknown, how to solve.
 
 -  AI agents will serve us, will help us do things, but not in this dystopic manner. The world of AI agents is taking a lot of inspiration from humans. It will take a few years before we can master this actual, actual application of AI Agents.
+
+## How to cite this talk
+
+Jonathan Harel, "The Rise of AI Agents", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Jonathan_Harel_rise_ai_agents
 
 ## Transcript
 

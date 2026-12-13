@@ -1,12 +1,16 @@
 # Building Ultra-Low Latency 5G Systems in Rust: Memory Safety Meets Performance
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Riddhi Patel](https://www.conf42.com/speaker_Riddhi_Patel) (DRC System LLC). Page: https://www.conf42.com/Rustlang_2025_Riddhi_Patel_memory_safety_zero
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Riddhi Patel](https://www.conf42.com/speaker_Riddhi_Patel) (DRC System LLC), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Riddhi_Patel_memory_safety_zero
 
 Video: https://www.youtube.com/watch?v=d2_M-n4DMj8
 
 ## Abstract
 
 Revolutionary Rust-powered 5G architecture achieves sub-5ms latency with zero memory safety compromises! See how Rust's ownership model enables 300% throughput gains while eliminating entire classes of bugs. Perfect for systems programmers ready to build tomorrow's infrastructure safely and fast.
+
+## How to cite this talk
+
+Riddhi Patel, "Building Ultra-Low Latency 5G Systems in Rust: Memory Safety Meets Performance", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Riddhi_Patel_memory_safety_zero
 
 ## Transcript
 

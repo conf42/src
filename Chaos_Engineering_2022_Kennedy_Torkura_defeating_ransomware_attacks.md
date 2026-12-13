@@ -1,6 +1,6 @@
 # Defeating Ransomware Attacks with Security Chaos Engineering
 
-A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Kennedy Torkura](https://www.conf42.com/speaker_Kennedy_Torkura) (Co-Founder & CTO @ Mitigant). Page: https://www.conf42.com/Chaos_Engineering_2022_Kennedy_Torkura_defeating_ransomware_attacks
+A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Kennedy Torkura](https://www.conf42.com/speaker_Kennedy_Torkura) (Co-Founder & CTO @ Mitigant), March 10 2022. Page: https://www.conf42.com/Chaos_Engineering_2022_Kennedy_Torkura_defeating_ransomware_attacks
 
 Video: https://www.youtube.com/watch?v=y_Ve7jiHDFA
 
@@ -29,6 +29,10 @@ Due to the rapid increase of ransomware attacks in the last year, 2021 was tagge
 - Security incident response in cloud environment introduces a lot of challenges. These challenges kind of impact or kind of limit how efficient runbooks can be. Runbooks have to be updated periodically, as often as possible. Also these runbooks must be aligned with the current state of the infrastructure.
 
 - Cloud environments are not immune to ransomware attacks they can suffer from. You can use security chaos engineering to check whether you are resistant to ransomware attack. I am readily available for you online or on Twitter to answer your questions around this topic.
+
+## How to cite this talk
+
+Kennedy Torkura, "Defeating Ransomware Attacks with Security Chaos Engineering", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Kennedy_Torkura_defeating_ransomware_attacks
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Data-Oriented programming
 
-A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Yehonathan Sharvit](https://www.conf42.com/speaker_Yehonathan_Sharvit) (Clojure Wizard @ Cycognito). Page: https://www.conf42.com/Enterprise_Software_2021_Yehonathan_Sharvit_data_oriented_programming
+A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Yehonathan Sharvit](https://www.conf42.com/speaker_Yehonathan_Sharvit) (Clojure Wizard @ Cycognito), March 25 2021. Page: https://www.conf42.com/Enterprise_Software_2021_Yehonathan_Sharvit_data_oriented_programming
 
 Video: https://www.youtube.com/watch?v=Vz9rkr_p3Ts
 
@@ -17,6 +17,10 @@ After attending this talk, you will be able to apply Data-Oriented programming p
 - When we pass an object or an argument to a method, we have to ask ourselves whether the object is passed by reference or by value. This is one thing that makes the code hard to understand or to write. Another thing is in a multithreaded system, we need to be careful when we pass object references to method. This could be solved with annotations.
 
 - In the book you will learn how to leverage efficient immutable collections, or sometimes we call them efficient persistent collections. You can enjoy a 50% discount with the coupon that appears here on the screen. Enjoy the insight coming from data dataoriented programming and apply them with fun to your Java programs.
+
+## How to cite this talk
+
+Yehonathan Sharvit, "Data-Oriented programming", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Yehonathan_Sharvit_data_oriented_programming
 
 ## Transcript
 

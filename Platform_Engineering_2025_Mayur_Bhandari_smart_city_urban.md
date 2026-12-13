@@ -1,12 +1,16 @@
 # Building Resilient Smart City Platforms: Engineering Distributed Systems at Urban Scale
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Mayur Bhandari](https://www.conf42.com/speaker_Mayur_Bhandari) (Software Engineer @ Microsoft). Page: https://www.conf42.com/Platform_Engineering_2025_Mayur_Bhandari_smart_city_urban
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Mayur Bhandari](https://www.conf42.com/speaker_Mayur_Bhandari) (Software Engineer @ Microsoft), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Mayur_Bhandari_smart_city_urban
 
 Video: https://www.youtube.com/watch?v=HavvZzTQJnU
 
 ## Abstract
 
 Ever wondered how cities handle 1.2M concurrent operations without breaking? Discover the platform engineering secrets behind 99.7% uptime smart cities, from chaos engineering at urban scale to ML pipelines processing 5K+ sensors. Real war stories, hard-won lessons, epic failures included!
+
+## How to cite this talk
+
+Mayur Bhandari, "Building Resilient Smart City Platforms: Engineering Distributed Systems at Urban Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Mayur_Bhandari_smart_city_urban
 
 ## Transcript
 

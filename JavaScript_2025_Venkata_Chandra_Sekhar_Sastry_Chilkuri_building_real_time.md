@@ -1,12 +1,16 @@
 # Building Real-Time Feature Pipelines: JavaScript's Role in Modern Data-Driven Applications
 
-A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Venkata Chandra Sekhar Sastry Chilkuri](https://www.conf42.com/speaker_Venkata_Chandra_Sekhar_Sastry_Chilkuri) (Senior Data Engineer @ Apple). Page: https://www.conf42.com/JavaScript_2025_Venkata_Chandra_Sekhar_Sastry_Chilkuri_building_real_time
+A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Venkata Chandra Sekhar Sastry Chilkuri](https://www.conf42.com/speaker_Venkata_Chandra_Sekhar_Sastry_Chilkuri) (Senior Data Engineer @ Apple), October 30 2025. Page: https://www.conf42.com/JavaScript_2025_Venkata_Chandra_Sekhar_Sastry_Chilkuri_building_real_time
 
 Video: https://www.youtube.com/watch?v=XdnqS2X9tZs
 
 ## Abstract
 
 Unlock JavaScript's AI superpowers! Build intelligent web apps that adapt in real-time. Learn to create scalable feature pipelines, integrate ML inference, and deliver personalized experiences. From Node.js to browser AI, transform how users interact with your applications
+
+## How to cite this talk
+
+Venkata Chandra Sekhar Sastry Chilkuri, "Building Real-Time Feature Pipelines: JavaScript's Role in Modern Data-Driven Applications", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Venkata_Chandra_Sekhar_Sastry_Chilkuri_building_real_time
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Optimizing Offer Management Through Enterprise Application Integration (EAI): A Data-Driven Approach
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Vamsi Srivangipuram](https://www.conf42.com/speaker_Vamsi_Srivangipuram) (Principal Software Engineer @ DIRECTV). Page: https://www.conf42.com/Platform_Engineering_2024_Vamsi_Srivangipuram_management_integration_datadriven
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Vamsi Srivangipuram](https://www.conf42.com/speaker_Vamsi_Srivangipuram) (Principal Software Engineer @ DIRECTV), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Vamsi_Srivangipuram_management_integration_datadriven
 
 Video: https://www.youtube.com/watch?v=SVsdcUDziwI
 
 ## Abstract
 
 Unlock the power of Enterprise Application Integration (EAI) to boost customer engagement and retention! Discover how strategic EAI implementation enhances personalized offer management, increases conversion rates, and reduces costs.
+
+## How to cite this talk
+
+Vamsi Srivangipuram, "Optimizing Offer Management Through Enterprise Application Integration (EAI): A Data-Driven Approach", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Vamsi_Srivangipuram_management_integration_datadriven
 
 ## Transcript
 

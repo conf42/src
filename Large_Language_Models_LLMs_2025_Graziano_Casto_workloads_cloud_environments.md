@@ -1,12 +1,16 @@
 # Challenges and takeaways of managing AI workloads on cloud environments
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Graziano Casto](https://www.conf42.com/speaker_Graziano_Casto) (DevRel Engineer @ Mia-Platform). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Graziano_Casto_workloads_cloud_environments
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Graziano Casto](https://www.conf42.com/speaker_Graziano_Casto) (DevRel Engineer @ Mia-Platform), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Graziano_Casto_workloads_cloud_environments
 
 Video: https://www.youtube.com/watch?v=K6NFlEEQ2i8
 
 ## Abstract
 
 Cloud Native and AI integration offers innovation but exposes ecosystem gaps. The Cloud Native Artificial Intelligence paradigm optimizes AI workloads using K8s, serverless and microservices. This talk explores CNAI’s potential, addressing challenges and unlocking future AI-driven opportunities.
+
+## How to cite this talk
+
+Graziano Casto, "Challenges and takeaways of managing AI workloads on cloud environments", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Graziano_Casto_workloads_cloud_environments
 
 ## Transcript
 

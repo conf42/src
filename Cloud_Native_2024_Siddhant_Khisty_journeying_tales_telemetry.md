@@ -1,6 +1,6 @@
 # Journeying through the Tales of Telemetry - A Dive into the OpenTelemetry Framework
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Siddhant Khisty](https://www.conf42.com/speaker_Siddhant_Khisty) (Developer Advocate @ SigLens). Page: https://www.conf42.com/Cloud_Native_2024_Siddhant_Khisty_journeying_tales_telemetry
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Siddhant Khisty](https://www.conf42.com/speaker_Siddhant_Khisty) (Developer Advocate @ SigLens), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Siddhant_Khisty_journeying_tales_telemetry
 
 Video: https://www.youtube.com/watch?v=OKxdF1syG3g
 
@@ -17,6 +17,10 @@ In the vast landscape of modern computing, understanding the inner workings of o
 -  observability allows you to get deep insights into your system. It's also useful for debugging issues and predicting any sort of future issues. There are three main pillars of observability: logs, metrics and traces.
 
 - Opentelemetry is simply a framework which you can use for implementing observability within your systems. A lot of the existing standards have all pretty much been merged into OpENTelemetry. There's also a really useful feature which is compatible with just a few languages. It tries and automatically instrument all of your code.
+
+## How to cite this talk
+
+Siddhant Khisty, "Journeying through the Tales of Telemetry - A Dive into the OpenTelemetry Framework", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Siddhant_Khisty_journeying_tales_telemetry
 
 ## Transcript
 

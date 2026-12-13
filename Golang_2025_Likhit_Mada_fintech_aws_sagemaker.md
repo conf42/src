@@ -1,12 +1,16 @@
 # Accelerating Fintech Innovation with AWS SageMaker: Unlocking the Power of Predictive Analytics and Machine Learning
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Likhit Mada](https://www.conf42.com/speaker_Likhit_Mada) (Senior Software Engineer @ Intuit). Page: https://www.conf42.com/Golang_2025_Likhit_Mada_fintech_aws_sagemaker
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Likhit Mada](https://www.conf42.com/speaker_Likhit_Mada) (Senior Software Engineer @ Intuit), April 3 2025. Page: https://www.conf42.com/Golang_2025_Likhit_Mada_fintech_aws_sagemaker
 
 Video: https://www.youtube.com/watch?v=DYTYNghY4Es
 
 ## Abstract
 
 Unlock the future of fintech with AWS SageMaker! Accelerate fraud detection, optimize credit scoring, and enhance customer insights using machine learning. Learn strategies to deploy models faster while ensuring security and compliance in this rapidly growing industry.
+
+## How to cite this talk
+
+Likhit Mada, "Accelerating Fintech Innovation with AWS SageMaker: Unlocking the Power of Predictive Analytics and Machine Learning", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Likhit_Mada_fintech_aws_sagemaker
 
 ## Transcript
 

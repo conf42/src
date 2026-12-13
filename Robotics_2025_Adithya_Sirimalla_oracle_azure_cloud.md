@@ -1,12 +1,16 @@
 # Optimizing Oracle & SQL Server in the Cloud: A Practical Framework for High-Performance Database Management on AWS & Azure
 
-A talk at [Conf42 Robotics 2025](https://www.conf42.com/robotics2025) by [Adithya Sirimalla](https://www.conf42.com/speaker_Adithya_Sirimalla) (Software Developer and DBA @ Enliven Technologies). Page: https://www.conf42.com/Robotics_2025_Adithya_Sirimalla_oracle_azure_cloud
+A talk at [Conf42 Robotics 2025](https://www.conf42.com/robotics2025) by [Adithya Sirimalla](https://www.conf42.com/speaker_Adithya_Sirimalla) (Software Developer and DBA @ Enliven Technologies), November 20 2025. Page: https://www.conf42.com/Robotics_2025_Adithya_Sirimalla_oracle_azure_cloud
 
 Video: https://www.youtube.com/watch?v=AGYd8ZU6Ja8
 
 ## Abstract
 
 Cloud databases drive robotics and automation. Learn how to optimize Oracle & SQL Server with AWS & Azure tools improving performance, scalability, and efficiency while preparing for serverless and AI-driven futures.
+
+## How to cite this talk
+
+Adithya Sirimalla, "Optimizing Oracle & SQL Server in the Cloud: A Practical Framework for High-Performance Database Management on AWS & Azure", Conf42 Robotics 2025, November 20 2025. https://www.conf42.com/Robotics_2025_Adithya_Sirimalla_oracle_azure_cloud
 
 ## Transcript
 

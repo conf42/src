@@ -1,12 +1,16 @@
 # Real-Time Data for Generative Feedback Loop (GFL) Automation
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Bobur Umurzokov](https://www.conf42.com/speaker_Bobur_Umurzokov) (Developer Relations Manager @ GlassFlow). Page: https://www.conf42.com/Prompt_Engineering_2024_Bobur_Umurzokov_realtime_data_automation
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Bobur Umurzokov](https://www.conf42.com/speaker_Bobur_Umurzokov) (Developer Relations Manager @ GlassFlow), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Bobur_Umurzokov_realtime_data_automation
 
 Video: https://www.youtube.com/watch?v=mdh66-HwToY
 
 ## Abstract
 
 Explore diverse real-world applications of GFL across different industries.
+
+## How to cite this talk
+
+Bobur Umurzokov, "Real-Time Data for Generative Feedback Loop (GFL) Automation", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Bobur_Umurzokov_realtime_data_automation
 
 ## Transcript
 

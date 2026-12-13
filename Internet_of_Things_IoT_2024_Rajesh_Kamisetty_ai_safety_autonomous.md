@@ -1,12 +1,16 @@
 # AI-Driven Safety Innovations: Advancing Autonomous Vehicle Technology Through Real-Time Intelligence
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Rajesh Kamisetty](https://www.conf42.com/speaker_Rajesh_Kamisetty) (Lead Software Engineer @ S&P Global). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Rajesh_Kamisetty_ai_safety_autonomous
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Rajesh Kamisetty](https://www.conf42.com/speaker_Rajesh_Kamisetty) (Lead Software Engineer @ S&P Global), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Rajesh_Kamisetty_ai_safety_autonomous
 
 Video: https://www.youtube.com/watch?v=csyROTRzReQ
 
 ## Abstract
 
 Discover how AI is revolutionizing autonomous vehicles with 98.5% real-time object detection, 99.9999% reliability, and 97% pedestrian safety. Dive into cutting-edge sensor fusion, deep learning, and V2X innovations driving the future of safer, smarter transportation.
+
+## How to cite this talk
+
+Rajesh Kamisetty, "AI-Driven Safety Innovations: Advancing Autonomous Vehicle Technology Through Real-Time Intelligence", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Rajesh_Kamisetty_ai_safety_autonomous
 
 ## Transcript
 

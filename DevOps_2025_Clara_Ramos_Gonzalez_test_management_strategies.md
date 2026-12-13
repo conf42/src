@@ -1,12 +1,16 @@
 # DevOps Test Management Strategies
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Clara Ramos Gonzalez](https://www.conf42.com/speaker_Clara_Ramos_Gonzalez) (Consultant). Page: https://www.conf42.com/DevOps_2025_Clara_Ramos_Gonzalez_test_management_strategies
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Clara Ramos Gonzalez](https://www.conf42.com/speaker_Clara_Ramos_Gonzalez) (Consultant), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Clara_Ramos_Gonzalez_test_management_strategies
 
 Video: https://www.youtube.com/watch?v=hM-nqDBRuKs
 
 ## Abstract
 
 Test management in a DevOps framework, how to construct your strategy for testing, what to have in mind and why you should always have an individual test plan at SDLC level, at project level and company level. We will also learn the importance to have two test approaches working at the same time.
+
+## How to cite this talk
+
+Clara Ramos Gonzalez, "DevOps Test Management Strategies", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Clara_Ramos_Gonzalez_test_management_strategies
 
 ## Transcript
 

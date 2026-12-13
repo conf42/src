@@ -1,12 +1,16 @@
 # Platform Engineering Decision Framework: Microservices vs. Monolith for Scalable Cloud Infrastructure
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Rajani Jayantha](https://www.conf42.com/speaker_Rajani_Jayantha) (Senior Engineer @ Wayfair). Page: https://www.conf42.com/Platform_Engineering_2025_Rajani_Jayantha_monolith_microservices_decision
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Rajani Jayantha](https://www.conf42.com/speaker_Rajani_Jayantha) (Senior Engineer @ Wayfair), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Rajani_Jayantha_monolith_microservices_decision
 
 Video: https://www.youtube.com/watch?v=dx0kQ4c8dp8
 
 ## Abstract
 
 Learn a proven framework for choosing between microservices and monolith architectures that platform engineers use to build scalable, reliable infrastructure. Real case studies + practical decision criteria = better platform decisions.
+
+## How to cite this talk
+
+Rajani Jayantha, "Platform Engineering Decision Framework: Microservices vs. Monolith for Scalable Cloud Infrastructure", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Rajani_Jayantha_monolith_microservices_decision
 
 ## Transcript
 

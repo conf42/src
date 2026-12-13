@@ -1,6 +1,6 @@
 # Agentic Text-to-SQL in Production: What 500+ Data Marts and 30M Users Taught Us About LLM Orchestration
 
-A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Vladimir Beskorovainyi](https://www.conf42.com/speaker_Vladimir_Beskorovainyi) (Enterprise AI architect and CTO @ Besk Tech (besk.tech)). Page: https://www.conf42.com/AI_Agents_2026_Vladimir_Beskorovainyi_sql_orchestration_scale
+A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Vladimir Beskorovainyi](https://www.conf42.com/speaker_Vladimir_Beskorovainyi) (Enterprise AI architect and CTO @ Besk Tech (besk.tech)), September 24 2026. Page: https://www.conf42.com/AI_Agents_2026_Vladimir_Beskorovainyi_sql_orchestration_scale
 
 Video: https://www.youtube.com/watch?v=t4AZDCjhOnw
 
@@ -11,6 +11,10 @@ Everyone demos text-to-SQL agents. Almost nobody runs them in production at nati
 We'll cover the three parts of the agentic architecture that decided whether it worked: schema retrieval and routing across hundreds of marts, SQL generation with self-correction loops, and guardrails against hallucinated queries. I'll also be honest about what didn't work — where agent autonomy breaks down, and why bigger models didn't always win.
 
 Target audience: data engineers, platform engineers, and anyone moving an LLM agent from demo to dependable enterprise infrastructure.
+
+## How to cite this talk
+
+Vladimir Beskorovainyi, "Agentic Text-to-SQL in Production: What 500+ Data Marts and 30M Users Taught Us About LLM Orchestration", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Vladimir_Beskorovainyi_sql_orchestration_scale
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # AI-Driven Self-Healing Infrastructure: The Next Evolution of SRE
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Vijaybhasker Pagidoju](https://www.conf42.com/speaker_Vijaybhasker_Pagidoju) (Lead Site Reliability Engineer). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vijaybhasker_Pagidoju_selfhealing_infrastructure
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Vijaybhasker Pagidoju](https://www.conf42.com/speaker_Vijaybhasker_Pagidoju) (Lead Site Reliability Engineer), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vijaybhasker_Pagidoju_selfhealing_infrastructure
 
 Video: https://www.youtube.com/watch?v=C2eR1SedXDw
 
@@ -25,6 +25,10 @@ In this keynote, I will explore:
   Long-term impacts on engineers and organizations, and how to prepare for this evolution.
 
 As AI continues to transform infrastructure reliability, this talk will outline practical strategies for embracing these advancements and preparing for the next wave of SRE innovation.
+
+## How to cite this talk
+
+Vijaybhasker Pagidoju, "AI-Driven Self-Healing Infrastructure: The Next Evolution of SRE", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vijaybhasker_Pagidoju_selfhealing_infrastructure
 
 ## Transcript
 

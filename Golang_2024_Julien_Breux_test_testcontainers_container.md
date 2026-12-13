@@ -1,6 +1,6 @@
 # How to test your code with Testcontainers in Go, and create your first test container
 
-A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Julien Breux](https://www.conf42.com/speaker_Julien_Breux) (Kubernetes & Serverless specialist @ Google Cloud). Page: https://www.conf42.com/Golang_2024_Julien_Breux_test_testcontainers_container
+A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Julien Breux](https://www.conf42.com/speaker_Julien_Breux) (Kubernetes & Serverless specialist @ Google Cloud), April 25 2024. Page: https://www.conf42.com/Golang_2024_Julien_Breux_test_testcontainers_container
 
 Video: https://www.youtube.com/watch?v=BkPDbFEMmbs
 
@@ -23,6 +23,10 @@ This talk will teach you the essentials through a few examples.
 - The idea of microx is to create, to put in place a contract testing between your microservices. In this demonstration I will use the amazing microx model just here. The magic here is that I use like a script to generate the increment. So really good to demonstrate the ability to use this amazing project.
 
 - Julian: Test containers and microcs are two of best in my set. To create a model, you just declare a go package with a primary function like run container. After that you can create a generic container. Know you know how to use test container very quickly.
+
+## How to cite this talk
+
+Julien Breux, "How to test your code with Testcontainers in Go, and create your first test container", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Julien_Breux_test_testcontainers_container
 
 ## Transcript
 

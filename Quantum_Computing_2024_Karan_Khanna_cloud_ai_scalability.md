@@ -1,6 +1,6 @@
 # Leveraging Cloud Abstractions to Drive Generative AI: Scalability, Efficiency, and Diverse Applications
 
-A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Karan Khanna](https://www.conf42.com/speaker_Karan_Khanna) (Engineering @ Coupang). Page: https://www.conf42.com/Quantum_Computing_2024_Karan_Khanna_cloud_ai_scalability
+A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Karan Khanna](https://www.conf42.com/speaker_Karan_Khanna) (Engineering @ Coupang), June 27 2024. Page: https://www.conf42.com/Quantum_Computing_2024_Karan_Khanna_cloud_ai_scalability
 
 Video: https://www.youtube.com/watch?v=q_n5AGc6eM8
 
@@ -23,6 +23,10 @@ Discover how Gen-AI, projected to add $15.7 trillion to the global economy by 20
 - The next benefit of cloud abstraction to genai use cases would be streamlined processes. Cloud restrictions allow Genai systems to scale seamlessly. Cloud adoption is essential for managing and scaling Jennair workloads. Jennia is inspiring new growth opportunities and paving the way.
 
 - Next industry which has seen the most impact after healthcare is creative content with AI driven tools like Delhi or Adobe Firefly. There is a symbiotic relationship between genai and cloud abstractions. Streamlining the processes the future of Jennia is closely tied to continued evaluation.
+
+## How to cite this talk
+
+Karan Khanna, "Leveraging Cloud Abstractions to Drive Generative AI: Scalability, Efficiency, and Diverse Applications", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Karan_Khanna_cloud_ai_scalability
 
 ## Transcript
 

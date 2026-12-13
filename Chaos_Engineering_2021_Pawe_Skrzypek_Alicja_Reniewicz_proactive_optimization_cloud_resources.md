@@ -1,6 +1,6 @@
 # Forecasting based proactive optimization of cloud resources
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Paweł Skrzypek](https://www.conf42.com/speaker_Pawe_Skrzypek) (CTO @ 7bulls.com) and [Alicja Reniewicz](https://www.conf42.com/speaker_Alicja_Reniewicz) (Full Stack Engineer @ 7bulls.com). Page: https://www.conf42.com/Chaos_Engineering_2021_Pawe_Skrzypek_Alicja_Reniewicz_proactive_optimization_cloud_resources
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Paweł Skrzypek](https://www.conf42.com/speaker_Pawe_Skrzypek) (CTO @ 7bulls.com) and [Alicja Reniewicz](https://www.conf42.com/speaker_Alicja_Reniewicz) (Full Stack Engineer @ 7bulls.com), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Pawe_Skrzypek_Alicja_Reniewicz_proactive_optimization_cloud_resources
 
 Video: https://www.youtube.com/watch?v=LrPYtefkHJ4
 
@@ -25,6 +25,10 @@ The presentation, with the practical examples of the novel approach to proactive
 - The next step in process deployment is deploying. Here melodic performs operations based on calculated solution. This solution is deployed for each application component. When I successfully deployed spark application by melodic I can go to Grafana.
 
 - Melodic is fully open source release under the Mozilla Public License 20. Follow us on the LinkedIn, Twitter, Facebook and please visit melodic site www. Melodic Cloud. If you have any questions, please do not hesitate to contact us.
+
+## How to cite this talk
+
+Paweł Skrzypek and Alicja Reniewicz, "Forecasting based proactive optimization of cloud resources", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Pawe_Skrzypek_Alicja_Reniewicz_proactive_optimization_cloud_resources
 
 ## Transcript
 

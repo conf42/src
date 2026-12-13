@@ -1,6 +1,6 @@
 # From Ghost Assets to Infrastructure Drift - Don't Get Spooked
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Naor Paz](https://www.conf42.com/speaker_Naor_Paz) (Director of Product @ Firefly). Page: https://www.conf42.com/Cloud_Native_2022_Naor_Paz_ghost_assets_infrastructure_drift
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Naor Paz](https://www.conf42.com/speaker_Naor_Paz) (Director of Product @ Firefly), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Naor_Paz_ghost_assets_infrastructure_drift
 
 Video: https://www.youtube.com/watch?v=YnSKRbDpS_0
 
@@ -19,6 +19,10 @@ We'll wrap up with some real code examples of what ghost assets looks like, when
 - The ultimate prevention option is to looks your cloud, meaning disallowing any non read click offs through the AWS console. Click looks is an open resources solution that helps you detect and alert any clickops actions someone made in your cloud accounts. Still, the cost is relatively high and it's definitely worth a try.
 
 - Ghost assets are dangerous. They have to be detected and fixed. This way or another, we can prevent redundant costs, reliability issues and security exposure. May your infrastructure never drift.
+
+## How to cite this talk
+
+Naor Paz, "From Ghost Assets to Infrastructure Drift - Don't Get Spooked", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Naor_Paz_ghost_assets_infrastructure_drift
 
 ## Transcript
 

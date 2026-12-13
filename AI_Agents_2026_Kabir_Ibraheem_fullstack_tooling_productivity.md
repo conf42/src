@@ -1,12 +1,16 @@
 # Riding the AI wave as a fullstack engineer
 
-A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Kabir Ibraheem](https://www.conf42.com/speaker_Kabir_Ibraheem) (Software Engineer @ Meltwater). Page: https://www.conf42.com/AI_Agents_2026_Kabir_Ibraheem_fullstack_tooling_productivity
+A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Kabir Ibraheem](https://www.conf42.com/speaker_Kabir_Ibraheem) (Software Engineer @ Meltwater), September 24 2026. Page: https://www.conf42.com/AI_Agents_2026_Kabir_Ibraheem_fullstack_tooling_productivity
 
 Video: https://www.youtube.com/watch?v=yKjWTlMAdYM
 
 ## Abstract
 
 We will be taking a walk through the various tools and techniques for full-stack engineers to leverage the various AI tools to improve efficiency and stay ahead of the curve in the fast paced, growing labyrinth of AI tools and techniques available. The talk will also take a short look at integrating with some of the more popular AI powered coding tools like cloud ai, GitHub Copilot and Cursor. We will explore how this tool can help developers write and ship maintainable and well tested code faster and easier with real world simple examples. We will also explore some of the intricacies of making client side (frontend) development easier using code generation tools from Figma on a minimal level.
+
+## How to cite this talk
+
+Kabir Ibraheem, "Riding the AI wave as a fullstack engineer", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Kabir_Ibraheem_fullstack_tooling_productivity
 
 ## Transcript
 

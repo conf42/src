@@ -1,6 +1,6 @@
 # Art of building secure and scalable Webhooks
 
-A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Marvin Collins Hosea](https://www.conf42.com/speaker_Marvin_Collins_Hosea) (Founder @ AppsLab KE). Page: https://www.conf42.com/Golang_2023_Marvin_Collins_Hosea_building_secure_scalable_webhooks
+A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Marvin Collins Hosea](https://www.conf42.com/speaker_Marvin_Collins_Hosea) (Founder @ AppsLab KE), April 20 2023. Page: https://www.conf42.com/Golang_2023_Marvin_Collins_Hosea_building_secure_scalable_webhooks
 
 Video: https://www.youtube.com/watch?v=kmaaeJSuhHQ
 
@@ -19,6 +19,10 @@ Webhook help improves applications' communication with third-party services but 
 - The best way to use ash based authentication code with a timestamp. The data that is being shared should be dataless. Webhooks do not require continuous polling for data. But at some point we need to make our business more effective, like more scalable.
 
 - The number one rule of thumbs when dealing with the book security is authenticate. Number two is encrypt all data, okay, provide less data. Perform logging and tracing for webbooks. Provide documentation to help developers implement your webhooks.
+
+## How to cite this talk
+
+Marvin Collins Hosea, "Art of building secure and scalable Webhooks", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Marvin_Collins_Hosea_building_secure_scalable_webhooks
 
 ## Transcript
 

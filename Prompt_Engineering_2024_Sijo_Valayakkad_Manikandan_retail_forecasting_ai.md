@@ -1,12 +1,16 @@
 # Optimizing Retail Forecasting Through Advanced AI Models: The Role of Prompt Engineering
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Sijo Valayakkad Manikandan](https://www.conf42.com/speaker_Sijo_Valayakkad_Manikandan) (Nike). Page: https://www.conf42.com/Prompt_Engineering_2024_Sijo_Valayakkad_Manikandan_retail_forecasting_ai
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Sijo Valayakkad Manikandan](https://www.conf42.com/speaker_Sijo_Valayakkad_Manikandan) (Nike), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Sijo_Valayakkad_Manikandan_retail_forecasting_ai
 
 Video: https://www.youtube.com/watch?v=In4O0C0BTAk
 
 ## Abstract
 
 Unlock the future of retail with AI-powered forecasting! Discover how prompt engineering revolutionizes demand prediction, boosts customer experience, and slashes costs. Learn from industry giants like Amazon and Kroger to stay ahead in an ever-changing market with cutting-edge predictive models!
+
+## How to cite this talk
+
+Sijo Valayakkad Manikandan, "Optimizing Retail Forecasting Through Advanced AI Models: The Role of Prompt Engineering", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Sijo_Valayakkad_Manikandan_retail_forecasting_ai
 
 ## Transcript
 

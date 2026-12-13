@@ -1,12 +1,16 @@
 # Transforming Enterprise Data with Lakehouse Architecture at Scale
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Richa Solanki](https://www.conf42.com/speaker_Richa_Solanki) (Manager Data Management @ Manager Data Management At Ally Bank). Page: https://www.conf42.com/Prompt_Engineering_2025_Richa_Solanki_data_lakehouse_enterprise
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Richa Solanki](https://www.conf42.com/speaker_Richa_Solanki) (Manager Data Management @ Manager Data Management At Ally Bank), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Richa_Solanki_data_lakehouse_enterprise
 
 Video: https://www.youtube.com/watch?v=EpC1PDiZ7mM
 
 ## Abstract
 
 Discover how Data Lakehouse Architecture unifies the power of data lakes and warehouses to deliver real-time, AI-ready insights at scale. Learn best practices to cut costs, streamline workflows, and fuel next-gen prompt engineering innovation.
+
+## How to cite this talk
+
+Richa Solanki, "Transforming Enterprise Data with Lakehouse Architecture at Scale", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Richa_Solanki_data_lakehouse_enterprise
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Chaos in the cloud
 
-A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Bent Krause](https://www.conf42.com/speaker_Bent_Krause) (Associate Solutions Architect @ AWS) and [Oliver Steenbuck](https://www.conf42.com/speaker_Oliver_Steenbuck) (Solutions Architect @ AWS). Page: https://www.conf42.com/Chaos_Engineering_2024_Bent_Krause_Oliver_Steenbuck_chaos_cloud
+A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Bent Krause](https://www.conf42.com/speaker_Bent_Krause) (Associate Solutions Architect @ AWS) and [Oliver Steenbuck](https://www.conf42.com/speaker_Oliver_Steenbuck) (Solutions Architect @ AWS), February 15 2024. Page: https://www.conf42.com/Chaos_Engineering_2024_Bent_Krause_Oliver_Steenbuck_chaos_cloud
 
 Video: https://www.youtube.com/watch?v=cGftcKbG6lc
 
@@ -29,6 +29,10 @@ Beyond Traditional Testing: Cloud infrastructure adds an additional layer for te
 - So now let's delete the old deployment and apply the updated deployment. Let's configure the same amount of users being simulated and run the load test. Give it some seconds here to create some stable requests per second. And as we can see here with this update, our application now reacted way better to the outage.
 
 - I want to share some best practices to get started with chaos engineering for your own applications. Always try to test as close as possible to production as possible, maybe even in production. To start with collecting your first hands on experience, I can recommend this workshop.
+
+## How to cite this talk
+
+Bent Krause and Oliver Steenbuck, "Chaos in the cloud", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Bent_Krause_Oliver_Steenbuck_chaos_cloud
 
 ## Transcript
 

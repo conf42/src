@@ -1,6 +1,6 @@
 # Personalizing RAG for Prompt-Driven Enterprise Analytics
 
-A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Santosh Muthyala](https://www.conf42.com/speaker_Santosh_Muthyala) (Data Engineering Manager @ Meta). Page: https://www.conf42.com/Prompt_Engineering_2026_Santosh_Muthyala_rag_personalizing_analytics
+A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Santosh Muthyala](https://www.conf42.com/speaker_Santosh_Muthyala) (Data Engineering Manager @ Meta), October 29 2026. Page: https://www.conf42.com/Prompt_Engineering_2026_Santosh_Muthyala_rag_personalizing_analytics
 
 Video: https://www.youtube.com/watch?v=OKUWBc0-blw
 
@@ -13,6 +13,10 @@ The architecture combines three components: a User Profile Store, a Multi-Index 
 The session demonstrates how retrieval context and generation behavior can adapt for three analyst personas. Senior data engineers can receive SQL-first responses, business analysts can receive narrative interpretations, and product managers can receive concise KPI-oriented summaries.
 
 Drawing from production experience with a comparable system spanning SQL query history, dashboards, real-time analytics, and code notebooks at a billion-user-scale technology platform, the session also presents practical evaluation methods for retrieval personalization, response depth, format appropriateness, adaptation speed, and stale-profile detection.
+
+## How to cite this talk
+
+Santosh Muthyala, "Personalizing RAG for Prompt-Driven Enterprise Analytics", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Santosh_Muthyala_rag_personalizing_analytics
 
 ## Transcript
 

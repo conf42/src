@@ -1,6 +1,6 @@
 # Effortless Secrets Management in Kubernetes: Streamlining App Deployment with GitOps and ArgoCD using the HashiCorp Vault Injector
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Sam Gabrail](https://www.conf42.com/speaker_Sam_Gabrail) (President @ TeKanAid Solutions). Page: https://www.conf42.com/DevSecOps_2023_Sam_Gabrail_secrets_management_gitops_argocd_hashicorp_vault_injector
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Sam Gabrail](https://www.conf42.com/speaker_Sam_Gabrail) (President @ TeKanAid Solutions), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Sam_Gabrail_secrets_management_gitops_argocd_hashicorp_vault_injector
 
 Video: https://www.youtube.com/watch?v=BLln0YLXITE
 
@@ -33,6 +33,10 @@ Do you want to streamline your app deployment process while maintaining security
 - First of all, we got to create a secrets engine. Now let's set up the Kubernetes authentication method in vault. This allows our vault agent to talk to vault. And now let's test the school app with the vault injector.
 
 - A vault aware app can just grab and talk to vault directly. MongodB Vault has one for MongoDB. Once again, you can check out the vault 201 Kubernetes applications with vault. All of this I talk about in a lot of my courses in the tech and aid academy.
+
+## How to cite this talk
+
+Sam Gabrail, "Effortless Secrets Management in Kubernetes: Streamlining App Deployment with GitOps and ArgoCD using the HashiCorp Vault Injector", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Sam_Gabrail_secrets_management_gitops_argocd_hashicorp_vault_injector
 
 ## Transcript
 

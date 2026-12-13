@@ -1,12 +1,16 @@
 # Machine Learning as a Catalyst for Cloud-Native Digital Transformation
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Tejaswi Katta](https://www.conf42.com/speaker_Tejaswi_Katta) (Logicgate Technologies Inc). Page: https://www.conf42.com/Machine_Learning_2025_Tejaswi_Katta_transformation_digital_cloudnative
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Tejaswi Katta](https://www.conf42.com/speaker_Tejaswi_Katta) (Logicgate Technologies Inc), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Tejaswi_Katta_transformation_digital_cloudnative
 
 Video: https://www.youtube.com/watch?v=FQAQfx8effs
 
 ## Abstract
 
 Discover how ML transforms cloud architectures into intelligent systems that learn and adapt. I'll reveal strategies to accelerate innovation, automate decisions, and build self-optimizing systems that deliver remarkable ROI. The future belongs to those mastering this synergy.
+
+## How to cite this talk
+
+Tejaswi Katta, "Machine Learning as a Catalyst for Cloud-Native Digital Transformation", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Tejaswi_Katta_transformation_digital_cloudnative
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Digitalizing SAP HR: Migrating Legacy Systems to a Secure, Fiori-Based, User-Centric Experience
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Lakshmi Gogula](https://www.conf42.com/speaker_Lakshmi_Gogula) (Sathyabama Institute of Science and Technology). Page: https://www.conf42.com/Incident_Management_2024_Lakshmi_Gogula_22_sap_migrating_legacy
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Lakshmi Gogula](https://www.conf42.com/speaker_Lakshmi_Gogula) (Sathyabama Institute of Science and Technology), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Lakshmi_Gogula_22_sap_migrating_legacy
 
 Video: https://www.youtube.com/watch?v=kPh-7k-D0qY
 
 ## Abstract
 
 Discover how a transformative migration of SAP HR to a Fiori-based framework revolutionized user experience, boosting engagement by 40% and reducing errors by 35%. Learn innovative solutions like interactive forms and automated workflows
+
+## How to cite this talk
+
+Lakshmi Gogula, "Digitalizing SAP HR: Migrating Legacy Systems to a Secure, Fiori-Based, User-Centric Experience", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Lakshmi_Gogula_22_sap_migrating_legacy
 
 ## Transcript
 

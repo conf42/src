@@ -1,12 +1,16 @@
 # Supercharging Server side Javascript with NitroJS
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Iniubong Obonguko](https://www.conf42.com/speaker_Iniubong_Obonguko) (Software Engineer). Page: https://www.conf42.com/JavaScript_2024_Iniubong_Obonguko_27_serversidejavascript_nitrojs_supercharging
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Iniubong Obonguko](https://www.conf42.com/speaker_Iniubong_Obonguko) (Software Engineer), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Iniubong_Obonguko_27_serversidejavascript_nitrojs_supercharging
 
 Video: https://www.youtube.com/watch?v=8JYau_4BVRY
 
 ## Abstract
 
 Frustrated with the complexity of server-side development? You’re not alone. In this session, we’ll explore how Nitro.js streamlines the development process, enabling you to build scalable, universally deployable server applications in minutes—while delivering an exceptional developer experience.
+
+## How to cite this talk
+
+Iniubong Obonguko, "Supercharging Server side Javascript with NitroJS", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Iniubong_Obonguko_27_serversidejavascript_nitrojs_supercharging
 
 ## Transcript
 

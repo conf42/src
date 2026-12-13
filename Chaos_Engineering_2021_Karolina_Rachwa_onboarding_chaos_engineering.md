@@ -1,6 +1,6 @@
 # Onboarding Chaos Engineering
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Karolina Rachwał](https://www.conf42.com/speaker_Karolina_Rachwa) (Chaos Engineering Practice Lead @ Nuaware). Page: https://www.conf42.com/Chaos_Engineering_2021_Karolina_Rachwa_onboarding_chaos_engineering
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Karolina Rachwał](https://www.conf42.com/speaker_Karolina_Rachwa) (Chaos Engineering Practice Lead @ Nuaware), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Karolina_Rachwa_onboarding_chaos_engineering
 
 Video: https://www.youtube.com/watch?v=Dxt1SjUtCDk
 
@@ -23,6 +23,10 @@ Now that stakeholder approval for something as outrageous sounding as "chaos eng
 -  Chaos engineering is a practice and is meant to be repeated. The knowledge that our systems will withstand a particular failure is just as valuable as discovering an issue and fixing it. One of the most fruitful chaos engineering practices are game days.
 
 - Thank you very much for watching my talk on how to onboard chaos engineering. I really wanted to showcase how straightforward introducing chaos engineering to an organization can be. There are more depth talks from amazing speakers this year, so please make sure you check those out.
+
+## How to cite this talk
+
+Karolina Rachwał, "Onboarding Chaos Engineering", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Karolina_Rachwa_onboarding_chaos_engineering
 
 ## Transcript
 

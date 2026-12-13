@@ -1,12 +1,16 @@
 # Accelerating Operational Excellence: Integrating Automation, BPM, and SRE for Digital Enterprise
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Mohit Sachdeva](https://www.conf42.com/speaker_Mohit_Sachdeva) (Guru Gobind Singh Indraprastha University, New Delhi, India). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Mohit_Sachdeva_accelerating_operational_excellence
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Mohit Sachdeva](https://www.conf42.com/speaker_Mohit_Sachdeva) (Guru Gobind Singh Indraprastha University, New Delhi, India), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Mohit_Sachdeva_accelerating_operational_excellence
 
 Video: https://www.youtube.com/watch?v=CaX7XlddV1I
 
 ## Abstract
 
 Unlock the power of Intelligent Automation and BPM to revolutionize your operations Learn how integrating  AI, ML, and SRE principles can drive efficiency, boost customer satisfaction, and future-proof your business. Don’t miss out on the future of digital transformation and competitive advantage
+
+## How to cite this talk
+
+Mohit Sachdeva, "Accelerating Operational Excellence: Integrating Automation, BPM, and SRE for Digital Enterprise", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Mohit_Sachdeva_accelerating_operational_excellence
 
 ## Transcript
 

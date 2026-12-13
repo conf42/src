@@ -1,6 +1,6 @@
 # Operationalizing LLMs at Scale: Reliability, Resilience, and Cognitive Commerce in Grocery Retail
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Sanjay Basu](https://www.conf42.com/speaker_Sanjay_Basu) (Global Head for AI / GenAI Products @ TCS). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Sanjay_Basu_operationalizing_llms_scale
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Sanjay Basu](https://www.conf42.com/speaker_Sanjay_Basu) (Global Head for AI / GenAI Products @ TCS), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Sanjay_Basu_operationalizing_llms_scale
 
 Video: https://www.youtube.com/watch?v=7RCZKCfk1qc
 
@@ -13,6 +13,10 @@ Unlike traditional deterministic services, LLM-driven architectures produce non-
 This session explores how to operationalize LLMs across customer experience, merchandising, and supply chain workflows while maintaining production-grade reliability. We will examine architectural strategies such as graceful degradation, fallback orchestration, guardrail enforcement, hybrid rule-based and AI decision layers, and human-in-the-loop escalation models. The discussion will also cover observability frameworks for AI systems, including prompt telemetry, semantic evaluation pipelines, hallucination detection, cost-aware scaling, and drift monitoring.
 
 Finally, the presentation addresses the operational implications of agentic LLM architectures in logistics, fulfillment centers, and last-mile delivery systems, where autonomous reasoning must be bounded by strict reliability constraints. By grounding cognitive commerce in core SRE principles—fault tolerance, resilience engineering, performance optimization, and measurable SLO governance—this talk provides a pragmatic framework for running LLM-powered platforms at scale in environments where downtime, inconsistency, or model failure directly impact operational continuity and customer confidence.
+
+## How to cite this talk
+
+Sanjay Basu, "Operationalizing LLMs at Scale: Reliability, Resilience, and Cognitive Commerce in Grocery Retail", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Sanjay_Basu_operationalizing_llms_scale
 
 ## Transcript
 

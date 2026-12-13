@@ -1,12 +1,16 @@
 # Accelerating Enterprise Migrations with Secure and Scalable Automation
 
-A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Meenu Venkataarangam](https://www.conf42.com/speaker_Meenu_Venkataarangam) (Program Manager @ Recode Solutions INC). Page: https://www.conf42.com/DevSecOps_2025_Meenu_Venkataarangam_migration_cloud_auto
+A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Meenu Venkataarangam](https://www.conf42.com/speaker_Meenu_Venkataarangam) (Program Manager @ Recode Solutions INC), December 4 2025. Page: https://www.conf42.com/DevSecOps_2025_Meenu_Venkataarangam_migration_cloud_auto
 
 Video: https://www.youtube.com/watch?v=gzv9CiWSK44
 
 ## Abstract
 
 Discover how automation is transforming complex enterprise migrations into faster, safer, and more predictable journeys. Learn how DevSecOps-driven frameworks reduce risks, close security gaps, and enable zero-downtime transitions turning migration into a true strategic advantage.
+
+## How to cite this talk
+
+Meenu Venkataarangam, "Accelerating Enterprise Migrations with Secure and Scalable Automation", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Meenu_Venkataarangam_migration_cloud_auto
 
 ## Transcript
 

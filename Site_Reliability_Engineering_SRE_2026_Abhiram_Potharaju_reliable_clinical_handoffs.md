@@ -1,6 +1,6 @@
 # Reliable AI for Clinical Handoffs: SRE Lessons for Safer Care Transitions
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Abhiram Potharaju](https://www.conf42.com/speaker_Abhiram_Potharaju) (Senior Software Engineer @ Wells Fargo Bank N.A.). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Abhiram_Potharaju_reliable_clinical_handoffs
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Abhiram Potharaju](https://www.conf42.com/speaker_Abhiram_Potharaju) (Senior Software Engineer @ Wells Fargo Bank N.A.), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Abhiram_Potharaju_reliable_clinical_handoffs
 
 Video: https://www.youtube.com/watch?v=bvaMsr0AztU
 
@@ -11,6 +11,10 @@ Clinical handoffs are one of the most failure-prone moments in healthcare delive
 This session examines the design of an AI-augmented clinical handoff system through a Site Reliability Engineering lens: how to build AI-assisted workflows that are dependable under pressure, resilient to incomplete inputs, and safe when they fail. The system integrates directly with EHR platforms and supports—rather than replaces—clinician judgment by synthesizing key patient updates from structured and unstructured clinical data, including vital sign trends, medication changes, laboratory deviations, and recent care plans. By continuously monitoring these signals, it highlights early indicators of clinical deterioration, addressing a well-documented patient safety challenge in acute care.
 
 The AI generates SBAR-aligned handoff summaries to reduce variability while preserving clinician oversight. The talk emphasizes human-AI collaboration, focusing on explainable outputs, transparency in recommendations, and clinician-controlled review loops to strengthen trust and accountability. Attendees will gain architectural insights into integrating AI with EHR systems, understand governance considerations for clinical deployment, and learn how AI-supported handoffs can improve continuity of care without automating clinical decision-making.
+
+## How to cite this talk
+
+Abhiram Potharaju, "Reliable AI for Clinical Handoffs: SRE Lessons for Safer Care Transitions", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Abhiram_Potharaju_reliable_clinical_handoffs
 
 ## Transcript
 

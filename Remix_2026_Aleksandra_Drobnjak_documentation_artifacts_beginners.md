@@ -1,12 +1,16 @@
 # Minimum Viable AIMS: ISO 42001 Required Documentation Artifacts for Beginners
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Aleksandra Drobnjak](https://www.conf42.com/speaker_Aleksandra_Drobnjak) (Security Engineer). Page: https://www.conf42.com/Remix_2026_Aleksandra_Drobnjak_documentation_artifacts_beginners
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Aleksandra Drobnjak](https://www.conf42.com/speaker_Aleksandra_Drobnjak) (Security Engineer), August 20 2026. Page: https://www.conf42.com/Remix_2026_Aleksandra_Drobnjak_documentation_artifacts_beginners
 
 Video: https://www.youtube.com/watch?v=ecd60IxMPU4
 
 ## Abstract
 
 Experimenting with LLMs is fun until someone asks: who approved this, mwhat changed, what data was used, and can we explain it? Let's demystify "Minimum Viable AIMS": ISO 42001 documentation artifacts that make your organization’s AI management system audit-ready.
+
+## How to cite this talk
+
+Aleksandra Drobnjak, "Minimum Viable AIMS: ISO 42001 Required Documentation Artifacts for Beginners", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Aleksandra_Drobnjak_documentation_artifacts_beginners
 
 ## Transcript
 

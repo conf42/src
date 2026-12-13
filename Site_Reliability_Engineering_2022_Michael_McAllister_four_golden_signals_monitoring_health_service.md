@@ -1,6 +1,6 @@
 # Four Golden Signals: Monitoring the health of your service
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Michael McAllister](https://www.conf42.com/speaker_Michael_McAllister) (SRE Team Lead @ Teleport). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Michael_McAllister_four_golden_signals_monitoring_health_service
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Michael McAllister](https://www.conf42.com/speaker_Michael_McAllister) (SRE Team Lead @ Teleport), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Michael_McAllister_four_golden_signals_monitoring_health_service
 
 Video: https://www.youtube.com/watch?v=rZzGr5Zj1KM
 
@@ -18,6 +18,10 @@ In this talk we'll explore what the signals are, what they mean for you and your
 - The four golden signals in monitoring are latency, traffic errors and saturation. These key signals will help keep your metrics focuses helping you track down issues faster. They also monitor what's important for your users too, which means you're not responding to spurious alerts.
 
 - Catgen is a service that I wrote that has two components, a frontend and a backend. The back end has some artificial latency that's introduced just so we have something interesting to plot. Now how do we take what we've learned today and apply that?
+
+## How to cite this talk
+
+Michael McAllister, "Four Golden Signals: Monitoring the health of your service", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Michael_McAllister_four_golden_signals_monitoring_health_service
 
 ## Transcript
 

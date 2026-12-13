@@ -1,12 +1,16 @@
 # Scaling Predictive Manufacturing Analytics: Kubernetes-Powered CRM for 3x Revenue Growth
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Jasmeer Singh](https://www.conf42.com/speaker_Jasmeer_Singh) (Senior Architect - Salesforce @ IBM). Page: https://www.conf42.com/Kube_Native_2025_Jasmeer_Singh_manufacturing_analytics_revenue
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Jasmeer Singh](https://www.conf42.com/speaker_Jasmeer_Singh) (Senior Architect - Salesforce @ IBM), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Jasmeer_Singh_manufacturing_analytics_revenue
 
 Video: https://www.youtube.com/watch?v=pKpuYYUvwk0
 
 ## Abstract
 
 Transform manufacturing with Kubernetes! Learn how cloud-native architectures scale predictive CRM analytics from reactive repairs to proactive profit drivers. Real case studies show massive downtime reduction and revenue growth through container orchestration magic.
+
+## How to cite this talk
+
+Jasmeer Singh, "Scaling Predictive Manufacturing Analytics: Kubernetes-Powered CRM for 3x Revenue Growth", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Jasmeer_Singh_manufacturing_analytics_revenue
 
 ## Transcript
 

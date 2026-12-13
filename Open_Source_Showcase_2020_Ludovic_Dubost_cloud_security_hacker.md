@@ -1,6 +1,6 @@
 # CryptPad: The Encrypted Collaboration Suite
 
-A talk at [Conf42 Open Source Showcase 2020](https://www.conf42.com/oss2020) by [Ludovic Dubost](https://www.conf42.com/speaker_Ludovic_Dubost) (Founder & CEO @ XWiki SAS). Page: https://www.conf42.com/Open_Source_Showcase_2020_Ludovic_Dubost_cloud_security_hacker
+A talk at [Conf42 Open Source Showcase 2020](https://www.conf42.com/oss2020) by [Ludovic Dubost](https://www.conf42.com/speaker_Ludovic_Dubost) (Founder & CEO @ XWiki SAS), June 25 2020. Page: https://www.conf42.com/Open_Source_Showcase_2020_Ludovic_Dubost_cloud_security_hacker
 
 Video: https://www.youtube.com/watch?v=N3NAlHlLv5I
 
@@ -24,6 +24,10 @@ The CryptPad project is being build based on a new approach, end-to-end encrypti
 - Most of our roadmap is built today on the fundings we were able to get for the project. Right now we have received funding from NLNeT and trust. Since the cryptpad crisis, we've reached about 50,000 users per week and 350,000 pads open in a week. We need to continue to sustain the growth of usage.
 
 -  cryptalfr is a pain service, and for us it's really important to build it right away as a paid service. As users have increased, we've increased subscribers, and we've reached now 170 subscribers. Still ten weeks away from being able to completely fund the team only based on revenue.
+
+## How to cite this talk
+
+Ludovic Dubost, "CryptPad: The Encrypted Collaboration Suite", Conf42 Open Source Showcase 2020, June 25 2020. https://www.conf42.com/Open_Source_Showcase_2020_Ludovic_Dubost_cloud_security_hacker
 
 ## Transcript
 

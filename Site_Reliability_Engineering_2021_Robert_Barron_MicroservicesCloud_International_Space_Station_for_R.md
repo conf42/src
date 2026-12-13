@@ -1,6 +1,6 @@
 # Microservices above the Cloud - Designing the International Space Station for Reliability
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Robert Barron](https://www.conf42.com/speaker_Robert_Barron) (AIOps, ChatOps & SRE @ IBM). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Robert_Barron_MicroservicesCloud_International_Space_Station_for_R
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Robert Barron](https://www.conf42.com/speaker_Robert_Barron) (AIOps, ChatOps & SRE @ IBM), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Robert_Barron_MicroservicesCloud_International_Space_Station_for_R
 
 Video: https://www.youtube.com/watch?v=NVXUhQMucAo
 
@@ -25,6 +25,10 @@ In this session I will describe the way the space station was developed and the 
 - Monoliths are simpler, even if they might be wasteful and more expensive in the long term. Technical debt is the biggest problem that we have in the industry. Technology is cool, but the business and the politics of the business is vital.
 
 -  IBM working together with NASA, with HP, with other partners in order to deploy a unique version of cloud computing far, far above the cloud. Here are two links which will lead you down the rabbit hole into a lot of further information. Thank you and enjoy the rest of the conference.
+
+## How to cite this talk
+
+Robert Barron, "Microservices above the Cloud - Designing the International Space Station for Reliability", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Robert_Barron_MicroservicesCloud_International_Space_Station_for_R
 
 ## Transcript
 

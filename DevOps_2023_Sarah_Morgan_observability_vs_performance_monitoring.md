@@ -1,6 +1,6 @@
 # Observability vs. Performance Monitoring: What's the difference and why should I care?
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Sarah Morgan](https://www.conf42.com/speaker_Sarah_Morgan) (Senior Product Manager @ TelemetryHub by Scout APM). Page: https://www.conf42.com/DevOps_2023_Sarah_Morgan_observability_vs_performance_monitoring
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Sarah Morgan](https://www.conf42.com/speaker_Sarah_Morgan) (Senior Product Manager @ TelemetryHub by Scout APM), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Sarah_Morgan_observability_vs_performance_monitoring
 
 Video: https://www.youtube.com/watch?v=BG81dl4WGFA
 
@@ -19,6 +19,10 @@ What do you do with all of the data coming out of your systems? Are you spending
 - Open telemetry is an open source project. It's the second most active CNCF project after Kubernetes. All of the big players have kind of bought in and started to provide support for it. It gives you a really vendor agnostic approach to generating and sending your telemetry data.
 
 - The bigger the restaurant, the more complex it is and the more things that can go wrong along the way. In a restaurant scenario, you may need a lot more monitoring to be able to really understand what's happening. And that can be applied to your system.
+
+## How to cite this talk
+
+Sarah Morgan, "Observability vs. Performance Monitoring: What's the difference and why should I care?", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Sarah_Morgan_observability_vs_performance_monitoring
 
 ## Transcript
 

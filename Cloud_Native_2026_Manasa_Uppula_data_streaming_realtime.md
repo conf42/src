@@ -1,12 +1,16 @@
 # Designing Compliant Digital Onboarding: Cloud-Native Architectures for Trustworthy, Audit-Ready Financial Services
 
-A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Manasa Uppula](https://www.conf42.com/speaker_Manasa_Uppula) (Independent Researcher). Page: https://www.conf42.com/Cloud_Native_2026_Manasa_Uppula_data_streaming_realtime
+A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Manasa Uppula](https://www.conf42.com/speaker_Manasa_Uppula) (Independent Researcher), April 23 2026. Page: https://www.conf42.com/Cloud_Native_2026_Manasa_Uppula_data_streaming_realtime
 
 Video: https://www.youtube.com/watch?v=cUGDWydSqEw
 
 ## Abstract
 
 Digital onboarding is among the most compliance-sensitive workflows in customer-facing financial systems. It establishes legal relationships, defines consent boundaries, and determines access to regulated services — making interaction integrity not just a UX consideration, but a core architectural requirement in cloud-native environments. This session explores how consent, disclosures, and identity verification can be designed as structured, evidence-producing interactions rather than isolated interface steps. In cloud-native systems — where services are distributed, independently deployable, and composed dynamically — ensuring that onboarding outcomes remain consistent, traceable, and defensible demands deliberate design at the architecture level. The presentation examines how disclosures and consent function as formal compliance artifacts. Designing these interactions with versioning and traceability — aligned to cloud-native principles of immutability and observability — ensures that onboarding records remain defensible during audits or disputes while maintaining clarity and trust for customers. The session also addresses identity and access design using progressive assurance models, in which higher-risk actions are enabled only as confidence in identity increases. In microservices-based onboarding flows, this approach requires that access decisions, identity state, and data-handling boundaries are consistently communicated and enforced across service boundaries — balancing risk management with a coherent user experience. Finally, the talk examines exception handling and continuity in distributed onboarding workflows. Interruptions, retries, and partial completions are common in real-world scenarios, and poorly designed exception paths — especially across loosely coupled cloud services — often create compliance gaps. Designing for interaction integrity ensures onboarding outcomes remain explainable and defensible even when flows do not complete as intended.
+
+## How to cite this talk
+
+Manasa Uppula, "Designing Compliant Digital Onboarding: Cloud-Native Architectures for Trustworthy, Audit-Ready Financial Services", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Manasa_Uppula_data_streaming_realtime
 
 ## Transcript
 

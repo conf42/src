@@ -1,6 +1,6 @@
 # Let the machines optimize the machines: ML-driven automated performance tuning
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Stefano Doni](https://www.conf42.com/speaker_Stefano_Doni) (CTO @ Akamas). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Stefano_Doni_MLdriven_automated_performance_tuning
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Stefano Doni](https://www.conf42.com/speaker_Stefano_Doni) (CTO @ Akamas), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Stefano_Doni_MLdriven_automated_performance_tuning
 
 Video: https://www.youtube.com/watch?v=923XbIE0e1c
 
@@ -24,6 +24,10 @@ With the help of ML, SREs can achieve higher application performance, in days in
 - The goal for this use case is CTO increase the number of successful transaction processed by the Ad microservice. The SLO for this service is the average response time which should be kept no higher than 100 milliseconds. The best configurations identified by machine learning power optimization provides a 28% increase in transaction per second.
 
 - Tuning modern application is a complex problem that is hard to solve. Any traditional tuning approach cause a relevant toil for SRE teams. New approach based on fully automated machine learning based optimization. A huge improvement for rolexer is many thanks for your time.
+
+## How to cite this talk
+
+Stefano Doni, "Let the machines optimize the machines: ML-driven automated performance tuning", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Stefano_Doni_MLdriven_automated_performance_tuning
 
 ## Transcript
 

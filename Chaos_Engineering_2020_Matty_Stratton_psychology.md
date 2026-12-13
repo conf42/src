@@ -1,6 +1,6 @@
 # Psychology of Chaos Engineering
 
-A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [Matty Stratton](https://www.conf42.com/speaker_Matty_Stratton) (DevOps Advocate @ PagerDuty). Page: https://www.conf42.com/Chaos_Engineering_2020_Matty_Stratton_psychology
+A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [Matty Stratton](https://www.conf42.com/speaker_Matty_Stratton) (DevOps Advocate @ PagerDuty), January 23 2020. Page: https://www.conf42.com/Chaos_Engineering_2020_Matty_Stratton_psychology
 
 Video: https://www.youtube.com/watch?v=QbcrJKjWQGE
 
@@ -23,6 +23,10 @@ Using case studies from organizations where chaos engineering has been implement
 - The blast radius is what matters. When there's an understanding of the effects, this can actually have a really positive effect on your delivery teams. This really boils down to education being helpful. All you want to do is get in the door to talk about it.
 
 - Matt Stratton: Never surprise anybody with your chaos experiment. Know what your key business metrics are that are these. And again, we want to build resiliency. At the end of all of this, there are always people. So trying to remember the humans is what matters.
+
+## How to cite this talk
+
+Matty Stratton, "Psychology of Chaos Engineering", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Matty_Stratton_psychology
 
 ## Transcript
 

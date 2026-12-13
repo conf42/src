@@ -1,6 +1,6 @@
 # Algorithmically Generated Visual Designs
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Michael Wehar](https://www.conf42.com/speaker_Michael_Wehar) (Visiting Assistant Professor @ Swarthmore College). Page: https://www.conf42.com/JavaScript_2022_Michael_Wehar_algorithmically_generated_visual_designs
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Michael Wehar](https://www.conf42.com/speaker_Michael_Wehar) (Visiting Assistant Professor @ Swarthmore College), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Michael_Wehar_algorithmically_generated_visual_designs
 
 Video: https://www.youtube.com/watch?v=0Ts7Sa_z69Y
 
@@ -19,6 +19,10 @@ This past summer, I worked with two undergraduate students (Alyssa Zhang and May
 - So now we're going to show you a video that'll demonstrate the drawing processes. Each of the algorithms can be varied based on these parameters. This is called the wrapping paper algorithms. Also, we have a full length video showing six of our algorithms running.
 
 -  framework allows you to design drawing algorithms in JavaScript. It'll actually draw them onto an HTML canvas. Our drawing program will take in one of these algorithms, it'll run it, and it'll display the resulting images in real time.
+
+## How to cite this talk
+
+Michael Wehar, "Algorithmically Generated Visual Designs", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Michael_Wehar_algorithmically_generated_visual_designs
 
 ## Transcript
 

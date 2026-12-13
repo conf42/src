@@ -1,12 +1,16 @@
 # Engineering Athena: Building a Scalable, Resilient, and Compliant Financial Platform at J.P. Morgan
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Aroma Rodrigues](https://www.conf42.com/speaker_Aroma_Rodrigues) (Software Engineer @ Microsoft). Page: https://www.conf42.com/Remix_2026_Aroma_Rodrigues_morgan_athena_compliant
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Aroma Rodrigues](https://www.conf42.com/speaker_Aroma_Rodrigues) (Software Engineer @ Microsoft), August 20 2026. Page: https://www.conf42.com/Remix_2026_Aroma_Rodrigues_morgan_athena_compliant
 
 Video: https://www.youtube.com/watch?v=VKnR7nj3968
 
 ## Abstract
 
 Discover how J.P. Morgan’s Athena platform handles massive trade volumes with ultra-low latency, fault tolerance, and strict regulatory compliance. Learn architectural patterns, distributed processing techniques, and real-world lessons for building scalable, reliable, and secure platforms.
+
+## How to cite this talk
+
+Aroma Rodrigues, "Engineering Athena: Building a Scalable, Resilient, and Compliant Financial Platform at J.P. Morgan", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Aroma_Rodrigues_morgan_athena_compliant
 
 ## Transcript
 

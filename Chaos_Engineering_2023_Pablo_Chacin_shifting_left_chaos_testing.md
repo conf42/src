@@ -1,6 +1,6 @@
 # Shifting left chaos testing
 
-A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Pablo Chacin](https://www.conf42.com/speaker_Pablo_Chacin) (Technical Lead Chaos Engineering @ Grafana Labs / K6). Page: https://www.conf42.com/Chaos_Engineering_2023_Pablo_Chacin_shifting_left_chaos_testing
+A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Pablo Chacin](https://www.conf42.com/speaker_Pablo_Chacin) (Technical Lead Chaos Engineering @ Grafana Labs / K6), February 16 2023. Page: https://www.conf42.com/Chaos_Engineering_2023_Pablo_Chacin_shifting_left_chaos_testing
 
 Video: https://www.youtube.com/watch?v=Lxtr9h0Xkqc
 
@@ -17,6 +17,10 @@ We all agree reliability is one of the most important features of any applicatio
 - The main challenge of the modern distributed applications is their unpredictable behavior. Is it valid to ask what benefits can we expect from testing known faults in controlled development environments? Will this really contribute to improve the reliability of the applications or will it only create a sense of force confidence?
 
 - A load of functional tests can be reused to test the system under turbulent conditions. The KC disruptor extension adds fork injection capabilities to kcs. Chaos testing can be democratized by promoting adoption of the technology.
+
+## How to cite this talk
+
+Pablo Chacin, "Shifting left chaos testing", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Pablo_Chacin_shifting_left_chaos_testing
 
 ## Transcript
 

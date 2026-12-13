@@ -1,6 +1,6 @@
 # Reducing On-Call Pain in Hybrid Platforms: Operating VMs and Containers Reliably on Kubernetes
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Shruthi Rajashekar](https://www.conf42.com/speaker_Shruthi_Rajashekar) (Engineering Manager @ Broadcom Inc). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Shruthi_Rajashekar_reducing_call_pain
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Shruthi Rajashekar](https://www.conf42.com/speaker_Shruthi_Rajashekar) (Engineering Manager @ Broadcom Inc), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Shruthi_Rajashekar_reducing_call_pain
 
 Video: https://www.youtube.com/watch?v=Vv8bHcqVXKU
 
@@ -13,6 +13,10 @@ This talk explores how treating virtual machines as first-class resources in Kub
 Drawing from large-scale production environments, the session will highlight real reliability lessons around failure isolation, rollout safety, policy enforcement, and day-2 operations when running VMs and containers together. We’ll also discuss observability signals and operational patterns SREs use to detect issues early and limit blast radius.
 
 Attendees will leave with practical guidance on building and operating hybrid Kubernetes platforms that are easier to support on-call, more predictable under failure, and better aligned with SRE reliability goals.
+
+## How to cite this talk
+
+Shruthi Rajashekar, "Reducing On-Call Pain in Hybrid Platforms: Operating VMs and Containers Reliably on Kubernetes", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Shruthi_Rajashekar_reducing_call_pain
 
 ## Transcript
 

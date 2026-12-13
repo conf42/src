@@ -1,6 +1,6 @@
 # Empowering Sector Readiness with Quantum Solutions
 
-A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Abdullah Alsalman](https://www.conf42.com/speaker_Abdullah_Alsalman) (Quantum Computing). Page: https://www.conf42.com/Quantum_Computing_2023_Abdullah_Alsalman_empowering_sector_readiness
+A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Abdullah Alsalman](https://www.conf42.com/speaker_Abdullah_Alsalman) (Quantum Computing), June 29 2023. Page: https://www.conf42.com/Quantum_Computing_2023_Abdullah_Alsalman_empowering_sector_readiness
 
 Video: https://www.youtube.com/watch?v=I7nP1jLv-Zo
 
@@ -25,6 +25,10 @@ By the end of this talk, attendees will gain valuable insights into how consulta
 - First, the establishment of governmental standardization for quantum computing fields. Second one I recommend the creation of an international organization called the Quantum Computing Standards organizations. Despite the challenges, establishing the QCs is significant step toward effective and safe implementation of quantum computing across sectors and countries.
 
 - We discussed the importance of quantum computing readiness for sectors. It gave them competitive edge and open new opportunities. Our recommendation includes governmental standards for quantum computing field. We proposed the establishment of QCLS quantum Computing standards organizations.
+
+## How to cite this talk
+
+Abdullah Alsalman, "Empowering Sector Readiness with Quantum Solutions", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Abdullah_Alsalman_empowering_sector_readiness
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Unlocking the Power of Shadow DOM
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Ankit Gupta](https://www.conf42.com/speaker_Ankit_Gupta) (Founding Member @ Intelekt AI). Page: https://www.conf42.com/JavaScript_2023_Ankit_Gupta_shadow_dom
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Ankit Gupta](https://www.conf42.com/speaker_Ankit_Gupta) (Founding Member @ Intelekt AI), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Ankit_Gupta_shadow_dom
 
 Video: https://www.youtube.com/watch?v=zHAIGpVwRF0
 
@@ -11,6 +11,10 @@ The Shadow DOM isolates the styling and markup of a component from the rest of t
 ## Key takeaways
 
 - Shadowdom is a fundamental web technology that helps you encapsulate your web components and styles, making them immune to global scope. It has been embraced by some of the most popular web applications including YouTube, Google Maps and even material UI. How you can implement Shadow Dom in popular web developers frameworks like React and angular.
+
+## How to cite this talk
+
+Ankit Gupta, "Unlocking the Power of Shadow DOM", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Ankit_Gupta_shadow_dom
 
 ## Transcript
 

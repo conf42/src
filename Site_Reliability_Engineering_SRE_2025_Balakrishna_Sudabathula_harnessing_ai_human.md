@@ -1,12 +1,16 @@
 # Harnessing AI and Human Expertise to Drive Operational Excellence in Insurance
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Balakrishna Sudabathula](https://www.conf42.com/speaker_Balakrishna_Sudabathula) (Expert Software Engineer - Technology @ Delta Dental Ins.). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Balakrishna_Sudabathula_harnessing_ai_human
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Balakrishna Sudabathula](https://www.conf42.com/speaker_Balakrishna_Sudabathula) (Expert Software Engineer - Technology @ Delta Dental Ins.), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Balakrishna_Sudabathula_harnessing_ai_human
 
 Video: https://www.youtube.com/watch?v=xCmqQ0vLvU4
 
 ## Abstract
 
 AI and human expertise are transforming the insurance industry! This dynamic duo is revolutionizing risk assessment, accelerating claims processing, and enhancing customer experiences. Explore how AI is boosting efficiency and reshaping the future of insurance! #InsuranceInnovation
+
+## How to cite this talk
+
+Balakrishna Sudabathula, "Harnessing AI and Human Expertise to Drive Operational Excellence in Insurance", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Balakrishna_Sudabathula_harnessing_ai_human
 
 ## Transcript
 

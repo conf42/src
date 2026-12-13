@@ -1,12 +1,16 @@
 # Implementing AI-Driven Observability: SRE Practices for Reliable Healthcare Systems
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Peeyush Khandelwal](https://www.conf42.com/speaker_Peeyush_Khandelwal) (University of Rajasthan). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Peeyush_Khandelwal_implementing_ai_driven
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Peeyush Khandelwal](https://www.conf42.com/speaker_Peeyush_Khandelwal) (University of Rajasthan), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Peeyush_Khandelwal_implementing_ai_driven
 
 Video: https://www.youtube.com/watch?v=_SQGoTAUCoo
 
 ## Abstract
 
 Discover how SRE practices revolutionize healthcare AI! Learn practical strategies for implementing observability, chaos engineering, and error budgeting that maintain reliability while enabling innovation. Get actionable blueprints for resilient healthcare systems
+
+## How to cite this talk
+
+Peeyush Khandelwal, "Implementing AI-Driven Observability: SRE Practices for Reliable Healthcare Systems", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Peeyush_Khandelwal_implementing_ai_driven
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # SRE-Ready NDC Shopping: Caching at Scale Without Pricing Drift
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Mukul Kumar Gaur](https://www.conf42.com/speaker_Mukul_Kumar_Gaur) (Senior Principal - Product Management • Product Engineering @ Accelya Group). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Mukul_Kumar_Gaur_ready_shopping_caching
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Mukul Kumar Gaur](https://www.conf42.com/speaker_Mukul_Kumar_Gaur) (Senior Principal - Product Management • Product Engineering @ Accelya Group), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Mukul_Kumar_Gaur_ready_shopping_caching
 
 Video: https://www.youtube.com/watch?v=Ozgal9TX72g
 
@@ -13,6 +13,10 @@ This session examines cache-based shopping as an SRE-critical scalability patter
 The talk explores multiple caching strategies, including full Offer caches, hybrid anchored caches, and partial component caches, and evaluates how each impacts reliability, performance, and operational stability during demand spikes such as peak seasons and promotional events. Special focus is placed on retail integrity controls: cache freshness thresholds, high-elasticity market handling, continuous pricing alignment, and real-time cache invalidation to prevent stale pricing and settlement discrepancies.
 
 Finally, the session outlines governance approaches using request quality scoring, partner-level cache controls, and BI-driven monitoring to balance speed with correctness. Attendees will leave with practical guidance on using intelligent caching to scale NDC retailing without sacrificing pricing transparency, commercial trust, or long-term revenue performance.
+
+## How to cite this talk
+
+Mukul Kumar Gaur, "SRE-Ready NDC Shopping: Caching at Scale Without Pricing Drift", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Mukul_Kumar_Gaur_ready_shopping_caching
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # AI-Driven Data Integration at Scale: Real-Time, Compliant, and Cloud-Native
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Sathish Kuppan Pandurangan](https://www.conf42.com/speaker_Sathish_Kuppan_Pandurangan) (Informatica Administrator @ Zurich North America). Page: https://www.conf42.com/Kube_Native_2025_Sathish_Kuppan_Pandurangan_integration_compliance_realtime
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Sathish Kuppan Pandurangan](https://www.conf42.com/speaker_Sathish_Kuppan_Pandurangan) (Informatica Administrator @ Zurich North America), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Sathish_Kuppan_Pandurangan_integration_compliance_realtime
 
 Video: https://www.youtube.com/watch?v=0cRS6cCYt0E
 
 ## Abstract
 
 Unleash the power of AI in your data pipelines! This session reveals how Informatica CLAIRE automates 80% of integration tasks, boosts data quality, and ensures real-time compliance—all in hybrid Kubernetes-native environments. Turn your data chaos into intelligent orchestration.
+
+## How to cite this talk
+
+Sathish Kuppan Pandurangan, "AI-Driven Data Integration at Scale: Real-Time, Compliant, and Cloud-Native", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Sathish_Kuppan_Pandurangan_integration_compliance_realtime
 
 ## Transcript
 

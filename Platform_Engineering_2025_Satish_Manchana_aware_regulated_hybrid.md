@@ -1,12 +1,16 @@
 # Compliance-Aware Platform Engineering: Scaling Hybrid Cloud Automation in Regulated Financial Environments
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Satish Manchana](https://www.conf42.com/speaker_Satish_Manchana) (Product Owner Windows @ UBS). Page: https://www.conf42.com/Platform_Engineering_2025_Satish_Manchana_aware_regulated_hybrid
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Satish Manchana](https://www.conf42.com/speaker_Satish_Manchana) (Product Owner Windows @ UBS), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Satish_Manchana_aware_regulated_hybrid
 
 Video: https://www.youtube.com/watch?v=TllEZtvROpk
 
 ## Abstract
 
 This talk explores the current regulatory challenges in the Fintech industry and how platform engineering framework is extended to implement policy-driven provisioning, automate compliance gates in CI/CD, and deliver scalable IaaS frameworks in hybrid cloud environments with real world use cases.
+
+## How to cite this talk
+
+Satish Manchana, "Compliance-Aware Platform Engineering: Scaling Hybrid Cloud Automation in Regulated Financial Environments", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Satish_Manchana_aware_regulated_hybrid
 
 ## Transcript
 

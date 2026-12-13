@@ -1,6 +1,6 @@
 # Chaos Monkey for Spring Boot
 
-A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [John Fletcher](https://www.conf42.com/speaker_John_Fletcher) (Chaos Monkey Evangelist @ Codecentric AG) and [Manuel Wessner](https://www.conf42.com/speaker_Manuel_Wessner) (Chaos Monkey Evangelist). Page: https://www.conf42.com/Chaos_Engineering_2020_John_Fletcher_Manuel_Wessner_chaos_monkey_for_spring_boot
+A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [John Fletcher](https://www.conf42.com/speaker_John_Fletcher) (Chaos Monkey Evangelist @ Codecentric AG) and [Manuel Wessner](https://www.conf42.com/speaker_Manuel_Wessner) (Chaos Monkey Evangelist), January 23 2020. Page: https://www.conf42.com/Chaos_Engineering_2020_John_Fletcher_Manuel_Wessner_chaos_monkey_for_spring_boot
 
 Video: https://www.youtube.com/watch?v=H99jI1nwe0g
 
@@ -38,6 +38,10 @@ The talk consists primarily of live coding.
 - You don't need to install any tools to get started with chaos engineering. Even the dependency step is just optional. You can even include it in just like comment line. If you're not using Java, or if there might be other reasons where you're going to need some other tools.
 
 - Another more cooler tool is Pumbaa. Pumba attacks docker containers mostly. My personal favorite is cube invaders. Recently they published Chaos Blade. You need to have knowledge over a lot of different tools. You're trying to create resilient systems.
+
+## How to cite this talk
+
+John Fletcher and Manuel Wessner, "Chaos Monkey for Spring Boot", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_John_Fletcher_Manuel_Wessner_chaos_monkey_for_spring_boot
 
 ## Transcript
 

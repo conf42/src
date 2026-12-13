@@ -1,6 +1,6 @@
 # Cloud Network Segmentation in pursuit of Zero Trust
 
-A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Atif Siddiqui](https://www.conf42.com/speaker_Atif_Siddiqui) (Senior Principal Software Engineer @ Silicon Valley Bank). Page: https://www.conf42.com/Platform_Engineering_2023_Atif_Siddiqui_cloud_network_segmentation_in_pursuit_of_zero_trust
+A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Atif Siddiqui](https://www.conf42.com/speaker_Atif_Siddiqui) (Senior Principal Software Engineer @ Silicon Valley Bank), September 7 2023. Page: https://www.conf42.com/Platform_Engineering_2023_Atif_Siddiqui_cloud_network_segmentation_in_pursuit_of_zero_trust
 
 Video: https://www.youtube.com/watch?v=V4oCsgz2BA8
 
@@ -21,6 +21,10 @@ This talk will demonstrate why this Defense in Depth tactic is essential.
 - Instead of a single spoke route table, design will extend to four transit gateway route tables, Devspoke QA spoke, UAT spoke, and prod spoke. What if there is a new incremental requirement to have separate inspection appliances production firewalls being separate from nonproduction firewall appliances? The design remains extensible for this requirement.
 
 - There is a rising cost of data breach. Even more impactful is the hit to the brand reputation and a loss of customer confidence when data breach occurs. Importance of security architecture cannot be overstated. Zero Trust provides an excellent reference architecture that allows organizations to incrementally improve their enterprise architectures.
+
+## How to cite this talk
+
+Atif Siddiqui, "Cloud Network Segmentation in pursuit of Zero Trust", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Atif_Siddiqui_cloud_network_segmentation_in_pursuit_of_zero_trust
 
 ## Transcript
 

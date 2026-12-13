@@ -1,12 +1,16 @@
 # Salesforce Platform & AI Agentforce as a CloudNative App
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Pradeep Reddy Guttha](https://www.conf42.com/speaker_Pradeep_Reddy_Guttha) (Architecture & Strategy Associate Director @ Vertex Pharmaceuticals). Page: https://www.conf42.com/Cloud_Native_2025_Pradeep_Reddy_Guttha_salesforce_ecosystem_development
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Pradeep Reddy Guttha](https://www.conf42.com/speaker_Pradeep_Reddy_Guttha) (Architecture & Strategy Associate Director @ Vertex Pharmaceuticals), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Pradeep_Reddy_Guttha_salesforce_ecosystem_development
 
 Video: https://www.youtube.com/watch?v=8zmKcLzTaAU
 
 ## Abstract
 
 The Salesforce platform AI is indeed a cloud-native application, leveraging cloud-native technologies to build and deploy its services. #Cloud-Native Principles in SF Containerization and Microservices Kubernetes for Orchestration Multi-Cloud Support Metadata-Driven Design Scalability & Performance
+
+## How to cite this talk
+
+Pradeep Reddy Guttha, "Salesforce Platform & AI Agentforce as a CloudNative App", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Pradeep_Reddy_Guttha_salesforce_ecosystem_development
 
 ## Transcript
 

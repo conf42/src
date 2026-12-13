@@ -1,12 +1,16 @@
 # Securing JavaScript: A Framework for Frontend & Node.js Vulnerability Management
 
-A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Srinivasa Rao Gunda](https://www.conf42.com/speaker_Srinivasa_Rao_Gunda) (Lead Consultant @ UBS Financial services). Page: https://www.conf42.com/JavaScript_2025_Srinivasa_Rao_Gunda_securing_framework_frontend
+A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Srinivasa Rao Gunda](https://www.conf42.com/speaker_Srinivasa_Rao_Gunda) (Lead Consultant @ UBS Financial services), October 30 2025. Page: https://www.conf42.com/JavaScript_2025_Srinivasa_Rao_Gunda_securing_framework_frontend
 
 Video: https://www.youtube.com/watch?v=sHfHUgk6kZM
 
 ## Abstract
 
 JavaScript applications face evolving security threats spanning NPM dependencies to DOM-based attacks. Discover a comprehensive vulnerability management framework to secure your full-stack JS projects with automated scanning, risk assessment, and proven patterns.
+
+## How to cite this talk
+
+Srinivasa Rao Gunda, "Securing JavaScript: A Framework for Frontend & Node.js Vulnerability Management", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Srinivasa_Rao_Gunda_securing_framework_frontend
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Optimizing Financial Operations with Large Language Models: A CFO’s Perspective
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Andriy Bagryantsev](https://www.conf42.com/speaker_Andriy_Bagryantsev) (CFO). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Andriy_Bagryantsev_financial_operations_cfo
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Andriy Bagryantsev](https://www.conf42.com/speaker_Andriy_Bagryantsev) (CFO), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Andriy_Bagryantsev_financial_operations_cfo
 
 Video: https://www.youtube.com/watch?v=Sb5fqMPfVmk
 
 ## Abstract
 
 What if your financial operations could predict fraud, optimize cash flow, and automate compliance in real time? This talk explores how Large Language Models (LLMs) are transforming financial decision-making, reducing risks, and increasing efficiency. Join us for a deep dive into AI-powered finance!
+
+## How to cite this talk
+
+Andriy Bagryantsev, "Optimizing Financial Operations with Large Language Models: A CFO’s Perspective", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Andriy_Bagryantsev_financial_operations_cfo
 
 ## Transcript
 

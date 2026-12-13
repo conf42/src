@@ -1,12 +1,16 @@
 # Simplifying Kubernetes Connectivity With a Powerful CLI for SRE's
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Sai Sandeep Ogety](https://www.conf42.com/speaker_Sai_Sandeep_Ogety) (DevOps Institute Ambassador @ PeopleCert). Page: https://www.conf42.com/Cloud_Native_2025_Sai_Sandeep_Ogety_kubernetes_connectivity_cli
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Sai Sandeep Ogety](https://www.conf42.com/speaker_Sai_Sandeep_Ogety) (DevOps Institute Ambassador @ PeopleCert), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Sai_Sandeep_Ogety_kubernetes_connectivity_cli
 
 Video: https://www.youtube.com/watch?v=3myWump8Ruc
 
 ## Abstract
 
 Simplify Kubernetes connectivity with kconnect, a powerful tool that streamlines access to multiple clusters across env's. By automating context switching and credential management reduces complexity, enhances productivity, and empowers teams to navigate Kubernetes clusters seamlessly & securely.
+
+## How to cite this talk
+
+Sai Sandeep Ogety, "Simplifying Kubernetes Connectivity With a Powerful CLI for SRE's", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Sai_Sandeep_Ogety_kubernetes_connectivity_cli
 
 ## Transcript
 

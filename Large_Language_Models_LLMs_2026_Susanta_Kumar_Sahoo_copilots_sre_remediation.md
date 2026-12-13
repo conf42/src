@@ -1,6 +1,6 @@
 # LLM Copilots for SRE: Transforming Incident Response and Auto-Remediation
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Susanta Kumar Sahoo](https://www.conf42.com/speaker_Susanta_Kumar_Sahoo) (Principal Site Reliability Engineer @ Utkal University, Bhubaneswar). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Susanta_Kumar_Sahoo_copilots_sre_remediation
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Susanta Kumar Sahoo](https://www.conf42.com/speaker_Susanta_Kumar_Sahoo) (Principal Site Reliability Engineer @ Utkal University, Bhubaneswar), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Susanta_Kumar_Sahoo_copilots_sre_remediation
 
 Video: https://www.youtube.com/watch?v=H8kYH2BbJpA
 
@@ -15,6 +15,10 @@ Through a real-world case study, we examine an LLM-enabled chatbot integrated wi
 However, reliability risks remain. LLM hallucinations, automation failures, and governance challenges make human oversight essential. This session discusses practical guardrails, human-in-the-loop workflows, and governance patterns that allow organizations to safely deploy LLM copilots in reliability-critical environments.
 
 Attendees will gain architectural insights and practical strategies for integrating LLM copilots into incident response systems, enabling faster detection, smarter remediation, and more resilient operations.
+
+## How to cite this talk
+
+Susanta Kumar Sahoo, "LLM Copilots for SRE: Transforming Incident Response and Auto-Remediation", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Susanta_Kumar_Sahoo_copilots_sre_remediation
 
 ## Transcript
 

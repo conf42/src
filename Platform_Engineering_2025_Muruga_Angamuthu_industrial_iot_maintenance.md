@@ -1,12 +1,16 @@
 # Building Scalable AI/ML Platforms for Industrial IoT: A Cloud-Native Approach to Predictive Maintenance Infrastructure
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Muruga Angamuthu](https://www.conf42.com/speaker_Muruga_Angamuthu) (BI Manager / Architect III - Data & Analytics @ Techtonic Industries). Page: https://www.conf42.com/Platform_Engineering_2025_Muruga_Angamuthu_industrial_iot_maintenance
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Muruga Angamuthu](https://www.conf42.com/speaker_Muruga_Angamuthu) (BI Manager / Architect III - Data & Analytics @ Techtonic Industries), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Muruga_Angamuthu_industrial_iot_maintenance
 
 Video: https://www.youtube.com/watch?v=VvaDixj9MYU
 
 ## Abstract
 
 Transform your platform engineering skills! Learn how to build cloud-native AI/ML platforms that process massive IoT data streams, reduce downtime, and deliver game-changing ROI using Kubernetes, CI/CD, and real-world architecture patterns from 20+ years of experience.
+
+## How to cite this talk
+
+Muruga Angamuthu, "Building Scalable AI/ML Platforms for Industrial IoT: A Cloud-Native Approach to Predictive Maintenance Infrastructure", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Muruga_Angamuthu_industrial_iot_maintenance
 
 ## Transcript
 

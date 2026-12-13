@@ -1,12 +1,16 @@
 # MLOps at Scale: Operationalizing Machine Learning for Financial Risk and Fraud Detection in Cloud-Native Environments
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Dileep Kumar Kanimetta](https://www.conf42.com/speaker_Dileep_Kumar_Kanimetta) (Advanced Cloud and Customer Experience Engineer @ Microsoft). Page: https://www.conf42.com/MLOps_2025_Dileep_Kumar_Kanimetta_mlops_scale_operationalizing
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Dileep Kumar Kanimetta](https://www.conf42.com/speaker_Dileep_Kumar_Kanimetta) (Advanced Cloud and Customer Experience Engineer @ Microsoft), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Dileep_Kumar_Kanimetta_mlops_scale_operationalizing
 
 Video: https://www.youtube.com/watch?v=8YEdJeF9Y48
 
 ## Abstract
 
 From weeks to hours: How major banks revolutionized ML deployment! Discover MLOps strategies that boosted fraud detection while slashing costs 60%. Real case studies on automated governance, drift detection & regulatory compliance. The future of financial AI starts here
+
+## How to cite this talk
+
+Dileep Kumar Kanimetta, "MLOps at Scale: Operationalizing Machine Learning for Financial Risk and Fraud Detection in Cloud-Native Environments", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Dileep_Kumar_Kanimetta_mlops_scale_operationalizing
 
 ## Transcript
 

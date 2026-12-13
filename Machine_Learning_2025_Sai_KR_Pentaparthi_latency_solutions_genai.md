@@ -1,12 +1,16 @@
 # Edge-Ready GenAI: Engineering Low-Latency Solutions for Resource-Constrained Environments
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sai KR Pentaparthi](https://www.conf42.com/speaker_Sai_KR_Pentaparthi) (ST Engineering iDirect, Inc.). Page: https://www.conf42.com/Machine_Learning_2025_Sai_KR_Pentaparthi_latency_solutions_genai
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sai KR Pentaparthi](https://www.conf42.com/speaker_Sai_KR_Pentaparthi) (ST Engineering iDirect, Inc.), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Sai_KR_Pentaparthi_latency_solutions_genai
 
 Video: https://www.youtube.com/watch?v=7QdWz6xIBY8
 
 ## Abstract
 
 Unlock the secrets to deploying powerful generative AI on edge devices with minimal resources. Learn practical compression techniques that dramatically reduce latency while maintaining performance. Transform your edge devices into AI powerhouses—no cloud required.
+
+## How to cite this talk
+
+Sai KR Pentaparthi, "Edge-Ready GenAI: Engineering Low-Latency Solutions for Resource-Constrained Environments", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sai_KR_Pentaparthi_latency_solutions_genai
 
 ## Transcript
 

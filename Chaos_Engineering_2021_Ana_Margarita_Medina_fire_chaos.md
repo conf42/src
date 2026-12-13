@@ -1,6 +1,6 @@
 # In the kitchen: A sprinkle of fire and chaos
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Ana Margarita Medina](https://www.conf42.com/speaker_Ana_Margarita_Medina) (Senior Chaos Engineer @ Gremlin). Page: https://www.conf42.com/Chaos_Engineering_2021_Ana_Margarita_Medina_fire_chaos
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Ana Margarita Medina](https://www.conf42.com/speaker_Ana_Margarita_Medina) (Senior Chaos Engineer @ Gremlin), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Ana_Margarita_Medina_fire_chaos
 
 Video: https://www.youtube.com/watch?v=EEDE7YzWjCU
 
@@ -32,6 +32,10 @@ What does all of this have to do with the cloud? Chaos and Learning!  She will t
 - I did want to go over some chaos engineering experiments that we can kind of create. On Kubernetes, resource limits are in order for you to make sure that things are scaling properly. With these type of experiments we get a chance to inject latency, block off traffic. If you're interested in learning the effects about this experiment, come to one of my boot camps.
 
 - When we're talking about cloud native applications, we have to make sure that we're ready for failure. Practice is one of these key terms in building resilient applications. If you do perform some chaos engineering experiments, you get a chance to understand the failures. And continuously improve on those issues.
+
+## How to cite this talk
+
+Ana Margarita Medina, "In the kitchen: A sprinkle of fire and chaos", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Ana_Margarita_Medina_fire_chaos
 
 ## Transcript
 

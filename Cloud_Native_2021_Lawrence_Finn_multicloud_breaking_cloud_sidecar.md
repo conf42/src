@@ -1,6 +1,6 @@
 # Enabling multi-cloud and breaking vendor lock-in with Cloud Sidecar
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Lawrence Finn](https://www.conf42.com/speaker_Lawrence_Finn) (Author @ Cloud Sidecar). Page: https://www.conf42.com/Cloud_Native_2021_Lawrence_Finn_multicloud_breaking_cloud_sidecar
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Lawrence Finn](https://www.conf42.com/speaker_Lawrence_Finn) (Author @ Cloud Sidecar), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Lawrence_Finn_multicloud_breaking_cloud_sidecar
 
 Video: https://www.youtube.com/watch?v=2LMFVjv6kJo
 
@@ -21,6 +21,10 @@ Cloud Sidecar solves the problem of vendor lock-in by converting requests from o
 - An image uploading system using cloud sidecar to handle multiple clouds. Both s three and gcs support file conversion. Both support AWS to GCP conversion. How can you actually use this at your company or your company?
 
 - For big data on AWS we use redshift, which is somewhat related to postgres and has a postgres interface. Cloud sidecar uses this config to realize if you actually want to connect to AWS as a destination or Google Cloud Bigquery's destination. We're constantly improving this functionality of cloud sidecar.
+
+## How to cite this talk
+
+Lawrence Finn, "Enabling multi-cloud and breaking vendor lock-in with Cloud Sidecar", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Lawrence_Finn_multicloud_breaking_cloud_sidecar
 
 ## Transcript
 

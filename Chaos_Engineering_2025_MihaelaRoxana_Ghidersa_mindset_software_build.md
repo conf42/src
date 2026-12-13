@@ -1,12 +1,16 @@
 # Mindset by Design: Transforming How You Build Software
 
-A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Mihaela-Roxana Ghidersa](https://www.conf42.com/speaker_MihaelaRoxana_Ghidersa) (Technical Lead @ Signant Health). Page: https://www.conf42.com/Chaos_Engineering_2025_MihaelaRoxana_Ghidersa_mindset_software_build
+A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Mihaela-Roxana Ghidersa](https://www.conf42.com/speaker_MihaelaRoxana_Ghidersa) (Technical Lead @ Signant Health), February 20 2025. Page: https://www.conf42.com/Chaos_Engineering_2025_MihaelaRoxana_Ghidersa_mindset_software_build
 
 Video: https://www.youtube.com/watch?v=iLLHVimdXFA
 
 ## Abstract
 
 In this talk, we'll explore how your reasoning patterns can revolutionize your approach to software design and decision-making, strategies for making more intelligent decisions, designing more resilient systems, and driving personal and professional growth.
+
+## How to cite this talk
+
+Mihaela-Roxana Ghidersa, "Mindset by Design: Transforming How You Build Software", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_MihaelaRoxana_Ghidersa_mindset_software_build
 
 ## Transcript
 

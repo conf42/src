@@ -1,12 +1,16 @@
 # Designing a Read-Intensive Architecture for Information Systems with High Data Throughput
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Ivan Sinitsin](https://www.conf42.com/speaker_Ivan_Sinitsin) (Golang Techlead @ Ozon). Page: https://www.conf42.com/DevOps_2026_Ivan_Sinitsin_architecture_throughput_databases
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Ivan Sinitsin](https://www.conf42.com/speaker_Ivan_Sinitsin) (Golang Techlead @ Ozon), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Ivan_Sinitsin_architecture_throughput_databases
 
 Video: https://www.youtube.com/watch?v=wTvEDu-12vQ
 
 ## Abstract
 
 Building high-load systems isn’t just adding resources. Efficient storage, caching, and network optimization are key, while well-designed data schemes and architectural decisions ensure performance and SLA compliance at scale.
+
+## How to cite this talk
+
+Ivan Sinitsin, "Designing a Read-Intensive Architecture for Information Systems with High Data Throughput", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Ivan_Sinitsin_architecture_throughput_databases
 
 ## Transcript
 

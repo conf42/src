@@ -1,12 +1,16 @@
 # Human-AI Symbiotic Robotics: Revolutionizing Precision in Collaborative Systems with Data-Driven Advancements
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Rajarshi Tarafdar](https://www.conf42.com/speaker_Rajarshi_Tarafdar) (JP Morgan Chase). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Rajarshi_Tarafdar_human_ai_symbiotic
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Rajarshi Tarafdar](https://www.conf42.com/speaker_Rajarshi_Tarafdar) (JP Morgan Chase), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Rajarshi_Tarafdar_human_ai_symbiotic
 
 Video: https://www.youtube.com/watch?v=L1kRpdRSlMw
 
 ## Abstract
 
 Discover how Human-AI symbiotic robotics is transforming precision industries like surgery, boosting efficiency, reducing errors, and enhancing human capabilities. Explore groundbreaking advancements in AI prediction, multimodal communication
+
+## How to cite this talk
+
+Rajarshi Tarafdar, "Human-AI Symbiotic Robotics: Revolutionizing Precision in Collaborative Systems with Data-Driven Advancements", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Rajarshi_Tarafdar_human_ai_symbiotic
 
 ## Transcript
 

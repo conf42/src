@@ -1,6 +1,6 @@
 # Debugging a container with a sidecar in Kubernetes using Gefyra
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Michael Schilonka](https://www.conf42.com/speaker_Michael_Schilonka) (Managing Director @ Unikube). Page: https://www.conf42.com/Cloud_Native_2022_Michael_Schilonka_debugging_container_sidecar_kubernetes_gefyra
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Michael Schilonka](https://www.conf42.com/speaker_Michael_Schilonka) (Managing Director @ Unikube), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Michael_Schilonka_debugging_container_sidecar_kubernetes_gefyra
 
 Video: https://www.youtube.com/watch?v=FazRUwBWPUI
 
@@ -24,6 +24,10 @@ Attendees will leave this session ready to leverage sidecars for authorization (
 - In order to receive requests I have to create the Jifira bridge. I can now drop a breakpoint at this position in order to interrupt the execution. And I'm now able to inspect the data, which is the JSON web token decoded. And now my application is executing my changed code.
 
 - Jifira can create a kubernetes native development approach by creating a local container instance. All conventional capabilities for developers writing their code being executed at the same time. If you're interested in using Getdeck, I would be happy to see you in this repository too.
+
+## How to cite this talk
+
+Michael Schilonka, "Debugging a container with a sidecar in Kubernetes using Gefyra", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Michael_Schilonka_debugging_container_sidecar_kubernetes_gefyra
 
 ## Transcript
 

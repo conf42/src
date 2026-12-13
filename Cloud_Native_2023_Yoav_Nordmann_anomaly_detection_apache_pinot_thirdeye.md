@@ -1,6 +1,6 @@
 # Anomaly Detection with Apache Pinot & ThirdEye
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Yoav Nordmann](https://www.conf42.com/speaker_Yoav_Nordmann) (Fullstack as a ServiceTikal - Fullstack as a Service @ Tikal Knowledge). Page: https://www.conf42.com/Cloud_Native_2023_Yoav_Nordmann_anomaly_detection_apache_pinot_thirdeye
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Yoav Nordmann](https://www.conf42.com/speaker_Yoav_Nordmann) (Fullstack as a ServiceTikal - Fullstack as a Service @ Tikal Knowledge), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Yoav_Nordmann_anomaly_detection_apache_pinot_thirdeye
 
 Video: https://www.youtube.com/watch?v=45MJYw_iDMg
 
@@ -19,6 +19,10 @@ I wish to show other professionals in the data engineering field how you can lev
 - Thirdeye uses an alerting template to create alerts. Alert is an anomaly detection rule configuration, right? There are multiple detector algorithms which can be used. Thirdeye is also a root cause analysis platform.
 
 - Apache Pinot and Star Tree third eye are running on a Kubernetes cluster. Thirdeye queries the data sent by Pinot every minute. It tries to see whether there is an anomalies in the data which I'm sending. Let's take a look at the anomalies.
+
+## How to cite this talk
+
+Yoav Nordmann, "Anomaly Detection with Apache Pinot & ThirdEye", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Yoav_Nordmann_anomaly_detection_apache_pinot_thirdeye
 
 ## Transcript
 

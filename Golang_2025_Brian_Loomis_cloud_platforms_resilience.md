@@ -1,12 +1,16 @@
 # Surviving the Real-World: Building Resilient Cloud-Native Platforms for Intermittent Networks
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Brian Loomis](https://www.conf42.com/speaker_Brian_Loomis) (Director Of Architecture @ Progress). Page: https://www.conf42.com/Golang_2025_Brian_Loomis_cloud_platforms_resilience
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Brian Loomis](https://www.conf42.com/speaker_Brian_Loomis) (Director Of Architecture @ Progress), April 3 2025. Page: https://www.conf42.com/Golang_2025_Brian_Loomis_cloud_platforms_resilience
 
 Video: https://www.youtube.com/watch?v=I2wzU9gzRI8
 
 ## Abstract
 
 Dive into the architectural strategies that help a distributed job runner thrive on an unreliable network. Whether you’re dealing with distributed systems, multi-cloud environments, or hybrid infra, learn practical insights to design and test in resilience and high availability for CN services.
+
+## How to cite this talk
+
+Brian Loomis, "Surviving the Real-World: Building Resilient Cloud-Native Platforms for Intermittent Networks", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Brian_Loomis_cloud_platforms_resilience
 
 ## Transcript
 

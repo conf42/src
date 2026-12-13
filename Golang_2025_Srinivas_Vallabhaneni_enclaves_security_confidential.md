@@ -1,12 +1,16 @@
 # Scaling Secure Enclaves: Confidential Computing in Go-Powered Distributed Systems
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Srinivas Vallabhaneni](https://www.conf42.com/speaker_Srinivas_Vallabhaneni) (Software Engineer @ Walmart). Page: https://www.conf42.com/Golang_2025_Srinivas_Vallabhaneni_enclaves_security_confidential
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Srinivas Vallabhaneni](https://www.conf42.com/speaker_Srinivas_Vallabhaneni) (Software Engineer @ Walmart), April 3 2025. Page: https://www.conf42.com/Golang_2025_Srinivas_Vallabhaneni_enclaves_security_confidential
 
 Video: https://www.youtube.com/watch?v=YPoT5t6Gr5g
 
 ## Abstract
 
 Discover how Go powers next-gen confidential computing! Learn to shield sensitive data with secure enclaves while maintaining performance in distributed systems. See real implementations and master cutting-edge techniques leading cloud providers are adopting today.
+
+## How to cite this talk
+
+Srinivas Vallabhaneni, "Scaling Secure Enclaves: Confidential Computing in Go-Powered Distributed Systems", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Srinivas_Vallabhaneni_enclaves_security_confidential
 
 ## Transcript
 

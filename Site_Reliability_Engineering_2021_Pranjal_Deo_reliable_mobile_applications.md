@@ -1,6 +1,6 @@
 # Engineering Reliable Mobile Applications
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Pranjal Deo](https://www.conf42.com/speaker_Pranjal_Deo) (Engineering Program Manager @ Google). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Pranjal_Deo_reliable_mobile_applications
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Pranjal Deo](https://www.conf42.com/speaker_Pranjal_Deo) (Engineering Program Manager @ Google), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Pranjal_Deo_reliable_mobile_applications
 
 Video: https://www.youtube.com/watch?v=p_QBnEC-5o0
 
@@ -46,6 +46,10 @@ Video: https://www.youtube.com/watch?v=p_QBnEC-5o0
 - Mobile apps must not make service calls during upgrade time, and releases must prove that they haven't introduced new service calls purely as a result of the upgrade. Avoid upgrade proportional load in terms of release management and uptake rates for installation.
 
 - A modern product stack is only reliable and supportable if it's engineered for reliable operation, all the way from server backends to the app's user interface. Engineering reliability into our mobile apps is as crucial as building reliable serverside.
+
+## How to cite this talk
+
+Pranjal Deo, "Engineering Reliable Mobile Applications", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Pranjal_Deo_reliable_mobile_applications
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Using Storybook to Maintain Components in Redwood
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Milecia McGregor](https://www.conf42.com/speaker_Milecia_McGregor) (Developer Advocate @ Iterative). Page: https://www.conf42.com/JavaScript_2021_Milecia_McGregor_Storybook_Redwood
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Milecia McGregor](https://www.conf42.com/speaker_Milecia_McGregor) (Developer Advocate @ Iterative), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Milecia_McGregor_Storybook_Redwood
 
 Video: https://www.youtube.com/watch?v=PfaI_h6uDaw
 
@@ -23,6 +23,10 @@ In this talk, attendees will learn how the Redwood framework includes Storybook 
 - How to add storybook to an existing project. You just run this command in the root of your project and it'll set up the storybook configs for you. This is how storybook is so useful with component driven development.
 
 -  Components driven development really does make long term maintenance easier. There are so many new tools out here that it's kind of crazy. Sometimes you don't have to stick with everything you try. Keep trying new stuff.
+
+## How to cite this talk
+
+Milecia McGregor, "Using Storybook to Maintain Components in Redwood", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Milecia_McGregor_Storybook_Redwood
 
 ## Transcript
 

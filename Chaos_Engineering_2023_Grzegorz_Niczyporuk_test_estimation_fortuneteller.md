@@ -1,6 +1,6 @@
 # Test estimation - how did I become a fortune-teller
 
-A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Grzegorz Niczyporuk](https://www.conf42.com/speaker_Grzegorz_Niczyporuk) (QA Manager @ Swing Development). Page: https://www.conf42.com/Chaos_Engineering_2023_Grzegorz_Niczyporuk_test_estimation_fortuneteller
+A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Grzegorz Niczyporuk](https://www.conf42.com/speaker_Grzegorz_Niczyporuk) (QA Manager @ Swing Development), February 16 2023. Page: https://www.conf42.com/Chaos_Engineering_2023_Grzegorz_Niczyporuk_test_estimation_fortuneteller
 
 Video: https://www.youtube.com/watch?v=qwXpqlq40iE
 
@@ -21,6 +21,10 @@ Test estimation is often perceived as some sort of fun fact. But it is a core ac
 - So I know that it will just take that much time. It's simple as that. And I will highly recommend this method because it will also build your own image as a person who knows what he's doing.
 
 - Test estimation is one of the key activities which will influence the entire process. As much as important as the test estimate, is to communicate the estimate. If you have any additional questions, feel free to ask them.
+
+## How to cite this talk
+
+Grzegorz Niczyporuk, "Test estimation - how did I become a fortune-teller", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Grzegorz_Niczyporuk_test_estimation_fortuneteller
 
 ## Transcript
 

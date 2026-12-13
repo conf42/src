@@ -1,12 +1,16 @@
 # Empowering IoT Applications: Leveraging Web APIs for Enhanced Data-Driven UI Experiences
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Karthik Vallamsetla](https://www.conf42.com/speaker_Karthik_Vallamsetla) (Software Engineer @ Cisco). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Karthik_Vallamsetla_web_api
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Karthik Vallamsetla](https://www.conf42.com/speaker_Karthik_Vallamsetla) (Software Engineer @ Cisco), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Karthik_Vallamsetla_web_api
 
 Video: https://www.youtube.com/watch?v=AdT_mjUFckw
 
 ## Abstract
 
 Discover how modern Web APIs supercharge IoT applications with engaging, responsive UI! From location-based services to real-time notifications, learn how APIs can transform user interactions, boost retention by 50%, and cut load times by 30%. Join us to elevate your IoT app's user experience!
+
+## How to cite this talk
+
+Karthik Vallamsetla, "Empowering IoT Applications: Leveraging Web APIs for Enhanced Data-Driven UI Experiences", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Karthik_Vallamsetla_web_api
 
 ## Transcript
 

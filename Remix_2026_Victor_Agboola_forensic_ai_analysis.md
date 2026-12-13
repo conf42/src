@@ -1,12 +1,16 @@
 # How AI can enhance digital forensic analysis and evidence collection
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Victor Agboola](https://www.conf42.com/speaker_Victor_Agboola) (Cyber Security Analyst @ Cyber Security Analyst). Page: https://www.conf42.com/Remix_2026_Victor_Agboola_forensic_ai_analysis
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Victor Agboola](https://www.conf42.com/speaker_Victor_Agboola) (Cyber Security Analyst @ Cyber Security Analyst), August 20 2026. Page: https://www.conf42.com/Remix_2026_Victor_Agboola_forensic_ai_analysis
 
 Video: https://www.youtube.com/watch?v=UiccZxu-YQQ
 
 ## Abstract
 
 In a world where cybercriminals evolve faster, AI is revolutionizing digital forensics, uncovering evidence, helping investigations, and automating analysis. Discover how AI-driven forensics enhances accuracy, speeds up case resolution, and reshapes future cybersecurity investigations.
+
+## How to cite this talk
+
+Victor Agboola, "How AI can enhance digital forensic analysis and evidence collection", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Victor_Agboola_forensic_ai_analysis
 
 ## Transcript
 

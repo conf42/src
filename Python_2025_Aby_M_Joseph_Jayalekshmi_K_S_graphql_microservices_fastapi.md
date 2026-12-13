@@ -1,12 +1,16 @@
 # Building GraphQL Microservices Using FastAPI
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Aby M Joseph](https://www.conf42.com/speaker_Aby_M_Joseph) (Product Engineer @ UST) and [Jayalekshmi K S](https://www.conf42.com/speaker_Jayalekshmi_K_S) (Product Engineer @ UST). Page: https://www.conf42.com/Python_2025_Aby_M_Joseph_Jayalekshmi_K_S_graphql_microservices_fastapi
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Aby M Joseph](https://www.conf42.com/speaker_Aby_M_Joseph) (Product Engineer @ UST) and [Jayalekshmi K S](https://www.conf42.com/speaker_Jayalekshmi_K_S) (Product Engineer @ UST), February 6 2025. Page: https://www.conf42.com/Python_2025_Aby_M_Joseph_Jayalekshmi_K_S_graphql_microservices_fastapi
 
 Video: https://www.youtube.com/watch?v=NUul_Ux8S4k
 
 ## Abstract
 
 FastAPI is a Python web framework built on top of the ASGI standard. The fusion of GraphQL and FastAPI emerges as a pivotal approach for constructing agile and scalable microservices.
+
+## How to cite this talk
+
+Aby M Joseph and Jayalekshmi K S, "Building GraphQL Microservices Using FastAPI", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Aby_M_Joseph_Jayalekshmi_K_S_graphql_microservices_fastapi
 
 ## Transcript
 

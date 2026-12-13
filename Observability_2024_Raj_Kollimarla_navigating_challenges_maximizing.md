@@ -1,6 +1,6 @@
 # Navigating Observability Challenges: Maximizing Generative AI Potential and Mitigating Deep Fake Risks
 
-A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Raj Kollimarla](https://www.conf42.com/speaker_Raj_Kollimarla) (Lead Machine Learning Engineer @ Block). Page: https://www.conf42.com/Observability_2024_Raj_Kollimarla_navigating_challenges_maximizing
+A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Raj Kollimarla](https://www.conf42.com/speaker_Raj_Kollimarla) (Lead Machine Learning Engineer @ Block), June 13 2024. Page: https://www.conf42.com/Observability_2024_Raj_Kollimarla_navigating_challenges_maximizing
 
 Video: https://www.youtube.com/watch?v=_kLlaYeN3Ko
 
@@ -19,6 +19,10 @@ Unlock the power of generative AI while protecting against deep fake threats. Le
 - When it comes to establishing the identity and authenticity of content, there are two main ways or two main aspects that we need to talk about. The first one is provenance, and the second one is verification. One way to solve this problem is blockchain.
 
 - Generative AI has a lot of potential, but at the same time, we also need to keep in mind the various risks associated. It is crucial to put the right incentives in place for continued research and investments. I would like to hear your opinions on what you think are the most pressing problems in the field of generative AI.
+
+## How to cite this talk
+
+Raj Kollimarla, "Navigating Observability Challenges: Maximizing Generative AI Potential and Mitigating Deep Fake Risks", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Raj_Kollimarla_navigating_challenges_maximizing
 
 ## Transcript
 

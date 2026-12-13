@@ -1,12 +1,16 @@
 # Reimagining Incident Response with AI-Powered Visual Interfaces: From Static Dashboards to Real-Time Intelligence
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Priyanshi Deshwal](https://www.conf42.com/speaker_Priyanshi_Deshwal) (Senior Software Engineer @ Mode). Page: https://www.conf42.com/Remix_2026_Priyanshi_Deshwal_visual_interfaces_intelligence
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Priyanshi Deshwal](https://www.conf42.com/speaker_Priyanshi_Deshwal) (Senior Software Engineer @ Mode), August 20 2026. Page: https://www.conf42.com/Remix_2026_Priyanshi_Deshwal_visual_interfaces_intelligence
 
 Video: https://www.youtube.com/watch?v=Ai6fODH9UFw
 
 ## Abstract
 
 Discover how AI is revolutionizing incident response dashboards, cutting MTTR by 35%, automating visual insights, and enabling real-time decision-making. Learn from a $650B case study where smart visualization led to $42M in annual impact.
+
+## How to cite this talk
+
+Priyanshi Deshwal, "Reimagining Incident Response with AI-Powered Visual Interfaces: From Static Dashboards to Real-Time Intelligence", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Priyanshi_Deshwal_visual_interfaces_intelligence
 
 ## Transcript
 

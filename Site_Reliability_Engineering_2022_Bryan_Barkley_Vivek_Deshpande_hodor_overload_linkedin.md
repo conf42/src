@@ -1,6 +1,6 @@
 # Hodor: Detecting and addressing overload in LinkedIn microservices
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Bryan Barkley](https://www.conf42.com/speaker_Bryan_Barkley) (Senior Staff Engineer @ LinkedIn) and [Vivek Deshpande](https://www.conf42.com/speaker_Vivek_Deshpande) (Senior Software Engineer @ LinkedIn). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Bryan_Barkley_Vivek_Deshpande_hodor_overload_linkedin
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Bryan Barkley](https://www.conf42.com/speaker_Bryan_Barkley) (Senior Staff Engineer @ LinkedIn) and [Vivek Deshpande](https://www.conf42.com/speaker_Vivek_Deshpande) (Senior Software Engineer @ LinkedIn), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Bryan_Barkley_Vivek_Deshpande_hodor_overload_linkedin
 
 Video: https://www.youtube.com/watch?v=7s-mx-IEEkc
 
@@ -27,6 +27,10 @@ Hodor then maintains an optimal traffic level to prevent the service from reente
 -  adding overload detectors to our service has surfaced unexpected behavior that owners were generally not familiar with. We currently have over 100 success stories where Hodor engaged to protect a service and mitigate an issue to end with. I'm going to talk about some related work that integrates well with Hodor and some things that we have planned for the future.
 
 - First up is a project that has been integrated with Hodor and live for some amount of time. It's called traffic tiering, but it's also known as traffic prioritization or traffic shaping. We're working on correlating CPU or GCU overload signals with latency metrics and only dropping traffic when there's a clear degradation in performance.
+
+## How to cite this talk
+
+Bryan Barkley and Vivek Deshpande, "Hodor: Detecting and addressing overload in LinkedIn microservices", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Bryan_Barkley_Vivek_Deshpande_hodor_overload_linkedin
 
 ## Transcript
 

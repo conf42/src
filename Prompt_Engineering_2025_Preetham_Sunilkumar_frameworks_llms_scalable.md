@@ -1,12 +1,16 @@
 # Revolutionizing Prompt Engineering: Scalable Frameworks for Safer, Smarter LLMs
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Preetham Sunilkumar](https://www.conf42.com/speaker_Preetham_Sunilkumar) (Vice President, Software Development Manager @ LPL Financial). Page: https://www.conf42.com/Prompt_Engineering_2025_Preetham_Sunilkumar_frameworks_llms_scalable
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Preetham Sunilkumar](https://www.conf42.com/speaker_Preetham_Sunilkumar) (Vice President, Software Development Manager @ LPL Financial), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Preetham_Sunilkumar_frameworks_llms_scalable
 
 Video: https://www.youtube.com/watch?v=kZBzM_qhIXo
 
 ## Abstract
 
 Discover how cutting-edge evaluation frameworks, ethical AI methods, and adversarial testing are revolutionizing prompt engineering, ensuring safer, smarter, and more reliable LLMs for high-stakes applications
+
+## How to cite this talk
+
+Preetham Sunilkumar, "Revolutionizing Prompt Engineering: Scalable Frameworks for Safer, Smarter LLMs", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Preetham_Sunilkumar_frameworks_llms_scalable
 
 ## Transcript
 

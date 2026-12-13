@@ -1,12 +1,16 @@
 # Revolutionizing Public Sector Operations with Salesforce Government Cloud: Efficiency, Transparency, and Resilience
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Anirudh Peri](https://www.conf42.com/speaker_Anirudh_Peri) (Director Go To Market Applications @ Lookout). Page: https://www.conf42.com/Golang_2025_Anirudh_Peri_salesforce_cloud_government
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Anirudh Peri](https://www.conf42.com/speaker_Anirudh_Peri) (Director Go To Market Applications @ Lookout), April 3 2025. Page: https://www.conf42.com/Golang_2025_Anirudh_Peri_salesforce_cloud_government
 
 Video: https://www.youtube.com/watch?v=boDO3XvDWJg
 
 ## Abstract
 
 Unlock the future of public sector innovation with Salesforce’s Government Cloud! Explore how AI, blockchain, and IoT are enhancing efficiency, citizen satisfaction, and transparency. Discover success stories transforming service delivery and crisis management. #PublicSectorInnovation #Salesforce
+
+## How to cite this talk
+
+Anirudh Peri, "Revolutionizing Public Sector Operations with Salesforce Government Cloud: Efficiency, Transparency, and Resilience", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Anirudh_Peri_salesforce_cloud_government
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Responsible AI in Health: From Principles to Practice
 
-A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Tempest van Schaik](https://www.conf42.com/speaker_Tempest_van_Schaik) (Biomedical Engineer @ Microsoft). Page: https://www.conf42.com/Machine_Learning_2021_Tempest_van_Schaik_Responsible_AI_in_Health
+A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Tempest van Schaik](https://www.conf42.com/speaker_Tempest_van_Schaik) (Biomedical Engineer @ Microsoft), July 29 2021. Page: https://www.conf42.com/Machine_Learning_2021_Tempest_van_Schaik_Responsible_AI_in_Health
 
 Video: https://www.youtube.com/watch?v=iWpCDH9l8G4
 
@@ -23,6 +23,10 @@ She will share some of the practical RAI tools and techniques that can be used t
 - The first tool is called data sheets for data sets. It helps us answer the question of whether a model treats different users fairly. The last tool helps us deal with models that need to be explainable.
 
 - So I wanted to share some resources. I would definitely recommend watching the coded bias documentary on Netflix. Kate Crawford's book Atlas of AI just came out. And then lastly, my team, commercial software engineering, the applied machine learning team is hiring in a number of different places.
+
+## How to cite this talk
+
+Tempest van Schaik, "Responsible AI in Health: From Principles to Practice", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Tempest_van_Schaik_Responsible_AI_in_Health
 
 ## Transcript
 

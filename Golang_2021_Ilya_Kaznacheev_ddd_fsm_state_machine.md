@@ -1,6 +1,6 @@
 # DDD and FSM: tackling complexity with state machines
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Ilya Kaznacheev](https://www.conf42.com/speaker_Ilya_Kaznacheev) (Technical Lead @ MTS Cloud). Page: https://www.conf42.com/Golang_2021_Ilya_Kaznacheev_ddd_fsm_state_machine
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Ilya Kaznacheev](https://www.conf42.com/speaker_Ilya_Kaznacheev) (Technical Lead @ MTS Cloud), June 24 2021. Page: https://www.conf42.com/Golang_2021_Ilya_Kaznacheev_ddd_fsm_state_machine
 
 Video: https://www.youtube.com/watch?v=KJV6vspieSM
 
@@ -22,6 +22,10 @@ The participant will learn:
 - A state machine is a behavior model. It consists of finite number of states and transition rules between them. As a cloud provider, we need much more control over the process to ensure speed and resilience. We decided to dive deeper into domain driven design.
 
 - For each domain, we add its own state machine, which describes the logic for that particular domain. The logic that affects multiple domains is propagated within the domains. As soon as parts of processes become parallel, there is a danger of race condition. Another problem is inconsistency in asynchronous messaging.
+
+## How to cite this talk
+
+Ilya Kaznacheev, "DDD and FSM: tackling complexity with state machines", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Ilya_Kaznacheev_ddd_fsm_state_machine
 
 ## Transcript
 

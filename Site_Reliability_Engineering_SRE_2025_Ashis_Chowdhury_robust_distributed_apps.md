@@ -1,6 +1,6 @@
 # Designing Robust and Scalable Distributed Applications – Architectural Patterns, Challenges, and Best Practices
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Ashis Chowdhury](https://www.conf42.com/speaker_Ashis_Chowdhury) (Lead Software Engineer @ Mastercard). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Ashis_Chowdhury_robust_distributed_apps
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Ashis Chowdhury](https://www.conf42.com/speaker_Ashis_Chowdhury) (Lead Software Engineer @ Mastercard), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Ashis_Chowdhury_robust_distributed_apps
 
 Video: https://www.youtube.com/watch?v=2R7PV49Hlmo
 
@@ -11,6 +11,10 @@ Organizations are under increasing pressure to build highly available, fault-tol
 Attendees will gain actionable insights on building resilient distributed systems that can manage large-scale data while maintaining operational efficiency.
 
 I truly hope there is still room for Ashis to contribute his expertise to the conference. I would be happy to provide further details or adjust the proposal if necessary. Thank you for your time and consideration, and I look forward to hearing from you.
+
+## How to cite this talk
+
+Ashis Chowdhury, "Designing Robust and Scalable Distributed Applications – Architectural Patterns, Challenges, and Best Practices", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Ashis_Chowdhury_robust_distributed_apps
 
 ## Transcript
 

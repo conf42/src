@@ -1,12 +1,16 @@
 # AI for Platform Engineering: Practical Strategies to Elevate Developer Experience
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Michel Murabito](https://www.conf42.com/speaker_Michel_Murabito) (Developer Advocate @ Mia-Platform). Page: https://www.conf42.com/Remix_2026_Michel_Murabito_practical_elevate_strategies
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Michel Murabito](https://www.conf42.com/speaker_Michel_Murabito) (Developer Advocate @ Mia-Platform), August 20 2026. Page: https://www.conf42.com/Remix_2026_Michel_Murabito_practical_elevate_strategies
 
 Video: https://www.youtube.com/watch?v=No_GtgnBdRo
 
 ## Abstract
 
 We'll explore tangible strategies and direct applications to reduce developer cognitive load, shift from reactive to predictive operations, and boost overall efficiency. Discover how AI into platform tooling, with actionable examples you can apply immediately to deliver an exceptional DevX.
+
+## How to cite this talk
+
+Michel Murabito, "AI for Platform Engineering: Practical Strategies to Elevate Developer Experience", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Michel_Murabito_practical_elevate_strategies
 
 ## Transcript
 

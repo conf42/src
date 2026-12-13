@@ -1,12 +1,16 @@
 # Security and Accessibility can be friends!
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Gian Wild](https://www.conf42.com/speaker_Gian_Wild) (Founder, Owner and CEO @ AccessibilityOz). Page: https://www.conf42.com/DevOps_2026_Gian_Wild_accessibility_security_inclusion
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Gian Wild](https://www.conf42.com/speaker_Gian_Wild) (Founder, Owner and CEO @ AccessibilityOz), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Gian_Wild_accessibility_security_inclusion
 
 Video: https://www.youtube.com/watch?v=7YMbQhtXQeU
 
 ## Abstract
 
 Many a security expert has been told that security may be compromised due to accessibility needs. Many an accessibility expert has been told accessibility must be reduced to allow for security. Gian Wild is here to tell you that they are wrong.
+
+## How to cite this talk
+
+Gian Wild, "Security and Accessibility can be friends!", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Gian_Wild_accessibility_security_inclusion
 
 ## Transcript
 

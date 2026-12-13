@@ -1,12 +1,16 @@
 # A New Architecture to Free Incident Responders from False Positives
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Rob Quiros](https://www.conf42.com/speaker_Rob_Quiros) (Founder @ Caber Systems). Page: https://www.conf42.com/Incident_Management_2024_Rob_Quiros_39_architecture_false_positives
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Rob Quiros](https://www.conf42.com/speaker_Rob_Quiros) (Founder @ Caber Systems), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Rob_Quiros_39_architecture_false_positives
 
 Video: https://www.youtube.com/watch?v=ZwrruQfPM1s
 
 ## Abstract
 
 Security tools base detection on "protect the conduit to protect the data inside". But can we trust correlation between APIs and data? High false positive rates that are killing SOC teams. A new approach is presented that avoids correlation to maximize real incident to false positive ratio.
+
+## How to cite this talk
+
+Rob Quiros, "A New Architecture to Free Incident Responders from False Positives", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Rob_Quiros_39_architecture_false_positives
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Data Analysis with Streamlit
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Daniel Emakporuena](https://www.conf42.com/speaker_Daniel_Emakporuena) (Data Scientist). Page: https://www.conf42.com/Python_2025_Daniel_Emakporuena_data_analysis_streamlit
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Daniel Emakporuena](https://www.conf42.com/speaker_Daniel_Emakporuena) (Data Scientist), February 6 2025. Page: https://www.conf42.com/Python_2025_Daniel_Emakporuena_data_analysis_streamlit
 
 Video: https://www.youtube.com/watch?v=gSmz4xW-x3w
 
 ## Abstract
 
 Data analysis doesn’t have to be hard, even for beginners. While tools like Power BI and Tableau have limitations, I’ve created an analytical tool using Python, hosted on Streamlit. It allows you to build dashboards and perform EDA easily—no account required. Let me show you!
+
+## How to cite this talk
+
+Daniel Emakporuena, "Data Analysis with Streamlit", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Daniel_Emakporuena_data_analysis_streamlit
 
 ## Transcript
 

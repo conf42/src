@@ -1,6 +1,6 @@
 # Heap Optimizations for Go Systems
 
-A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Nishant Roy](https://www.conf42.com/speaker_Nishant_Roy) (Engineering Manager @ Pinterest). Page: https://www.conf42.com/Golang_2023_Nishant_Roy_heap_optimizations
+A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Nishant Roy](https://www.conf42.com/speaker_Nishant_Roy) (Engineering Manager @ Pinterest), April 20 2023. Page: https://www.conf42.com/Golang_2023_Nishant_Roy_heap_optimizations
 
 Video: https://www.youtube.com/watch?v=q1p4K5se3jc
 
@@ -25,6 +25,10 @@ Go programs are susceptible to severe performance regressions at large scale due
 - Stago memory allocator does not optimize for data structure alignment. If we simply reorder these, as we did in the good object on the right, the memory allocation is much better aligned. This simple method could just really reduce your memory usage and improve your system's performance.
 
 - I hope this helped you understand how guard garbage collection works and go. And how you can go about optimizing your system to minimize the impact of the garbage collector. If you have any questions, feel free to reach out to me. Have a great day.
+
+## How to cite this talk
+
+Nishant Roy, "Heap Optimizations for Go Systems", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Nishant_Roy_heap_optimizations
 
 ## Transcript
 

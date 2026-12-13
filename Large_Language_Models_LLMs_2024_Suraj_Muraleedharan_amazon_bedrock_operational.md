@@ -1,6 +1,6 @@
 # Operational excellence for your LLMs using Amazon Bedrock
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Suraj Muraleedharan](https://www.conf42.com/speaker_Suraj_Muraleedharan) (Principal Architect - Platform Engineering, Global Financial Services @ AWS). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Suraj_Muraleedharan_amazon_bedrock_operational
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Suraj Muraleedharan](https://www.conf42.com/speaker_Suraj_Muraleedharan) (Principal Architect - Platform Engineering, Global Financial Services @ AWS), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Suraj_Muraleedharan_amazon_bedrock_operational
 
 Video: https://www.youtube.com/watch?v=GSteZj7Y3MQ
 
@@ -31,6 +31,10 @@ Customers are looking for a turnkey solution to integrate LLMs with their existi
 - Talking about metrics, you have these metrics available out of the box for Cloudwatch with Amazon Bedrock. Models can be evaluated for robustness, it can be evaluation for toxicity and accuracy. You can also bring your own prompt data set or use built and curated prompt data sets for this purpose.
 
 - And finally, we want to talk about the guardrails because as we talk about generative AI, there are different challenges around undesirable, irrelevant topic responses. One open source solution that you have is with Nvidia Nemo guardraILS. And finally, how do you invoke bedrock?
+
+## How to cite this talk
+
+Suraj Muraleedharan, "Operational excellence for your LLMs using Amazon Bedrock", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Suraj_Muraleedharan_amazon_bedrock_operational
 
 ## Transcript
 

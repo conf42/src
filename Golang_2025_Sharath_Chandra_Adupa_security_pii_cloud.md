@@ -1,12 +1,16 @@
 # Advanced Security Strategies for Protecting PII in Cloud Environments: Best Practices and Implementation Guidelines
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Sharath Chandra Adupa](https://www.conf42.com/speaker_Sharath_Chandra_Adupa) (Principal Architect @ Fidelity Investments). Page: https://www.conf42.com/Golang_2025_Sharath_Chandra_Adupa_security_pii_cloud
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Sharath Chandra Adupa](https://www.conf42.com/speaker_Sharath_Chandra_Adupa) (Principal Architect @ Fidelity Investments), April 3 2025. Page: https://www.conf42.com/Golang_2025_Sharath_Chandra_Adupa_security_pii_cloud
 
 Video: https://www.youtube.com/watch?v=yfGqFxUxxPs
 
 ## Abstract
 
 Learn advanced security strategies to protect PII in the cloud, reduce compliance burdens, and ensure data privacy. Discover encryption, tokenization, and anonymization techniques that reduce security incidents by 60% and increase efficiency by 40%. Join us for actionable insights!
+
+## How to cite this talk
+
+Sharath Chandra Adupa, "Advanced Security Strategies for Protecting PII in Cloud Environments: Best Practices and Implementation Guidelines", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Sharath_Chandra_Adupa_security_pii_cloud
 
 ## Transcript
 

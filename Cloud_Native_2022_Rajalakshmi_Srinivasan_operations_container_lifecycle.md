@@ -1,6 +1,6 @@
 # Optimizing operations and container lifecycle management
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Rajalakshmi Srinivasan](https://www.conf42.com/speaker_Rajalakshmi_Srinivasan) (Director - Product Management @ Site24x7, Zoho Corp.). Page: https://www.conf42.com/Cloud_Native_2022_Rajalakshmi_Srinivasan_operations_container_lifecycle
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Rajalakshmi Srinivasan](https://www.conf42.com/speaker_Rajalakshmi_Srinivasan) (Director - Product Management @ Site24x7, Zoho Corp.), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Rajalakshmi_Srinivasan_operations_container_lifecycle
 
 Video: https://www.youtube.com/watch?v=6PSeuhVsb-U
 
@@ -36,6 +36,10 @@ In such a scenario, gaining end-to-end visibility of the complete container envi
 - Start with a why, why, how and what. Do I really have to move to a cloud native technology? What are the pros and cons in moving to adopting a kubernetes or any other container orchestration. If you are clear with your why and choosing the right things in how to do the result, what is the end result?
 
 - Zoho at site 24/7 we make sure that we adopt all the latest technologies and pass that benefit to customers. Keep yourself updated. This is applicable for individuals as well as for business. Feel free to reach out to us and enjoy the rest of the session in the event.
+
+## How to cite this talk
+
+Rajalakshmi Srinivasan, "Optimizing operations and container lifecycle management", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Rajalakshmi_Srinivasan_operations_container_lifecycle
 
 ## Transcript
 

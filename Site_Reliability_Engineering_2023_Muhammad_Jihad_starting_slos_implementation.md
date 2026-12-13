@@ -1,6 +1,6 @@
 # Starting the SLOs Implementation
 
-A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Muhammad Jihad](https://www.conf42.com/speaker_Muhammad_Jihad) (CEO @ SocketSpace). Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Muhammad_Jihad_starting_slos_implementation
+A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Muhammad Jihad](https://www.conf42.com/speaker_Muhammad_Jihad) (CEO @ SocketSpace), May 4 2023. Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Muhammad_Jihad_starting_slos_implementation
 
 Video: https://www.youtube.com/watch?v=Pgx9Y0VwdUU
 
@@ -17,6 +17,10 @@ Based on Goolge SRE Workbook, SRE will be driven by SLO, its like the core value
 - You should choose your Slo time window when you want to evaluate your target. After you visualize it, you should find the average movement of your SLI. Put the boundaries below the minimum point or average movement. If you put the boundaries on top of your average movement, then your system was breaching the SLO.
 
 - To build your first SLO, you should build your SLI specifications. Set the boundaries below the average movement of your SLI. It is okay for error as long as the SLI metrics stay on top of the slO. For next topics, I will talk about error budgets and error policy.
+
+## How to cite this talk
+
+Muhammad Jihad, "Starting the SLOs Implementation", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Muhammad_Jihad_starting_slos_implementation
 
 ## Transcript
 

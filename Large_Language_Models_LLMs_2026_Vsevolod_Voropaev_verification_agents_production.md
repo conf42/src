@@ -1,6 +1,6 @@
 # The Judge Problem: Why Your Agentic Verifier is Silently Rotting in Production
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Vsevolod Voropaev](https://www.conf42.com/speaker_Vsevolod_Voropaev) (Founding engineer @ Olo din). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Vsevolod_Voropaev_verification_agents_production
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Vsevolod Voropaev](https://www.conf42.com/speaker_Vsevolod_Voropaev) (Founding engineer @ Olo din), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Vsevolod_Voropaev_verification_agents_production
 
 Video: https://www.youtube.com/watch?v=Haa1DCigr_o
 
@@ -16,6 +16,10 @@ Drawing on production work with a bandit-based verification layer routing across
 - Scale Economics: What true verification costs look like when moving from demo to production.
 
 Attendees will leave with a clear framework for building verification layers that are more resilient than the agents they monitor.
+
+## How to cite this talk
+
+Vsevolod Voropaev, "The Judge Problem: Why Your Agentic Verifier is Silently Rotting in Production", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Vsevolod_Voropaev_verification_agents_production
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # CI/CD in the serverless era
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Efi Merdler-Kravitz](https://www.conf42.com/speaker_Efi_MerdlerKravitz) (VP R&D @ Lumigo). Page: https://www.conf42.com/Cloud_Native_2021_Efi_MerdlerKravitz_cicd_serverless
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Efi Merdler-Kravitz](https://www.conf42.com/speaker_Efi_MerdlerKravitz) (VP R&D @ Lumigo), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Efi_MerdlerKravitz_cicd_serverless
 
 Video: https://www.youtube.com/watch?v=q1_1N8KCeMM
 
@@ -32,6 +32,10 @@ Let's discuss good serverless practices.
 - AWS well, another flow that we've developing internally is a staging flow. Integration metrics are important and they give us the ability to pinpoint potential issues. Another metric we are gathering is the deployment problems. Everything is in production now.
 
 - Lumigo is an observability and troubleshooting platform aimed mainly for serverless workloads. It fuses data for multiple resources and combines it into a coherent view. Use the power of serverless to parallel your testing and reduce costs.
+
+## How to cite this talk
+
+Efi Merdler-Kravitz, "CI/CD in the serverless era", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Efi_MerdlerKravitz_cicd_serverless
 
 ## Transcript
 

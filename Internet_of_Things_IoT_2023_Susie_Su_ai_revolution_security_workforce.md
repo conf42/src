@@ -1,6 +1,6 @@
 # Delving Deep into the Intersection of AI and IoT
 
-A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Susie Su](https://www.conf42.com/speaker_Susie_Su) (Global Software Operations Architect @ Signify (Philips Lighting)). Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Susie_Su_ai_revolution_security_workforce
+A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Susie Su](https://www.conf42.com/speaker_Susie_Su) (Global Software Operations Architect @ Signify (Philips Lighting)), December 14 2023. Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Susie_Su_ai_revolution_security_workforce
 
 Video: https://www.youtube.com/watch?v=zZdlXYGQNew
 
@@ -15,6 +15,10 @@ Prepare for a captivating journey into the AI revolution's profound impact. Expl
 -  AI in Iot is just a new term. And here I pick five use case in real life AIop industry. For each part, for example like Niop, it's a subfield for AI. We must prioritize the Iot security, right?
 
 - In AIot. AI technology is not new term. IoT has been coined in 1966, almost seven years ago. With the explosion of AI technologies, the current AI security, the scope of AI security will extend. We definitely need to prioritize Iot security as much as possible.
+
+## How to cite this talk
+
+Susie Su, "Delving Deep into the Intersection of AI and IoT", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Susie_Su_ai_revolution_security_workforce
 
 ## Transcript
 

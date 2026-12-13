@@ -1,12 +1,16 @@
 # Building the Future of HR Tech with Rust: Revolutionizing Employee Experience
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Swetha Priya Sathiyam](https://www.conf42.com/speaker_Swetha_Priya_Sathiyam) (Director - Solution Design ADP Lyric HCM @ ADP). Page: https://www.conf42.com/Rustlang_2025_Swetha_Priya_Sathiyam_systems_memory_code
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Swetha Priya Sathiyam](https://www.conf42.com/speaker_Swetha_Priya_Sathiyam) (Director - Solution Design ADP Lyric HCM @ ADP), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Swetha_Priya_Sathiyam_systems_memory_code
 
 Video: https://www.youtube.com/watch?v=ddAX1IM-K7Q
 
 ## Abstract
 
 Discover how Rust is revolutionizing HR tech! Learn to build blazing-fast, memory-safe HRIS systems that boost employee engagement 30% & cut errors 54%. Real case studies + code examples. From recruitment to retention - see why Fortune 500s choose Rust for mission-critical HR!
+
+## How to cite this talk
+
+Swetha Priya Sathiyam, "Building the Future of HR Tech with Rust: Revolutionizing Employee Experience", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Swetha_Priya_Sathiyam_systems_memory_code
 
 ## Transcript
 

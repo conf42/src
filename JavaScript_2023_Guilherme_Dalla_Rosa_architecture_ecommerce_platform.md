@@ -1,6 +1,6 @@
 # Building a Scalable Multi-Tenant Frontend Architecture for an E-Commerce Platform
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Guilherme Dalla Rosa](https://www.conf42.com/speaker_Guilherme_Dalla_Rosa) (Co-founder & CTO @ MerCloud). Page: https://www.conf42.com/JavaScript_2023_Guilherme_Dalla_Rosa_architecture_ecommerce_platform
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Guilherme Dalla Rosa](https://www.conf42.com/speaker_Guilherme_Dalla_Rosa) (Co-founder & CTO @ MerCloud), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Guilherme_Dalla_Rosa_architecture_ecommerce_platform
 
 Video: https://www.youtube.com/watch?v=GrBGFzq_pMM
 
@@ -29,6 +29,10 @@ Dive into the world of multi-tenant frontend architecture with us. Discover how 
 - The lessons learned from this journey for us was the first one. Always look into adapting tools and technologies that will help you to focus on business value. Experience and performance is the main thing you need to consider.
 
 - Yes, and that's the end of the session today. Hope you have enjoyed. Please feel free to reach out to me on my social media and also check our website at Mercloud IO. Bye.
+
+## How to cite this talk
+
+Guilherme Dalla Rosa, "Building a Scalable Multi-Tenant Frontend Architecture for an E-Commerce Platform", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Guilherme_Dalla_Rosa_architecture_ecommerce_platform
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Chaos Engineering in Action: Practical Techniques for Building Fault-Tolerant Systems
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Hareesh Iyer](https://www.conf42.com/speaker_Hareesh_Iyer) (Senior Solutions Architect @ AWS). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Hareesh_Iyer_chaos_engineering_practical
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Hareesh Iyer](https://www.conf42.com/speaker_Hareesh_Iyer) (Senior Solutions Architect @ AWS), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Hareesh_Iyer_chaos_engineering_practical
 
 Video: https://www.youtube.com/watch?v=Pps07QsyvzU
 
@@ -19,6 +19,10 @@ This session explores chaos engineering, a proactive approach to identifying and
 - The first step is all about observing the steady state of your application. Once you have that, you can start building your hypothesis around it. Choose the right experiments to get the most out of chaos engineering. The last step is to verify the results of your experiments and then act upon it.
 
 - I want to give you pointers to some of the tools available to automate your chaos engineering experiments. If you're on AWS, AWS has a managed service called AWS fault Injection service which allows you to build hypothesis and run experiments. The last one in the list here, litmus, is an open source option.
+
+## How to cite this talk
+
+Hareesh Iyer, "Chaos Engineering in Action: Practical Techniques for Building Fault-Tolerant Systems", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Hareesh_Iyer_chaos_engineering_practical
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # A Platform Team of One, With AI
 
-A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Shem Magnezi](https://www.conf42.com/speaker_Shem_Magnezi) (Senior Staff Engineer @ Lemonade). Page: https://www.conf42.com/Platform_Engineering_2026_Shem_Magnezi_team_one_ai
+A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Shem Magnezi](https://www.conf42.com/speaker_Shem_Magnezi) (Senior Staff Engineer @ Lemonade), November 5 2026. Page: https://www.conf42.com/Platform_Engineering_2026_Shem_Magnezi_team_one_ai
 
 Video: https://www.youtube.com/watch?v=-O8L8q-YggE
 
 ## Abstract
 
 AI can help you build a side project quickly. The harder question is whether you can operate it without becoming its permanent support team. Drawing from my experiments building and running multiple projects alongside a full-time job, I’ll describe the problem as a platform-engineering problem at a team size of one: reducing repeated work, making delegation usable, and deciding which tasks deserve human attention. I’ll share what worked and what failed when I used AI beyond coding, automated routine work, and built tools and controls around the projects. The talk focuses on the operating model after launch, with practical takeaways for developers who want more independent projects without more obligations.
+
+## How to cite this talk
+
+Shem Magnezi, "A Platform Team of One, With AI", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Shem_Magnezi_team_one_ai
 
 ## Transcript
 

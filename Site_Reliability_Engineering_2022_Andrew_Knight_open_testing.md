@@ -1,6 +1,6 @@
 # Open Testing: What if we open our tests like we open our source?
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Andrew Knight](https://www.conf42.com/speaker_Andrew_Knight) (Developer Advocate @ Applitools). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Andrew_Knight_open_testing
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Andrew Knight](https://www.conf42.com/speaker_Andrew_Knight) (Developer Advocate @ Applitools), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Andrew_Knight_open_testing
 
 Video: https://www.youtube.com/watch?v=Nujr7EKBTS4
 
@@ -37,6 +37,10 @@ Not every team may be able to open up in all these ways, but any team could stil
 - How could your testing improve with radical openness? Shoot the moon. Get creative. In the world of software, anything is possible. Open testing isn't a goal unto itself, it's a means to an end.
 
 - Andy Dyte is a developer advocate at app tools and director of Test Automation University. I hope you feel inspired to pursue open testing. Enjoy the rest of comp 42 suites.
+
+## How to cite this talk
+
+Andrew Knight, "Open Testing: What if we open our tests like we open our source?", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Andrew_Knight_open_testing
 
 ## Transcript
 

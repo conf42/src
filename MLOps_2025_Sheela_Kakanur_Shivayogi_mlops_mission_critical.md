@@ -1,12 +1,16 @@
 # Transforming Residential Communities Through AI-Driven Unified Engagement
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Sheela Kakanur Shivayogi](https://www.conf42.com/speaker_Sheela_Kakanur_Shivayogi) (Bapuji Institute of Engineering and Technology). Page: https://www.conf42.com/MLOps_2025_Sheela_Kakanur_Shivayogi_mlops_mission_critical
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Sheela Kakanur Shivayogi](https://www.conf42.com/speaker_Sheela_Kakanur_Shivayogi) (Bapuji Institute of Engineering and Technology), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Sheela_Kakanur_Shivayogi_mlops_mission_critical
 
 Video: https://www.youtube.com/watch?v=JglCs7AJmg4
 
 ## Abstract
 
 Modern residential communities face significant challenges in resident engagement, with traditional property management approaches resulting in widespread resident dissatisfaction with communication channels and difficulties accessing essential local services efficiently. This presentation introduces a revolutionary AI-powered "single pane of glass" platform that transforms community living through intelligent integration and personalized engagement. Our comprehensive solution consolidates critical residential services into one unified dashboard, addressing the fragmentation that costs residents considerable time in service coordination. The platform leverages machine learning algorithms to provide personalized recommendations across multiple domains: educational facilities (schools and daycare with real-time review aggregation from multiple sources), trusted service providers (plumbing, handyman, lawn maintenance, and pest control with high resident satisfaction ratings), financial services (home insurance and mortgage references with potential cost savings), and healthcare networks (pediatric and general health provider referrals with faster appointment scheduling). Advanced AI-driven features include automated community management reducing administrative overhead, intelligent content personalization increasing resident engagement, and instant response systems achieving rapid query resolution. The platform facilitates seamless community center and sports court reservations (reducing booking conflicts), rental opportunity matching with high success rates, automated playdate coordination for families, and youth volunteer program management. Real-time housing market analytics provide residents with property value insights, showing improved portfolio appreciation awareness. Implementation across pilot communities demonstrated strong resident adoption rates, significant reduction in community management costs, and substantial increases in neighborhood satisfaction scores. This presentation will showcase deployment strategies, ROI metrics, and scalable frameworks for implementing AI-driven community engagement solutions that redefine modern residential living standards.
+
+## How to cite this talk
+
+Sheela Kakanur Shivayogi, "Transforming Residential Communities Through AI-Driven Unified Engagement", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Sheela_Kakanur_Shivayogi_mlops_mission_critical
 
 ## Transcript
 

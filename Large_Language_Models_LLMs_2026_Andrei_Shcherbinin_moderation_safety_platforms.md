@@ -1,6 +1,6 @@
 # Building an ML Automoderation System for LLM-Augmented Online Platforms
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Andrei Shcherbinin](https://www.conf42.com/speaker_Andrei_Shcherbinin) (Machine Learning Engineer @ Social Discovery Group). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Andrei_Shcherbinin_moderation_safety_platforms
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Andrei Shcherbinin](https://www.conf42.com/speaker_Andrei_Shcherbinin) (Machine Learning Engineer @ Social Discovery Group), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Andrei_Shcherbinin_moderation_safety_platforms
 
 Video: https://www.youtube.com/watch?v=hPLtey3nseY
 
@@ -16,6 +16,10 @@ We'll dive into:
 - Production: A/B thresholds, monitoring drift, safe rollouts as abuse evolves.
 
 This system processes millions of messages daily, reducing reviewer load by 60% while catching 95%+ of violations. Attendees will get a blueprint for LLM-powered moderation pipelines that balance safety, scale, and false positives — critical for LLM-generated content and agentic interactions.
+
+## How to cite this talk
+
+Andrei Shcherbinin, "Building an ML Automoderation System for LLM-Augmented Online Platforms", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Andrei_Shcherbinin_moderation_safety_platforms
 
 ## Transcript
 

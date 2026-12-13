@@ -1,6 +1,6 @@
 # UX Unicorns Do Not Exist: The Myth of the One-Person Usability Team
 
-A talk at [Conf42 Mobile 2022](https://www.conf42.com/mobile2022) by [Jessica Wirt](https://www.conf42.com/speaker_Jessica_Wirt) (Content Strategist @ truematter). Page: https://www.conf42.com/Mobile_2022_Jessica_Wirt_ux_unicorns_myth_of_oneperson_usability_team
+A talk at [Conf42 Mobile 2022](https://www.conf42.com/mobile2022) by [Jessica Wirt](https://www.conf42.com/speaker_Jessica_Wirt) (Content Strategist @ truematter), February 17 2022. Page: https://www.conf42.com/Mobile_2022_Jessica_Wirt_ux_unicorns_myth_of_oneperson_usability_team
 
 Video: https://www.youtube.com/watch?v=WiWcP5OEn74
 
@@ -34,6 +34,10 @@ Attendees will walk away being able to:
 - A lot of companies misstep and start treating their new hire like a UX unicorns. Always put your UX professional inside of an existing team structure. Use their skills to share UX knowledge with the rest of your team. Creating a UX happy team.
 
 - What the heck is ux? We have additional reading@truematter. com slash ideas. We just put but educational materials so that people can learn about ux. Design any discipline or area that you're interested in.
+
+## How to cite this talk
+
+Jessica Wirt, "UX Unicorns Do Not Exist: The Myth of the One-Person Usability Team", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Jessica_Wirt_ux_unicorns_myth_of_oneperson_usability_team
 
 ## Transcript
 

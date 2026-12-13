@@ -1,6 +1,6 @@
 # SREs love Chaos Engineering
 
-A talk at [Conf42 Site Reliability Engineering 2020](https://www.conf42.com/sre2020) by [Mikolaj Pawlikowski](https://www.conf42.com/speaker_Mikolaj_Pawlikowski) (Software Engineer Project Lead @ Bloomberg LP). Page: https://www.conf42.com/Site_Reliability_Engineering_2020_Mikolaj_Pawlikowski_sre_chaos_engineering
+A talk at [Conf42 Site Reliability Engineering 2020](https://www.conf42.com/sre2020) by [Mikolaj Pawlikowski](https://www.conf42.com/speaker_Mikolaj_Pawlikowski) (Software Engineer Project Lead @ Bloomberg LP), August 27 2020. Page: https://www.conf42.com/Site_Reliability_Engineering_2020_Mikolaj_Pawlikowski_sre_chaos_engineering
 
 Video: https://www.youtube.com/watch?v=9pBMn3DwHNY
 
@@ -24,6 +24,10 @@ In this talk, we'll try to settle these questions once and for all, and to give 
 - Second demo shows how useful chaos engineering can be for sres to verify their slos and to detect breaches. Uses tool called powerful seal for chaos engineering for kubernetes specifically. Shows the different policies that you can implement using powerful Sil.
 
 - Seal allows you to continuously verify that the assumption that you make the assumption being all pods sre running is actually true. You can configure powerful seal to either fail quickly if this happens, or if you want this kind of ongoing stuff, it can produce metrics that you can later scrape.
+
+## How to cite this talk
+
+Mikolaj Pawlikowski, "SREs love Chaos Engineering", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Mikolaj_Pawlikowski_sre_chaos_engineering
 
 ## Transcript
 

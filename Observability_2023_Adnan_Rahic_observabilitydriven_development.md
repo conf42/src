@@ -1,6 +1,6 @@
 # What is observability-driven development?
 
-A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Adnan Rahic](https://www.conf42.com/speaker_Adnan_Rahic) (Senior Developer Advocate @ Tracetest). Page: https://www.conf42.com/Observability_2023_Adnan_Rahic_observabilitydriven_development
+A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Adnan Rahic](https://www.conf42.com/speaker_Adnan_Rahic) (Senior Developer Advocate @ Tracetest), June 8 2023. Page: https://www.conf42.com/Observability_2023_Adnan_Rahic_observabilitydriven_development
 
 Video: https://www.youtube.com/watch?v=xtkgZxNbnPI
 
@@ -21,6 +21,10 @@ Testing large systems with multiple microservices is hard. You need to understan
 - Trace test is an open source tool. It uses open telemetry trace bands as assertions. Unlike traditional API tools, trace based testing asserts against the system response and the trace result. It works with all of the tools that you're already using.
 
 - The most powerful thing that trace based testing allows you to do is asserting on every part of an HTTP transaction. It works with any distributed system as long as you have open telemetry instrumentation in your services. To install it you can use a CLI and then from there you install the server.
+
+## How to cite this talk
+
+Adnan Rahic, "What is observability-driven development?", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Adnan_Rahic_observabilitydriven_development
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # The machine learning pipeline is a myth - build production ML systems with feature/training/inference pipelines
 
-A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Jim Dowling](https://www.conf42.com/speaker_Jim_Dowling) (CEO @ Hopsworks). Page: https://www.conf42.com/Python_2023_Jim_Dowling_pipeline_myth_production_ml_systems_feature_training_inference_pipelines
+A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Jim Dowling](https://www.conf42.com/speaker_Jim_Dowling) (CEO @ Hopsworks), March 9 2023. Page: https://www.conf42.com/Python_2023_Jim_Dowling_pipeline_myth_production_ml_systems_feature_training_inference_pipelines
 
 Video: https://www.youtube.com/watch?v=nQR3fz1KD3g
 
@@ -23,6 +23,10 @@ Developers often erroneously talk about ML pipelines. But real-world ML systems 
 - There's a ton of them here in Hopsterick's tutorials. The one I'm going to show you briefly here is called credit scores. This is a really good way of doing synthetic feature pipelines if you can't access the actual data.
 
 -  app hopsearch AI is free to create an account. It's time unlimited. You can build systems on it. The feature view you can create is the selection of features. And then we can see any training data sets created from it. These two notebooks really make the two the production system.
+
+## How to cite this talk
+
+Jim Dowling, "The machine learning pipeline is a myth - build production ML systems with feature/training/inference pipelines", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Jim_Dowling_pipeline_myth_production_ml_systems_feature_training_inference_pipelines
 
 ## Transcript
 

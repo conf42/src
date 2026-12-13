@@ -1,12 +1,16 @@
 # From ML Pilots to Production: An AI Readiness Blueprint for Enterprises
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Kiran Ramanna](https://www.conf42.com/speaker_Kiran_Ramanna) (Senior Staff AI Engineer @ ServiceNow). Page: https://www.conf42.com/Machine_Learning_2026_Kiran_Ramanna_retraining_lifecycle_models
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Kiran Ramanna](https://www.conf42.com/speaker_Kiran_Ramanna) (Senior Staff AI Engineer @ ServiceNow), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Kiran_Ramanna_retraining_lifecycle_models
 
 Video: https://www.youtube.com/watch?v=XOd4qr4TwHo
 
 ## Abstract
 
 Why do most ML pilots fail to scale? It’s not the models, it’s readiness. Learn a practical blueprint to stop pilot sprawl, align teams, and build the data, governance, and infrastructure foundations required to move machine learning into production with confidence.
+
+## How to cite this talk
+
+Kiran Ramanna, "From ML Pilots to Production: An AI Readiness Blueprint for Enterprises", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Kiran_Ramanna_retraining_lifecycle_models
 
 ## Transcript
 

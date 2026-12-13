@@ -1,12 +1,16 @@
 # Revolutionizing Banking Compliance with AI: Cloud-Based Anti-Money Laundering Implementation Using NICE Actimize
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Vijaya Kumar Guntumadugu](https://www.conf42.com/speaker_Vijaya_Kumar_Guntumadugu) (Technical Specialist @ CitiusTech). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Vijaya_Kumar_Guntumadugu_banking_compliance_money
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Vijaya Kumar Guntumadugu](https://www.conf42.com/speaker_Vijaya_Kumar_Guntumadugu) (Technical Specialist @ CitiusTech), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Vijaya_Kumar_Guntumadugu_banking_compliance_money
 
 Video: https://www.youtube.com/watch?v=qbfExI9T1fM
 
 ## Abstract
 
 can your compliance systems keep up? Discover how AI-powered, cloud-based AML solutions slashed false positives by 40% and boosted detection by 60%! Learn how we built a scalable, real-time system monitoring 1M+ transactions daily. Don't miss this deep dive into the future of AML!
+
+## How to cite this talk
+
+Vijaya Kumar Guntumadugu, "Revolutionizing Banking Compliance with AI: Cloud-Based Anti-Money Laundering Implementation Using NICE Actimize", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Vijaya_Kumar_Guntumadugu_banking_compliance_money
 
 ## Transcript
 

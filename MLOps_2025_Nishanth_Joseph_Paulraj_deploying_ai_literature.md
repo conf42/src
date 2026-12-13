@@ -1,12 +1,16 @@
 # Deploying AI Literature Agents at Scale: MLOps Strategies for Biomedical Research Platforms
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Nishanth Joseph Paulraj](https://www.conf42.com/speaker_Nishanth_Joseph_Paulraj) (Senior Data Engineer @ Thermo Fisher Scientific). Page: https://www.conf42.com/MLOps_2025_Nishanth_Joseph_Paulraj_deploying_ai_literature
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Nishanth Joseph Paulraj](https://www.conf42.com/speaker_Nishanth_Joseph_Paulraj) (Senior Data Engineer @ Thermo Fisher Scientific), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Nishanth_Joseph_Paulraj_deploying_ai_literature
 
 Video: https://www.youtube.com/watch?v=E86390EpwQ0
 
 ## Abstract
 
 From 1M papers per year to instant answers. See how we built production AI agents that revolutionized biomedical research. 90% accuracy, 80% time savings, 100% actionable MLOps blueprints with live demos
+
+## How to cite this talk
+
+Nishanth Joseph Paulraj, "Deploying AI Literature Agents at Scale: MLOps Strategies for Biomedical Research Platforms", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Nishanth_Joseph_Paulraj_deploying_ai_literature
 
 ## Transcript
 

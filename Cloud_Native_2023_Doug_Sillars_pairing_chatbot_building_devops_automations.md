@@ -1,6 +1,6 @@
 # Pairing with a ChatBot: Building DevOps Automations with a little help
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Doug Sillars](https://www.conf42.com/speaker_Doug_Sillars) (Head of Developer Relations @ unSkript). Page: https://www.conf42.com/Cloud_Native_2023_Doug_Sillars_pairing_chatbot_building_devops_automations
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Doug Sillars](https://www.conf42.com/speaker_Doug_Sillars) (Head of Developer Relations @ unSkript), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Doug_Sillars_pairing_chatbot_building_devops_automations
 
 Video: https://www.youtube.com/watch?v=2pqv9UG0STM
 
@@ -22,6 +22,10 @@ This is a recipe for burnout. In this talk, we'll introduce an automation librar
 - Runbooks are a form of internal documentation. They're the checklists that you use when you need to provision something or when you have an outage. When you have good internal documentation, it improves the outcomes. There's hundreds of built in automations to help you get started.
 
 - I'm really happy to have been a part of the Cloud native 2023 conference. If you have any questions, feel free to reach out to me on the discord. I would be happy to help with any sort of automation DevOps runbook sort of questions.
+
+## How to cite this talk
+
+Doug Sillars, "Pairing with a ChatBot: Building DevOps Automations with a little help", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Doug_Sillars_pairing_chatbot_building_devops_automations
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # High level programming for quantum circuits
 
-A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Vincent van Wingerden](https://www.conf42.com/speaker_Vincent_van_Wingerden) (Director commercial partnerships @ Classiq). Page: https://www.conf42.com/Quantum_Computing_2024_Vincent_van_Wingerden_programming_quantum_circuits
+A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Vincent van Wingerden](https://www.conf42.com/speaker_Vincent_van_Wingerden) (Director commercial partnerships @ Classiq), June 27 2024. Page: https://www.conf42.com/Quantum_Computing_2024_Vincent_van_Wingerden_programming_quantum_circuits
 
 Video: https://www.youtube.com/watch?v=v9g8NbC6Bbw
 
@@ -11,6 +11,10 @@ In this pitch, I will talk about the benefits of programming a quantum program w
 ## Key takeaways
 
 - Zinfan: The challenge that we're trying to fit is creating efficient and large scale quantum circuit. Instead of writing quantum circuits on a gate level, in classic you write a higher level description of what you want to achieve. Our compiler can inadvertently optimize the quantum circuit for that specific machine.
+
+## How to cite this talk
+
+Vincent van Wingerden, "High level programming for quantum circuits", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Vincent_van_Wingerden_programming_quantum_circuits
 
 ## Transcript
 

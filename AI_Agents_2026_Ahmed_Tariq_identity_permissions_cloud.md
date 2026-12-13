@@ -1,6 +1,6 @@
 # Don't Give the Agent a Shell: Tool and Identity Boundaries for AI Agents in Cloud Operations
 
-A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Ahmed Tariq](https://www.conf42.com/speaker_Ahmed_Tariq) (Cloud DevOps Engineer @ Simplify9). Page: https://www.conf42.com/AI_Agents_2026_Ahmed_Tariq_identity_permissions_cloud
+A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Ahmed Tariq](https://www.conf42.com/speaker_Ahmed_Tariq) (Cloud DevOps Engineer @ Simplify9), September 24 2026. Page: https://www.conf42.com/AI_Agents_2026_Ahmed_Tariq_identity_permissions_cloud
 
 Video: https://www.youtube.com/watch?v=bR5xFdRm-HQ
 
@@ -19,6 +19,10 @@ Finally, the talk examines prompt injection through operational data. Logs, tick
 These patterns come from securing privileged automation in real cloud environments. The principle throughout is simple: an agent's capability is defined by its tools and credentials. Keep both small.
 
 Cloud operations agents should not receive an unrestricted shell and a powerful service account. This talk covers typed tools, split read and execute identities, short-lived credentials, plan-first actions, policy-enforced approvals, safe retries, complete auditing, and defences against prompt injection through logs and tickets.
+
+## How to cite this talk
+
+Ahmed Tariq, "Don't Give the Agent a Shell: Tool and Identity Boundaries for AI Agents in Cloud Operations", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Ahmed_Tariq_identity_permissions_cloud
 
 ## Transcript
 

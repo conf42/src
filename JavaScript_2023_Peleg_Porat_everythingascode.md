@@ -1,6 +1,6 @@
 # Everything-as-Code: It's time to fix configurations
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Peleg Porat](https://www.conf42.com/speaker_Peleg_Porat) (Co-Founder & CEO @ Configu). Page: https://www.conf42.com/JavaScript_2023_Peleg_Porat_everythingascode
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Peleg Porat](https://www.conf42.com/speaker_Peleg_Porat) (Co-Founder & CEO @ Configu), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Peleg_Porat_everythingascode
 
 Video: https://www.youtube.com/watch?v=E7penwmS5A8
 
@@ -15,6 +15,10 @@ Modern development involves thousands of configurations across environments  sto
 -  Configuration as code is a powerful solution designed to streamline configuration management. It allows developers to manage configuration as code, eliminating manual errors. Wrong or outdated setting can cause problems making our software act up. The quest for efficient and secure configuration management is a shared journey.
 
 - Configure provides a structured approach to managing configuration across all different environments, systems, and technologies. With configu, you can leverage the power of configuration as code ensure streamlined and efficient configuration management for your application. Let's see some code examples.
+
+## How to cite this talk
+
+Peleg Porat, "Everything-as-Code: It's time to fix configurations", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Peleg_Porat_everythingascode
 
 ## Transcript
 

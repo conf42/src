@@ -1,6 +1,6 @@
 # Application for Blockchain in Crowdsourcing Data
 
-A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Ignas Galvelis](https://www.conf42.com/speaker_Ignas_Galvelis) (Software Developer @ Sky). Page: https://www.conf42.com/Chaos_Engineering_2022_Ignas_Galvelis_application_for_blockchain_in_crowdsourcing_data
+A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Ignas Galvelis](https://www.conf42.com/speaker_Ignas_Galvelis) (Software Developer @ Sky), March 10 2022. Page: https://www.conf42.com/Chaos_Engineering_2022_Ignas_Galvelis_application_for_blockchain_in_crowdsourcing_data
 
 Video: https://www.youtube.com/watch?v=BKbTRMr2Ohk
 
@@ -23,6 +23,10 @@ Dealing with a crowd is never easy. We need to make our systems resilient agains
 - Crowdsourcing data can also enable data analysis on a scale and depth that is not viable for a small organization. By providing small incentives for actions done on the blockchain, you encourage people to work together. Decentralized based systems can be more scalable and fault tolerant.
 
 - Etihad was the first blockchain to implement smart contracts functionality on a blockchain. Cardano is my favorite blockchain because it takes a different approach towards development. New blockchains are always coming online and they implement new functionality. This is only a review of the top blockchains to work on.
+
+## How to cite this talk
+
+Ignas Galvelis, "Application for Blockchain in Crowdsourcing Data", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Ignas_Galvelis_application_for_blockchain_in_crowdsourcing_data
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Doing GitOps for multi-cloud resource management using Crossplane and Flux2
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Leonardo Murillo](https://www.conf42.com/speaker_Leonardo_Murillo) (CTO @ Qwinix). Page: https://www.conf42.com/Cloud_Native_2021_Leonardo_Murillo_gitops_multicloud_crossplane_flux2
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Leonardo Murillo](https://www.conf42.com/speaker_Leonardo_Murillo) (CTO @ Qwinix), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Leonardo_Murillo_gitops_multicloud_crossplane_flux2
 
 Video: https://www.youtube.com/watch?v=AyRhi92v9O0
 
@@ -35,6 +35,10 @@ This talk is all about code! A couple of slides in the deck to give a brief intr
 - Crossplane gives us different APIs for the different types of services that are for every cloud provider. We are now ready to deploy some cloud resources intro AWS and GCP using crossplane crds. It's super efficient whenever you create resources.
 
 - The repo is available for you to look at the code that we worked with today. I'd like to say big thanks to conf 42 for giving me the trinity. How GitHubs and Crossplane and Flux can work together to really revolutionize how we manage multicloud resources.
+
+## How to cite this talk
+
+Leonardo Murillo, "Doing GitOps for multi-cloud resource management using Crossplane and Flux2", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Leonardo_Murillo_gitops_multicloud_crossplane_flux2
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Revolutionizing Financial Systems: Using Cloud, AI, and Metadata for Scalable Cost Reduction
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Srinivasa Rao Akyana](https://www.conf42.com/speaker_Srinivasa_Rao_Akyana). Page: https://www.conf42.com/Machine_Learning_2025_Srinivasa_Rao_Akyana_metadata_financial_reduction
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Srinivasa Rao Akyana](https://www.conf42.com/speaker_Srinivasa_Rao_Akyana), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Srinivasa_Rao_Akyana_metadata_financial_reduction
 
 Video: https://www.youtube.com/watch?v=wShJg3MX2Yc
 
 ## Abstract
 
 Unlock the secrets to modernizing financial systems at scale! Learn how Microsoft cut costs by 25%, improved data accuracy by 40%, and sped up time-to-market by 50% with Cloud, AI, and metadata. Discover strategies to boost efficiency, agility, and smarter financial decisions!
+
+## How to cite this talk
+
+Srinivasa Rao Akyana, "Revolutionizing Financial Systems: Using Cloud, AI, and Metadata for Scalable Cost Reduction", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Srinivasa_Rao_Akyana_metadata_financial_reduction
 
 ## Transcript
 

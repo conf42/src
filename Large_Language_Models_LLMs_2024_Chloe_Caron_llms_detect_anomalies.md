@@ -1,6 +1,6 @@
 # How well do LLMs detect anomalies in your data?
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Chloe Caron](https://www.conf42.com/speaker_Chloe_Caron) (Architect Developer @ Theodo). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Chloe_Caron_llms_detect_anomalies
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Chloe Caron](https://www.conf42.com/speaker_Chloe_Caron) (Architect Developer @ Theodo), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Chloe_Caron_llms_detect_anomalies
 
 Video: https://www.youtube.com/watch?v=2EQ28kMx_ZA
 
@@ -25,6 +25,10 @@ Bad data quality causes US companies to lose, on average, 12% of their revenue. 
 - OpenAI is great with textual data. Bigquery ML has this inbuilt anomaly detector which performs very, very well. But there is a cost associated to using OpenAI and for numerical data. There are other open source models which are doing much, much better now.
 
 - We've managed to build two different types of anomaly detectors. If you want to try things out yourself. I published some things on Twitter and LinkedIn, including the two articles that kind of mention everything that I've done here with the code extract.
+
+## How to cite this talk
+
+Chloe Caron, "How well do LLMs detect anomalies in your data?", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Chloe_Caron_llms_detect_anomalies
 
 ## Transcript
 

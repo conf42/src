@@ -1,6 +1,6 @@
 # One Platform Product for All: A Revolution for Customers, Developers, and Sales
 
-A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Hila Israeli](https://www.conf42.com/speaker_Hila_Israeli) (Senior Software Engineer @ OwnBackup). Page: https://www.conf42.com/Python_2023_Hila_Israeli_one_platform_product_revolution_customers_developers_sales
+A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Hila Israeli](https://www.conf42.com/speaker_Hila_Israeli) (Senior Software Engineer @ OwnBackup), March 9 2023. Page: https://www.conf42.com/Python_2023_Hila_Israeli_one_platform_product_revolution_customers_developers_sales
 
 Video: https://www.youtube.com/watch?v=jXR47dubRW8
 
@@ -17,6 +17,10 @@ In a multi-product company it is not uncommon to encounter difficulties managing
 - Each region is a web server hosted in an EC two machine with completely different database and distinct URL. Alice needs one global service to be responsible for the user authentication authorization. All of it will be wrapped up in modern and unified user experience.
 
 - Single login with one password and one username to access all the regions, products and SaaS providers. A successful product is a product that generates new revenue streams. Thanks to the platform, we improved our business. These is exactly the right time for you to go and implement your next generation platform.
+
+## How to cite this talk
+
+Hila Israeli, "One Platform Product for All: A Revolution for Customers, Developers, and Sales", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Hila_Israeli_one_platform_product_revolution_customers_developers_sales
 
 ## Transcript
 

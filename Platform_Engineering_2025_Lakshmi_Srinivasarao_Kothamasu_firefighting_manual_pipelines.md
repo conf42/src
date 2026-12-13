@@ -1,12 +1,16 @@
 # Beyond Manual Firefighting: Building Self-Healing Data Pipelines with AI for Platform Engineering
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Lakshmi Srinivasarao Kothamasu](https://www.conf42.com/speaker_Lakshmi_Srinivasarao_Kothamasu) (Principal Data Engineer @ Fidelity Investments). Page: https://www.conf42.com/Platform_Engineering_2025_Lakshmi_Srinivasarao_Kothamasu_firefighting_manual_pipelines
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Lakshmi Srinivasarao Kothamasu](https://www.conf42.com/speaker_Lakshmi_Srinivasarao_Kothamasu) (Principal Data Engineer @ Fidelity Investments), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Lakshmi_Srinivasarao_Kothamasu_firefighting_manual_pipelines
 
 Video: https://www.youtube.com/watch?v=mjPreuYaUqU
 
 ## Abstract
 
 End 3am pipeline firefighting forever, AI-powered self-healing systems autonomously fix production failures in seconds. See real Fortune 500 deployments achieving 99.9% uptime and 40% team productivity gains. Live demos and battle-tested code included
+
+## How to cite this talk
+
+Lakshmi Srinivasarao Kothamasu, "Beyond Manual Firefighting: Building Self-Healing Data Pipelines with AI for Platform Engineering", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Lakshmi_Srinivasarao_Kothamasu_firefighting_manual_pipelines
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # API-First Development: Supercharging Your Software's Potential
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Tiago Barbosa](https://www.conf42.com/speaker_Tiago_Barbosa) (Head of Developer Relations @ Rely.io). Page: https://www.conf42.com/DevOps_2025_Tiago_Barbosa_api_development_software
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Tiago Barbosa](https://www.conf42.com/speaker_Tiago_Barbosa) (Head of Developer Relations @ Rely.io), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Tiago_Barbosa_api_development_software
 
 Video: https://www.youtube.com/watch?v=0tvUq5OD1Ug
 
 ## Abstract
 
 In this session I'll explain why companies should build their products with an API-first mindset to foster innovation, improve communication across teams and improve team productivity. Having this approach is key for companies to survive and prosper. I'll do a mix of slides and demos.
+
+## How to cite this talk
+
+Tiago Barbosa, "API-First Development: Supercharging Your Software's Potential", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Tiago_Barbosa_api_development_software
 
 ## Transcript
 

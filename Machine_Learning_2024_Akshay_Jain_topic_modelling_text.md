@@ -1,6 +1,6 @@
 # Topic modelling for text documents using NLP techniques
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Akshay Jain](https://www.conf42.com/speaker_Akshay_Jain) (Data Engineering Manager @ Innovate). Page: https://www.conf42.com/Machine_Learning_2024_Akshay_Jain_topic_modelling_text
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Akshay Jain](https://www.conf42.com/speaker_Akshay_Jain) (Data Engineering Manager @ Innovate), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Akshay_Jain_topic_modelling_text
 
 Video: https://www.youtube.com/watch?v=cypbZZdsX0E
 
@@ -15,6 +15,10 @@ I am a data engineering professional and have helped companies like AWS manage s
 - We have four kind of use cases right now to solve. The first use case is how we can identify the entities name within the documentations. The second is to clean the application data and identify the similarity between the documents. The fourth use case we have is to support a kind of ecosystem. Some of the use cases are still undergoing appropriation.
 
 - We basically use a two kind of methodology. The first methodology is to use inbuilt functionality of a specific kind of library. The next use case is to identify the similar documents. The score is something that can be used further to identify things at a particular level.
+
+## How to cite this talk
+
+Akshay Jain, "Topic modelling for text documents using NLP techniques", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Akshay_Jain_topic_modelling_text
 
 ## Transcript
 

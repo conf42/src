@@ -1,12 +1,16 @@
 # Predictive Network Maintenance: How AI Forecasts System Failures
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Akshat Kapoor](https://www.conf42.com/speaker_Akshat_Kapoor) (Director Product Line Management @ Alcatel-Lucent Enterprise). Page: https://www.conf42.com/Prompt_Engineering_2024_Akshat_Kapoor_predictive_network_failures
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Akshat Kapoor](https://www.conf42.com/speaker_Akshat_Kapoor) (Director Product Line Management @ Alcatel-Lucent Enterprise), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Akshat_Kapoor_predictive_network_failures
 
 Video: https://www.youtube.com/watch?v=XcU30sOUymw
 
 ## Abstract
 
 Imagine a world where network outages are nearly obsolete, and system failures are predicted before they happen. In my talk, Predictive Network Maintenance: How AI Forecasts System Failures, I’ll show how AI predicts issues and suggests preventive actions, saving time and costs.
+
+## How to cite this talk
+
+Akshat Kapoor, "Predictive Network Maintenance: How AI Forecasts System Failures", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Akshat_Kapoor_predictive_network_failures
 
 ## Transcript
 

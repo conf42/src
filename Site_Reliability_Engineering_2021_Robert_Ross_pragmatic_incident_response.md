@@ -1,6 +1,6 @@
 # Pragmatic Incident Response: 5 lessons learned from failures
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Robert Ross](https://www.conf42.com/speaker_Robert_Ross) (CEO @ FireHydrant). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Robert_Ross_pragmatic_incident_response
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Robert Ross](https://www.conf42.com/speaker_Robert_Ross) (CEO @ FireHydrant), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Robert_Ross_pragmatic_incident_response
 
 Video: https://www.youtube.com/watch?v=T3I4g1igWOM
 
@@ -25,6 +25,10 @@ In this session, FireHydrant CEO and Co-Founder, Robert Ross, will share stories
 - What teams own your services? You need to be considering your service ownership before you actually have an outage. Knowing which team to send to the fire is critical. Build a service catalog, assign clear ownership lines, and it will greatly help you in your incident response.
 
 - Declare and run retros for the small incidents. Action items are more actionable. Alert on pain felt by people, not computers. assign clear service owners. If you don't have a clear line of ownership, you're going to have longer incidents.
+
+## How to cite this talk
+
+Robert Ross, "Pragmatic Incident Response: 5 lessons learned from failures", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Robert_Ross_pragmatic_incident_response
 
 ## Transcript
 

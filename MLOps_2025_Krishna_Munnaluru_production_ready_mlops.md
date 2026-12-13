@@ -1,12 +1,16 @@
 # Production-Ready MLOps for Telecommunications: Neural Network-Based VoIP Monitoring with 88% Accuracy and Automated Deployment Pipelines
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Krishna Munnaluru](https://www.conf42.com/speaker_Krishna_Munnaluru) (Senior Principal Architect @ Oracle). Page: https://www.conf42.com/MLOps_2025_Krishna_Munnaluru_production_ready_mlops
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Krishna Munnaluru](https://www.conf42.com/speaker_Krishna_Munnaluru) (Senior Principal Architect @ Oracle), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Krishna_Munnaluru_production_ready_mlops
 
 Video: https://www.youtube.com/watch?v=ljqZgxPzwtA
 
 ## Abstract
 
 Revolutionary MLOps for telecom! 88% accurate neural networks, 75% faster fault detection, 96% anomaly detection accuracy. Apache Kafka + Kubeflow + MLflow pipeline processing thousands of events/second. AI-driven network monitoring at scale.
+
+## How to cite this talk
+
+Krishna Munnaluru, "Production-Ready MLOps for Telecommunications: Neural Network-Based VoIP Monitoring with 88% Accuracy and Automated Deployment Pipelines", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Krishna_Munnaluru_production_ready_mlops
 
 ## Transcript
 

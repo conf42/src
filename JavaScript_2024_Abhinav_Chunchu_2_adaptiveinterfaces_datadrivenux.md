@@ -1,12 +1,16 @@
 # Empowering User Experience with Adaptive User Interfaces in JavaScript: A Data-Driven Transformation
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Abhinav Chunchu](https://www.conf42.com/speaker_Abhinav_Chunchu) (Senior Software Engineer @ Lowes). Page: https://www.conf42.com/JavaScript_2024_Abhinav_Chunchu_2_adaptiveinterfaces_datadrivenux
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Abhinav Chunchu](https://www.conf42.com/speaker_Abhinav_Chunchu) (Senior Software Engineer @ Lowes), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Abhinav_Chunchu_2_adaptiveinterfaces_datadrivenux
 
 Video: https://www.youtube.com/watch?v=XTBvfWMAo6E
 
 ## Abstract
 
 Unlock the power of JavaScript to revolutionize user experiences with Adaptive User Interfaces (AUIs)! Discover how real-time data, machine learning, and personalization can drive engagement, boost conversions, and reshape industries. Learn the secrets to creating dynamic, user-driven interactions!
+
+## How to cite this talk
+
+Abhinav Chunchu, "Empowering User Experience with Adaptive User Interfaces in JavaScript: A Data-Driven Transformation", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Abhinav_Chunchu_2_adaptiveinterfaces_datadrivenux
 
 ## Transcript
 

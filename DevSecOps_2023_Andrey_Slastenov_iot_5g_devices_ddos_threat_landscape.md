@@ -1,6 +1,6 @@
 # The Role of IoT and 5G Devices in DDoS Attacks: A Growing Threat Landscape
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Andrey Slastenov](https://www.conf42.com/speaker_Andrey_Slastenov) (Product Manager Security @ Gcore). Page: https://www.conf42.com/DevSecOps_2023_Andrey_Slastenov_iot_5g_devices_ddos_threat_landscape
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Andrey Slastenov](https://www.conf42.com/speaker_Andrey_Slastenov) (Product Manager Security @ Gcore), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Andrey_Slastenov_iot_5g_devices_ddos_threat_landscape
 
 Video: https://www.youtube.com/watch?v=cQs6JZbSClA
 
@@ -17,6 +17,10 @@ The threat landscape of IoT-driven DDoS attacks is escalating, turning innocent 
 - In the first half of 2023 alone, we have witnessed a huge over 300% increase in IoT driving these DDoS attacks. These attacks have far reaching and often devastating consequences for businesses and organizations.
 
 - Effective protection measures are not just an option, they are necessity in this rapidly evolving digital landscape. It's crucial to protect against IoT driving botnet attacks with specialized DDoS protection solution. The role of sophisticated analytics cannot be overstated.
+
+## How to cite this talk
+
+Andrey Slastenov, "The Role of IoT and 5G Devices in DDoS Attacks: A Growing Threat Landscape", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Andrey_Slastenov_iot_5g_devices_ddos_threat_landscape
 
 ## Transcript
 

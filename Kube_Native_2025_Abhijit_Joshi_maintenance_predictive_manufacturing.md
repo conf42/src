@@ -1,12 +1,16 @@
 # Generative AI for Predictive Maintenance in Kubernetes-Native Manufacturing Ops
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Abhijit Joshi](https://www.conf42.com/speaker_Abhijit_Joshi) (Oracle Cloud ERP Consulting @ Deloitte Consulting). Page: https://www.conf42.com/Kube_Native_2025_Abhijit_Joshi_maintenance_predictive_manufacturing
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Abhijit Joshi](https://www.conf42.com/speaker_Abhijit_Joshi) (Oracle Cloud ERP Consulting @ Deloitte Consulting), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Abhijit_Joshi_maintenance_predictive_manufacturing
 
 Video: https://www.youtube.com/watch?v=LDYtrShQAMs
 
 ## Abstract
 
 Discover how generative AI is transforming predictive maintenance in Kubernetes-native automotive plants. Learn how factories are slashing downtime, boosting repair accuracy, and scaling intelligent systems all without overhauling legacy infrastructure.
+
+## How to cite this talk
+
+Abhijit Joshi, "Generative AI for Predictive Maintenance in Kubernetes-Native Manufacturing Ops", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Abhijit_Joshi_maintenance_predictive_manufacturing
 
 ## Transcript
 

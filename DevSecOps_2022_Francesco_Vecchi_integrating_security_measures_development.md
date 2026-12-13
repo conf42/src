@@ -1,6 +1,6 @@
 # The Importance of Integrating Security Measures Throughout Development
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Francesco Vecchi](https://www.conf42.com/speaker_Francesco_Vecchi) (Cybersecurity Student, Ethical Hacker). Page: https://www.conf42.com/DevSecOps_2022_Francesco_Vecchi_integrating_security_measures_development
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Francesco Vecchi](https://www.conf42.com/speaker_Francesco_Vecchi) (Cybersecurity Student, Ethical Hacker), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Francesco_Vecchi_integrating_security_measures_development
 
 Video: https://www.youtube.com/watch?v=eNk290fAoCk
 
@@ -27,6 +27,10 @@ Hacking passed the eJPT with an 85% score and actively studying for my OSCP cert
 - Local file inclusion vulnerabilities are really simple to exploit. Make sure that all your libraries are updated, that you get these code reviews done, and that you also listen to your package manager. There's many ways that you can just check that your website is relatively secure before you actually push it.
 
 - Once an attacker gets a foothold on one machine that was easy to exploit, it allows the attackers to get access to everything else using privilege escalation. You really want to make sure that all your inputs are sanitized, that you don't have some LFI vulnerabilities.
+
+## How to cite this talk
+
+Francesco Vecchi, "The Importance of Integrating Security Measures Throughout Development", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Francesco_Vecchi_integrating_security_measures_development
 
 ## Transcript
 

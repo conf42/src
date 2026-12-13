@@ -1,12 +1,16 @@
 # Real Zero Trust Security for Containerized Environments
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Ammar Khan](https://www.conf42.com/speaker_Ammar_Khan) (DevOps Engineer @ Auxin). Page: https://www.conf42.com/JavaScript_2024_Ammar_Khan_zero_trust_security
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Ammar Khan](https://www.conf42.com/speaker_Ammar_Khan) (DevOps Engineer @ Auxin), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Ammar_Khan_zero_trust_security
 
 Video: https://www.youtube.com/watch?v=r9IGCL3xckU
 
 ## Abstract
 
 Ammar will explore the application of Zero Trust principles to containerized infrastructures. The session focuses on the unique security challenges containers face, such as dynamic workloads, microservices, and distributed architectures. Attendees will learn strategies for implementing Zero Trust models that minimize attack surfaces, enforce granular access controls, and improve threat detection in containerized environments. The talk emphasizes the integration of robust security policies and tools to ensure end-to-end protection in cloud-native deployments.
+
+## How to cite this talk
+
+Ammar Khan, "Real Zero Trust Security for Containerized Environments", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Ammar_Khan_zero_trust_security
 
 ## Transcript
 

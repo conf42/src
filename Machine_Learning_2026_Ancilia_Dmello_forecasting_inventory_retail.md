@@ -1,12 +1,16 @@
 # From Experiment to Enterprise: Building Scalable, Observable MLOps Systems on Google Cloud
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Ancilia Dmello](https://www.conf42.com/speaker_Ancilia_Dmello) (Software Engineer Technical Lead @ Ford motor company). Page: https://www.conf42.com/Machine_Learning_2026_Ancilia_Dmello_forecasting_inventory_retail
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Ancilia Dmello](https://www.conf42.com/speaker_Ancilia_Dmello) (Software Engineer Technical Lead @ Ford motor company), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Ancilia_Dmello_forecasting_inventory_retail
 
 Video: https://www.youtube.com/watch?v=F6Okuh3Eqtg
 
 ## Abstract
 
 Shipping ML is harder than training it. Learn how to move models from notebooks to reliable production with a scalable, observable MLOps framework on Google Cloud, covering real-time, batch, and streaming inference, drift detection, CI/CD, and retraining.
+
+## How to cite this talk
+
+Ancilia Dmello, "From Experiment to Enterprise: Building Scalable, Observable MLOps Systems on Google Cloud", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Ancilia_Dmello_forecasting_inventory_retail
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Building an In-House Real-Time Telemetry Platform: From Raw Game State Integration to 31% Conversion Gains
 
-A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Egor Kolovertnykh](https://www.conf42.com/speaker_Egor_Kolovertnykh) (Senior Backend Developer @ BetBoom). Page: https://www.conf42.com/Platform_Engineering_2026_Egor_Kolovertnykh_telemetry_game_conversion
+A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Egor Kolovertnykh](https://www.conf42.com/speaker_Egor_Kolovertnykh) (Senior Backend Developer @ BetBoom), November 5 2026. Page: https://www.conf42.com/Platform_Engineering_2026_Egor_Kolovertnykh_telemetry_game_conversion
 
 Video: https://www.youtube.com/watch?v=kZwvx7hi5f0
 
@@ -16,6 +16,10 @@ I will talk about:
 2. Implementing JWT-authenticated telemetry intake, PostgreSQL transactional state management, and real-time WebSocket broadcasting.
 3. Designing an internal platform compatible with legacy third-party contracts, enabling seamless automated fallback.
 4. Business Impact: How moving to an in-house telemetry platform scaled to 5M+ views and quadrupled user conversion from 8.4% to 31.2%.
+
+## How to cite this talk
+
+Egor Kolovertnykh, "Building an In-House Real-Time Telemetry Platform: From Raw Game State Integration to 31% Conversion Gains", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Egor_Kolovertnykh_telemetry_game_conversion
 
 ## Transcript
 

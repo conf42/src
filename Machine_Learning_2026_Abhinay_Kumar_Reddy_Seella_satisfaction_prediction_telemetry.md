@@ -1,12 +1,16 @@
 # Beyond Surveys: Real-Time User Satisfaction Prediction with LLMs and Telemetry
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Abhinay Kumar Reddy Seella](https://www.conf42.com/speaker_Abhinay_Kumar_Reddy_Seella) (Senior Software Engineer @ Roku). Page: https://www.conf42.com/Machine_Learning_2026_Abhinay_Kumar_Reddy_Seella_satisfaction_prediction_telemetry
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Abhinay Kumar Reddy Seella](https://www.conf42.com/speaker_Abhinay_Kumar_Reddy_Seella) (Senior Software Engineer @ Roku), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Abhinay_Kumar_Reddy_Seella_satisfaction_prediction_telemetry
 
 Video: https://www.youtube.com/watch?v=n5fPEQpgYLw
 
 ## Abstract
 
 Stop waiting for surveys! Learn to predict user satisfaction in real time by fusing LLMs with behavioral telemetry. We'll explore a multi-modal AI framework that identifies "Detractors" with 86% accuracy, enables proactive interventions, and delivers sub-100ms inference with SHAP explainability.
+
+## How to cite this talk
+
+Abhinay Kumar Reddy Seella, "Beyond Surveys: Real-Time User Satisfaction Prediction with LLMs and Telemetry", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Abhinay_Kumar_Reddy_Seella_satisfaction_prediction_telemetry
 
 ## Transcript
 

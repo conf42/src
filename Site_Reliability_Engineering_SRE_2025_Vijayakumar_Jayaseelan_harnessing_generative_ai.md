@@ -1,12 +1,16 @@
 # Harnessing Generative AI to Optimize Hybrid Cloud Workloads and Infrastructure Management
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Vijayakumar Jayaseelan](https://www.conf42.com/speaker_Vijayakumar_Jayaseelan) (Senior Manager - Principal Architect @ Cognizant). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vijayakumar_Jayaseelan_harnessing_generative_ai
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Vijayakumar Jayaseelan](https://www.conf42.com/speaker_Vijayakumar_Jayaseelan) (Senior Manager - Principal Architect @ Cognizant), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vijayakumar_Jayaseelan_harnessing_generative_ai
 
 Video: https://www.youtube.com/watch?v=ZJ21vlXvfS8
 
 ## Abstract
 
 Unlock the future of hybrid cloud with Generative AI! Explore how AI-driven solutions optimize workloads, boost security, and reduce costs by 35%. Discover how enterprises save up to 30%, cut latency by 40%, and transform infrastructure for a more scalable, secure future.
+
+## How to cite this talk
+
+Vijayakumar Jayaseelan, "Harnessing Generative AI to Optimize Hybrid Cloud Workloads and Infrastructure Management", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vijayakumar_Jayaseelan_harnessing_generative_ai
 
 ## Transcript
 

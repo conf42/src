@@ -1,6 +1,6 @@
 # AI-Based Containerization: A Framework For Cloud Portability
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Kristopher Francisco](https://www.conf42.com/speaker_Kristopher_Francisco) (Co-Founder, Executive @ Evolute). Page: https://www.conf42.com/Cloud_Native_2023_Kristopher_Francisco_auto_containerization_cloud_portability
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Kristopher Francisco](https://www.conf42.com/speaker_Kristopher_Francisco) (Co-Founder, Executive @ Evolute), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Kristopher_Francisco_auto_containerization_cloud_portability
 
 Video: https://www.youtube.com/watch?v=7Mqs9Jin4TA
 
@@ -23,6 +23,10 @@ AI Meets Containerization. This talk presents a cloud-native framework leveragin
 -  networking Andor security will be the biggest blocker. Typically the easiest way to do that is by understanding how it works in a destination environment. OS and software modernization are key parts of digital transformation. Being able to achieve that capability at scale is very important.
 
 - Last but not least, let's talk about some of the scalability patterns that exist for when we move our software into the destination artifact. These types of capabilities are very important to accelerating the rate at which we can leverage software in distributed environments such as the edge.
+
+## How to cite this talk
+
+Kristopher Francisco, "AI-Based Containerization: A Framework For Cloud Portability", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Kristopher_Francisco_auto_containerization_cloud_portability
 
 ## Transcript
 

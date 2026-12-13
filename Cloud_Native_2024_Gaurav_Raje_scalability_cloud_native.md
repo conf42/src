@@ -1,6 +1,6 @@
 # Scalability and Cloud Native Architecture on AWS
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Gaurav Raje](https://www.conf42.com/speaker_Gaurav_Raje) (Engineering Manager @ MoneyLion). Page: https://www.conf42.com/Cloud_Native_2024_Gaurav_Raje_scalability_cloud_native
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Gaurav Raje](https://www.conf42.com/speaker_Gaurav_Raje) (Engineering Manager @ MoneyLion), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Gaurav_Raje_scalability_cloud_native
 
 Video: https://www.youtube.com/watch?v=Bd9M3CkJbVU
 
@@ -27,6 +27,10 @@ I'll show you how to maximize scalability on AWS through well-designed systems. 
 - Most people don't have horizontal scalability by default. Just because you add an extra server to the equation doesn't mean your application can start running faster, better, or process more requests. There are two ways of achieving scalability. The first one is using what is called auto scaling.
 
 -  AWS architect: Three scenarios where each one of these modes is the best option to go for. If you have demand that is sustained and fairly stable, it's a flat line you don't need auto scaling. In such a situation, serverless is best option for you. You need to make the right trade off while trying to achieve scalability.
+
+## How to cite this talk
+
+Gaurav Raje, "Scalability and Cloud Native Architecture on AWS", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Gaurav_Raje_scalability_cloud_native
 
 ## Transcript
 

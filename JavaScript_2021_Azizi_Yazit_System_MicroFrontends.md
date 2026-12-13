@@ -1,6 +1,6 @@
 # Design System For Micro-Frontends
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Azizi Yazit](https://www.conf42.com/speaker_Azizi_Yazit) (GUI Architect @ Trovicor Intelligence). Page: https://www.conf42.com/JavaScript_2021_Azizi_Yazit_System_MicroFrontends
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Azizi Yazit](https://www.conf42.com/speaker_Azizi_Yazit) (GUI Architect @ Trovicor Intelligence), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Azizi_Yazit_System_MicroFrontends
 
 Video: https://www.youtube.com/watch?v=51tTd1vl5CM
 
@@ -15,6 +15,10 @@ The solution is to develop your design system using Provider-Consumer approach a
 - Microfrontend ends is a technique for decomposing the front end application into smaller and simpler chunks that can be developed, tested and deployed independently. Design system unites the consumer of the design system, applications and the product around the common visual language.
 
 - A centralized design system consists of a core component developer and the developer of the component that be reused by the application across organizations. Independent design system usually use the modifierations that been provided by the webpack Phi. Is it suitable for the microfrontend? My recommendation is to use a design system called provider consumer design system.
+
+## How to cite this talk
+
+Azizi Yazit, "Design System For Micro-Frontends", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Azizi_Yazit_System_MicroFrontends
 
 ## Transcript
 

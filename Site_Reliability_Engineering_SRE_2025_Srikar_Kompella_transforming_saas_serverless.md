@@ -1,12 +1,16 @@
 # Transforming SaaS with Serverless Architectures: A Data-Driven Approach to Migrating from Monoliths to AWS Cloud Microservices
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Srikar Kompella](https://www.conf42.com/speaker_Srikar_Kompella) (Software Engineer @ Prime Video & Amazon Studio). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srikar_Kompella_transforming_saas_serverless
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Srikar Kompella](https://www.conf42.com/speaker_Srikar_Kompella) (Software Engineer @ Prime Video & Amazon Studio), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srikar_Kompella_transforming_saas_serverless
 
 Video: https://www.youtube.com/watch?v=PlEt2TaUJUU
 
 ## Abstract
 
 Unlock the future of SaaS by migrating from monolithic apps to scalable, cost-efficient serverless architectures on AWS! Discover how serverless microservices, AWS Lambda, and event-driven models can boost agility, cut costs by up to 60%, and accelerate your development cycles.
+
+## How to cite this talk
+
+Srikar Kompella, "Transforming SaaS with Serverless Architectures: A Data-Driven Approach to Migrating from Monoliths to AWS Cloud Microservices", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srikar_Kompella_transforming_saas_serverless
 
 ## Transcript
 

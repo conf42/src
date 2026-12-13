@@ -1,12 +1,16 @@
 # Unified Communications with AI: Python's Role in Intelligent Automation
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Naga Praneeth Yerram](https://www.conf42.com/speaker_Naga_Praneeth_Yerram) (Unified Communications Engineer @ Informatica) and [Vaishnav Yerram](https://www.conf42.com/speaker_Vaishnav_Yerram) (Senior Operations Manager @ KIK IT). Page: https://www.conf42.com/Python_2025_Naga_Praneeth_Yerram_Vaishnav_Yerram_communications_ai_automation
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Naga Praneeth Yerram](https://www.conf42.com/speaker_Naga_Praneeth_Yerram) (Unified Communications Engineer @ Informatica) and [Vaishnav Yerram](https://www.conf42.com/speaker_Vaishnav_Yerram) (Senior Operations Manager @ KIK IT), February 6 2025. Page: https://www.conf42.com/Python_2025_Naga_Praneeth_Yerram_Vaishnav_Yerram_communications_ai_automation
 
 Video: https://www.youtube.com/watch?v=oNaudm_RH4M
 
 ## Abstract
 
 Unlock the power of Python in Unified Communications! Discover how Python-driven AI is transforming UC with predictive call routing, real-time transcription, and automation of routine tasks. Learn the future of intelligent, user-focused communication
+
+## How to cite this talk
+
+Naga Praneeth Yerram and Vaishnav Yerram, "Unified Communications with AI: Python's Role in Intelligent Automation", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Naga_Praneeth_Yerram_Vaishnav_Yerram_communications_ai_automation
 
 ## Transcript
 

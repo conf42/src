@@ -1,12 +1,16 @@
 # Beyond Algorithms: Building Trust in AI-Enhanced Public Sector Systems
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sanjiv Kumar Bhagat](https://www.conf42.com/speaker_Sanjiv_Kumar_Bhagat) (Visvesvaraya Technological University). Page: https://www.conf42.com/Machine_Learning_2025_Sanjiv_Kumar_Bhagat_algorithms_trust_sector
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sanjiv Kumar Bhagat](https://www.conf42.com/speaker_Sanjiv_Kumar_Bhagat) (Visvesvaraya Technological University), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Sanjiv_Kumar_Bhagat_algorithms_trust_sector
 
 Video: https://www.youtube.com/watch?v=5jg3kE2gC4g
 
 ## Abstract
 
 Discover how top public organizations balance AI innovation with ethics. Learn practical frameworks that reduce bias by 40%, enhance transparency, and build public trust. Get actionable strategies to transform AI-ERP from compliance risk to public service excellence.
+
+## How to cite this talk
+
+Sanjiv Kumar Bhagat, "Beyond Algorithms: Building Trust in AI-Enhanced Public Sector Systems", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sanjiv_Kumar_Bhagat_algorithms_trust_sector
 
 ## Transcript
 

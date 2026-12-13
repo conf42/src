@@ -1,12 +1,16 @@
 # From Alerts to Action: Building SRE-Focused AI-Powered Autonomous Incident Response Systems at Scale
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Smita Verma](https://www.conf42.com/speaker_Smita_Verma) (Adobe). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Smita_Verma_alerts_action_building
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Smita Verma](https://www.conf42.com/speaker_Smita_Verma) (Adobe), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Smita_Verma_alerts_action_building
 
 Video: https://www.youtube.com/watch?v=PFfch2EHEjc
 
 ## Abstract
 
 Discover how AI is revolutionizing SRE incident response! Learn how autonomous systems slash resolution times by 60% while cutting false positives to under 5%. I'll share real-world implementation strategies and results from enterprise deployments that delivered exceptional ROI within one year.
+
+## How to cite this talk
+
+Smita Verma, "From Alerts to Action: Building SRE-Focused AI-Powered Autonomous Incident Response Systems at Scale", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Smita_Verma_alerts_action_building
 
 ## Transcript
 

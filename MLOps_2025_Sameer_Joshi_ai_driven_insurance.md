@@ -1,12 +1,16 @@
 # AI-Driven Insurance Operations: MLOps Strategies Delivering 65% Efficiency Gains and 99% Processing Time Reduction
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Sameer Joshi](https://www.conf42.com/speaker_Sameer_Joshi) (Senior Manager Projects @ Cognizant). Page: https://www.conf42.com/MLOps_2025_Sameer_Joshi_ai_driven_insurance
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Sameer Joshi](https://www.conf42.com/speaker_Sameer_Joshi) (Senior Manager Projects @ Cognizant), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Sameer_Joshi_ai_driven_insurance
 
 Video: https://www.youtube.com/watch?v=NUmzhqVXe_A
 
 ## Abstract
 
 99% faster policy processing + 65% claims reduction = insurance revolution! Discover MLOps strategies powering AI at AIG, RSA & major carriers. Real production systems, scalable pipelines, massive ROI.
+
+## How to cite this talk
+
+Sameer Joshi, "AI-Driven Insurance Operations: MLOps Strategies Delivering 65% Efficiency Gains and 99% Processing Time Reduction", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Sameer_Joshi_ai_driven_insurance
 
 ## Transcript
 

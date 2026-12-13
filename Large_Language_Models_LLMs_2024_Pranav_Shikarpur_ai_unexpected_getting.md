@@ -1,6 +1,6 @@
 # Getting AI to Do the Unexpected
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Pranav Shikarpur](https://www.conf42.com/speaker_Pranav_Shikarpur) (Developer Advocate @ Pangea). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Pranav_Shikarpur_ai_unexpected_getting
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Pranav Shikarpur](https://www.conf42.com/speaker_Pranav_Shikarpur) (Developer Advocate @ Pangea), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Pranav_Shikarpur_ai_unexpected_getting
 
 Video: https://www.youtube.com/watch?v=Et5KFDZRRSk
 
@@ -33,6 +33,10 @@ The top three vulnerabilities with LLM apps currently are Prompt Injections, Ins
 - Audit logging is extremely important every time you fine tune your models. Another place to put it at is in user chat. Even in sensitive data use cases, you can still redact a lot of the personal data. How can you stay secure with your LLM apps even after implementing all of these?
 
 - A great resource for learning prompt engineering, prompt hacking I highly recommend is learnprompting. org dot. If the link is down, you can always access the open source repository by going to git dot new chatgpt. Happy to connect and answer any questions that you shoot my way.
+
+## How to cite this talk
+
+Pranav Shikarpur, "Getting AI to Do the Unexpected", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Pranav_Shikarpur_ai_unexpected_getting
 
 ## Transcript
 

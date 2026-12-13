@@ -1,6 +1,6 @@
 # Is Technical Debt the right metaphor for Continuous Update?
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Giulio Vian](https://www.conf42.com/speaker_Giulio_Vian) (Principal DevOps Engineer @ Unum). Page: https://www.conf42.com/DevSecOps_2022_Giulio_Vian_technical_debt_right_metaphor_continuous_update
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Giulio Vian](https://www.conf42.com/speaker_Giulio_Vian) (Principal DevOps Engineer @ Unum), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Giulio_Vian_technical_debt_right_metaphor_continuous_update
 
 Video: https://www.youtube.com/watch?v=bE9tpLYmKhk
 
@@ -18,6 +18,10 @@ Sticking to the Technical Debt category, will crush IT, and the business. So let
 - In practice, continuous update is not continuous delivery nor continuous deployment. The necessity of frequently updating a system independently of source code changes necessity. This applies anywhere immutable infrastructure is implemented, not just containers. The sheer cost of rebuilding can be huge and impressive.
 
 - Is technical depth the right metaphor for continuous update? Perfectly working software weakens over time and need continuous maintenance. The speed of decay is noticeable much more similar to inflation. Thanks once more for staying to the end and hope you enjoy the content.
+
+## How to cite this talk
+
+Giulio Vian, "Is Technical Debt the right metaphor for Continuous Update?", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Giulio_Vian_technical_debt_right_metaphor_continuous_update
 
 ## Transcript
 

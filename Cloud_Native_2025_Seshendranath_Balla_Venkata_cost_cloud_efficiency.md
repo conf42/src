@@ -1,12 +1,16 @@
 # Cloud Compute Cost Showdown: How We Saved Millions Optimizing AWS EMR, Databricks workloads
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Seshendranath Balla Venkata](https://www.conf42.com/speaker_Seshendranath_Balla_Venkata) (Senior Manager, Data Engineering @ Comcast). Page: https://www.conf42.com/Cloud_Native_2025_Seshendranath_Balla_Venkata_cost_cloud_efficiency
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Seshendranath Balla Venkata](https://www.conf42.com/speaker_Seshendranath_Balla_Venkata) (Senior Manager, Data Engineering @ Comcast), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Seshendranath_Balla_Venkata_cost_cloud_efficiency
 
 Video: https://www.youtube.com/watch?v=q_m12JzrYOQ
 
 ## Abstract
 
 Cloud costs spiraling out of control. In this talk, we’ll break down how we saved millions optimizing AWS EMR and Databricks workloads without sacrificing performance. Learn realworld strategies, cost benchmarking insights, and best practices to maximize efficiency and slash cloud spend Dont miss it
+
+## How to cite this talk
+
+Seshendranath Balla Venkata, "Cloud Compute Cost Showdown: How We Saved Millions Optimizing AWS EMR, Databricks workloads", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Seshendranath_Balla_Venkata_cost_cloud_efficiency
 
 ## Transcript
 

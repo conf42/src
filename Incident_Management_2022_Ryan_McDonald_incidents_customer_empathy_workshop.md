@@ -1,6 +1,6 @@
 # Incidents: the customer empathy workshop you never wanted
 
-A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Ryan McDonald](https://www.conf42.com/speaker_Ryan_McDonald) (Responder Advocate @ FireHydrant). Page: https://www.conf42.com/Incident_Management_2022_Ryan_McDonald_incidents_customer_empathy_workshop
+A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Ryan McDonald](https://www.conf42.com/speaker_Ryan_McDonald) (Responder Advocate @ FireHydrant), September 29 2022. Page: https://www.conf42.com/Incident_Management_2022_Ryan_McDonald_incidents_customer_empathy_workshop
 
 Video: https://www.youtube.com/watch?v=vgneAnJCcl4
 
@@ -27,6 +27,10 @@ Organizations are focusing on incidents more than ever but failing to leverage t
 - The last item here is to capture all of your improvements, not just the technical ones. By broadening our incident retrospectives, we can have deeper learning, better process, and better product improvements.
 
 - By partnering with your support organization, we can have more aligned and better responses. By cracking open your retrospectives, you can enable better process and product prioritization. I like to think about customer empathy as an organizational lubricant. Let me know how it goes.
+
+## How to cite this talk
+
+Ryan McDonald, "Incidents: the customer empathy workshop you never wanted", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Ryan_McDonald_incidents_customer_empathy_workshop
 
 ## Transcript
 

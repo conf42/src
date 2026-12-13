@@ -1,6 +1,6 @@
 # From Data Pipelines to AI Products: Operationalizing Machine Learning and Generative AI in Enterprise Decision Platforms
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Bharat Kumar Reddy Karumuri](https://www.conf42.com/speaker_Bharat_Kumar_Reddy_Karumuri) (Senior Data Scientist @ General Motors). Page: https://www.conf42.com/Database_DevOps_2026_Bharat_Kumar_Reddy_Karumuri_models_training_telemetry
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Bharat Kumar Reddy Karumuri](https://www.conf42.com/speaker_Bharat_Kumar_Reddy_Karumuri) (Senior Data Scientist @ General Motors), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Bharat_Kumar_Reddy_Karumuri_models_training_telemetry
 
 Video: https://www.youtube.com/watch?v=TWKRIcrJTN0
 
@@ -15,6 +15,10 @@ We dive into architectures that combine machine learning and generative AI, incl
 Key areas include designing resilient cloud native data and machine learning pipelines, implementing MLOps practices for faster and safer model deployments, ensuring data quality and governance in AI workflows, enabling observability across data and model layers, and scaling AI systems for real time decision making.
 
 This session emphasizes a practical DevOps first approach to AI, where data, models, and infrastructure are treated as versioned, testable, and deployable assets. By aligning engineering discipline with AI innovation, organizations can move beyond experimentation to build reliable and scalable AI products that deliver measurable business impact.
+
+## How to cite this talk
+
+Bharat Kumar Reddy Karumuri, "From Data Pipelines to AI Products: Operationalizing Machine Learning and Generative AI in Enterprise Decision Platforms", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Bharat_Kumar_Reddy_Karumuri_models_training_telemetry
 
 ## Transcript
 

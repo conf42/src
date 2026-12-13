@@ -1,6 +1,6 @@
 # DevOps best practices for DataOps Mesh
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Agita Jaunzeme](https://www.conf42.com/speaker_Agita_Jaunzeme) (Data Engineering, Community Manager @ VMware). Page: https://www.conf42.com/DevOps_2023_Agita_Jaunzeme_best_practices_dataops_mesh
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Agita Jaunzeme](https://www.conf42.com/speaker_Agita_Jaunzeme) (Data Engineering, Community Manager @ VMware), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Agita_Jaunzeme_best_practices_dataops_mesh
 
 Video: https://www.youtube.com/watch?v=vfnTNV1KeF0
 
@@ -23,6 +23,10 @@ Agita is part of the Versatile Data Kit team and is working with the framework t
 - Data mesh was invented by Jamaic Degani in 2019. It's a type of data platform architecture that leverages domain oriented and self service design. The result will bring the speed to the data driven projects to be as fast as possible with no dependencies. Two things can go wrong or possibly prevent data ops mesh from happening.
 
 - Open source projects are like versatile data kit. They deserve the visibility that is crucial for open source tools or projects to get more known and used and also to gain potential contributors. A little support or a little contribution, like giving a star can go a long way.
+
+## How to cite this talk
+
+Agita Jaunzeme, "DevOps best practices for DataOps Mesh", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Agita_Jaunzeme_best_practices_dataops_mesh
 
 ## Transcript
 

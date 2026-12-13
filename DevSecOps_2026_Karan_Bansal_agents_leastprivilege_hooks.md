@@ -1,6 +1,6 @@
 # Hardening AI Coding Agents with Hooks: Enforcing Least Privilege on Autonomous Developers
 
-A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Karan Bansal](https://www.conf42.com/speaker_Karan_Bansal) (Head of AI @ ArmorCode). Page: https://www.conf42.com/DevSecOps_2026_Karan_Bansal_agents_leastprivilege_hooks
+A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Karan Bansal](https://www.conf42.com/speaker_Karan_Bansal) (Head of AI @ ArmorCode), October 1 2026. Page: https://www.conf42.com/DevSecOps_2026_Karan_Bansal_agents_leastprivilege_hooks
 
 Video: https://www.youtube.com/watch?v=yV_k8zLGuHo
 
@@ -11,6 +11,10 @@ AI coding agents run shell commands, write files, install packages, and spawn su
 This talk presents event-driven hooks as the enforcement layer. Hooks intercept every tool call between the agent's decision and its execution, then allow, deny, or modify it. The hook runs outside the model as a separate process, so prompt injection cannot bypass it. I walk through real blocking scripts (dangerous commands, secret exfiltration, typosquatted installs, agents skip-marking failing tests to fake a green build), map the controls to 6 of the OWASP LLM Top 10, and share benchmarks on keeping synchronous checks under 100ms.
 
 Drawn from an MIT open-source toolkit (481 stars, 1,584 tests) running in production. Demos use Claude Code; the pattern ports to Codex, Copilot, and Cursor.
+
+## How to cite this talk
+
+Karan Bansal, "Hardening AI Coding Agents with Hooks: Enforcing Least Privilege on Autonomous Developers", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Karan_Bansal_agents_leastprivilege_hooks
 
 ## Transcript
 

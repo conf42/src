@@ -1,6 +1,6 @@
 # Pragmatic Automation Strategies for Incident Management
 
-A talk at [Conf42 Incident Management 2023](https://www.conf42.com/im2023) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs) and [Sophie Soliven](https://www.conf42.com/speaker_Sophie_Soliven) (Director of Operations @ edamama). Page: https://www.conf42.com/Incident_Management_2023_Joshua_Arvin_Lat_Sophie_Soliven_automation_strategies
+A talk at [Conf42 Incident Management 2023](https://www.conf42.com/im2023) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs) and [Sophie Soliven](https://www.conf42.com/speaker_Sophie_Soliven) (Director of Operations @ edamama), October 19 2023. Page: https://www.conf42.com/Incident_Management_2023_Joshua_Arvin_Lat_Sophie_Soliven_automation_strategies
 
 Video: https://www.youtube.com/watch?v=tNvJcGacdIE
 
@@ -19,6 +19,10 @@ In this talk, we will discuss several practical strategies for optimizing incide
 - Automated remediation is a proactive approach towards addressing system vulnerabilities and misconfigurations. Aipowered monitoring and alerting systems leverage AI and machine learning to provide enhanced monitoring capabilities. Maintaining a balance by not overly relying on automation and ensuring human oversight can help in effectively managing these associated risk.
 
 - By integrating AI and automation into incident management, organizations can significantly accelerate response times, reduce human error, and continuously improve their operational resilience. The fusion of AI, automation, and human expertise opens up exciting possibilities for enhancing incident management.
+
+## How to cite this talk
+
+Joshua Arvin Lat and Sophie Soliven, "Pragmatic Automation Strategies for Incident Management", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Joshua_Arvin_Lat_Sophie_Soliven_automation_strategies
 
 ## Transcript
 

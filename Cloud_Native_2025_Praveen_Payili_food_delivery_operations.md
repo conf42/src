@@ -1,6 +1,6 @@
 # Leveraging AI-Driven Innovation for Enhanced Food Delivery Operations
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Praveen Payili](https://www.conf42.com/speaker_Praveen_Payili) (Senior Data Engineer @ Horizonsoft Solutions). Page: https://www.conf42.com/Cloud_Native_2025_Praveen_Payili_food_delivery_operations
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Praveen Payili](https://www.conf42.com/speaker_Praveen_Payili) (Senior Data Engineer @ Horizonsoft Solutions), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Praveen_Payili_food_delivery_operations
 
 Video: https://www.youtube.com/watch?v=jHg7Fcruj0Y
 
@@ -15,6 +15,10 @@ Additionally, leveraging AI for real-time decision-making has significantly redu
 This session will demonstrate how the hybridization of AI and human oversight can solve scalability, performance, and security challenges, while enhancing customer experience and operational efficiency. It lays the foundation for future innovations in food delivery and similar service-based industries.
 
 This innovative approach promises to be a benchmark for industries looking to implement AI-driven operational transformation, addressing both technological and human factors for scalable, efficient solutions.
+
+## How to cite this talk
+
+Praveen Payili, "Leveraging AI-Driven Innovation for Enhanced Food Delivery Operations", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Praveen_Payili_food_delivery_operations
 
 ## Transcript
 

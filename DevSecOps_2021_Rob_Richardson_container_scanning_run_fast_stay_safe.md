@@ -1,6 +1,6 @@
 # Container Scanning: Run Fast and Stay Safe
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Rob Richardson](https://www.conf42.com/speaker_Rob_Richardson) (Developer Advocate @ Cyral). Page: https://www.conf42.com/DevSecOps_2021_Rob_Richardson_container_scanning_run_fast_stay_safe
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Rob Richardson](https://www.conf42.com/speaker_Rob_Richardson) (Developer Advocate @ Cyral), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Rob_Richardson_container_scanning_run_fast_stay_safe
 
 Video: https://www.youtube.com/watch?v=vXrWdjMpccI
 
@@ -25,6 +25,10 @@ Have you struggled to get security baked into your DevOps process or have your s
 - Anchor, it's free and open source. It runs as a set of microservices and it will do the inventory both of operating system packages and of app packages. It's great for container scanning for cves, but it is not fast. Let's take a look at how we might include anchor scanning.
 
 - We modified our build to include container scanning. This was really helpful in being able to get this anchor build. Let's also take a look at how we might do this with GitHub actions. If the build fails for any reason, I still want the reports.
+
+## How to cite this talk
+
+Rob Richardson, "Container Scanning: Run Fast and Stay Safe", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Rob_Richardson_container_scanning_run_fast_stay_safe
 
 ## Transcript
 

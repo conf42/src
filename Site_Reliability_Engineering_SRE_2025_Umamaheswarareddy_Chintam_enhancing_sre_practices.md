@@ -1,12 +1,16 @@
 # Enhancing SRE Practices with AI: Building More Resilient Cloud-Native Platforms
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Umamaheswarareddy Chintam](https://www.conf42.com/speaker_Umamaheswarareddy_Chintam) (Solutions Architect @ Calance). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Umamaheswarareddy_Chintam_enhancing_sre_practices
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Umamaheswarareddy Chintam](https://www.conf42.com/speaker_Umamaheswarareddy_Chintam) (Solutions Architect @ Calance), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Umamaheswarareddy_Chintam_enhancing_sre_practices
 
 Video: https://www.youtube.com/watch?v=xdZhD50fCyw
 
 ## Abstract
 
 Discover how AI is revolutionizing SRE practices, delivering 30% better availability and 25% faster incident resolution. Learn actionable strategies for implementing AI-driven observability, predictive maintenance, and automated response that will transform your cloud-native operations today.
+
+## How to cite this talk
+
+Umamaheswarareddy Chintam, "Enhancing SRE Practices with AI: Building More Resilient Cloud-Native Platforms", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Umamaheswarareddy_Chintam_enhancing_sre_practices
 
 ## Transcript
 

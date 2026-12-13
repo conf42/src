@@ -1,12 +1,16 @@
 # Making Docs and AI Work Together: Improving Context, Accuracy, and Agentic Coding in the IDE
 
-A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Sharon Yelenik](https://www.conf42.com/speaker_Sharon_Yelenik) (Senior API and DevX Content Writer @ Cloudinary). Page: https://www.conf42.com/JavaScript_2025_Sharon_Yelenik_ai_docs_accuracy
+A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Sharon Yelenik](https://www.conf42.com/speaker_Sharon_Yelenik) (Senior API and DevX Content Writer @ Cloudinary), October 30 2025. Page: https://www.conf42.com/JavaScript_2025_Sharon_Yelenik_ai_docs_accuracy
 
 Video: https://www.youtube.com/watch?v=tiJ8Ve2smkE
 
 ## Abstract
 
 AI can speed up the workflow, but without the right context, it can just as easily slow it down. This session explores how to balance AI assistance with documentation to maintain accuracy and control inside the IDE. Learn how modern APIs like Cloudinary, Auth0, and Firebase can work hand in hand with AI tools to generate cleaner code, automate tasks safely, and accelerate development without guesswork.
+
+## How to cite this talk
+
+Sharon Yelenik, "Making Docs and AI Work Together: Improving Context, Accuracy, and Agentic Coding in the IDE", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Sharon_Yelenik_ai_docs_accuracy
 
 ## Transcript
 

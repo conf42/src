@@ -1,6 +1,6 @@
 # Chaos Engineering for SQL Server
 
-A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [Andrew Pruski](https://www.conf42.com/speaker_Andrew_Pruski) (SQL Server DBA @ Channel Advisor). Page: https://www.conf42.com/Chaos_Engineering_2020_Andrew_Pruski_sql_server
+A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [Andrew Pruski](https://www.conf42.com/speaker_Andrew_Pruski) (SQL Server DBA @ Channel Advisor), January 23 2020. Page: https://www.conf42.com/Chaos_Engineering_2020_Andrew_Pruski_sql_server
 
 Video: https://www.youtube.com/watch?v=HCy3sjMRvlI
 
@@ -31,6 +31,10 @@ We’ll also have some fun by looking at KubeInvaders, a chaos engineering tool 
 - Kubernetes is built in high availability features. Couldn't it be great if that GuI was Space Invaders? You can nuke your pods and test your pods high availability by killing them playing Space Invaders.
 
 - At the moment we are in the middle of running a proof of concept. Is SQL server running on Kubernetes and Docker just a playground? Are we looking at something more serious?
+
+## How to cite this talk
+
+Andrew Pruski, "Chaos Engineering for SQL Server", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Andrew_Pruski_sql_server
 
 ## Transcript
 

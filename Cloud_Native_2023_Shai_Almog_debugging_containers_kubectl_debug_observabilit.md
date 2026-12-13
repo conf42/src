@@ -1,6 +1,6 @@
 # Debugging at Scale in Production - Deep into your Containers with kubectl debug and observability
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Shai Almog](https://www.conf42.com/speaker_Shai_Almog) (Founder @ debugagent.com). Page: https://www.conf42.com/Cloud_Native_2023_Shai_Almog_debugging_containers_kubectl_debug_observabilit
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Shai Almog](https://www.conf42.com/speaker_Shai_Almog) (Founder @ debugagent.com), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Shai_Almog_debugging_containers_kubectl_debug_observabilit
 
 Video: https://www.youtube.com/watch?v=8ACXRaa0TVs
 
@@ -18,6 +18,10 @@ Debugging production is harder! To make matters worse, containerization & orches
 - Developer observability stands for a new generation of tools geared to bring observability changes to the developer community. Reading production logs shouldn't be segregated to a separate team. We should shift in both directions and have a wider scope of responsibilities to qualify to quality and production.
 
 - Thanks for bearing with me. Hope you enjoyed the presentation. Feel free to ask any questions and also feel free to write to me. Check out debugagent. com, my book and my YouTube channel where I have many tutorials on these sorts of subjects.
+
+## How to cite this talk
+
+Shai Almog, "Debugging at Scale in Production - Deep into your Containers with kubectl debug and observability", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Shai_Almog_debugging_containers_kubectl_debug_observabilit
 
 ## Transcript
 

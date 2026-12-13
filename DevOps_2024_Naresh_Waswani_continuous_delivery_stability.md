@@ -1,6 +1,6 @@
 # Efficiency in Motion: Mastering Continuous Delivery without Compromising Stability
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Naresh Waswani](https://www.conf42.com/speaker_Naresh_Waswani) (Senior Architect @ Simpplr). Page: https://www.conf42.com/DevOps_2024_Naresh_Waswani_continuous_delivery_stability
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Naresh Waswani](https://www.conf42.com/speaker_Naresh_Waswani) (Senior Architect @ Simpplr), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Naresh_Waswani_continuous_delivery_stability
 
 Video: https://www.youtube.com/watch?v=TE6edaqG3Gk
 
@@ -19,6 +19,10 @@ Unlock microservices success! Join our session on efficient deployment, shifting
 - You are able to take advantage of a microservices architecture. The risk is literally zero. You have near real zero downtime deployment. It gives you enough flexibility on the feature release. You can embrace trunk based development. But it is not going to be easy.
 
 - When you work with feature flags, right, you need to be very careful in terms of how you name the feature flag. All the feature flags that you add in the code, they eventually have to be removed. Without breaking anything is a key. observability cannot be an afterthought.
+
+## How to cite this talk
+
+Naresh Waswani, "Efficiency in Motion: Mastering Continuous Delivery without Compromising Stability", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Naresh_Waswani_continuous_delivery_stability
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Software won't make a noise when it breaks
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Piyush Verma](https://www.conf42.com/speaker_Piyush_Verma) (CTO @ last9.io). Page: https://www.conf42.com/Chaos_Engineering_2021_Piyush_Verma_breaking_software
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Piyush Verma](https://www.conf42.com/speaker_Piyush_Verma) (CTO @ last9.io), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Piyush_Verma_breaking_software
 
 Video: https://www.youtube.com/watch?v=WHc_9QRIpL4
 
@@ -38,6 +38,10 @@ In this section, I will showcase some of the in-house frameworks and technologie
 - Outage number three is typically about a distributed lock which was going wrong in production. We were using ETCD for clustered clock maintenance. We replaced it with an entirely new cluster solution which is based on consensus.
 
 - What we have built is a lastio nine graph. All these systems are actually connected, just like the World Wide web is. It goes through the system and builds these components and those relationships so that any cascading impact is understood. We haven't yet open source this thing but we are more than happy to.
+
+## How to cite this talk
+
+Piyush Verma, "Software won't make a noise when it breaks", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Piyush_Verma_breaking_software
 
 ## Transcript
 

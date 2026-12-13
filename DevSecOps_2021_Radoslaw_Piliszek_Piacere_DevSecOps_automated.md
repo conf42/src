@@ -1,6 +1,6 @@
 # PIACERE - DevSecOps automated
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Radoslaw Piliszek](https://www.conf42.com/speaker_Radoslaw_Piliszek) (IT systems architect @ 7bulls.com). Page: https://www.conf42.com/DevSecOps_2021_Radoslaw_Piliszek_Piacere_DevSecOps_automated
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Radoslaw Piliszek](https://www.conf42.com/speaker_Radoslaw_Piliszek) (IT systems architect @ 7bulls.com), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Radoslaw_Piliszek_Piacere_DevSecOps_automated
 
 Video: https://www.youtube.com/watch?v=upKbmSiJOk4
 
@@ -37,6 +37,10 @@ All the tools are created within the PIACERE project which aims to deliver the c
 - IAC executor manager is all about the execution of IAC. To be able to save this information to the infrastructure admins catalog that something has been deployed. Other tooling that we are working on is the mock cloud. This is for testing of the dynamic aspects of the deployment.
 
 - If you want to reach out to us, this is our website. Our company name is our domain, so you can find us there. Thank you very much again and see you.
+
+## How to cite this talk
+
+Radoslaw Piliszek, "PIACERE - DevSecOps automated", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Radoslaw_Piliszek_Piacere_DevSecOps_automated
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Terraform and Ansible Are Not an Architecture
 
-A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Jeleel Muibi](https://www.conf42.com/speaker_Jeleel_Muibi) (Infrastructure & Automation Engineer @ HybridOps). Page: https://www.conf42.com/Platform_Engineering_2026_Jeleel_Muibi_terraform_ansible_architecture
+A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Jeleel Muibi](https://www.conf42.com/speaker_Jeleel_Muibi) (Infrastructure & Automation Engineer @ HybridOps), November 5 2026. Page: https://www.conf42.com/Platform_Engineering_2026_Jeleel_Muibi_terraform_ansible_architecture
 
 Video: https://www.youtube.com/watch?v=4n6_9qk0ud8
 
@@ -13,6 +13,10 @@ This talk argues that tools are not the architecture. The architecture is the op
 Using HybridOps as a practical public example, Jeleel Muibi will show how infrastructure automation can move beyond scripts and pipelines into a governed operating surface for hybrid environments. The focus is not on promoting a tool, but on the pattern behind reliable platform engineering: separating intent, execution, governance and implementation so infrastructure becomes easier to operate, audit and recover.
 
 Attendees will learn: why automation tools alone do not create a platform operating model; how source-of-truth data, validation gates and execution boundaries reduce operational risk; how recovery evidence and structured documentation make infrastructure easier to hand over, review and improve.
+
+## How to cite this talk
+
+Jeleel Muibi, "Terraform and Ansible Are Not an Architecture", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Jeleel_Muibi_terraform_ansible_architecture
 
 ## Transcript
 

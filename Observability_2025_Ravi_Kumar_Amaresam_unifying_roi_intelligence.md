@@ -1,12 +1,16 @@
 # Observability-Driven ROI: Unifying Multi-Cloud Data for Actionable Intelligence
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Ravi Kumar Amaresam](https://www.conf42.com/speaker_Ravi_Kumar_Amaresam) (Senior Lead Software Engineer @ Minisoft Technologies). Page: https://www.conf42.com/Observability_2025_Ravi_Kumar_Amaresam_unifying_roi_intelligence
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Ravi Kumar Amaresam](https://www.conf42.com/speaker_Ravi_Kumar_Amaresam) (Senior Lead Software Engineer @ Minisoft Technologies), June 5 2025. Page: https://www.conf42.com/Observability_2025_Ravi_Kumar_Amaresam_unifying_roi_intelligence
 
 Video: https://www.youtube.com/watch?v=FMvcQLKdzms
 
 ## Abstract
 
 Unlock hidden ROI across your multi-cloud world! Learn how top organizations transform scattered telemetry into actionable intelligence, slashing detection times by 70% while cutting costs. Get a proven framework to turn observability from challenge to competitive advantage.
+
+## How to cite this talk
+
+Ravi Kumar Amaresam, "Observability-Driven ROI: Unifying Multi-Cloud Data for Actionable Intelligence", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Ravi_Kumar_Amaresam_unifying_roi_intelligence
 
 ## Transcript
 

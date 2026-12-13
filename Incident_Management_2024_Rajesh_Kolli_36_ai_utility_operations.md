@@ -1,12 +1,16 @@
 # AI-Driven Innovations in Utility Operations: Enhancing Incident Management and Operational Efficiency
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Rajesh Kolli](https://www.conf42.com/speaker_Rajesh_Kolli) (ykunt inc). Page: https://www.conf42.com/Incident_Management_2024_Rajesh_Kolli_36_ai_utility_operations
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Rajesh Kolli](https://www.conf42.com/speaker_Rajesh_Kolli) (ykunt inc), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Rajesh_Kolli_36_ai_utility_operations
 
 Video: https://www.youtube.com/watch?v=CkVXjsTZeA0
 
 ## Abstract
 
 Discover how AI is revolutionizing utility operations! Learn how predictive analytics, real-time data, and AI-driven insights slash downtime, boost grid stability, and elevate customer experience. Explore a groundbreaking case study and emerging trends that promise a 40% efficiency leap by 2025!
+
+## How to cite this talk
+
+Rajesh Kolli, "AI-Driven Innovations in Utility Operations: Enhancing Incident Management and Operational Efficiency", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Rajesh_Kolli_36_ai_utility_operations
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Pragmatic Security Automation in the Cloud with Python
 
-A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs). Page: https://www.conf42.com/Python_2022_Joshua_Arvin_Lat_pragmatic_security_automation_cloud
+A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs), January 27 2022. Page: https://www.conf42.com/Python_2022_Joshua_Arvin_Lat_pragmatic_security_automation_cloud
 
 Video: https://www.youtube.com/watch?v=BbluNK_jOTA
 
@@ -29,6 +29,10 @@ In this session, we will make our lives easier by using **Python** to automate d
 - The last one would be on secure infrastructure as code. With this approach you'll be able to easily secure environments in a layered fashion. You can use Bodotree, python and cloud automation to perform this kind of implementation.
 
 - Being able to use Python properly when writing automated scripts will allow you to perform security automation in the cloud. Hope you learned something from my talk and have a great day ahead.
+
+## How to cite this talk
+
+Joshua Arvin Lat, "Pragmatic Security Automation in the Cloud with Python", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Joshua_Arvin_Lat_pragmatic_security_automation_cloud
 
 ## Transcript
 

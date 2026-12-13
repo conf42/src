@@ -1,6 +1,6 @@
 # Build your Smart Robot with AWS IOT
 
-A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Youhana Hana](https://www.conf42.com/speaker_Youhana_Hana) (Solutions Architect @ AWS). Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Youhana_Hana_build_smart_robot_aws
+A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Youhana Hana](https://www.conf42.com/speaker_Youhana_Hana) (Solutions Architect @ AWS), December 14 2023. Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Youhana_Hana_build_smart_robot_aws
 
 Video: https://www.youtube.com/watch?v=Gx5yVXwMsi8
 
@@ -15,6 +15,10 @@ Robots are doing amazing things, and AWS is helping the robots builders to innov
 - AWS IoT robo Runner make it easy to build application for optimizing fleets of diverse robots. Solution implements CI CD pipeline with automated scenarios based testing and simulation. Results are automatically copied from a robomaker simulation to Amazon SS three bucket. Once a test in the simulation pass, the new container images can be automatically deployed to real robots.
 
 - I would encourage you to look at AWS robotics blogs. Also have a look at IoT greengrass as we've been talking before. IoT can help you with over the air update and running interfaces at the edge. There are open source sets available in AWS samples and AWS robotics.
+
+## How to cite this talk
+
+Youhana Hana, "Build your Smart Robot with AWS IOT", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Youhana_Hana_build_smart_robot_aws
 
 ## Transcript
 

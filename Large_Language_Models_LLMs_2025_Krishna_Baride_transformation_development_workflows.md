@@ -1,12 +1,16 @@
 # LLM-Driven PLM Transformation: Architecting Intelligent Product Development Workflows with Large Language Models
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Krishna Baride](https://www.conf42.com/speaker_Krishna_Baride) (Senior IT Leader PLM / Product Owner @ Cummins). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Krishna_Baride_transformation_development_workflows
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Krishna Baride](https://www.conf42.com/speaker_Krishna_Baride) (Senior IT Leader PLM / Product Owner @ Cummins), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Krishna_Baride_transformation_development_workflows
 
 Video: https://www.youtube.com/watch?v=L4EnFQ2a30k
 
 ## Abstract
 
 Journey into how we weaponized LLMs to revolutionize Product Lifecycle Management, slashing product launch times by 40%. From fine-tuning architecture to RAG implementation, discover how we turned complex PLM workflows into intelligent, automated systems that saved millions. Real code, real results.
+
+## How to cite this talk
+
+Krishna Baride, "LLM-Driven PLM Transformation: Architecting Intelligent Product Development Workflows with Large Language Models", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Krishna_Baride_transformation_development_workflows
 
 ## Transcript
 

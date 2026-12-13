@@ -1,12 +1,16 @@
 # Securing the Future of Mobility: Autonomous Vehicles, Safety, and the Path to Smarter Transportation
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Spandana Sagam](https://www.conf42.com/speaker_Spandana_Sagam) (Senior HIL Development Engineer Autonomous & Automated Driving @ General Motors) and [Govardhan Reddy Kothinti](https://www.conf42.com/speaker_Govardhan_Reddy_Kothinti) (Functional Safety Manager @ APTIV LLC). Page: https://www.conf42.com/DevSecOps_2024_Spandana_Sagam_Govardhan_Reddy_Kothinti_mobility_vehicles_transportation
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Spandana Sagam](https://www.conf42.com/speaker_Spandana_Sagam) (Senior HIL Development Engineer Autonomous & Automated Driving @ General Motors) and [Govardhan Reddy Kothinti](https://www.conf42.com/speaker_Govardhan_Reddy_Kothinti) (Functional Safety Manager @ APTIV LLC), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Spandana_Sagam_Govardhan_Reddy_Kothinti_mobility_vehicles_transportation
 
 Video: https://www.youtube.com/watch?v=fNMUJ51d17A
 
 ## Abstract
 
 Discover how autonomous vehicles are set to revolutionize mobility, cut traffic accidents by 94%, and transform cities with safer roads and greener spaces. Explore the tech behind AVs, their economic impact, and the security challenges ahead. Join us to unlock the future of smarter mobility.
+
+## How to cite this talk
+
+Spandana Sagam and Govardhan Reddy Kothinti, "Securing the Future of Mobility: Autonomous Vehicles, Safety, and the Path to Smarter Transportation", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Spandana_Sagam_Govardhan_Reddy_Kothinti_mobility_vehicles_transportation
 
 ## Transcript
 

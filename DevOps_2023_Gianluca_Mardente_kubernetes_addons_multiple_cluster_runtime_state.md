@@ -1,6 +1,6 @@
 # Manage Kubernetes addons for multiple cluster using runtime state
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Gianluca Mardente](https://www.conf42.com/speaker_Gianluca_Mardente) (Principal Engineer @ Cisco Systems). Page: https://www.conf42.com/DevOps_2023_Gianluca_Mardente_kubernetes_addons_multiple_cluster_runtime_state
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Gianluca Mardente](https://www.conf42.com/speaker_Gianluca_Mardente) (Principal Engineer @ Cisco Systems), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Gianluca_Mardente_kubernetes_addons_multiple_cluster_runtime_state
 
 Video: https://www.youtube.com/watch?v=Xi2HvRfaNYI
 
@@ -38,6 +38,10 @@ Sveltos also supports taking snapshots and rollback of the configuration.
 ## Key takeaways
 
 - Sveltos is a lightweight application that can be installed in the management cluster. It can manage kubernetes add ons in any cluster that is directly reachable from the managed cluster. Sveltos comes with built in support for cluster API.
+
+## How to cite this talk
+
+Gianluca Mardente, "Manage Kubernetes addons for multiple cluster using runtime state", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Gianluca_Mardente_kubernetes_addons_multiple_cluster_runtime_state
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Building Chatbots with Advanced Retrieval-Augmented Generation Techniques
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Zain Hasan](https://www.conf42.com/speaker_Zain_Hasan) (Senior Developer Advocate @ Weaviate). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Zain_Hasan_chatbots_retrievalaugmented_building
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Zain Hasan](https://www.conf42.com/speaker_Zain_Hasan) (Senior Developer Advocate @ Weaviate), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Zain_Hasan_chatbots_retrievalaugmented_building
 
 Video: https://www.youtube.com/watch?v=rCFcZDs4V14
 
@@ -35,6 +35,10 @@ I will present how you can build realistic chatbots capable of handling authenti
 -  AI based super doctor assistant has access to more knowledge than pretty much any doctor has experience from. Can retrieve from more than any human doctor can. Can also propose plausible diagnoses, and not only that, but it can also source citations. Everything that I've talked about in this entire talk is open source.
 
 - All right, so I wanted to thank everybody here. If you're interested in this, check us out. There's a QR code that you can use here as well. Feel free to connect with me either on Twitter or LinkedIn. I would be more than happy to talk to all of you.
+
+## How to cite this talk
+
+Zain Hasan, "Building Chatbots with Advanced Retrieval-Augmented Generation Techniques", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Zain_Hasan_chatbots_retrievalaugmented_building
 
 ## Transcript
 

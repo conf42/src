@@ -1,12 +1,16 @@
 # TypeScript's Magic: Achieving End-to-End Type Safety Across the Full Stack
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Joe Zhou](https://www.conf42.com/speaker_Joe_Zhou) (Developer Advocate @ DragonflyDB). Page: https://www.conf42.com/JavaScript_2024_Joe_Zhou_76_typesafety_fullstack
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Joe Zhou](https://www.conf42.com/speaker_Joe_Zhou) (Developer Advocate @ DragonflyDB), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Joe_Zhou_76_typesafety_fullstack
 
 Video: https://www.youtube.com/watch?v=rQ6lkzxWrsM
 
 ## Abstract
 
 Let's discover the power of TypeScript’s type system in this talk, showcasing how to achieve end-to-end type safety across both client and backend—without the need for domain-specific languages or tools like GraphQL or Swagger—all within your TypeScript codebase.
+
+## How to cite this talk
+
+Joe Zhou, "TypeScript's Magic: Achieving End-to-End Type Safety Across the Full Stack", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Joe_Zhou_76_typesafety_fullstack
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Manage secrets across cloud on Kubernetes
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Jhonnatan Gil Chaves](https://www.conf42.com/speaker_Jhonnatan_Gil_Chaves) (DevOps Engineer @ AppGate). Page: https://www.conf42.com/DevSecOps_2021_Jhonnatan_Gil_Chaves_secrets_cloud_kuberentes
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Jhonnatan Gil Chaves](https://www.conf42.com/speaker_Jhonnatan_Gil_Chaves) (DevOps Engineer @ AppGate), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Jhonnatan_Gil_Chaves_secrets_cloud_kuberentes
 
 Video: https://www.youtube.com/watch?v=qfUbp7uJqWw
 
@@ -21,6 +21,10 @@ Evolution of kubernetes and uses cases is more valuable when your team can manag
 - The external secrets external secrets operator integrates a secret manager system like AWS, secret manager, hashicorpole. Operators follow Kubernetes principles, notably the control loop. QR net is generate new things for your teams. How you can deploy more easily, more fast.
 
 - QR net is an external secrets use. First you define a secret in your providers or bare metal. You can use any ecosystem that you define for your application or your security team could be defined for your company. In this demo we show how you can use stern secrets in your cluster environment.
+
+## How to cite this talk
+
+Jhonnatan Gil Chaves, "Manage secrets across cloud on Kubernetes", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Jhonnatan_Gil_Chaves_secrets_cloud_kuberentes
 
 ## Transcript
 

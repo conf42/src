@@ -1,12 +1,16 @@
 # Revolutionizing Promotional Strategies with AI-Driven Personalization in JavaScript Ecosystems: A Case Study on Customer Retention
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Anandakumar Kumaravelu](https://www.conf42.com/speaker_Anandakumar_Kumaravelu) (Sada Systems, Inc). Page: https://www.conf42.com/JavaScript_2024_Anandakumar_Kumaravelu_6_aipersonalization_customerretention
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Anandakumar Kumaravelu](https://www.conf42.com/speaker_Anandakumar_Kumaravelu) (Sada Systems, Inc), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Anandakumar_Kumaravelu_6_aipersonalization_customerretention
 
 Video: https://www.youtube.com/watch?v=7nDxYJnxE50
 
 ## Abstract
 
 Unlock the future of marketing with AI-driven personalization! Discover how JavaScript-powered machine learning can boost coupon redemption by 37% and customer retention by 22%. Dive into real-world case studies, tackle challenges like data privacy
+
+## How to cite this talk
+
+Anandakumar Kumaravelu, "Revolutionizing Promotional Strategies with AI-Driven Personalization in JavaScript Ecosystems: A Case Study on Customer Retention", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Anandakumar_Kumaravelu_6_aipersonalization_customerretention
 
 ## Transcript
 

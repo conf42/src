@@ -1,12 +1,16 @@
 # The Curious SRE: Cultivating a Mindset for System Resilience
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Saurabh Phaltane](https://www.conf42.com/speaker_Saurabh_Phaltane) (Senior Site Reliability Engineer @ Google). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Saurabh_Phaltane_curious_sre_cultivating
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Saurabh Phaltane](https://www.conf42.com/speaker_Saurabh_Phaltane) (Senior Site Reliability Engineer @ Google), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Saurabh_Phaltane_curious_sre_cultivating
 
 Video: https://www.youtube.com/watch?v=T5Kpdb7iEJs
 
 ## Abstract
 
 This talk explores the foundational mindset for building reliable systems. We'll share practical experiences, examine the balance between breadth and depth in SRE, and emphasize holistic system thinking.
+
+## How to cite this talk
+
+Saurabh Phaltane, "The Curious SRE: Cultivating a Mindset for System Resilience", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Saurabh_Phaltane_curious_sre_cultivating
 
 ## Transcript
 

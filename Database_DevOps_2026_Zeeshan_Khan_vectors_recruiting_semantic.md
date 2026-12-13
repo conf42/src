@@ -1,6 +1,6 @@
 # AI in Hiring: How Data Infrastructure Powers Smarter Talent Decisions
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Zeeshan Khan](https://www.conf42.com/speaker_Zeeshan_Khan) (HRIS Manager @ STV). Page: https://www.conf42.com/Database_DevOps_2026_Zeeshan_Khan_vectors_recruiting_semantic
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Zeeshan Khan](https://www.conf42.com/speaker_Zeeshan_Khan) (HRIS Manager @ STV), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Zeeshan_Khan_vectors_recruiting_semantic
 
 Video: https://www.youtube.com/watch?v=YVJhvYuyBFs
 
@@ -13,6 +13,10 @@ We examine five progressive capability layers in enterprise recruiting systems, 
 A significant portion of the session focuses on governance and risk. Algorithmic screening tools are under active regulatory scrutiny and litigation, including cases involving major HR platforms. We cover how bias detection, model auditing, and human oversight were built into the system and why those decisions were made, not just what was deployed.
 
 Attendees will leave with a practical maturity framework for evaluating talent acquisition infrastructure, an understanding of the Five Layers of Predictive Talent Acquisition, and governance considerations they can apply when deploying AI in high-stakes automated decision-making.
+
+## How to cite this talk
+
+Zeeshan Khan, "AI in Hiring: How Data Infrastructure Powers Smarter Talent Decisions", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Zeeshan_Khan_vectors_recruiting_semantic
 
 ## Transcript
 

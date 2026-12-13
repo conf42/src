@@ -1,12 +1,16 @@
 # Revolutionizing Pharmaceutical Operations: How API-Driven Architectures Deliver 60% Faster Time-to-Market
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Rishi Nareshbhai Lad](https://www.conf42.com/speaker_Rishi_Nareshbhai_Lad) (Principal Integration Engineer @ ModernaTx). Page: https://www.conf42.com/Machine_Learning_2025_Rishi_Nareshbhai_Lad_pharmaceutical_time_api
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Rishi Nareshbhai Lad](https://www.conf42.com/speaker_Rishi_Nareshbhai_Lad) (Principal Integration Engineer @ ModernaTx), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Rishi_Nareshbhai_Lad_pharmaceutical_time_api
 
 Video: https://www.youtube.com/watch?v=ypFtiZ8V9Q4
 
 ## Abstract
 
 Discover how our API-driven architecture cut mRNA cancer vaccine time-to-market by 60%, achieved 99.1% data validation accuracy, 98% defect detection, and reduced trial duration by 38%—all while ensuring regulatory compliance. Learn strategies to transform pharma operations and drive innovation.
+
+## How to cite this talk
+
+Rishi Nareshbhai Lad, "Revolutionizing Pharmaceutical Operations: How API-Driven Architectures Deliver 60% Faster Time-to-Market", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Rishi_Nareshbhai_Lad_pharmaceutical_time_api
 
 ## Transcript
 

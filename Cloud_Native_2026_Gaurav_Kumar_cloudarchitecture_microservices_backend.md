@@ -1,12 +1,16 @@
 # Context-Aware AI Development: Unlocking the Next Wave of Engineering Productivity
 
-A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Gaurav Kumar](https://www.conf42.com/speaker_Gaurav_Kumar) (Software Development Manager @ Amazon). Page: https://www.conf42.com/Cloud_Native_2026_Gaurav_Kumar_cloudarchitecture_microservices_backend
+A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Gaurav Kumar](https://www.conf42.com/speaker_Gaurav_Kumar) (Software Development Manager @ Amazon), April 23 2026. Page: https://www.conf42.com/Cloud_Native_2026_Gaurav_Kumar_cloudarchitecture_microservices_backend
 
 Video: https://www.youtube.com/watch?v=1ep_FtCWUpc
 
 ## Abstract
 
 AI-driven development is rapidly shifting from an experimental advantage to a baseline expectation for modern engineering teams. Organizations that delay adopting AI-assisted workflows risk falling behind as productivity standards evolve across the industry. Early evidence from teams already integrating AI into their development processes shows dramatic gains—tasks that previously required weeks of engineering effort can now often be completed in days. Many organizations are now targeting up to 50% productivity improvements by 2026 through the strategic use of AI across coding, testing, documentation, and review workflows. However, a critical limitation remains: context loss. Most AI development tools operate in largely stateless environments, requiring developers to repeatedly re-establish project context—architecture decisions, coding conventions, and historical design choices—with every new interaction. This constant rebuilding of context creates friction and reduces the potential impact of AI collaboration. This talk introduces a practical framework for solving the context problem through context-aware workflows. The approach includes maintaining living project context artifacts, standardizing prompt templates that embed architectural and domain knowledge, and implementing structured session handoff practices that allow AI interactions to persist effectively across development cycles. The session will also explore emerging infrastructure enabling persistent AI collaboration, including new efforts to support stateful AI environments where agents can retain memory, context, and tool-use state across sessions. Attendees will leave with concrete patterns for integrating context-aware AI workflows into their development practices—unlocking the next stage of engineering productivity in the AI-native era.
+
+## How to cite this talk
+
+Gaurav Kumar, "Context-Aware AI Development: Unlocking the Next Wave of Engineering Productivity", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Gaurav_Kumar_cloudarchitecture_microservices_backend
 
 ## Transcript
 

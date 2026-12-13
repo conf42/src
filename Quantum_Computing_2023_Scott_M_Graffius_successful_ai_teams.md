@@ -1,6 +1,6 @@
 # What Successful AI Teams Have in Common
 
-A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Scott M. Graffius](https://www.conf42.com/speaker_Scott_M_Graffius) (Agile Project Management Consultant, Practitioner, Trainer, Award-Winning Author, and International Speaker @ Exceptional Agility, a division of Exceptional PPM and PMO Solutions). Page: https://www.conf42.com/Quantum_Computing_2023_Scott_M_Graffius_successful_ai_teams
+A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Scott M. Graffius](https://www.conf42.com/speaker_Scott_M_Graffius) (Agile Project Management Consultant, Practitioner, Trainer, Award-Winning Author, and International Speaker @ Exceptional Agility, a division of Exceptional PPM and PMO Solutions), June 29 2023. Page: https://www.conf42.com/Quantum_Computing_2023_Scott_M_Graffius_successful_ai_teams
 
 Video: https://www.youtube.com/watch?v=u2qRKFbSKYE
 
@@ -31,6 +31,10 @@ What do successful AI teams have in common? They possess technical skills and cr
 - When teams disband, there can be sadness. But there's things that you can do about this for everyone's benefit, for the individual, the team and the company's benefit. Here, I'll talk about strategies to help the team grow.
 
 - Scottgraphis. com has created a simple Google feedback form with your name, your email and what did you think? Successful AI teams have in common the five phases of team development. I look forward to hearing your feedback and talking with you further at the conference.
+
+## How to cite this talk
+
+Scott M. Graffius, "What Successful AI Teams Have in Common", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Scott_M_Graffius_successful_ai_teams
 
 ## Transcript
 

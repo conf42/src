@@ -1,12 +1,16 @@
 # Revolutionizing JavaScript Performance: How Intelligent Optimization Delivers 2.29X Throughput Gains in Modern Web Applications
 
-A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Deepika Annam](https://www.conf42.com/speaker_Deepika_Annam) (Senior Data Engineer @ Nike). Page: https://www.conf42.com/JavaScript_2025_Deepika_Annam_revolutionizing_performance_intelligent
+A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Deepika Annam](https://www.conf42.com/speaker_Deepika_Annam) (Senior Data Engineer @ Nike), October 30 2025. Page: https://www.conf42.com/JavaScript_2025_Deepika_Annam_revolutionizing_performance_intelligent
 
 Video: https://www.youtube.com/watch?v=hbSOSWDjOa4
 
 ## Abstract
 
 Discover how intelligent optimization algorithms are revolutionizing JavaScript performance! Learn cutting-edge techniques that transform Node.js backends and React frontends, delivering massive throughput gains and faster user experiences through real-world case studies.
+
+## How to cite this talk
+
+Deepika Annam, "Revolutionizing JavaScript Performance: How Intelligent Optimization Delivers 2.29X Throughput Gains in Modern Web Applications", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Deepika_Annam_revolutionizing_performance_intelligent
 
 ## Transcript
 

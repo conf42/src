@@ -1,6 +1,6 @@
 # Go for Kubernetes
 
-A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Mohamed Abdelrhman](https://www.conf42.com/speaker_Mohamed_Abdelrhman) (Senior Software Engineer @ Kotal). Page: https://www.conf42.com/Golang_2024_Mohamed_Abdelrhman_kubernetes
+A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Mohamed Abdelrhman](https://www.conf42.com/speaker_Mohamed_Abdelrhman) (Senior Software Engineer @ Kotal), April 25 2024. Page: https://www.conf42.com/Golang_2024_Mohamed_Abdelrhman_kubernetes
 
 Video: https://www.youtube.com/watch?v=gnWkTtprFsc
 
@@ -19,6 +19,10 @@ By the end of this talk, attendees will have an understanding of how to use Go t
 -  Kubernetes supports crds or custom resources definition which way we can develop our own resource. What we want to do next is to create a custom controller. The custom controller give us or example which we use to interact with this resource.
 
 - After that you would have your operator which lead us to the final part of our session with which is operator hub. You will find many operators here, some of them like search manager. With that being said, I hope you enjoyed this session and thank you for watching me to the end.
+
+## How to cite this talk
+
+Mohamed Abdelrhman, "Go for Kubernetes", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Mohamed_Abdelrhman_kubernetes
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Debugging Schrodinger's App
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [DeveloperSteve Coochin](https://www.conf42.com/speaker_DeveloperSteve_Coochin) (Senior Developer Advocate @ Lumigo). Page: https://www.conf42.com/DevSecOps_2022_DeveloperSteve_Coochin_debugging_schrodingers_app
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [DeveloperSteve Coochin](https://www.conf42.com/speaker_DeveloperSteve_Coochin) (Senior Developer Advocate @ Lumigo), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_DeveloperSteve_Coochin_debugging_schrodingers_app
 
 Video: https://www.youtube.com/watch?v=rjG2p_nW6D8
 
@@ -33,6 +33,10 @@ If a deployed app error occurs, but is not observed does it happen? We've all be
 - The Lumigo open telemetry tracer runs inside the ECS application. The library then adds additional trace information as part of the application running. And again, it appears to be working on the front end but not necessarily on the back end because of the distributed cloud.
 
 - Always be building for scale or aps as I like to think of it from the initial onset. Make sure you trace and monitor everything you possibly can to make sure everything's working as it potentially should. Always remember to use your tech superpowers for good and be excellent to each other.
+
+## How to cite this talk
+
+DeveloperSteve Coochin, "Debugging Schrodinger's App", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_DeveloperSteve_Coochin_debugging_schrodingers_app
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Bootstrapping Clusters with EKS Blueprints
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Samuel Baruffi](https://www.conf42.com/speaker_Samuel_Baruffi) (Senior Solutions Architect @ AWS). Page: https://www.conf42.com/DevOps_2024_Samuel_Baruffi_bootstrapping_clusters_eks_blueprints
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Samuel Baruffi](https://www.conf42.com/speaker_Samuel_Baruffi) (Senior Solutions Architect @ AWS), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Samuel_Baruffi_bootstrapping_clusters_eks_blueprints
 
 Video: https://www.youtube.com/watch?v=2qVAe8ypkUY
 
@@ -27,6 +27,10 @@ EKS Blueprints help you compose complete EKS clusters that are fully bootstrappe
 - The other thing that eks blueprint allows you to do is the creation of teams. These teams are only view only, like they cannot write anything to my cluster. One thing I would like to do now is I want to create a Nginx deployment with three pods on my nodes and actually create an ingress using load balancer controller.
 
 - Samuel Baruffi: I deployed my Nginx simple application that uses the AWS load balancer controller into my namespace for Teamblue. If you want to go and do a workshop, I highly recommend you do this. Have a great one.
+
+## How to cite this talk
+
+Samuel Baruffi, "Bootstrapping Clusters with EKS Blueprints", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Samuel_Baruffi_bootstrapping_clusters_eks_blueprints
 
 ## Transcript
 

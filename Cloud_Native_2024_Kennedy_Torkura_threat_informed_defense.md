@@ -1,6 +1,6 @@
 # Synergizing Threat-Informed Defense: When Cloud Attack Emulation Meets Detection Engineering
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Kennedy Torkura](https://www.conf42.com/speaker_Kennedy_Torkura) (Co-Founder & CTO @ Mitigant). Page: https://www.conf42.com/Cloud_Native_2024_Kennedy_Torkura_threat_informed_defense
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Kennedy Torkura](https://www.conf42.com/speaker_Kennedy_Torkura) (Co-Founder & CTO @ Mitigant), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Kennedy_Torkura_threat_informed_defense
 
 Video: https://www.youtube.com/watch?v=fkGbOjc6pW0
 
@@ -35,6 +35,10 @@ Cloud Detection and Response (CDR) is an evolving approach to proactively defend
 - A quick demonstration of mitigant cloud attack emulation. Supports up to title attack actions and we also support different attack scenarios. Connects over the AWS API, we don't install agents at all. Cleanup and recovery is going to be automated.
 
 - All right, so I will switch back to the slide. Feel free to reach out to me. I'm also on Twitter, and I'm always open to talking to anyone who wants to ask questions. Yes, thank you so much for staying this long for my talk.
+
+## How to cite this talk
+
+Kennedy Torkura, "Synergizing Threat-Informed Defense: When Cloud Attack Emulation Meets Detection Engineering", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Kennedy_Torkura_threat_informed_defense
 
 ## Transcript
 

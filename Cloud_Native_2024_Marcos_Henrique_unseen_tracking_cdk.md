@@ -1,6 +1,6 @@
 # Discover the Unseen: Tracking SES with CDK and TypeScript
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Marcos Henrique](https://www.conf42.com/speaker_Marcos_Henrique) (Senior Cloud Engineer @ Welbe Care). Page: https://www.conf42.com/Cloud_Native_2024_Marcos_Henrique_unseen_tracking_cdk
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Marcos Henrique](https://www.conf42.com/speaker_Marcos_Henrique) (Senior Cloud Engineer @ Welbe Care), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Marcos_Henrique_unseen_tracking_cdk
 
 Video: https://www.youtube.com/watch?v=zPK5fKXzgl0
 
@@ -17,6 +17,10 @@ CDK dives into the core of Amazon SES. Crack the code of non-intrusive email tra
 - Users should regularly review bounce rates, complaint rates and other metrics to improve email deliverability and engagement. These metrics help email senders understand how recipients engage with their email and identify areas for improvement.
 
 - In this talk we're going to get our hands dirty. Here we have basically an echoic structure. In there you can create stacks of many kind of resources and put everything together. After that we have the creation of alarms. And here welbe care, trying to notify our workforce.
+
+## How to cite this talk
+
+Marcos Henrique, "Discover the Unseen: Tracking SES with CDK and TypeScript", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Marcos_Henrique_unseen_tracking_cdk
 
 ## Transcript
 

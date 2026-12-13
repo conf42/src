@@ -1,6 +1,6 @@
 # Beyond the Toggle: Feature Flags as Your Cloud-Native Migration Safety Net
 
-A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Ryan Vila](https://www.conf42.com/speaker_Ryan_Vila) (Americas Advisory Director @ Harness). Page: https://www.conf42.com/Cloud_Native_2026_Ryan_Vila_feature_flags_migration
+A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Ryan Vila](https://www.conf42.com/speaker_Ryan_Vila) (Americas Advisory Director @ Harness), April 23 2026. Page: https://www.conf42.com/Cloud_Native_2026_Ryan_Vila_feature_flags_migration
 
 Video: https://www.youtube.com/watch?v=qWWQ0Fa2DYA
 
@@ -20,6 +20,10 @@ You’ll learn how to:
 - Modernize systems incrementally, retiring legacy components and validating new services without disruption
 
 Whether you're replatforming to the cloud, rebuilding APIs, or evolving a monolith into microservices, this session will give you a practical roadmap to reduce risk while accelerating delivery.
+
+## How to cite this talk
+
+Ryan Vila, "Beyond the Toggle: Feature Flags as Your Cloud-Native Migration Safety Net", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Ryan_Vila_feature_flags_migration
 
 ## Transcript
 

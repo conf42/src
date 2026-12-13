@@ -1,12 +1,16 @@
 # DevOps Meets AI: Automating Cloud-Native Infrastructure with Intelligent Tools
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Lakshmi Supriya Namana](https://www.conf42.com/speaker_Lakshmi_Supriya_Namana) (DevOps Engineer @ Web Creators UK). Page: https://www.conf42.com/Cloud_Native_2025_Lakshmi_Supriya_Namana_devops_automation_efficiency
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Lakshmi Supriya Namana](https://www.conf42.com/speaker_Lakshmi_Supriya_Namana) (DevOps Engineer @ Web Creators UK), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Lakshmi_Supriya_Namana_devops_automation_efficiency
 
 Video: https://www.youtube.com/watch?v=Yu_Wjj87xS8
 
 ## Abstract
 
 Discover how AI is transforming DevOps by automating cloud-native infrastructure, enabling smarter workflows, and unlocking the potential for resilient, scalable, and self-healing systems.
+
+## How to cite this talk
+
+Lakshmi Supriya Namana, "DevOps Meets AI: Automating Cloud-Native Infrastructure with Intelligent Tools", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Lakshmi_Supriya_Namana_devops_automation_efficiency
 
 ## Transcript
 

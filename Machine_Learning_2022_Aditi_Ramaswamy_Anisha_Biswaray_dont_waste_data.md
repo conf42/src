@@ -1,6 +1,6 @@
 # Don't Waste Data
 
-A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Aditi Ramaswamy](https://www.conf42.com/speaker_Aditi_Ramaswamy) (Software Engineer @ Lob) and [Anisha Biswaray](https://www.conf42.com/speaker_Anisha_Biswaray) (Business Analyst @ Lob). Page: https://www.conf42.com/Machine_Learning_2022_Aditi_Ramaswamy_Anisha_Biswaray_dont_waste_data
+A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Aditi Ramaswamy](https://www.conf42.com/speaker_Aditi_Ramaswamy) (Software Engineer @ Lob) and [Anisha Biswaray](https://www.conf42.com/speaker_Anisha_Biswaray) (Business Analyst @ Lob), May 19 2022. Page: https://www.conf42.com/Machine_Learning_2022_Aditi_Ramaswamy_Anisha_Biswaray_dont_waste_data
 
 Video: https://www.youtube.com/watch?v=XU6FAULTibA
 
@@ -17,6 +17,10 @@ The real waste, as Anisha and I discovered, lies in ignoring this data. Through 
 - The USPS mail distribution network splits nearly 42,000 destination zip codes in the US. Millions of mail pieces move through these systems every day. Each mail piece can generate up to 105 different operations codes. The analysis focused on the mail entry and exit signals.
 
 - The project was finished in a matter of two days during a work hackathon. It takes into account historical data in a way our current routing algorithm does not. A company doesn't need to have an ML focus to make breakthroughs using machine learning tools.
+
+## How to cite this talk
+
+Aditi Ramaswamy and Anisha Biswaray, "Don't Waste Data", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Aditi_Ramaswamy_Anisha_Biswaray_dont_waste_data
 
 ## Transcript
 

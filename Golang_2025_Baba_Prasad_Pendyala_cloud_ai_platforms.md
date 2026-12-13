@@ -1,12 +1,16 @@
 # Architecting AI-Powered Cloud Platforms in Go: Delivering Enterprise Value
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Baba Prasad Pendyala](https://www.conf42.com/speaker_Baba_Prasad_Pendyala) (Staff Technical Program Manager, Infrastructure Engineering, CI/CD DevOps @ Walmart). Page: https://www.conf42.com/Golang_2025_Baba_Prasad_Pendyala_cloud_ai_platforms
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Baba Prasad Pendyala](https://www.conf42.com/speaker_Baba_Prasad_Pendyala) (Staff Technical Program Manager, Infrastructure Engineering, CI/CD DevOps @ Walmart), April 3 2025. Page: https://www.conf42.com/Golang_2025_Baba_Prasad_Pendyala_cloud_ai_platforms
 
 Video: https://www.youtube.com/watch?v=muhaAXIbPrA
 
 ## Abstract
 
 Discover how Go's performance powers AI-driven cloud platforms that deliver real business results. Learn practical patterns, see a healthcare case study where Go microservices prevented medication errors, and walk away with actionable frameworks to implement in your enterprise today.
+
+## How to cite this talk
+
+Baba Prasad Pendyala, "Architecting AI-Powered Cloud Platforms in Go: Delivering Enterprise Value", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Baba_Prasad_Pendyala_cloud_ai_platforms
 
 ## Transcript
 

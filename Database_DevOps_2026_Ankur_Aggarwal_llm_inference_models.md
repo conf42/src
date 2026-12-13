@@ -1,6 +1,6 @@
 # Securing Agentic AI Data Flows: Confidential MCP for Privacy-Safe Tooling in Database-Driven Systems
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Ankur Aggarwal](https://www.conf42.com/speaker_Ankur_Aggarwal) (Senior Software Engineer @ Meta). Page: https://www.conf42.com/Database_DevOps_2026_Ankur_Aggarwal_llm_inference_models
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Ankur Aggarwal](https://www.conf42.com/speaker_Ankur_Aggarwal) (Senior Software Engineer @ Meta), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Ankur_Aggarwal_llm_inference_models
 
 Video: https://www.youtube.com/watch?v=8dLybdrZI6A
 
@@ -15,6 +15,10 @@ We will explore why traditional MCP-based integrations fail in database-centric 
 The session also addresses operational realities, including query overreach from smaller open-source models, cumulative data leakage risks in multi-step reasoning workflows, and performance overheads when integrating secure inference with real-time data systems.
 
 Through real-world scenarios including clinical data pipelines governed by HIPAA, contract intelligence systems handling privileged information, and AML analytics platforms subject to GLBA and GDPR, attendees will learn how to design secure, compliant, and observable AI-driven data workflows with enforceable egress controls.
+
+## How to cite this talk
+
+Ankur Aggarwal, "Securing Agentic AI Data Flows: Confidential MCP for Privacy-Safe Tooling in Database-Driven Systems", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Ankur_Aggarwal_llm_inference_models
 
 ## Transcript
 

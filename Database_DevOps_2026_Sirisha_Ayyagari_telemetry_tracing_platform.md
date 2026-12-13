@@ -1,6 +1,6 @@
 # AI Meets SAP: Building Real Time Pricing Optimization Pipelines Beyond Rule Based Systems
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Sirisha Ayyagari](https://www.conf42.com/speaker_Sirisha_Ayyagari) (Software Developer @ IBM). Page: https://www.conf42.com/Database_DevOps_2026_Sirisha_Ayyagari_telemetry_tracing_platform
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Sirisha Ayyagari](https://www.conf42.com/speaker_Sirisha_Ayyagari) (Software Developer @ IBM), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Sirisha_Ayyagari_telemetry_tracing_platform
 
 Video: https://www.youtube.com/watch?v=El1S6XSSKLs
 
@@ -15,6 +15,10 @@ Using API based integration and SAP BAdI extensibility, the solution maintains c
 We discuss how to design real time pricing pipelines using enterprise data sources, integrate AI services with SAP without breaking core systems, and operationalize machine learning models in production with strong DevOps practices. We also address consistency, auditability, and performance at scale.
 
 Based on real enterprise deployments, this approach significantly reduced manual interventions and enabled responsive, market aware pricing decisions. This session provides a practical blueprint for turning static ERP logic into intelligent, continuously evolving decision systems.
+
+## How to cite this talk
+
+Sirisha Ayyagari, "AI Meets SAP: Building Real Time Pricing Optimization Pipelines Beyond Rule Based Systems", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Sirisha_Ayyagari_telemetry_tracing_platform
 
 ## Transcript
 

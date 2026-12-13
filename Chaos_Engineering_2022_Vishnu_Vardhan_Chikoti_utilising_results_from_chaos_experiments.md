@@ -1,6 +1,6 @@
 # Learnings from Chaos experiments
 
-A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Vishnu Vardhan Chikoti](https://www.conf42.com/speaker_Vishnu_Vardhan_Chikoti) (Senior SRE Manager @ Fanatics). Page: https://www.conf42.com/Chaos_Engineering_2022_Vishnu_Vardhan_Chikoti_utilising_results_from_chaos_experiments
+A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Vishnu Vardhan Chikoti](https://www.conf42.com/speaker_Vishnu_Vardhan_Chikoti) (Senior SRE Manager @ Fanatics), March 10 2022. Page: https://www.conf42.com/Chaos_Engineering_2022_Vishnu_Vardhan_Chikoti_utilising_results_from_chaos_experiments
 
 Video: https://www.youtube.com/watch?v=H4ZqAkOfTcw
 
@@ -19,6 +19,10 @@ During a Chaos experiments, the system might withstand the injected failure cond
 -  chaos engineering is about experiments on a system and then the second part is building confidence. Third part is about the turbulent conditions in production. What turbulent conditions can actually occur in production? There are various tools available, open source or from a vendor.
 
 - There can be various fixes, various things to look at based on what the problem has been identified. Other things that can be considered are like observability, like when these kind of errors are actually happening. And then error budgets, now, when these errors are happening.
+
+## How to cite this talk
+
+Vishnu Vardhan Chikoti, "Learnings from Chaos experiments", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Vishnu_Vardhan_Chikoti_utilising_results_from_chaos_experiments
 
 ## Transcript
 

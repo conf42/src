@@ -1,12 +1,16 @@
 # Revolutionizing Healthcare with Big Data and Machine Learning: Transforming Patient Care
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Arun Vivek Supramanian](https://www.conf42.com/speaker_Arun_Vivek_Supramanian) (Senior Data Engineer @ Amazon). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Arun_Vivek_Supramanian_revolutionizing_healthcare_big
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Arun Vivek Supramanian](https://www.conf42.com/speaker_Arun_Vivek_Supramanian) (Senior Data Engineer @ Amazon), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Arun_Vivek_Supramanian_revolutionizing_healthcare_big
 
 Video: https://www.youtube.com/watch?v=R_nV0otZXWw
 
 ## Abstract
 
 Discover how big data and machine learning are revolutionizing healthcare!Learn how these technologies are transforming patient care, improving clinical outcomes, and optimizing operations. Explore the challenges and opportunities of implementing AI-driven solutions in real-world healthcare settings
+
+## How to cite this talk
+
+Arun Vivek Supramanian, "Revolutionizing Healthcare with Big Data and Machine Learning: Transforming Patient Care", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Arun_Vivek_Supramanian_revolutionizing_healthcare_big
 
 ## Transcript
 

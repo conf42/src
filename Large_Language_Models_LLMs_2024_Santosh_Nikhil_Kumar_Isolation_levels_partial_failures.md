@@ -1,6 +1,6 @@
 # Isolation levels and partial failures in distributed systems with LLMs
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Santosh Nikhil Kumar](https://www.conf42.com/speaker_Santosh_Nikhil_Kumar) (Senior Software Engineer @ ByteDance). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Santosh_Nikhil_Kumar_Isolation_levels_partial_failures
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Santosh Nikhil Kumar](https://www.conf42.com/speaker_Santosh_Nikhil_Kumar) (Senior Software Engineer @ ByteDance), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Santosh_Nikhil_Kumar_Isolation_levels_partial_failures
 
 Video: https://www.youtube.com/watch?v=Fu6uaxwWVic
 
@@ -19,6 +19,10 @@ Addressing isolation levels and partial failures in distributed systems with LLM
 - Snapshot isolation provides the strongest consistency guarantees among all the three isolation levels. It ensures that transactions see a consistent snapshot of the database. Concurrency snapshot isolation typically allows for higher concurrency because it doesn't hold locks on read operations. But it requires additional storage space.
 
 - Partial failures are situations where only a subset of components or nodes within the system experience failures. This can result in inconsistencies, degraded performance, or temporary unavailability of services. Various replication strategies are employed in distributed systems to handle these partial failures.
+
+## How to cite this talk
+
+Santosh Nikhil Kumar, "Isolation levels and partial failures in distributed systems with LLMs", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Santosh_Nikhil_Kumar_Isolation_levels_partial_failures
 
 ## Transcript
 

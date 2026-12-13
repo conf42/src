@@ -1,12 +1,16 @@
 # Orchestrating the Future: Decentralized Automation & RESTful Integration with Dimensigon DM
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Daniel Moya](https://www.conf42.com/speaker_Daniel_Moya) (Oracle DBA & Specialist for Cloud migrations @ Dimensigon). Page: https://www.conf42.com/Cloud_Native_2025_Daniel_Moya_automation_decentralization_orchestration
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Daniel Moya](https://www.conf42.com/speaker_Daniel_Moya) (Oracle DBA & Specialist for Cloud migrations @ Dimensigon), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Daniel_Moya_automation_decentralization_orchestration
 
 Video: https://www.youtube.com/watch?v=WsReAFDsDTk
 
 ## Abstract
 
 Dimensigon is an open‐source Python platform that decentralizes and orchestrates complex inter‐server automation. It integrates diverse IT infrastructures via RESTful APIs, enabling continuous automation, secure distributed management, and real‐time log federation—even across disconnected networks.
+
+## How to cite this talk
+
+Daniel Moya, "Orchestrating the Future: Decentralized Automation & RESTful Integration with Dimensigon DM", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Daniel_Moya_automation_decentralization_orchestration
 
 ## Transcript
 

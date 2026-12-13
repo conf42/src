@@ -1,6 +1,6 @@
 # Open Source Success: Learnings from 1 Billion Downloads
 
-A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Avi Press](https://www.conf42.com/speaker_Avi_Press) (Founder & CEO @ Scarf). Page: https://www.conf42.com/Observability_2024_Avi_Press_billion_downloads_learnings
+A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Avi Press](https://www.conf42.com/speaker_Avi_Press) (Founder & CEO @ Scarf), June 13 2024. Page: https://www.conf42.com/Observability_2024_Avi_Press_billion_downloads_learnings
 
 Video: https://www.youtube.com/watch?v=pEt9llGhqLE
 
@@ -17,6 +17,10 @@ Walk away with actionable insights and best practices to optimize your open-sour
 - A lot of the downloads that you may have as an open source maintainer, they come from totally automated systems. One really standout piece of software is Pip, the Python package manager. We'd love to see more programs include this kind of very rich information in their user agents.
 
 - Most users will never download a second version once they get one. If you want to see fewer companies ditch open source licenses, the trend that we see is that you have all these companies that they kind of hit a wall with how much they can grow. Better analytics and better data, better observability, is crucial.
+
+## How to cite this talk
+
+Avi Press, "Open Source Success: Learnings from 1 Billion Downloads", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Avi_Press_billion_downloads_learnings
 
 ## Transcript
 

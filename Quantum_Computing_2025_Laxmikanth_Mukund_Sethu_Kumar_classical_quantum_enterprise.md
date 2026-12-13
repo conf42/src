@@ -1,6 +1,6 @@
 # Bridging Classical and Quantum: Preparing Enterprise Architecture for the Quantum Era
 
-A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Laxmikanth Mukund Sethu Kumar](https://www.conf42.com/speaker_Laxmikanth_Mukund_Sethu_Kumar) (Executive Director @ JPMorgan Chase). Page: https://www.conf42.com/Quantum_Computing_2025_Laxmikanth_Mukund_Sethu_Kumar_classical_quantum_enterprise
+A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Laxmikanth Mukund Sethu Kumar](https://www.conf42.com/speaker_Laxmikanth_Mukund_Sethu_Kumar) (Executive Director @ JPMorgan Chase), June 19 2025. Page: https://www.conf42.com/Quantum_Computing_2025_Laxmikanth_Mukund_Sethu_Kumar_classical_quantum_enterprise
 
 Video: https://www.youtube.com/watch?v=w2ehzwRRpvY
 
@@ -11,6 +11,10 @@ Quantum computing may not be production-ready for every enterprise use case just
 Rather than diving deep into quantum mechanics, this talk focuses on what real-world architects and engineering leaders can do today to future-proof their systems. Attendees will walk away with a clear understanding of how cloud-native principles can accelerate readiness, and why thinking about integration early matters just as much as the underlying quantum tech.
 
 Ideal for system architects, engineering leads, and technology strategists looking for a grounded, enterprise lens on the quantum shift.
+
+## How to cite this talk
+
+Laxmikanth Mukund Sethu Kumar, "Bridging Classical and Quantum: Preparing Enterprise Architecture for the Quantum Era", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Laxmikanth_Mukund_Sethu_Kumar_classical_quantum_enterprise
 
 ## Transcript
 

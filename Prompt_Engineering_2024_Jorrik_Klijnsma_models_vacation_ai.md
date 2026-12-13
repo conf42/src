@@ -1,12 +1,16 @@
 # A Large Language Model Took Me on Vacation
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Jorrik Klijnsma](https://www.conf42.com/speaker_Jorrik_Klijnsma) (Senior Front-end Engineer @ Sopra Steria). Page: https://www.conf42.com/Prompt_Engineering_2024_Jorrik_Klijnsma_models_vacation_ai
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Jorrik Klijnsma](https://www.conf42.com/speaker_Jorrik_Klijnsma) (Senior Front-end Engineer @ Sopra Steria), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Jorrik_Klijnsma_models_vacation_ai
 
 Video: https://www.youtube.com/watch?v=1gzfEGBO5yY
 
 ## Abstract
 
 Discover how AI vacation planning unlocks advanced prompting techniques for coding and problem-solving. Learn to master context, explore "Indirect Conversation," and elevate your AI interactions for smarter web applications and seamless user experiences.
+
+## How to cite this talk
+
+Jorrik Klijnsma, "A Large Language Model Took Me on Vacation", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Jorrik_Klijnsma_models_vacation_ai
 
 ## Transcript
 

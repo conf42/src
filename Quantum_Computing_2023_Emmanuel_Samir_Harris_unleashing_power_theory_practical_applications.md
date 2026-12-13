@@ -1,6 +1,6 @@
 # Unleashing the Power of Quantum Computing: From Theory to Practical Applications
 
-A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Emmanuel Samir Harris](https://www.conf42.com/speaker_Emmanuel_Samir_Harris) (Freelance Software Developer). Page: https://www.conf42.com/Quantum_Computing_2023_Emmanuel_Samir_Harris_unleashing_power_theory_practical_applications
+A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Emmanuel Samir Harris](https://www.conf42.com/speaker_Emmanuel_Samir_Harris) (Freelance Software Developer), June 29 2023. Page: https://www.conf42.com/Quantum_Computing_2023_Emmanuel_Samir_Harris_unleashing_power_theory_practical_applications
 
 Video: https://www.youtube.com/watch?v=tW4EX987tlM
 
@@ -35,6 +35,10 @@ Finally, we will showcase real-world use of cases and success stories, illustrat
 -  quantum computing represents a paradigm shift in computation. By harnessing the principles of quantum mechanics, we can unlock new frontiers in science, research, optimization, cryptography. However, realizing the full potential of quantum computing requires continuous research and collaboration.
 
 - In conclusion, quantum computing holds tremendous promise for solving complex problems. Its practical applications span diverse domain, including healthcare, finance, optimization, and cryptography. By embracing collaboration, research and innovation, we can unleash the transformative power of quantum computing.
+
+## How to cite this talk
+
+Emmanuel Samir Harris, "Unleashing the Power of Quantum Computing: From Theory to Practical Applications", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Emmanuel_Samir_Harris_unleashing_power_theory_practical_applications
 
 ## Transcript
 

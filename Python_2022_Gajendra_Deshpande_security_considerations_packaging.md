@@ -1,6 +1,6 @@
 # Security considerations in Python Packaging
 
-A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Gajendra Deshpande](https://www.conf42.com/speaker_Gajendra_Deshpande) (Founder & Managing Director @ Eyesec Cyber Security Solutions). Page: https://www.conf42.com/Python_2022_Gajendra_Deshpande_security_considerations_packaging
+A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Gajendra Deshpande](https://www.conf42.com/speaker_Gajendra_Deshpande) (Founder & Managing Director @ Eyesec Cyber Security Solutions), January 27 2022. Page: https://www.conf42.com/Python_2022_Gajendra_Deshpande_security_considerations_packaging
 
 Video: https://www.youtube.com/watch?v=CrY5GFS53fE
 
@@ -29,6 +29,10 @@ Outline
 - Bandit comes with several plugins which you can use depending on which kind of application you have written. The next is safety checks your installed dependencies for known security vulnerabilities. You can also run the safety command for testing purpose.
 
 - SafetyDB is a database of known security vulnerabilities in Python packages. Samgrep is an open source static analyzer. Follow secure coding principles while writing code. Use tools to check vulnerabilities before using them in your projects.
+
+## How to cite this talk
+
+Gajendra Deshpande, "Security considerations in Python Packaging", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Gajendra_Deshpande_security_considerations_packaging
 
 ## Transcript
 

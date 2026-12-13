@@ -1,12 +1,16 @@
 # Playwright In An Hour
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Gil Zilberfeld](https://www.conf42.com/speaker_Gil_Zilberfeld) (CTO & CEO @ TestinGil). Page: https://www.conf42.com/JavaScript_2024_Gil_Zilberfeld_26_playwright_automation_testing
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Gil Zilberfeld](https://www.conf42.com/speaker_Gil_Zilberfeld) (CTO & CEO @ TestinGil), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Gil_Zilberfeld_26_playwright_automation_testing
 
 Video: https://www.youtube.com/watch?v=xSNAITlEuXw
 
 ## Abstract
 
 The greatest web automation tool until the next one.
+
+## How to cite this talk
+
+Gil Zilberfeld, "Playwright In An Hour", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Gil_Zilberfeld_26_playwright_automation_testing
 
 ## Transcript
 

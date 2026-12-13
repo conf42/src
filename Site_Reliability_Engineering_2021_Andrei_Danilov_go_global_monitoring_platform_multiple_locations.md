@@ -1,6 +1,6 @@
 # Go global or go home! Monitoring your platform from multiple locations
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Andrei Danilov](https://www.conf42.com/speaker_Andrei_Danilov) (Platform Engineer @ Typeform). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Andrei_Danilov_go_global_monitoring_platform_multiple_locations
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Andrei Danilov](https://www.conf42.com/speaker_Andrei_Danilov) (Platform Engineer @ Typeform), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Andrei_Danilov_go_global_monitoring_platform_multiple_locations
 
 Video: https://www.youtube.com/watch?v=vKF08huEnrM
 
@@ -43,6 +43,10 @@ After the session you'll be able to:
 - If there is an availability problem in a specific world area, who should fix it? In an ideal DevOps environment it would be definitely the platform owning that particular part of your system. Starting small is better. A good practice here is to keep it simple.
 
 - As a scaling organization, you need to look at things differently. Check availability in different world areas today, but also from the perspective of near future. Choose a tool that can help you a bit more than just today. I like to hear what you love and hated about my session today.
+
+## How to cite this talk
+
+Andrei Danilov, "Go global or go home! Monitoring your platform from multiple locations", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Andrei_Danilov_go_global_monitoring_platform_multiple_locations
 
 ## Transcript
 

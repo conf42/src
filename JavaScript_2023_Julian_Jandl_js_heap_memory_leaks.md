@@ -1,6 +1,6 @@
 # Analyze the JS Heap and detect Memory Leaks
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Julian Jandl](https://www.conf42.com/speaker_Julian_Jandl) (Lead Performance Engineer, Trainer, Consultant @ Push-Based.io). Page: https://www.conf42.com/JavaScript_2023_Julian_Jandl_js_heap_memory_leaks
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Julian Jandl](https://www.conf42.com/speaker_Julian_Jandl) (Lead Performance Engineer, Trainer, Consultant @ Push-Based.io), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Julian_Jandl_js_heap_memory_leaks
 
 Video: https://www.youtube.com/watch?v=8c7c9_aa8fY
 
@@ -26,6 +26,10 @@ With this talk I will point out the theoretical concepts of javascripts memory c
 - Microsoft Edge browser added a new tool to their devtools called the detached elements tool. It is dramatically helping in finding memory leaks based off component oriented frameworks. By clicking this line of code we will go directly to the source where this click listener is coming from.
 
 - So let's go to our final demo for this. This is now the edge browser. And it looks like that we also leak Dom nodes. Let's transform our anonymous function into something we can afterwards destroy with the remove event listener. Afterwards let's check that the leaks are actually gone.
+
+## How to cite this talk
+
+Julian Jandl, "Analyze the JS Heap and detect Memory Leaks", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Julian_Jandl_js_heap_memory_leaks
 
 ## Transcript
 

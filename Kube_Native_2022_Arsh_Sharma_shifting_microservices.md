@@ -1,6 +1,6 @@
 # Did We Actually Make Developers Happy by Shifting to Microservices?
 
-A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Arsh Sharma](https://www.conf42.com/speaker_Arsh_Sharma) (Dev Experience @ Okteto). Page: https://www.conf42.com/Kube_Native_2022_Arsh_Sharma_shifting_microservices
+A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Arsh Sharma](https://www.conf42.com/speaker_Arsh_Sharma) (Dev Experience @ Okteto), October 20 2022. Page: https://www.conf42.com/Kube_Native_2022_Arsh_Sharma_shifting_microservices
 
 Video: https://www.youtube.com/watch?v=vi8EJ1vflf0
 
@@ -23,6 +23,10 @@ This talk will go into the details of these problems and analyze how they lead t
 - Cloud development environments first deploy your application to a Kubernetes cluster using these same manifests you deploy to production. With cloud dev environments you also get instantaneous feedback like you saw in the previous slide. These environments also provide a better developer experience for cloud native application developers.
 
 - I want to end this talk with a quote which I feel beautifully sums up whatever we have discussed. If everything is happening in the cloud, then why should your dev environments not be there too? Thank you so much for attending and I hope you have a great conference.
+
+## How to cite this talk
+
+Arsh Sharma, "Did We Actually Make Developers Happy by Shifting to Microservices?", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Arsh_Sharma_shifting_microservices
 
 ## Transcript
 

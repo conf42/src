@@ -1,6 +1,6 @@
 # How to set up reliable monitoring and alerts for cloud applications
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Israel Heringer](https://www.conf42.com/speaker_Israel_Heringer) (Software Engineer @ Meta). Page: https://www.conf42.com/Cloud_Native_2024_Israel_Heringer_reliable_monitoring_alerts
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Israel Heringer](https://www.conf42.com/speaker_Israel_Heringer) (Software Engineer @ Meta), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Israel_Heringer_reliable_monitoring_alerts
 
 Video: https://www.youtube.com/watch?v=BNhxxkNiUU8
 
@@ -23,6 +23,10 @@ Learn to ensure your cloud apps stay afloat! My talk covers everything you need 
 - How can we learn from failures? How can we investigate, make the right questions, and improve our system. This is the art of asking why problems happen. Every error, everything that happens that is significant enough to be a problem, should be investigated.
 
 - So to wrap up, we talked about metrics why we should select metrics. We looked at some examples what we should look how to set up use for visualizations. We talked about alerts, setting up good practices for alerts escalations. Some tips to investigate and improve failures. I hope it was good for you.
+
+## How to cite this talk
+
+Israel Heringer, "How to set up reliable monitoring and alerts for cloud applications", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Israel_Heringer_reliable_monitoring_alerts
 
 ## Transcript
 

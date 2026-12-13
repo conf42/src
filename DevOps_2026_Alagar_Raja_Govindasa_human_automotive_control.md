@@ -1,12 +1,16 @@
 # Human–AI Collaboration for Reliable Embedded Automotive Control Systems
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Alagar Raja Govindasa](https://www.conf42.com/speaker_Alagar_Raja_Govindasa) (Senior Manager - Electronics R&D @ Dorman Products Inc). Page: https://www.conf42.com/DevOps_2026_Alagar_Raja_Govindasa_human_automotive_control
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Alagar Raja Govindasa](https://www.conf42.com/speaker_Alagar_Raja_Govindasa) (Senior Manager - Electronics R&D @ Dorman Products Inc), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Alagar_Raja_Govindasa_human_automotive_control
 
 Video: https://www.youtube.com/watch?v=XUo5SdVL4Q0
 
 ## Abstract
 
 Discover how human–AI collaboration transforms embedded automotive control systems. Learn how shared intelligence, multimodal sensing, and real-time decision-making boost safety, reliability, and trust, shaping the next generation of adaptive, human-centered mobility.
+
+## How to cite this talk
+
+Alagar Raja Govindasa, "Human–AI Collaboration for Reliable Embedded Automotive Control Systems", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Alagar_Raja_Govindasa_human_automotive_control
 
 ## Transcript
 

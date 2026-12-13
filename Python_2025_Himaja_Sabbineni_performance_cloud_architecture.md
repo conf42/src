@@ -1,12 +1,16 @@
 # Maximizing Performance: Convergence of Cloud Architecture and API Integration in Modern Enterprises
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Himaja Sabbineni](https://www.conf42.com/speaker_Himaja_Sabbineni) (Senior Software Engineer @ Expedia Group). Page: https://www.conf42.com/Python_2025_Himaja_Sabbineni_performance_cloud_architecture
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Himaja Sabbineni](https://www.conf42.com/speaker_Himaja_Sabbineni) (Senior Software Engineer @ Expedia Group), February 6 2025. Page: https://www.conf42.com/Python_2025_Himaja_Sabbineni_performance_cloud_architecture
 
 Video: https://www.youtube.com/watch?v=5CZr9hIbrWY
 
 ## Abstract
 
 Discover how scalable cloud architectures and advanced APIs are transforming industries! Learn to handle massive workloads, cut costs by 30%, and enable real-time innovation. From e-commerce to streaming, gain actionable insights to optimize efficiency, boost performance
+
+## How to cite this talk
+
+Himaja Sabbineni, "Maximizing Performance: Convergence of Cloud Architecture and API Integration in Modern Enterprises", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Himaja_Sabbineni_performance_cloud_architecture
 
 ## Transcript
 

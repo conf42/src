@@ -1,12 +1,16 @@
 # AI with JS: The Future is on the Browser
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Danielle Maxwell](https://www.conf42.com/speaker_Danielle_Maxwell) (Junior Distributed Systems Engineer @ Rotational Labs). Page: https://www.conf42.com/JavaScript_2024_Danielle_Maxwell_19_ai_browser
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Danielle Maxwell](https://www.conf42.com/speaker_Danielle_Maxwell) (Junior Distributed Systems Engineer @ Rotational Labs), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Danielle_Maxwell_19_ai_browser
 
 Video: https://www.youtube.com/watch?v=nqRYT-FR0W4
 
 ## Abstract
 
 JavaScript programmers don't have to learn Python for machine learning. Learn how to use libraries like Transformers.js and TensorFlow.js in the browser to develop a wide range of AI applications.
+
+## How to cite this talk
+
+Danielle Maxwell, "AI with JS: The Future is on the Browser", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Danielle_Maxwell_19_ai_browser
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Platform Engineering: Why and How to start
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Serg Hospodarets](https://www.conf42.com/speaker_Serg_Hospodarets) (Global Head of Engineering @ William Hill). Page: https://www.conf42.com/DevOps_2023_Serg_Hospodarets_platform_engineering
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Serg Hospodarets](https://www.conf42.com/speaker_Serg_Hospodarets) (Global Head of Engineering @ William Hill), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Serg_Hospodarets_platform_engineering
 
 Video: https://www.youtube.com/watch?v=g_gHnBcdov8
 
@@ -35,6 +35,10 @@ Picking the right tooling, foster the culture, solution and approaches is comple
 - Treat your platform as a product as soon as possible. You need to deliver business value business. Make sure that you solving the business problem. From the top down you have ability to enable bottom up. Deliver this to all your customers internal and external.
 
 - The best day to start is always today. Make sure that you start in your journey. It will really take thousand miles, but you will get to your mountain. Good luck. Now do it.
+
+## How to cite this talk
+
+Serg Hospodarets, "Platform Engineering: Why and How to start", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Serg_Hospodarets_platform_engineering
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Run Fast! Catch Performance Regressions in Python
 
-A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Everett Pompeii](https://www.conf42.com/speaker_Everett_Pompeii) (Founder & Maintainer @ Bencher). Page: https://www.conf42.com/Python_2023_Everett_Pompeii_catch_performance_regressions
+A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Everett Pompeii](https://www.conf42.com/speaker_Everett_Pompeii) (Founder & Maintainer @ Bencher), March 9 2023. Page: https://www.conf42.com/Python_2023_Everett_Pompeii_catch_performance_regressions
 
 Video: https://www.youtube.com/watch?v=smbrrBTAMVg
 
@@ -17,6 +17,10 @@ For the same reasons that unit tests are run in CI to prevent feature regression
 - Pytest benchmark is a very popular benchmarking suite within the Python ecosystem. We're going to be working with Pytest benchmarks here because it works and integrates so well with Python. A little note on micro versus macro benchmarks.
 
 - It would be great to be able to catch your performance regressions before they make it to production and impact your customers. In CI, continuous benchmarking is the thing that we're going to talk about next. How does this happen?
+
+## How to cite this talk
+
+Everett Pompeii, "Run Fast! Catch Performance Regressions in Python", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Everett_Pompeii_catch_performance_regressions
 
 ## Transcript
 

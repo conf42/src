@@ -1,12 +1,16 @@
 # DevOps Excellence in Healthcare: Orchestrating a Large-Scale CRM Implementation that Slashed Response Times by 83%
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Anirudh Peri](https://www.conf42.com/speaker_Anirudh_Peri) (Director GTM Applications @ Lookout). Page: https://www.conf42.com/DevOps_2025_Anirudh_Peri_healthcare_crm_devops
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Anirudh Peri](https://www.conf42.com/speaker_Anirudh_Peri) (Director GTM Applications @ Lookout), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Anirudh_Peri_healthcare_crm_devops
 
 Video: https://www.youtube.com/watch?v=G88aVztY-Ho
 
 ## Abstract
 
 Discover how our team revolutionized healthcare delivery through DevOps excellence, achieving 83% faster response times and zero downtime. Learn battle-tested strategies for large-scale CRM deployment, automated compliance, and seamless scaling that handled 200% more users
+
+## How to cite this talk
+
+Anirudh Peri, "DevOps Excellence in Healthcare: Orchestrating a Large-Scale CRM Implementation that Slashed Response Times by 83%", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Anirudh_Peri_healthcare_crm_devops
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Scaling Financial Decision Systems with Go: Building High-Performance FinTech Infrastructure in the Cloud
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Deepu Komati](https://www.conf42.com/speaker_Deepu_Komati) (Lead Engineer @ PenFed Credit Union). Page: https://www.conf42.com/Golang_2025_Deepu_Komati_fintech_cloud_infrastructure
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Deepu Komati](https://www.conf42.com/speaker_Deepu_Komati) (Lead Engineer @ PenFed Credit Union), April 3 2025. Page: https://www.conf42.com/Golang_2025_Deepu_Komati_fintech_cloud_infrastructure
 
 Video: https://www.youtube.com/watch?v=6RhpopNOzOc
 
 ## Abstract
 
 Discover how Go is revolutionizing FinTech! Learn to build cloud-native financial systems that process millions of transactions with minimal latency. Real-world implementations that slash costs while enhancing security, scalability, and developer productivity—all powered by Go.
+
+## How to cite this talk
+
+Deepu Komati, "Scaling Financial Decision Systems with Go: Building High-Performance FinTech Infrastructure in the Cloud", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Deepu_Komati_fintech_cloud_infrastructure
 
 ## Transcript
 

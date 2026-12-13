@@ -1,6 +1,6 @@
 # Terraform Practices - The Good, the Bad and the Ugly
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Hila Fish](https://www.conf42.com/speaker_Hila_Fish) (Senior DevOps Engineer @ Wix). Page: https://www.conf42.com/Cloud_Native_2022_Hila_Fish_terraform_practices
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Hila Fish](https://www.conf42.com/speaker_Hila_Fish) (Senior DevOps Engineer @ Wix), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Hila_Fish_terraform_practices
 
 Video: https://www.youtube.com/watch?v=xGYPbrbHBls
 
@@ -39,6 +39,10 @@ In this talk, I’ll cover the good, the bad, and the ugly when it comes to Terr
 - Don't use telephone in an ad hoc mindset. Plan for your future needs. Planning ahead will allow you to enable others on their terraform journey. Even if you're a startup, you should still think about scales.
 
 - Thank you so much for listening. I want to do a quick shout out for some people from Wix that helped with the visuals of the presentation. If you want to approach me on LinkedIn or Twitter or mail and consult about telephone or other sre aspects I would be more than happy to help.
+
+## How to cite this talk
+
+Hila Fish, "Terraform Practices - The Good, the Bad and the Ugly", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Hila_Fish_terraform_practices
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Securing the AI Stack: From Models to Agents to Infrastructure
 
-A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Kriti Faujdar](https://www.conf42.com/speaker_Kriti_Faujdar) (Lead Product Manager @ Yelp). Page: https://www.conf42.com/MLOps_2026_Kriti_Faujdar_securing_agents_infrastructure
+A talk at [Conf42 MLOps 2026](https://www.conf42.com/mlops2026) by [Kriti Faujdar](https://www.conf42.com/speaker_Kriti_Faujdar) (Lead Product Manager @ Yelp), November 19 2026. Page: https://www.conf42.com/MLOps_2026_Kriti_Faujdar_securing_agents_infrastructure
 
 Video: https://www.youtube.com/watch?v=JszwgMFH1g4
 
@@ -18,6 +18,10 @@ In this lightning talk, I'll give you that map: a four-layer defense-in-depth fr
 Every layer has holes, but stacked together they leave no straight path from attacker to impact.
 
 You'll leave with a 16-question checklist, four per layer, that you can run against your own pipeline this sprint.
+
+## How to cite this talk
+
+Kriti Faujdar, "Securing the AI Stack: From Models to Agents to Infrastructure", Conf42 MLOps 2026, November 19 2026. https://www.conf42.com/MLOps_2026_Kriti_Faujdar_securing_agents_infrastructure
 
 ## Transcript
 

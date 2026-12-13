@@ -1,12 +1,16 @@
 # Harnessing AI & LLMs for Next-Gen Digital Payment Security: Fraud Detection, Predictive Analytics, and Quantum-Resistant Innovations
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Sandeep Katuri](https://www.conf42.com/speaker_Sandeep_Katuri) (Lead React Developer). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Sandeep_Katuri_security_payment_fraud
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Sandeep Katuri](https://www.conf42.com/speaker_Sandeep_Katuri) (Lead React Developer), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Sandeep_Katuri_security_payment_fraud
 
 Video: https://www.youtube.com/watch?v=FxxVUXeQWOU
 
 ## Abstract
 
 AI & LLMs are redefining digital payment security! With fraud losses hitting $48B by 2025, discover how LLMs, deep learning, and predictive analytics are stopping fraud in real time, slashing chargebacks by 40%, and pioneering quantum-secure encryption.
+
+## How to cite this talk
+
+Sandeep Katuri, "Harnessing AI & LLMs for Next-Gen Digital Payment Security: Fraud Detection, Predictive Analytics, and Quantum-Resistant Innovations", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Sandeep_Katuri_security_payment_fraud
 
 ## Transcript
 

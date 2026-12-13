@@ -1,6 +1,6 @@
 # Real-Time Payments for Database DevOps: Scalable, Secure Systems
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Priyatham Nagaiya Seenu Naidu](https://www.conf42.com/speaker_Priyatham_Nagaiya_Seenu_Naidu) (Lead Software Engineer @ Mastercard). Page: https://www.conf42.com/Database_DevOps_2026_Priyatham_Nagaiya_Seenu_Naidu_kafka_pipelines_clusters
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Priyatham Nagaiya Seenu Naidu](https://www.conf42.com/speaker_Priyatham_Nagaiya_Seenu_Naidu) (Lead Software Engineer @ Mastercard), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Priyatham_Nagaiya_Seenu_Naidu_kafka_pipelines_clusters
 
 Video: https://www.youtube.com/watch?v=d02Iz4nQV8s
 
@@ -15,6 +15,10 @@ We also analyze infrastructure patterns such as microservices, Kubernetes orches
 From a DevOps perspective, we cover observability, zero-trust security, and AI-driven monitoring for fraud detection and anomaly detection within strict latency constraints, while aligning with standards like PCI DSS and PSD2.
 
 Finally, we address key challenges in database DevOps for payments: achieving ultra-low latency, maintaining strong consistency in distributed systems, and scaling reliably under unpredictable demand—offering practical insights into building resilient, data-intensive financial platforms.
+
+## How to cite this talk
+
+Priyatham Nagaiya Seenu Naidu, "Real-Time Payments for Database DevOps: Scalable, Secure Systems", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Priyatham_Nagaiya_Seenu_Naidu_kafka_pipelines_clusters
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Harnessing Machine Learning to Combat E-commerce Fraud: Real-time Detection, Advanced Feature Engineering, and Scalable Systems
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Surendra Lakkaraju](https://www.conf42.com/speaker_Surendra_Lakkaraju) (Senior Software Development Engineer @ Amazon). Page: https://www.conf42.com/Machine_Learning_2025_Surendra_Lakkaraju_ecommerce_fraud
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Surendra Lakkaraju](https://www.conf42.com/speaker_Surendra_Lakkaraju) (Senior Software Development Engineer @ Amazon), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Surendra_Lakkaraju_ecommerce_fraud
 
 Video: https://www.youtube.com/watch?v=q95G2WkwEv4
 
@@ -11,6 +11,10 @@ Traditional rule-based systems now average a 71.4% detection rate with a 28.7% f
 We delve into cutting-edge supervised models like Random Forests and Gradient Boosting Machines, which deliver up to 96.2% precision while maintaining sub-70 millisecond inference times across 127,000 concurrent sessions. Unsupervised approaches like Isolation Forests and Autoencoders complement these models by detecting 26.8% previously unknown fraud patterns with real-time adaptability.
 Advanced feature engineering across temporal (achieving 94.8% timing anomaly detection), network (with 95.2% accuracy in fraud ring detection), and behavioral domains (distinguishing bots with 93.8% accuracy) has further revolutionized fraud prevention.
 Scalability remains paramount—optimized distributed systems now handle 2.7 million transactions per minute with 99.992% uptime, achieving consistent sub-150 millisecond decision times. Moreover, hybrid systems integrating ML with rule-based logic have elevated detection accuracies to 97.4%, while smart manual review systems have improved reviewer efficiency by 57.2%.
+
+## How to cite this talk
+
+Surendra Lakkaraju, "Harnessing Machine Learning to Combat E-commerce Fraud: Real-time Detection, Advanced Feature Engineering, and Scalable Systems", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Surendra_Lakkaraju_ecommerce_fraud
 
 ## Transcript
 

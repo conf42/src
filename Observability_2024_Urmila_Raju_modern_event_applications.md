@@ -1,6 +1,6 @@
 # Observability for Modern Event Driven Applications
 
-A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Urmila Raju](https://www.conf42.com/speaker_Urmila_Raju) (Senior Solutions Architect @ AWS). Page: https://www.conf42.com/Observability_2024_Urmila_Raju_modern_event_applications
+A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Urmila Raju](https://www.conf42.com/speaker_Urmila_Raju) (Senior Solutions Architect @ AWS), June 13 2024. Page: https://www.conf42.com/Observability_2024_Urmila_Raju_modern_event_applications
 
 Video: https://www.youtube.com/watch?v=LM4osBlokfk
 
@@ -31,6 +31,10 @@ Adopting Event-driven architecture helps to build agile modern applications. How
 - Cloudwatch service lens is a single pane of glass which is going to help you to drill into your observability telemetry data. These best practices is not just for EDA, but for any application where you want to get started.
 
 - The next is tool selection. So choose the right tool for the job. Observability needs to be an internal process that everyone agrees on. As and when your application grows, your maturity model is going to grow. So that is my eight step process towards the best practices of observability.
+
+## How to cite this talk
+
+Urmila Raju, "Observability for Modern Event Driven Applications", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Urmila_Raju_modern_event_applications
 
 ## Transcript
 

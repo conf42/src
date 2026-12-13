@@ -1,6 +1,6 @@
 # Building applications in the Cloud using Go and the AWS CDK
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Vincent Lesierse](https://www.conf42.com/speaker_Vincent_Lesierse) (Solutions Architect @ AWS). Page: https://www.conf42.com/Golang_2021_Vincent_Lesierse_building_applications_cloud_AWS_CDK
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Vincent Lesierse](https://www.conf42.com/speaker_Vincent_Lesierse) (Solutions Architect @ AWS), June 24 2021. Page: https://www.conf42.com/Golang_2021_Vincent_Lesierse_building_applications_cloud_AWS_CDK
 
 Video: https://www.youtube.com/watch?v=Y8EbPFNdwxU
 
@@ -21,6 +21,10 @@ We will show practical examples of how this CDK can help you build your Go appli
 - Let's take a look at how we can deploy our own go application using CDk on AWS. We're going to deploy something like a URL shortener which has been written in go and will be deployed as a lambda function. And we can actually look at this output by using this sync command.
 
 - Using CDK, we can create a simple go application on AWS. We need to create a dynamodb table and a Lambda function. We also need an API gateway to proxy requests to our application. With CDK there are some convenient methods for you to help.
+
+## How to cite this talk
+
+Vincent Lesierse, "Building applications in the Cloud using Go and the AWS CDK", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Vincent_Lesierse_building_applications_cloud_AWS_CDK
 
 ## Transcript
 

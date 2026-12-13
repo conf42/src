@@ -1,6 +1,6 @@
 # Open Policy Agent as a Control Engine
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [David Melamed](https://www.conf42.com/speaker_David_Melamed) (Co-Founder & CTO @ Jit). Page: https://www.conf42.com/Cloud_Native_2022_David_Melamed_open_policy_agent_control_engine
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [David Melamed](https://www.conf42.com/speaker_David_Melamed) (Co-Founder & CTO @ Jit), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_David_Melamed_open_policy_agent_control_engine
 
 Video: https://www.youtube.com/watch?v=UPyOCjyT7Qs
 
@@ -19,6 +19,10 @@ In this talk we will focus on four critical security controls that will be integ
 - Open policy agent is a cloud native open source policy engine. Can be used for a high variety of services like API gateway, message brokers, kubernetes, API server and CI CD pipelines. Offloads policy decision making from your application. Main use case for OPA are authorization, SSH, access, admission control and data filtering.
 
 - The SAS tool will detect secrets in a serverless Yaml file. The other will make sure that if we have an AWS access token we'll actually fail the PR. Let's put these policies in action by deploying an application locally.
+
+## How to cite this talk
+
+David Melamed, "Open Policy Agent as a Control Engine", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_David_Melamed_open_policy_agent_control_engine
 
 ## Transcript
 

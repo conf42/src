@@ -1,12 +1,16 @@
 # A Comprehensive Approach to Cloud Security Posture Management: Integrating Infrastructure as Code, AI-Driven Monitoring, and Reactive Security
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Santosh Bompally](https://www.conf42.com/speaker_Santosh_Bompally) (Cloud Security Engineering Team Lead @ Humana). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Santosh_Bompally_comprehensive_approach_cloud
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Santosh Bompally](https://www.conf42.com/speaker_Santosh_Bompally) (Cloud Security Engineering Team Lead @ Humana), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Santosh_Bompally_comprehensive_approach_cloud
 
 Video: https://www.youtube.com/watch?v=EjX9yS2sxgM
 
 ## Abstract
 
 Unlock the secrets to a resilient cloud security posture! Learn how to leverage Infrastructure as Code, AI-driven monitoring, and reactive security to prevent vulnerabilities and automate compliance. Gain practical insights and actionable strategies to protect your cloud environment
+
+## How to cite this talk
+
+Santosh Bompally, "A Comprehensive Approach to Cloud Security Posture Management: Integrating Infrastructure as Code, AI-Driven Monitoring, and Reactive Security", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Santosh_Bompally_comprehensive_approach_cloud
 
 ## Transcript
 

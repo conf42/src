@@ -1,12 +1,16 @@
 # Rust-Based AI-Driven Carbon-Aware Kubernetes Scheduling for Sustainable Cloud Infrastructure
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Bandhavi Sakhamuri](https://www.conf42.com/speaker_Bandhavi_Sakhamuri) (Senior Site Reliability Engineer @ Solarwinds). Page: https://www.conf42.com/Rustlang_2025_Bandhavi_Sakhamuri_cloud_ai_rust
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Bandhavi Sakhamuri](https://www.conf42.com/speaker_Bandhavi_Sakhamuri) (Senior Site Reliability Engineer @ Solarwinds), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Bandhavi_Sakhamuri_cloud_ai_rust
 
 Video: https://www.youtube.com/watch?v=DcOwzf6QfKc
 
 ## Abstract
 
 Revolutionary Rust-powered AI transforms Kubernetes into an eco-warrior! Our framework slashes data center carbon emissions by 40% while boosting performance. Real-time carbon-aware scheduling meets blazing-fast Rust implementation. Save the planet AND your cloud costs!
+
+## How to cite this talk
+
+Bandhavi Sakhamuri, "Rust-Based AI-Driven Carbon-Aware Kubernetes Scheduling for Sustainable Cloud Infrastructure", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Bandhavi_Sakhamuri_cloud_ai_rust
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Let's build a 0-cost invite-only website with Next.js and Airtable!
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Luciano Mammino](https://www.conf42.com/speaker_Luciano_Mammino) (Senior Architect @ fourTheorem). Page: https://www.conf42.com/JavaScript_2022_Luciano_Mammino_0cost_website_nextjs_airtable
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Luciano Mammino](https://www.conf42.com/speaker_Luciano_Mammino) (Senior Architect @ fourTheorem), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Luciano_Mammino_0cost_website_nextjs_airtable
 
 Video: https://www.youtube.com/watch?v=soHRQVeZTDI
 
@@ -33,6 +33,10 @@ Imagine you are hosting a private event and you want to create a website to invi
 - Most of the information that we have in our website is effectively going to be compiled inside the client side javascript that then eventually is made available by the browser. Even if a user doesn't have an invite code, they can actually look into that and extrapolate some sensitive information. How can we avoid that?
 
 - Airtable is a case study for a quick and easy and cheap solution that you can use if you need to build an invite only website. The takeaway here is just take some of the lessons and then try to apply them to your code base. If you have any questions feel free to reach out to me.
+
+## How to cite this talk
+
+Luciano Mammino, "Let's build a 0-cost invite-only website with Next.js and Airtable!", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Luciano_Mammino_0cost_website_nextjs_airtable
 
 ## Transcript
 

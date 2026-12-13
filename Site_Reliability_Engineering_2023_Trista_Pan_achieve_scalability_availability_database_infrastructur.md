@@ -1,6 +1,6 @@
 # How to achieve the scalability, high availability, and elastic ability of your database infrastructure on Kubernetes
 
-A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Trista Pan](https://www.conf42.com/speaker_Trista_Pan) (Co-founder & CTO @ SphereEx). Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Trista_Pan_achieve_scalability_availability_database_infrastructur
+A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Trista Pan](https://www.conf42.com/speaker_Trista_Pan) (Co-founder & CTO @ SphereEx), May 4 2023. Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Trista_Pan_achieve_scalability_availability_database_infrastructur
 
 Video: https://www.youtube.com/watch?v=ITLrpJzicPo
 
@@ -21,6 +21,10 @@ This topic will present a solution to distribute your database clusters and make
 - Today I want to give a new idea about your databases architecture. This solution can help you leverage your existing databases. Can upgrade your current monolithic database infrastructure to become distributed one. And also give you some out of the box deployment way.
 
 - Sharding Sophia provides two clients for you to choose. For your Golong or rust or other language development language applications, you can choose the short and Sophia proxy. NAS part I need to introduce the out of the box deployment, especially on Kubernetes sharding Sophia on cloud.
+
+## How to cite this talk
+
+Trista Pan, "How to achieve the scalability, high availability, and elastic ability of your database infrastructure on Kubernetes", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Trista_Pan_achieve_scalability_availability_database_infrastructur
 
 ## Transcript
 

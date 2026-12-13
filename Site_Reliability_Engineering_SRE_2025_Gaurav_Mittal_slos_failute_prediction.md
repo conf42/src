@@ -1,12 +1,16 @@
 # Beyond SLOs: Proactive Failure Prediction Through Anomaly Detection
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Gaurav Mittal](https://www.conf42.com/speaker_Gaurav_Mittal) (Software Development Engineer @ Nordstrom). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Gaurav_Mittal_slos_failute_prediction
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Gaurav Mittal](https://www.conf42.com/speaker_Gaurav_Mittal) (Software Development Engineer @ Nordstrom), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Gaurav_Mittal_slos_failute_prediction
 
 Video: https://www.youtube.com/watch?v=sQgy-bZQOWE
 
 ## Abstract
 
 Learn how to shift from reactive monitoring to proactive prediction. Dive into the world of anomaly detection and find signals hidden in your data before they become outages.
+
+## How to cite this talk
+
+Gaurav Mittal, "Beyond SLOs: Proactive Failure Prediction Through Anomaly Detection", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Gaurav_Mittal_slos_failute_prediction
 
 ## Transcript
 

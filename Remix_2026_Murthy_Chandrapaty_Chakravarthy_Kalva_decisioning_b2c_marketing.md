@@ -1,6 +1,6 @@
 # Beyond Send-Time Optimization: From Prediction to AI-Driven Decisioning in B2C Marketing
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Murthy Chandrapaty](https://www.conf42.com/speaker_Murthy_Chandrapaty) (Principal Engineer, Architect @ Adobe) and [Chakravarthy Kalva](https://www.conf42.com/speaker_Chakravarthy_Kalva) (Senior Product Manager @ Adobe). Page: https://www.conf42.com/Remix_2026_Murthy_Chandrapaty_Chakravarthy_Kalva_decisioning_b2c_marketing
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Murthy Chandrapaty](https://www.conf42.com/speaker_Murthy_Chandrapaty) (Principal Engineer, Architect @ Adobe) and [Chakravarthy Kalva](https://www.conf42.com/speaker_Chakravarthy_Kalva) (Senior Product Manager @ Adobe), August 20 2026. Page: https://www.conf42.com/Remix_2026_Murthy_Chandrapaty_Chakravarthy_Kalva_decisioning_b2c_marketing
 
 Video: https://www.youtube.com/watch?v=KYXzvCGlfSM
 
@@ -9,6 +9,10 @@ Video: https://www.youtube.com/watch?v=KYXzvCGlfSM
 Send-time optimization has traditionally been treated as a prediction problem—using historical data to determine when customers are most likely to engage. While effective in simpler environments, this approach falls short in today’s B2C landscape, where customers receive multiple messages across channels, campaigns compete for attention, and engagement is constrained by fatigue, regulations, and business priorities. In this context, selecting the “best” send time is no longer just a modeling task, but a decision-making challenge.
 
 This session reframes send-time optimization as an AI-driven decision system that combines machine learning and artificial intelligence in complementary ways. Machine learning provides predictive signals such as engagement likelihood and time-based patterns, while AI adds reasoning, orchestration, and goal awareness—resolving tradeoffs between urgency, relevance, frequency, and customer experience in real time.
+
+## How to cite this talk
+
+Murthy Chandrapaty and Chakravarthy Kalva, "Beyond Send-Time Optimization: From Prediction to AI-Driven Decisioning in B2C Marketing", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Murthy_Chandrapaty_Chakravarthy_Kalva_decisioning_b2c_marketing
 
 ## Transcript
 

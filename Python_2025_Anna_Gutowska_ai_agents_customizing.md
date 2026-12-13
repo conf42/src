@@ -1,12 +1,16 @@
 # AI Agents: Customizing AI to Your Needs
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Anna Gutowska](https://www.conf42.com/speaker_Anna_Gutowska) (Data Scientist, Developer Advocacy @ IBM). Page: https://www.conf42.com/Python_2025_Anna_Gutowska_ai_agents_customizing
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Anna Gutowska](https://www.conf42.com/speaker_Anna_Gutowska) (Data Scientist, Developer Advocacy @ IBM), February 6 2025. Page: https://www.conf42.com/Python_2025_Anna_Gutowska_ai_agents_customizing
 
 Video: https://www.youtube.com/watch?v=NQl2tRTrY1Y
 
 ## Abstract
 
 What if we could leverage the advanced NLP techniques of LLMs to complete complex tasks that require up-to-date information, planning, and external tools? How can developers automate and scale these complex multi-step workflows? One effective solution is to leverage custom tools.
+
+## How to cite this talk
+
+Anna Gutowska, "AI Agents: Customizing AI to Your Needs", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Anna_Gutowska_ai_agents_customizing
 
 ## Transcript
 

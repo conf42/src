@@ -1,12 +1,16 @@
 # Transforming Supply Chain Performance Through Digital Twin Technology, Advanced Route Optimization & Rust-Powered Infrastructure
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Shikha Duttyal](https://www.conf42.com/speaker_Shikha_Duttyal) (Supply Chain Solutions, Program Manager @ Meta). Page: https://www.conf42.com/Rustlang_2025_Shikha_Duttyal_ml_ai_rust
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Shikha Duttyal](https://www.conf42.com/speaker_Shikha_Duttyal) (Supply Chain Solutions, Program Manager @ Meta), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Shikha_Duttyal_ml_ai_rust
 
 Video: https://www.youtube.com/watch?v=p2uT7ED2N3o
 
 ## Abstract
 
 Discover how digital twins + Rust are slashing supply chain costs by 40% & cutting disruptions 70%! See live demos of microsecond IoT processing, quantum-enhanced routing & ML prediction achieving 95% accuracy. Transform your operations with battle-tested strategies delivering ROI in months
+
+## How to cite this talk
+
+Shikha Duttyal, "Transforming Supply Chain Performance Through Digital Twin Technology, Advanced Route Optimization & Rust-Powered Infrastructure", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Shikha_Duttyal_ml_ai_rust
 
 ## Transcript
 

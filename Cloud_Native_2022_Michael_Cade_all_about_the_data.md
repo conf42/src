@@ -1,6 +1,6 @@
 # It's all about the Data
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Michael Cade](https://www.conf42.com/speaker_Michael_Cade) (Senior Global Technologist @ kasten by Veeam). Page: https://www.conf42.com/Cloud_Native_2022_Michael_Cade_all_about_the_data
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Michael Cade](https://www.conf42.com/speaker_Michael_Cade) (Senior Global Technologist @ kasten by Veeam), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Michael_Cade_all_about_the_data
 
 Video: https://www.youtube.com/watch?v=vA5KtImbLkw
 
@@ -27,6 +27,10 @@ If we have time, we can also touch on the ability to add this to your continuous
 - Using config maps and secrets, we can marry up the Kubernetes cluster with RDS. This gives our node JS application access to that database. We can then use that data to recover from like we saw in the previous demo. There's a freedom of choice when it comes to where you want to run your workload.
 
 - I think another misconception is around that stateful workloads within Kubernetes are the only ones that need to be protected. Many of the different applications that you maybe consider to be a stateless workload still have some sort of data that you would still like to retain. And finally how to get hands on with casting k ten.
+
+## How to cite this talk
+
+Michael Cade, "It's all about the Data", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Michael_Cade_all_about_the_data
 
 ## Transcript
 

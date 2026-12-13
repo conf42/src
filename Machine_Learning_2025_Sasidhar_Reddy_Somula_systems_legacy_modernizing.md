@@ -1,12 +1,16 @@
 # Modernizing Legacy Systems: Achieving Innovation and Stability for Future-Ready Enterprises
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sasidhar Reddy Somula](https://www.conf42.com/speaker_Sasidhar_Reddy_Somula) (Technology Architect/ Application Development Manger @ Accenture). Page: https://www.conf42.com/Machine_Learning_2025_Sasidhar_Reddy_Somula_systems_legacy_modernizing
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sasidhar Reddy Somula](https://www.conf42.com/speaker_Sasidhar_Reddy_Somula) (Technology Architect/ Application Development Manger @ Accenture), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Sasidhar_Reddy_Somula_systems_legacy_modernizing
 
 Video: https://www.youtube.com/watch?v=8I7ChAZgC0k
 
 ## Abstract
 
 Unlock the future of digital transformation! Learn how to modernize legacy systems, cut operational costs by 30%, boost system performance by 60%, and leverage AI and cloud technologies to stay competitive. Discover proven strategies for balancing innovation with reliability in this must-see session
+
+## How to cite this talk
+
+Sasidhar Reddy Somula, "Modernizing Legacy Systems: Achieving Innovation and Stability for Future-Ready Enterprises", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sasidhar_Reddy_Somula_systems_legacy_modernizing
 
 ## Transcript
 

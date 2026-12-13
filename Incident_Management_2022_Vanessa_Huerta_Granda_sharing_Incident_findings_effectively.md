@@ -1,6 +1,6 @@
 # One more step in Learning from Incidents: Sharing incident findings effectively
 
-A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Vanessa Huerta Granda](https://www.conf42.com/speaker_Vanessa_Huerta_Granda) (Solutions Engineer @ Jeli.io). Page: https://www.conf42.com/Incident_Management_2022_Vanessa_Huerta_Granda_sharing_Incident_findings_effectively
+A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Vanessa Huerta Granda](https://www.conf42.com/speaker_Vanessa_Huerta_Granda) (Solutions Engineer @ Jeli.io), September 29 2022. Page: https://www.conf42.com/Incident_Management_2022_Vanessa_Huerta_Granda_sharing_Incident_findings_effectively
 
 Video: https://www.youtube.com/watch?v=4MiJG3IPyWI
 
@@ -32,6 +32,10 @@ Throughout this talk I will give an overview of why sharing matters and go deep 
 - The report is focused on telling the bigger story of what happened. The abstract is your incidents elevator pitch. The next format is to share a recording of the actual review call. Finally, a weekly update consists of all the incidents that were analyzed that week.
 
 - When it comes to incidents, I'm a fan of focusing on learning rather than having a post mortem that then becomes an action steps factory. The difference between this and an action item factory is that you're giving yourself and other folks the time to truly understand the learnings.
+
+## How to cite this talk
+
+Vanessa Huerta Granda, "One more step in Learning from Incidents: Sharing incident findings effectively", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Vanessa_Huerta_Granda_sharing_Incident_findings_effectively
 
 ## Transcript
 

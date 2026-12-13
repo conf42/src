@@ -1,12 +1,16 @@
 # Harnessing JavaScript for the Future of Healthcare IT: Emerging Technologies Transforming Patient Care
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [VijayaAshwin Jagadeesan](https://www.conf42.com/speaker_VijayaAshwin_Jagadeesan) (Technical Architect). Page: https://www.conf42.com/JavaScript_2024_VijayaAshwin_Jagadeesan_72_healthcareit_emergingtechnologies
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [VijayaAshwin Jagadeesan](https://www.conf42.com/speaker_VijayaAshwin_Jagadeesan) (Technical Architect), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_VijayaAshwin_Jagadeesan_72_healthcareit_emergingtechnologies
 
 Video: https://www.youtube.com/watch?v=JS2ZR_1gf24
 
 ## Abstract
 
 Unlock the future of healthcare IT with JavaScript! Discover how AI, machine learning, and data analytics powered by JavaScript are transforming patient care and operational efficiency. Learn actionable strategies to optimize outcomes, integrate legacy systems
+
+## How to cite this talk
+
+VijayaAshwin Jagadeesan, "Harnessing JavaScript for the Future of Healthcare IT: Emerging Technologies Transforming Patient Care", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_VijayaAshwin_Jagadeesan_72_healthcareit_emergingtechnologies
 
 ## Transcript
 

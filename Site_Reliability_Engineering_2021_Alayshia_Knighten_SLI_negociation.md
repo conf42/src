@@ -1,6 +1,6 @@
 # SLI Negotiation Tactics for Engineers
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Alayshia Knighten](https://www.conf42.com/speaker_Alayshia_Knighten) (Team Lead, Onboarding Engineering @ Honeycomb.io). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Alayshia_Knighten_SLI_negociation
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Alayshia Knighten](https://www.conf42.com/speaker_Alayshia_Knighten) (Team Lead, Onboarding Engineering @ Honeycomb.io), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Alayshia_Knighten_SLI_negociation
 
 Video: https://www.youtube.com/watch?v=PHZuGN-sEAo
 
@@ -27,6 +27,10 @@ In this session, I will review different strategies to identify human burnout ve
 - The next thing I want to talk about is calibrating no meeting Wednesdays. This is the time to think about yourself and fine tune that me factor myself. Being healthy for yourself also requires those around you to be healthy as well. Nudge your friends.
 
 - There are many ingredients in the me factor that define a person. Use your experiences and feedback to add a little salt to your recipe. Check yourself before you break yourself. Life is hard but challenging and rewarding. Let's make sure we're all surviving.
+
+## How to cite this talk
+
+Alayshia Knighten, "SLI Negotiation Tactics for Engineers", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Alayshia_Knighten_SLI_negociation
 
 ## Transcript
 

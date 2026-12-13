@@ -1,6 +1,6 @@
 # Keeping Databases Always Available: Active-Active DNS Strategies for DevOps and Failover
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Surya Lankalapalli](https://www.conf42.com/speaker_Surya_Lankalapalli) (Principal Software Engineer @ Microsoft). Page: https://www.conf42.com/Database_DevOps_2026_Surya_Lankalapalli_telemetry_analytics_delivery
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Surya Lankalapalli](https://www.conf42.com/speaker_Surya_Lankalapalli) (Principal Software Engineer @ Microsoft), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Surya_Lankalapalli_telemetry_analytics_delivery
 
 Video: https://www.youtube.com/watch?v=9r11FPtfbFk
 
@@ -13,6 +13,10 @@ This talk explores how an Active-Active, multi-provider DNS architecture can imp
 We’ll examine how DNS integrates with database replication, failover automation, and global read/write routing strategies. Attendees will learn practical approaches to synchronizing configurations, reducing recovery time, and improving observability across distributed systems.
 
 This session is ideal for engineers managing databases at scale who want to strengthen reliability, optimize failover, and align DNS strategy with modern DevOps practices.
+
+## How to cite this talk
+
+Surya Lankalapalli, "Keeping Databases Always Available: Active-Active DNS Strategies for DevOps and Failover", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Surya_Lankalapalli_telemetry_analytics_delivery
 
 ## Transcript
 

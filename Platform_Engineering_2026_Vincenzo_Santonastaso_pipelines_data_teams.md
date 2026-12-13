@@ -1,6 +1,6 @@
 # Beyond the First Pipeline: Scaling Data Pipelines Across Teams
 
-A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Vincenzo Santonastaso](https://www.conf42.com/speaker_Vincenzo_Santonastaso) (Senior Software Engineer @ IBM). Page: https://www.conf42.com/Platform_Engineering_2026_Vincenzo_Santonastaso_pipelines_data_teams
+A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Vincenzo Santonastaso](https://www.conf42.com/speaker_Vincenzo_Santonastaso) (Senior Software Engineer @ IBM), November 5 2026. Page: https://www.conf42.com/Platform_Engineering_2026_Vincenzo_Santonastaso_pipelines_data_teams
 
 Video: https://www.youtube.com/watch?v=99KHmdg2Kgc
 
@@ -13,6 +13,10 @@ Debezium Platform addresses this challenge by providing an abstraction around so
 In this talk, we'll explore how Debezium Platform helps standardise CDC adoption across teams and provides a consistent way to deploy, operate, and observe pipelines at scale.
 
 In the live demo, we'll see how data from a single database can be consumed by three teams with different needs. We'll create and deploy pipelines for each use case and see how the platform manages their lifecycle, health, and observability from a single place.
+
+## How to cite this talk
+
+Vincenzo Santonastaso, "Beyond the First Pipeline: Scaling Data Pipelines Across Teams", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Vincenzo_Santonastaso_pipelines_data_teams
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Transforming Legacy Banking Systems through Machine Learning - A Real-World Platform Modernization Story
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Srinivas Allam](https://www.conf42.com/speaker_Srinivas_Allam) (IBM iSeries Senior Program Analyst @ Core ITS). Page: https://www.conf42.com/Machine_Learning_2025_Srinivas_Allam_transforming_banking
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Srinivas Allam](https://www.conf42.com/speaker_Srinivas_Allam) (IBM iSeries Senior Program Analyst @ Core ITS), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Srinivas_Allam_transforming_banking
 
 Video: https://www.youtube.com/watch?v=G1pxM3tY13Y
 
 ## Abstract
 
 Discover how leading banks revolutionize legacy systems with AI! Neural networks on iSeries platforms and deep learning boost fraud detection 40% while maintaining stability. Real-world case studies reveal the path to AI-driven banking excellence.
+
+## How to cite this talk
+
+Srinivas Allam, "Transforming Legacy Banking Systems through Machine Learning - A Real-World Platform Modernization Story", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Srinivas_Allam_transforming_banking
 
 ## Transcript
 

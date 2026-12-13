@@ -1,12 +1,16 @@
 # Enhancing Timing Closure with Slack-Aware Post-Routing Cell Legalization in ECO
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Puneet Gupta](https://www.conf42.com/speaker_Puneet_Gupta) (Principal ASIC Physical Design Engineer @ Block). Page: https://www.conf42.com/Golang_2025_Puneet_Gupta_timing_optimization_design
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Puneet Gupta](https://www.conf42.com/speaker_Puneet_Gupta) (Principal ASIC Physical Design Engineer @ Block), April 3 2025. Page: https://www.conf42.com/Golang_2025_Puneet_Gupta_timing_optimization_design
 
 Video: https://www.youtube.com/watch?v=Z-PseqqAi64
 
 ## Abstract
 
 Unlock the secret to faster, more efficient timing closure! Our slack-aware post-routing cell legalization method minimizes timing violations and optimizes resource use, achieving better QoR with fewer iterations. Say goodbye to delays and hello to faster, more reliable chip design workflows!
+
+## How to cite this talk
+
+Puneet Gupta, "Enhancing Timing Closure with Slack-Aware Post-Routing Cell Legalization in ECO", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Puneet_Gupta_timing_optimization_design
 
 ## Transcript
 

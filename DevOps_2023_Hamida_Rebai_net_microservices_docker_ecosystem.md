@@ -1,6 +1,6 @@
 # Architecting .NET Microservices in a Docker Ecosystem
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Hamida Rebai](https://www.conf42.com/speaker_Hamida_Rebai) (MVP in Developer Technologies @ Microsoft). Page: https://www.conf42.com/DevOps_2023_Hamida_Rebai_net_microservices_docker_ecosystem
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Hamida Rebai](https://www.conf42.com/speaker_Hamida_Rebai) (MVP in Developer Technologies @ Microsoft), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Hamida_Rebai_net_microservices_docker_ecosystem
 
 Video: https://www.youtube.com/watch?v=rhUwyieqdi8
 
@@ -26,6 +26,10 @@ You will learn: How to build a .NET Core solution container ready and aware, und
 - Docker tags are just an alias for an image id. We can add more tags using Docker extension. To build and store our docker images we will use Azure container registry. We will use here visual studio to publish our application in this registry.
 
 - We have also Azure Kubernetes service that is a great option for more complex scenario in which full container orchestration, automatic scaling and service discovery are required. If you need two, learn more about building modern application using microservices containers.
+
+## How to cite this talk
+
+Hamida Rebai, "Architecting .NET Microservices in a Docker Ecosystem", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Hamida_Rebai_net_microservices_docker_ecosystem
 
 ## Transcript
 

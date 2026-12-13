@@ -1,6 +1,6 @@
 # Who Goes There? Actively Detecting Intruders With Honeytokens
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Dwayne McDaniel](https://www.conf42.com/speaker_Dwayne_McDaniel) (Developer Advocate @ GitGuardian). Page: https://www.conf42.com/DevSecOps_2023_Dwayne_McDaniel_detecting_honeytokens
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Dwayne McDaniel](https://www.conf42.com/speaker_Dwayne_McDaniel) (Developer Advocate @ GitGuardian), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Dwayne_McDaniel_detecting_honeytokens
 
 Video: https://www.youtube.com/watch?v=xe62lvbP-hM
 
@@ -23,6 +23,10 @@ Ever wish you could set traps for intruders in your environment? While you can't
 - Start thinking about honey tokens if you're going to deploy them. Think long term and think how do we do this at a regular pace. If you added one new honey token per sprint, you'll get a lot of coverage in a year's time.
 
 - It's really hard to win if you only play defense. What we need to do is start actively kicking people out faster. Check out the security repo podcast. Highly recommend it.
+
+## How to cite this talk
+
+Dwayne McDaniel, "Who Goes There? Actively Detecting Intruders With Honeytokens", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Dwayne_McDaniel_detecting_honeytokens
 
 ## Transcript
 

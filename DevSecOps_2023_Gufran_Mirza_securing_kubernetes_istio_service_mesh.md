@@ -1,6 +1,6 @@
 # Securing Kubernetes Workloads with Istio Service Mesh
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Gufran Mirza](https://www.conf42.com/speaker_Gufran_Mirza) (Co-Founder @ TrustCore Systems). Page: https://www.conf42.com/DevSecOps_2023_Gufran_Mirza_securing_kubernetes_istio_service_mesh
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Gufran Mirza](https://www.conf42.com/speaker_Gufran_Mirza) (Co-Founder @ TrustCore Systems), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Gufran_Mirza_securing_kubernetes_istio_service_mesh
 
 Video: https://www.youtube.com/watch?v=aNqc9tzo4Bc
 
@@ -21,6 +21,10 @@ Robust, transparent, and secure communication between kubernetes services is abs
 - The ingress gateway will give you some IP address or public private IP address. It will accept the traffic only on port four four three. This is where you have to be very careful or be very strict what you accept or what you don't accept. And the third part is how to securely expose our application to the outside world.
 
 - Three applications running inventory Sus user, three different applications. Each application has the sidecar proxies injected. Let's look at the authorization policies. Without authorization policies, it's open. Without authorized policies, you can restrict the access.
+
+## How to cite this talk
+
+Gufran Mirza, "Securing Kubernetes Workloads with Istio Service Mesh", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Gufran_Mirza_securing_kubernetes_istio_service_mesh
 
 ## Transcript
 

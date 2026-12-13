@@ -1,12 +1,16 @@
 # From Paperwork to Pipeline: Building MLOps for Autonomous Mortgage AI
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Naganarendar Chitturi](https://www.conf42.com/speaker_Naganarendar_Chitturi) (Senior Automation Architect @ Newrez). Page: https://www.conf42.com/MLOps_2025_Naganarendar_Chitturi_paperwork_pipeline_building
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Naganarendar Chitturi](https://www.conf42.com/speaker_Naganarendar_Chitturi) (Senior Automation Architect @ Newrez), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Naganarendar_Chitturi_paperwork_pipeline_building
 
 Video: https://www.youtube.com/watch?v=g-v-F4k6S5Q
 
 ## Abstract
 
 MLOps meets mortgages: Building AI that processes loans autonomously. Learn CI/CD for regulated models, monitoring tactics, and patterns where failures cost millions. Real MLOps, real stakes.
+
+## How to cite this talk
+
+Naganarendar Chitturi, "From Paperwork to Pipeline: Building MLOps for Autonomous Mortgage AI", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Naganarendar_Chitturi_paperwork_pipeline_building
 
 ## Transcript
 

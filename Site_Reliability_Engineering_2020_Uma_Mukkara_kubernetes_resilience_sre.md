@@ -1,6 +1,6 @@
 # Increasing Kubernetes Resilience for an SRE
 
-A talk at [Conf42 Site Reliability Engineering 2020](https://www.conf42.com/sre2020) by [Uma Mukkara](https://www.conf42.com/speaker_Uma_Mukkara) (CEO @ Chaos Native). Page: https://www.conf42.com/Site_Reliability_Engineering_2020_Uma_Mukkara_kubernetes_resilience_sre
+A talk at [Conf42 Site Reliability Engineering 2020](https://www.conf42.com/sre2020) by [Uma Mukkara](https://www.conf42.com/speaker_Uma_Mukkara) (CEO @ Chaos Native), August 27 2020. Page: https://www.conf42.com/Site_Reliability_Engineering_2020_Uma_Mukkara_kubernetes_resilience_sre
 
 Video: https://www.youtube.com/watch?v=eY6NguDGuo0
 
@@ -21,6 +21,10 @@ SREs main task is to keep the operations up and running. An SRE dealing with Kub
 -  litmus can inject chaos into any application because the service account has the permissions to do that. The idea here is you'll be able to schedule the experiments and thereby achieve higher resilience. Litmus portal that is under development will have more detailed views for chaos itself.
 
 - Litmus has slack on Slack channel and Kubernetes slack their litmus channel. Have a great time with Litmus has. Do try it out.
+
+## How to cite this talk
+
+Uma Mukkara, "Increasing Kubernetes Resilience for an SRE", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Uma_Mukkara_kubernetes_resilience_sre
 
 ## Transcript
 

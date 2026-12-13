@@ -1,6 +1,6 @@
 # Journey into Quantum: How do I get started on the journey to realise business benefits from quantum computing?
 
-A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Daniel Goldsmith](https://www.conf42.com/speaker_Daniel_Goldsmith) (Senior Quantum Computing Technologist @ Digital Catapult) and [Pippa Spencer- Williams](https://www.conf42.com/speaker_Pippa_Spencer_Williams) (Senior Innovation Partner @ Digital Catapult). Page: https://www.conf42.com/Quantum_Computing_2023_Daniel_Goldsmith_Pippa_Spencer_Williams_business_benefits
+A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Daniel Goldsmith](https://www.conf42.com/speaker_Daniel_Goldsmith) (Senior Quantum Computing Technologist @ Digital Catapult) and [Pippa Spencer- Williams](https://www.conf42.com/speaker_Pippa_Spencer_Williams) (Senior Innovation Partner @ Digital Catapult), June 29 2023. Page: https://www.conf42.com/Quantum_Computing_2023_Daniel_Goldsmith_Pippa_Spencer_Williams_business_benefits
 
 Video: https://www.youtube.com/watch?v=U8IsvkPMVNg
 
@@ -17,6 +17,10 @@ Quantum computing promises to be transformational. This talk reviews opportuniti
 - We're in the near scale intermediate quantum era. To get to quantum computers with millions of qubits, then we need fundamental breakthroughs in research. In the future, the technological challenges will be resolved. We'll see large, universal, fault tolerant quantum computers.
 
 - Key areas that have been identified as applications of quantum computing in the more nearer term are optimization, quantum simulation of physical systems and quantum machine learning. Digital catapult are running a quantum technology access program to upskill and educate end users. It's important for organizations to be ready for when quantum computing is to be adopted into organizations.
+
+## How to cite this talk
+
+Daniel Goldsmith and Pippa Spencer- Williams, "Journey into Quantum: How do I get started on the journey to realise business benefits from quantum computing?", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Daniel_Goldsmith_Pippa_Spencer_Williams_business_benefits
 
 ## Transcript
 

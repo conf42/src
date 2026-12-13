@@ -1,12 +1,16 @@
 # Turning AI into API: Extracting Structured Data from Images with OCR and LLM
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Vladimir Pesterev](https://www.conf42.com/speaker_Vladimir_Pesterev) (Rust Developer). Page: https://www.conf42.com/Prompt_Engineering_2024_Vladimir_Pesterev_ocr_llm_data
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Vladimir Pesterev](https://www.conf42.com/speaker_Vladimir_Pesterev) (Rust Developer), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Vladimir_Pesterev_ocr_llm_data
 
 Video: https://www.youtube.com/watch?v=E2xqClEKbdk
 
 ## Abstract
 
 Discover how combining OCR with LLMs can transform unstructured image data into structured, usable formats. This talk demonstrates building AI pipelines to automate data extraction, improve workflows, and enhance decision-making, turning visual information into business-ready insights.
+
+## How to cite this talk
+
+Vladimir Pesterev, "Turning AI into API: Extracting Structured Data from Images with OCR and LLM", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Vladimir_Pesterev_ocr_llm_data
 
 ## Transcript
 

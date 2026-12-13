@@ -1,12 +1,16 @@
 # Leveraging Data Analytics for Enhanced Security and Compliance in Pharmaceutical Launches
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Harpreet Singh](https://www.conf42.com/speaker_Harpreet_Singh) (Director, Sales Analytics & Operations @ Gilead Sciences). Page: https://www.conf42.com/DevSecOps_2024_Harpreet_Singh_analytics_security_compliance
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Harpreet Singh](https://www.conf42.com/speaker_Harpreet_Singh) (Director, Sales Analytics & Operations @ Gilead Sciences), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Harpreet_Singh_analytics_security_compliance
 
 Video: https://www.youtube.com/watch?v=CZErmM231TI
 
 ## Abstract
 
 Unlock the power of data analytics to revolutionize pharmaceutical launches! Discover how integrating sales data with DevSecOps principles enhances security, ensures compliance, and boosts success rates. Learn actionable strategies from real-world case studies that transform market penetration.
+
+## How to cite this talk
+
+Harpreet Singh, "Leveraging Data Analytics for Enhanced Security and Compliance in Pharmaceutical Launches", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Harpreet_Singh_analytics_security_compliance
 
 ## Transcript
 

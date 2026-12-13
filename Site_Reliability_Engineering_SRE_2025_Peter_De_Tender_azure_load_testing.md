@@ -1,12 +1,16 @@
 # Azure Load Testing in action
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Peter De Tender](https://www.conf42.com/speaker_Peter_De_Tender) (Business Program Manager - Azure Technical Trainer @ Microsoft). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Peter_De_Tender_azure_load_testing
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Peter De Tender](https://www.conf42.com/speaker_Peter_De_Tender) (Business Program Manager - Azure Technical Trainer @ Microsoft), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Peter_De_Tender_azure_load_testing
 
 Video: https://www.youtube.com/watch?v=R4diTt1i2go
 
 ## Abstract
 
 What if you could hammer your websites running anywhere, through a slick SRE tool in Azure? And integrating it in your CI/CD Application Lifecycle Management? Welcome to Azure Load Testing
+
+## How to cite this talk
+
+Peter De Tender, "Azure Load Testing in action", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Peter_De_Tender_azure_load_testing
 
 ## Transcript
 

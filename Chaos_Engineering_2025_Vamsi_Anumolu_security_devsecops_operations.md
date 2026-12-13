@@ -1,12 +1,16 @@
 # Transforming Multi-Cloud Security: DevSecOps Strategies for Resilient and Compliant Operations
 
-A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Vamsi Anumolu](https://www.conf42.com/speaker_Vamsi_Anumolu) (Senior Devops Engineer @ iCrossing). Page: https://www.conf42.com/Chaos_Engineering_2025_Vamsi_Anumolu_security_devsecops_operations
+A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Vamsi Anumolu](https://www.conf42.com/speaker_Vamsi_Anumolu) (Senior Devops Engineer @ iCrossing), February 20 2025. Page: https://www.conf42.com/Chaos_Engineering_2025_Vamsi_Anumolu_security_devsecops_operations
 
 Video: https://www.youtube.com/watch?v=I7-0TI938SI
 
 ## Abstract
 
 Unlock the secrets to securing complex multi-cloud ecosystems with cutting-edge DevSecOps strategies! Learn how to embed security into CI/CD pipelines, reduce compliance risks by 40%, and boost deployment speed by 30%. Join us to transform your cloud security and lead with confidence!
+
+## How to cite this talk
+
+Vamsi Anumolu, "Transforming Multi-Cloud Security: DevSecOps Strategies for Resilient and Compliant Operations", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Vamsi_Anumolu_security_devsecops_operations
 
 ## Transcript
 

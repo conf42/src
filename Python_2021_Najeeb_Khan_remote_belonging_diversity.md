@@ -1,6 +1,6 @@
 # Creating Belonging in Remote Teams
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Najeeb Khan](https://www.conf42.com/speaker_Najeeb_Khan) (Head of People @ Teamland). Page: https://www.conf42.com/Python_2021_Najeeb_Khan_remote_belonging_diversity
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Najeeb Khan](https://www.conf42.com/speaker_Najeeb_Khan) (Head of People @ Teamland), May 27 2021. Page: https://www.conf42.com/Python_2021_Najeeb_Khan_remote_belonging_diversity
 
 Video: https://www.youtube.com/watch?v=54ToYh1Eorw
 
@@ -13,6 +13,10 @@ By creating belonging through social interaction at work, it not only improves t
 ## Key takeaways
 
 - Do you ever feel productive yet isolated with your team working remotely? Najeef shares the simple ways to create belonging within remote teams. Working remotely leads to higher productivity and job satisfaction. 70% of managers struggle with maintaining company culture.
+
+## How to cite this talk
+
+Najeeb Khan, "Creating Belonging in Remote Teams", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Najeeb_Khan_remote_belonging_diversity
 
 ## Transcript
 

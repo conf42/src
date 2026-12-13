@@ -1,6 +1,6 @@
 # The Influence of Artificial Intelligence on Creative Thought in Design: Exploring the Intersection of AI and Creativity in Shaping the Future
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Kirill Sidorets](https://www.conf42.com/speaker_Kirill_Sidorets) (Senior Product Designer @ The Open Platform). Page: https://www.conf42.com/Machine_Learning_2024_Kirill_Sidorets_artificial_creative_future
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Kirill Sidorets](https://www.conf42.com/speaker_Kirill_Sidorets) (Senior Product Designer @ The Open Platform), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Kirill_Sidorets_artificial_creative_future
 
 Video: https://www.youtube.com/watch?v=Ej-O2WoAJV8
 
@@ -15,6 +15,10 @@ Imagine a future where AI fuels our creativity in design, pushing boundaries and
 - Uizur scans your sketches and automatically transforms them into editable prototypes. Dali two is an advanced version of the artificial intelligence model developed by OpenAI. Adobe Firefly is a standalone web application. I have included only a few tools that will help you create professionals expand their creative potential.
 
 -  AI may enhance but cannot fully replace the creative spark that defines our imagination and innovation. Will it replace human intuition and design? How ethical will AI algorithm be? Can they avoid violating morality and laws? These questions are crucial as AI becomes more prevalent in various fields.
+
+## How to cite this talk
+
+Kirill Sidorets, "The Influence of Artificial Intelligence on Creative Thought in Design: Exploring the Intersection of AI and Creativity in Shaping the Future", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Kirill_Sidorets_artificial_creative_future
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Building Cognitive Commerce Platforms in Go: Architecting LLM-Driven Intelligence for Grocery Retail and E-Commerce
 
-A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Sanjay Basu](https://www.conf42.com/speaker_Sanjay_Basu) (Global Head for AI / GenAI Products @ TCS). Page: https://www.conf42.com/Golang_2026_Sanjay_Basu_building_cognitive_commerce
+A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Sanjay Basu](https://www.conf42.com/speaker_Sanjay_Basu) (Global Head for AI / GenAI Products @ TCS), May 21 2026. Page: https://www.conf42.com/Golang_2026_Sanjay_Basu_building_cognitive_commerce
 
 Video: https://www.youtube.com/watch?v=QMoVgGVHkO8
 
@@ -15,6 +15,10 @@ On the merchandising side, we discuss building services that leverage LLMs for a
 The talk also covers agentic architectures: orchestrating LLM agents with Go-based services for controlled autonomy in warehouse management, micro-fulfillment, and last-mile delivery—while maintaining observability, reliability, and cost governance.
 
 Attendees will leave with concrete architectural patterns, implementation considerations, and production lessons for building resilient, scalable cognitive commerce platforms in Go that move beyond automation toward fully integrated, multimodal intelligence.
+
+## How to cite this talk
+
+Sanjay Basu, "Building Cognitive Commerce Platforms in Go: Architecting LLM-Driven Intelligence for Grocery Retail and E-Commerce", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Sanjay_Basu_building_cognitive_commerce
 
 ## Transcript
 

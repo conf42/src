@@ -1,6 +1,6 @@
 # Kubernetes audit log best practices
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Kenneth DuMez](https://www.conf42.com/speaker_Kenneth_DuMez) (Developer Relations Engineer @ Teleport). Page: https://www.conf42.com/Cloud_Native_2023_Kenneth_DuMez_kubernetes_audit_log
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Kenneth DuMez](https://www.conf42.com/speaker_Kenneth_DuMez) (Developer Relations Engineer @ Teleport), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Kenneth_DuMez_kubernetes_audit_log
 
 Video: https://www.youtube.com/watch?v=lpkjrdSqgSQ
 
@@ -17,6 +17,10 @@ Keeping an eye on all of the activity in your Kubernetes cluster is crucial to m
 - Open source Teleport is a secure access control platform for managing access across your infrastructure. Centralizing your audit logging at scale for organizations requires you to go beyond just your various Kubernetes clusters. Teleport acts as a gateway for all of your resources, ensuring security and compliance across your entire infrastructure.
 
 - How we log into a Kubernetes cluster without using a teleport managedssh node. Even from my personal workstation we're securely logged in through teleport and can actually run Kubectl commands on our cluster. It's the easiest and most secure way to access all of your infrastructure.
+
+## How to cite this talk
+
+Kenneth DuMez, "Kubernetes audit log best practices", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Kenneth_DuMez_kubernetes_audit_log
 
 ## Transcript
 

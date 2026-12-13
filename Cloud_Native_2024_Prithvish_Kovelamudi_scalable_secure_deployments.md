@@ -1,6 +1,6 @@
 # Scalable and Secure Deployments with Cloud-Native AWS CodePipeline
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Prithvish Kovelamudi](https://www.conf42.com/speaker_Prithvish_Kovelamudi) (Software Engineer @ Marqeta). Page: https://www.conf42.com/Cloud_Native_2024_Prithvish_Kovelamudi_scalable_secure_deployments
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Prithvish Kovelamudi](https://www.conf42.com/speaker_Prithvish_Kovelamudi) (Software Engineer @ Marqeta), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Prithvish_Kovelamudi_scalable_secure_deployments
 
 Video: https://www.youtube.com/watch?v=f3zDC0JSm3Y
 
@@ -19,6 +19,10 @@ Maximize efficiency and security with Cloud-Native AWS CodePipeline solution. St
 - So for the code deploy. So we need to create an application configuration. And then we create the deployment group. The deployment group essentially kind of like configures which all EC two instances you want to deploy. And at the end of the day the code pipeline deploys to that.
 
 - All right, the deployment group is created for a sample application. Now we can go and create the code pipeline. The scope for this article next would be for the session, would next be like exploring more on the code deploy side and what is needed there.
+
+## How to cite this talk
+
+Prithvish Kovelamudi, "Scalable and Secure Deployments with Cloud-Native AWS CodePipeline", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Prithvish_Kovelamudi_scalable_secure_deployments
 
 ## Transcript
 

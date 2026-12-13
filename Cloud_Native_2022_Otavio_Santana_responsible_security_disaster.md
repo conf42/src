@@ -1,6 +1,6 @@
 # Survival Guide for Java Architect in the Cloud Era
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Otavio Santana](https://www.conf42.com/speaker_Otavio_Santana) (Distinguished Software Engineer @ Zup Innovation). Page: https://www.conf42.com/Cloud_Native_2022_Otavio_Santana_responsible_security_disaster
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Otavio Santana](https://www.conf42.com/speaker_Otavio_Santana) (Distinguished Software Engineer @ Zup Innovation), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Otavio_Santana_responsible_security_disaster
 
 Video: https://www.youtube.com/watch?v=slHFc0RKSVk
 
@@ -21,6 +21,10 @@ The company and its team are aware of the importance of safety and prevention; i
 - And finally let's talk about the survival guide. How can we handle with cloud Java and how we can move our application to the cloud. These survival guide today is a flight plan. And basically the idea and the analogy with the flight plan is exactly like that.
 
 - The first level or none. We are not using cloud yet, but we'd like to use the first point on that moment is to understand the methodology to move our application far as possible. Make it more observable and modifiable to go to optimization through hybrid cloud.
+
+## How to cite this talk
+
+Otavio Santana, "Survival Guide for Java Architect in the Cloud Era", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Otavio_Santana_responsible_security_disaster
 
 ## Transcript
 

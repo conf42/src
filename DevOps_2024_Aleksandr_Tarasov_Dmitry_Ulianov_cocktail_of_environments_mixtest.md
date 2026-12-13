@@ -1,6 +1,6 @@
 # Cocktail of Environments: How to Mix Test and Development Environments and Stay Alive
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Aleksandr Tarasov](https://www.conf42.com/speaker_Aleksandr_Tarasov) (Principal Platform Engineer @ Cenomi) and [Dmitry Ulianov](https://www.conf42.com/speaker_Dmitry_Ulianov) (Director of Platform & Infrastructure @ Cenomi). Page: https://www.conf42.com/DevOps_2024_Aleksandr_Tarasov_Dmitry_Ulianov_cocktail_of_environments_mixtest
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Aleksandr Tarasov](https://www.conf42.com/speaker_Aleksandr_Tarasov) (Principal Platform Engineer @ Cenomi) and [Dmitry Ulianov](https://www.conf42.com/speaker_Dmitry_Ulianov) (Director of Platform & Infrastructure @ Cenomi), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Aleksandr_Tarasov_Dmitry_Ulianov_cocktail_of_environments_mixtest
 
 Video: https://www.youtube.com/watch?v=wNZB2QYASl0
 
@@ -19,6 +19,10 @@ Why keep testing and development environments apart when they can seamlessly coe
 - Let's switch to data isolation. What we cannot use, for example, one database for all our versions of services, like let's developers use the same database. We have another solution when we use separate database per branch. Looks quite good, but obviously there are some potential issues.
 
 - I think that's all. If you have any questions, you can reach us out on the social networks. Happy to answer on your questions. Thanks for joining.
+
+## How to cite this talk
+
+Aleksandr Tarasov and Dmitry Ulianov, "Cocktail of Environments: How to Mix Test and Development Environments and Stay Alive", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Aleksandr_Tarasov_Dmitry_Ulianov_cocktail_of_environments_mixtest
 
 ## Transcript
 

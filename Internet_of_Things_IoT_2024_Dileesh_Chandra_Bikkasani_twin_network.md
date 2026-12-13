@@ -1,12 +1,16 @@
 # Digital Twins for Network Resiliency and Fault Tolerance in IoT systems
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Dileesh Chandra Bikkasani](https://www.conf42.com/speaker_Dileesh_Chandra_Bikkasani) (Lead Software Engineer @ AT&T Labs). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Dileesh_Chandra_Bikkasani_twin_network
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Dileesh Chandra Bikkasani](https://www.conf42.com/speaker_Dileesh_Chandra_Bikkasani) (Lead Software Engineer @ AT&T Labs), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Dileesh_Chandra_Bikkasani_twin_network
 
 Video: https://www.youtube.com/watch?v=RT-AdXd9vmo
 
 ## Abstract
 
 Discover how digital twins transform IoT and network operations. In this talk, I will dive into the practical uses of digital twins in network resiliency, showing how they can preemptively address service failures and optimize network reliability in IoT systems.
+
+## How to cite this talk
+
+Dileesh Chandra Bikkasani, "Digital Twins for Network Resiliency and Fault Tolerance in IoT systems", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Dileesh_Chandra_Bikkasani_twin_network
 
 ## Transcript
 

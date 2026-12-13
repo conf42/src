@@ -1,6 +1,6 @@
 # How we accidentally created a Cloud on our Cloud
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Mofizur Rahman](https://www.conf42.com/speaker_Mofizur_Rahman) (Developer Advocate @ IBM). Page: https://www.conf42.com/Golang_2021_Mofizur_Rahman_cloud_cloud_native
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Mofizur Rahman](https://www.conf42.com/speaker_Mofizur_Rahman) (Developer Advocate @ IBM), June 24 2021. Page: https://www.conf42.com/Golang_2021_Mofizur_Rahman_cloud_cloud_native
 
 Video: https://www.youtube.com/watch?v=vlggcXV2lcc
 
@@ -25,6 +25,10 @@ Ideally, we’ll show our journey and the lessons we learned along the way, and 
 - Should you build your own cloud interface? Do you often find yourself writing custom code to do things in your cloud? And do you struggle to keep the resources in check? Sometimes reinventing the wheel is the best way.
 
 - We have a react front end that sits in the cloud. Next, we needed to have some way of handling user authentication. Luckily we're already building on top of a cloud so we didn't really have to invent that wheel. We have a number of different steps we would like to finish to get to our ideal solutions.
+
+## How to cite this talk
+
+Mofizur Rahman, "How we accidentally created a Cloud on our Cloud", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Mofizur_Rahman_cloud_cloud_native
 
 ## Transcript
 

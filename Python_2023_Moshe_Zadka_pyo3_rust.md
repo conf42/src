@@ -1,6 +1,6 @@
 # PyO3: Rust <3 Python
 
-A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Moshe Zadka](https://www.conf42.com/speaker_Moshe_Zadka) (Principal Engineer @ Twisted). Page: https://www.conf42.com/Python_2023_Moshe_Zadka_pyo3_rust
+A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Moshe Zadka](https://www.conf42.com/speaker_Moshe_Zadka) (Principal Engineer @ Twisted), March 9 2023. Page: https://www.conf42.com/Python_2023_Moshe_Zadka_pyo3_rust
 
 Video: https://www.youtube.com/watch?v=Z3dZ-LzS8Gc
 
@@ -16,6 +16,10 @@ With PyO3, get the best of both worlds. Migrate code to Rust when you need to wi
 - Rust is a low level language which supports zero cost abstractions, abstractions that don't have any one time cost. This combination is rare, and that's what makes rust useful. Use a rust example to show us how to use these features in Python.
 
 - Using rust in Python is surprisingly easy. Rust is very high performance. Python is almost the opposite. But if you combine them, you get the best of all worlds. You can prototyping in Python and then move the performance button next to rust.
+
+## How to cite this talk
+
+Moshe Zadka, "PyO3: Rust <3 Python", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Moshe_Zadka_pyo3_rust
 
 ## Transcript
 

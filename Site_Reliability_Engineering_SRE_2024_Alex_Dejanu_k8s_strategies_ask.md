@@ -1,6 +1,6 @@
 # 2024: I Don't Know K8S and at This Point, I'm Too Afraid To Ask
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Alex Dejanu](https://www.conf42.com/speaker_Alex_Dejanu) (SRE @ Systematic). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Alex_Dejanu_k8s_strategies_ask
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Alex Dejanu](https://www.conf42.com/speaker_Alex_Dejanu) (SRE @ Systematic), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Alex_Dejanu_k8s_strategies_ask
 
 Video: https://www.youtube.com/watch?v=0aEwa8KI8D8
 
@@ -17,6 +17,10 @@ It's 2024 and everybody has used or at least heard about Kubernetes… If you're
 - Kubernetes API operators are custom controllers which allows us to have opinionated resources on top of Kuberneted. Now this enables us to build various things ontop of Kuobernetes. It's easy to extend its API and it's almost almost a platform for building platforms.
 
 - That was it. Don't forget, if you have any questions with regards to this presentation, this is my handle. Have a nice one. Thank you.
+
+## How to cite this talk
+
+Alex Dejanu, "2024: I Don't Know K8S and at This Point, I'm Too Afraid To Ask", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Alex_Dejanu_k8s_strategies_ask
 
 ## Transcript
 

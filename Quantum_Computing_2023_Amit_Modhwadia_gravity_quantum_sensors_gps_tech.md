@@ -1,6 +1,6 @@
 # Gravity and Quantum Sensors: Revolutionizing GPS Technology
 
-A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Amit Modhwadia](https://www.conf42.com/speaker_Amit_Modhwadia) (iskit Textbook Contributor). Page: https://www.conf42.com/Quantum_Computing_2023_Amit_Modhwadia_gravity_quantum_sensors_gps_tech
+A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Amit Modhwadia](https://www.conf42.com/speaker_Amit_Modhwadia) (iskit Textbook Contributor), June 29 2023. Page: https://www.conf42.com/Quantum_Computing_2023_Amit_Modhwadia_gravity_quantum_sensors_gps_tech
 
 Video: https://www.youtube.com/watch?v=dQ2ao_kJrXw
 
@@ -11,6 +11,10 @@ Quantum Gravity and Quantum Sensors, particularly in the context of revolutioniz
 ## Key takeaways
 
 - Quantum sensors are an advanced sensor technology that detects the change in motion, force, electric and magnetic field by collecting data at atomic level. The UK's first quantum accelerometer for navigation has been demonstrated. A prototype of quantum sensors built at Imperial will be applicable in GPS free navigation.
+
+## How to cite this talk
+
+Amit Modhwadia, "Gravity and Quantum Sensors: Revolutionizing GPS Technology", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Amit_Modhwadia_gravity_quantum_sensors_gps_tech
 
 ## Transcript
 

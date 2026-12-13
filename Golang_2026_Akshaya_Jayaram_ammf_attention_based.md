@@ -1,6 +1,6 @@
 # AMMF: Attention-Based Fusion for Cross-Architecture Binary Vulnerability
 
-A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Akshaya Jayaram](https://www.conf42.com/speaker_Akshaya_Jayaram) (M&A Security Principal @ Salesforce). Page: https://www.conf42.com/Golang_2026_Akshaya_Jayaram_ammf_attention_based
+A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Akshaya Jayaram](https://www.conf42.com/speaker_Akshaya_Jayaram) (M&A Security Principal @ Salesforce), May 21 2026. Page: https://www.conf42.com/Golang_2026_Akshaya_Jayaram_ammf_attention_based
 
 Video: https://www.youtube.com/watch?v=8AzV_CmQqrs
 
@@ -13,6 +13,10 @@ This work presents AMMF, an attention-driven multi-feature fusion approach for c
 AMMF adopts a two-stage detection strategy. First, a deep neural similarity model identifies candidate vulnerable functions from large-scale binary corpora. Second, control-flow graph matching refines these candidates to determine final vulnerabilities. This design improves both detection accuracy and efficiency while reducing false positives.
 
 Experimental results show strong accuracy and recall across cross-architecture, cross-compiler, and cross-optimization scenarios. By combining semantic understanding with structural features under attention mechanisms, AMMF improves robustness in real-world settings, making it well-suited for securing software systems built with modern, cross-platform languages like Go.
+
+## How to cite this talk
+
+Akshaya Jayaram, "AMMF: Attention-Based Fusion for Cross-Architecture Binary Vulnerability", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Akshaya_Jayaram_ammf_attention_based
 
 ## Transcript
 

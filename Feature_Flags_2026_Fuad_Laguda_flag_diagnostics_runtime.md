@@ -1,6 +1,6 @@
 # One flag, no deploy: switching diagnostics and providers at runtime in a one-person production app
 
-A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Fuad Laguda](https://www.conf42.com/speaker_Fuad_Laguda) (Infrastructure Engineer @ Independent, Stirling). Page: https://www.conf42.com/Feature_Flags_2026_Fuad_Laguda_flag_diagnostics_runtime
+A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Fuad Laguda](https://www.conf42.com/speaker_Fuad_Laguda) (Infrastructure Engineer @ Independent, Stirling), October 15 2026. Page: https://www.conf42.com/Feature_Flags_2026_Fuad_Laguda_flag_diagnostics_runtime
 
 Video: https://www.youtube.com/watch?v=eHhQaCSaqqY
 
@@ -20,6 +20,10 @@ This talk is the small, boring machinery of that: how the flag is read without a
 6. Rules I keep: flags are read, never cached past a request. Every flip is dated in a file. The switch goes off when the work is done.
 
 **Takeaways.** A three-state flag (off, admin, all) is worth more than a boolean for diagnostics. Read flags per request from a store built for it and the latency is nothing. A provider failover is a flag with a counter. Test the failover on purpose before it tests you. Turn it off when you are done, and write down that you did.
+
+## How to cite this talk
+
+Fuad Laguda, "One flag, no deploy: switching diagnostics and providers at runtime in a one-person production app", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Fuad_Laguda_flag_diagnostics_runtime
 
 ## Transcript
 

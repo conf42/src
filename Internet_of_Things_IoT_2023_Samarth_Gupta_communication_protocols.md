@@ -1,6 +1,6 @@
 # Communication Protocols for IoT Systems
 
-A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Samarth Gupta](https://www.conf42.com/speaker_Samarth_Gupta) (IoT Developer @ Think Future Technologies). Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Samarth_Gupta_communication_protocols
+A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Samarth Gupta](https://www.conf42.com/speaker_Samarth_Gupta) (IoT Developer @ Think Future Technologies), December 14 2023. Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Samarth_Gupta_communication_protocols
 
 Video: https://www.youtube.com/watch?v=Chikclfi0tU
 
@@ -21,6 +21,10 @@ IoT is all about devices talking to each other and server. In this ecosystem the
 - One important protocol for IoT is Zigbee. Zigbee is mostly used in home automation and offers a decent amount of range with very less electricity. Another protocol, like in wireless protocols, there is always a fight between two protocols. According to me, Zigbee has already won that war.
 
 - Wireless protocols offer long range with low power consumption. With IoT, you have to go with the network providers. Most of the time we prefer to use wired protocols. We cannot say like wired or wireless is the winner.
+
+## How to cite this talk
+
+Samarth Gupta, "Communication Protocols for IoT Systems", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Samarth_Gupta_communication_protocols
 
 ## Transcript
 

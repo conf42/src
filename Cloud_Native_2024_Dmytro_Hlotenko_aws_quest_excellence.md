@@ -1,6 +1,6 @@
 # Journey Beyond: AWS Quest for Excellence
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Dmytro Hlotenko](https://www.conf42.com/speaker_Dmytro_Hlotenko) (Cloud Engineer, Architect & CloudOps @ APA-IT Informations Technologie). Page: https://www.conf42.com/Cloud_Native_2024_Dmytro_Hlotenko_aws_quest_excellence
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Dmytro Hlotenko](https://www.conf42.com/speaker_Dmytro_Hlotenko) (Cloud Engineer, Architect & CloudOps @ APA-IT Informations Technologie), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Dmytro_Hlotenko_aws_quest_excellence
 
 Video: https://www.youtube.com/watch?v=fiBcBJjE8bs
 
@@ -35,6 +35,10 @@ Will you take the challenge to revolutionize your company's first cloud experien
 - Dima: If you want to have the RDS instance, take the graviton instance. You can save up to 50 $70 by using T 4G instead of M six g. What Aurora resolves, it eliminates the need of application re engineering.
 
 - Yeah, so in the whole process it's important to communicate with your team. You must know the details because we can talk about the database. With AWS you can have everything covered and done. And this is amazing and I'm really excited to work with such service.
+
+## How to cite this talk
+
+Dmytro Hlotenko, "Journey Beyond: AWS Quest for Excellence", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Dmytro_Hlotenko_aws_quest_excellence
 
 ## Transcript
 

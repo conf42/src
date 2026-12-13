@@ -1,12 +1,16 @@
 # Securing Robot Networks for the Quantum Era
 
-A talk at [Conf42 Robotics 2025](https://www.conf42.com/robotics2025) by [Nehal Singh](https://www.conf42.com/speaker_Nehal_Singh) (Sr. Manager, IT Infrastructure & Productivity Apps @ California State University, Long Beach). Page: https://www.conf42.com/Robotics_2025_Nehal_Singh_robotics_quantum_security
+A talk at [Conf42 Robotics 2025](https://www.conf42.com/robotics2025) by [Nehal Singh](https://www.conf42.com/speaker_Nehal_Singh) (Sr. Manager, IT Infrastructure & Productivity Apps @ California State University, Long Beach), November 20 2025. Page: https://www.conf42.com/Robotics_2025_Nehal_Singh_robotics_quantum_security
 
 Video: https://www.youtube.com/watch?v=yPdOXma-pcM
 
 ## Abstract
 
 Quantum computers could soon compromise robotic systems. Learn how to secure your robot networks with post-quantum cryptography, using NIST standards and real-world case studies without breaking real-time performance.
+
+## How to cite this talk
+
+Nehal Singh, "Securing Robot Networks for the Quantum Era", Conf42 Robotics 2025, November 20 2025. https://www.conf42.com/Robotics_2025_Nehal_Singh_robotics_quantum_security
 
 ## Transcript
 

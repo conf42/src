@@ -1,12 +1,16 @@
 # Secure Distributed Healthcare Platforms: Blockchain-Powered Infrastructure for Next-Generation Medical System
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Brahmanand Reddy Bhavanam](https://www.conf42.com/speaker_Brahmanand_Reddy_Bhavanam) (Info Way Solutions). Page: https://www.conf42.com/Platform_Engineering_2025_Brahmanand_Reddy_Bhavanam_distributed_generation_medical
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Brahmanand Reddy Bhavanam](https://www.conf42.com/speaker_Brahmanand_Reddy_Bhavanam) (Info Way Solutions), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Brahmanand_Reddy_Bhavanam_distributed_generation_medical
 
 Video: https://www.youtube.com/watch?v=lcGqUq4QFME
 
 ## Abstract
 
 Revolutionize healthcare platforms with blockchain-powered infrastructure! Discover how to engineer immutable, secure systems that transform medical data management while meeting regulatory requirements.
+
+## How to cite this talk
+
+Brahmanand Reddy Bhavanam, "Secure Distributed Healthcare Platforms: Blockchain-Powered Infrastructure for Next-Generation Medical System", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Brahmanand_Reddy_Bhavanam_distributed_generation_medical
 
 ## Transcript
 

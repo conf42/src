@@ -1,12 +1,16 @@
 # The Hidden Potential of Python's Dunder Methods
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Eti Ijeoma](https://www.conf42.com/speaker_Eti_Ijeoma) (Manufactured Networks INC). Page: https://www.conf42.com/Python_2025_Eti_Ijeoma_python_dunder_methods
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Eti Ijeoma](https://www.conf42.com/speaker_Eti_Ijeoma) (Manufactured Networks INC), February 6 2025. Page: https://www.conf42.com/Python_2025_Eti_Ijeoma_python_dunder_methods
 
 Video: https://www.youtube.com/watch?v=aK1p4WANtbE
 
 ## Abstract
 
 Ever wondered what those double-underscore methods in Python can really do? This talk goes beyond the usual __str__ and __repr__ to show how they can make your APIs more intuitive and even help you design mini DSLs. It's all about using Python in clever, practical ways to simplify your work.
+
+## How to cite this talk
+
+Eti Ijeoma, "The Hidden Potential of Python's Dunder Methods", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Eti_Ijeoma_python_dunder_methods
 
 ## Transcript
 

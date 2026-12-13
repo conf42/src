@@ -1,6 +1,6 @@
 # When the Stack Lies: Finding Root Cause in Distributed Systems
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [David McNerney](https://www.conf42.com/speaker_David_McNerney) (Director of Product Management @ Virtana) and [Daniel Raskin](https://www.conf42.com/speaker_Daniel_Raskin) (Chief Marketing Officer @ Virtana). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_David_McNerney_Daniel_Raskin_root_cause_distributed_systems
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [David McNerney](https://www.conf42.com/speaker_David_McNerney) (Director of Product Management @ Virtana) and [Daniel Raskin](https://www.conf42.com/speaker_Daniel_Raskin) (Chief Marketing Officer @ Virtana), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_David_McNerney_Daniel_Raskin_root_cause_distributed_systems
 
 Video: https://www.youtube.com/watch?v=z9mjbWbV8eo
 
@@ -13,6 +13,10 @@ Modern incidents rarely originate in a single component. A storage queue spike c
 In this session, we explore a system-aware approach to operations. We will demonstrate how to automatically construct a System Dependency Graph that continuously discovers and maps relationships across services, Kubernetes, infrastructure, networks, and storage, exposing how the system actually behaves in production. The demo will also show how autonomous agents can use this graph as operational context to investigate incidents, trace cascading failures, and surface root cause faster.
 
 Attendees will leave with a clearer understanding of why modern outages are system problems, not application problems, and how SRE teams can use relationship-aware observability and agentic intelligence to diagnose them.
+
+## How to cite this talk
+
+David McNerney and Daniel Raskin, "When the Stack Lies: Finding Root Cause in Distributed Systems", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_David_McNerney_Daniel_Raskin_root_cause_distributed_systems
 
 ## Transcript
 

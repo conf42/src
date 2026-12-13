@@ -1,6 +1,6 @@
 # Consulting for Introverted Developers
 
-A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Matt Harrison](https://www.conf42.com/speaker_Matt_Harrison) (Python & Data Science Corporate Trainer / Consultant @ MetaSnake). Page: https://www.conf42.com/Python_2023_Matt_Harrison_consulting_introverted_developers
+A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Matt Harrison](https://www.conf42.com/speaker_Matt_Harrison) (Python & Data Science Corporate Trainer / Consultant @ MetaSnake), March 9 2023. Page: https://www.conf42.com/Python_2023_Matt_Harrison_consulting_introverted_developers
 
 Video: https://www.youtube.com/watch?v=IEAiODaTPok
 
@@ -21,6 +21,10 @@ The joke goes that the extroverted developer is the one who looks at the other p
 - The next thing is to invest in others. There's more than enough work to go around. If you're willing to help others, that is a way for it to build trust. Be fair to clients, but also don't let them take advantage of you.
 
 - Dunder M. Harrison: Just be charitable with yourself. Look on the positive side of things and then be willing to invest. If you're interested in training or consulting, reach out to me.
+
+## How to cite this talk
+
+Matt Harrison, "Consulting for Introverted Developers", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Matt_Harrison_consulting_introverted_developers
 
 ## Transcript
 

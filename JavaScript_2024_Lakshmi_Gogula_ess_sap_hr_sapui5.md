@@ -1,12 +1,16 @@
 # Enhancing Employee Self-Service (ESS) in SAP HR Using SAPUI5 & JavaScript
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Lakshmi Gogula](https://www.conf42.com/speaker_Lakshmi_Gogula) (Sathyabama Institute of Science and Technology). Page: https://www.conf42.com/JavaScript_2024_Lakshmi_Gogula_ess_sap_hr_sapui5
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Lakshmi Gogula](https://www.conf42.com/speaker_Lakshmi_Gogula) (Sathyabama Institute of Science and Technology), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Lakshmi_Gogula_ess_sap_hr_sapui5
 
 Video: https://www.youtube.com/watch?v=ipvSUWqgK3c
 
 ## Abstract
 
 Discover how we transformed SAP HR with a Fiori-based, JavaScript-enhanced upgrade! Boosting user engagement by 40%, slashing errors by 35%, and improving accessibility by 50%, this talk dives into the secrets behind a sleek, secure
+
+## How to cite this talk
+
+Lakshmi Gogula, "Enhancing Employee Self-Service (ESS) in SAP HR Using SAPUI5 & JavaScript", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Lakshmi_Gogula_ess_sap_hr_sapui5
 
 ## Transcript
 

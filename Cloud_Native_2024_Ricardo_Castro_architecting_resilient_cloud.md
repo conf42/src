@@ -1,6 +1,6 @@
 # Architecting Resilient Cloud Native Applications: A Practical Guide to Deployment and Runtime Patterns
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Ricardo Castro](https://www.conf42.com/speaker_Ricardo_Castro) (Principal Engineer, SRE @ FanDuel / Blip). Page: https://www.conf42.com/Cloud_Native_2024_Ricardo_Castro_architecting_resilient_cloud
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Ricardo Castro](https://www.conf42.com/speaker_Ricardo_Castro) (Principal Engineer, SRE @ FanDuel / Blip), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Ricardo_Castro_architecting_resilient_cloud
 
 Video: https://www.youtube.com/watch?v=h4DDl0hmq3o
 
@@ -17,6 +17,10 @@ In cloud-native applications, resilience is paramount. This talk delves into a c
 - You deploy your new feature or code changes completely behind the scenes, hidden from your users. This allows you to conduct live testing, collect real world performance data, and even gather feedback from targeted and selected groups. Once you're confident in the new feature, you simply turn on the switch.
 
 -  runtime resiliency patterns provide mechanisms to cope with partial failures, network issues, and incoming surging traffic. Timeouts and retries rate limiting bulkheads and circuit breakers help prevent single failures from cascading through your system.
+
+## How to cite this talk
+
+Ricardo Castro, "Architecting Resilient Cloud Native Applications: A Practical Guide to Deployment and Runtime Patterns", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Ricardo_Castro_architecting_resilient_cloud
 
 ## Transcript
 

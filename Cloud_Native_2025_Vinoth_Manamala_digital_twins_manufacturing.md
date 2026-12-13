@@ -1,12 +1,16 @@
 # AI-Powered Digital Twins: Revolutionary Patterns for Smart Manufacturing
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Vinoth Manamala](https://www.conf42.com/speaker_Vinoth_Manamala) (Senior Data Scientist @ TIBCO Software). Page: https://www.conf42.com/Cloud_Native_2025_Vinoth_Manamala_digital_twins_manufacturing
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Vinoth Manamala](https://www.conf42.com/speaker_Vinoth_Manamala) (Senior Data Scientist @ TIBCO Software), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Vinoth_Manamala_digital_twins_manufacturing
 
 Video: https://www.youtube.com/watch?v=E2DvKwe0ong
 
 ## Abstract
 
 This presentation introduces five innovative patterns for implementing effective AI-powered digital twins in manufacturing environments. Drawing from real-world implementations in semiconductor and process facilities, we demonstrate how event-based architecture, time-aware learning, adaptive models, uncertainty management, and multi-scale analysis solve critical challenges. These patterns have delivered measurable results including 27% increased prediction accuracy, 62% fewer false alarms, and $4.2 million annual savings in semiconductor manufacturing through improved yield and reduced troubleshooting time.
+
+## How to cite this talk
+
+Vinoth Manamala, "AI-Powered Digital Twins: Revolutionary Patterns for Smart Manufacturing", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Vinoth_Manamala_digital_twins_manufacturing
 
 ## Transcript
 

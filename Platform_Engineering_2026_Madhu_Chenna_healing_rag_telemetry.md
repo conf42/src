@@ -1,6 +1,6 @@
 # Designing a Self-Healing Ops Platform: Telemetry, RAG, and Confidence-Gated AI Agents
 
-A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Madhu Chenna](https://www.conf42.com/speaker_Madhu_Chenna) (Senior Manager @ Electronic Arts). Page: https://www.conf42.com/Platform_Engineering_2026_Madhu_Chenna_healing_rag_telemetry
+A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Madhu Chenna](https://www.conf42.com/speaker_Madhu_Chenna) (Senior Manager @ Electronic Arts), November 5 2026. Page: https://www.conf42.com/Platform_Engineering_2026_Madhu_Chenna_healing_rag_telemetry
 
 Video: https://www.youtube.com/watch?v=3SLIcosY9WY
 
@@ -17,6 +17,10 @@ This talk breaks down the Autonomous Digital Operations Framework (ADOF), a conc
 The core design decision is a confidence gate. Composite scores for enterprise health, business impact, and automation confidence decide whether an agent executes a fix (above 85%) or routes it for human approval (below 60%). A five-level maturity model sets how autonomy expands over time.
 
 ADOF is proposed for future validation, with illustrative targets such as up to a 40% reduction in repetitive Level-1 requests. Viewers will leave with a reference architecture and practical design patterns for building proactive, governed automation into their own platforms.
+
+## How to cite this talk
+
+Madhu Chenna, "Designing a Self-Healing Ops Platform: Telemetry, RAG, and Confidence-Gated AI Agents", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Madhu_Chenna_healing_rag_telemetry
 
 ## Transcript
 

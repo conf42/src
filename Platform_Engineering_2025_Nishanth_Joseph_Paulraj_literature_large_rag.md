@@ -1,12 +1,16 @@
 # Building High-Performance AI Literature Processing Platforms: Architecture Patterns for Large-Scale RAG Systems
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Nishanth Joseph Paulraj](https://www.conf42.com/speaker_Nishanth_Joseph_Paulraj) (western governors university (utah, usa)). Page: https://www.conf42.com/Platform_Engineering_2025_Nishanth_Joseph_Paulraj_literature_large_rag
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Nishanth Joseph Paulraj](https://www.conf42.com/speaker_Nishanth_Joseph_Paulraj) (western governors university (utah, usa)), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Nishanth_Joseph_Paulraj_literature_large_rag
 
 Video: https://www.youtube.com/watch?v=4Uwmdc4lbbA
 
 ## Abstract
 
 Build RAG platforms that process 30M docs with sub-200ms response times. Learn production architecture patterns that cut AI costs 60% while scaling to 10K concurrent users. Real demos, battle-tested code, zero fluff.
+
+## How to cite this talk
+
+Nishanth Joseph Paulraj, "Building High-Performance AI Literature Processing Platforms: Architecture Patterns for Large-Scale RAG Systems", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Nishanth_Joseph_Paulraj_literature_large_rag
 
 ## Transcript
 

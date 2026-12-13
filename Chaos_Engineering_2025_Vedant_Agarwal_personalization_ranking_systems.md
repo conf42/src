@@ -1,12 +1,16 @@
 # Real-Time Personalization at Scale: Neural Ranking Systems and Operational Breakthroughs
 
-A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Vedant Agarwal](https://www.conf42.com/speaker_Vedant_Agarwal) (Senior Software Engineer @ Walmart Global Tech). Page: https://www.conf42.com/Chaos_Engineering_2025_Vedant_Agarwal_personalization_ranking_systems
+A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Vedant Agarwal](https://www.conf42.com/speaker_Vedant_Agarwal) (Senior Software Engineer @ Walmart Global Tech), February 20 2025. Page: https://www.conf42.com/Chaos_Engineering_2025_Vedant_Agarwal_personalization_ranking_systems
 
 Video: https://www.youtube.com/watch?v=l0qOZv6rz54
 
 ## Abstract
 
 Discover how cutting-edge neural ranking systems power real-time personalization at scale! From blazing-fast L1 indexing to adaptive L2 refinement, learn the secrets behind sub-50ms latency, seamless orchestration, and skyrocketing conversions.
+
+## How to cite this talk
+
+Vedant Agarwal, "Real-Time Personalization at Scale: Neural Ranking Systems and Operational Breakthroughs", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Vedant_Agarwal_personalization_ranking_systems
 
 ## Transcript
 

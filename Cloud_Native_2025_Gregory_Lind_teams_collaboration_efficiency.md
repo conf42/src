@@ -1,12 +1,16 @@
 # Radical Therapy for Software Teams
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Gregory Lind](https://www.conf42.com/speaker_Gregory_Lind) (CEO & Co-Founder @ Buildly). Page: https://www.conf42.com/Cloud_Native_2025_Gregory_Lind_teams_collaboration_efficiency
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Gregory Lind](https://www.conf42.com/speaker_Gregory_Lind) (CEO & Co-Founder @ Buildly), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Gregory_Lind_teams_collaboration_efficiency
 
 Video: https://www.youtube.com/watch?v=OSrSVhj5knQ
 
 ## Abstract
 
 Revamp team communication with radical transparency. Create a culture of openness, honesty, and positivity for a more empowering work environment. Learn how to implement radical transparency in your DevOps, software, and product development processes.
+
+## How to cite this talk
+
+Gregory Lind, "Radical Therapy for Software Teams", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Gregory_Lind_teams_collaboration_efficiency
 
 ## Transcript
 

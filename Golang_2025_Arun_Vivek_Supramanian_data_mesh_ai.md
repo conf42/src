@@ -1,12 +1,16 @@
 # Data Mesh Unleashed: Scalable Architectures for AI-Driven Enterprise Intelligence
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Arun Vivek Supramanian](https://www.conf42.com/speaker_Arun_Vivek_Supramanian) (Senior Data Engineer @ Amazon). Page: https://www.conf42.com/Golang_2025_Arun_Vivek_Supramanian_data_mesh_ai
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Arun Vivek Supramanian](https://www.conf42.com/speaker_Arun_Vivek_Supramanian) (Senior Data Engineer @ Amazon), April 3 2025. Page: https://www.conf42.com/Golang_2025_Arun_Vivek_Supramanian_data_mesh_ai
 
 Video: https://www.youtube.com/watch?v=VYERik-FfQk
 
 ## Abstract
 
 Unlock the future of ERP testing with Golang, AI, and cloud-native solutions! Learn how test orchestration can slash execution times by 70%, boost test accuracy by 90%, and deliver results 74% faster. Discover how to scale testing, optimize resources, and achieve unmatched efficiency in ERP systems
+
+## How to cite this talk
+
+Arun Vivek Supramanian, "Data Mesh Unleashed: Scalable Architectures for AI-Driven Enterprise Intelligence", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Arun_Vivek_Supramanian_data_mesh_ai
 
 ## Transcript
 

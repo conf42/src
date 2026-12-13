@@ -1,12 +1,16 @@
 # MLOps in FinTech: Architecting Responsible AI at Scale in Regulated Environments
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Narasimha Rao Vanaparthi](https://www.conf42.com/speaker_Narasimha_Rao_Vanaparthi) (Assistant Vice President @ State Street). Page: https://www.conf42.com/MLOps_2025_Narasimha_Rao_Vanaparthi_mlops_fintech_architecting
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Narasimha Rao Vanaparthi](https://www.conf42.com/speaker_Narasimha_Rao_Vanaparthi) (Assistant Vice President @ State Street), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Narasimha_Rao_Vanaparthi_mlops_fintech_architecting
 
 Video: https://www.youtube.com/watch?v=D93U0v79gXk
 
 ## Abstract
 
 Learn how MLOps powers responsible, production-grade AI in finance. From risk models to NLP pipelines, this talk covers scalable ML architecture, drift monitoring, bias mitigation, and compliance automation for deploying secure AI in high-stakes environments.
+
+## How to cite this talk
+
+Narasimha Rao Vanaparthi, "MLOps in FinTech: Architecting Responsible AI at Scale in Regulated Environments", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Narasimha_Rao_Vanaparthi_mlops_fintech_architecting
 
 ## Transcript
 

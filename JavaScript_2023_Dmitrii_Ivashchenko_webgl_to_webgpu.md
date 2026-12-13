@@ -1,6 +1,6 @@
 # Migration from WebGL to WebGPU
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Dmitrii Ivashchenko](https://www.conf42.com/speaker_Dmitrii_Ivashchenko) (Lead Unity Developer @ MY.GAMES). Page: https://www.conf42.com/JavaScript_2023_Dmitrii_Ivashchenko_webgl_to_webgpu
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Dmitrii Ivashchenko](https://www.conf42.com/speaker_Dmitrii_Ivashchenko) (Lead Unity Developer @ MY.GAMES), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Dmitrii_Ivashchenko_webgl_to_webgpu
 
 Video: https://www.youtube.com/watch?v=KOuzoUQhhrE
 
@@ -19,6 +19,10 @@ We'll explore the transition from WebGL to WebGPU, demonstrating how these chang
 - When you migrate, you may come across an unexpected issue where u images are flipped. WebGL and WebGPu have different definitions of the depth range of the clip space. One useful way to make adjustments to a code is to ensure that the projection matrix generates outputs from zero to one.
 
 - The more pipelines you use, the more states which you have and the less performance it result. Render bundles are prerecorded partial reusable render passes. So transitioning to web GPU is more than just switching graphic APIs. It is a step towards the future of web graphics.
+
+## How to cite this talk
+
+Dmitrii Ivashchenko, "Migration from WebGL to WebGPU", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Dmitrii_Ivashchenko_webgl_to_webgpu
 
 ## Transcript
 

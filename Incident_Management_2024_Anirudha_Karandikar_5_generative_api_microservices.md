@@ -1,12 +1,16 @@
 # Leveraging Generative AI for Effective API Sprawl Management in Enterprise Microservices Architectures
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Anirudha Karandikar](https://www.conf42.com/speaker_Anirudha_Karandikar) (Principal Engineer @ Fortune 500 Company). Page: https://www.conf42.com/Incident_Management_2024_Anirudha_Karandikar_5_generative_api_microservices
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Anirudha Karandikar](https://www.conf42.com/speaker_Anirudha_Karandikar) (Principal Engineer @ Fortune 500 Company), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Anirudha_Karandikar_5_generative_api_microservices
 
 Video: https://www.youtube.com/watch?v=Xrcq386sMD8
 
 ## Abstract
 
 Struggling with API sprawl? Discover how generative AI can revolutionize API governance! Learn how to cut API duplication by 50%, improve quality by 30%, and boost productivity by 60%. This talk unveils a transformative blueprint for creating a streamlined, secure, and AI-empowered API ecosystem.
+
+## How to cite this talk
+
+Anirudha Karandikar, "Leveraging Generative AI for Effective API Sprawl Management in Enterprise Microservices Architectures", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Anirudha_Karandikar_5_generative_api_microservices
 
 ## Transcript
 

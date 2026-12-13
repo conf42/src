@@ -1,6 +1,6 @@
 # Making the Jump to JUnit 5: A walkthrough of migrating code from JUnit 4 to JUnit 5
 
-A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Jonathan Meek](https://www.conf42.com/speaker_Jonathan_Meek) (Software Developer @ The Home Depot). Page: https://www.conf42.com/Enterprise_Software_2021_Jonathan_Meek_junit_4_junit_5
+A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Jonathan Meek](https://www.conf42.com/speaker_Jonathan_Meek) (Software Developer @ The Home Depot), March 25 2021. Page: https://www.conf42.com/Enterprise_Software_2021_Jonathan_Meek_junit_4_junit_5
 
 Video: https://www.youtube.com/watch?v=zUPZRUlVnYY
 
@@ -29,6 +29,10 @@ Of course! Some could argue even more so than the application libraries and the 
 - All right, give me a second here and I will actually pull together my twitter handle as well as where you can find the code behind all this awesome work. As far as the GitHub repo, if you go to GitHub. com 61, you'll find me.
 
 - All right, so GitHub. com ehoc 61 migrating four junit five so you can find the code for all this. Feel free to reach out if you have any questions, concerns. Be safe out there and looking forward to when we're all able to be back together and in person.
+
+## How to cite this talk
+
+Jonathan Meek, "Making the Jump to JUnit 5: A walkthrough of migrating code from JUnit 4 to JUnit 5", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Jonathan_Meek_junit_4_junit_5
 
 ## Transcript
 

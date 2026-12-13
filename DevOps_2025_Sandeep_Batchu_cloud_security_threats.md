@@ -1,12 +1,16 @@
 # Beyond the Perimeter: Next-Generation Cloud Security Strategies in an Era of Evolving Threats
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Sandeep Batchu](https://www.conf42.com/speaker_Sandeep_Batchu) (Principal Software Engineer @ Microsoft). Page: https://www.conf42.com/DevOps_2025_Sandeep_Batchu_cloud_security_threats
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Sandeep Batchu](https://www.conf42.com/speaker_Sandeep_Batchu) (Principal Software Engineer @ Microsoft), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Sandeep_Batchu_cloud_security_threats
 
 Video: https://www.youtube.com/watch?v=j-ZhF_eJjEI
 
 ## Abstract
 
 Discover how leading enterprises are revolutionizing cloud security with AI, quantum-resistant encryption, and zero-trust architectures. Learn battle-tested strategies that cut breach costs by millions, slash attack surfaces by 90%, and detect threats 50x faster.
+
+## How to cite this talk
+
+Sandeep Batchu, "Beyond the Perimeter: Next-Generation Cloud Security Strategies in an Era of Evolving Threats", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Sandeep_Batchu_cloud_security_threats
 
 ## Transcript
 

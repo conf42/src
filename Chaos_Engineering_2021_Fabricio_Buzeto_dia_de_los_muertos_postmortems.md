@@ -1,6 +1,6 @@
 # Día de los Muertos - Postmortems that saves lives
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Fabricio Buzeto](https://www.conf42.com/speaker_Fabricio_Buzeto) (CTO @ bxblue). Page: https://www.conf42.com/Chaos_Engineering_2021_Fabricio_Buzeto_dia_de_los_muertos_postmortems
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Fabricio Buzeto](https://www.conf42.com/speaker_Fabricio_Buzeto) (CTO @ bxblue), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Fabricio_Buzeto_dia_de_los_muertos_postmortems
 
 Video: https://www.youtube.com/watch?v=tSnQoN6J9R0
 
@@ -16,6 +16,10 @@ Let me share how my team brought postmortems as part of our process. By not only
 - Fabricio: I think we can do more with postmortems in the tech community than we are using today. He says we are always focused on the failure part, but there is more for us to extract from it. Fabricio is the CTO at BXBlue.
 
 - A post mortem is a process used to identify the causes of a project failure. It's a tool for recording the history of a company, of a product, the tasks and the moments that were shared. Here are some techniques that you can use to improve on your postmortems.
+
+## How to cite this talk
+
+Fabricio Buzeto, "Día de los Muertos - Postmortems that saves lives", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Fabricio_Buzeto_dia_de_los_muertos_postmortems
 
 ## Transcript
 

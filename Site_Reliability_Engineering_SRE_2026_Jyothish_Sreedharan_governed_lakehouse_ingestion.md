@@ -1,6 +1,6 @@
 # AI-Governed Lakehouse Ingestion with Flink on Kubernetes for Reliable DataOps
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Jyothish Sreedharan](https://www.conf42.com/speaker_Jyothish_Sreedharan) (Vice President @ Independent Researcher). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Jyothish_Sreedharan_governed_lakehouse_ingestion
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Jyothish Sreedharan](https://www.conf42.com/speaker_Jyothish_Sreedharan) (Vice President @ Independent Researcher), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Jyothish_Sreedharan_governed_lakehouse_ingestion
 
 Video: https://www.youtube.com/watch?v=9ZpI-NAiVSc
 
@@ -15,6 +15,10 @@ A self-evolving schema intelligence layer leverages large language models and em
 The system unifies structured, semi-structured, and unstructured inputs using AI-based extraction, recursive parsing, and event-time alignment following the Dataflow model. Apache Flink provides exactly-once stream processing and state management, while Kubernetes enables elastic scaling, automated recovery, and zero-disruption operator updates using asynchronous snapshots.
 
 This session focuses on reliability-driven design tradeoffs, resilience patterns, and operational lessons learned when integrating AI-driven governance into distributed streaming pipelines.
+
+## How to cite this talk
+
+Jyothish Sreedharan, "AI-Governed Lakehouse Ingestion with Flink on Kubernetes for Reliable DataOps", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Jyothish_Sreedharan_governed_lakehouse_ingestion
 
 ## Transcript
 

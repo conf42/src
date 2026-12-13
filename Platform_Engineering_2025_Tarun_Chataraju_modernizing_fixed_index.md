@@ -1,12 +1,16 @@
 # Cloud-Native Platform Engineering: Modernizing Fixed-Income Index Systems
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Tarun Chataraju](https://www.conf42.com/speaker_Tarun_Chataraju) (Senior Lead Software Engineer @ JPMorganChase). Page: https://www.conf42.com/Platform_Engineering_2025_Tarun_Chataraju_modernizing_fixed_index
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Tarun Chataraju](https://www.conf42.com/speaker_Tarun_Chataraju) (Senior Lead Software Engineer @ JPMorganChase), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Tarun_Chataraju_modernizing_fixed_index
 
 Video: https://www.youtube.com/watch?v=7snFR5YT5aM
 
 ## Abstract
 
 We transformed a legacy fixed-income index system from monolithic downtime nightmares to cloud-native success. Learn our platform engineering strategies: Kubernetes orchestration, microservices migration, and Infrastructure-as-Code that cut costs while boosting performance.
+
+## How to cite this talk
+
+Tarun Chataraju, "Cloud-Native Platform Engineering: Modernizing Fixed-Income Index Systems", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Tarun_Chataraju_modernizing_fixed_index
 
 ## Transcript
 

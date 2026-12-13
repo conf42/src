@@ -1,6 +1,6 @@
 # A Python Sandbox for Dynamic Rule Execution
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Zhiya Zang](https://www.conf42.com/speaker_Zhiya_Zang) (Senior Software Engineer @ TikTok). Page: https://www.conf42.com/Python_2024_Zhiya_Zang_sandbox_dynamic_rule_execution
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Zhiya Zang](https://www.conf42.com/speaker_Zhiya_Zang) (Senior Software Engineer @ TikTok), February 29 2024. Page: https://www.conf42.com/Python_2024_Zhiya_Zang_sandbox_dynamic_rule_execution
 
 Video: https://www.youtube.com/watch?v=2uAVQxYeSgo
 
@@ -17,6 +17,10 @@ Unlock business rule potential with a Python sandbox! Isolate, secure, and optim
 - Our sandbox that leverage the power of AIST analysis combined with a block list to filter out potential malicious code at both the module and function level. In the sandbox environment, we also strike a balance between transparency for the user and the stability for the service.
 
 - Achieving isolation in a sandbox environment presents a set of unique challenges. With only 20 to 30 requests per second, the sandbox will exhaust the disk bandwidth. To tackle this performance issue, we established a Python interpreter pool for interpreter reuse. Our Python sandbox four dynamic rule execution offers a robust and secure environment for running user defined rules.
+
+## How to cite this talk
+
+Zhiya Zang, "A Python Sandbox for Dynamic Rule Execution", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Zhiya_Zang_sandbox_dynamic_rule_execution
 
 ## Transcript
 

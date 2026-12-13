@@ -1,12 +1,16 @@
 # Observability in the Cloud: Enhancing Security and Trust in Modern Banking
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Subrahmanyam Mamidi](https://www.conf42.com/speaker_Subrahmanyam_Mamidi). Page: https://www.conf42.com/Observability_2025_Subrahmanyam_Mamidi_security_trust_banking
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Subrahmanyam Mamidi](https://www.conf42.com/speaker_Subrahmanyam_Mamidi), June 5 2025. Page: https://www.conf42.com/Observability_2025_Subrahmanyam_Mamidi_security_trust_banking
 
 Video: https://www.youtube.com/watch?v=Lunp9X4FIJI
 
 ## Abstract
 
 Unlock the power of observability in cloud banking! Learn how real-time insights boost security, ensure compliance, and build trust in financial systems. Discover how to detect threats early and respond faster—because in banking, visibility isn't optional, it's essential.
+
+## How to cite this talk
+
+Subrahmanyam Mamidi, "Observability in the Cloud: Enhancing Security and Trust in Modern Banking", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Subrahmanyam_Mamidi_security_trust_banking
 
 ## Transcript
 

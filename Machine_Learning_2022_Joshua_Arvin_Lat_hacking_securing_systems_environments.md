@@ -1,6 +1,6 @@
 # Hacking and Securing Machine Learning Systems and Environments
 
-A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs). Page: https://www.conf42.com/Machine_Learning_2022_Joshua_Arvin_Lat_hacking_securing_systems_environments
+A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs), May 19 2022. Page: https://www.conf42.com/Machine_Learning_2022_Joshua_Arvin_Lat_hacking_securing_systems_environments
 
 Video: https://www.youtube.com/watch?v=lR3xPifpHSc
 
@@ -33,6 +33,10 @@ Some attacks have been customized to take advantage of vulnerabilities present i
 - The first bucket is the infrastructure cost, the additional infrastructure cost. The second bucket would be, of course, the manpower required to work on these types of security requirements. Always plan ahead, because once you're able to identify what you need, it is usually a long term contract.
 
 - So there. We're able to start with discussing how to attack different scenarios. Towards the second half, we were able to talk about the different security measures. If we're not able to secure our systems properly, hackers and attackers would be able to steal our data. Thank you again for watching my talk and hope you learned something new.
+
+## How to cite this talk
+
+Joshua Arvin Lat, "Hacking and Securing Machine Learning Systems and Environments", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Joshua_Arvin_Lat_hacking_securing_systems_environments
 
 ## Transcript
 

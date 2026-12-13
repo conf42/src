@@ -1,6 +1,6 @@
 # Security testing for Terraform templates
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Pawel Piwosz](https://www.conf42.com/speaker_Pawel_Piwosz) (Lead Systems Engineer @ EPAM Systems). Page: https://www.conf42.com/DevSecOps_2021_Pawel_Piwosz_security_testing_terraform_templates
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Pawel Piwosz](https://www.conf42.com/speaker_Pawel_Piwosz) (Lead Systems Engineer @ EPAM Systems), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Pawel_Piwosz_security_testing_terraform_templates
 
 Video: https://www.youtube.com/watch?v=W8abhX_9AmE
 
@@ -34,6 +34,10 @@ In this talk we will explore a few Terraform scanners and we will try to answer 
 - All free tools allow us to use junit to have proper reporting. All free tools can fail your pipeline. TFSeC is only one tool which is much more happier if terraform is installed. It can work without but it's definitely more happier.
 
 - Drifts have to be controlled continuously and there is always someone who has elevated privileges. Drift Ctl acquired by SNC recently Kubediv for Kubernetes SaaS offerings like bridge crew akurix. We should go into new level just even before, beyond just scanners, we should have everything as code.
+
+## How to cite this talk
+
+Pawel Piwosz, "Security testing for Terraform templates", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Pawel_Piwosz_security_testing_terraform_templates
 
 ## Transcript
 

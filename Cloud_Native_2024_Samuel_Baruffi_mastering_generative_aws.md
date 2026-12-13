@@ -1,6 +1,6 @@
 # Mastering Generative AI: Harnessing AWS GenAI for Your Solutions
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Samuel Baruffi](https://www.conf42.com/speaker_Samuel_Baruffi) (Senior Global Solutions Architect @ AWS). Page: https://www.conf42.com/Cloud_Native_2024_Samuel_Baruffi_mastering_generative_aws
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Samuel Baruffi](https://www.conf42.com/speaker_Samuel_Baruffi) (Senior Global Solutions Architect @ AWS), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Samuel_Baruffi_mastering_generative_aws
 
 Video: https://www.youtube.com/watch?v=2awCEVyi_Lc
 
@@ -43,6 +43,10 @@ Unlock the power of Generative AI with AWS GenAI! Dive into Amazon Bedrock, Trai
 - How can I call those models on bedrock using a programmatic way. Each model have a specific body and format that the model providers have configured. And then I wait for the response. I parse the response into JSON and then I print a response. Now there might be applications that you're trying to build that require streaming.
 
 -  AWS bedrock is amazing because with very simple API calls, I can call different models with different configurations with different I parameters. All what I've done here is probably less than a penny because it's all on demand. Last thing is I'll recommend if you want to look for some of the code that I've used.
+
+## How to cite this talk
+
+Samuel Baruffi, "Mastering Generative AI: Harnessing AWS GenAI for Your Solutions", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Samuel_Baruffi_mastering_generative_aws
 
 ## Transcript
 

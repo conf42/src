@@ -1,6 +1,6 @@
 # We are all good with browsers made by others
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Francesco Sciuti](https://www.conf42.com/speaker_Francesco_Sciuti) (CEO @ devmy). Page: https://www.conf42.com/JavaScript_2023_Francesco_Sciuti_browsers_made_by_others
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Francesco Sciuti](https://www.conf42.com/speaker_Francesco_Sciuti) (CEO @ devmy), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Francesco_Sciuti_browsers_made_by_others
 
 Video: https://www.youtube.com/watch?v=IOBWv_pavRE
 
@@ -25,6 +25,10 @@ We know how much effort a browser puts into rendering a simple webpage and how m
 - Web application use main thread to execute most application logic and user interface tasks. Event loop is basically an infinite loop responsible for selecting a task from the task queue and placing it on the main thread for execution until completion. It's essential to grasp how much work the browser has to do frame by frame. How to make their job more manageable.
 
 - Francesco Shudi is a Google developer expert at Microsoft MVP. He specializes in front end mobile development and provides training in this field. Here are some links to reach out to him or his company. And now it's feedback time.
+
+## How to cite this talk
+
+Francesco Sciuti, "We are all good with browsers made by others", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Francesco_Sciuti_browsers_made_by_others
 
 ## Transcript
 

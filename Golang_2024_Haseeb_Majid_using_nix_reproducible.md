@@ -1,6 +1,6 @@
 # Using Nix to create reproducible Golang development environments
 
-A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Haseeb Majid](https://www.conf42.com/speaker_Haseeb_Majid) (Backend Software Engineer @ Curve). Page: https://www.conf42.com/Golang_2024_Haseeb_Majid_using_nix_reproducible
+A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Haseeb Majid](https://www.conf42.com/speaker_Haseeb_Majid) (Backend Software Engineer @ Curve), April 25 2024. Page: https://www.conf42.com/Golang_2024_Haseeb_Majid_using_nix_reproducible
 
 Video: https://www.youtube.com/watch?v=HcNXlC1bjvI
 
@@ -27,6 +27,10 @@ In this talk, I will show how you can leverage the powerful Nix package manager 
 - One of the final topics we're going to touch on is CI. We want to leverage Nix's cacheability and sharing dependencies. So it shares dependencies between different stages and different jobs. And this is kind of what it looks like, eleven and a half minutes total runtime.
 
 - Nick O'Brien talks about Docker in terms of like as a development environment. Give both a go, see which one you prefer. But I think I found nics a lot easier. A few things you can look at in your own time to further use nics.
+
+## How to cite this talk
+
+Haseeb Majid, "Using Nix to create reproducible Golang development environments", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Haseeb_Majid_using_nix_reproducible
 
 ## Transcript
 

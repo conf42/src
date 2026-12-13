@@ -1,6 +1,6 @@
 # The Innovation Ninja
 
-A talk at [Conf42 Site Reliability Engineering 2020](https://www.conf42.com/sre2020) by [Amber Vanderburg](https://www.conf42.com/speaker_Amber_Vanderburg) (Founder @ The PathWayz Group). Page: https://www.conf42.com/Site_Reliability_Engineering_2020_Amber_Vanderburg_innovation_ninja
+A talk at [Conf42 Site Reliability Engineering 2020](https://www.conf42.com/sre2020) by [Amber Vanderburg](https://www.conf42.com/speaker_Amber_Vanderburg) (Founder @ The PathWayz Group), August 27 2020. Page: https://www.conf42.com/Site_Reliability_Engineering_2020_Amber_Vanderburg_innovation_ninja
 
 Video: https://www.youtube.com/watch?v=oiFKNQFUF7I
 
@@ -22,6 +22,10 @@ Limits can encourage and inspire creativity, but there’s also proactive steps 
 - With an opportunity for ownership within your team, there's also greater opportunity for conflict. Innovation and healthy teams engage in healthy conflict. With a greater chance for conflict comes a greater opportunity to have conversations over complacency.
 
 - I challenge teams to get a piece of paper and draw eight boxes. I will give you two minutes, 15 seconds per box to draw a picture of a dog on each box. Then challenge team members to place their pictures or their a box within a slack channel or within a collaborative channel. It all comes back to relationships.
+
+## How to cite this talk
+
+Amber Vanderburg, "The Innovation Ninja", Conf42 Site Reliability Engineering 2020, August 27 2020. https://www.conf42.com/Site_Reliability_Engineering_2020_Amber_Vanderburg_innovation_ninja
 
 ## Transcript
 

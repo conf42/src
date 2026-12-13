@@ -1,12 +1,16 @@
 # Zero Trust MLOps: Securing AI Pipelines from Development to Production
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Sudheer Obbu](https://www.conf42.com/speaker_Sudheer_Obbu) (Senior Lead Software Engineer @ JPMorgan Chase). Page: https://www.conf42.com/MLOps_2025_Sudheer_Obbu_zero_trust_mlops
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Sudheer Obbu](https://www.conf42.com/speaker_Sudheer_Obbu) (Senior Lead Software Engineer @ JPMorgan Chase), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Sudheer_Obbu_zero_trust_mlops
 
 Video: https://www.youtube.com/watch?v=Ss3CcoULpgQ
 
 ## Abstract
 
 Your ML models are under attack! Learn how Zero Trust cuts AI security breaches by 73%. Real frameworks, live demos, battle-tested strategies from Fortune 500 deployments. Stop playing defense—make your pipelines unbreachable.
+
+## How to cite this talk
+
+Sudheer Obbu, "Zero Trust MLOps: Securing AI Pipelines from Development to Production", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Sudheer_Obbu_zero_trust_mlops
 
 ## Transcript
 

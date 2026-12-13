@@ -1,6 +1,6 @@
 # The value that is eventually right: a tenth-of-a-second window on iOS, and why every test that waits cannot see it
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Fuad Laguda](https://www.conf42.com/speaker_Fuad_Laguda) (Customer Sales Advisor @ Sky). Page: https://www.conf42.com/Chaos_Engineering_2026_Fuad_Laguda_ios_test_window
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Fuad Laguda](https://www.conf42.com/speaker_Fuad_Laguda) (Customer Sales Advisor @ Sky), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Fuad_Laguda_ios_test_window
 
 Video: https://www.youtube.com/watch?v=zsUMATwnAro
 
@@ -26,6 +26,10 @@ What the talk covers, pre-recorded, about 30 minutes:
 8. What happened when the window was written down. Report to first fix in six hours, second fix in four days.
 
 Takeaways: an eventually-correct value passes every test that waits. Gate on the event, not the clock. When a report and the real thing disagree, the real thing is the evidence. Measure the window before you argue about the delay.
+
+## How to cite this talk
+
+Fuad Laguda, "The value that is eventually right: a tenth-of-a-second window on iOS, and why every test that waits cannot see it", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Fuad_Laguda_ios_test_window
 
 ## Transcript
 

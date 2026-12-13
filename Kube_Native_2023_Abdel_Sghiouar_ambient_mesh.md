@@ -1,6 +1,6 @@
 # Introduction to Ambient Mesh
 
-A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Abdel Sghiouar](https://www.conf42.com/speaker_Abdel_Sghiouar) (Senior Cloud Developer Advocate @ Google). Page: https://www.conf42.com/Kube_Native_2023_Abdel_Sghiouar_ambient_mesh
+A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Abdel Sghiouar](https://www.conf42.com/speaker_Abdel_Sghiouar) (Senior Cloud Developer Advocate @ Google), September 28 2023. Page: https://www.conf42.com/Kube_Native_2023_Abdel_Sghiouar_ambient_mesh
 
 Video: https://www.youtube.com/watch?v=WOKrH52xXBs
 
@@ -19,6 +19,10 @@ Ambient Mesh is a new mode in istio. The talk is an intro to this new architectu
 - Hbond takes the CNI and makes it work better with the ztunnel. It can tunnel through the connection through a single MTLs connection using HTTP connect. It's actually better performance than sidecars.
 
 - Kubernetes community has worked on a new API, a new open source API called the Gateway API. The Gateway API is essentially a set of APIs that are going to be the next generation ingress. It will eventually replace Ingress as an API. One of the key implementation details of the gateway API is the fact that you can do cross namespace routing.
+
+## How to cite this talk
+
+Abdel Sghiouar, "Introduction to Ambient Mesh", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Abdel_Sghiouar_ambient_mesh
 
 ## Transcript
 

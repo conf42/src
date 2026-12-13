@@ -1,6 +1,6 @@
 # Vectoring Into The Future: AWS Empowered RAG Systems for LLMs
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Samuel Baruffi](https://www.conf42.com/speaker_Samuel_Baruffi) (Principal Solutions Architect @ AWS). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Samuel_Baruffi_aws_empowered_rag
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Samuel Baruffi](https://www.conf42.com/speaker_Samuel_Baruffi) (Principal Solutions Architect @ AWS), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Samuel_Baruffi_aws_empowered_rag
 
 Video: https://www.youtube.com/watch?v=2xhalsIDYco
 
@@ -25,6 +25,10 @@ Dive into AWS' innovative toolkit for Retrieval Augmented Generation (RAG) syste
 - The service allows a no easy and scalable way to create generative AI on bedrock. We're using vector engine open search serverless database. Demo shows how to ask a specific question to a foundational model without a reg system.
 
 - A knowledge base for bedrock allows you to just retrieve the data or retrieve and generate, I'm going to show you both. The console, you can actually also run via APIs. Over three 3300 new features and service were launched by AWS in 2022. Very powerful rack system.
+
+## How to cite this talk
+
+Samuel Baruffi, "Vectoring Into The Future: AWS Empowered RAG Systems for LLMs", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Samuel_Baruffi_aws_empowered_rag
 
 ## Transcript
 

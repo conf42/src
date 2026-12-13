@@ -1,12 +1,16 @@
 # Predicting and Mitigating Emergency Situations on the Roads: A Data-Driven Approach
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Maksim Kariagin](https://www.conf42.com/speaker_Maksim_Kariagin) (Data Science Lead @ Metyis). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Maksim_Kariagin_data_road_emergency
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Maksim Kariagin](https://www.conf42.com/speaker_Maksim_Kariagin) (Data Science Lead @ Metyis), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Maksim_Kariagin_data_road_emergency
 
 Video: https://www.youtube.com/watch?v=uua3MMSTCzk
 
 ## Abstract
 
 Predicting road emergencies saves lives. In this session, learn how IoT and data science combine to forecast incidents, optimize responses, and enhance road safety. Explore how sensor data, real-time analytics, and ML models can create smarter, safer transportation systems.
+
+## How to cite this talk
+
+Maksim Kariagin, "Predicting and Mitigating Emergency Situations on the Roads: A Data-Driven Approach", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Maksim_Kariagin_data_road_emergency
 
 ## Transcript
 

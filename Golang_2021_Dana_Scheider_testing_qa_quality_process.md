@@ -1,6 +1,6 @@
 # Choose Your Own (QA) Adventure
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Dana Scheider](https://www.conf42.com/speaker_Dana_Scheider) (Senior Software Engineer @ Envato). Page: https://www.conf42.com/Golang_2021_Dana_Scheider_testing_qa_quality_process
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Dana Scheider](https://www.conf42.com/speaker_Dana_Scheider) (Senior Software Engineer @ Envato), June 24 2021. Page: https://www.conf42.com/Golang_2021_Dana_Scheider_testing_qa_quality_process
 
 Video: https://www.youtube.com/watch?v=eGC4aZRkYzI
 
@@ -21,6 +21,10 @@ Every organisation needs quality processes in place to ensure the software it pr
 - You need to communicate regularly with product and design. Robust code review is really important, and I can't overstate this. Using agile rituals and practices greatly enhances quality.
 
 - People should be comfortable talking about what could still go wrong despite all their best efforts. Total quality management makes quality the responsibility of every person in the organization. Adopting TQM requires allocation of resources and full management support. Dev teams can make simple changes to their process to improve quality.
+
+## How to cite this talk
+
+Dana Scheider, "Choose Your Own (QA) Adventure", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Dana_Scheider_testing_qa_quality_process
 
 ## Transcript
 

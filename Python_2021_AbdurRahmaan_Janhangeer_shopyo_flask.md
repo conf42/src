@@ -1,6 +1,6 @@
 # Shopyo: Your Mega Flask Machine
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Abdur-Rahmaan Janhangeer](https://www.conf42.com/speaker_AbdurRahmaan_Janhangeer) (Founder @ Compiler Alchemy). Page: https://www.conf42.com/Python_2021_AbdurRahmaan_Janhangeer_shopyo_flask
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Abdur-Rahmaan Janhangeer](https://www.conf42.com/speaker_AbdurRahmaan_Janhangeer) (Founder @ Compiler Alchemy), May 27 2021. Page: https://www.conf42.com/Python_2021_AbdurRahmaan_Janhangeer_shopyo_flask
 
 Video: https://www.youtube.com/watch?v=pvwvRi6iMds
 
@@ -25,6 +25,10 @@ I decided to present the conclusion of years and years of Flask development as a
 - Shopyo allows you to combine the power of flask with the flexibility of Django. A Shopyo app is an app which has different modules. You can share modules between projects. There are also docs, hands tests included.
 
 - Shopping also comes with a theming system. It has module related utilities, migration, set management. Why use Shopview? Like why a new framework that is built on top of flask?
+
+## How to cite this talk
+
+Abdur-Rahmaan Janhangeer, "Shopyo: Your Mega Flask Machine", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_AbdurRahmaan_Janhangeer_shopyo_flask
 
 ## Transcript
 

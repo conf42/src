@@ -1,6 +1,6 @@
 # Improve Your Automation to Reduce Toil
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Mandi Walls](https://www.conf42.com/speaker_Mandi_Walls) (DevOps Advocate @ PagerDuty). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Mandi_Walls_automation_toil
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Mandi Walls](https://www.conf42.com/speaker_Mandi_Walls) (DevOps Advocate @ PagerDuty), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Mandi_Walls_automation_toil
 
 Video: https://www.youtube.com/watch?v=WgE0V65RL6k
 
@@ -35,6 +35,10 @@ Build automation that works for you and gives you your time back!
 - You want to automate the tasks you do most often or the ones that take the most time. How comfortable your team is with any of these things being automation definitely varies. What tasks still exist in your environment that could be automated?
 
 - Rundeck is an automation tool for production teams. Can combine with pagerduty for auto remediation of issues before they become incidents. Allows teams to securely perform tasks in production and then delegate things to other teams.
+
+## How to cite this talk
+
+Mandi Walls, "Improve Your Automation to Reduce Toil", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Mandi_Walls_automation_toil
 
 ## Transcript
 

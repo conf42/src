@@ -1,12 +1,16 @@
 # AI-Driven Incident Resilience: Scaling Subscription Systems in a $400B Economy Without Losing Uptime
 
-A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Venkata Majeti](https://www.conf42.com/speaker_Venkata_Majeti) (Sr Salesforce Consultant @ HashiCorp). Page: https://www.conf42.com/Incident_Management_2025_Venkata_Majeti_subscriptions_scale_uptime
+A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Venkata Majeti](https://www.conf42.com/speaker_Venkata_Majeti) (Sr Salesforce Consultant @ HashiCorp), October 2 2025. Page: https://www.conf42.com/Incident_Management_2025_Venkata_Majeti_subscriptions_scale_uptime
 
 Video: https://www.youtube.com/watch?v=R09-LHUsXRw
 
 ## Abstract
 
 Discover how AI-enabled platforms in the $400B subscription economy are achieving 99.95% uptime, reducing churn by 32%, and boosting revenue through predictive incident mitigation and hyper-personalization. Real-world case studies. Real-time insights.
+
+## How to cite this talk
+
+Venkata Majeti, "AI-Driven Incident Resilience: Scaling Subscription Systems in a $400B Economy Without Losing Uptime", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Venkata_Majeti_subscriptions_scale_uptime
 
 ## Transcript
 

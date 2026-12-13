@@ -1,6 +1,6 @@
 # Build a Serverless WebAssembly App in Python using Spin
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Sohan Maheshwar](https://www.conf42.com/speaker_Sohan_Maheshwar) (Developer Relations Lead @ Fermyon). Page: https://www.conf42.com/Python_2024_Sohan_Maheshwar_serverless_webassembly_app_spin
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Sohan Maheshwar](https://www.conf42.com/speaker_Sohan_Maheshwar) (Developer Relations Lead @ Fermyon), February 29 2024. Page: https://www.conf42.com/Python_2024_Sohan_Maheshwar_serverless_webassembly_app_spin
 
 Video: https://www.youtube.com/watch?v=GIs01hFdzko
 
@@ -29,6 +29,10 @@ Unlock the future of cloud computing with WebAssembly! Spin is the open-source f
 - The one thing that I'm super excited about in the webassembly and serverless webassembly world is something called the component model. The idea is all of these languages convert to a webassembly module. You can theoretically have an app composed of different modules in different languages.
 
 - I think I just about made time. Feel free to join our Discord server or get started with spin. I'd love to see what you're building with Webassembly. We do a lot of cool stuff on YouTube and Discord, so join us there.
+
+## How to cite this talk
+
+Sohan Maheshwar, "Build a Serverless WebAssembly App in Python using Spin", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Sohan_Maheshwar_serverless_webassembly_app_spin
 
 ## Transcript
 

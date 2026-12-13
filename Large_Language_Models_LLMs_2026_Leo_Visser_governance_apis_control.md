@@ -1,6 +1,6 @@
 # Clean and Controlled AI with API Management
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Leo Visser](https://www.conf42.com/speaker_Leo_Visser) (Consultant @ OGD ICT-diensten). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Leo_Visser_governance_apis_control
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Leo Visser](https://www.conf42.com/speaker_Leo_Visser) (Consultant @ OGD ICT-diensten), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Leo_Visser_governance_apis_control
 
 Video: https://www.youtube.com/watch?v=eTT9MCGOKwU
 
@@ -11,6 +11,10 @@ Everyone uses AI to improve their organization, but if you are not careful, youâ
 In this session I will demonstrate how to bring solid governance and sustainability into your AI landscape using Azure API Management and Azure AI Foundry. You will learn about practical controls such as content filtering, token-aware throttling, and caching. I will show you when and how to implement these controls to create safer and more sustainable AI systems.
 
 If you want your organization to waste less energy on AI systems while making them safer to use, this talk is for you!
+
+## How to cite this talk
+
+Leo Visser, "Clean and Controlled AI with API Management", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Leo_Visser_governance_apis_control
 
 ## Transcript
 

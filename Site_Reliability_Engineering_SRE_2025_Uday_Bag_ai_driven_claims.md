@@ -1,12 +1,16 @@
 # AI-Driven Claims Adjudication: Revolutionizing Healthcare Efficiency and Fraud Prevention
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Uday Bag](https://www.conf42.com/speaker_Uday_Bag) (Lead Product Consultant-Technical @ Cognizant). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Uday_Bag_ai_driven_claims
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Uday Bag](https://www.conf42.com/speaker_Uday_Bag) (Lead Product Consultant-Technical @ Cognizant), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Uday_Bag_ai_driven_claims
 
 Video: https://www.youtube.com/watch?v=OchXyNEeSCE
 
 ## Abstract
 
 Discover how AI, Machine Learning, and NLP are transforming healthcare claims by automating processes, preventing fraud, and boosting efficiency. Explore the latest AI tools and future technologies reshaping healthcare IT and the claims adjudication landscape. Unlock the future now!
+
+## How to cite this talk
+
+Uday Bag, "AI-Driven Claims Adjudication: Revolutionizing Healthcare Efficiency and Fraud Prevention", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Uday_Bag_ai_driven_claims
 
 ## Transcript
 

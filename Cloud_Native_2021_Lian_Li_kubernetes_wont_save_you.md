@@ -1,6 +1,6 @@
 # Kubernetes won't save you
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Lian Li](https://www.conf42.com/speaker_Lian_Li) (Engineering Manager @ Container Solutions). Page: https://www.conf42.com/Cloud_Native_2021_Lian_Li_kubernetes_wont_save_you
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Lian Li](https://www.conf42.com/speaker_Lian_Li) (Engineering Manager @ Container Solutions), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Lian_Li_kubernetes_wont_save_you
 
 Video: https://www.youtube.com/watch?v=xfDDpCNt3LQ
 
@@ -28,6 +28,10 @@ Kubernetes alone won’t save you, but with the right mindset, it might be just 
 - A solution is only as good as your framing of the problem. Most companies now follow agile principles of failing fast and early and often. If you want to have this cycle of continuous failure, but not burn out your employees, then you need to create a culture that encourages failing.
 
 - The factor of collaboration obviously is also very, very important now because everything is distributed. You really need to put a lot of effort into streamlining your collaboration now. Our cloud native transformation kit consists of a bunch of patterns to move your application to a cloud native state.
+
+## How to cite this talk
+
+Lian Li, "Kubernetes won't save you", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Lian_Li_kubernetes_wont_save_you
 
 ## Transcript
 

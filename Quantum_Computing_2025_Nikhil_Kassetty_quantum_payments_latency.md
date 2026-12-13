@@ -1,12 +1,16 @@
 # From Milliseconds to Microseconds: How Quantum Computing Could Transform Real-Time Payments
 
-A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Nikhil Kassetty](https://www.conf42.com/speaker_Nikhil_Kassetty) (Software Engineer @ Intuit). Page: https://www.conf42.com/Quantum_Computing_2025_Nikhil_Kassetty_quantum_payments_latency
+A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Nikhil Kassetty](https://www.conf42.com/speaker_Nikhil_Kassetty) (Software Engineer @ Intuit), June 19 2025. Page: https://www.conf42.com/Quantum_Computing_2025_Nikhil_Kassetty_quantum_payments_latency
 
 Video: https://www.youtube.com/watch?v=pdicFktAeXs
 
 ## Abstract
 
 Quantum computing could accelerate real-time payments, enhance fraud detection, and transform settlement systems. This session explores emerging pilots, industry experiments, and the future of quantum-driven financial transactions.
+
+## How to cite this talk
+
+Nikhil Kassetty, "From Milliseconds to Microseconds: How Quantum Computing Could Transform Real-Time Payments", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Nikhil_Kassetty_quantum_payments_latency
 
 ## Transcript
 

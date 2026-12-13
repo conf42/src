@@ -1,6 +1,6 @@
 # Multi-Thread demystified
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Atila Fassina](https://www.conf42.com/speaker_Atila_Fassina) (Lead Frontend Engineer @ SAP). Page: https://www.conf42.com/JavaScript_2021_Atila_Fassina_MultiThread_demystified
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Atila Fassina](https://www.conf42.com/speaker_Atila_Fassina) (Lead Frontend Engineer @ SAP), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Atila_Fassina_MultiThread_demystified
 
 Video: https://www.youtube.com/watch?v=WeD_9LnsMyg
 
@@ -21,6 +21,10 @@ Let's have a look on how we can do it better. By leveraging multi-threads we can
 - There's this library called comlink. It's going to leverage the proxy API and just a disclaimer, it's only I eleven plus. Let's see if we put some x ray spices in our code to get a better developer experience. This demo is available if you just look at Achilla IO demo 42 and the code is in GitHub.
 
 - There's nothing preventing a worker to spawn another worker. Make sure that the resource is accessible. Otherwise, be sure to handle the network error. There are few to none bottlenecks associated with using a web worker.
+
+## How to cite this talk
+
+Atila Fassina, "Multi-Thread demystified", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Atila_Fassina_MultiThread_demystified
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # A Primer on Software Bill of Materials for DevSecOps
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Safeer C M](https://www.conf42.com/speaker_Safeer_C_M) (SRE and DevOps Consultant). Page: https://www.conf42.com/DevSecOps_2024_Safeer_C_M_software_bill_materials
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Safeer C M](https://www.conf42.com/speaker_Safeer_C_M) (SRE and DevOps Consultant), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Safeer_C_M_software_bill_materials
 
 Video: https://www.youtube.com/watch?v=ZtXoNbsQFrA
 
 ## Abstract
 
 Software Bill of Materials are critical artifacts in securing the software supply chain. With the threat to the supply chain ever more present, DevOps and DevSecOps should master SBOM and its role in security. This talk will cover the foundations of SBOM and how it will fit into the DevSecOps ecosystem.
+
+## How to cite this talk
+
+Safeer C M, "A Primer on Software Bill of Materials for DevSecOps", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Safeer_C_M_software_bill_materials
 
 ## Transcript
 

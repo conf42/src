@@ -1,12 +1,16 @@
 # High-Load Systems: Overcoming Challenges in Social Network Development
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Alexandr Kolobov](https://www.conf42.com/speaker_Alexandr_Kolobov) (Team Lead @ V Kontakte LLC). Page: https://www.conf42.com/Platform_Engineering_2024_Alexandr_Kolobov_highload_systems_development
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Alexandr Kolobov](https://www.conf42.com/speaker_Alexandr_Kolobov) (Team Lead @ V Kontakte LLC), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Alexandr_Kolobov_highload_systems_development
 
 Video: https://www.youtube.com/watch?v=JM-S7-ZAmeE
 
 ## Abstract
 
 Learn from Aleksander Kolobov, ex-team lead at VK, one of the world's largest social networks, on how to scale architecture. Discover strategies for optimizing performance, mastering data management, and ensuring reliability—all while handling 10,000+ requests per second with sub-300ms latency.
+
+## How to cite this talk
+
+Alexandr Kolobov, "High-Load Systems: Overcoming Challenges in Social Network Development", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Alexandr_Kolobov_highload_systems_development
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Transaction Management and Repository Pattern
 
-A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Ilia Sergunin](https://www.conf42.com/speaker_Ilia_Sergunin) (Senior Software Engineer @ Avito). Page: https://www.conf42.com/Golang_2023_Ilia_Sergunin_transaction_management_repository_pattern
+A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Ilia Sergunin](https://www.conf42.com/speaker_Ilia_Sergunin) (Senior Software Engineer @ Avito), April 20 2023. Page: https://www.conf42.com/Golang_2023_Ilia_Sergunin_transaction_management_repository_pattern
 
 Video: https://www.youtube.com/watch?v=aRsea6FFAyA
 
@@ -19,6 +19,10 @@ Most apps work with DB. Repository pattern hides complexity working with DB, but
 - The solution works only on the Go 1.13 version which was released in the 2019. The drawbacks include passing context everywhere and not being able to do long business transactions. The first benchmark shows that the difference with and without the solution is about 3.4%.
 
 - Martin Fowler defines a pattern as maintaining a list of objects affected by a business transaction. The unit of fork pattern gives batch changes in the database, which can be significantly faster than sending each change individually. The drawback is complexity. Fortunately, we can simplify it to the interface.
+
+## How to cite this talk
+
+Ilia Sergunin, "Transaction Management and Repository Pattern", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Ilia_Sergunin_transaction_management_repository_pattern
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # The Streaming Plane
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Hubert Dulay](https://www.conf42.com/speaker_Hubert_Dulay) (Developer Advocate @ StarTree). Page: https://www.conf42.com/Platform_Engineering_2024_Hubert_Dulay_streaming_plane
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Hubert Dulay](https://www.conf42.com/speaker_Hubert_Dulay) (Developer Advocate @ StarTree), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Hubert_Dulay_streaming_plane
 
 Video: https://www.youtube.com/watch?v=L8lt7nheNXA
 
 ## Abstract
 
 The streaming plane connects the operational and analytical aspects of data processing. It captures and processes real-time data, allowing it to flow seamlessly. This bridge enables organizations to make faster, data-driven decisions based on both real-time and historical data.
+
+## How to cite this talk
+
+Hubert Dulay, "The Streaming Plane", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Hubert_Dulay_streaming_plane
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Patterns of Adoptions and Depreciation
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Omer Kahani](https://www.conf42.com/speaker_Omer_Kahani) (Staff Software Engineer, Platform Infra Group @ Snyk). Page: https://www.conf42.com/Cloud_Native_2023_Omer_Kahani_patterns_adoptions_depreciation
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Omer Kahani](https://www.conf42.com/speaker_Omer_Kahani) (Staff Software Engineer, Platform Infra Group @ Snyk), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Omer_Kahani_patterns_adoptions_depreciation
 
 Video: https://www.youtube.com/watch?v=l2guSHfNaLI
 
@@ -20,6 +20,10 @@ The talk will explore using incentives to improve the transition process with so
 - Early adoptions must represent as many use cases and groups as possible. Use high level manager support. Sticks are not excuse for not doing anything else. Trust, good product, self serve migration all must be used before sticks.
 
 - So to summarize, we talked about the technology adoptions cycle and how to segment our R D organization the different approaches for each segment. We talked about migration difficulty and how it affects the majority. And finally we talk about sticks and forcing change. For anything else please reach out on Twitter.
+
+## How to cite this talk
+
+Omer Kahani, "Patterns of Adoptions and Depreciation", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Omer_Kahani_patterns_adoptions_depreciation
 
 ## Transcript
 

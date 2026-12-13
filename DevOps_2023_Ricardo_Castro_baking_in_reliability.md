@@ -1,6 +1,6 @@
 # Baking in Reliability
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Ricardo Castro](https://www.conf42.com/speaker_Ricardo_Castro) (Principal SRE @ FanDuel / Blip.pt). Page: https://www.conf42.com/DevOps_2023_Ricardo_Castro_baking_in_reliability
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Ricardo Castro](https://www.conf42.com/speaker_Ricardo_Castro) (Principal SRE @ FanDuel / Blip.pt), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Ricardo_Castro_baking_in_reliability
 
 Video: https://www.youtube.com/watch?v=Lw7JZxh8dL0
 
@@ -25,6 +25,10 @@ But if you were tasked with implementing “reliability engineering” how would
 - It's very helpful to have a reliability framework. It will create a shared language to talk about reliability between teams. As with any practice, having executive support can be very beneficial. Very important for reliability engineering is to invest in observability.
 
 - We talked about why there's a sudden interest in reliability engineering and SRE in particular. And then we went through some useful tips, things that I usually do on a daily basis to help me do this reliability work regularly. These tips could be a presentation on its own.
+
+## How to cite this talk
+
+Ricardo Castro, "Baking in Reliability", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Ricardo_Castro_baking_in_reliability
 
 ## Transcript
 

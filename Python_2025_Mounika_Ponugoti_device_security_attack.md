@@ -1,12 +1,16 @@
 # Enhancing Embedded Device Security: Mitigating Attack Risks Cost-Effectively
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Mounika Ponugoti](https://www.conf42.com/speaker_Mounika_Ponugoti) (Staff Engineer @ Qualcomm). Page: https://www.conf42.com/Python_2025_Mounika_Ponugoti_device_security_attack
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Mounika Ponugoti](https://www.conf42.com/speaker_Mounika_Ponugoti) (Staff Engineer @ Qualcomm), February 6 2025. Page: https://www.conf42.com/Python_2025_Mounika_Ponugoti_device_security_attack
 
 Video: https://www.youtube.com/watch?v=maii9nI5eDs
 
 ## Abstract
 
 Protect your embedded devices from sophisticated cyberattacks! Learn cost-effective strategies like secure coding, secure boot, CFI, encryption, ASLR, and more to reduce vulnerabilities by up to 85%. Balance performance and security to safeguard IoT, vehicles, and medical devices
+
+## How to cite this talk
+
+Mounika Ponugoti, "Enhancing Embedded Device Security: Mitigating Attack Risks Cost-Effectively", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Mounika_Ponugoti_device_security_attack
 
 ## Transcript
 

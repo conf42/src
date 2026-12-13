@@ -1,6 +1,6 @@
 # Infrastructure as Code (IaC) Security Best Practices and Strategies
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs). Page: https://www.conf42.com/DevSecOps_2023_Joshua_Arvin_Lat_iac_security_best_practices
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Joshua Arvin Lat](https://www.conf42.com/speaker_Joshua_Arvin_Lat) (CTO @ NuWorks Interactive Labs), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Joshua_Arvin_Lat_iac_security_best_practices
 
 Video: https://www.youtube.com/watch?v=sswhNIuY6-M
 
@@ -15,6 +15,10 @@ In this talk, we will dive deep into the best practices and strategies for secur
 - The more we use the cloud and the more complex the system gets, the more components it would have. One of the techniques available would be the usage of infrastructure as code tools to convert a complex infrastructure into templates. It's important to avoid insecure defaults and of course regularly check for announcements in cloud platforms.
 
 - The challenge is what if you decided to launch a server in a public subnet and inside that server you're going to run the IAC templates. If that server gets compromised, what could possibly happen next? The next best practice would be to track and manage changes using version control tools.
+
+## How to cite this talk
+
+Joshua Arvin Lat, "Infrastructure as Code (IaC) Security Best Practices and Strategies", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Joshua_Arvin_Lat_iac_security_best_practices
 
 ## Transcript
 

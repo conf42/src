@@ -1,12 +1,16 @@
 # Cloud-Powered Retail: Serving Future Needs Today
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Rustam Orudzhev](https://www.conf42.com/speaker_Rustam_Orudzhev) (Digital Ecosystem Products expert). Page: https://www.conf42.com/Cloud_Native_2025_Rustam_Orudzhev_retail_services_optimization
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Rustam Orudzhev](https://www.conf42.com/speaker_Rustam_Orudzhev) (Digital Ecosystem Products expert), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Rustam_Orudzhev_retail_services_optimization
 
 Video: https://www.youtube.com/watch?v=EL9-1NSjocQ
 
 ## Abstract
 
 This talk shows how cloud-native technologies are transforming retail by driving agility, personalization, and real-time decision-making to meet evolving customer expectations and future needs.
+
+## How to cite this talk
+
+Rustam Orudzhev, "Cloud-Powered Retail: Serving Future Needs Today", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Rustam_Orudzhev_retail_services_optimization
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Building High-Performance Multi-Agentic AI Systems in Rust: 40% Faster Enterprise Transformation with Memory Safety Guarantees
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Sidhanta Panigrahy](https://www.conf42.com/speaker_Sidhanta_Panigrahy) (Director Business Technology @ Okta). Page: https://www.conf42.com/Rustlang_2025_Sidhanta_Panigrahy_memory_safety_zero
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Sidhanta Panigrahy](https://www.conf42.com/speaker_Sidhanta_Panigrahy) (Director Business Technology @ Okta), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Sidhanta_Panigrahy_memory_safety_zero
 
 Video: https://www.youtube.com/watch?v=e_jm2WikexM
 
 ## Abstract
 
 Fortune 500 secret: Rust powers AI agents processing 50M+ interactions with ZERO memory leaks! Watch live demos of Tokio-based systems delivering 40% faster enterprise transformation. Walk away with production templates that eliminate the crashes plaguing Python/Go AI deployments.
+
+## How to cite this talk
+
+Sidhanta Panigrahy, "Building High-Performance Multi-Agentic AI Systems in Rust: 40% Faster Enterprise Transformation with Memory Safety Guarantees", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Sidhanta_Panigrahy_memory_safety_zero
 
 ## Transcript
 

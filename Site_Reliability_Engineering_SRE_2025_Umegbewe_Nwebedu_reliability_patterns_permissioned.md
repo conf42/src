@@ -1,12 +1,16 @@
 # Reliability Patterns in Permissioned Blockchain Systems
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Umegbewe Nwebedu](https://www.conf42.com/speaker_Umegbewe_Nwebedu) (Botanix Labs). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Umegbewe_Nwebedu_reliability_patterns_permissioned
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Umegbewe Nwebedu](https://www.conf42.com/speaker_Umegbewe_Nwebedu) (Botanix Labs), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Umegbewe_Nwebedu_reliability_patterns_permissioned
 
 Video: https://www.youtube.com/watch?v=e7QDI44ahsE
 
 ## Abstract
 
 Unlock the secrets to rock-solid, high-performance permissioned blockchains! Learn how to bolster fault tolerance and secure dependable transactions in Hyperledger Fabric networks. From consensus resilience to disaster recovery, discover hands-on patterns that guarantee reliability at scale.
+
+## How to cite this talk
+
+Umegbewe Nwebedu, "Reliability Patterns in Permissioned Blockchain Systems", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Umegbewe_Nwebedu_reliability_patterns_permissioned
 
 ## Transcript
 

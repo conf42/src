@@ -1,6 +1,6 @@
 # Beginning your own data engineering projects
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Hui Xiang Chua](https://www.conf42.com/speaker_Hui_Xiang_Chua) (Senior Analytics Manager @ Essence). Page: https://www.conf42.com/Python_2021_Hui_Xiang_Chua_data_engineering_projects
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Hui Xiang Chua](https://www.conf42.com/speaker_Hui_Xiang_Chua) (Senior Analytics Manager @ Essence), May 27 2021. Page: https://www.conf42.com/Python_2021_Hui_Xiang_Chua_data_engineering_projects
 
 Video: https://www.youtube.com/watch?v=JsiwcZkH75c
 
@@ -21,6 +21,10 @@ Collecting and maintaining quality data is at the heart of data engineering. Bef
 - Second use case on creating a blended face based on multiple images. In this case also we are getting data, in this case image of the Internet. What I did after that was to make use of open source library hosted on GitHub. There is no one single rule when it comes to data engineering.
 
 - I maintain a data science block called data double confirm. Over here I cover a lot of other things related to various data science tasks. Web scraping is one big component related to data collection. From there, with the data we have, we can perform data visualization or statistical analysis.
+
+## How to cite this talk
+
+Hui Xiang Chua, "Beginning your own data engineering projects", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Hui_Xiang_Chua_data_engineering_projects
 
 ## Transcript
 

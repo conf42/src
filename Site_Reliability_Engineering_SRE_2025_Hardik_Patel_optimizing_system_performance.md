@@ -1,12 +1,16 @@
 # Optimizing System Performance: The Power of Observability in Distributed Environments
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Hardik Patel](https://www.conf42.com/speaker_Hardik_Patel) (Manager, Software Development @ PayPal). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Hardik_Patel_optimizing_system_performance
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Hardik Patel](https://www.conf42.com/speaker_Hardik_Patel) (Manager, Software Development @ PayPal), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Hardik_Patel_optimizing_system_performance
 
 Video: https://www.youtube.com/watch?v=JDNbTUYLt0M
 
 ## Abstract
 
 Unlock the power of observability to boost your distributed systems! Learn how metrics, logs, and traces improve performance, reduce downtime, and enhance reliability. Discover strategies, best practices, and tools that drive efficiency and transform user experiences.
+
+## How to cite this talk
+
+Hardik Patel, "Optimizing System Performance: The Power of Observability in Distributed Environments", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Hardik_Patel_optimizing_system_performance
 
 ## Transcript
 

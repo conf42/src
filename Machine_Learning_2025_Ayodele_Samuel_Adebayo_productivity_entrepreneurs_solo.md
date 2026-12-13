@@ -1,12 +1,16 @@
 # AI-powered Productivity: Boosting Productivity for Software Engineers using Open-Source LLMs
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Ayodele Samuel Adebayo](https://www.conf42.com/speaker_Ayodele_Samuel_Adebayo) (Software Engineer @ Hashnode). Page: https://www.conf42.com/Machine_Learning_2025_Ayodele_Samuel_Adebayo_productivity_entrepreneurs_solo
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Ayodele Samuel Adebayo](https://www.conf42.com/speaker_Ayodele_Samuel_Adebayo) (Software Engineer @ Hashnode), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Ayodele_Samuel_Adebayo_productivity_entrepreneurs_solo
 
 Video: https://www.youtube.com/watch?v=_U648eP2MhY
 
 ## Abstract
 
 AI tools are revolutionizing how solo entrepreneurs manage their businesses. In this talk, I’ll showcase practical AI applications that enhance efficiency, from automating workflows to scaling content creation helping entrepreneurs maximize productivity with minimal resources.
+
+## How to cite this talk
+
+Ayodele Samuel Adebayo, "AI-powered Productivity: Boosting Productivity for Software Engineers using Open-Source LLMs", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Ayodele_Samuel_Adebayo_productivity_entrepreneurs_solo
 
 ## Transcript
 

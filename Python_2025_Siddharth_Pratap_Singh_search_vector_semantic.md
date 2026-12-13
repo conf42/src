@@ -1,12 +1,16 @@
 # Transforming Search: Vector-Based Semantic Search for Enhanced Information Retrieval
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Siddharth Pratap Singh](https://www.conf42.com/speaker_Siddharth_Pratap_Singh) (Staff Data Scientist @ Walmart Labs). Page: https://www.conf42.com/Python_2025_Siddharth_Pratap_Singh_search_vector_semantic
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Siddharth Pratap Singh](https://www.conf42.com/speaker_Siddharth_Pratap_Singh) (Staff Data Scientist @ Walmart Labs), February 6 2025. Page: https://www.conf42.com/Python_2025_Siddharth_Pratap_Singh_search_vector_semantic
 
 Video: https://www.youtube.com/watch?v=oTgAW-88VB0
 
 ## Abstract
 
 Discover how vector-based semantic search is transforming information retrieval! From boosting product discovery by 35% to cutting healthcare retrieval time by 60%, this talk dives into groundbreaking tech, practical strategies, and real-world wins. Learn to revolutionize search in milliseconds!
+
+## How to cite this talk
+
+Siddharth Pratap Singh, "Transforming Search: Vector-Based Semantic Search for Enhanced Information Retrieval", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Siddharth_Pratap_Singh_search_vector_semantic
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Next-Gen SAP BW Migration: Seamless AWS Cloud Transformation with Enhanced Performance and Scalability
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Gopikrishna Yeturi](https://www.conf42.com/speaker_Gopikrishna_Yeturi) (Senior specialist package implementation @ LTIMindtree). Page: https://www.conf42.com/Python_2025_Gopikrishna_Yeturi_sap_migration_performance
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Gopikrishna Yeturi](https://www.conf42.com/speaker_Gopikrishna_Yeturi) (Senior specialist package implementation @ LTIMindtree), February 6 2025. Page: https://www.conf42.com/Python_2025_Gopikrishna_Yeturi_sap_migration_performance
 
 Video: https://www.youtube.com/watch?v=qgljhGMOOYE
 
 ## Abstract
 
 Unlock the power of AWS for SAP BW! Discover proven strategies to migrate seamlessly from on-prem to cloud, cutting timelines by 40% and boosting query performance by 30%. Learn to handle petabyte-scale data, optimize costs
+
+## How to cite this talk
+
+Gopikrishna Yeturi, "Next-Gen SAP BW Migration: Seamless AWS Cloud Transformation with Enhanced Performance and Scalability", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Gopikrishna_Yeturi_sap_migration_performance
 
 ## Transcript
 

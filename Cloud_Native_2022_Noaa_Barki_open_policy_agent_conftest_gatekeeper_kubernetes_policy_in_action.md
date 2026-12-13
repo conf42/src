@@ -1,6 +1,6 @@
 # Deep-dive into Open Policy Agent + Conftest + GateKeeper: Kubernetes Policy in Action
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Noaa Barki](https://www.conf42.com/speaker_Noaa_Barki) (Developer Advocate @ Datree). Page: https://www.conf42.com/Cloud_Native_2022_Noaa_Barki_open_policy_agent_conftest_gatekeeper_kubernetes_policy_in_action
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Noaa Barki](https://www.conf42.com/speaker_Noaa_Barki) (Developer Advocate @ Datree), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Noaa_Barki_open_policy_agent_conftest_gatekeeper_kubernetes_policy_in_action
 
 Video: https://www.youtube.com/watch?v=1F5sGy3ONW4
 
@@ -27,6 +27,10 @@ This talk will show real-life use cases of how to use those technologies in prod
 - As your organization grows, you would probably want to modify or to change some of your policies. This can be very challenging tasks when your policies are written both as rego files and as a constraint template for a gatekeeper. Argo CD makes life so much easier and it's specifically designed to make continuous deployment in kubernetes more efficient.
 
 - Argo CD is made just for that, to make continuous deployment in kubernetes more efficient. It does it by simply reversing the flow instead of pushing the changes to the cluster. Argo pulls those changes from a git repository. It's recommended to separate between the application source code and another repository to the application configuration.
+
+## How to cite this talk
+
+Noaa Barki, "Deep-dive into Open Policy Agent + Conftest + GateKeeper: Kubernetes Policy in Action", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Noaa_Barki_open_policy_agent_conftest_gatekeeper_kubernetes_policy_in_action
 
 ## Transcript
 

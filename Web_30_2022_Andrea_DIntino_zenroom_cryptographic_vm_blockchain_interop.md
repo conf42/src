@@ -1,6 +1,6 @@
 # Zenroom: cryptographic VM for blockchain interop
 
-A talk at [Conf42 Web 3.0 2022](https://www.conf42.com/web2022) by [Andrea D'Intino](https://www.conf42.com/speaker_Andrea_DIntino) (Co-founder @ Forkbomb). Page: https://www.conf42.com/Web_30_2022_Andrea_DIntino_zenroom_cryptographic_vm_blockchain_interop
+A talk at [Conf42 Web 3.0 2022](https://www.conf42.com/web2022) by [Andrea D'Intino](https://www.conf42.com/speaker_Andrea_DIntino) (Co-founder @ Forkbomb), December 15 2022. Page: https://www.conf42.com/Web_30_2022_Andrea_DIntino_zenroom_cryptographic_vm_blockchain_interop
 
 Video: https://www.youtube.com/watch?v=cjkQeoQKxsM
 
@@ -15,6 +15,10 @@ Video: https://www.youtube.com/watch?v=cjkQeoQKxsM
 - Zentsworm is a project within the EPSI project. EPSI stands for european blockchain service infrastructure. We have developed a swarm of blockchain oracles technology. For example for blockchain interoperability or feeding the blockchain with data from the Internet.
 
 - Zantmo storage is a distributed key value storage for caching and sharding. All the code you've seen is open source. The last thing I want to show you is our w three CD method.
+
+## How to cite this talk
+
+Andrea D'Intino, "Zenroom: cryptographic VM for blockchain interop", Conf42 Web 3.0 2022, December 15 2022. https://www.conf42.com/Web_30_2022_Andrea_DIntino_zenroom_cryptographic_vm_blockchain_interop
 
 ## Transcript
 

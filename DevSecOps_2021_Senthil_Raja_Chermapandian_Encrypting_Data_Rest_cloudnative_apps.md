@@ -1,6 +1,6 @@
 # Patterns for Encrypting Data at Rest in Cloud-native Applications
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Senthil Raja Chermapandian](https://www.conf42.com/speaker_Senthil_Raja_Chermapandian) (Principal Software Engineer @ Ericsson). Page: https://www.conf42.com/DevSecOps_2021_Senthil_Raja_Chermapandian_Encrypting_Data_Rest_cloudnative_apps
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Senthil Raja Chermapandian](https://www.conf42.com/speaker_Senthil_Raja_Chermapandian) (Principal Software Engineer @ Ericsson), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Senthil_Raja_Chermapandian_Encrypting_Data_Rest_cloudnative_apps
 
 Video: https://www.youtube.com/watch?v=eC39cVFlbVk
 
@@ -27,6 +27,10 @@ Encryption is the de-facto mechanism to protect data from malicious users. Encry
 - The third pattern that I want to present is volume level encryption. Public cloud providers invariably provide you with volume services which have inherent capability of encrypting. The final pattern that you should consider is the disk level encryption, which has the highest attack surface.
 
 - I hope you will be able to choose what is the right type of data encryption at rest. With that, I come to the end of this presentation. If you have any questions, you can reach out to me on Twitter itself.
+
+## How to cite this talk
+
+Senthil Raja Chermapandian, "Patterns for Encrypting Data at Rest in Cloud-native Applications", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Senthil_Raja_Chermapandian_Encrypting_Data_Rest_cloudnative_apps
 
 ## Transcript
 

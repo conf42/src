@@ -1,6 +1,6 @@
 # Improving resilience through continuous SLO validation using chaos engineering
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Uma Mukkara](https://www.conf42.com/speaker_Uma_Mukkara) (CEO @ Chaos Native). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Uma_Mukkara_continuous_SLO_validation_using_chaos_engineering
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Uma Mukkara](https://www.conf42.com/speaker_Uma_Mukkara) (CEO @ Chaos Native), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Uma_Mukkara_continuous_SLO_validation_using_chaos_engineering
 
 Video: https://www.youtube.com/watch?v=sbR0zEDZYGY
 
@@ -19,6 +19,10 @@ In this session, Uma Mukkara will talk about how Site Reliability Engineers can 
 - Litmus has been adopted by some of the big enterprise DevOps teams. You can use litmus to do real practical chaos engineering in your DevOps. Use it in any of the following use cases, SLO validation or management.
 
 - Litmus Chaos again is a popular open source chaos engineering platform. It's conveniently hosted for free at Chaos native Cloud. The entire set of experiments or suite of experiments are available on Chaos native cloud, or you can host it on your on premise.
+
+## How to cite this talk
+
+Uma Mukkara, "Improving resilience through continuous SLO validation using chaos engineering", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Uma_Mukkara_continuous_SLO_validation_using_chaos_engineering
 
 ## Transcript
 

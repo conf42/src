@@ -1,12 +1,16 @@
 # Enterprise Data Warehouses for Nonprofits: Driving Impact with Data Strategies
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Rao Marapatla](https://www.conf42.com/speaker_Rao_Marapatla) (Director, Data Infrastructure and Reporting (BI Solution Architect) @ BreakthroughT1D). Page: https://www.conf42.com/Python_2025_Rao_Marapatla_data_warehouses_nonprofits
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Rao Marapatla](https://www.conf42.com/speaker_Rao_Marapatla) (Director, Data Infrastructure and Reporting (BI Solution Architect) @ BreakthroughT1D), February 6 2025. Page: https://www.conf42.com/Python_2025_Rao_Marapatla_data_warehouses_nonprofits
 
 Video: https://www.youtube.com/watch?v=wwAwNaF3TpE
 
 ## Abstract
 
 Discover how Enterprise Data Warehouses can revolutionize nonprofit operations! Learn to integrate donor, fundraising, and financial data into a single platform, drive insights with real-time analytics, and boost efficiency by 35%. Empower your mission with data-driven strategies for lasting impact!
+
+## How to cite this talk
+
+Rao Marapatla, "Enterprise Data Warehouses for Nonprofits: Driving Impact with Data Strategies", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Rao_Marapatla_data_warehouses_nonprofits
 
 ## Transcript
 

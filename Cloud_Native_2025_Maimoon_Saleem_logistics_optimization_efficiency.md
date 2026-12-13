@@ -1,12 +1,16 @@
 # Revolutionizing Last-Mile Delivery: The Power of Cloud Computing and IoT
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Maimoon Saleem](https://www.conf42.com/speaker_Maimoon_Saleem) (Senior Program Manager @ Amazon). Page: https://www.conf42.com/Cloud_Native_2025_Maimoon_Saleem_logistics_optimization_efficiency
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Maimoon Saleem](https://www.conf42.com/speaker_Maimoon_Saleem) (Senior Program Manager @ Amazon), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Maimoon_Saleem_logistics_optimization_efficiency
 
 Video: https://www.youtube.com/watch?v=A16Yc05DWcs
 
 ## Abstract
 
 Explore how cloud computing and IoT are transforming last-mile delivery by enabling real-time tracking, predictive analytics, and smart logistics.
+
+## How to cite this talk
+
+Maimoon Saleem, "Revolutionizing Last-Mile Delivery: The Power of Cloud Computing and IoT", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Maimoon_Saleem_logistics_optimization_efficiency
 
 ## Transcript
 

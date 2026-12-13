@@ -1,6 +1,6 @@
 # Why Database Migrations Fail Silently
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Saumya Tyagi](https://www.conf42.com/speaker_Saumya_Tyagi) (Principal Software Engineer @ Microsoft AI). Page: https://www.conf42.com/Chaos_Engineering_2026_Saumya_Tyagi_database_migration_fail
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Saumya Tyagi](https://www.conf42.com/speaker_Saumya_Tyagi) (Principal Software Engineer @ Microsoft AI), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Saumya_Tyagi_database_migration_fail
 
 Video: https://www.youtube.com/watch?v=eGYxCnJmT7Q
 
@@ -24,6 +24,10 @@ reads, and controlled rollouts to uncover problems earlier.
 
 The goal is to give engineers practical ways to test migration safety,
 detect silent failures, and know when it's safe to cut over.
+
+## How to cite this talk
+
+Saumya Tyagi, "Why Database Migrations Fail Silently", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Saumya_Tyagi_database_migration_fail
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Tracing For Everything - RESTifying OpenTelemetry Traces
 
-A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Justin Scherer](https://www.conf42.com/speaker_Justin_Scherer) (Lead Software Engineer @ Northwestern Mutual) and [Justin Snyder](https://www.conf42.com/speaker_Justin_Snyder) (Manager DevOps Engineering @ Northwestern Mutual). Page: https://www.conf42.com/Observability_2024_Justin_Scherer_Justin_Snyder_restifying_traces_tracing
+A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Justin Scherer](https://www.conf42.com/speaker_Justin_Scherer) (Lead Software Engineer @ Northwestern Mutual) and [Justin Snyder](https://www.conf42.com/speaker_Justin_Snyder) (Manager DevOps Engineering @ Northwestern Mutual), June 13 2024. Page: https://www.conf42.com/Observability_2024_Justin_Scherer_Justin_Snyder_restifying_traces_tracing
 
 Video: https://www.youtube.com/watch?v=64FY0yIW3lk
 
@@ -15,6 +15,10 @@ OpenTelemetry is an easy way to get instant observability in your system. But, i
 - The idea here is to extend that instrumentation by placing trace creation or traces throughout our code strategically where it makes more sense for our processes. We can create a trace that tracks that entire process and then has spans within each sub element of that process. That information from the end to end trace will now be viewable in whatever observability backend you're using.
 
 - So what are the next steps for our tool? Well, we need to standardize around trace creation. Number two is ease of use. Then finally, we're looking at open sourcing our tooling.
+
+## How to cite this talk
+
+Justin Scherer and Justin Snyder, "Tracing For Everything - RESTifying OpenTelemetry Traces", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Justin_Scherer_Justin_Snyder_restifying_traces_tracing
 
 ## Transcript
 

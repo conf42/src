@@ -1,6 +1,6 @@
 # Enterprise AI Implementation - Tech Stack, Use-cases and Success
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Tabraiz Feham](https://www.conf42.com/speaker_Tabraiz_Feham) (SaaS Product Development @ Aviatrix). Page: https://www.conf42.com/Machine_Learning_2024_Tabraiz_Feham_enterprise_implementation_stack
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Tabraiz Feham](https://www.conf42.com/speaker_Tabraiz_Feham) (SaaS Product Development @ Aviatrix), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Tabraiz_Feham_enterprise_implementation_stack
 
 Video: https://www.youtube.com/watch?v=ZrL09g2-BjA
 
@@ -17,6 +17,10 @@ Begin your AI journey! Join my Enterprise AI Implementation session for an in-de
 - The chatbot utilizes AI and machine learning to handle common customer inquiries and efficiently escalate complex issues. The next featured initiative is implementation of GitHub Copilot at Aviatrix which revolutionizes code development. This tech stack significantly enhances our development efficiency.
 
 - Present AI transforms business communication by leveraging AI to create engaging and effective presentations. Using present AI, we've achieved a 70% reduction in presentation preparation time. This AI powered platform significantly enhances our efficiency and impact in creating engaging, customized presentations.
+
+## How to cite this talk
+
+Tabraiz Feham, "Enterprise AI Implementation - Tech Stack, Use-cases and Success", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Tabraiz_Feham_enterprise_implementation_stack
 
 ## Transcript
 

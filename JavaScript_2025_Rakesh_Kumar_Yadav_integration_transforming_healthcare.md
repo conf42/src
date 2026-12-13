@@ -1,12 +1,16 @@
 # JavaScript AI Integration: Transforming Healthcare Operations with Measurable Gains
 
-A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Rakesh Kumar Yadav](https://www.conf42.com/speaker_Rakesh_Kumar_Yadav) (Humanitarian Consultancy Placement @ Rajiv Gandhi Proudyogiki Vishwavidyalaya). Page: https://www.conf42.com/JavaScript_2025_Rakesh_Kumar_Yadav_integration_transforming_healthcare
+A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Rakesh Kumar Yadav](https://www.conf42.com/speaker_Rakesh_Kumar_Yadav) (Humanitarian Consultancy Placement @ Rajiv Gandhi Proudyogiki Vishwavidyalaya), October 30 2025. Page: https://www.conf42.com/JavaScript_2025_Rakesh_Kumar_Yadav_integration_transforming_healthcare
 
 Video: https://www.youtube.com/watch?v=YSlr0N4YL1E
 
 ## Abstract
 
 Discover how JavaScript developers are revolutionizing healthcare with AI-powered solutions. See real implementations using React, Node.js, and ML libraries that streamline operations and save lives. Practical code, proven patterns, measurable impact.
+
+## How to cite this talk
+
+Rakesh Kumar Yadav, "JavaScript AI Integration: Transforming Healthcare Operations with Measurable Gains", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Rakesh_Kumar_Yadav_integration_transforming_healthcare
 
 ## Transcript
 

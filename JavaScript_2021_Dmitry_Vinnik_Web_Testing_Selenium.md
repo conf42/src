@@ -1,6 +1,6 @@
 # Modern Web Testing: Going Beyond Selenium
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Dmitry Vinnik](https://www.conf42.com/speaker_Dmitry_Vinnik) (Developer Advocate @ Facebook). Page: https://www.conf42.com/JavaScript_2021_Dmitry_Vinnik_Web_Testing_Selenium
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Dmitry Vinnik](https://www.conf42.com/speaker_Dmitry_Vinnik) (Developer Advocate @ Facebook), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Dmitry_Vinnik_Web_Testing_Selenium
 
 Video: https://www.youtube.com/watch?v=lVYO1_IEpxI
 
@@ -29,6 +29,10 @@ In this talk, we dive into test solutions evolved from Selenium like Protractor,
 - Proractor is end to end test framework for angular apps. It knows exactly when the app is loaded and ready to be tested. But there are so many other UI frameworks. Non selenium UI test frameworks is the next thing to try.
 
 - Test cafe and Cypressio both allow you to parallel execute your tests. Choose flexibility and your use case. Do not have different tools test tools in your test infrastructure. Think about return on investment.
+
+## How to cite this talk
+
+Dmitry Vinnik, "Modern Web Testing: Going Beyond Selenium", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Dmitry_Vinnik_Web_Testing_Selenium
 
 ## Transcript
 

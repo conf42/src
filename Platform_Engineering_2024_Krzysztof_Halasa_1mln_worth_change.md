@@ -1,6 +1,6 @@
 # Platform Engineering - a 1 mln $ worth change
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Krzysztof Halasa](https://www.conf42.com/speaker_Krzysztof_Halasa) (IT Management Advisor @ BlueSoft). Page: https://www.conf42.com/Platform_Engineering_2024_Krzysztof_Halasa_1mln_worth_change
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Krzysztof Halasa](https://www.conf42.com/speaker_Krzysztof_Halasa) (IT Management Advisor @ BlueSoft), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Krzysztof_Halasa_1mln_worth_change
 
 Video: https://www.youtube.com/watch?v=DMUaFNGxyCI
 
@@ -8,6 +8,10 @@ Video: https://www.youtube.com/watch?v=DMUaFNGxyCI
 
 Platform Engineering is a technical topic? Wrong! It's more about business than you may imagine.
 How to approach Platforms, so it is beneficial from the financial perspective? How to do it right, and how much money can be saved with Platform Engineering? I will provide you with answers!
+
+## How to cite this talk
+
+Krzysztof Halasa, "Platform Engineering - a 1 mln $ worth change", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Krzysztof_Halasa_1mln_worth_change
 
 ## Transcript
 

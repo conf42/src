@@ -1,12 +1,16 @@
 # Empowering IoT and 5G with Software-Defined Networking: A Blueprint for Agility, Scalability, and Intelligence
 
-A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Sai Charan Madugula](https://www.conf42.com/speaker_Sai_Charan_Madugula) (University of Central Missouri). Page: https://www.conf42.com/Chaos_Engineering_2025_Sai_Charan_Madugula_iot_networking_agility
+A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Sai Charan Madugula](https://www.conf42.com/speaker_Sai_Charan_Madugula) (University of Central Missouri), February 20 2025. Page: https://www.conf42.com/Chaos_Engineering_2025_Sai_Charan_Madugula_iot_networking_agility
 
 Video: https://www.youtube.com/watch?v=2TH9LebnNOA
 
 ## Abstract
 
 Discover how Software-Defined Networking (SDN) revolutionizes IoT and 5G! From enabling smart cities to powering ultra-fast, low-latency 5G, this talk unveils SDN's role in scalability  and intelligence. Learn actionable strategies to build the backbone of a hyper-connected, intelligent future.
+
+## How to cite this talk
+
+Sai Charan Madugula, "Empowering IoT and 5G with Software-Defined Networking: A Blueprint for Agility, Scalability, and Intelligence", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Sai_Charan_Madugula_iot_networking_agility
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # How AI Changed Content Creation for Technical Founders
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Yelyzaveta Didenko](https://www.conf42.com/speaker_Yelyzaveta_Didenko) (Personal brand expert). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Yelyzaveta_Didenko_content_creation_founders
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Yelyzaveta Didenko](https://www.conf42.com/speaker_Yelyzaveta_Didenko) (Personal brand expert), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Yelyzaveta_Didenko_content_creation_founders
 
 Video: https://www.youtube.com/watch?v=hVONsvAoxeE
 
 ## Abstract
 
 Founders, stop struggling with content! AI tools like ChatGPT & MidJourney now write, design & scale marketing for you. Learn how technical leaders automate content, boost engagement & stay focused on building game-changing products—without a marketing team.
+
+## How to cite this talk
+
+Yelyzaveta Didenko, "How AI Changed Content Creation for Technical Founders", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Yelyzaveta_Didenko_content_creation_founders
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Revolutionizing Software Development: Integrating Chaos Engineering and Feature Flags for Enhanced Reliability and Agile Response
 
-A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Matthew Schillerstrom](https://www.conf42.com/speaker_Matthew_Schillerstrom) (Senior Product Marketing Manager @ Harness / LitmusChaos / OpenFeature). Page: https://www.conf42.com/Chaos_Engineering_2024_Matthew_Schillerstrom_feature_flags_reliability_agile_response
+A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Matthew Schillerstrom](https://www.conf42.com/speaker_Matthew_Schillerstrom) (Senior Product Marketing Manager @ Harness / LitmusChaos / OpenFeature), February 15 2024. Page: https://www.conf42.com/Chaos_Engineering_2024_Matthew_Schillerstrom_feature_flags_reliability_agile_response
 
 Video: https://www.youtube.com/watch?v=kZh1gIM_6Sc
 
@@ -19,6 +19,10 @@ Explore how the integration of chaos engineering and feature flags is transformi
 -  CI CD gets you so far, but it ends at the production deployment. One bad feature equals a full rollback of a system. Deploy and release adds stress and toil to the developer. With reduced velocity, you have increased risk and ultimately poor developer experience.
 
 - But now let's talk about reliability and resilience with the business impact. What I'm seeing in the industry is that lack of testing, right? And that's where integrating chaos engineering and feature flags helps you.
+
+## How to cite this talk
+
+Matthew Schillerstrom, "Revolutionizing Software Development: Integrating Chaos Engineering and Feature Flags for Enhanced Reliability and Agile Response", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Matthew_Schillerstrom_feature_flags_reliability_agile_response
 
 ## Transcript
 

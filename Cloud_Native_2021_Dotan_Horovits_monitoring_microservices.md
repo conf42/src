@@ -1,6 +1,6 @@
 # Monitoring Microservices The Right Way
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Dotan Horovits](https://www.conf42.com/speaker_Dotan_Horovits) (Product Evangelist @ Logz.io). Page: https://www.conf42.com/Cloud_Native_2021_Dotan_Horovits_monitoring_microservices
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Dotan Horovits](https://www.conf42.com/speaker_Dotan_Horovits) (Product Evangelist @ Logz.io), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Dotan_Horovits_monitoring_microservices
 
 Video: https://www.youtube.com/watch?v=XatQZUjI9LI
 
@@ -27,6 +27,10 @@ This talk will put you on the right track for choosing the right monitoring solu
 - Cloud native is the second paradigm shift and the next one that I would like to talk about is open source and cloud services. Monitoring systems now need to provide integration with large and dynamic ecosystem of third parts platforms to provide complete observability.
 
 - The next up is metric scraping and auto discovery. Prometheus can detect the services automatically called targets in Prometheus terms and then pull the metrics off these targets. The next requirement is core scalability. Prometheus is native integration with Kubernetes and the CNCF ecosystem.
+
+## How to cite this talk
+
+Dotan Horovits, "Monitoring Microservices The Right Way", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Dotan_Horovits_monitoring_microservices
 
 ## Transcript
 

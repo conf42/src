@@ -1,12 +1,16 @@
 # Ethical Data Engineering: Addressing Privacy, Bias, and Fairness in AI Systems
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Arun Vivek Supramanian](https://www.conf42.com/speaker_Arun_Vivek_Supramanian) (Senior Data Engineer @ Amazon). Page: https://www.conf42.com/Machine_Learning_2025_Arun_Vivek_Supramanian_privacy_engineering_ethical
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Arun Vivek Supramanian](https://www.conf42.com/speaker_Arun_Vivek_Supramanian) (Senior Data Engineer @ Amazon), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Arun_Vivek_Supramanian_privacy_engineering_ethical
 
 Video: https://www.youtube.com/watch?v=tUzMbLTo-bk
 
 ## Abstract
 
 In the age of AI, data engineers hold the key to building fair, private, and transparent systems. Discover how to tackle privacy risks and algorithmic bias through cutting-edge techniques like differential privacy. Learn how ethical data practices can shape AI’s future and build societal trust.
+
+## How to cite this talk
+
+Arun Vivek Supramanian, "Ethical Data Engineering: Addressing Privacy, Bias, and Fairness in AI Systems", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Arun_Vivek_Supramanian_privacy_engineering_ethical
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Keep Your Enemies Close and Your Secrets Closer
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Audrey Long](https://www.conf42.com/speaker_Audrey_Long) (Senior Security Software Engineer @ Microsoft). Page: https://www.conf42.com/DevSecOps_2022_Audrey_Long_enemies_close_secrets_closer
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Audrey Long](https://www.conf42.com/speaker_Audrey_Long) (Senior Security Software Engineer @ Microsoft), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Audrey_Long_enemies_close_secrets_closer
 
 Video: https://www.youtube.com/watch?v=4Beo1mTmFpA
 
@@ -31,6 +31,10 @@ In this talk, Audrey will share how she and her team have been working to develo
 - Advanced entropy engines to better generate streams which closely resemble secrets. Machine learning models are also very significant to reduce the number of false positives detected. Also, secure code pipelines would be integrated by default. Adding more tools to our security toolbox is also going to be very forward looking.
 
 - Software and security need to continue to become a union, both on the development side of the house and the security side. There needs to be better integration between security and software at all levels of development. Security landscape is always changing, and we need to be dynamic in our security practices.
+
+## How to cite this talk
+
+Audrey Long, "Keep Your Enemies Close and Your Secrets Closer", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Audrey_Long_enemies_close_secrets_closer
 
 ## Transcript
 

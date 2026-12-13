@@ -1,12 +1,16 @@
 # How to hack a cloud production environment with external Terraform manipulation
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Uri Aronovici](https://www.conf42.com/speaker_Uri_Aronovici) (Co-Founder & CTO @ ZEST Security). Page: https://www.conf42.com/DevOps_2025_Uri_Aronovici_cloud_terraform_hack
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Uri Aronovici](https://www.conf42.com/speaker_Uri_Aronovici) (Co-Founder & CTO @ ZEST Security), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Uri_Aronovici_cloud_terraform_hack
 
 Video: https://www.youtube.com/watch?v=vxcwMg1oanA
 
 ## Abstract
 
 The power of Terraform providers & modules are undeniable, but so are the potential security risks if not properly managed. This session covers how widely-used Terraform open source components can be exploited to gain full control of a cloud production environment and best practices for mitigation.
+
+## How to cite this talk
+
+Uri Aronovici, "How to hack a cloud production environment with external Terraform manipulation", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Uri_Aronovici_cloud_terraform_hack
 
 ## Transcript
 

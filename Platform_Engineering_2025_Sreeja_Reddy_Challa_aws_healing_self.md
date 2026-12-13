@@ -1,12 +1,16 @@
 # Platform Engineering with AI-Driven Self-Healing AWS Infrastructure
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Sreeja Reddy Challa](https://www.conf42.com/speaker_Sreeja_Reddy_Challa) (Independent Researcher). Page: https://www.conf42.com/Platform_Engineering_2025_Sreeja_Reddy_Challa_aws_healing_self
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Sreeja Reddy Challa](https://www.conf42.com/speaker_Sreeja_Reddy_Challa) (Independent Researcher), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Sreeja_Reddy_Challa_aws_healing_self
 
 Video: https://www.youtube.com/watch?v=Dzk7inbmFdc
 
 ## Abstract
 
 Platform teams managing hundreds of AWS accounts are moving beyond reactive ops to AI-driven autonomous systems. Learn how to build self-healing infrastructure using AWS services, reduce operational toil, and evolve your platform engineering maturity.
+
+## How to cite this talk
+
+Sreeja Reddy Challa, "Platform Engineering with AI-Driven Self-Healing AWS Infrastructure", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Sreeja_Reddy_Challa_aws_healing_self
 
 ## Transcript
 

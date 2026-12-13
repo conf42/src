@@ -1,6 +1,6 @@
 # Techniques for SLOs and Error Budgets at Scale
 
-A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Fred Moyer](https://www.conf42.com/speaker_Fred_Moyer) (SRE Observability Engineer). Page: https://www.conf42.com/Observability_2023_Fred_Moyer_slos_error_budgets_scale
+A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Fred Moyer](https://www.conf42.com/speaker_Fred_Moyer) (SRE Observability Engineer), June 8 2023. Page: https://www.conf42.com/Observability_2023_Fred_Moyer_slos_error_budgets_scale
 
 Video: https://www.youtube.com/watch?v=c8Tjbmq66UU
 
@@ -37,6 +37,10 @@ error budgets across multiple teams.
 - One approach is to use an SLO and error budget for each service. This includes third party vendor services, as shown in blue here. You can roll those error rates up and get a composite error rate. The goal here is not to assign blames to teams or to different services. It's to prioritize reliability work.
 
 - My tour through techniques for slos and air budgets at scale. Feel free to reach out to me on LinkedIn or Twitter. I'd love to hear about your experiences.
+
+## How to cite this talk
+
+Fred Moyer, "Techniques for SLOs and Error Budgets at Scale", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Fred_Moyer_slos_error_budgets_scale
 
 ## Transcript
 

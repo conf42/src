@@ -1,6 +1,6 @@
 # Let's Go Build Cloud Native Pulsar Apps with Go
 
-A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [David Kjerrumgaard](https://www.conf42.com/speaker_David_Kjerrumgaard) (Developer Advocate @ StreamNative). Page: https://www.conf42.com/Golang_2023_David_Kjerrumgaard_cloud_native_pulsar_apps
+A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [David Kjerrumgaard](https://www.conf42.com/speaker_David_Kjerrumgaard) (Developer Advocate @ StreamNative), April 20 2023. Page: https://www.conf42.com/Golang_2023_David_Kjerrumgaard_cloud_native_pulsar_apps
 
 Video: https://www.youtube.com/watch?v=Qzq52ADcBD8
 
@@ -27,6 +27,10 @@ If you are building Cloud Native Apps with Go, you need a Cloud Native Streaming
 - Now that we've created the config maps, the final step is to deploy the application itself. We will do this by using the Kubecontrol apply command and specifying the deployment manifest. Let's start looking at what has happened underneath the covers.
 
 -  Apache Pulsar is a cloud native messaging and event streaming platform that's designed for cloud native environments. Go is a good fit for developing cloud native applications. All the code available for this demonstration is available at the GitHub repo shown here.
+
+## How to cite this talk
+
+David Kjerrumgaard, "Let's Go Build Cloud Native Pulsar Apps with Go", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_David_Kjerrumgaard_cloud_native_pulsar_apps
 
 ## Transcript
 

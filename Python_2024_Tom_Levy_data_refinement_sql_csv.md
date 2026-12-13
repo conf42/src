@@ -1,6 +1,6 @@
 # Mastering Data Refinement: Unleashing the Power of SQL in Python using Polars
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Tom Levy](https://www.conf42.com/speaker_Tom_Levy) (Software Engineer @ Own Company). Page: https://www.conf42.com/Python_2024_Tom_Levy_data_refinement_sql_csv
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Tom Levy](https://www.conf42.com/speaker_Tom_Levy) (Software Engineer @ Own Company), February 29 2024. Page: https://www.conf42.com/Python_2024_Tom_Levy_data_refinement_sql_csv
 
 Video: https://www.youtube.com/watch?v=eoXwZTQvZwE
 
@@ -17,6 +17,10 @@ Dive into ‘Mastering Data Refinement’ with me! Learn to filter datasets usin
 - Streaming basically repents a generator then we're using to dix in order to convert the result to row into a dictionary. A quick disclaimer, please note that for us do not support all SQL operation.
 
 - Polar's SQL Quadrax offers a very unique and powerful tool for data manipulations. Combines familiarity with SQL with the performance of rust powered operations in Apache O. I encourage you to explore this library and experience the efficiency gains firsthand.
+
+## How to cite this talk
+
+Tom Levy, "Mastering Data Refinement: Unleashing the Power of SQL in Python using Polars", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Tom_Levy_data_refinement_sql_csv
 
 ## Transcript
 

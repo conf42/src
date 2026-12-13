@@ -1,6 +1,6 @@
 # A River Runs Through It: What I Learned About DevOps Ecologies from Standing in Cold Water
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Brian Walter](https://www.conf42.com/speaker_Brian_Walter) (Co-Founder & CEO @ OpenContext). Page: https://www.conf42.com/DevOps_2024_Brian_Walter_river_runs_through_it
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Brian Walter](https://www.conf42.com/speaker_Brian_Walter) (Co-Founder & CEO @ OpenContext), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Brian_Walter_river_runs_through_it
 
 Video: https://www.youtube.com/watch?v=g7SKnbeIP6M
 
@@ -23,6 +23,10 @@ In this talk, we'll explore the unexpected intersection of fly fishing and DevOp
 - In DevOps, we recognize the software development lifecycle as a holistic system. From ideation all the way through deployment, it's essential to have an endtoend view. feedback and iterative improvement are fundamental principles. We're aligning our DevOps practices with the ever evolving demands of our digital world.
 
 - Collaboration and shared knowledge are pivotal elements in the DevOps philosophy. DevOps bridges traditionally distinct worlds of development and operations by fostering a culture of collaboration. Adaptability and continuous learning in the fast paced and ever evolving world of tech ensures that DevOps teams are well equipped to respond to emerging challenges.
+
+## How to cite this talk
+
+Brian Walter, "A River Runs Through It: What I Learned About DevOps Ecologies from Standing in Cold Water", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Brian_Walter_river_runs_through_it
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Unlocking Your Data's Potential with Python
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Senior Sales Engineer @ Snowflake). Page: https://www.conf42.com/Python_2025_Tim_Spann_vector_databases_python
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Senior Sales Engineer @ Snowflake), February 6 2025. Page: https://www.conf42.com/Python_2025_Tim_Spann_vector_databases_python
 
 Video: https://www.youtube.com/watch?v=JBkUFqwzN-Y
 
 ## Abstract
 
 The quick and easy way to supercharge your applications with many sources and types of data including unstructured, semistructured and structured.   I will show you how with Python and some other interesting tools.   I will also touch on Apache Iceberg, Apache NiFi, Snowflake and AI.
+
+## How to cite this talk
+
+Tim Spann, "Unlocking Your Data's Potential with Python", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Tim_Spann_vector_databases_python
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # SRE Anti-patterns
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Niladri Choudhuri](https://www.conf42.com/speaker_Niladri_Choudhuri) (CEO @ Xellentro). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Niladri_Choudhuri_sre_antipatterns
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Niladri Choudhuri](https://www.conf42.com/speaker_Niladri_Choudhuri) (CEO @ Xellentro), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Niladri_Choudhuri_sre_antipatterns
 
 Video: https://www.youtube.com/watch?v=57qGmSsLAgs
 
@@ -23,6 +23,10 @@ In this session, Niladri will be talking about such few anti-patterns and what n
 - Next important aspect is incident response. We have to move from a project to product approach. One single cross functional, self sufficient, self organized team where all the capabilities are there. A lot of it has to be automated. How do we learn? Through blameless postmortem.
 
 - Sre is not about only automation. The value creation starts only when the users SRE using the product or service that you have created. DevOps India Summit 2022 is coming up on 26th August 2000. Join us for more speakers speaking on various things.
+
+## How to cite this talk
+
+Niladri Choudhuri, "SRE Anti-patterns", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Niladri_Choudhuri_sre_antipatterns
 
 ## Transcript
 

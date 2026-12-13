@@ -1,6 +1,6 @@
 # Generative AI will enable crowdsourced interactivity
 
-A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Gaurab Patra](https://www.conf42.com/speaker_Gaurab_Patra) (Co-Founder @ Flurgo). Page: https://www.conf42.com/Machine_Learning_2023_Gaurab_Patra_generative_ai_crowdsourced_interactivity
+A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Gaurab Patra](https://www.conf42.com/speaker_Gaurab_Patra) (Co-Founder @ Flurgo), May 18 2023. Page: https://www.conf42.com/Machine_Learning_2023_Gaurab_Patra_generative_ai_crowdsourced_interactivity
 
 Video: https://www.youtube.com/watch?v=m0XcKByFyqE
 
@@ -27,6 +27,10 @@ With Generative AI at the forefront, tools are emerging to revolutionize interac
 - So where all we are thinking about crowdsourcing interactivity, one is definitely for idea generation. Experimentation is definitely one of the areas of crowdsourced interactivity through generative for sure. Refinement is definitely another very important area.
 
 - Generative AI has a potential to democratize creation of text, video, images, audio, everything put together to create a multimodal immersive experience. Future of content is going to be adaptive and personalized based on how people are interacting with it.
+
+## How to cite this talk
+
+Gaurab Patra, "Generative AI will enable crowdsourced interactivity", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Gaurab_Patra_generative_ai_crowdsourced_interactivity
 
 ## Transcript
 

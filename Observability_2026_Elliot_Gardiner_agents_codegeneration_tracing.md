@@ -1,6 +1,6 @@
 # Beyond Token Counts: Observability for AI Coding-Agent Trajectories
 
-A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Elliot Gardiner](https://www.conf42.com/speaker_Elliot_Gardiner) (Founding Engineer @ Code Telemetry). Page: https://www.conf42.com/Observability_2026_Elliot_Gardiner_agents_codegeneration_tracing
+A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Elliot Gardiner](https://www.conf42.com/speaker_Elliot_Gardiner) (Founding Engineer @ Code Telemetry), September 10 2026. Page: https://www.conf42.com/Observability_2026_Elliot_Gardiner_agents_codegeneration_tracing
 
 Video: https://www.youtube.com/watch?v=il86h4NsCEw
 
@@ -17,6 +17,10 @@ We’ll look at how OpenTelemetry-style events can reconstruct these trajectorie
 Finally, we’ll build a deliberately simple, explainable trajectory grader that distinguishes a clean one-pass implementation from a session that eventually succeeds after repeated iteration—or never actually satisfies its original acceptance criteria.
 
 The goal is not another developer-productivity score. It is evidence you can inspect.
+
+## How to cite this talk
+
+Elliot Gardiner, "Beyond Token Counts: Observability for AI Coding-Agent Trajectories", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Elliot_Gardiner_agents_codegeneration_tracing
 
 ## Transcript
 

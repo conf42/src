@@ -1,12 +1,16 @@
 # Platform-First Mobile Automation: Engineering Resilient Testing Infrastructure Across Enterprise Ecosystems
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Charanpreet Singh Hora](https://www.conf42.com/speaker_Charanpreet_Singh_Hora) (Senior Manager @ Cognizant). Page: https://www.conf42.com/Platform_Engineering_2025_Charanpreet_Singh_Hora_testing_ecosystems_mobile
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Charanpreet Singh Hora](https://www.conf42.com/speaker_Charanpreet_Singh_Hora) (Senior Manager @ Cognizant), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Charanpreet_Singh_Hora_testing_ecosystems_mobile
 
 Video: https://www.youtube.com/watch?v=TxmU2ElaWK4
 
 ## Abstract
 
 From 73% deployment failures to bulletproof mobile releases! Discover how platform teams slash testing costs 47% while scaling to millions of users. Live demos: K8s automation, AI-powered testing, GitOps magic. Real data from 500+ enterprises. Your infrastructure will never be the same!
+
+## How to cite this talk
+
+Charanpreet Singh Hora, "Platform-First Mobile Automation: Engineering Resilient Testing Infrastructure Across Enterprise Ecosystems", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Charanpreet_Singh_Hora_testing_ecosystems_mobile
 
 ## Transcript
 

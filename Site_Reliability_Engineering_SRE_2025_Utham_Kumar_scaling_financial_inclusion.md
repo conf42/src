@@ -1,12 +1,16 @@
 # Scaling Financial Inclusion: SRE Practices for High-Performance Payment Systems in Emerging Markets
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Utham Kumar](https://www.conf42.com/speaker_Utham_Kumar) (Nanyang Technological University). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Utham_Kumar_scaling_financial_inclusion
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Utham Kumar](https://www.conf42.com/speaker_Utham_Kumar) (Nanyang Technological University), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Utham_Kumar_scaling_financial_inclusion
 
 Video: https://www.youtube.com/watch?v=H-MbxXhcQzg
 
 ## Abstract
 
 Discover how SRE transforms payment systems in emerging markets, delivering 99.95% reliability despite unstable networks. Learn practical techniques for scaling financial services to millions of unbanked users while maintaining security and resilience in challenging environments.
+
+## How to cite this talk
+
+Utham Kumar, "Scaling Financial Inclusion: SRE Practices for High-Performance Payment Systems in Emerging Markets", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Utham_Kumar_scaling_financial_inclusion
 
 ## Transcript
 

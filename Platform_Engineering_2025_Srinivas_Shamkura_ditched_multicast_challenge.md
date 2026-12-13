@@ -1,12 +1,16 @@
 # Platform Engineering's Hidden Network Challenge: Why Cloud Platforms Ditched Multicast and How It Impacts Your Infrastructure Automation
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Srinivas Shamkura](https://www.conf42.com/speaker_Srinivas_Shamkura) (Senior Cloud Infrastructure Engineer @ SADA). Page: https://www.conf42.com/Platform_Engineering_2025_Srinivas_Shamkura_ditched_multicast_challenge
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Srinivas Shamkura](https://www.conf42.com/speaker_Srinivas_Shamkura) (Senior Cloud Infrastructure Engineer @ SADA), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Srinivas_Shamkura_ditched_multicast_challenge
 
 Video: https://www.youtube.com/watch?v=Td7EABbElkk
 
 ## Abstract
 
 Ever wonder why GCP, AWS, and Azure killed native multicast? This hidden decision is breaking your K8s scaling, slowing your automation, and costing you millions in bandwidth. Discover the 5 technical barriers that forced this choice and the game-changing solutions coming next.
+
+## How to cite this talk
+
+Srinivas Shamkura, "Platform Engineering's Hidden Network Challenge: Why Cloud Platforms Ditched Multicast and How It Impacts Your Infrastructure Automation", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Srinivas_Shamkura_ditched_multicast_challenge
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Unlocking Insights through Incident Management Reports
 
-A talk at [Conf42 Incident Management 2023](https://www.conf42.com/im2023) by [Andre Carvalho](https://www.conf42.com/speaker_Andre_Carvalho) (Incident Management Team Lead @ Sportingtech). Page: https://www.conf42.com/Incident_Management_2023_Andre_Carvalho_insights_through_reports
+A talk at [Conf42 Incident Management 2023](https://www.conf42.com/im2023) by [Andre Carvalho](https://www.conf42.com/speaker_Andre_Carvalho) (Incident Management Team Lead @ Sportingtech), October 19 2023. Page: https://www.conf42.com/Incident_Management_2023_Andre_Carvalho_insights_through_reports
 
 Video: https://www.youtube.com/watch?v=aiLClzp2cB4
 
@@ -31,6 +31,10 @@ Here are the key points we will explore:
 - Moving on how also incidents reports can give you more insights on other areas. Resource allocation. With best resource allocation, people feel less stress, they work better, they areas happier at work. This only brings benefits to the company.
 
 - By leveraging our past, we can prevent or predict till an extent the future. This will lead to increase of the revenue that can be translated into more investment into the platform. I hope I was able to waken up a little bit of curiosity in yourselves about reporting.
+
+## How to cite this talk
+
+Andre Carvalho, "Unlocking Insights through Incident Management Reports", Conf42 Incident Management 2023, October 19 2023. https://www.conf42.com/Incident_Management_2023_Andre_Carvalho_insights_through_reports
 
 ## Transcript
 

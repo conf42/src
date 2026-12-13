@@ -1,6 +1,6 @@
 # Building Real-Time AI Decision Systems with Large Language Models
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Mohanraj Varatharaj](https://www.conf42.com/speaker_Mohanraj_Varatharaj) (Lead software engineer). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Mohanraj_Varatharaj_realtime_decisions_llms
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Mohanraj Varatharaj](https://www.conf42.com/speaker_Mohanraj_Varatharaj) (Lead software engineer), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Mohanraj_Varatharaj_realtime_decisions_llms
 
 Video: https://www.youtube.com/watch?v=aNsdP7F6XAY
 
@@ -13,6 +13,10 @@ The talk examines practical implementation challenges including fragmented data 
 Drawing from enterprise implementation studies and modernization initiatives, the session will cover architectural approaches for integrating AI models into production workflows while balancing performance, observability, and operational reliability. Additional discussion will focus on how reinforcement learning, retrieval-based systems, and real-time analytics pipelines are being applied to improve responsiveness and decision quality without adding unnecessary system complexity.
 
 This session is intended for AI engineers, software developers, architects, platform teams, and technology leaders interested in practical approaches to building scalable and reliable AI-driven decision systems.
+
+## How to cite this talk
+
+Mohanraj Varatharaj, "Building Real-Time AI Decision Systems with Large Language Models", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Mohanraj_Varatharaj_realtime_decisions_llms
 
 ## Transcript
 

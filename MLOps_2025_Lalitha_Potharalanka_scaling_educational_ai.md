@@ -1,12 +1,16 @@
 # Scaling Educational AI at the Edge: MLOps Strategies for Low-Code Platforms in Resource-Constrained Environments
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Lalitha Potharalanka](https://www.conf42.com/speaker_Lalitha_Potharalanka) (Senior Appian Developer @ FDA). Page: https://www.conf42.com/MLOps_2025_Lalitha_Potharalanka_scaling_educational_ai
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Lalitha Potharalanka](https://www.conf42.com/speaker_Lalitha_Potharalanka) (Senior Appian Developer @ FDA), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Lalitha_Potharalanka_scaling_educational_ai
 
 Video: https://www.youtube.com/watch?v=GvWfz8VsZ5Q
 
 ## Abstract
 
 Deploy AI to MILLIONS of students using low-code MLOps, Master edge inference, automated bias detection & privacy-preserving pipelines that actually WORK in rural schools with terrible internet. Real nationwide case studies, proven strategies
+
+## How to cite this talk
+
+Lalitha Potharalanka, "Scaling Educational AI at the Edge: MLOps Strategies for Low-Code Platforms in Resource-Constrained Environments", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Lalitha_Potharalanka_scaling_educational_ai
 
 ## Transcript
 

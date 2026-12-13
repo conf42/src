@@ -1,12 +1,16 @@
 # Leveraging LLMs for Data-Driven Decision Making in Product Development
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Waqas Khan](https://www.conf42.com/speaker_Waqas_Khan) (Lead Product @ Kwalee). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Waqas_Khan_data_decision_development
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Waqas Khan](https://www.conf42.com/speaker_Waqas_Khan) (Lead Product @ Kwalee), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Waqas_Khan_data_decision_development
 
 Video: https://www.youtube.com/watch?v=UwBfp9W2u6c
 
 ## Abstract
 
 LLMs are revolutionizing product management! From automating customer insights to AI-driven feature prioritization, tools like GPT-4, Claude AI & LangChain are slashing dev cycles by 30%. Learn how LLM-powered analytics turn data into smarter, faster product decisions.
+
+## How to cite this talk
+
+Waqas Khan, "Leveraging LLMs for Data-Driven Decision Making in Product Development", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Waqas_Khan_data_decision_development
 
 ## Transcript
 

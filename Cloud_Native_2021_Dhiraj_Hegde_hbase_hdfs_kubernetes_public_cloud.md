@@ -1,6 +1,6 @@
 # Containing an Elephant: How we took HBase and HDFS from private data centers into Kubernetes and Public Cloud
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Dhiraj Hegde](https://www.conf42.com/speaker_Dhiraj_Hegde) (Architect @ Salesforce). Page: https://www.conf42.com/Cloud_Native_2021_Dhiraj_Hegde_hbase_hdfs_kubernetes_public_cloud
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Dhiraj Hegde](https://www.conf42.com/speaker_Dhiraj_Hegde) (Architect @ Salesforce), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Dhiraj_Hegde_hbase_hdfs_kubernetes_public_cloud
 
 Video: https://www.youtube.com/watch?v=T3_UMV6_tKw
 
@@ -27,6 +27,10 @@ Salesforce runs a very large footprint of HBase and HDFS clusters in our data ce
 - Another area of problems that we experienced was around DNS. As pods move from one hosts to another, the IP addresses keep changing. We came up with a solution where for each one of our pods we put a load balancer. But there's no guarantee that your clients are actually running in the same Kubernetes cluster.
 
 - Typically you deploy software in a certain region. You can also spread your software across different availability zones. In kubernetes there has been significant effort to make sure that you can support this kind of deployment. It's really useful for resilience in general.
+
+## How to cite this talk
+
+Dhiraj Hegde, "Containing an Elephant: How we took HBase and HDFS from private data centers into Kubernetes and Public Cloud", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Dhiraj_Hegde_hbase_hdfs_kubernetes_public_cloud
 
 ## Transcript
 

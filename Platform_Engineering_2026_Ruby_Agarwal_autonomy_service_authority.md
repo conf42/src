@@ -1,6 +1,6 @@
 # From Self-Service to Safe Autonomy: The Authority Shift
 
-A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Ruby Agarwal](https://www.conf42.com/speaker_Ruby_Agarwal) (Vice President of Engineering @ Avaya LLC). Page: https://www.conf42.com/Platform_Engineering_2026_Ruby_Agarwal_autonomy_service_authority
+A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Ruby Agarwal](https://www.conf42.com/speaker_Ruby_Agarwal) (Vice President of Engineering @ Avaya LLC), November 5 2026. Page: https://www.conf42.com/Platform_Engineering_2026_Ruby_Agarwal_autonomy_service_authority
 
 Video: https://www.youtube.com/watch?v=BEdHOseoPOs
 
@@ -17,6 +17,10 @@ This session explores the shift from validating execution to validating intent. 
 The goal is not another layer of AI guardrails. It is to rethink what self-service becomes when the consumer of the platform can create its own intent.
 
 Self-service asks: “Can I do this?” Safe autonomy adds the harder question: “Should I be allowed to decide that this needs to be done?”
+
+## How to cite this talk
+
+Ruby Agarwal, "From Self-Service to Safe Autonomy: The Authority Shift", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Ruby_Agarwal_autonomy_service_authority
 
 ## Transcript
 

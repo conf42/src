@@ -1,12 +1,16 @@
 # AI-Driven Rate Limiting for Scalable, Secure, and Cost-Efficient APIs
 
-A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Rehana Sultana Khan](https://www.conf42.com/speaker_Rehana_Sultana_Khan) (Technical Program Manager, Engineering Manager, Senior Member Engineering Staff @ Versa Networks). Page: https://www.conf42.com/JavaScript_2025_Rehana_Sultana_Khan_rate_limiting_cost
+A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Rehana Sultana Khan](https://www.conf42.com/speaker_Rehana_Sultana_Khan) (Technical Program Manager, Engineering Manager, Senior Member Engineering Staff @ Versa Networks), October 30 2025. Page: https://www.conf42.com/JavaScript_2025_Rehana_Sultana_Khan_rate_limiting_cost
 
 Video: https://www.youtube.com/watch?v=PYXt-bflVGc
 
 ## Abstract
 
 Discover how AI can revolutionize API protection! Learn to build intelligent, adaptive rate-limiting systems that cut false positives, block attacks with 96.8% accuracy, and reduce cloud costs by 27%. A must-see session for security and DevOps teams building scalable, resilient APIs.
+
+## How to cite this talk
+
+Rehana Sultana Khan, "AI-Driven Rate Limiting for Scalable, Secure, and Cost-Efficient APIs", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Rehana_Sultana_Khan_rate_limiting_cost
 
 ## Transcript
 

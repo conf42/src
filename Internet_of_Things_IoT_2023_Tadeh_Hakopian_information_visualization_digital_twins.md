@@ -1,6 +1,6 @@
 # The Next Phase of IoT - Information and Visualization with Digital Twins
 
-A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Tadeh Hakopian](https://www.conf42.com/speaker_Tadeh_Hakopian) (Program Manager @ Energy Vault). Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Tadeh_Hakopian_information_visualization_digital_twins
+A talk at [Conf42 Internet of Things (IoT) 2023](https://www.conf42.com/iot2023) by [Tadeh Hakopian](https://www.conf42.com/speaker_Tadeh_Hakopian) (Program Manager @ Energy Vault), December 14 2023. Page: https://www.conf42.com/Internet_of_Things_IoT_2023_Tadeh_Hakopian_information_visualization_digital_twins
 
 Video: https://www.youtube.com/watch?v=sLq9c7J78XU
 
@@ -25,6 +25,10 @@ More than ever data and analytics are permeating every aspect of our day to day 
 - The sooner you get started, the easier it is to change. You want to be on the leading edge of the adoption curve. The environment around IoT digital twins and the visualization constantly changes. There are many steps that you do have to be aware of.
 
 - Thanks so much for joining me in my talk today. If there's any questions or any outreach, please reach out to me, Tadehhakopian, LinkedIn, GitHub, anywhere. And thank you all again for attending my talk.
+
+## How to cite this talk
+
+Tadeh Hakopian, "The Next Phase of IoT - Information and Visualization with Digital Twins", Conf42 Internet of Things (IoT) 2023, December 14 2023. https://www.conf42.com/Internet_of_Things_IoT_2023_Tadeh_Hakopian_information_visualization_digital_twins
 
 ## Transcript
 

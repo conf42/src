@@ -1,12 +1,16 @@
 # Microservices at Scale: Unlocking Agility, Resilience, and Continuous Innovation
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Abdul Hameed Mohammed](https://www.conf42.com/speaker_Abdul_Hameed_Mohammed) (Software Engineer @ 7-Eleven). Page: https://www.conf42.com/Cloud_Native_2025_Abdul_Hameed_Mohammed_microservices_scalability_innovation
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Abdul Hameed Mohammed](https://www.conf42.com/speaker_Abdul_Hameed_Mohammed) (Software Engineer @ 7-Eleven), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Abdul_Hameed_Mohammed_microservices_scalability_innovation
 
 Video: https://www.youtube.com/watch?v=PENXyuvfKVA
 
 ## Abstract
 
 Microservices are redefining scalability, agility, and innovation—are you keeping up? Learn how industry leaders deploy 23x faster, cut MTTR by 92%, and push updates every 11.7 seconds. This talk reveals the secrets to mastering microservices at scale. Future-proof your architecture now!
+
+## How to cite this talk
+
+Abdul Hameed Mohammed, "Microservices at Scale: Unlocking Agility, Resilience, and Continuous Innovation", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Abdul_Hameed_Mohammed_microservices_scalability_innovation
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Scalable Design Systems for High-Performance Analytics Platforms
 
-A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Sonali Priya](https://www.conf42.com/speaker_Sonali_Priya) (Creative Design Director @ LB Networks). Page: https://www.conf42.com/Golang_2026_Sonali_Priya_scalable_design_systems
+A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Sonali Priya](https://www.conf42.com/speaker_Sonali_Priya) (Creative Design Director @ LB Networks), May 21 2026. Page: https://www.conf42.com/Golang_2026_Sonali_Priya_scalable_design_systems
 
 Video: https://www.youtube.com/watch?v=PVuuwgdDtgo
 
@@ -15,6 +15,10 @@ We begin with component modularity, showing how decoupled UI primitives reduce d
 We then address cross-platform consistency, outlining architectural patterns that ensure coherence across dashboards, embedded analytics, and operational tools while accommodating product-level variations. The session also covers versioning strategies, including semantic versioning and controlled release channels, to evolve systems without breaking dependent applications.
 
 Finally, we explore governance models that enable sustainable scaling, including contribution workflows, review standards, accessibility enforcement, and decision frameworks that balance autonomy with alignment.
+
+## How to cite this talk
+
+Sonali Priya, "Scalable Design Systems for High-Performance Analytics Platforms", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Sonali_Priya_scalable_design_systems
 
 ## Transcript
 

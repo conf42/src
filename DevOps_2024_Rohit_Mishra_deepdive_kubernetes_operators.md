@@ -1,6 +1,6 @@
 # Deep Dive into Kubernetes Operators: Learning the "Why", "How" & "What" of DevOps's Best Friend
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Rohit Mishra](https://www.conf42.com/speaker_Rohit_Mishra) (Senior Customer Engineer @ Google Cloud). Page: https://www.conf42.com/DevOps_2024_Rohit_Mishra_deepdive_kubernetes_operators
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Rohit Mishra](https://www.conf42.com/speaker_Rohit_Mishra) (Senior Customer Engineer @ Google Cloud), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Rohit_Mishra_deepdive_kubernetes_operators
 
 Video: https://www.youtube.com/watch?v=_WDaKgFrj8A
 
@@ -38,6 +38,10 @@ Why now?
 - This talk is revolving around Kube builder and operator SDK or the operator framework. There's a lot of scaffolding that happens behind the scene. Each command has its own significance. However, this is only for local testing and development. Your operator would be deployed to your cluster as a Kubernetes deployment eventually.
 
 - For the Kubernetes cluster I'm using local kind cluster, though it's not a hard requirement. You are free to experiment with any other distribution of kubernetes. The idea is to provide you a mechanism to apply the knowledge that you have in a native way.
+
+## How to cite this talk
+
+Rohit Mishra, "Deep Dive into Kubernetes Operators: Learning the "Why", "How" & "What" of DevOps's Best Friend", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Rohit_Mishra_deepdive_kubernetes_operators
 
 ## Transcript
 

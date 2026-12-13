@@ -1,6 +1,6 @@
 # Greenfield vs. Brownfield Data Labeling to improve AI performance
 
-A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Johannes Hotter](https://www.conf42.com/speaker_Johannes_Hotter) (Co-Founder & CEO @ Kern). Page: https://www.conf42.com/Machine_Learning_2022_Johannes_Hotter_greenfield_brownfield_data_labeling
+A talk at [Conf42 Machine Learning 2022](https://www.conf42.com/ml2022) by [Johannes Hotter](https://www.conf42.com/speaker_Johannes_Hotter) (Co-Founder & CEO @ Kern), May 19 2022. Page: https://www.conf42.com/Machine_Learning_2022_Johannes_Hotter_greenfield_brownfield_data_labeling
 
 Video: https://www.youtube.com/watch?v=tA6wNYTj0dA
 
@@ -23,6 +23,10 @@ The goal is to give you a better understanding of what data options you have for
 - I'm first jumping into neural search. You can compute embeddings for data using for instance, pretrained transformer models. Can also be used to find very representative data. Greenfield labeling is really a good usage to automate your labeling.
 
 - In real world, we mostly have messy data, and that is why in brownfield we want to improve on the data quality. This is where technologies like confident learning come into place. It essentially helps to estimate how large the error rate is. How training is an integral part of machine learning applications.
+
+## How to cite this talk
+
+Johannes Hotter, "Greenfield vs. Brownfield Data Labeling to improve AI performance", Conf42 Machine Learning 2022, May 19 2022. https://www.conf42.com/Machine_Learning_2022_Johannes_Hotter_greenfield_brownfield_data_labeling
 
 ## Transcript
 

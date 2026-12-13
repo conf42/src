@@ -1,6 +1,6 @@
 # From Diffusion to Production: How vLLM-Omni Unifies Multimodal Inference
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Kosseila Haddalene](https://www.conf42.com/speaker_Kosseila_Haddalene) (Founder | AI infrastructure Lead @ Cloudthrill). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Kosseila_Haddalene_multimodal_inference_vllm
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Kosseila Haddalene](https://www.conf42.com/speaker_Kosseila_Haddalene) (Founder | AI infrastructure Lead @ Cloudthrill), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Kosseila_Haddalene_multimodal_inference_vllm
 
 Video: https://www.youtube.com/watch?v=Z_pGSa7umwU
 
@@ -11,6 +11,10 @@ Most LLM engineers know autoregressive models inside out, but diffusion transfor
 vLLM-Omni is the inference engine built for exactly this reality. In this talk, we'll start with just enough diffusion fundamentals — from noise to pixel — the denoising loop, why timesteps matter, and how DiT differs fundamentally from AR models. Then we'll dive into vLLM-Omni's architecture and how it integrates both worlds together: natively disaggregated AR and DiT stages, the OmniRouter dispatch logic, available acceleration for diffusion, and OpenAI-compatible endpoints serving text, images, video, and audio from a single engine.
 
 You'll leave with a clear mental model of where multimodal inference is heading — and what it actually takes to serve it in production.
+
+## How to cite this talk
+
+Kosseila Haddalene, "From Diffusion to Production: How vLLM-Omni Unifies Multimodal Inference", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Kosseila_Haddalene_multimodal_inference_vllm
 
 ## Transcript
 

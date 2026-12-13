@@ -1,6 +1,6 @@
 # Anonymize application logs in DevOps way
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Leonid Yankulin](https://www.conf42.com/speaker_Leonid_Yankulin) (Developer Relations Engineer @ Google). Page: https://www.conf42.com/DevSecOps_2022_Leonid_Yankulin_structured_logging_google_cloud
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Leonid Yankulin](https://www.conf42.com/speaker_Leonid_Yankulin) (Developer Relations Engineer @ Google), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Leonid_Yankulin_structured_logging_google_cloud
 
 Video: https://www.youtube.com/watch?v=E4LlxRY9Vgg
 
@@ -15,6 +15,10 @@ A look into the problem of handling PII, PHI and other sensitive information cap
 - First I would like to review basic implementations that can be done for the logs anonymization. The first solution is engineering oriented solution. This solution basically delegates the actual work to a third party or standalone implementation. It is better fit for scaling and for running in multiple geographic locations.
 
 - A lot of applications run in the cloud and when speaking about the maintenance cost, one of the possible solutions is to leverage the cloud. I would like to show you a reference architecture that will work and help you implement this solution in the Google Cloud.
+
+## How to cite this talk
+
+Leonid Yankulin, "Anonymize application logs in DevOps way", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Leonid_Yankulin_structured_logging_google_cloud
 
 ## Transcript
 

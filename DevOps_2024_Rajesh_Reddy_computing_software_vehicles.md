@@ -1,6 +1,6 @@
 # Introduction to ADAS and Autonomous Driving
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Rajesh Reddy](https://www.conf42.com/speaker_Rajesh_Reddy) (Principal Product Manager @ ECARX). Page: https://www.conf42.com/DevOps_2024_Rajesh_Reddy_computing_software_vehicles
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Rajesh Reddy](https://www.conf42.com/speaker_Rajesh_Reddy) (Principal Product Manager @ ECARX), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Rajesh_Reddy_computing_software_vehicles
 
 Video: https://www.youtube.com/watch?v=dmuKqOI_nw8
 
@@ -21,6 +21,10 @@ Uncover the fundamentals of Advanced Driver Assistance Systems (ADAS), the diffe
 - The software elements can be broadly classified into, like fusion, perception, planning, middleware, and components for safety. These elements collectively form the robust software backbone for adAs. We need to ensure that these ADAS software components adhere to rigorous safety standards.
 
 - There are five levels of autonomy, from l zero to l five. Each representing a distinct step towards vehicles that can navigate the roads without human intervention. The combined influence of ADAs and AD marks a revolutionary shift in the future of transportation.
+
+## How to cite this talk
+
+Rajesh Reddy, "Introduction to ADAS and Autonomous Driving", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Rajesh_Reddy_computing_software_vehicles
 
 ## Transcript
 

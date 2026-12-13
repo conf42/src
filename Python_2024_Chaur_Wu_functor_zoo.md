@@ -1,6 +1,6 @@
 # Functor Zoo
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Chaur Wu](https://www.conf42.com/speaker_Chaur_Wu) (Freelance). Page: https://www.conf42.com/Python_2024_Chaur_Wu_functor_zoo
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Chaur Wu](https://www.conf42.com/speaker_Chaur_Wu) (Freelance), February 29 2024. Page: https://www.conf42.com/Python_2024_Chaur_Wu_functor_zoo
 
 Video: https://www.youtube.com/watch?v=3rT-tkETzkM
 
@@ -19,6 +19,10 @@ Leverage the abstractions and composability of functors. Do you want to use cova
 - Next, let's turn our attention to a kind of functions called functors in Python. In python code, a functor class takes only one type argument, whereas a profunctors class takes two type arguments. A perhaps very helpful way for visualizing how aprofunctors works is through a diagram.
 
 - In summary, we've introduced the concept of categories. Then we covered variant contravariant closed applicative functions as well as functors and profunctors. Hope you all enjoyed the talk.
+
+## How to cite this talk
+
+Chaur Wu, "Functor Zoo", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Chaur_Wu_functor_zoo
 
 ## Transcript
 

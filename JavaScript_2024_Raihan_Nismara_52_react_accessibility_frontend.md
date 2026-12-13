@@ -1,12 +1,16 @@
 # React Accessibility Essentials For Frontend Developers
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Raihan Nismara](https://www.conf42.com/speaker_Raihan_Nismara) (Frontend Developer @ Telkom Indonesia). Page: https://www.conf42.com/JavaScript_2024_Raihan_Nismara_52_react_accessibility_frontend
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Raihan Nismara](https://www.conf42.com/speaker_Raihan_Nismara) (Frontend Developer @ Telkom Indonesia), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Raihan_Nismara_52_react_accessibility_frontend
 
 Video: https://www.youtube.com/watch?v=RZoklzVHf6A
 
 ## Abstract
 
 Join Raihan Nismara and learn the basics of creating an accessible React application. Ensuring that your app is accessible is part of our responsibility as software engineers; it’s not just an edge case or a nice-to-have, it’s a requirement! you’ll get a clear walkthrough on purpose & correct one
+
+## How to cite this talk
+
+Raihan Nismara, "React Accessibility Essentials For Frontend Developers", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Raihan_Nismara_52_react_accessibility_frontend
 
 ## Transcript
 

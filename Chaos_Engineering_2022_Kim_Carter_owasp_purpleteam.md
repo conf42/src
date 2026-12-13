@@ -1,6 +1,6 @@
 # Purple Teaming with OWASP PurpleTeam
 
-A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Kim Carter](https://www.conf42.com/speaker_Kim_Carter) (Lead Security Engineer @ BinaryMist). Page: https://www.conf42.com/Chaos_Engineering_2022_Kim_Carter_owasp_purpleteam
+A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Kim Carter](https://www.conf42.com/speaker_Kim_Carter) (Lead Security Engineer @ BinaryMist), March 10 2022. Page: https://www.conf42.com/Chaos_Engineering_2022_Kim_Carter_owasp_purpleteam
 
 Video: https://www.youtube.com/watch?v=ELSwfpQ6o48
 
@@ -42,6 +42,10 @@ Let's walk through the different ways PurpleTeam can be run and utilised, such a
 - Purpleteam runs against our web applications and APIs has we're creating them. It informs us of security defects that we're introducing in close to real time. Instead of deferring the finding and fixing of bugs to a traditional red teaming exercise, Purpleteam helps us find and fix our defects.
 
 - In order to initiate a test run, the build user needs to define and supply a job file. The new bugs panel of the CLI shows bugs over and above any specified alert thresholds. A given test session will be considered a fail if the bug count exceeds the alert threshold.
+
+## How to cite this talk
+
+Kim Carter, "Purple Teaming with OWASP PurpleTeam", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Kim_Carter_owasp_purpleteam
 
 ## Transcript
 

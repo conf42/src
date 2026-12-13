@@ -1,12 +1,16 @@
 # Client-Side NLP: JavaScript Text Analytics for User Behavior Intelligence
 
-A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Ujjwala Modepalli](https://www.conf42.com/speaker_Ujjwala_Modepalli) (Senior Credit Risk Specialist @ Wells Fargo). Page: https://www.conf42.com/JavaScript_2025_Ujjwala_Modepalli_client_side_nlp
+A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Ujjwala Modepalli](https://www.conf42.com/speaker_Ujjwala_Modepalli) (Senior Credit Risk Specialist @ Wells Fargo), October 30 2025. Page: https://www.conf42.com/JavaScript_2025_Ujjwala_Modepalli_client_side_nlp
 
 Video: https://www.youtube.com/watch?v=zVvGB5Jp88I
 
 ## Abstract
 
 Your users are talking - are you listening? Discover how to extract powerful insights from text using JavaScript NLP libraries. Process forms, chats, and comments directly in the browser. Uncover hidden user segments and predict behavior using Natural.js and TensorFlow.js - no backend required!
+
+## How to cite this talk
+
+Ujjwala Modepalli, "Client-Side NLP: JavaScript Text Analytics for User Behavior Intelligence", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Ujjwala_Modepalli_client_side_nlp
 
 ## Transcript
 

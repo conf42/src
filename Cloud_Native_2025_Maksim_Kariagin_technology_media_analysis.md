@@ -1,12 +1,16 @@
 # Cloud-Native AI in Entertainment: Revolutionizing the Music Industry with Data Science
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Maksim Kariagin](https://www.conf42.com/speaker_Maksim_Kariagin) (Data Science Lead @ Metyis). Page: https://www.conf42.com/Cloud_Native_2025_Maksim_Kariagin_technology_media_analysis
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Maksim Kariagin](https://www.conf42.com/speaker_Maksim_Kariagin) (Data Science Lead @ Metyis), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Maksim_Kariagin_technology_media_analysis
 
 Video: https://www.youtube.com/watch?v=y5FkZlwIkig
 
 ## Abstract
 
 This talk highlights how cloud-native AI and data science are transforming the music industry, empowering personalized experiences, real-time content creation, and data-driven audience engagement.
+
+## How to cite this talk
+
+Maksim Kariagin, "Cloud-Native AI in Entertainment: Revolutionizing the Music Industry with Data Science", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Maksim_Kariagin_technology_media_analysis
 
 ## Transcript
 

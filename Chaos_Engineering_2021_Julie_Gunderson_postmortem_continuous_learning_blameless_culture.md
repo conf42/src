@@ -1,6 +1,6 @@
 # Postmortems, Continuous Learning and Enabling Blameless Culture
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Julie Gunderson](https://www.conf42.com/speaker_Julie_Gunderson) (Advocating DevOps @ PagerDuty). Page: https://www.conf42.com/Chaos_Engineering_2021_Julie_Gunderson_postmortem_continuous_learning_blameless_culture
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Julie Gunderson](https://www.conf42.com/speaker_Julie_Gunderson) (Advocating DevOps @ PagerDuty), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Julie_Gunderson_postmortem_continuous_learning_blameless_culture
 
 Video: https://www.youtube.com/watch?v=Gdm96CtmrL0
 
@@ -28,6 +28,10 @@ So you’ve had an incident. Restoring service is just the first step—your tea
 - You want to document the facts of what happened during the incident. Avoid evaluating what should or should not have been done and coming to conclusions about what caused the incidents. The goal in analyzing the incidents is not to identify a root cause but to understand the multiple factors that created an environment where failure became possible.
 
 - The external postmortem is a summarized and sanitized version of the information used for the internal postmortem. After you've completed the written postmortem, follow up with a meeting to discuss the incident. The purpose of this meeting is to deepen the postmortem analysis through direct communication.
+
+## How to cite this talk
+
+Julie Gunderson, "Postmortems, Continuous Learning and Enabling Blameless Culture", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Julie_Gunderson_postmortem_continuous_learning_blameless_culture
 
 ## Transcript
 

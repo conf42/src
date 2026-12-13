@@ -1,12 +1,16 @@
 # AI-Augmented Azure Ops: Copilot for Intelligent Cloud Resource Management
 
-A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Sampath Rao Madarapu](https://www.conf42.com/speaker_Sampath_Rao_Madarapu) (Sr Technical Advisor @ Microsoft). Page: https://www.conf42.com/Cloud_Native_2026_Sampath_Rao_Madarapu_distributed_systems_scaling
+A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Sampath Rao Madarapu](https://www.conf42.com/speaker_Sampath_Rao_Madarapu) (Sr Technical Advisor @ Microsoft), April 23 2026. Page: https://www.conf42.com/Cloud_Native_2026_Sampath_Rao_Madarapu_distributed_systems_scaling
 
 Video: https://www.youtube.com/watch?v=W8wLlbx7LMA
 
 ## Abstract
 
 Cloud native environments demand rapid diagnostics, scalable operations, and continuous optimization across complex infrastructures. Copilot in Azure represents a new approach to cloud operations by combining artificial intelligence with human expertise to improve how teams manage and troubleshoot Azure environments. Integrated with the Azure control plane and environment telemetry, Copilot allows users to interact with their cloud resources using natural language. Instead of manually navigating hundreds of Azure services and thousands of resource types, teams can query configurations, analyze performance metrics, and understand dependencies through conversational interaction. This capability simplifies day-to-day operations while helping engineers quickly identify issues and optimize system performance. Behind this experience is an architecture that combines large language models with real time telemetry and configuration data. By grounding AI responses in actual environment context, Copilot delivers insights that support more informed decision making and faster diagnostics across cloud and edge systems. Human expertise remains essential to this process. Engineers and technical advisors contribute by validating telemetry mappings, reviewing system design considerations, and developing internal troubleshooting guidance. Their oversight helps ensure that AI generated insights remain reliable, transparent, and aligned with operational best practices. This session explores how Copilot in Azure enhances cloud native operations through natural language interfaces, contextual diagnostics, and collaborative AI systems. Attendees will gain practical insight into how AI assisted tooling can simplify Azure resource management while strengthening governance, reliability, and operational efficiency in modern cloud environments.
+
+## How to cite this talk
+
+Sampath Rao Madarapu, "AI-Augmented Azure Ops: Copilot for Intelligent Cloud Resource Management", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Sampath_Rao_Madarapu_distributed_systems_scaling
 
 ## Transcript
 

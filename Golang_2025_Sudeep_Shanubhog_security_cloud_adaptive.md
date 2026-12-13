@@ -1,12 +1,16 @@
 # AI-Powered Real-Time Security in Golang: Enhancing Microsoft Cloud Services Protection with Adaptive Learning and Quantum Integration
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Sudeep Shanubhog](https://www.conf42.com/speaker_Sudeep_Shanubhog) (Technical Lead / Senior Full-stack Developer @ Tential Solutions). Page: https://www.conf42.com/Golang_2025_Sudeep_Shanubhog_security_cloud_adaptive
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Sudeep Shanubhog](https://www.conf42.com/speaker_Sudeep_Shanubhog) (Technical Lead / Senior Full-stack Developer @ Tential Solutions), April 3 2025. Page: https://www.conf42.com/Golang_2025_Sudeep_Shanubhog_security_cloud_adaptive
 
 Video: https://www.youtube.com/watch?v=ZqPrTuV9WCs
 
 ## Abstract
 
 Unlock the future of cloud security with AI-powered solutions in Golang! Learn how AI-driven threat detection and quantum-enhanced systems are revolutionizing Microsoft Azure protection, reducing response times by 57%, and boosting security accuracy by 64%.
+
+## How to cite this talk
+
+Sudeep Shanubhog, "AI-Powered Real-Time Security in Golang: Enhancing Microsoft Cloud Services Protection with Adaptive Learning and Quantum Integration", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Sudeep_Shanubhog_security_cloud_adaptive
 
 ## Transcript
 

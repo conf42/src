@@ -1,6 +1,6 @@
 # An Introduction to Service Mesh in Action
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Jason Dudash](https://www.conf42.com/speaker_Jason_Dudash) (Chief Architect @ Red Hat). Page: https://www.conf42.com/Cloud_Native_2022_Jason_Dudash_service_mesh_in_action
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Jason Dudash](https://www.conf42.com/speaker_Jason_Dudash) (Chief Architect @ Red Hat), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Jason_Dudash_service_mesh_in_action
 
 Video: https://www.youtube.com/watch?v=Hn9snYYzeBI
 
@@ -24,6 +24,10 @@ This session will feature an introduction to the technology and also give a demo
 - In Grafana, we can see that this user profile service is causing us long delays. We can also see that same information via trace bands in this distributed tracing dashboard. You can see how quickly you can fix a problem with routing by just changing the dynamic rules behind the scenes.
 
 - Another traffic management capability I want to showcase is called circuit breaking. If the network has detected failures that are happening at a certain threshold, we'll trip that circuit, and we'll prevent further calls from being made. Security wise, you can also have the services verify web tokens for trust.
+
+## How to cite this talk
+
+Jason Dudash, "An Introduction to Service Mesh in Action", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Jason_Dudash_service_mesh_in_action
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Multiple Terraform Projects in a Mono-Repo. How to Survive a Mess?
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Dmytro Prekrasnyi](https://www.conf42.com/speaker_Dmytro_Prekrasnyi) (Principal DevOps Engineer @ Westwing). Page: https://www.conf42.com/DevOps_2024_Dmytro_Prekrasnyi_multiple_terraform_projects
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Dmytro Prekrasnyi](https://www.conf42.com/speaker_Dmytro_Prekrasnyi) (Principal DevOps Engineer @ Westwing), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Dmytro_Prekrasnyi_multiple_terraform_projects
 
 Video: https://www.youtube.com/watch?v=R7Ias3EeIYI
 
@@ -18,6 +18,10 @@ I’ll tell you…
 - First demo project is a common so as I mentioned, it will create a vpcs for all our projects. Second demo project contains for speed and for readability projects. We have two environments, nonprod and production. It's very useful for development, but not out of development.
 
 - In the future plans I want to make actions customizable and also allow users to create a custom action or override default action. It's an open source and it's a simple yaml that you can create for 1 hour. I encourage you to contribute to this project.
+
+## How to cite this talk
+
+Dmytro Prekrasnyi, "Multiple Terraform Projects in a Mono-Repo. How to Survive a Mess?", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Dmytro_Prekrasnyi_multiple_terraform_projects
 
 ## Transcript
 

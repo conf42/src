@@ -1,12 +1,16 @@
 # Building Resilient Data Platforms: Implementing Blockchain-Based Master Data Management at Enterprise Scale
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Chandra Adapa](https://www.conf42.com/speaker_Chandra_Adapa) (Principal Enterprise Architect @ LabCorp). Page: https://www.conf42.com/Platform_Engineering_2025_Chandra_Adapa_data_master_management
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Chandra Adapa](https://www.conf42.com/speaker_Chandra_Adapa) (Principal Enterprise Architect @ LabCorp), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Chandra_Adapa_data_master_management
 
 Video: https://www.youtube.com/watch?v=6x88ri_VITw
 
 ## Abstract
 
 Production blockchain data platform that actually works, Discover battle-tested distributed ledger architecture solving real platform engineering challenges. Learn deployment strategies, security patterns & hard-won lessons from enterprise systems. Get proven blueprints & working solutions today
+
+## How to cite this talk
+
+Chandra Adapa, "Building Resilient Data Platforms: Implementing Blockchain-Based Master Data Management at Enterprise Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Chandra_Adapa_data_master_management
 
 ## Transcript
 

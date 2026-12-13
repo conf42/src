@@ -1,12 +1,16 @@
 # Prompt Engineering Simplified
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Dan Cleary](https://www.conf42.com/speaker_Dan_Cleary) (Co-founder @ PromptHub). Page: https://www.conf42.com/Prompt_Engineering_2024_Dan_Cleary_promptengineering_ai_simplified
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Dan Cleary](https://www.conf42.com/speaker_Dan_Cleary) (Co-founder @ PromptHub), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Dan_Cleary_promptengineering_ai_simplified
 
 Video: https://www.youtube.com/watch?v=g84JA7Czshs
 
 ## Abstract
 
 Everything is going well until a prompt that usually works suddenly goes off the rails. Sound familiar? Prompts can be tricky, and models are non-deterministic, but with a few prompt engineering basics, you can regain control, improve consistency, and achieve more reliable outputs with AI.
+
+## How to cite this talk
+
+Dan Cleary, "Prompt Engineering Simplified", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Dan_Cleary_promptengineering_ai_simplified
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # AWS CDK - Best Practices From The Trenches
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Ran Isenberg](https://www.conf42.com/speaker_Ran_Isenberg) (Principal Software Architect @ CyberArk). Page: https://www.conf42.com/Cloud_Native_2023_Ran_Isenberg_aws_cdk_best_practices
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Ran Isenberg](https://www.conf42.com/speaker_Ran_Isenberg) (Principal Software Architect @ CyberArk), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Ran_Isenberg_aws_cdk_best_practices
 
 Video: https://www.youtube.com/watch?v=OILWd9inkf0
 
@@ -31,6 +31,10 @@ I'll cover topics such as:
 -  AWS is really thinking about security. Make sure that all your configurations are really use the best security best practices. Use CDK security tests that you run prior to deployment. Write your own IM policies.
 
 - CDK is very powerful, but you need to be responsible for all the constructs. You should always backup your resources. Tags are super important because you can use tags on the stack level and they're added to all the resources. We talked about resilience and security and how to share constructs.
+
+## How to cite this talk
+
+Ran Isenberg, "AWS CDK - Best Practices From The Trenches", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Ran_Isenberg_aws_cdk_best_practices
 
 ## Transcript
 

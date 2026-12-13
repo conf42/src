@@ -1,6 +1,6 @@
 # Deterministic Kubernetes Diagnostics with OpenTelemetry for Secure DevSecOps Operations
 
-A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Mridula Chilakamarri](https://www.conf42.com/speaker_Mridula_Chilakamarri) (Product Manager @ Dell technologies). Page: https://www.conf42.com/DevSecOps_2026_Mridula_Chilakamarri_kubernetes_opentelemetry_diagnostics
+A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Mridula Chilakamarri](https://www.conf42.com/speaker_Mridula_Chilakamarri) (Product Manager @ Dell technologies), October 1 2026. Page: https://www.conf42.com/DevSecOps_2026_Mridula_Chilakamarri_kubernetes_opentelemetry_diagnostics
 
 Video: https://www.youtube.com/watch?v=1_dgNKe-Vss
 
@@ -13,6 +13,10 @@ Rather than treating observability as isolated instrumentation work, the session
 The session draws on a production enterprise platform to explain implementation lessons, including how architectural constraints, security requirements, and failure scenarios shaped the final design. It introduces seven independently testable evaluation criteria for verifying tracing completeness and operational readiness, while capturing nine approved operational trace metadata fields through an allowlist model. The design maintains zero request impact when telemetry components fail and supports enterprise compliance requirements including SOC 2, HIPAA, and PCI-DSS.
 
 Attendees will gain practical techniques for debugging distributed Kubernetes systems, improving observability reliability, reducing diagnostic friction, and integrating security and resilience into DevSecOps workflows.
+
+## How to cite this talk
+
+Mridula Chilakamarri, "Deterministic Kubernetes Diagnostics with OpenTelemetry for Secure DevSecOps Operations", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Mridula_Chilakamarri_kubernetes_opentelemetry_diagnostics
 
 ## Transcript
 

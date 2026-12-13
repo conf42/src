@@ -1,6 +1,6 @@
 # Reliability in the Face of Uncertainty
 
-A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Benjamin Wilms](https://www.conf42.com/speaker_Benjamin_Wilms) (Co-Founder & CEO @ Steadybit). Page: https://www.conf42.com/Chaos_Engineering_2023_Benjamin_Wilms_reliability_uncertainty
+A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Benjamin Wilms](https://www.conf42.com/speaker_Benjamin_Wilms) (Co-Founder & CEO @ Steadybit), February 16 2023. Page: https://www.conf42.com/Chaos_Engineering_2023_Benjamin_Wilms_reliability_uncertainty
 
 Video: https://www.youtube.com/watch?v=mdwAMxxKKRA
 
@@ -19,6 +19,10 @@ Waiting and hoping an outage will not occur is not a strategy. Benjamin how to d
 - Today's systems what are the systems we need to build today to meet our customers expectations? Let's take a look at today's system. The complexity and the system is increasing and therefore the number of incidents as well. Engineering is necessary to improve our systems and train them to deal with failures.
 
 - Lisa: To be honest, happy pass testing is not enough. We need to test under real conditions, early as possible. This is the true reason why chaos engineering exists, to check what's going on under normal conditions in production. We will run an experiment in a preproduction environment to test how our system behaves under such conditions.
+
+## How to cite this talk
+
+Benjamin Wilms, "Reliability in the Face of Uncertainty", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Benjamin_Wilms_reliability_uncertainty
 
 ## Transcript
 

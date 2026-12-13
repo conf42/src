@@ -1,6 +1,6 @@
 # How To Use Voice AI For Incident Reporting, Monitoring and Alerts
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Arthur Grishkevich](https://www.conf42.com/speaker_Arthur_Grishkevich) (Citizen Developer Advocate @ Dasha.ai). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Arthur_Grishkevich_voice_AI_Incident_reporting_monitoring_alerts
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Arthur Grishkevich](https://www.conf42.com/speaker_Arthur_Grishkevich) (Citizen Developer Advocate @ Dasha.ai), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Arthur_Grishkevich_voice_AI_Incident_reporting_monitoring_alerts
 
 Video: https://www.youtube.com/watch?v=meri-nlSu1s
 
@@ -21,6 +21,10 @@ Collect incident information, do follow-up calls, acknowledgement, escalation an
 - There are three parts. The Dasha studio is where you write out the conversation flow. The second part is the Dasha SDK which lets you integrate with APIs. And the third is the cloud which gives you the AI as a service component. Let's now look at the actual code that makes these conversational AI applications work.
 
 -  AI conversations can either acknowledge, resolve, or ignore the event. The resolve, the acknowledgement and the ignore nodes are all labeled not as a node, but as a digression. This is a way to give the dachshare apps that human like feel.
+
+## How to cite this talk
+
+Arthur Grishkevich, "How To Use Voice AI For Incident Reporting, Monitoring and Alerts", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Arthur_Grishkevich_voice_AI_Incident_reporting_monitoring_alerts
 
 ## Transcript
 

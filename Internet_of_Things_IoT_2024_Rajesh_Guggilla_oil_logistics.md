@@ -1,12 +1,16 @@
 # Transforming Bulk Oil and Gas Logistics with IoT: Leveraging IS OIL TSW for Digital Innovation and Operational Efficiency
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Rajesh Guggilla](https://www.conf42.com/speaker_Rajesh_Guggilla) (Principal Specialist/IT SAP IS OIL @ Energy Transfer). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Rajesh_Guggilla_oil_logistics
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Rajesh Guggilla](https://www.conf42.com/speaker_Rajesh_Guggilla) (Principal Specialist/IT SAP IS OIL @ Energy Transfer), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Rajesh_Guggilla_oil_logistics
 
 Video: https://www.youtube.com/watch?v=MZeVDSYpLno
 
 ## Abstract
 
 Discover how IoT is revolutionizing oil and gas logistics! Learn how IS OIL TSW leverages real-time data and automation to optimize multi-modal transport, slash costs, and reconcile massive inventories in minutes. Uncover the future of efficiency, accuracy, and compliance in a $3.3T industry!
+
+## How to cite this talk
+
+Rajesh Guggilla, "Transforming Bulk Oil and Gas Logistics with IoT: Leveraging IS OIL TSW for Digital Innovation and Operational Efficiency", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Rajesh_Guggilla_oil_logistics
 
 ## Transcript
 

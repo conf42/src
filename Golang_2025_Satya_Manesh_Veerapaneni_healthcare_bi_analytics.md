@@ -1,12 +1,16 @@
 # AI-Powered Business Intelligence in Healthcare: Leveraging Go for Scalable, Real-Time Analytics
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Satya Manesh Veerapaneni](https://www.conf42.com/speaker_Satya_Manesh_Veerapaneni) (Senior Business Intelligence Consultant @ Dazzlon). Page: https://www.conf42.com/Golang_2025_Satya_Manesh_Veerapaneni_healthcare_bi_analytics
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Satya Manesh Veerapaneni](https://www.conf42.com/speaker_Satya_Manesh_Veerapaneni) (Senior Business Intelligence Consultant @ Dazzlon), April 3 2025. Page: https://www.conf42.com/Golang_2025_Satya_Manesh_Veerapaneni_healthcare_bi_analytics
 
 Video: https://www.youtube.com/watch?v=3pYbdnLrLRg
 
 ## Abstract
 
 AI is revolutionizing healthcare BI, but can it be fast, scalable, and real-time? Enter Go—powering AI-driven fraud detection, predictive modeling, and KPI automation with 30% efficiency gains. Join us to explore cutting-edge Go solutions that drive smarter, data-driven healthcare decisions!
+
+## How to cite this talk
+
+Satya Manesh Veerapaneni, "AI-Powered Business Intelligence in Healthcare: Leveraging Go for Scalable, Real-Time Analytics", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Satya_Manesh_Veerapaneni_healthcare_bi_analytics
 
 ## Transcript
 

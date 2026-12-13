@@ -1,12 +1,16 @@
 # Embracing Sky Computing: Charting a New Course in AI Cloud Infrastructure
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Brian Irish](https://www.conf42.com/speaker_Brian_Irish) (Engineering Lead @ Ditto). Page: https://www.conf42.com/Remix_2026_Brian_Irish_embracing_sky_computing
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Brian Irish](https://www.conf42.com/speaker_Brian_Irish) (Engineering Lead @ Ditto), August 20 2026. Page: https://www.conf42.com/Remix_2026_Brian_Irish_embracing_sky_computing
 
 Video: https://www.youtube.com/watch?v=ed-ImXeupi0
 
 ## Abstract
 
 Unlock the future of AI product development with Sky Computing. Learn how seamless, intelligent cloud orchestration can revolutionize scalability, cost management, and compliance, paving the way for smarter, more resilient AI in production.
+
+## How to cite this talk
+
+Brian Irish, "Embracing Sky Computing: Charting a New Course in AI Cloud Infrastructure", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Brian_Irish_embracing_sky_computing
 
 ## Transcript
 

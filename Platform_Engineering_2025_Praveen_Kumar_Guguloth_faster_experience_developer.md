@@ -1,12 +1,16 @@
 # AI-Driven Platform Engineering: 47% Faster CI/CD & Developer Experience
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Praveen Kumar Guguloth](https://www.conf42.com/speaker_Praveen_Kumar_Guguloth) (State University of New York). Page: https://www.conf42.com/Platform_Engineering_2025_Praveen_Kumar_Guguloth_faster_experience_developer
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Praveen Kumar Guguloth](https://www.conf42.com/speaker_Praveen_Kumar_Guguloth) (State University of New York), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Praveen_Kumar_Guguloth_faster_experience_developer
 
 Video: https://www.youtube.com/watch?v=d64FWTdsC08
 
 ## Abstract
 
 Transform platform engineering with AI! 150+ enterprises achieved 47% faster CI/CD, 35% reduced deployments, 65% better maintainability. Learn 4 proven patterns that eliminate scaling bottlenecks and deliver measurable ROI. Real metrics, practical strategies!
+
+## How to cite this talk
+
+Praveen Kumar Guguloth, "AI-Driven Platform Engineering: 47% Faster CI/CD & Developer Experience", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Praveen_Kumar_Guguloth_faster_experience_developer
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Integrating Generative AI into Cloud-Native DevOps
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Sai Sandeep Ogety](https://www.conf42.com/speaker_Sai_Sandeep_Ogety) (DevOps Institute Ambassador @ PeopleCert). Page: https://www.conf42.com/DevOps_2025_Sai_Sandeep_Ogety_ai_cloud_devops
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Sai Sandeep Ogety](https://www.conf42.com/speaker_Sai_Sandeep_Ogety) (DevOps Institute Ambassador @ PeopleCert), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Sai_Sandeep_Ogety_ai_cloud_devops
 
 Video: https://www.youtube.com/watch?v=yoYfwlkrZVc
 
 ## Abstract
 
 Integrating AI into DevOps revolutionizes software development by automating code generation, enhancing CI/CD pipelines, and boosting security. This session examines how AI-driven automation accelerates development cycles, reduces errors, and optimizes resource management.
+
+## How to cite this talk
+
+Sai Sandeep Ogety, "Integrating Generative AI into Cloud-Native DevOps", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Sai_Sandeep_Ogety_ai_cloud_devops
 
 ## Transcript
 

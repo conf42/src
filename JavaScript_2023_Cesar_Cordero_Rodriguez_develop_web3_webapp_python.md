@@ -1,6 +1,6 @@
 # How to develop a Web3 webapp in Blockchain, with JavaScript (Frontend) and Python (Backend)
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Cesar Cordero Rodriguez](https://www.conf42.com/speaker_Cesar_Cordero_Rodriguez) (Co-founder representative and Senior Odoo Technical Consultant @ LatinChain). Page: https://www.conf42.com/JavaScript_2023_Cesar_Cordero_Rodriguez_develop_web3_webapp_python
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Cesar Cordero Rodriguez](https://www.conf42.com/speaker_Cesar_Cordero_Rodriguez) (Co-founder representative and Senior Odoo Technical Consultant @ LatinChain), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Cesar_Cordero_Rodriguez_develop_web3_webapp_python
 
 Video: https://www.youtube.com/watch?v=v6kASIbpmos
 
@@ -13,6 +13,10 @@ Develop a Blockchain App with Pi Platform in JavaScript and Python, on Pi Networ
 - How to develop a web three app in blockchain with JavaScript Frontend and Python backend. Introducing PI Network, TM PI browser and Pyap platform. PI Network TM is a new crypto based on stellar where you can mine cryptos from your phone daily.
 
 - How to develop a PI app here with PI network and with the help of Latin Shane. Here you have how to development a fierce Pynettor app. First example is user to app payment when an end user will pay to an app. If we find here PI browser we will watch the apps working.
+
+## How to cite this talk
+
+Cesar Cordero Rodriguez, "How to develop a Web3 webapp in Blockchain, with JavaScript (Frontend) and Python (Backend)", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Cesar_Cordero_Rodriguez_develop_web3_webapp_python
 
 ## Transcript
 

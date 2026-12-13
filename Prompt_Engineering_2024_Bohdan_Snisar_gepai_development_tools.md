@@ -1,12 +1,16 @@
 # GepAI in Development Processes and Dev Tools
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Bohdan Snisar](https://www.conf42.com/speaker_Bohdan_Snisar) (Senior Software Engineer @ ex-Revolut). Page: https://www.conf42.com/Prompt_Engineering_2024_Bohdan_Snisar_gepai_development_tools
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Bohdan Snisar](https://www.conf42.com/speaker_Bohdan_Snisar) (Senior Software Engineer @ ex-Revolut), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Bohdan_Snisar_gepai_development_tools
 
 Video: https://www.youtube.com/watch?v=Co2GQBtgOjk
 
 ## Abstract
 
 Let me show you how GepAI can revolutionize your development process. By automating coding, debugging, and deployments, your team can focus on innovation, launch faster, and reduce errors. In just a few minutes, I'll explain how GepAI unlocks your team’s full potential.
+
+## How to cite this talk
+
+Bohdan Snisar, "GepAI in Development Processes and Dev Tools", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Bohdan_Snisar_gepai_development_tools
 
 ## Transcript
 

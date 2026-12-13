@@ -1,6 +1,6 @@
 # What is Data Reliability Engineering? and Why it is Crucial to any Data Organization?
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Miriah Peterson](https://www.conf42.com/speaker_Miriah_Peterson) (Senior Data Reliability Engineer @ Weave). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Miriah_Peterson_data_reliability_engineering
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Miriah Peterson](https://www.conf42.com/speaker_Miriah_Peterson) (Senior Data Reliability Engineer @ Weave), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Miriah_Peterson_data_reliability_engineering
 
 Video: https://www.youtube.com/watch?v=XKMpl2b4jOk
 
@@ -19,6 +19,10 @@ Data Reliability Engineering is the practice of building resilient systems. By t
 - Data data reliability engineering is crucial to your data organization. Key topics include finding if your data is reliable, decreasing your data downtime, utilizing data level metrics, and treating or creating a platform for data observability.
 
 - A data reliability engineer helps maintain the reliability of data pipelines. Any service that relies on data to function needs to have some kind of data reliability in place. As data is democratized across transactions, reliability in that data becomes more crucial.
+
+## How to cite this talk
+
+Miriah Peterson, "What is Data Reliability Engineering? and Why it is Crucial to any Data Organization?", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Miriah_Peterson_data_reliability_engineering
 
 ## Transcript
 

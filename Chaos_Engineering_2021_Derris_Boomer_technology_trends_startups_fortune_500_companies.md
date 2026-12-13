@@ -1,6 +1,6 @@
 # 5-Technology Trends and Opportunities for Start-ups & Fortune 500 Companies
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Derris Boomer](https://www.conf42.com/speaker_Derris_Boomer) (Founder @ BoomerTechGroup). Page: https://www.conf42.com/Chaos_Engineering_2021_Derris_Boomer_technology_trends_startups_fortune_500_companies
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Derris Boomer](https://www.conf42.com/speaker_Derris_Boomer) (Founder @ BoomerTechGroup), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Derris_Boomer_technology_trends_startups_fortune_500_companies
 
 Video: https://www.youtube.com/watch?v=NBA8hDkoBfM
 
@@ -29,6 +29,10 @@ Technology such as Artificial Intelligence (AI), Internet of Things(IoT), Machin
 - There are companies who were consulting companies across the globe that are the big five or the big six. A data scientist, report writers, trainers, project managers, QA analysts, solution architects are going to be in hot demand. Don't be afraid to work with these kinds of companies and get up your skill set a little bit better.
 
 - Derek Boomer: I thank all of you for your time and your efforts, for listening to me for the last few minutes. Enjoy your time on the conference. Take it easy.
+
+## How to cite this talk
+
+Derris Boomer, "5-Technology Trends and Opportunities for Start-ups & Fortune 500 Companies", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Derris_Boomer_technology_trends_startups_fortune_500_companies
 
 ## Transcript
 

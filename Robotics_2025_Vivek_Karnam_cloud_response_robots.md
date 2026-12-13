@@ -1,12 +1,16 @@
 # AI-Driven Emergency Response: Cloud, Robotics, and Predictive Analytics
 
-A talk at [Conf42 Robotics 2025](https://www.conf42.com/robotics2025) by [Vivek Karnam](https://www.conf42.com/speaker_Vivek_Karnam) (Sr QA Automation Engineer @ Surge Technology Solutions Inc). Page: https://www.conf42.com/Robotics_2025_Vivek_Karnam_cloud_response_robots
+A talk at [Conf42 Robotics 2025](https://www.conf42.com/robotics2025) by [Vivek Karnam](https://www.conf42.com/speaker_Vivek_Karnam) (Sr QA Automation Engineer @ Surge Technology Solutions Inc), November 20 2025. Page: https://www.conf42.com/Robotics_2025_Vivek_Karnam_cloud_response_robots
 
 Video: https://www.youtube.com/watch?v=jsKYM0mdayY
 
 ## Abstract
 
 Discover how AI, robotics, and cloud-powered predictive analytics are transforming disaster response. From real-time data to autonomous systems, learn how smarter emergency frameworks can save lives and build resilient cities.
+
+## How to cite this talk
+
+Vivek Karnam, "AI-Driven Emergency Response: Cloud, Robotics, and Predictive Analytics", Conf42 Robotics 2025, November 20 2025. https://www.conf42.com/Robotics_2025_Vivek_Karnam_cloud_response_robots
 
 ## Transcript
 

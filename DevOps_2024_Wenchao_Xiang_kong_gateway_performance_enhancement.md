@@ -1,6 +1,6 @@
 # Elevating Excellence of Kong Gateway: Performance Enhancement and Best Practices
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Wenchao Xiang](https://www.conf42.com/speaker_Wenchao_Xiang) (Senior Software Engineer @ Kong). Page: https://www.conf42.com/DevOps_2024_Wenchao_Xiang_kong_gateway_performance_enhancement
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Wenchao Xiang](https://www.conf42.com/speaker_Wenchao_Xiang) (Senior Software Engineer @ Kong), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Wenchao_Xiang_kong_gateway_performance_enhancement
 
 Video: https://www.youtube.com/watch?v=K8RtsZE6A0A
 
@@ -21,6 +21,10 @@ Kong Gateway is a robust and flexible open-source API gateway that empowers orga
 - Core utilizes request buffer to hold the payload and when the payload exceeds the buffer size, the ink results to use the disk to buffer the request. Although buffering can increase performance, some cases are not suitable to enable it.
 
 - Due to the limitations of the slides, some topics may not have been fully discussed. If you have any question, please feel free to reach out to me. I will be glad to help you.
+
+## How to cite this talk
+
+Wenchao Xiang, "Elevating Excellence of Kong Gateway: Performance Enhancement and Best Practices", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Wenchao_Xiang_kong_gateway_performance_enhancement
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Revolutionizing Self-Service Kiosks with JavaScript and iOS: A Data-Driven Approach to Contactless Interactions
 
-A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Sai Krishna Paladugu](https://www.conf42.com/speaker_Sai_Krishna_Paladugu) (iOS Mobile Specialist @ Fedex). Page: https://www.conf42.com/JavaScript_2024_Sai_Krishna_Paladugu_59_selfservicekiosks_ios
+A talk at [Conf42 JavaScript 2024](https://www.conf42.com/js2024) by [Sai Krishna Paladugu](https://www.conf42.com/speaker_Sai_Krishna_Paladugu) (iOS Mobile Specialist @ Fedex), October 31 2024. Page: https://www.conf42.com/JavaScript_2024_Sai_Krishna_Paladugu_59_selfservicekiosks_ios
 
 Video: https://www.youtube.com/watch?v=ECztxZlRGr4
 
 ## Abstract
 
 Discover how JavaScript and iOS are transforming self-service kiosks across industries! Learn how Bluetooth, Apple Pay, and QR code scanning drive contactless interactions, cut transaction times by 30%, and boost customer satisfaction. Unlock the tech behind seamless, data-driven kiosk experiences!
+
+## How to cite this talk
+
+Sai Krishna Paladugu, "Revolutionizing Self-Service Kiosks with JavaScript and iOS: A Data-Driven Approach to Contactless Interactions", Conf42 JavaScript 2024, October 31 2024. https://www.conf42.com/JavaScript_2024_Sai_Krishna_Paladugu_59_selfservicekiosks_ios
 
 ## Transcript
 

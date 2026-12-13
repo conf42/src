@@ -1,12 +1,16 @@
 # The Disruptive Potential of On-Device Large Language Models
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Rishab Mehra](https://www.conf42.com/speaker_Rishab_Mehra) (Founder & CTO @ Pinnacle). Page: https://www.conf42.com/Prompt_Engineering_2024_Rishab_Mehra_ondevice_models_ai
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Rishab Mehra](https://www.conf42.com/speaker_Rishab_Mehra) (Founder & CTO @ Pinnacle), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Rishab_Mehra_ondevice_models_ai
 
 Video: https://www.youtube.com/watch?v=PIqfZwQHjB8
 
 ## Abstract
 
 Discover the game-changing potential of on-device large language models! Learn how innovations from Apple, Mistral AI, and Google Gemma 2B are reshaping AI, optimizing performance, reducing costs, and enhancing privacy. Imagine a world with human-like conversations—right on your device!
+
+## How to cite this talk
+
+Rishab Mehra, "The Disruptive Potential of On-Device Large Language Models", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Rishab_Mehra_ondevice_models_ai
 
 ## Transcript
 

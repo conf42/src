@@ -1,6 +1,6 @@
 # Effective Observability in PostgreSQL, MySQL, and Other SQL Databases
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Adam Furmanek](https://www.conf42.com/speaker_Adam_Furmanek) (DevRel @ Metis). Page: https://www.conf42.com/DevOps_2024_Adam_Furmanek_observability_postgresql_mysql
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Adam Furmanek](https://www.conf42.com/speaker_Adam_Furmanek) (DevRel @ Metis), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Adam_Furmanek_observability_postgresql_mysql
 
 Video: https://www.youtube.com/watch?v=ncIB34MzRIY
 
@@ -31,6 +31,10 @@ You can’t deploy blindly and let your application fail. You need to prevent th
 - Open telemetry is an open standard that gives us sdks that we can integrate with our applications to collect signals like locks, traces, metrics. We can enable open telemetry even without changing our applications. And we can also analyze schema migrations in CD pipeline.
 
 - We need a solution that integrates with the source code, with CI CD, with our activity that we run locally or in pipelines or in production. We need to have proper observability that analyzes the metrics and figures out anomalies. This is modern observability in databases.
+
+## How to cite this talk
+
+Adam Furmanek, "Effective Observability in PostgreSQL, MySQL, and Other SQL Databases", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Adam_Furmanek_observability_postgresql_mysql
 
 ## Transcript
 

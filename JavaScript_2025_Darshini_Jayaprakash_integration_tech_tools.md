@@ -1,12 +1,16 @@
 # API Integration with JavaScript: Scalable, Secure, and Future-Ready Systems
 
-A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Darshini Jayaprakash](https://www.conf42.com/speaker_Darshini_Jayaprakash) (Senior Application Developer @ Driscoll's). Page: https://www.conf42.com/JavaScript_2025_Darshini_Jayaprakash_integration_tech_tools
+A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Darshini Jayaprakash](https://www.conf42.com/speaker_Darshini_Jayaprakash) (Senior Application Developer @ Driscoll's), October 30 2025. Page: https://www.conf42.com/JavaScript_2025_Darshini_Jayaprakash_integration_tech_tools
 
 Video: https://www.youtube.com/watch?v=zAM9-l7W2yY
 
 ## Abstract
 
 APIs power the modern web and JavaScript leads the way. Join this session to master REST, GraphQL, and event-driven integration. Learn proven patterns for scalability, security, and speed that will transform how you design future-ready applications.
+
+## How to cite this talk
+
+Darshini Jayaprakash, "API Integration with JavaScript: Scalable, Secure, and Future-Ready Systems", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Darshini_Jayaprakash_integration_tech_tools
 
 ## Transcript
 

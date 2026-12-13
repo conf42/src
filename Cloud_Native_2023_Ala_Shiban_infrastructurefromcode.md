@@ -1,6 +1,6 @@
 # The State of Infrastructure-From-Code 2023
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Ala Shiban](https://www.conf42.com/speaker_Ala_Shiban) (Co-Founder @ Klotho). Page: https://www.conf42.com/Cloud_Native_2023_Ala_Shiban_infrastructurefromcode
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Ala Shiban](https://www.conf42.com/speaker_Ala_Shiban) (Co-Founder @ Klotho), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Ala_Shiban_infrastructurefromcode
 
 Video: https://www.youtube.com/watch?v=Yx4eM9Sh-fY
 
@@ -11,6 +11,10 @@ This talk will explore Infrastructure-from-Code (IfC), a method of creating and 
 ## Key takeaways
 
 -  infrastructurefromcode from code enables teams to write universal backend code that runs anywhere. It refers to tools that automatically infer the needed infrastructure components from application code. There are four dominant approaches to realizing this aspiration.
+
+## How to cite this talk
+
+Ala Shiban, "The State of Infrastructure-From-Code 2023", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Ala_Shiban_infrastructurefromcode
 
 ## Transcript
 

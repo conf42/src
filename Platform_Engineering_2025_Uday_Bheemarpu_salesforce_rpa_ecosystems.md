@@ -1,12 +1,16 @@
 # Bridging Legacy and Modern Systems: RPA-Driven Automation in Salesforce Ecosystems
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Uday Bheemarpu](https://www.conf42.com/speaker_Uday_Bheemarpu) (Information Technology Lead @ Clean Earth). Page: https://www.conf42.com/Platform_Engineering_2025_Uday_Bheemarpu_salesforce_rpa_ecosystems
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Uday Bheemarpu](https://www.conf42.com/speaker_Uday_Bheemarpu) (Information Technology Lead @ Clean Earth), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Uday_Bheemarpu_salesforce_rpa_ecosystems
 
 Video: https://www.youtube.com/watch?v=8j58lEQoRLM
 
 ## Abstract
 
 Unlock seamless automation across legacy and modern systems: Discover how integrating RPA with Salesforce empowers platform engineers to bridge API gaps, streamline operations, and build resilient, end-to-end workflows that drive digital transformation at scale.
+
+## How to cite this talk
+
+Uday Bheemarpu, "Bridging Legacy and Modern Systems: RPA-Driven Automation in Salesforce Ecosystems", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Uday_Bheemarpu_salesforce_rpa_ecosystems
 
 ## Transcript
 

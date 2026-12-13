@@ -1,12 +1,16 @@
 # Beyond ETL: How AI Is Revolutionizing Data Engineering Workflows
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Janardhan Reddy Kasireddy](https://www.conf42.com/speaker_Janardhan_Reddy_Kasireddy) (Reveal Global Consulting). Page: https://www.conf42.com/Machine_Learning_2025_Janardhan_Reddy_Kasireddy_engineering_workflows_revolutionizing
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Janardhan Reddy Kasireddy](https://www.conf42.com/speaker_Janardhan_Reddy_Kasireddy) (Reveal Global Consulting), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Janardhan_Reddy_Kasireddy_engineering_workflows_revolutionizing
 
 Video: https://www.youtube.com/watch?v=Z8H-hzrG-tM
 
 ## Abstract
 
 Discover how AI transforms data engineering from manual drudgery to strategic advantage. Learn how leading companies use intelligent automation to slash pipeline costs, prevent errors, and free teams for high-value work. Get practical frameworks to implement these game-changers today.
+
+## How to cite this talk
+
+Janardhan Reddy Kasireddy, "Beyond ETL: How AI Is Revolutionizing Data Engineering Workflows", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Janardhan_Reddy_Kasireddy_engineering_workflows_revolutionizing
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Defending Your Cloud Native Apps Against the Serverless Top 10
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Shlomi Kushchi](https://www.conf42.com/speaker_Shlomi_Kushchi) (System Architect @ Jit). Page: https://www.conf42.com/Cloud_Native_2023_Shlomi_Kushchi_defending_apps_serverless_top_10
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Shlomi Kushchi](https://www.conf42.com/speaker_Shlomi_Kushchi) (System Architect @ Jit), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Shlomi_Kushchi_defending_apps_serverless_top_10
 
 Video: https://www.youtube.com/watch?v=MkRb16rBCC8
 
@@ -33,6 +33,10 @@ Serverless architecture and patterns have changed the velocity and scale at whic
 - Jit tries to leverage all these tools and help you configure it painlessly. We do it as code, which basically means that you could configure it in any way you want. It's not just scanning and finding an issue, it's also what do I do when I do find it?
 
 - All right, so now our home alone is much more secure using the OASP top ten for serverless, the open source tools. You can scan the barcode and try the application out, see if it works for you as well.
+
+## How to cite this talk
+
+Shlomi Kushchi, "Defending Your Cloud Native Apps Against the Serverless Top 10", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Shlomi_Kushchi_defending_apps_serverless_top_10
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # IT Revolution in the automotive business
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Maksim Lykov](https://www.conf42.com/speaker_Maksim_Lykov) (Software Engineer @ Google). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Maksim_Lykov_it_automotive_business
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Maksim Lykov](https://www.conf42.com/speaker_Maksim_Lykov) (Software Engineer @ Google), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Maksim_Lykov_it_automotive_business
 
 Video: https://www.youtube.com/watch?v=vSt7DWFwr64
 
 ## Abstract
 
 IT and IoT are transforming automotive—creating smart, connected vehicles and revolutionizing production. From predictive maintenance to enhanced safety and customer personalization, the IT revolution is reshaping the industry, driving efficiency, and redefining the driver experience.
+
+## How to cite this talk
+
+Maksim Lykov, "IT Revolution in the automotive business", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Maksim_Lykov_it_automotive_business
 
 ## Transcript
 

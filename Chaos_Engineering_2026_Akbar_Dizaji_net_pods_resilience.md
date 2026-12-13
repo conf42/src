@@ -1,6 +1,6 @@
 # Chaos Engineering Is Not Just Killing Pods: Testing Resilience in .NET Services
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Akbar Dizaji](https://www.conf42.com/speaker_Akbar_Dizaji) (Software Engineer @ Skedda). Page: https://www.conf42.com/Chaos_Engineering_2026_Akbar_Dizaji_net_pods_resilience
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Akbar Dizaji](https://www.conf42.com/speaker_Akbar_Dizaji) (Software Engineer @ Skedda), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Akbar_Dizaji_net_pods_resilience
 
 Video: https://www.youtube.com/watch?v=bEZ43mFM7Wk
 
@@ -13,6 +13,10 @@ In this session, I will show how chaos engineering can be applied at the applica
 The talk will cover the difference between stability and resilience, why failures become dangerous when they spread across connected services, and how uncertainty, complexity, and emergent behavior make modern systems hard to predict. Through a practical .NET demo, we will explore retries, timeouts, circuit breakers, and fault injection using Simmy/Polly-style chaos policies.
 
 The goal is to help developers move beyond assuming their systems are resilient and start validating resilience through safe, controlled experiments.
+
+## How to cite this talk
+
+Akbar Dizaji, "Chaos Engineering Is Not Just Killing Pods: Testing Resilience in .NET Services", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Akbar_Dizaji_net_pods_resilience
 
 ## Transcript
 

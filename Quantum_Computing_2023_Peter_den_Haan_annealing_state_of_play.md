@@ -1,6 +1,6 @@
 # Quantum and Quantum-Inspired Annealing: the State of Play
 
-A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Peter den Haan](https://www.conf42.com/speaker_Peter_den_Haan) (Quantum Computing Specialist @ Objectivity Ltd (part of Accenture)). Page: https://www.conf42.com/Quantum_Computing_2023_Peter_den_Haan_annealing_state_of_play
+A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Peter den Haan](https://www.conf42.com/speaker_Peter_den_Haan) (Quantum Computing Specialist @ Objectivity Ltd (part of Accenture)), June 29 2023. Page: https://www.conf42.com/Quantum_Computing_2023_Peter_den_Haan_annealing_state_of_play
 
 Video: https://www.youtube.com/watch?v=XsAPQiKC_eU
 
@@ -21,6 +21,10 @@ What use are quantum computers today? Some say "none", but annealer-based optimi
 - Almost all annealers really start to struggle beyond ten items, with the exception of D wave. MSQio and Quantagonia start to drop off at larger sizes of 300,000, 3000 features. It will be interesting to see how the technology scale then.
 
 - Peter den Haan will be on discord if you want to know more, talk to me there. Send me an email pnhanondoptivity co. UK and I will be more than happy to talk to you.
+
+## How to cite this talk
+
+Peter den Haan, "Quantum and Quantum-Inspired Annealing: the State of Play", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Peter_den_Haan_annealing_state_of_play
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Secure your cloud automation
 
-A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Leo Visser](https://www.conf42.com/speaker_Leo_Visser) (Consultant @ OGD ICT-diensten). Page: https://www.conf42.com/Cloud_Native_2026_Leo_Visser_cloudarchitecture_infra_design
+A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Leo Visser](https://www.conf42.com/speaker_Leo_Visser) (Consultant @ OGD ICT-diensten), April 23 2026. Page: https://www.conf42.com/Cloud_Native_2026_Leo_Visser_cloudarchitecture_infra_design
 
 Video: https://www.youtube.com/watch?v=k6p-V-2asDQ
 
 ## Abstract
 
 So you decided to use PowerShell and other tools to automate tasks in your cloud platform? Are you sure this automation is secured properly and not causing any more attack surfaces for malicious actors? In this talk I will cover different ways of automating your cloud platform and risks involved with these techniques. I will go over topics like authentication, secrets, auditability and more. I’ll also show situation I encountered in the field and how these were fixed to provide more confidentiality, integrity and availability. So if you want to learn to automate your cloud platform with a zero trust policy, then join this talk! Afterward you will know common mistakes and how to avoid them while also being capable of setting up proper automation in the cloud!
+
+## How to cite this talk
+
+Leo Visser, "Secure your cloud automation", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Leo_Visser_cloudarchitecture_infra_design
 
 ## Transcript
 

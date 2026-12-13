@@ -1,6 +1,6 @@
 # AI in SRE: Unlocking Prometheus Insights with Natural Language
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [David Asamu](https://www.conf42.com/speaker_David_Asamu) (Tech Lead Manager, SRE Team @ Nomba). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_David_Asamu_ai_sre_prometheus_nl
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [David Asamu](https://www.conf42.com/speaker_David_Asamu) (Tech Lead Manager, SRE Team @ Nomba), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_David_Asamu_ai_sre_prometheus_nl
 
 Video: https://www.youtube.com/watch?v=DuWBp5KbfYM
 
@@ -9,6 +9,10 @@ Video: https://www.youtube.com/watch?v=DuWBp5KbfYM
 While handling an incident, have you ever wished you could simply ask questions about the state of your systems and get immediate, actionable answers? I know I have.
 
 As SREs, we know every second counts during an incident. So, what if we could skip over the complex queries and multiple dashboards to quick insights?  I set out to answer the simple question: “What if you could chat with your monitoring metrics?” In this presentation, I will be sharing what I learnt working building an open source project that allows you to do just that!
+
+## How to cite this talk
+
+David Asamu, "AI in SRE: Unlocking Prometheus Insights with Natural Language", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_David_Asamu_ai_sre_prometheus_nl
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # When AI Joins the Request Path: Securing API-Backed AI Systems
 
-A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Jayakumar Ramalingam](https://www.conf42.com/speaker_Jayakumar_Ramalingam) (Staff Software Engineer @ SiriusXM). Page: https://www.conf42.com/DevSecOps_2026_Jayakumar_Ramalingam_apis_inference_guardrails
+A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Jayakumar Ramalingam](https://www.conf42.com/speaker_Jayakumar_Ramalingam) (Staff Software Engineer @ SiriusXM), October 1 2026. Page: https://www.conf42.com/DevSecOps_2026_Jayakumar_Ramalingam_apis_inference_guardrails
 
 Video: https://www.youtube.com/watch?v=itML9SKOziQ
 
@@ -11,6 +11,10 @@ AI-backed APIs introduce new security and reliability risks because a single req
 This session examines practical DevSecOps patterns for securing AI-backed APIs in production. We will look at threat boundaries around user input, retrieved context, feature pipelines, model calls, authorization, logging, audit trails, rate limiting, prompt or tool misuse, and downstream service access. The focus is not abstract AI risk; it is the engineering work needed to make AI-enabled request flows safer to build, deploy, monitor, and operate.
 
 Attendees will leave with a practical checklist: what to validate at API boundaries, where to place authorization checks, what to log and what not to log, how to minimize sensitive data exposure, how to design safer fallback behavior, and which observability signals help detect abuse, degradation, or unsafe model behavior before it becomes an incident.
+
+## How to cite this talk
+
+Jayakumar Ramalingam, "When AI Joins the Request Path: Securing API-Backed AI Systems", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Jayakumar_Ramalingam_apis_inference_guardrails
 
 ## Transcript
 

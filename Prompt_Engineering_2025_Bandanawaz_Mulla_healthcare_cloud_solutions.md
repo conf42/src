@@ -1,6 +1,6 @@
 # Prompt Engineering Healthcare Compliance: Automating 102 Benefits for 2M+ Members
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Bandanawaz Mulla](https://www.conf42.com/speaker_Bandanawaz_Mulla) (Senior Manager Platform Strategy @ Health Care Service Corporation · Full-time). Page: https://www.conf42.com/Prompt_Engineering_2025_Bandanawaz_Mulla_healthcare_cloud_solutions
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Bandanawaz Mulla](https://www.conf42.com/speaker_Bandanawaz_Mulla) (Senior Manager Platform Strategy @ Health Care Service Corporation · Full-time), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Bandanawaz_Mulla_healthcare_cloud_solutions
 
 Video: https://www.youtube.com/watch?v=6GAzUPlgjM0
 
@@ -15,6 +15,10 @@ The AWS-based solution (EC2, Lambda, S3, RDS) achieved 100% on-time federal repo
 Key lessons include designing prompts that balance healthcare domain specificity with technical precision, iterating on AI-generated code to meet strict security standards, and using LLMs to bridge communication gaps between clinical, technical, and business stakeholders. We transformed a federal mandate into a single source of truth that eliminated redundant processing and enabled data-driven benefit decisions.
 
 Attendees will learn practical prompt engineering techniques for regulated industries, strategies for AI-assisted architecture in complex integrations, and methods to accelerate compliance-driven solution delivery.
+
+## How to cite this talk
+
+Bandanawaz Mulla, "Prompt Engineering Healthcare Compliance: Automating 102 Benefits for 2M+ Members", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Bandanawaz_Mulla_healthcare_cloud_solutions
 
 ## Transcript
 

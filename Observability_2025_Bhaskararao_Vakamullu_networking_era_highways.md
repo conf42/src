@@ -1,12 +1,16 @@
 # Invisible Highways: Observability in the Evolution of AI-Era Networking Infrastructure
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Bhaskararao Vakamullu](https://www.conf42.com/speaker_Bhaskararao_Vakamullu) (Anna University, chennai - India). Page: https://www.conf42.com/Observability_2025_Bhaskararao_Vakamullu_networking_era_highways
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Bhaskararao Vakamullu](https://www.conf42.com/speaker_Bhaskararao_Vakamullu) (Anna University, chennai - India), June 5 2025. Page: https://www.conf42.com/Observability_2025_Bhaskararao_Vakamullu_networking_era_highways
 
 Video: https://www.youtube.com/watch?v=aMZWGhzzrZ0
 
 ## Abstract
 
 Step inside the high-speed world of AI-era networking—where billions of packets fly and milliseconds matter. Learn how deep observability is transforming networks from black boxes into transparent, self-healing systems powering today’s most demanding workloads.
+
+## How to cite this talk
+
+Bhaskararao Vakamullu, "Invisible Highways: Observability in the Evolution of AI-Era Networking Infrastructure", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Bhaskararao_Vakamullu_networking_era_highways
 
 ## Transcript
 

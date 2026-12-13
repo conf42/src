@@ -1,12 +1,16 @@
 # The AI Product Spec: A Hands-On Tutorial for Defining and Scoping Recommendation Systems
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Rohan Mitra](https://www.conf42.com/speaker_Rohan_Mitra) (Product Manager - Pincode @ PhonePe). Page: https://www.conf42.com/Machine_Learning_2026_Rohan_Mitra_experimentation_reproducibility_science
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Rohan Mitra](https://www.conf42.com/speaker_Rohan_Mitra) (Product Manager - Pincode @ PhonePe), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Rohan_Mitra_experimentation_reproducibility_science
 
 Video: https://www.youtube.com/watch?v=gmtRjqJbQkE
 
 ## Abstract
 
 This topic allows me to share my direct, practical experience in a structured way that provides tangible skills for the audience, fully in line with the hands-on tutorial format.
+
+## How to cite this talk
+
+Rohan Mitra, "The AI Product Spec: A Hands-On Tutorial for Defining and Scoping Recommendation Systems", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Rohan_Mitra_experimentation_reproducibility_science
 
 ## Transcript
 

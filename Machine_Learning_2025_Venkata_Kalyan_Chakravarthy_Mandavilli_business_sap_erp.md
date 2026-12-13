@@ -1,6 +1,6 @@
 # Transforming Business Efficiency: The Role of AI in SAP and ERP Systems
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Venkata Kalyan Chakravarthy Mandavilli](https://www.conf42.com/speaker_Venkata_Kalyan_Chakravarthy_Mandavilli) (SAP Project Manager @ ITEK Software). Page: https://www.conf42.com/Machine_Learning_2025_Venkata_Kalyan_Chakravarthy_Mandavilli_business_sap_erp
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Venkata Kalyan Chakravarthy Mandavilli](https://www.conf42.com/speaker_Venkata_Kalyan_Chakravarthy_Mandavilli) (SAP Project Manager @ ITEK Software), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Venkata_Kalyan_Chakravarthy_Mandavilli_business_sap_erp
 
 Video: https://www.youtube.com/watch?v=a1sUrRCkNqA
 
@@ -11,6 +11,10 @@ AI is significantly transforming SAP by enhancing automation, predictive analyti
 1. **Business AI Integration**: SAP has embedded AI across its cloud portfolio, with over 400 AI use cases improving efficiency. 2. **Process Automation**: AI-driven automation reduces manual work in areas like procurement, finance, and customer service. 3. **Predictive Analytics**: AI helps businesses forecast trends, optimize supply chains, and improve decision-making. 4. **AI Agents**: SAP’s AI-powered agents streamline operations by handling supplier checks, contract management, and service ticket classification. 5. **Data Intelligence**: AI enhances SAP’s ability to process and analyze large datasets, improving insights and business strategies.
 AI’s impact extends to decision-making processes, where it enables real-time data analysis and predictive capabilities, leading to quicker and more accurate business insights. Financial institutions have seen AI-driven systems reduce fraud detection times by over 50%, while AI in supply chain management has minimized disruptions by predicting bottlenecks and risks. Additionally, AI-enhanced user interfaces like SAP CoPilot are revolutionizing the user experience by simplifying complex workflows and reducing the need for extensive training. Personalized AI-driven recommendations further improve user interaction, increasing system adoption rates by over 25%.
 As AI continues to evolve, future implications include autonomous operations, predictive maintenance, and cross-system intelligence, promising a future where ERP systems not only support but drive business transformation. Organizations embracing AI are poised to lead in a competitive, data-driven future.
+
+## How to cite this talk
+
+Venkata Kalyan Chakravarthy Mandavilli, "Transforming Business Efficiency: The Role of AI in SAP and ERP Systems", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Venkata_Kalyan_Chakravarthy_Mandavilli_business_sap_erp
 
 ## Transcript
 

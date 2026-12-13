@@ -1,12 +1,16 @@
 # Azure Virtual Desktop with Terraform: Infrastructure as Code for a Secure Experience
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Carlos Solis Salazar](https://www.conf42.com/speaker_Carlos_Solis_Salazar) (Senior Azure Solutions Architect @ OZ). Page: https://www.conf42.com/DevSecOps_2024_Carlos_Solis_Salazar_azure_management_security
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Carlos Solis Salazar](https://www.conf42.com/speaker_Carlos_Solis_Salazar) (Senior Azure Solutions Architect @ OZ), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Carlos_Solis_Salazar_azure_management_security
 
 Video: https://www.youtube.com/watch?v=Ka4E6WrjTTw
 
 ## Abstract
 
 Discover Azure Arc—an innovative solution for extending management and security beyond Azure’s boundaries. Learn through practical examples how Azure Arc transforms the management of hybrid and multi-cloud environments.
+
+## How to cite this talk
+
+Carlos Solis Salazar, "Azure Virtual Desktop with Terraform: Infrastructure as Code for a Secure Experience", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Carlos_Solis_Salazar_azure_management_security
 
 ## Transcript
 

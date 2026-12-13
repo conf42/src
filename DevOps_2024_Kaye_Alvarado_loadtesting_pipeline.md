@@ -1,6 +1,6 @@
 # Load Testing from Multiple Clients with a Pipeline
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Kaye Alvarado](https://www.conf42.com/speaker_Kaye_Alvarado) (DevOps Engineer @ Asurion). Page: https://www.conf42.com/DevOps_2024_Kaye_Alvarado_loadtesting_pipeline
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Kaye Alvarado](https://www.conf42.com/speaker_Kaye_Alvarado) (DevOps Engineer @ Asurion), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Kaye_Alvarado_loadtesting_pipeline
 
 Video: https://www.youtube.com/watch?v=Hm1Ygav56zw
 
@@ -15,6 +15,10 @@ Load test as code is a type of performance test checking the upper limits of you
 - Gatling is commonly coded in Scala, but it's now available with Java. Simulations contain your load tests. The load test will produce an HTML report that shows various metrics. With these data, you can easily confirm whether something needs to be tweaked in your infrastructure.
 
 - Gatling can be used to simulate load testing from a lot more clients. The GitHub actions code of running Gatling is pretty straightforward. A solution doesn't have to be complicated. If you know different tools used in DevOps, maybe combining them can be all ready.
+
+## How to cite this talk
+
+Kaye Alvarado, "Load Testing from Multiple Clients with a Pipeline", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Kaye_Alvarado_loadtesting_pipeline
 
 ## Transcript
 

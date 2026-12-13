@@ -1,12 +1,16 @@
 # Strategic Role of AI-Powered Recommendation Systems in Shaping Industries
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Ankita Saxena](https://www.conf42.com/speaker_Ankita_Saxena) (Sr. Product Manager @ Amazon, CARNEGIE MELLON UNIVERSITY). Page: https://www.conf42.com/Remix_2026_Ankita_Saxena_ai_insights_industry
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Ankita Saxena](https://www.conf42.com/speaker_Ankita_Saxena) (Sr. Product Manager @ Amazon, CARNEGIE MELLON UNIVERSITY), August 20 2026. Page: https://www.conf42.com/Remix_2026_Ankita_Saxena_ai_insights_industry
 
 Video: https://www.youtube.com/watch?v=vXAqWlclRwI
 
 ## Abstract
 
 Discover how AI-powered recommendation systems are transforming from simple suggestion engines into strategic infrastructure driving personalization, efficiency, and competitive advantage across industries from e-commerce to robotics-enabled marketplaces.
+
+## How to cite this talk
+
+Ankita Saxena, "Strategic Role of AI-Powered Recommendation Systems in Shaping Industries", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Ankita_Saxena_ai_insights_industry
 
 ## Transcript
 

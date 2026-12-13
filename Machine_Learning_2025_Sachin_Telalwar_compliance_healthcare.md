@@ -1,12 +1,16 @@
 # Beyond Compliance: Architecting Secure Distributed Healthcare Systems with 99.97% Availability
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sachin Telalwar](https://www.conf42.com/speaker_Sachin_Telalwar) (Senior Software Engineer @ Zocdoc). Page: https://www.conf42.com/Machine_Learning_2025_Sachin_Telalwar_compliance_healthcare
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sachin Telalwar](https://www.conf42.com/speaker_Sachin_Telalwar) (Senior Software Engineer @ Zocdoc), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Sachin_Telalwar_compliance_healthcare
 
 Video: https://www.youtube.com/watch?v=2TEYldockKA
 
 ## Abstract
 
 ML-powered security revolutionized healthcare across 312 facilities, processing 45.3 exabytes of patient data with 99.999% availability. Breach detection dropped from 167 to 12.3 mins, predicting threats and saving millions while boosting patient trust.
+
+## How to cite this talk
+
+Sachin Telalwar, "Beyond Compliance: Architecting Secure Distributed Healthcare Systems with 99.97% Availability", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sachin_Telalwar_compliance_healthcare
 
 ## Transcript
 

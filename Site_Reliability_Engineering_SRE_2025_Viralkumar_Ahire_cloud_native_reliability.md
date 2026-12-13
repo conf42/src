@@ -1,12 +1,16 @@
 # Cloud-Native Reliability Strategies: Best Practices for Ensuring Uptime and Performance in Cloud-Based Environments
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Viralkumar Ahire](https://www.conf42.com/speaker_Viralkumar_Ahire) (Senior Cloud Platform Developer @ Adobe). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Viralkumar_Ahire_cloud_native_reliability
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Viralkumar Ahire](https://www.conf42.com/speaker_Viralkumar_Ahire) (Senior Cloud Platform Developer @ Adobe), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Viralkumar_Ahire_cloud_native_reliability
 
 Video: https://www.youtube.com/watch?v=wzNfR0eR660
 
 ## Abstract
 
 Downtime is costly, and cloud failures are worse! In this talk, you will discover battle-tested strategies to ensure uptime and resilience in cloud-native environments. Learn how top companies stay online 24/7 with multi-region failover, self-healing automation, and AI-driven reliability.
+
+## How to cite this talk
+
+Viralkumar Ahire, "Cloud-Native Reliability Strategies: Best Practices for Ensuring Uptime and Performance in Cloud-Based Environments", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Viralkumar_Ahire_cloud_native_reliability
 
 ## Transcript
 

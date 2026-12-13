@@ -1,12 +1,16 @@
 # Cloud Native Resilience: Building Scalable and Fault-Tolerant Systems
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Praful Konduru](https://www.conf42.com/speaker_Praful_Konduru) (Software Engineer @ Meta). Page: https://www.conf42.com/Cloud_Native_2025_Praful_Konduru_resilience_scalability_faulttolerance
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Praful Konduru](https://www.conf42.com/speaker_Praful_Konduru) (Software Engineer @ Meta), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Praful_Konduru_resilience_scalability_faulttolerance
 
 Video: https://www.youtube.com/watch?v=utT9fJcvk7A
 
 ## Abstract
 
 Learn how to design cloud-native systems that are both resilient and scalable. Drawing from experience at Meta, Amazon, and PayPal, this talk explores microservices, containerization, and automation strategies to ensure fault tolerance and high availability in dynamic cloud environments.
+
+## How to cite this talk
+
+Praful Konduru, "Cloud Native Resilience: Building Scalable and Fault-Tolerant Systems", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Praful_Konduru_resilience_scalability_faulttolerance
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Why Is Resilience Testing Non-Negotiable in an Enterprise SDLC?
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Uma Mukkara](https://www.conf42.com/speaker_Uma_Mukkara) (Head of Resilience Testing @ Harness). Page: https://www.conf42.com/Remix_2026_Uma_Mukkara_resilience_testing_enterprise
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Uma Mukkara](https://www.conf42.com/speaker_Uma_Mukkara) (Head of Resilience Testing @ Harness), August 20 2026. Page: https://www.conf42.com/Remix_2026_Uma_Mukkara_resilience_testing_enterprise
 
 Video: https://www.youtube.com/watch?v=NLcbLfj3mEA
 
@@ -11,6 +11,10 @@ In this Keynote, Uma Mukkara, Head of Harness Resilience Testing and Co-Creator 
 He defines resilience as the ability of business services to withstand system failures, high load, and disasters, and shows how reduced resilience increases operational and business risk. The keynote introduces AI-powered resilience testing to help teams quantify risk, identify weaknesses early, and continuously measure, mitigate, and improve reliability across SDLC phases.
 
 By combining chaos testing, load testing, and disaster recovery testing into a unified resilience strategy, Uma emphasizes that resilience is not optional. It must be proactively validated as a core practice of modern software delivery.
+
+## How to cite this talk
+
+Uma Mukkara, "Why Is Resilience Testing Non-Negotiable in an Enterprise SDLC?", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Uma_Mukkara_resilience_testing_enterprise
 
 ## Transcript
 

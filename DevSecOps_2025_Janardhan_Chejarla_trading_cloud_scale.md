@@ -1,12 +1,16 @@
 # Securing High-Frequency Trading at Scale: Event-Driven, Cloud-Native Order Management Systems
 
-A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Janardhan Chejarla](https://www.conf42.com/speaker_Janardhan_Chejarla) (Senior Technical Consultant @ Calypso Technology). Page: https://www.conf42.com/DevSecOps_2025_Janardhan_Chejarla_trading_cloud_scale
+A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Janardhan Chejarla](https://www.conf42.com/speaker_Janardhan_Chejarla) (Senior Technical Consultant @ Calypso Technology), December 4 2025. Page: https://www.conf42.com/DevSecOps_2025_Janardhan_Chejarla_trading_cloud_scale
 
 Video: https://www.youtube.com/watch?v=5Kt9ZEZfcHU
 
 ## Abstract
 
 Discover how to architect secure, event-driven trading systems that scale to millions of messages per second. Learn proven DevSecOps patterns, cloud-native strategies, and real-world case studies powering the future of high-frequency trading.
+
+## How to cite this talk
+
+Janardhan Chejarla, "Securing High-Frequency Trading at Scale: Event-Driven, Cloud-Native Order Management Systems", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Janardhan_Chejarla_trading_cloud_scale
 
 ## Transcript
 

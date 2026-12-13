@@ -1,6 +1,6 @@
 # Azure DevOps - Easy to Build Private Agents at Scale
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Karol Pieciukiewicz](https://www.conf42.com/speaker_Karol_Pieciukiewicz) (Manager, Senior Azure Architect & Team Leader @ PwC). Page: https://www.conf42.com/DevOps_2024_Karol_Pieciukiewicz_azure_devops_private_agents
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Karol Pieciukiewicz](https://www.conf42.com/speaker_Karol_Pieciukiewicz) (Manager, Senior Azure Architect & Team Leader @ PwC), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Karol_Pieciukiewicz_azure_devops_private_agents
 
 Video: https://www.youtube.com/watch?v=jMnUVBo2EN8
 
@@ -29,6 +29,10 @@ In some cases private agent pools are mandatory. How to create it without a huge
 - Using this pool I can build the docker image. The last step will be configure Azure DevOps agent pool. In my project I run it for one month, I paid $10 pay per agent. I think this is a pretty good price as the hosted agents cost about $40 per month.
 
 - Okay. I hope you enjoyed the session. And the setup will be really smooth using my tutorial and source code. Have a nice day. Bye.
+
+## How to cite this talk
+
+Karol Pieciukiewicz, "Azure DevOps - Easy to Build Private Agents at Scale", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Karol_Pieciukiewicz_azure_devops_private_agents
 
 ## Transcript
 

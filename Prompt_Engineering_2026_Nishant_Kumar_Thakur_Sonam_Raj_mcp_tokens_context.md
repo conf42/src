@@ -1,6 +1,6 @@
 # From 150K to 22K Tokens: Context Engineering for MCP Tool-Calling
 
-A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Nishant Kumar Thakur](https://www.conf42.com/speaker_Nishant_Kumar_Thakur) (Senior Computer Scientist @ Adobe) and [Sonam Raj](https://www.conf42.com/speaker_Sonam_Raj) (Computer Scientist @ Adobe). Page: https://www.conf42.com/Prompt_Engineering_2026_Nishant_Kumar_Thakur_Sonam_Raj_mcp_tokens_context
+A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Nishant Kumar Thakur](https://www.conf42.com/speaker_Nishant_Kumar_Thakur) (Senior Computer Scientist @ Adobe) and [Sonam Raj](https://www.conf42.com/speaker_Sonam_Raj) (Computer Scientist @ Adobe), October 29 2026. Page: https://www.conf42.com/Prompt_Engineering_2026_Nishant_Kumar_Thakur_Sonam_Raj_mcp_tokens_context
 
 Video: https://www.youtube.com/watch?v=YXPBJffFe5o
 
@@ -13,6 +13,10 @@ This talk covers Code Mode, a context engineering technique that replaces MCP's 
 I'll walk through how we measured the baseline (and why most teams never notice this problem), how typed stubs change what the model actually attends to, the failure modes we hit along the way - stub granularity, stale type signatures, when the model hallucinates methods that "should" exist - and when you should "not" use this pattern. You'll leave with a measurement approach you can run against your own agent the same day, and a simpler alternative if numbers are difficult to comprehend.
 
 Everything shown is from a real production system, not a benchmark.
+
+## How to cite this talk
+
+Nishant Kumar Thakur and Sonam Raj, "From 150K to 22K Tokens: Context Engineering for MCP Tool-Calling", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Nishant_Kumar_Thakur_Sonam_Raj_mcp_tokens_context
 
 ## Transcript
 

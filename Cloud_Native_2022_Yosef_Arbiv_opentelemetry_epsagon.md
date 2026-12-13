@@ -1,6 +1,6 @@
 # OpenTelemetry and Epsagon - A Love Story In Three Acts
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Yosef Arbiv](https://www.conf42.com/speaker_Yosef_Arbiv) (R&D Team Leader @ Cisco). Page: https://www.conf42.com/Cloud_Native_2022_Yosef_Arbiv_opentelemetry_epsagon
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Yosef Arbiv](https://www.conf42.com/speaker_Yosef_Arbiv) (R&D Team Leader @ Cisco), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Yosef_Arbiv_opentelemetry_epsagon
 
 Video: https://www.youtube.com/watch?v=RJKrm4SSpZ0
 
@@ -22,6 +22,10 @@ This talk will cover:
 - We managed to create a good solution for customers using serverless frameworks. But the market was too small for us and we couldn't build a big business on it. forks are really hard to maintain. There are much better ways to use open source than forks. Growing the tech debt without control over it can be a problem.
 
 - Cisco joined the open telemetry community and joined Cisco. Joining the community was a great experience. Being a part of a growing open source community brings lots of value to the developers in my team. In the future, we hope to be a significant part of the Opentelemetry community.
+
+## How to cite this talk
+
+Yosef Arbiv, "OpenTelemetry and Epsagon - A Love Story In Three Acts", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Yosef_Arbiv_opentelemetry_epsagon
 
 ## Transcript
 

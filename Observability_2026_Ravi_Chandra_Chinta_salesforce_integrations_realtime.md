@@ -1,6 +1,6 @@
 # Building Real-Time Data Visibility Across Salesforce Integrations
 
-A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Ravi Chandra Chinta](https://www.conf42.com/speaker_Ravi_Chandra_Chinta) (Senior Salesforce Developer @ Temple View Capital). Page: https://www.conf42.com/Observability_2026_Ravi_Chandra_Chinta_salesforce_integrations_realtime
+A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Ravi Chandra Chinta](https://www.conf42.com/speaker_Ravi_Chandra_Chinta) (Senior Salesforce Developer @ Temple View Capital), September 10 2026. Page: https://www.conf42.com/Observability_2026_Ravi_Chandra_Chinta_salesforce_integrations_realtime
 
 Video: https://www.youtube.com/watch?v=nHfTmcJoWcc
 
@@ -9,6 +9,10 @@ Video: https://www.youtube.com/watch?v=nHfTmcJoWcc
 Real-time data visibility is not about dashboards. It is about the right data sitting in the right system at the right time. At Temple View Capital, Salesforce sits between the loan origination and servicing systems (Encompass, BSI and Shellpoint), and periodic syncs plus email-based matching led to stale data, duplicate borrowers and teams falling back to shadow spreadsheets.
 
 This talk walks through how the integration layer was rebuilt: identity first (tokenized SSN and EIN instead of email as the matching key), speed second, with isolated two-way point-to-point integrations, conflict resolution and per-pathway monitoring. You will hear the mistakes made along the way, the architecture that came out of it, and how Salesforce became a trusted source of truth again.
+
+## How to cite this talk
+
+Ravi Chandra Chinta, "Building Real-Time Data Visibility Across Salesforce Integrations", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Ravi_Chandra_Chinta_salesforce_integrations_realtime
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Kick Your Security Up a Notch with Custom Queries
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Gabriel Manor-Liechtman](https://www.conf42.com/speaker_Gabriel_ManorLiechtman) (Technical Leader @ Jit.io). Page: https://www.conf42.com/DevSecOps_2022_Gabriel_ManorLiechtman_security_custom_queries
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Gabriel Manor-Liechtman](https://www.conf42.com/speaker_Gabriel_ManorLiechtman) (Technical Leader @ Jit.io), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Gabriel_ManorLiechtman_security_custom_queries
 
 Video: https://www.youtube.com/watch?v=z9FJgndJ8AQ
 
@@ -19,6 +19,10 @@ Static analysis is a great tool that enable developers to create rules for their
 - Kics allows you to create custom queries for your API. You can test your queries like a unit test. You need to make sure that every API endpoint has a route inspection header. Kics also gives you some test framework to run your queries.
 
 - You can create rules almost in every tool that you run automatically. Almost every security tools that you will hear of today. Think about look at your organization and think what rules you can create to make your team run much faster.
+
+## How to cite this talk
+
+Gabriel Manor-Liechtman, "Kick Your Security Up a Notch with Custom Queries", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Gabriel_ManorLiechtman_security_custom_queries
 
 ## Transcript
 

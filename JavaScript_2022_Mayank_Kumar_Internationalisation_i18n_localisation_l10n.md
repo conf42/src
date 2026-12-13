@@ -1,6 +1,6 @@
 # Internationalisation(i18n) & Localisation(l10n)
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Mayank Kumar](https://www.conf42.com/speaker_Mayank_Kumar) (Senior Software Engineer II @ Rakuten India). Page: https://www.conf42.com/JavaScript_2022_Mayank_Kumar_Internationalisation_i18n_localisation_l10n
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Mayank Kumar](https://www.conf42.com/speaker_Mayank_Kumar) (Senior Software Engineer II @ Rakuten India), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Mayank_Kumar_Internationalisation_i18n_localisation_l10n
 
 Video: https://www.youtube.com/watch?v=2UAqgSEtfyc
 
@@ -21,6 +21,10 @@ From this talk the audience will get to know what exactly internalisation and lo
 - Some users, they don't understand English. So that means I have to translate my application to their native language. How can I do this partial translation? Either you segregate your resources into multiple files. These are some of the interesting challenges which you will face when you try to start within internationalizing your application.
 
 - This raises an interesting concept called as right to left. Some languages, such as Arabic, Hebrew, urdu, Farsi, are written and read from right toleft. Should those application be also rendering from left to left? There are different ways to achieve this.
+
+## How to cite this talk
+
+Mayank Kumar, "Internationalisation(i18n) & Localisation(l10n)", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Mayank_Kumar_Internationalisation_i18n_localisation_l10n
 
 ## Transcript
 

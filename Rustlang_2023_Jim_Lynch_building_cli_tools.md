@@ -1,6 +1,6 @@
 # Learn Rust By Building CLI Tools
 
-A talk at [Conf42 Rustlang 2023](https://www.conf42.com/rustlang2023) by [Jim Lynch](https://www.conf42.com/speaker_Jim_Lynch) (Software Engineer). Page: https://www.conf42.com/Rustlang_2023_Jim_Lynch_building_cli_tools
+A talk at [Conf42 Rustlang 2023](https://www.conf42.com/rustlang2023) by [Jim Lynch](https://www.conf42.com/speaker_Jim_Lynch) (Software Engineer), August 24 2023. Page: https://www.conf42.com/Rustlang_2023_Jim_Lynch_building_cli_tools
 
 Video: https://www.youtube.com/watch?v=MgaXliEYVCU
 
@@ -15,6 +15,10 @@ Want to finally graduate from "learning" Rust to really "building" cool things? 
 - You can build your own rust toolbox with these examples. Each exercise will have a title, an imaginary real world situation of where this could be useful. Feel free to use this code for whatever personal or commercial projects. I would love to have some other faces on the repo of people who have contributed.
 
 - Use rust argparse since we're building a command line tool. Take input from the user not through arguments, but by waiting. Create, read, update, and delete functions with the database. Have fun with these exercises.
+
+## How to cite this talk
+
+Jim Lynch, "Learn Rust By Building CLI Tools", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Jim_Lynch_building_cli_tools
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Continuous Agentic Deployment: An Open-Source Framework for AI-Powered CI/CD Pipelines
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Denis Ermakov](https://www.conf42.com/speaker_Denis_Ermakov) (Lead Software Engineer @ Tehpotok). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Denis_Ermakov_deployment_cicd_automation
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Denis Ermakov](https://www.conf42.com/speaker_Denis_Ermakov) (Lead Software Engineer @ Tehpotok), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Denis_Ermakov_deployment_cicd_automation
 
 Video: https://www.youtube.com/watch?v=4sVcBDulFFg
 
@@ -13,6 +13,10 @@ In this talk, Denis introduces Continuous Agentic Deployment (CAD) — an open-s
 We’ll walk through a real architecture for running agent-powered pipelines, including patterns for retries, validation steps, human review gates, and metrics for tracking cost and throughput. The session also covers lessons learned from early experiments, including where automation fails and how to design safe fallbacks.
 
 Attendees will leave with a practical blueprint for deploying AI agents in production pipelines while maintaining reliability, observability, and engineering discipline.
+
+## How to cite this talk
+
+Denis Ermakov, "Continuous Agentic Deployment: An Open-Source Framework for AI-Powered CI/CD Pipelines", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Denis_Ermakov_deployment_cicd_automation
 
 ## Transcript
 

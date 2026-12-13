@@ -1,6 +1,6 @@
 # Unlocking Just-in-Time CPU Optimization with In-Place Pod Resize
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Raman Tehlan](https://www.conf42.com/speaker_Raman_Tehlan) (Cloud Native Consultant @ Zurich Lab) and [Shubham Rai](https://www.conf42.com/speaker_Shubham_Rai) (Engineering @ Truefoundry). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Raman_Tehlan_Shubham_Rai_unlocking_just_time
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Raman Tehlan](https://www.conf42.com/speaker_Raman_Tehlan) (Cloud Native Consultant @ Zurich Lab) and [Shubham Rai](https://www.conf42.com/speaker_Shubham_Rai) (Engineering @ Truefoundry), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Raman_Tehlan_Shubham_Rai_unlocking_just_time
 
 Video: https://www.youtube.com/watch?v=HIyWAigDygI
 
@@ -11,6 +11,10 @@ Kubernetes clusters are often over-provisioned at the pod level, yet some worklo
 In-place pod resize makes it possible to update CPU requests without recreating pods, and PSI (Pressure Stall Indicator) metrics provide a clearer signal of real CPU contention. Together, these enable a different approach: making small, frequent, just-in-time corrections instead of relying on long-term prediction.
 
 In this talk, we share how we built CruiseKube, a runtime CPU optimization system that continuously right-sizes pods in place and takes node context into account. We discuss the key design choices, tradeoffs, and lessons learned from running this approach in real clusters.
+
+## How to cite this talk
+
+Raman Tehlan and Shubham Rai, "Unlocking Just-in-Time CPU Optimization with In-Place Pod Resize", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Raman_Tehlan_Shubham_Rai_unlocking_just_time
 
 ## Transcript
 

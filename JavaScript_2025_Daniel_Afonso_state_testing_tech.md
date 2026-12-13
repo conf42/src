@@ -1,12 +1,16 @@
 # The 2025 State of JavaScript Testing
 
-A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Daniel Afonso](https://www.conf42.com/speaker_Daniel_Afonso) (Senior Developer Advocate @ PagerDuty). Page: https://www.conf42.com/JavaScript_2025_Daniel_Afonso_state_testing_tech
+A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Daniel Afonso](https://www.conf42.com/speaker_Daniel_Afonso) (Senior Developer Advocate @ PagerDuty), October 30 2025. Page: https://www.conf42.com/JavaScript_2025_Daniel_Afonso_state_testing_tech
 
 Video: https://www.youtube.com/watch?v=CRzEAv1GzSI
 
 ## Abstract
 
 This talk will go over what changed it the past decade regarding testing Web applications. We will focus on practices, patterns, and library changes and learn what the future holds for us around test runners, testing libraries, mocking, production practices, and AI-based tools.
+
+## How to cite this talk
+
+Daniel Afonso, "The 2025 State of JavaScript Testing", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Daniel_Afonso_state_testing_tech
 
 ## Transcript
 

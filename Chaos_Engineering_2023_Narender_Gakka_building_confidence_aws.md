@@ -1,6 +1,6 @@
 # Building confidence through chaos engineering on AWS
 
-A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Narender Gakka](https://www.conf42.com/speaker_Narender_Gakka) (Solutions Architect @ AWS). Page: https://www.conf42.com/Chaos_Engineering_2023_Narender_Gakka_building_confidence_aws
+A talk at [Conf42 Chaos Engineering 2023](https://www.conf42.com/chaos2023) by [Narender Gakka](https://www.conf42.com/speaker_Narender_Gakka) (Solutions Architect @ AWS), February 16 2023. Page: https://www.conf42.com/Chaos_Engineering_2023_Narender_Gakka_building_confidence_aws
 
 Video: https://www.youtube.com/watch?v=o7lsPRXzPII
 
@@ -33,6 +33,10 @@ This session provides users with an understanding of what chaos engineering is a
 - Running a chaos engineering experiment requires great tools that are safe to experiment. In AWS, we have fault injection simulator with which you can inject faults. Also integration with litmus chaos and the chaos mesh. If something goes wrong during that experiment, it should basically stop and then roll back the whole experiment.
 
 - Now let's move to the next environment, which is obviously taking this into the production. You have to think about the guardrails that are important in your production environment. We want to basically take this learnings and automate that so that we can bring them and run them in pipelines.
+
+## How to cite this talk
+
+Narender Gakka, "Building confidence through chaos engineering on AWS", Conf42 Chaos Engineering 2023, February 16 2023. https://www.conf42.com/Chaos_Engineering_2023_Narender_Gakka_building_confidence_aws
 
 ## Transcript
 

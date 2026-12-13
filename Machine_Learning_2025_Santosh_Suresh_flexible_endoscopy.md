@@ -1,6 +1,6 @@
 # High-Definition Flexible Endoscopy: Revolutionary Advances in Minimally Invasive Diagnostics and Treatment across Medical Specialties
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Santosh Suresh](https://www.conf42.com/speaker_Santosh_Suresh) (Principal Engineer @ Johnson & Johnson). Page: https://www.conf42.com/Machine_Learning_2025_Santosh_Suresh_flexible_endoscopy
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Santosh Suresh](https://www.conf42.com/speaker_Santosh_Suresh) (Principal Engineer @ Johnson & Johnson), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Santosh_Suresh_flexible_endoscopy
 
 Video: https://www.youtube.com/watch?v=Xp7D_ijFZZ4
 
@@ -9,6 +9,10 @@ Video: https://www.youtube.com/watch?v=Xp7D_ijFZZ4
 This presentation explores the transformative role of flexible endoscopy camera systems in modern medical diagnostics and treatment. Flexible endoscopy technologies have significantly advanced minimally invasive medicine, making strides across a variety of specialties, including pulmonology, urology, gastroenterology, and otolaryngology.
 We’ll examine how institutions utilizing state-of-the-art endoscopy systems report improved diagnostic accuracy compared to traditional methods, while also substantially reducing patient recovery times. The latest generation of flexible video endoscopes offers remarkable advancements in high-definition imaging, providing exceptional resolution and enabling the detection of previously undetectable microscopic lesions.
 The discussion will cover the technological evolution of these systems, from fiber-optic illumination to advanced LED-on-tip configurations that provide superior light intensity while minimizing heat generation. Additionally, we’ll explore diverse imaging modalities such as RGB, Near-IR, and Clear Pixel technology, which enhance visualization even in challenging anatomical environments.
+
+## How to cite this talk
+
+Santosh Suresh, "High-Definition Flexible Endoscopy: Revolutionary Advances in Minimally Invasive Diagnostics and Treatment across Medical Specialties", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Santosh_Suresh_flexible_endoscopy
 
 ## Transcript
 

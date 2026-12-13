@@ -1,6 +1,6 @@
 # Building Reliable AI-Driven Mobile Platforms for Healthcare and Commerce
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Dipta Rakshit](https://www.conf42.com/speaker_Dipta_Rakshit) (Staff Software Engineer @ Walmart Global Tech). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Dipta_Rakshit_building_reliable_driven
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Dipta Rakshit](https://www.conf42.com/speaker_Dipta_Rakshit) (Staff Software Engineer @ Walmart Global Tech), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Dipta_Rakshit_building_reliable_driven
 
 Video: https://www.youtube.com/watch?v=RLM8fM-aEsU
 
@@ -13,6 +13,10 @@ Drawing on over 20 years of mobile platform design experience, the talk explores
 From an SRE perspective, the presentation focuses on the architectural foundations that enable these results: HIPAA- and GDPR-compliant APIs, resilient microservice architectures, and fault-tolerant integrations across pharmacy, insurance, and retail systems. Predictive models anticipate prescription refills and personalize offers in real time, requiring low-latency inference, graceful degradation, and consistent data synchronization to prevent missed doses or service disruptions.
 
 Accessibility and inclusivity are treated as reliability concerns, with ADA-compliant design and multilingual localization ensuring consistent service quality across diverse user populations. Attendees will gain practical insights into designing and operating mobile ecosystems that balance AI personalization with compliance, observability, and scalability—demonstrating how reliability engineering directly enables both clinical impact and commercial performance.
+
+## How to cite this talk
+
+Dipta Rakshit, "Building Reliable AI-Driven Mobile Platforms for Healthcare and Commerce", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Dipta_Rakshit_building_reliable_driven
 
 ## Transcript
 

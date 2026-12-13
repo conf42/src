@@ -1,12 +1,16 @@
 # Cloud-Native Insurance: Real-Time Underwriting & Enrollment at Kubernetes Scale
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Gurucharann Visagamurthy](https://www.conf42.com/speaker_Gurucharann_Visagamurthy) (Lead Digital Product Owner @ Humana). Page: https://www.conf42.com/Kube_Native_2025_Gurucharann_Visagamurthy_insurance_enrollment_realtime
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Gurucharann Visagamurthy](https://www.conf42.com/speaker_Gurucharann_Visagamurthy) (Lead Digital Product Owner @ Humana), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Gurucharann_Visagamurthy_insurance_enrollment_realtime
 
 Video: https://www.youtube.com/watch?v=Ikd283APUkQ
 
 ## Abstract
 
 Discover how real-time underwriting and Kubernetes-native enrollment workflows are transforming insurance! Learn to build scalable, AI-driven systems that cut delays, boost accuracy, and elevate CX turning digital transformation into a competitive edge.
+
+## How to cite this talk
+
+Gurucharann Visagamurthy, "Cloud-Native Insurance: Real-Time Underwriting & Enrollment at Kubernetes Scale", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Gurucharann_Visagamurthy_insurance_enrollment_realtime
 
 ## Transcript
 

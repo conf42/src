@@ -1,6 +1,6 @@
 # Building Apache NiFi 2.0 Python Processors
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Principal Developer Advocate @ Cloudera). Page: https://www.conf42.com/Python_2024_Tim_Spann_apache_nifi_2_processors
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Principal Developer Advocate @ Cloudera), February 29 2024. Page: https://www.conf42.com/Python_2024_Tim_Spann_apache_nifi_2_processors
 
 Video: https://www.youtube.com/watch?v=awxzG7laWx4
 
@@ -17,6 +17,10 @@ Let's enhance real-time streaming pipelines with smart Python code. Adding code 
 - There are a ton of python processors available. You can use them in multiple ways. We're still in the early world of Python processors, so now's the time to start putting yours out there. Love to see a lot of people write their own.
 
 - When we are parsing documents here, again, this is the Python one I'm picking PDF. Lots of different things you could do. If you're interested on writing your own python code for Apache Nifi, definitely reach out and thank.
+
+## How to cite this talk
+
+Tim Spann, "Building Apache NiFi 2.0 Python Processors", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Tim_Spann_apache_nifi_2_processors
 
 ## Transcript
 

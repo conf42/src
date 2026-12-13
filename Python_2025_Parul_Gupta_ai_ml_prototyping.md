@@ -1,6 +1,6 @@
 # Accelerating AI Lifecycle: Meta's Fast ML Prototyping Insights
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Parul Gupta](https://www.conf42.com/speaker_Parul_Gupta) (Engineer @ Meta). Page: https://www.conf42.com/Python_2025_Parul_Gupta_ai_ml_prototyping
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Parul Gupta](https://www.conf42.com/speaker_Parul_Gupta) (Engineer @ Meta), February 6 2025. Page: https://www.conf42.com/Python_2025_Parul_Gupta_ai_ml_prototyping
 
 Video: https://www.youtube.com/watch?v=GqIgy_wVNfA
 
@@ -8,6 +8,10 @@ Video: https://www.youtube.com/watch?v=GqIgy_wVNfA
 
 How you wondered how tech giants are able to deliver the AI models fast? Do you want to know the ideas behind an accelerated prototyping experience?
 Let's take a inspiration from these efficient tooling improvements, gain a futuristic perspective and discuss them to grow together.
+
+## How to cite this talk
+
+Parul Gupta, "Accelerating AI Lifecycle: Meta's Fast ML Prototyping Insights", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Parul_Gupta_ai_ml_prototyping
 
 ## Transcript
 

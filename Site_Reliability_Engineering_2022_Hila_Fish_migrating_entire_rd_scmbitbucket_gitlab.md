@@ -1,6 +1,6 @@
 # A One Woman Show of Migrating an Entire R&D SCM From Bitbucket to GitLab
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Hila Fish](https://www.conf42.com/speaker_Hila_Fish) (Senior DevOps Engineer @ Wix). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Hila_Fish_migrating_entire_rd_scmbitbucket_gitlab
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Hila Fish](https://www.conf42.com/speaker_Hila_Fish) (Senior DevOps Engineer @ Wix), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Hila_Fish_migrating_entire_rd_scmbitbucket_gitlab
 
 Video: https://www.youtube.com/watch?v=QTETuso5wxA
 
@@ -31,6 +31,10 @@ I’ll share best practices for managing a technical project with a lot of takea
 - GitLab was a new tool for the R D department. They didn't know GitLab at all. I wanted to give them the sense of support and know that anything that they need, we are here for them. I also created a dedicated slack channel for them to ask questions and raise bugs.
 
 - Planning is a must, especially for long term project. Collaboration matters. Documentation really is key. Change is hard when people are used to working in a certain way. You need to take that into consideration when you plan your project.
+
+## How to cite this talk
+
+Hila Fish, "A One Woman Show of Migrating an Entire R&D SCM From Bitbucket to GitLab", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Hila_Fish_migrating_entire_rd_scmbitbucket_gitlab
 
 ## Transcript
 

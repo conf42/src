@@ -1,6 +1,6 @@
 # Advanced API Design for Scalable and Fault-Tolerant Data-Intensive Distributed Systems
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Santosh Nikhil Kumar](https://www.conf42.com/speaker_Santosh_Nikhil_Kumar) (Senior Software Engineer @ ByteDance). Page: https://www.conf42.com/Python_2024_Santosh_Nikhil_Kumar_api_design_scalable_distributed_systems
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Santosh Nikhil Kumar](https://www.conf42.com/speaker_Santosh_Nikhil_Kumar) (Senior Software Engineer @ ByteDance), February 29 2024. Page: https://www.conf42.com/Python_2024_Santosh_Nikhil_Kumar_api_design_scalable_distributed_systems
 
 Video: https://www.youtube.com/watch?v=fTZ13_rOhmU
 
@@ -25,6 +25,10 @@ As data-intensive distributed systems become increasingly prevalent in modern co
 - Another aspect of APIs is rate limiting. It's like limiting the total number of requests coming from a client in a specific time window. Why is it needed? Obviously you want to prevent abuse. This also promotes the stability for the system and of the distributed systems.
 
 - The last aspect of the API design is idempotency. Every request should be associated with an item potency key, a unique key associated with a specific client. These are the four important design aspects that needs to be considered while designing APIs for data intensive applications.
+
+## How to cite this talk
+
+Santosh Nikhil Kumar, "Advanced API Design for Scalable and Fault-Tolerant Data-Intensive Distributed Systems", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Santosh_Nikhil_Kumar_api_design_scalable_distributed_systems
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Just-in-time Nodes for Any AWS EKS Cluster - Auto Scaling with Karpenter
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Samuel Baruffi](https://www.conf42.com/speaker_Samuel_Baruffi) (Senior Global Solutions Architect @ AWS). Page: https://www.conf42.com/Cloud_Native_2023_Samuel_Baruffi_aws_eks_cluster_karpenter
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Samuel Baruffi](https://www.conf42.com/speaker_Samuel_Baruffi) (Senior Global Solutions Architect @ AWS), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Samuel_Baruffi_aws_eks_cluster_karpenter
 
 Video: https://www.youtube.com/watch?v=TMgpgW2_Ht0
 
@@ -29,6 +29,10 @@ Karpenter simplifies K8s infrastructure with the right nodes at the right time. 
 - The other object has deployed is called the AWS node template. This is responsible for telling a carpenter how do you actually deploy new instances. What I want to do here is scale this up for us.
 
 - So I'm going to enable consolidation. What I want to do now is deploy three replicas of my inflate application. Before it's even ready on the Kubernetes, Carpenter is already making all the work behind the scenes. It's taking a few minutes to create a new instance.
+
+## How to cite this talk
+
+Samuel Baruffi, "Just-in-time Nodes for Any AWS EKS Cluster - Auto Scaling with Karpenter", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Samuel_Baruffi_aws_eks_cluster_karpenter
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Intelligent Kubernetes Workload Optimization: Applying Deep Reinforcement Learning for Cloud-Native Performance
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Deepika Annam](https://www.conf42.com/speaker_Deepika_Annam) (Senior Data Engineer @ Nike). Page: https://www.conf42.com/Kube_Native_2025_Deepika_Annam_optimization_reinforcement_performance
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Deepika Annam](https://www.conf42.com/speaker_Deepika_Annam) (Senior Data Engineer @ Nike), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Deepika_Annam_optimization_reinforcement_performance
 
 Video: https://www.youtube.com/watch?v=JCLkoojSl0M
 
 ## Abstract
 
 Discover how Deep Reinforcement Learning is revolutionizing Kubernetes workload optimization! See intelligent pod scheduling, adaptive autoscaling, and automated resource management transforming cloud-native performance in production environments.
+
+## How to cite this talk
+
+Deepika Annam, "Intelligent Kubernetes Workload Optimization: Applying Deep Reinforcement Learning for Cloud-Native Performance", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Deepika_Annam_optimization_reinforcement_performance
 
 ## Transcript
 

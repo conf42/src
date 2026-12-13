@@ -1,12 +1,16 @@
 # Securely Unifying Deployments in an Organization for Increased Governance
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Hariharan Ragothaman](https://www.conf42.com/speaker_Hariharan_Ragothaman) (athenahealth). Page: https://www.conf42.com/DevOps_2025_Hariharan_Ragothaman_deployments_governance_securely
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Hariharan Ragothaman](https://www.conf42.com/speaker_Hariharan_Ragothaman) (athenahealth), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Hariharan_Ragothaman_deployments_governance_securely
 
 Video: https://www.youtube.com/watch?v=8DrgMFgzJlY
 
 ## Abstract
 
 Security in your pipeline is the first line of defense against vulnerabilities, breaches and compliance issues, like Captain America's impenetrable shield. This talk explains how security can easily be integrated into your pipeline so that your team can safely build, deploy and grow at every stage.
+
+## How to cite this talk
+
+Hariharan Ragothaman, "Securely Unifying Deployments in an Organization for Increased Governance", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Hariharan_Ragothaman_deployments_governance_securely
 
 ## Transcript
 

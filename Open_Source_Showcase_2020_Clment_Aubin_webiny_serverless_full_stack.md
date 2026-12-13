@@ -1,6 +1,6 @@
 # Bringing ActivityPup to knowledge management with XWiki
 
-A talk at [Conf42 Open Source Showcase 2020](https://www.conf42.com/oss2020) by [Clément Aubin](https://www.conf42.com/speaker_Clment_Aubin) (Developer @ XWiki SAS). Page: https://www.conf42.com/Open_Source_Showcase_2020_Clment_Aubin_webiny_serverless_full_stack
+A talk at [Conf42 Open Source Showcase 2020](https://www.conf42.com/oss2020) by [Clément Aubin](https://www.conf42.com/speaker_Clment_Aubin) (Developer @ XWiki SAS), June 25 2020. Page: https://www.conf42.com/Open_Source_Showcase_2020_Clment_Aubin_webiny_serverless_full_stack
 
 Video: https://www.youtube.com/watch?v=eK1krh81z_A
 
@@ -22,6 +22,10 @@ ActivityPub is an open, decentralized social networking protocol which provides 
 - The project was funded by the NLNet foundation. It's developed the integration between Activitypub and X wiki. The main goal of this project is to enable decentralized knowledge sharing. In a demo, we can see how this works.
 
 - The activitypub application allows administrators to follow a whole wiki. With the possibility to share documents between wikis, what we are trying to do is really to help the collaboration and the sharing of information between two sources of information. The next steps of this implementation are to integrate with third party platforms.
+
+## How to cite this talk
+
+Clément Aubin, "Bringing ActivityPup to knowledge management with XWiki", Conf42 Open Source Showcase 2020, June 25 2020. https://www.conf42.com/Open_Source_Showcase_2020_Clment_Aubin_webiny_serverless_full_stack
 
 ## Transcript
 

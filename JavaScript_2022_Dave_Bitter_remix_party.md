@@ -1,6 +1,6 @@
 # Remix party, you’re invited!
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Dave Bitter](https://www.conf42.com/speaker_Dave_Bitter) (Developer Advocate, Team Captain & Senior Front-end Developer/Consultant @ iO). Page: https://www.conf42.com/JavaScript_2022_Dave_Bitter_remix_party
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Dave Bitter](https://www.conf42.com/speaker_Dave_Bitter) (Developer Advocate, Team Captain & Senior Front-end Developer/Consultant @ iO), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Dave_Bitter_remix_party
 
 Video: https://www.youtube.com/watch?v=n-FeKhabV-o
 
@@ -39,6 +39,10 @@ Getting FOMO? Make sure to sign up for the party and don’t miss out!
 -  Remix offers a couple of helper functions to get you started. You can use server sessions to save data for you. We do everything on the server where it's safe and on the client is as dumb as we can keep it. We can even make this more secure.
 
 - Modern Ux doesn't need clients at Javascript to have real time updates. Instead it uses a use superbase subscription to subscribe on any change that you want to. That is the entire layer of adding real time to this application.
+
+## How to cite this talk
+
+Dave Bitter, "Remix party, you’re invited!", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Dave_Bitter_remix_party
 
 ## Transcript
 

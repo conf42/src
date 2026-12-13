@@ -1,12 +1,16 @@
 # Reliability at Scale: How AutoML is Transforming Enterprise SRE Practices
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Swapna Anugu](https://www.conf42.com/speaker_Swapna_Anugu) (Cloud Architect, Lead Data Engineer, Data Scientist @ Manasi Information Technologies). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Swapna_Anugu_reliability_scale_how
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Swapna Anugu](https://www.conf42.com/speaker_Swapna_Anugu) (Cloud Architect, Lead Data Engineer, Data Scientist @ Manasi Information Technologies), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Swapna_Anugu_reliability_scale_how
 
 Video: https://www.youtube.com/watch?v=LTMRLjQ_q_A
 
 ## Abstract
 
 Discover how AutoML transforms SRE by converting system data into predictive reliability insights—no data science expertise needed. Learn how enterprises slash MTTR, eliminate false positives, and prevent outages with practical AutoML strategies you can implement immediately.
+
+## How to cite this talk
+
+Swapna Anugu, "Reliability at Scale: How AutoML is Transforming Enterprise SRE Practices", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Swapna_Anugu_reliability_scale_how
 
 ## Transcript
 

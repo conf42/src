@@ -1,12 +1,16 @@
 # Demystifying Modern Data Pipeline Architecture: From Legacy ETL to Cloud-Native Streaming at Scale
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Vamsi Pulusu](https://www.conf42.com/speaker_Vamsi_Pulusu) (Technical Architect @ Ford Motor Company). Page: https://www.conf42.com/Kube_Native_2025_Vamsi_Pulusu_datapipeline_streaming_modern
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Vamsi Pulusu](https://www.conf42.com/speaker_Vamsi_Pulusu) (Technical Architect @ Ford Motor Company), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Vamsi_Pulusu_datapipeline_streaming_modern
 
 Video: https://www.youtube.com/watch?v=P0z7za4xN0g
 
 ## Abstract
 
 Legacy ETL is dead. Learn how cloud-native streaming, medallion and lake house architectures are revolutionizing data pipelines. We’ll compare tools, tackle hybrid batch-stream challenges, and offer migration strategies, all with real-world data to back it up.
+
+## How to cite this talk
+
+Vamsi Pulusu, "Demystifying Modern Data Pipeline Architecture: From Legacy ETL to Cloud-Native Streaming at Scale", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Vamsi_Pulusu_datapipeline_streaming_modern
 
 ## Transcript
 

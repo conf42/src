@@ -1,6 +1,6 @@
 # Keep Calm and Run on AWS: Engineering Compliance Without Abandoning Your Stack
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Dmytro Hlotenko](https://www.conf42.com/speaker_Dmytro_Hlotenko) (Senior Cloud Operations Engineer @ Sage Austria). Page: https://www.conf42.com/Remix_2026_Dmytro_Hlotenko_distributed_systems_resilience
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Dmytro Hlotenko](https://www.conf42.com/speaker_Dmytro_Hlotenko) (Senior Cloud Operations Engineer @ Sage Austria), August 20 2026. Page: https://www.conf42.com/Remix_2026_Dmytro_Hlotenko_distributed_systems_resilience
 
 Video: https://www.youtube.com/watch?v=LQdH_BF4I-M
 
@@ -11,6 +11,10 @@ Your datacenter vendor says you need on-premises infrastructure. The sovereignty
 This session is a practitioner's defence of running AWS in regulated European environments — what actually needs solving, what is compliance theater, and how to build a stack your engineering team can still operate at 3am. We'll cover what Outposts genuinely solves and where it quietly fails — control plane metadata, backup destinations, and the DR trap nobody puts in the sales deck. We'll look at real capacity planning and benchmarking: what the performance delta actually looks like and what causes it. And we'll make the case against trading a single well-governed AWS account for seven EU vendors with seven SLAs, seven blast radiuses, and seven on-call rotations. Finally — AWS European Sovereign Cloud launched in January 2026. We'll cut through the noise on CLOUD Act, DORA, and NIS2 to show where ESC moves the needle and where the legal gaps remain.
 
 Sovereignty without operational maturity is just compliance theater. Let's talk about what real compliance engineering looks like.
+
+## How to cite this talk
+
+Dmytro Hlotenko, "Keep Calm and Run on AWS: Engineering Compliance Without Abandoning Your Stack", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Dmytro_Hlotenko_distributed_systems_resilience
 
 ## Transcript
 

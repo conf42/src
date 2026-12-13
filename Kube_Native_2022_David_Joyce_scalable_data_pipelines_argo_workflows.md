@@ -1,6 +1,6 @@
 # Building Scalable Data Pipelines With Argo Workflows
 
-A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [David Joyce](https://www.conf42.com/speaker_David_Joyce) (Principal Data Engineer @ Spectrum Labs). Page: https://www.conf42.com/Kube_Native_2022_David_Joyce_scalable_data_pipelines_argo_workflows
+A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [David Joyce](https://www.conf42.com/speaker_David_Joyce) (Principal Data Engineer @ Spectrum Labs), October 20 2022. Page: https://www.conf42.com/Kube_Native_2022_David_Joyce_scalable_data_pipelines_argo_workflows
 
 Video: https://www.youtube.com/watch?v=TD9q_7j1ok0
 
@@ -23,6 +23,10 @@ In this session, we will provide an overview of Argo Workflows and how we use it
 - The spark operator is not a native aggregate component. The yaml definitions are cumbersome. Yaml by its definition it's easy to introduce typos. We have the ability to run all our pipelines locally and deploy them locally. This means we can get feedback on these kind of errors in seconds rather than minutes.
 
 - When you're running Spark on your own Kubernetes infrastructure instead of EMR, there's obviously a lot more configuration required. So that concludes my overview of argo workflows and argo events. I'd like now to invite any questions that people may have on the presentation.
+
+## How to cite this talk
+
+David Joyce, "Building Scalable Data Pipelines With Argo Workflows", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_David_Joyce_scalable_data_pipelines_argo_workflows
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Multi-Cloud Magic: Leveraging Multi-Cloud Clusters in Real-World Scenarios
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Adrienne Tacke](https://www.conf42.com/speaker_Adrienne_Tacke) (Senior Developer Advocate @ MongoDB). Page: https://www.conf42.com/Cloud_Native_2021_Adrienne_Tacke_multicloud_magic_clusters
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Adrienne Tacke](https://www.conf42.com/speaker_Adrienne_Tacke) (Senior Developer Advocate @ MongoDB), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Adrienne_Tacke_multicloud_magic_clusters
 
 Video: https://www.youtube.com/watch?v=-IBtLTprnfY
 
@@ -49,6 +49,10 @@ The audience will leave with a more confident understanding of real-world, multi
 - The data has been the bottleneck for many of these scenarios. By using something like a multicloud cluster, they're able to move closer to that. And so now I'm going to quickly roll over and show you how easy it is to set up a cluster.
 
 - Thank you for taking the time to listen to me talk about multi cloud clusters. If you have any questions, please feel free to find me either on Twitter or in the chat. Enjoy the rest of Comp 42.
+
+## How to cite this talk
+
+Adrienne Tacke, "Multi-Cloud Magic: Leveraging Multi-Cloud Clusters in Real-World Scenarios", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Adrienne_Tacke_multicloud_magic_clusters
 
 ## Transcript
 

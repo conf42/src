@@ -1,6 +1,6 @@
 # Shift Left your Performance Testing
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Hari Krishnan](https://www.conf42.com/speaker_Hari_Krishnan) (CEO @ Polarizer Technologies). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Hari_Krishnan_shift_left_performance_testing
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Hari Krishnan](https://www.conf42.com/speaker_Hari_Krishnan) (CEO @ Polarizer Technologies), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Hari_Krishnan_shift_left_performance_testing
 
 Video: https://www.youtube.com/watch?v=iIr5xgwJWAI
 
@@ -25,6 +25,10 @@ Does your team have to deal with performance issues late in their dev cycle? Doe
 - Perfies can enable you to shift left and test very much on your lower environment. The same setup can pretty much be promoted to the higher environment. Gather metrics both from Gatling and your application and visualize that on Grafana.
 
 - The biggest challenge of shifting left and performance testing is the mindset itself for performance testing versus performance engineering. It'd be nice if we could use burp testing more like a learning activity through multiple spikes, which helps us avoid guesswork in our system architecture.
+
+## How to cite this talk
+
+Hari Krishnan, "Shift Left your Performance Testing", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Hari_Krishnan_shift_left_performance_testing
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Model-Based Input Validation for Preventing Prompt Injection Attacks
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Hilik Paz](https://www.conf42.com/speaker_Hilik_Paz) (Co-founder & CEO @ Arato.ai). Page: https://www.conf42.com/Prompt_Engineering_2024_Hilik_Paz_modelbased_input_validation
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Hilik Paz](https://www.conf42.com/speaker_Hilik_Paz) (Co-founder & CEO @ Arato.ai), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Hilik_Paz_modelbased_input_validation
 
 Video: https://www.youtube.com/watch?v=T2V0WMI6Ziw
 
@@ -13,6 +13,10 @@ We present a meta-prompt methodology that acts as an intermediate validator, exa
 Throughout the presentation, we will discuss the challenges of input validation in LLM contexts and explore how our model-based approach provides a more flexible and adaptive solution. We'll share preliminary results from evaluations against established prompt injection datasets, highlighting the effectiveness of our methodology in detecting and mitigating various types of injection attempts.
 
 Join us for an insightful exploration of this innovative approach to enhancing the security of LLM applications through advanced prompt engineering techniques, and learn how to implement robust input validation mechanisms to safeguard your AI-driven systems.
+
+## How to cite this talk
+
+Hilik Paz, "Model-Based Input Validation for Preventing Prompt Injection Attacks", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Hilik_Paz_modelbased_input_validation
 
 ## Transcript
 

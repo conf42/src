@@ -1,12 +1,16 @@
 # Building Resilient AI: A Framework for Enterprise Security and Governance
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Maurya Priyadarshi](https://www.conf42.com/speaker_Maurya_Priyadarshi) (Manager, Salesforce Applications @ Meta). Page: https://www.conf42.com/Kube_Native_2025_Maurya_Priyadarshi_enterprise_security_governance
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Maurya Priyadarshi](https://www.conf42.com/speaker_Maurya_Priyadarshi) (Manager, Salesforce Applications @ Meta), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Maurya_Priyadarshi_enterprise_security_governance
 
 Video: https://www.youtube.com/watch?v=Gai9RYXUjxc
 
 ## Abstract
 
 Discover how to turn AI security and governance from a compliance headache into a competitive advantage. Learn practical strategies to safeguard data, ensure trust, and build resilient AI systems that accelerate innovation without compromising on risk.
+
+## How to cite this talk
+
+Maurya Priyadarshi, "Building Resilient AI: A Framework for Enterprise Security and Governance", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Maurya_Priyadarshi_enterprise_security_governance
 
 ## Transcript
 

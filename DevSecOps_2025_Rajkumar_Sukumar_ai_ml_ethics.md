@@ -1,12 +1,16 @@
 # DevSecOps for AI: Embedding Security and Ethics into the Machine Learning Pipeline
 
-A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Rajkumar Sukumar](https://www.conf42.com/speaker_Rajkumar_Sukumar) (Lead Data/AI Engineering @ AT&T Services Inc). Page: https://www.conf42.com/DevSecOps_2025_Rajkumar_Sukumar_ai_ml_ethics
+A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Rajkumar Sukumar](https://www.conf42.com/speaker_Rajkumar_Sukumar) (Lead Data/AI Engineering @ AT&T Services Inc), December 4 2025. Page: https://www.conf42.com/DevSecOps_2025_Rajkumar_Sukumar_ai_ml_ethics
 
 Video: https://www.youtube.com/watch?v=2cGCqpuZoNU
 
 ## Abstract
 
 Learn how to embed security, compliance, and ethics into your AI pipelines. This talk shows how DevSecOps teams can safeguard ML systems from design to deployment using secure data flows, privacy-aware training, policy-as-code, and audit-ready pipelines for trustworthy AI.
+
+## How to cite this talk
+
+Rajkumar Sukumar, "DevSecOps for AI: Embedding Security and Ethics into the Machine Learning Pipeline", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Rajkumar_Sukumar_ai_ml_ethics
 
 ## Transcript
 

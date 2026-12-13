@@ -1,6 +1,6 @@
 # Building Guardrails for AI-Generated Frontends: A Platform Engineering Approach
 
-A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Niharika P Pujari](https://www.conf42.com/speaker_Niharika_P_Pujari) (Lead Software Engineer @ McGraw Hill). Page: https://www.conf42.com/Platform_Engineering_2026_Niharika_P_Pujari_guardrails_frontends_generated
+A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Niharika P Pujari](https://www.conf42.com/speaker_Niharika_P_Pujari) (Lead Software Engineer @ McGraw Hill), November 5 2026. Page: https://www.conf42.com/Platform_Engineering_2026_Niharika_P_Pujari_guardrails_frontends_generated
 
 Video: https://www.youtube.com/watch?v=mxH0y1bG4FM
 
@@ -13,6 +13,10 @@ This talk explores how platform engineering principles can be applied to AI-assi
 We’ll compare three approaches: relying on AI-generated code as-is, adding standards through prompting, and enforcing engineering expectations through architecture-level guardrails. I’ll also cover where these guardrails help, where they fall short, and what teams should consider as AI-generated code becomes a larger part of everyday development.
 
 Attendees will leave with practical ideas for evolving developer platforms so that AI-generated code follows more of the same standards expected from human-written code.
+
+## How to cite this talk
+
+Niharika P Pujari, "Building Guardrails for AI-Generated Frontends: A Platform Engineering Approach", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Niharika_P_Pujari_guardrails_frontends_generated
 
 ## Transcript
 

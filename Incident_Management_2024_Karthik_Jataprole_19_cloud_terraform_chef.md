@@ -1,12 +1,16 @@
 # Automating Cloud Security Infrastructure Deployment: Leveraging Terraform and Chef for Efficient Incident Management
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Karthik Jataprole](https://www.conf42.com/speaker_Karthik_Jataprole) (Workday Inc). Page: https://www.conf42.com/Incident_Management_2024_Karthik_Jataprole_19_cloud_terraform_chef
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Karthik Jataprole](https://www.conf42.com/speaker_Karthik_Jataprole) (Workday Inc), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Karthik_Jataprole_19_cloud_terraform_chef
 
 Video: https://www.youtube.com/watch?v=aSYVpqrGnJA
 
 ## Abstract
 
 Discover how to supercharge your cloud security with Terraform and Chef! In this fast-paced session, we’ll dive into automating security infrastructure, streamlining incident management, and overcoming real-world challenges. Unlock the future of cloud security automation—don’t miss it!
+
+## How to cite this talk
+
+Karthik Jataprole, "Automating Cloud Security Infrastructure Deployment: Leveraging Terraform and Chef for Efficient Incident Management", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Karthik_Jataprole_19_cloud_terraform_chef
 
 ## Transcript
 

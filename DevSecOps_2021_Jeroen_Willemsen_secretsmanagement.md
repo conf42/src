@@ -1,6 +1,6 @@
 # Secrets-management: challenges from code to cloud
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Jeroen Willemsen](https://www.conf42.com/speaker_Jeroen_Willemsen) (Principal Security Architect @ Xebia). Page: https://www.conf42.com/DevSecOps_2021_Jeroen_Willemsen_secretsmanagement
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Jeroen Willemsen](https://www.conf42.com/speaker_Jeroen_Willemsen) (Principal Security Architect @ Xebia), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Jeroen_Willemsen_secretsmanagement
 
 Video: https://www.youtube.com/watch?v=EsMS7gOBrY4
 
@@ -31,6 +31,10 @@ With examples from our own app at https://github.com/commjoen/wrongsecrets
 - We basically use terraform to provision our environment in AWS. While generating it, we actually generated the secret itself, which is actually the correct secret. Luckily, there's alternative providers that have a configuration to encrypt the secret in a proper way. Use those when you really have to provide secrets through infrastructure as code.
 
 - There's really no single solution that will always work and always cater to your needs. Make sure you can and will rotate your secrets. Label your secrets so migration will not hurt that much. Start revising your security procedures around them.
+
+## How to cite this talk
+
+Jeroen Willemsen, "Secrets-management: challenges from code to cloud", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Jeroen_Willemsen_secretsmanagement
 
 ## Transcript
 

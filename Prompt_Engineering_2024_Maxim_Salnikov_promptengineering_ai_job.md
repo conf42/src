@@ -1,12 +1,16 @@
 # Prompt Engineering: An Art, a Science, or Your Next Job Title?
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Maxim Salnikov](https://www.conf42.com/speaker_Maxim_Salnikov) (Digital and App Innovation Business Lead, Western Europe @ Microsoft). Page: https://www.conf42.com/Prompt_Engineering_2024_Maxim_Salnikov_promptengineering_ai_job
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Maxim Salnikov](https://www.conf42.com/speaker_Maxim_Salnikov) (Digital and App Innovation Business Lead, Western Europe @ Microsoft), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Maxim_Salnikov_promptengineering_ai_job
 
 Video: https://www.youtube.com/watch?v=AtaSBySKKH4
 
 ## Abstract
 
 I will introduce prompt engineering as an emerging discipline with its own methodologies, tools, and best practices. Expect lots of examples that will help you write ideal prompts for all occasions.
+
+## How to cite this talk
+
+Maxim Salnikov, "Prompt Engineering: An Art, a Science, or Your Next Job Title?", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Maxim_Salnikov_promptengineering_ai_job
 
 ## Transcript
 

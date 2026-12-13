@@ -1,12 +1,16 @@
 # Data-Driven Structural Intelligence for Telecom Towers in the 5G Era
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Sudarshan Kasera](https://www.conf42.com/speaker_Sudarshan_Kasera) (Senior Project Engineer @ Crown Castle). Page: https://www.conf42.com/Machine_Learning_2026_Sudarshan_Kasera_monitoring_drift_models
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Sudarshan Kasera](https://www.conf42.com/speaker_Sudarshan_Kasera) (Senior Project Engineer @ Crown Castle), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Sudarshan_Kasera_monitoring_drift_models
 
 Video: https://www.youtube.com/watch?v=FzbgXHv1SI0
 
 ## Abstract
 
 From load combinations to digital twins, this talk bridges classical structural engineering with modern data analytics. Discover how structured engineering data and ML-ready workflows help future-proof telecom towers at scale.
+
+## How to cite this talk
+
+Sudarshan Kasera, "Data-Driven Structural Intelligence for Telecom Towers in the 5G Era", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Sudarshan_Kasera_monitoring_drift_models
 
 ## Transcript
 

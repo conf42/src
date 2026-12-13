@@ -1,6 +1,6 @@
 # Simplifying Kafka Governance for Developers
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Muralidhar Basani](https://www.conf42.com/speaker_Muralidhar_Basani) (Staff Software Engineer @ Aiven). Page: https://www.conf42.com/DevSecOps_2023_Muralidhar_Basani_simplifying_kafka_governance
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Muralidhar Basani](https://www.conf42.com/speaker_Muralidhar_Basani) (Staff Software Engineer @ Aiven), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Muralidhar_Basani_simplifying_kafka_governance
 
 Video: https://www.youtube.com/watch?v=x9lX7rJ6yN4
 
@@ -24,6 +24,10 @@ If any of these concerns resonate with you this presentation is precisely tailor
 - Claw supports synchronization of the configuration between claw and Apache, Kafka and other clusters. Claw allows for seamless synchronization of topics and acls from these clusters into your new setup. Disaster recovery is a common phenomenon in most of the software projects. Now Claw helps immensely in this recovery process.
 
 - Claw is an open source solution based on Apache license so you can download and deploy in any of your environments for free. It basically consists of two Java producers and is also available as docker images. Additionally, Claw offers a rich react based UI which can be accessed when the NPM assets are built.
+
+## How to cite this talk
+
+Muralidhar Basani, "Simplifying Kafka Governance for Developers", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Muralidhar_Basani_simplifying_kafka_governance
 
 ## Transcript
 

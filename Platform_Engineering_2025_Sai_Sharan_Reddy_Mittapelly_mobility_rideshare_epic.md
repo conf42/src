@@ -1,12 +1,16 @@
 # Building Resilient Healthcare-Mobility Platforms: Engineering Epic-Rideshare Integration at Scale
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Sai Sharan Reddy Mittapelly](https://www.conf42.com/speaker_Sai_Sharan_Reddy_Mittapelly) (Jawaharlal Nehru Technological University). Page: https://www.conf42.com/Platform_Engineering_2025_Sai_Sharan_Reddy_Mittapelly_mobility_rideshare_epic
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Sai Sharan Reddy Mittapelly](https://www.conf42.com/speaker_Sai_Sharan_Reddy_Mittapelly) (Jawaharlal Nehru Technological University), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Sai_Sharan_Reddy_Mittapelly_mobility_rideshare_epic
 
 Video: https://www.youtube.com/watch?v=G4UG39WMxqc
 
 ## Abstract
 
 Building fault-tolerant platforms handling 6.5M daily patient records? Learn how we engineered Epic-rideshare integration with <3s latency, 99.97% uptime, and HIPAA compliance. Real microservices war stories from healthcare's most critical systems!
+
+## How to cite this talk
+
+Sai Sharan Reddy Mittapelly, "Building Resilient Healthcare-Mobility Platforms: Engineering Epic-Rideshare Integration at Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Sai_Sharan_Reddy_Mittapelly_mobility_rideshare_epic
 
 ## Transcript
 

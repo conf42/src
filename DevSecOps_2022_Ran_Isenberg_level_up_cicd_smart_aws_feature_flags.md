@@ -1,6 +1,6 @@
 # Level Up Your CI/CD With Smart AWS Feature Flags
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Ran Isenberg](https://www.conf42.com/speaker_Ran_Isenberg) (Principal Software Architect @ CyberArk). Page: https://www.conf42.com/DevSecOps_2022_Ran_Isenberg_level_up_cicd_smart_aws_feature_flags
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Ran Isenberg](https://www.conf42.com/speaker_Ran_Isenberg) (Principal Software Architect @ CyberArk), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Ran_Isenberg_level_up_cicd_smart_aws_feature_flags
 
 Video: https://www.youtube.com/watch?v=3IT4UzN9Jds
 
@@ -19,6 +19,10 @@ In this talk, I present the added value of using feature flags as part of your C
 - Edible Lambda Powertools defines best practices for AWS Lambda logging, tracing, input validation. It has a support for regular and smart feature flags. The feature flags will change value according to your input. It allows you to do a b testing.
 
 - The feature flags best practices that we're going to use across all the stages of our pipeline of our development. From the build to the testing to deployment and production. At some point we want to retire the features and remove the code.
+
+## How to cite this talk
+
+Ran Isenberg, "Level Up Your CI/CD With Smart AWS Feature Flags", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Ran_Isenberg_level_up_cicd_smart_aws_feature_flags
 
 ## Transcript
 

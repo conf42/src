@@ -1,6 +1,6 @@
 # Alerting on SLOs and Error Budget Policies
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Ricardo Castro](https://www.conf42.com/speaker_Ricardo_Castro) (Lead SRE @ Anova). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Ricardo_Castro_alerting_slos_error_budget_policies
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Ricardo Castro](https://www.conf42.com/speaker_Ricardo_Castro) (Lead SRE @ Anova), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Ricardo_Castro_alerting_slos_error_budget_policies
 
 Video: https://www.youtube.com/watch?v=30s_Jsa29M0
 
@@ -19,6 +19,10 @@ That's where alerting on SLOs and Error Budget Policies come into the picture. B
 - In practice, slas are nothing more than an SLO that has consequences when that SLO is not met. The idea is that I will trigger an alert when the available error budget reaches a critical level. Slas are usually looser than slos so that we know when an SLA is broken.
 
 - An SLO is how many times an SLI needs to be achieved so that our users are happy with our services. SLO alerts can trigger an effort budget policy. This way we can define reliability in the eyes of our users. I'm writing a book on overcoming SRE antipatterns.
+
+## How to cite this talk
+
+Ricardo Castro, "Alerting on SLOs and Error Budget Policies", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Ricardo_Castro_alerting_slos_error_budget_policies
 
 ## Transcript
 

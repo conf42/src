@@ -1,6 +1,6 @@
 # Generative AI Security: A Practical Guide to Securing Your AI Application
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Manuel Heinkel](https://www.conf42.com/speaker_Manuel_Heinkel) (Solutions Architect ISV @ AWS) and [Puria Izady](https://www.conf42.com/speaker_Puria_Izady) (Solutions Architect @ AWS). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Manuel_Heinkel_Puria_Izady_generative_ai_security
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Manuel Heinkel](https://www.conf42.com/speaker_Manuel_Heinkel) (Solutions Architect ISV @ AWS) and [Puria Izady](https://www.conf42.com/speaker_Puria_Izady) (Solutions Architect @ AWS), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Manuel_Heinkel_Puria_Izady_generative_ai_security
 
 Video: https://www.youtube.com/watch?v=ZCbKZpG_rNs
 
@@ -29,6 +29,10 @@ Generative AI brings both, great opportunities and new security challenges. This
 - For some use cases, we just can't only rely on the existing knowledge of a large language model. We also need to load data from our own data sources and combine it with the user's request. And for that we need of course a logging mechanism. Now let's look into observability a little bit deeper.
 
 - You can use different virtual machines and infrastructure based solution to build and import your own large language models through Sagemaker and EC two. You can also use through Amazon batch log rates in combination with these largelanguage models. And if you want a ready to use LLM application with your own chat button, just easily connect it to your own data sources.
+
+## How to cite this talk
+
+Manuel Heinkel and Puria Izady, "Generative AI Security: A Practical Guide to Securing Your AI Application", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Manuel_Heinkel_Puria_Izady_generative_ai_security
 
 ## Transcript
 

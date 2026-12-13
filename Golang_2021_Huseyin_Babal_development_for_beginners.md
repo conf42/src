@@ -1,6 +1,6 @@
 # Ultimate Guide to Golang Development for Beginners
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Huseyin Babal](https://www.conf42.com/speaker_Huseyin_Babal) (Software Development Team Lead @ Hazelcast). Page: https://www.conf42.com/Golang_2021_Huseyin_Babal_development_for_beginners
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Huseyin Babal](https://www.conf42.com/speaker_Huseyin_Babal) (Software Development Team Lead @ Hazelcast), June 24 2021. Page: https://www.conf42.com/Golang_2021_Huseyin_Babal_development_for_beginners
 
 Video: https://www.youtube.com/watch?v=I2tVnH_JuHI
 
@@ -23,6 +23,10 @@ On each section, there will be a mapping from other languages to have better ins
 - What about functions? Let's switch to functions. Here I define another directory functions. What about testing? In my functions package I am creating a file called functions test. If sum is not equal to parameter expected, then you can say t error f. And what about coverage? Just select this one and run with coverage.
 
 - Let's try to build an artifact. In my case this will be, let's say the conf 42. When you do a build operation, you will see binary will be generated. What about using this one in the containerization? Build a docker image and then generate something.
+
+## How to cite this talk
+
+Huseyin Babal, "Ultimate Guide to Golang Development for Beginners", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Huseyin_Babal_development_for_beginners
 
 ## Transcript
 

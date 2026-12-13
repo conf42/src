@@ -1,12 +1,16 @@
 # From Podcast to Podcast: Automated Content Localization Using OpenAI API Stack
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Rustam Musin](https://www.conf42.com/speaker_Rustam_Musin) (Software Engineer). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Rustam_Musin_automated_content_localization
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Rustam Musin](https://www.conf42.com/speaker_Rustam_Musin) (Software Engineer), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Rustam_Musin_automated_content_localization
 
 Video: https://www.youtube.com/watch?v=dvenEypvkyA
 
 ## Abstract
 
 Large Language Models have revolutionized content localization, enabling complex transformations while preserving nuanced context and style. In this talk, we'll explore a real-world implementation of an automated podcast localization system that leverages multiple LLM capabilities. Through a Kotlin-based solution, we'll demonstrate how different LLM strengths complement each other: Whisper for accurate speech recognition, GPT-4 for context-aware text refinement and translation, and an LLM-powered TTS for natural voice synthesis. We'll dive deep into prompt engineering practices that enable accurate transcription cleanup, style preservation during translation, and handling of mixed-language content. The session will highlight practical aspects of building production-ready LLM pipelines, including chunking strategies for token limitations and maintaining content authenticity across language barriers.
+
+## How to cite this talk
+
+Rustam Musin, "From Podcast to Podcast: Automated Content Localization Using OpenAI API Stack", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Rustam_Musin_automated_content_localization
 
 ## Transcript
 

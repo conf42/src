@@ -1,6 +1,6 @@
 # Observability Ecosystem in Kubernetes: Metrics, Logs, and Traces with open source tools
 
-A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Jhonnatan Gil Chaves](https://www.conf42.com/speaker_Jhonnatan_Gil_Chaves) (DevOps Engineer @ Globant). Page: https://www.conf42.com/Kube_Native_2023_Jhonnatan_Gil_Chaves_observability_metrics_open_source_tools
+A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Jhonnatan Gil Chaves](https://www.conf42.com/speaker_Jhonnatan_Gil_Chaves) (DevOps Engineer @ Globant), September 28 2023. Page: https://www.conf42.com/Kube_Native_2023_Jhonnatan_Gil_Chaves_observability_metrics_open_source_tools
 
 Video: https://www.youtube.com/watch?v=zfDRV1yGh1M
 
@@ -25,6 +25,10 @@ Dive into Kubernetes' Observability Ecosystem: Explore metrics, logs, and traces
 - In this demo, we look at the configuration side of Kubernetes. What is the behavior for every request that comes from our application or for the flow that I ingested? From Prometheus and also for Jagger. It's pretty awesome because enable the observability also for your components deployed for that.
 
 - So that is a brief resume that we talk for today that is from metrics loss and traces with open source tools. The observability what, why, where and how the instrumentation site that is part of the how site. So thank you, I appreciate your time.
+
+## How to cite this talk
+
+Jhonnatan Gil Chaves, "Observability Ecosystem in Kubernetes: Metrics, Logs, and Traces with open source tools", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Jhonnatan_Gil_Chaves_observability_metrics_open_source_tools
 
 ## Transcript
 

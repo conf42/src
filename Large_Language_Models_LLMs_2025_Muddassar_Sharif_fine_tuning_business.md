@@ -1,12 +1,16 @@
 # Fine-tuning LLMs: A Cost-Benefit Analysis for Businesses
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Muddassar Sharif](https://www.conf42.com/speaker_Muddassar_Sharif) (Co-founder & CTO @ Virtuans.ai). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Muddassar_Sharif_fine_tuning_business
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Muddassar Sharif](https://www.conf42.com/speaker_Muddassar_Sharif) (Co-founder & CTO @ Virtuans.ai), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Muddassar_Sharif_fine_tuning_business
 
 Video: https://www.youtube.com/watch?v=X5o7d-Y-970
 
 ## Abstract
 
 As businesses scramble to integrate Large Language Models (LLMs) into their workflows, a pertinent question arises: Is fine-tuning worth the investment? Fine-tuning offers domain-specific precision and improved user satisfaction, but requires tremendous upfront data, computational power, and skilled personnel. This presentation analyzes the economics of fine-tuning’s intricacies, when it is a good investment, when retrieval-augmented generation (RAG) is a more suitable option, and how companies can balance their need for custom solutions against cost considerations.
+
+## How to cite this talk
+
+Muddassar Sharif, "Fine-tuning LLMs: A Cost-Benefit Analysis for Businesses", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Muddassar_Sharif_fine_tuning_business
 
 ## Transcript
 

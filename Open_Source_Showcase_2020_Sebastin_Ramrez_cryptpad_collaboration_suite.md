@@ -1,6 +1,6 @@
 # Intro to FastAPI
 
-A talk at [Conf42 Open Source Showcase 2020](https://www.conf42.com/oss2020) by [Sebastián Ramírez](https://www.conf42.com/speaker_Sebastin_Ramrez) (Creator @ FastAPI). Page: https://www.conf42.com/Open_Source_Showcase_2020_Sebastin_Ramrez_cryptpad_collaboration_suite
+A talk at [Conf42 Open Source Showcase 2020](https://www.conf42.com/oss2020) by [Sebastián Ramírez](https://www.conf42.com/speaker_Sebastin_Ramrez) (Creator @ FastAPI), June 25 2020. Page: https://www.conf42.com/Open_Source_Showcase_2020_Sebastin_Ramrez_cryptpad_collaboration_suite
 
 Video: https://www.youtube.com/watch?v=syf6ZSiRSbw
 
@@ -23,6 +23,10 @@ Your API will support open standards like OpenAPI and JSON Schema by default. An
 - Fast API is in the top rank for python frameworks in performance. Has a dependency injection system which allows you to do very fancy stuff like authentication, authorization, or even database session management. Just make sure that it actually makes sense before just going on with fast API.
 
 - Fast API is like the fast API of command lined interfaces. It's also based on Python type annotations. For bash fish Seashell Powershell think is the functional deep learning framework. If you have any questions, you can ask them on the issues in the GitHub repository.
+
+## How to cite this talk
+
+Sebastián Ramírez, "Intro to FastAPI", Conf42 Open Source Showcase 2020, June 25 2020. https://www.conf42.com/Open_Source_Showcase_2020_Sebastin_Ramrez_cryptpad_collaboration_suite
 
 ## Transcript
 

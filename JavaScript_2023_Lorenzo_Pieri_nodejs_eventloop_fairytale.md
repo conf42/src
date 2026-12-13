@@ -1,6 +1,6 @@
 # The Node.js Eventloop Fairytale
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Lorenzo Pieri](https://www.conf42.com/speaker_Lorenzo_Pieri) (Director of Community @ Birdie). Page: https://www.conf42.com/JavaScript_2023_Lorenzo_Pieri_nodejs_eventloop_fairytale
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Lorenzo Pieri](https://www.conf42.com/speaker_Lorenzo_Pieri) (Director of Community @ Birdie), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Lorenzo_Pieri_nodejs_eventloop_fairytale
 
 Video: https://www.youtube.com/watch?v=-JJouHaovP8
 
@@ -25,6 +25,10 @@ See you on the next tick ;D
 - The event loop is comprised of many things, but let's talk about the phases that make up the event loop. There are mainly six phases that we can talk about, one being the timers. Then we have the pending callbacks, idle prepare, the youll, the check, and the close callbacks.
 
 - Lorenzo Pierre: We should simplify the event loop understanding to just a few phases. He says the loop is mostly like going back and forth between one phase and the other. It takes time to learn more about this and to actually get better knowledge, he says.
+
+## How to cite this talk
+
+Lorenzo Pieri, "The Node.js Eventloop Fairytale", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Lorenzo_Pieri_nodejs_eventloop_fairytale
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Using Infra-as-code, not Jira tickets to pass security and compliance audits
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Travis Gary](https://www.conf42.com/speaker_Travis_Gary) (IT Director @ Teleport). Page: https://www.conf42.com/DevSecOps_2021_Travis_Gary_Infraascode_Jira_tickets
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Travis Gary](https://www.conf42.com/speaker_Travis_Gary) (IT Director @ Teleport), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Travis_Gary_Infraascode_Jira_tickets
 
 Video: https://www.youtube.com/watch?v=8XEzepW_Jtk
 
@@ -21,6 +21,10 @@ Learn how Teleport utilizes Terraform to make developers, auditors and the secur
 - It's a different world now. We can roll back entire data centers worth of infrastructure just by doing a revert. A lot of people don't think about the SaaS apps that are really controlling this. You can apply these principles to all the things in your tech stack.
 
 - Get rid of all your GitHub admins. You can do it to terraform itself and all sorts of SAS apps. As you do, your ticket count will reduce. No changes outside of code, no tickets. I hope this talk helps empower you at your organization to apply these lessons.
+
+## How to cite this talk
+
+Travis Gary, "Using Infra-as-code, not Jira tickets to pass security and compliance audits", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Travis_Gary_Infraascode_Jira_tickets
 
 ## Transcript
 

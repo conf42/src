@@ -1,6 +1,6 @@
 # Keep your code safe during the development path using Opensource tools
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Filipi Pires](https://www.conf42.com/speaker_Filipi_Pires) (Principal Security Engineer @ Talkdesk). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Filipi_Pires_safe_code_development_path_Opensource_tools
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Filipi Pires](https://www.conf42.com/speaker_Filipi_Pires) (Principal Security Engineer @ Talkdesk), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Filipi_Pires_safe_code_development_path_Opensource_tools
 
 Video: https://www.youtube.com/watch?v=c74D17JsWTc
 
@@ -24,6 +24,10 @@ And searching for key leaks and security flaws in all files of your project, as 
 - Ten possible vulnerabilities were found and we classified it into one critical, two highs, four low andor. Here we have a here guide to suggest you andor to improve your knowledge if you're a developer guy. Here's some examples and how you can find your code.
 
 - So I will use in the GitHub actions to explain you to simulate the pipeline. Actually you can using this the AWS code build so you can integrate. You can also write in the forum and the security team and the Orsec team can help you right to this project. So for example here you can set using some other different solutions.
+
+## How to cite this talk
+
+Filipi Pires, "Keep your code safe during the development path using Opensource tools", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Filipi_Pires_safe_code_development_path_Opensource_tools
 
 ## Transcript
 

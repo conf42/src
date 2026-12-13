@@ -1,12 +1,16 @@
 # Designing a Scalable Data Governance Framework for Multi-Tenant Cloud Contract Management
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Kushal Shah](https://www.conf42.com/speaker_Kushal_Shah) (Fairleigh dickinson university). Page: https://www.conf42.com/Machine_Learning_2025_Kushal_Shah_governance_framework_cloud
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Kushal Shah](https://www.conf42.com/speaker_Kushal_Shah) (Fairleigh dickinson university), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Kushal_Shah_governance_framework_cloud
 
 Video: https://www.youtube.com/watch?v=RJWhcN-a2KQ
 
 ## Abstract
 
 Master multi-tenant cloud contract management! Learn to design a scalable, secure data governance framework ensuring compliance, protecting sensitive data, and boosting efficiency. Discover strategies to reduce risks and drive success in today’s cloud-first world!
+
+## How to cite this talk
+
+Kushal Shah, "Designing a Scalable Data Governance Framework for Multi-Tenant Cloud Contract Management", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Kushal_Shah_governance_framework_cloud
 
 ## Transcript
 

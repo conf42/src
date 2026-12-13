@@ -1,6 +1,6 @@
 # Intelligent Conversational System for Personalized EB-1A Guidance and Self-Discovery Using AI
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Ankit Virmani](https://www.conf42.com/speaker_Ankit_Virmani) (Data and Machine Learning Operations) and [Namaswi Chandarana & Tina Gada](https://www.conf42.com/speaker_Namaswi_Chandarana__Tina_Gada). Page: https://www.conf42.com/Platform_Engineering_2024_Ankit_Virmani_Namaswi_Chandarana__Tina_Gada_conversational_personalized_ai
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Ankit Virmani](https://www.conf42.com/speaker_Ankit_Virmani) (Data and Machine Learning Operations) and [Namaswi Chandarana & Tina Gada](https://www.conf42.com/speaker_Namaswi_Chandarana__Tina_Gada), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Ankit_Virmani_Namaswi_Chandarana__Tina_Gada_conversational_personalized_ai
 
 Video: https://www.youtube.com/watch?v=xjrKGmYO2Qk
 
@@ -9,6 +9,10 @@ Video: https://www.youtube.com/watch?v=xjrKGmYO2Qk
 Revolutionize immigration with AI! Discover the EB1A Xpert BOT's cutting-edge tech and personalized guidance for extraordinary individuals. Learn about its innovative design, security, and future plans reshaping EB-1A applications. Explore the future of AI-driven immigration assistance!
 
 Connect with [Namaswi Chandarana](https://www.linkedin.com/in/namaswi-chandarana/) & [Tina Gada](https://www.linkedin.com/in/tina-gada/)
+
+## How to cite this talk
+
+Ankit Virmani and Namaswi Chandarana & Tina Gada, "Intelligent Conversational System for Personalized EB-1A Guidance and Self-Discovery Using AI", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Ankit_Virmani_Namaswi_Chandarana__Tina_Gada_conversational_personalized_ai
 
 ## Transcript
 

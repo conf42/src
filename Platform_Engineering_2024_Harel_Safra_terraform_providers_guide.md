@@ -1,12 +1,16 @@
 # When Infrastructure as Code Ends: The Practical Guide to Creating Terraform Providers
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Harel Safra](https://www.conf42.com/speaker_Harel_Safra) (Data Platform Engineering Team Lead @ Riskified). Page: https://www.conf42.com/Platform_Engineering_2024_Harel_Safra_terraform_providers_guide
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Harel Safra](https://www.conf42.com/speaker_Harel_Safra) (Data Platform Engineering Team Lead @ Riskified), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Harel_Safra_terraform_providers_guide
 
 Video: https://www.youtube.com/watch?v=gLCwrgJR1PI
 
 ## Abstract
 
 Adding new functionality to Terraform can be daunting: it’s written in Go (which you might not know) and requires understanding the architecture and navigating less-than-welcoming documentation. I’ll provide a walkthrough from my experience, guiding you from zero to publishing a provider.
+
+## How to cite this talk
+
+Harel Safra, "When Infrastructure as Code Ends: The Practical Guide to Creating Terraform Providers", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Harel_Safra_terraform_providers_guide
 
 ## Transcript
 

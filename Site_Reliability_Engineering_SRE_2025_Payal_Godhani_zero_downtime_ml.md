@@ -1,12 +1,16 @@
 # Zero Downtime ML Deployments: SRE Techniques for Seamless Reliability
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Payal Godhani](https://www.conf42.com/speaker_Payal_Godhani) (Principal Engineer @ Oracle Cloud Infrastructure). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Payal_Godhani_zero_downtime_ml
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Payal Godhani](https://www.conf42.com/speaker_Payal_Godhani) (Principal Engineer @ Oracle Cloud Infrastructure), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Payal_Godhani_zero_downtime_ml
 
 Video: https://www.youtube.com/watch?v=7L28dDQgvBU
 
 ## Abstract
 
 Ensuring zero-downtime ML deployments is a challenge for SREs. Traditional observability falls short for ML at scale. This talk explores the ML-SRE gap, breaking down systems and introducing key techniques to enhance observability, monitor performance, and ensure seamless, reliable deployments.
+
+## How to cite this talk
+
+Payal Godhani, "Zero Downtime ML Deployments: SRE Techniques for Seamless Reliability", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Payal_Godhani_zero_downtime_ml
 
 ## Transcript
 

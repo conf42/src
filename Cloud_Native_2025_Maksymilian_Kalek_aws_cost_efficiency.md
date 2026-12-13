@@ -1,12 +1,16 @@
 # Ultra-Budget AWS: Running Scalable Apps for Pennies
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Maksymilian Kalek](https://www.conf42.com/speaker_Maksymilian_Kalek) (Full-stack AI Software Engineer @ Perelyn). Page: https://www.conf42.com/Cloud_Native_2025_Maksymilian_Kalek_aws_cost_efficiency
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Maksymilian Kalek](https://www.conf42.com/speaker_Maksymilian_Kalek) (Full-stack AI Software Engineer @ Perelyn), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Maksymilian_Kalek_aws_cost_efficiency
 
 Video: https://www.youtube.com/watch?v=Sss_IEr8PWA
 
 ## Abstract
 
 Want to run a backend on AWS without breaking the bank? Learn how to build a scalable, production-ready architecture using mechanisms like AWS Lambda + Lambda Powertools, a self-hosted PostgreSQL on a cheap EC2 instance, React on S3 + CloudFront, or DynamoDB—keeping performance high and costs low.
+
+## How to cite this talk
+
+Maksymilian Kalek, "Ultra-Budget AWS: Running Scalable Apps for Pennies", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Maksymilian_Kalek_aws_cost_efficiency
 
 ## Transcript
 

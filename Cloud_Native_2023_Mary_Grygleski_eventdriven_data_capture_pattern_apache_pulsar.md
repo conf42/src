@@ -1,6 +1,6 @@
 # Event-Driven Change Data Capture pattern using Apache Pulsar
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Mary Grygleski](https://www.conf42.com/speaker_Mary_Grygleski) (Streaming Developer Advocate @ DataStax). Page: https://www.conf42.com/Cloud_Native_2023_Mary_Grygleski_eventdriven_data_capture_pattern_apache_pulsar
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Mary Grygleski](https://www.conf42.com/speaker_Mary_Grygleski) (Streaming Developer Advocate @ DataStax), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Mary_Grygleski_eventdriven_data_capture_pattern_apache_pulsar
 
 Video: https://www.youtube.com/watch?v=p9Y3MryCyCc
 
@@ -31,6 +31,10 @@ Apache Pulsar has taken enterprise event-driven messaging system to a new level,
 - We offer like $25 credit to per month you can use for free. These are resources for our Apache Pulsar and Astra from Datastax. Here is additional credit if you're a small business. You need more credits.
 
 - Thank you. Follow me on Twitter on LinkedIn, connect with me and also on my discord channel. I'll be open to any kind of conversation at any time. Good luck to you for all your projects and happy coding.
+
+## How to cite this talk
+
+Mary Grygleski, "Event-Driven Change Data Capture pattern using Apache Pulsar", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Mary_Grygleski_eventdriven_data_capture_pattern_apache_pulsar
 
 ## Transcript
 

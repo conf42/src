@@ -1,6 +1,6 @@
 # Compliance-by-Construction for Scalable, Privacy-Resilient Credit Apps
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Ravindra Rajasekhar Kavuru](https://www.conf42.com/speaker_Ravindra_Rajasekhar_Kavuru) (Software Development Engineering @ Expedia Group). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Ravindra_Rajasekhar_Kavuru_privacy_compliance_credit
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Ravindra Rajasekhar Kavuru](https://www.conf42.com/speaker_Ravindra_Rajasekhar_Kavuru) (Software Development Engineering @ Expedia Group), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Ravindra_Rajasekhar_Kavuru_privacy_compliance_credit
 
 Video: https://www.youtube.com/watch?v=lccAwOE5HG4
 
@@ -13,6 +13,10 @@ Grounded in economic security modeling, the framework aligns security investment
 From a systems perspective, the architecture leverages event-driven microservices and advanced logging to handle high-volume, real-time telemetry—addressing the reality that many failures leave no trace in traditional logs. PCI-DSS-aligned micro-segmentation and AI-assisted tokenization techniques reduce computational and memory overhead while preserving strong security and user experience outcomes.
 
 At scale, high-performance networking and distributed transaction protocols support extremely high throughput with microsecond-level latency. These capabilities enable real-time underwriting, fraud detection, and partner integrations without compromising compliance or resilience. The session also explores how AI/LLM-driven components can enhance anomaly detection, observability, and adaptive policy enforcement in regulated environments.
+
+## How to cite this talk
+
+Ravindra Rajasekhar Kavuru, "Compliance-by-Construction for Scalable, Privacy-Resilient Credit Apps", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Ravindra_Rajasekhar_Kavuru_privacy_compliance_credit
 
 ## Transcript
 

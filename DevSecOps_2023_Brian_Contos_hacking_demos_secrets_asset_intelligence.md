@@ -1,6 +1,6 @@
 # Hacking Demos, Dirty Secrets, Dangerous Lies, and Asset Intelligence
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Brian Contos](https://www.conf42.com/speaker_Brian_Contos) (CSO @ Sevco Security). Page: https://www.conf42.com/DevSecOps_2023_Brian_Contos_hacking_demos_secrets_asset_intelligence
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Brian Contos](https://www.conf42.com/speaker_Brian_Contos) (CSO @ Sevco Security), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Brian_Contos_hacking_demos_secrets_asset_intelligence
 
 Video: https://www.youtube.com/watch?v=UYH8zZwUc54
 
@@ -31,6 +31,10 @@ I'll demonstrate an industrial robot hack & hacks against traditional IT & cloud
 - There's solutions out there today called asset intelligence platforms. They feed into your vulnerability management solutions. If you'd like to try out one of these solutions for free, you can poc the whole thing in 60 minutes.
 
 - Hacking in the XioT world isn't that complicated, just some very basic steps and maneuvering. All Linux servers are not managed, they typically don't have good passwords, and they're typically running old firmware. I hope you enjoyed the presentation. See you next time.
+
+## How to cite this talk
+
+Brian Contos, "Hacking Demos, Dirty Secrets, Dangerous Lies, and Asset Intelligence", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Brian_Contos_hacking_demos_secrets_asset_intelligence
 
 ## Transcript
 

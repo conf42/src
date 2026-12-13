@@ -1,12 +1,16 @@
 # Generative Artificial Intelligence for Life Sciences
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Harsha Vardhan Reddy Yeddula](https://www.conf42.com/speaker_Harsha_Vardhan_Reddy_Yeddula) (Osmania University Hyderabad). Page: https://www.conf42.com/Golang_2025_Harsha_Vardhan_Reddy_Yeddula_life_sciences
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Harsha Vardhan Reddy Yeddula](https://www.conf42.com/speaker_Harsha_Vardhan_Reddy_Yeddula) (Osmania University Hyderabad), April 3 2025. Page: https://www.conf42.com/Golang_2025_Harsha_Vardhan_Reddy_Yeddula_life_sciences
 
 Video: https://www.youtube.com/watch?v=_2kXFTNXB3I
 
 ## Abstract
 
 Discover how Salesforce AI is transforming clinical trials! Explore AI-driven patient recruitment, predictive analytics, and supply chain optimization, all enhancing drug development. Learn how it improves efficiency, patient outcomes, and ensures compliance and cost savings.
+
+## How to cite this talk
+
+Harsha Vardhan Reddy Yeddula, "Generative Artificial Intelligence for Life Sciences", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Harsha_Vardhan_Reddy_Yeddula_life_sciences
 
 ## Transcript
 

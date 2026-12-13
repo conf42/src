@@ -1,6 +1,6 @@
 # The Quick Wins of DevSecOps
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Sven Ruppert](https://www.conf42.com/speaker_Sven_Ruppert) (Developer Advocate @ JFrog). Page: https://www.conf42.com/DevSecOps_2021_Sven_Ruppert_Quick_Wins_DevSecOps
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Sven Ruppert](https://www.conf42.com/speaker_Sven_Ruppert) (Developer Advocate @ JFrog), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Sven_Ruppert_Quick_Wins_DevSecOps
 
 Video: https://www.youtube.com/watch?v=1tX-fVXCnGQ
 
@@ -32,6 +32,10 @@ And I want to answer this question right now!
 - Built info is a context of how to create binaries and what is content of it. Why you should use built info instead of pure S bomb? You need a place where you're storing all binaries so that you have the full impact graph.
 
 - So what I'm doing next? Well, my day is done. It's the second day of my hiking trip, so I will now pack my stuff. Together we'll have something to eat. We'll walk, I think in this direction to my car. It will take, I don't know, two 3 hours and then I'm done for today.
+
+## How to cite this talk
+
+Sven Ruppert, "The Quick Wins of DevSecOps", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Sven_Ruppert_Quick_Wins_DevSecOps
 
 ## Transcript
 

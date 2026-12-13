@@ -1,6 +1,6 @@
 # Taking a step back and leveraging GitOps to wrangle your clusters and projects
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [JJ Asghar](https://www.conf42.com/speaker_JJ_Asghar) (Developer Advocate @ IBM). Page: https://www.conf42.com/Cloud_Native_2022_JJ_Asghar_leveraging_gitops_wrangle_clusters_projects
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [JJ Asghar](https://www.conf42.com/speaker_JJ_Asghar) (Developer Advocate @ IBM), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_JJ_Asghar_leveraging_gitops_wrangle_clusters_projects
 
 Video: https://www.youtube.com/watch?v=LeMzz9qJtbY
 
@@ -29,6 +29,10 @@ In this talk, I’ll be walking through (a strong possibility of your situation)
 - The idea is that now I have my configuration inside of my GitHub repository, which could be any git repository, and be able to change that now if I have enough time. That moment that you see everything go from out of sync and then back to sync all of a sudden makes Argo CD makes so much more sense.
 
 - I genuinely believe this to be the next generation of how we're going to maintain our Openshift or Kubernetes clusters. People do say that Gitops is DevOps two or 3.0 or whatever you want to call it. But DevOps is still encompassing so much more than just maintaining infrastructures.
+
+## How to cite this talk
+
+JJ Asghar, "Taking a step back and leveraging GitOps to wrangle your clusters and projects", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_JJ_Asghar_leveraging_gitops_wrangle_clusters_projects
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Cloud Native Posture Management for All
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Ben Rockwood](https://www.conf42.com/speaker_Ben_Rockwood) (VP, Engineering & Operations @ Mondoo). Page: https://www.conf42.com/Cloud_Native_2023_Ben_Rockwood_posture_management
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Ben Rockwood](https://www.conf42.com/speaker_Ben_Rockwood) (VP, Engineering & Operations @ Mondoo), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Ben_Rockwood_posture_management
 
 Video: https://www.youtube.com/watch?v=QSGLWNBv5Rs
 
@@ -19,6 +19,10 @@ This talk introduces two symbiotic open source projects, cnquery and cnspec, tha
 - Cnquery is a cloud native query tool. It's a graphql interface to all the things. Can filter by name, uid and Shell. Can pull back all the data that's available. Can test all kinds of different aspects of an operating system.
 
 -  CNquery and CNSPEC abstracted all those APIs, all those clouds, your operating system and all kinds of other things in such a way that we can interface with it in the same way no matter what it is that we're interfacing with. This is what we think of as extensible security posture management, XSPM.
+
+## How to cite this talk
+
+Ben Rockwood, "Cloud Native Posture Management for All", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Ben_Rockwood_posture_management
 
 ## Transcript
 

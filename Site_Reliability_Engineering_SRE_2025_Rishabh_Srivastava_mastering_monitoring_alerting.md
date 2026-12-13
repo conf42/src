@@ -1,12 +1,16 @@
 # Mastering Monitoring and Alerting: The Key to Seamless System Performance
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Rishabh Srivastava](https://www.conf42.com/speaker_Rishabh_Srivastava) (Manager, Technical Delivery & Integrations @ MRI Software). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Rishabh_Srivastava_mastering_monitoring_alerting
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Rishabh Srivastava](https://www.conf42.com/speaker_Rishabh_Srivastava) (Manager, Technical Delivery & Integrations @ MRI Software), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Rishabh_Srivastava_mastering_monitoring_alerting
 
 Video: https://www.youtube.com/watch?v=EjA3HujI3dI
 
 ## Abstract
 
 Never let your application fail! Harness the power of real-time alerts and nonstop monitoring to catch issues, block threats, and turbocharge performance before users even notice. Stay one step ahead, eliminate downtime, and keep your app running flawlessly, 24/7!
+
+## How to cite this talk
+
+Rishabh Srivastava, "Mastering Monitoring and Alerting: The Key to Seamless System Performance", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Rishabh_Srivastava_mastering_monitoring_alerting
 
 ## Transcript
 

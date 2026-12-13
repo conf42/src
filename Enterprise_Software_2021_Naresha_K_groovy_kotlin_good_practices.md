@@ -1,6 +1,6 @@
 # Effective Java with Groovy & Kotlin - How Languages Influence Adoption of Good Practices
 
-A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Naresha K](https://www.conf42.com/speaker_Naresha_K) (Independent Consultant). Page: https://www.conf42.com/Enterprise_Software_2021_Naresha_K_groovy_kotlin_good_practices
+A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Naresha K](https://www.conf42.com/speaker_Naresha_K) (Independent Consultant), March 25 2021. Page: https://www.conf42.com/Enterprise_Software_2021_Naresha_K_groovy_kotlin_good_practices
 
 Video: https://www.youtube.com/watch?v=enIPf6_MFn4
 
@@ -25,6 +25,10 @@ Effective Java' presents the most effective ways of using language. However, the
 - Effective Java says minimize mutability. Let's see how modern JVM languages like Groovy and Kotlin overcome this. In groovy the compiler takes care of rearranging and calling the constructor in the right order. In Kotlin the area that this really helps is the readability aspect.
 
 - Effective Java says favor composition over inheritance. Some of the effective Java suggestions are already baked into the language like Groovy and Kotlin. Compiler generated code is much better than IDE generated. Modern languages are really helping developers embrace good practices.
+
+## How to cite this talk
+
+Naresha K, "Effective Java with Groovy & Kotlin - How Languages Influence Adoption of Good Practices", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Naresha_K_groovy_kotlin_good_practices
 
 ## Transcript
 

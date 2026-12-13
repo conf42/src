@@ -1,6 +1,6 @@
 # Centralized Policy Management at Scale
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Noaa Barki](https://www.conf42.com/speaker_Noaa_Barki) (Full-stack Developer @ Datree) and [Shimon Tolts](https://www.conf42.com/speaker_Shimon_Tolts) (CEO @ Datree). Page: https://www.conf42.com/DevSecOps_2021_Noaa_Barki_Shimon_Tolts_centralized_policy_management_at_scale
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Noaa Barki](https://www.conf42.com/speaker_Noaa_Barki) (Full-stack Developer @ Datree) and [Shimon Tolts](https://www.conf42.com/speaker_Shimon_Tolts) (CEO @ Datree), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Noaa_Barki_Shimon_Tolts_centralized_policy_management_at_scale
 
 Video: https://www.youtube.com/watch?v=JAs462LmzLY
 
@@ -21,6 +21,10 @@ Projects like Open Policy Agent (OPA) have brought policy management to forefron
 -  defining the policies is very important. All workloads should have memory limits. And number two, define a granular policy. Start from the top as broad policies and then go deeper and deeper to more granular policies.
 
 - If you want to enforce those policies in the CI pipeline we really recommend you to use conftest which is also built on top of OPA. To make sure that your policies are also enforced and checked on the runtime environment on your Kubernetes cluster, you can use Gatekeeper.
+
+## How to cite this talk
+
+Noaa Barki and Shimon Tolts, "Centralized Policy Management at Scale", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Noaa_Barki_Shimon_Tolts_centralized_policy_management_at_scale
 
 ## Transcript
 

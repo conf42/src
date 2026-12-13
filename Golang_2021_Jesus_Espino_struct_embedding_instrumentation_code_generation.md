@@ -1,6 +1,6 @@
 # Struct Embedding, Instrumentation and Code Generation
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Jesus Espino](https://www.conf42.com/speaker_Jesus_Espino) (Full Stack Engineer @ Mattermost). Page: https://www.conf42.com/Golang_2021_Jesus_Espino_struct_embedding_instrumentation_code_generation
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Jesus Espino](https://www.conf42.com/speaker_Jesus_Espino) (Full Stack Engineer @ Mattermost), June 24 2021. Page: https://www.conf42.com/Golang_2021_Jesus_Espino_struct_embedding_instrumentation_code_generation
 
 Video: https://www.youtube.com/watch?v=Y-URSLmIPIg
 
@@ -17,6 +17,10 @@ Video: https://www.youtube.com/watch?v=Y-URSLmIPIg
 - Open tracing means that you have to add a lot of small details here and there in your code. We need to repeat the transactions when we receive a repeatable error. We just generate automatically a layer that catch any error. And how it's really interesting to have code generators.
 
 - Everything there implements the store interface, we can just say that they are all stores. All the layer has to share the same interface. Embedding is not inheritance. You need to understand that well and how embedding works to see how it works.
+
+## How to cite this talk
+
+Jesus Espino, "Struct Embedding, Instrumentation and Code Generation", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Jesus_Espino_struct_embedding_instrumentation_code_generation
 
 ## Transcript
 

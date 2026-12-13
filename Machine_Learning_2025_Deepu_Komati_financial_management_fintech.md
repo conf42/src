@@ -1,12 +1,16 @@
 # AI at the Financial Frontier: Reimagining Risk Management for Modern FinTech
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Deepu Komati](https://www.conf42.com/speaker_Deepu_Komati) (Lead Engineer @ PenFed Credit Union). Page: https://www.conf42.com/Machine_Learning_2025_Deepu_Komati_financial_management_fintech
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Deepu Komati](https://www.conf42.com/speaker_Deepu_Komati) (Lead Engineer @ PenFed Credit Union), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Deepu_Komati_financial_management_fintech
 
 Video: https://www.youtube.com/watch?v=UttJUSEEMrE
 
 ## Abstract
 
 Discover how AI is transforming financial security with proven results! See how leading institutions use machine learning to detect invisible fraud patterns, revolutionize lending, and create smarter operations—all while maintaining compliance in today's complex environment.
+
+## How to cite this talk
+
+Deepu Komati, "AI at the Financial Frontier: Reimagining Risk Management for Modern FinTech", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Deepu_Komati_financial_management_fintech
 
 ## Transcript
 

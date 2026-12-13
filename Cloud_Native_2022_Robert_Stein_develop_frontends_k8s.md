@@ -1,6 +1,6 @@
 # Stop mocking - develop frontends with real K8s setups
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Robert Stein](https://www.conf42.com/speaker_Robert_Stein) (Managing Director @ Blueshoe). Page: https://www.conf42.com/Cloud_Native_2022_Robert_Stein_develop_frontends_k8s
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Robert Stein](https://www.conf42.com/speaker_Robert_Stein) (Managing Director @ Blueshoe), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Robert_Stein_develop_frontends_k8s
 
 Video: https://www.youtube.com/watch?v=EtOCTuwYdE4
 
@@ -15,6 +15,10 @@ During this talk, a showcase will be presented on federating multiple backend Gr
 - When you're developing a distributed software architecture, there is some kind of back and forth communication. You can mock the APIs on the backend side. But it's pretty hard to keep your code and your mocking service in sync. Are the costs worth the value of a mock API?
 
 - Unicube allows developers to run queries across different services within one request. It's completely open source and really makes things easier to collaborate between DevOps and front end developers. Here's a demo of how we work with our Unicube setup.
+
+## How to cite this talk
+
+Robert Stein, "Stop mocking - develop frontends with real K8s setups", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Robert_Stein_develop_frontends_k8s
 
 ## Transcript
 

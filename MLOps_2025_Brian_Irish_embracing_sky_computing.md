@@ -1,12 +1,16 @@
 # Embracing Sky Computing: Charting a New Course in AI Cloud Infrastructure
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Brian Irish](https://www.conf42.com/speaker_Brian_Irish) (Engineering Lead @ Ditto). Page: https://www.conf42.com/MLOps_2025_Brian_Irish_embracing_sky_computing
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Brian Irish](https://www.conf42.com/speaker_Brian_Irish) (Engineering Lead @ Ditto), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Brian_Irish_embracing_sky_computing
 
 Video: https://www.youtube.com/watch?v=ed-ImXeupi0
 
 ## Abstract
 
 Unlock the future of AI product development with Sky Computing. Learn how seamless, intelligent cloud orchestration can revolutionize scalability, cost management, and compliance, paving the way for smarter, more resilient AI in production.
+
+## How to cite this talk
+
+Brian Irish, "Embracing Sky Computing: Charting a New Course in AI Cloud Infrastructure", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Brian_Irish_embracing_sky_computing
 
 ## Transcript
 

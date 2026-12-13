@@ -1,12 +1,16 @@
 # Beyond Uptime: Revolutionizing Fintech Reliability Through SRE Innovation
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Srinivas Reddy Mosali](https://www.conf42.com/speaker_Srinivas_Reddy_Mosali) (Senior Consultant - Systems Engineer @ Visa). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srinivas_Reddy_Mosali_beyond_uptime_revolutionizing
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Srinivas Reddy Mosali](https://www.conf42.com/speaker_Srinivas_Reddy_Mosali) (Senior Consultant - Systems Engineer @ Visa), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srinivas_Reddy_Mosali_beyond_uptime_revolutionizing
 
 Video: https://www.youtube.com/watch?v=wAWyJMwWuO4
 
 ## Abstract
 
 Discover how a high-growth fintech startup mastered system reliability during a viral surge, slashed incident recovery times, and maintained perfect uptime through SRE innovation. Learn battle-tested strategies for balancing aggressive growth with regulatory compliance in the financial sector.
+
+## How to cite this talk
+
+Srinivas Reddy Mosali, "Beyond Uptime: Revolutionizing Fintech Reliability Through SRE Innovation", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srinivas_Reddy_Mosali_beyond_uptime_revolutionizing
 
 ## Transcript
 

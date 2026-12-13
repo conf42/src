@@ -1,12 +1,16 @@
 # Real-Time Fraud Detection at Scale: An Advanced Architecture for Combating E-Commerce Review Manipulation
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Satyanandam Kotha](https://www.conf42.com/speaker_Satyanandam_Kotha) (JawaharLal Nehru Technological University). Page: https://www.conf42.com/Machine_Learning_2025_Satyanandam_Kotha_fraud_architecture_detection
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Satyanandam Kotha](https://www.conf42.com/speaker_Satyanandam_Kotha) (JawaharLal Nehru Technological University), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Satyanandam_Kotha_fraud_architecture_detection
 
 Video: https://www.youtube.com/watch?v=h8g3InMPpZ8
 
 ## Abstract
 
 Discover how we built a real-time fraud detection system that catches fake reviews in milliseconds with 94% precision. Our hybrid architecture using streaming pipelines and graph neural networks scales to billions of interactions while maintaining strong privacy guarantees.
+
+## How to cite this talk
+
+Satyanandam Kotha, "Real-Time Fraud Detection at Scale: An Advanced Architecture for Combating E-Commerce Review Manipulation", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Satyanandam_Kotha_fraud_architecture_detection
 
 ## Transcript
 

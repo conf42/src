@@ -1,6 +1,6 @@
 # The Road to Reliability
 
-A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Julie Gunderson](https://www.conf42.com/speaker_Julie_Gunderson) (Reliability Advocate @ Gremlin). Page: https://www.conf42.com/Chaos_Engineering_2022_Julie_Gunderson_the_road_to_reliability
+A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Julie Gunderson](https://www.conf42.com/speaker_Julie_Gunderson) (Reliability Advocate @ Gremlin), March 10 2022. Page: https://www.conf42.com/Chaos_Engineering_2022_Julie_Gunderson_the_road_to_reliability
 
 Video: https://www.youtube.com/watch?v=BKsxJRzuxTI
 
@@ -29,6 +29,10 @@ Attendees will learn practical tips that you can put into action focused on reso
 - Kubectl scale deployment transaction history and give it two replicas instead of just one. Send 50% of the transaction history pods into a black hole. Will things be okay? Will things get worse? You never really know until you run the experiment.
 
 - Game days are a great way to build relationships within an organization. The goal is cooperative, proactive testing of our system to enhance reliability. Plan for a minimum of 30 minutes though, in the real world. Document the results and then share widely in the organization.
+
+## How to cite this talk
+
+Julie Gunderson, "The Road to Reliability", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Julie_Gunderson_the_road_to_reliability
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Quantifying ROI: How AI Implementation Transformed Financial Services in 2025
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sampath Varanasi](https://www.conf42.com/speaker_Sampath_Varanasi) (Technical Program Manager @ Microsoft). Page: https://www.conf42.com/Machine_Learning_2025_Sampath_Varanasi_services_financial_roi
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sampath Varanasi](https://www.conf42.com/speaker_Sampath_Varanasi) (Technical Program Manager @ Microsoft), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Sampath_Varanasi_services_financial_roi
 
 Video: https://www.youtube.com/watch?v=6YJJrNi2-84
 
 ## Abstract
 
 Discover how AI is revolutionizing finance with concrete metrics: 35% operational efficiency gains, 83.5% improved fraud detection, and 167% productivity increases. Learn how leading institutions are leveraging AI to unlock $89B in sustainable investments while extending banking to 1.7B.
+
+## How to cite this talk
+
+Sampath Varanasi, "Quantifying ROI: How AI Implementation Transformed Financial Services in 2025", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sampath_Varanasi_services_financial_roi
 
 ## Transcript
 

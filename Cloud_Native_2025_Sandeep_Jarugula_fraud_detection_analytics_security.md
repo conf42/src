@@ -1,12 +1,16 @@
 # AI-Powered Fraud Detection in Cloud-Native Financial Systems: Enhancing Security with Predictive and Behavioral Analytics
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Sandeep Jarugula](https://www.conf42.com/speaker_Sandeep_Jarugula) (Senior Software Engineer Team Lead @ U.S. Bank). Page: https://www.conf42.com/Cloud_Native_2025_Sandeep_Jarugula_fraud_detection_analytics_security
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Sandeep Jarugula](https://www.conf42.com/speaker_Sandeep_Jarugula) (Senior Software Engineer Team Lead @ U.S. Bank), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Sandeep_Jarugula_fraud_detection_analytics_security
 
 Video: https://www.youtube.com/watch?v=QD0bcXGgsFw
 
 ## Abstract
 
 cloud-native AI is revolutionizing fraud detection with 90% accuracy, reducing false positives, and cutting fraud losses by 40%. Discover real-time anomaly detection and scalable AI models used by top financial giants
+
+## How to cite this talk
+
+Sandeep Jarugula, "AI-Powered Fraud Detection in Cloud-Native Financial Systems: Enhancing Security with Predictive and Behavioral Analytics", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Sandeep_Jarugula_fraud_detection_analytics_security
 
 ## Transcript
 

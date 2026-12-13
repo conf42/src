@@ -1,6 +1,6 @@
 # Getting the most out of your logs at 3 AM
 
-A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Shyamkumar Kalariya](https://www.conf42.com/speaker_Shyamkumar_Kalariya) (Software Engineer @ Zenduty). Page: https://www.conf42.com/Observability_2024_Shyamkumar_Kalariya_logs_3AM
+A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Shyamkumar Kalariya](https://www.conf42.com/speaker_Shyamkumar_Kalariya) (Software Engineer @ Zenduty), June 13 2024. Page: https://www.conf42.com/Observability_2024_Shyamkumar_Kalariya_logs_3AM
 
 Video: https://www.youtube.com/watch?v=qOWFD5jPof4
 
@@ -27,6 +27,10 @@ Let me know if you need any further details. I'm confident the talk is something
 - While logging, be careful about the value, type of tech type of the value. I recommend to use one trace id or any correlation id. Once you have the structure login, you can even better visualize the all the events. Proper logging also improves collaboration with the other teams.
 
 - One of the, one of the most important is like how you storing the law logs. Once you after that particular time period move into cold storage. With the proper logging, with the proper contextual data and the proper visualization, how it can be useful at the three a. m.
+
+## How to cite this talk
+
+Shyamkumar Kalariya, "Getting the most out of your logs at 3 AM", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Shyamkumar_Kalariya_logs_3AM
 
 ## Transcript
 

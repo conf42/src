@@ -1,12 +1,16 @@
 # Turning Synthetic Traces into Gold: Scalable Monitoring for Critical User Journeys
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Sudeep Kumar](https://www.conf42.com/speaker_Sudeep_Kumar) (Principal Engineer @ Salesforce). Page: https://www.conf42.com/Observability_2025_Sudeep_Kumar_traces_user_synthetic
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Sudeep Kumar](https://www.conf42.com/speaker_Sudeep_Kumar) (Principal Engineer @ Salesforce), June 5 2025. Page: https://www.conf42.com/Observability_2025_Sudeep_Kumar_traces_user_synthetic
 
 Video: https://www.youtube.com/watch?v=1aGN1I3x0aE
 
 ## Abstract
 
 Imagine instantly seeing performance risks across critical user journeys without sifting through thousands of traces. In this talk, we’ll explore how scalable trace aggregation groups complex flows into clear, actionable insights - enabling faster detection, better prioritization, & issue resolution
+
+## How to cite this talk
+
+Sudeep Kumar, "Turning Synthetic Traces into Gold: Scalable Monitoring for Critical User Journeys", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Sudeep_Kumar_traces_user_synthetic
 
 ## Transcript
 

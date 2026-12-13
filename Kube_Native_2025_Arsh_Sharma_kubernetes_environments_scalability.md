@@ -1,12 +1,16 @@
 # Mirror Mirror on the Wall, How Many Kubernetes Environments Are Enough After All?
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Arsh Sharma](https://www.conf42.com/speaker_Arsh_Sharma) (Senior DevRel Engineer @ MetalBear). Page: https://www.conf42.com/Kube_Native_2025_Arsh_Sharma_kubernetes_environments_scalability
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Arsh Sharma](https://www.conf42.com/speaker_Arsh_Sharma) (Senior DevRel Engineer @ MetalBear), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Arsh_Sharma_kubernetes_environments_scalability
 
 Video: https://www.youtube.com/watch?v=tEyyDJ4PsLo
 
 ## Abstract
 
 One environment to deploy your app to production. One for staging. One to run your CI tests. One for each developer because you don't want them to block staging. This talk will show how you can leverage existing envs for dev and CI so you can lower your cloud costs and reduce cluster sprawl.
+
+## How to cite this talk
+
+Arsh Sharma, "Mirror Mirror on the Wall, How Many Kubernetes Environments Are Enough After All?", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Arsh_Sharma_kubernetes_environments_scalability
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Building Observability into Cloud-Native Applications
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Muhammad Ahmad Saeed](https://www.conf42.com/speaker_Muhammad_Ahmad_Saeed) (Software Engineer). Page: https://www.conf42.com/Cloud_Native_2025_Muhammad_Ahmad_Saeed_observability_application_visibility
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Muhammad Ahmad Saeed](https://www.conf42.com/speaker_Muhammad_Ahmad_Saeed) (Software Engineer), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Muhammad_Ahmad_Saeed_observability_application_visibility
 
 Video: https://www.youtube.com/watch?v=wmsUJAW9uAk
 
 ## Abstract
 
 This session explores how to build observability into cloud-native applications, providing real-time insights that improve reliability, performance, and incident response in modern systems.
+
+## How to cite this talk
+
+Muhammad Ahmad Saeed, "Building Observability into Cloud-Native Applications", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Muhammad_Ahmad_Saeed_observability_application_visibility
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Coroutines and Go
 
-A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Raghav Roy](https://www.conf42.com/speaker_Raghav_Roy) (R&D Software Engineer @ VMware). Page: https://www.conf42.com/Golang_2024_Raghav_Roy_coroutines
+A talk at [Conf42 Golang 2024](https://www.conf42.com/golang2024) by [Raghav Roy](https://www.conf42.com/speaker_Raghav_Roy) (R&D Software Engineer @ VMware), April 25 2024. Page: https://www.conf42.com/Golang_2024_Raghav_Roy_coroutines
 
 Video: https://www.youtube.com/watch?v=NqdDgxP7rsE
 
@@ -25,6 +25,10 @@ Go provides great primitives for concurrency, but Coroutines are a concurrency p
 - Go rust builds on this use of optimized use, use of an optimized runtime implementation. You can just directly jump between coroutines instead of waiting for it to be scheduled. If this ends up becoming native to go, it would be really interesting to see how developers use this super fast implementation in go in various creative ways.
 
 - Having a full coroutine facility in go makes it even more powerful for implementing very robust generalized concurrency patterns. These are the references I highly recommend going through all of these articles and videos.
+
+## How to cite this talk
+
+Raghav Roy, "Coroutines and Go", Conf42 Golang 2024, April 25 2024. https://www.conf42.com/Golang_2024_Raghav_Roy_coroutines
 
 ## Transcript
 

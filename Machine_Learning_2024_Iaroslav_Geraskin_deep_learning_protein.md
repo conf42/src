@@ -1,6 +1,6 @@
 # Deep Learning for Protein Structure Prediction
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Iaroslav Geraskin](https://www.conf42.com/speaker_Iaroslav_Geraskin) (Machine learning engineer @ TikTok). Page: https://www.conf42.com/Machine_Learning_2024_Iaroslav_Geraskin_deep_learning_protein
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Iaroslav Geraskin](https://www.conf42.com/speaker_Iaroslav_Geraskin) (Machine learning engineer @ TikTok), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Iaroslav_Geraskin_deep_learning_protein
 
 Video: https://www.youtube.com/watch?v=Sh6XGv1T9Yg
 
@@ -17,6 +17,10 @@ Unlock the potential of deep learning in decoding protein structures. Reshaping 
 - The next evolutionary step in protein prediction is alphafold two model, which uses multiple sequence alignment directly. It produces the whole structure end to end with machine learning, without using any physics based iterational methods. Technology from image and text processing has trickled down to biology.
 
 -  physics based methods require a lot of compute. The next logical step is to replace statistics with deep learning. With time I hope we can see more methods appear in text processing and image processing that can be applied to biology and structure prediction.
+
+## How to cite this talk
+
+Iaroslav Geraskin, "Deep Learning for Protein Structure Prediction", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Iaroslav_Geraskin_deep_learning_protein
 
 ## Transcript
 

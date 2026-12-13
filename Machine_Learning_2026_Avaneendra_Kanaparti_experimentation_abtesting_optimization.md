@@ -1,12 +1,16 @@
 # Maximizing Credit Card Profitability with Machine Learning–Driven CLV
 
-A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Avaneendra Kanaparti](https://www.conf42.com/speaker_Avaneendra_Kanaparti) (Director, Data Analytics @ American Express). Page: https://www.conf42.com/Machine_Learning_2026_Avaneendra_Kanaparti_experimentation_abtesting_optimization
+A talk at [Conf42 Machine Learning 2026](https://www.conf42.com/ml2026) by [Avaneendra Kanaparti](https://www.conf42.com/speaker_Avaneendra_Kanaparti) (Director, Data Analytics @ American Express), February 19 2026. Page: https://www.conf42.com/Machine_Learning_2026_Avaneendra_Kanaparti_experimentation_abtesting_optimization
 
 Video: https://www.youtube.com/watch?v=45STehRLQQM
 
 ## Abstract
 
 From raw transactions to real profit: discover how ML-driven CLV models help credit card teams optimize approvals, credit lines, and engagement while balancing growth and risk.
+
+## How to cite this talk
+
+Avaneendra Kanaparti, "Maximizing Credit Card Profitability with Machine Learning–Driven CLV", Conf42 Machine Learning 2026, February 19 2026. https://www.conf42.com/Machine_Learning_2026_Avaneendra_Kanaparti_experimentation_abtesting_optimization
 
 ## Transcript
 

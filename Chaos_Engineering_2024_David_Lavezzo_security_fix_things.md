@@ -1,6 +1,6 @@
 # Security Chaos Engineering: How to Fix Things (you didn't know were broken) and Make Friends While Doing It
 
-A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [David Lavezzo](https://www.conf42.com/speaker_David_Lavezzo) (Director of Security Chaos Engineering @ Capital One). Page: https://www.conf42.com/Chaos_Engineering_2024_David_Lavezzo_security_fix_things
+A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [David Lavezzo](https://www.conf42.com/speaker_David_Lavezzo) (Director of Security Chaos Engineering @ Capital One), February 15 2024. Page: https://www.conf42.com/Chaos_Engineering_2024_David_Lavezzo_security_fix_things
 
 Video: https://www.youtube.com/watch?v=GLISEYuOwmI
 
@@ -21,6 +21,10 @@ How do we fix a broken industry? We talk about 'traditional approaches aren't en
 - We should not settle for 80 or 90% visibility. Everything else needs to be tested, identified and measured. In experimentation, you're learning about how things actually work. Knowing that your product works enables better decisions when it comes to renewations.
 
 - Work is really all about making friends in the right places to help you get the things you want done. Security chaos engineering helps you ask better questions. Success means more work because that's really what life's all about.
+
+## How to cite this talk
+
+David Lavezzo, "Security Chaos Engineering: How to Fix Things (you didn't know were broken) and Make Friends While Doing It", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_David_Lavezzo_security_fix_things
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # React Server Components: A Deep Dive
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Tejas Kumar](https://www.conf42.com/speaker_Tejas_Kumar) (Chief Developer Advocate @ Unnamed Full-Service DevRel Consultancy). Page: https://www.conf42.com/JavaScript_2023_Tejas_Kumar_react_server_components
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Tejas Kumar](https://www.conf42.com/speaker_Tejas_Kumar) (Chief Developer Advocate @ Unnamed Full-Service DevRel Consultancy), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Tejas_Kumar_react_server_components
 
 Video: https://www.youtube.com/watch?v=0fHQl40fdcg
 
@@ -31,6 +31,10 @@ React Server Components have been a trending and often misunderstood concept. In
 - You want to fetch data as early as possible, before any state is set. The earlier you fetch data, the better your chances are of adopting server components. Number two is you'd want to reconsider your interaction boundaries. I think these three tools will help you really adopt server Components.
 
 - Dan Abramov: The react community has had some issues lately with the discourse getting more and more hostile. If you're enjoying these videos, please subscribe to the channel, hit the bell and drop a like. Also, if you found the content useful, share it on social media.
+
+## How to cite this talk
+
+Tejas Kumar, "React Server Components: A Deep Dive", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Tejas_Kumar_react_server_components
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Optimizing Cloud Efficiency with AI-Powered Prompt Engineering: Cost-Effective Strategies for Cloud-Native Platforms
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Hari Yerramsetty](https://www.conf42.com/speaker_Hari_Yerramsetty) (Software Engineer, Infrastructure @ Flexport). Page: https://www.conf42.com/Prompt_Engineering_2024_Hari_Yerramsetty_cloud_efficiency_promptengineering
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Hari Yerramsetty](https://www.conf42.com/speaker_Hari_Yerramsetty) (Software Engineer, Infrastructure @ Flexport), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Hari_Yerramsetty_cloud_efficiency_promptengineering
 
 Video: https://www.youtube.com/watch?v=bY5_rVkGcB0
 
 ## Abstract
 
 Unlock the full potential of your cloud-native platform with AI-powered cost optimization! Discover cutting-edge strategies to slash cloud waste, enhance resource efficiency, and achieve up to 35% cost savings—all without sacrificing performance or scalability.
+
+## How to cite this talk
+
+Hari Yerramsetty, "Optimizing Cloud Efficiency with AI-Powered Prompt Engineering: Cost-Effective Strategies for Cloud-Native Platforms", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Hari_Yerramsetty_cloud_efficiency_promptengineering
 
 ## Transcript
 

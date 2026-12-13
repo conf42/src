@@ -1,12 +1,16 @@
 # Prompt Engineering in Reinforcement Learning: AI-Driven Assessments for Continuous Learning and Skill Development
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Vijay Valaboju](https://www.conf42.com/speaker_Vijay_Valaboju) (Senior Software Engineer @ Microsoft). Page: https://www.conf42.com/Prompt_Engineering_2024_Vijay_Valaboju_learning_promptengineering_ai
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Vijay Valaboju](https://www.conf42.com/speaker_Vijay_Valaboju) (Senior Software Engineer @ Microsoft), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Vijay_Valaboju_learning_promptengineering_ai
 
 Video: https://www.youtube.com/watch?v=PrPZZYU-eOA
 
 ## Abstract
 
 Unlock the future of learning with reinforcement learning (RL) and AI-driven assessments! Discover how prompt engineering powers personalized, adaptive learning journeys that boost engagement, retention, and mastery.
+
+## How to cite this talk
+
+Vijay Valaboju, "Prompt Engineering in Reinforcement Learning: AI-Driven Assessments for Continuous Learning and Skill Development", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Vijay_Valaboju_learning_promptengineering_ai
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Human-in-the-Loop MLOps: Production Patterns That Boost Model Performance 40% While Maintaining Human Control
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Tejasvi Nuthalapati](https://www.conf42.com/speaker_Tejasvi_Nuthalapati) (Software Development Engineer @ Amazon). Page: https://www.conf42.com/MLOps_2025_Tejasvi_Nuthalapati_human_loop_mlops
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Tejasvi Nuthalapati](https://www.conf42.com/speaker_Tejasvi_Nuthalapati) (Software Development Engineer @ Amazon), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Tejasvi_Nuthalapati_human_loop_mlops
 
 Video: https://www.youtube.com/watch?v=p4CVO3dLOPw
 
 ## Abstract
 
 Stop replacing humans with AI—amplify them instead! Learn production MLOps patterns that boost model performance 40% by keeping humans in the loop. Real architectures, battle-tested code, zero fluff. Transform your ML pipelines from black boxes into collaborative powerhouses.
+
+## How to cite this talk
+
+Tejasvi Nuthalapati, "Human-in-the-Loop MLOps: Production Patterns That Boost Model Performance 40% While Maintaining Human Control", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Tejasvi_Nuthalapati_human_loop_mlops
 
 ## Transcript
 

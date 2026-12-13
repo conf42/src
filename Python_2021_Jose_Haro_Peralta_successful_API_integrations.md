@@ -1,6 +1,6 @@
 # Delivering successful API integrations with Python
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Jose Haro Peralta](https://www.conf42.com/speaker_Jose_Haro_Peralta) (Founder @ microapis.io). Page: https://www.conf42.com/Python_2021_Jose_Haro_Peralta_successful_API_integrations
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Jose Haro Peralta](https://www.conf42.com/speaker_Jose_Haro_Peralta) (Founder @ microapis.io), May 27 2021. Page: https://www.conf42.com/Python_2021_Jose_Haro_Peralta_successful_API_integrations
 
 Video: https://www.youtube.com/watch?v=4mNHGg2yNyI
 
@@ -23,6 +23,10 @@ In documentation-driven development, we write the API specification first using 
 - Fast API is capable of generating an open API specification from the implementation and also a swagger UI visualization of the API. thread is a classic API test framework that will get you covered with all possible edge cases when it comes to API communication.
 
 - Travis has run the threat test suite against the application. The tests are passing and therefore Travis is moving on to the deployment stage of the continuous integration process. We can monitor the deployment process in Heroku. And this is the URL that we can use to visit the application on this URL.
+
+## How to cite this talk
+
+Jose Haro Peralta, "Delivering successful API integrations with Python", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Jose_Haro_Peralta_successful_API_integrations
 
 ## Transcript
 

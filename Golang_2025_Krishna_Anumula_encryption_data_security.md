@@ -1,12 +1,16 @@
 # Enhancing Data Protection with HSM Encryption: A Case Study of Securing 50 Oracle Databases
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Krishna Anumula](https://www.conf42.com/speaker_Krishna_Anumula) (Specialist- System Management @ LTIMindtree). Page: https://www.conf42.com/Golang_2025_Krishna_Anumula_encryption_data_security
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Krishna Anumula](https://www.conf42.com/speaker_Krishna_Anumula) (Specialist- System Management @ LTIMindtree), April 3 2025. Page: https://www.conf42.com/Golang_2025_Krishna_Anumula_encryption_data_security
 
 Video: https://www.youtube.com/watch?v=Lae-19tGKfk
 
 ## Abstract
 
 Learn how implementing HSM encryption across 50 Oracle databases enhanced security and compliance. Explore the challenges, automation strategies, and seamless integration that ensured robust data protection and zero downtime. A must-see case study for scaling encryption in complex environments!
+
+## How to cite this talk
+
+Krishna Anumula, "Enhancing Data Protection with HSM Encryption: A Case Study of Securing 50 Oracle Databases", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Krishna_Anumula_encryption_data_security
 
 ## Transcript
 

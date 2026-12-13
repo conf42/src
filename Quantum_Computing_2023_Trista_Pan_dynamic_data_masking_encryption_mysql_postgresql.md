@@ -1,6 +1,6 @@
 # Dynamic data masking & encryption for MySQL/PostgreSQL with no code changes
 
-A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Trista Pan](https://www.conf42.com/speaker_Trista_Pan) (Co-founder & CTO @ SphereEx). Page: https://www.conf42.com/Quantum_Computing_2023_Trista_Pan_dynamic_data_masking_encryption_mysql_postgresql
+A talk at [Conf42 Quantum Computing 2023](https://www.conf42.com/quantum2023) by [Trista Pan](https://www.conf42.com/speaker_Trista_Pan) (Co-founder & CTO @ SphereEx), June 29 2023. Page: https://www.conf42.com/Quantum_Computing_2023_Trista_Pan_dynamic_data_masking_encryption_mysql_postgresql
 
 Video: https://www.youtube.com/watch?v=s7tHhyxuXg4
 
@@ -19,6 +19,10 @@ How to ensure data privacy and security? How is sensitive information in the dat
 - There are so many tools or projects can help us to do such features. These have their own props and cons. Even though today you don't want to use the open source project, I recommend you can just consider other ways.
 
 - Sharding Sophia is an open source project that's the distributed SQL engine to do the data sharding, data scaling and data encryption. Today we will use the sharding Sophia proxy to do data encryption and data masking.
+
+## How to cite this talk
+
+Trista Pan, "Dynamic data masking & encryption for MySQL/PostgreSQL with no code changes", Conf42 Quantum Computing 2023, June 29 2023. https://www.conf42.com/Quantum_Computing_2023_Trista_Pan_dynamic_data_masking_encryption_mysql_postgresql
 
 ## Transcript
 

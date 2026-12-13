@@ -1,12 +1,16 @@
 # Advancing Security and Compliance in Revenue Management Systems with AI and Cloud Solutions
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Vikas Vallakonda](https://www.conf42.com/speaker_Vikas_Vallakonda) (Technical Program Manager @ Discovery Analytics). Page: https://www.conf42.com/Golang_2025_Vikas_Vallakonda__security_compliance_revenue
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Vikas Vallakonda](https://www.conf42.com/speaker_Vikas_Vallakonda) (Technical Program Manager @ Discovery Analytics), April 3 2025. Page: https://www.conf42.com/Golang_2025_Vikas_Vallakonda__security_compliance_revenue
 
 Video: https://www.youtube.com/watch?v=OdcTY_XCyL4
 
 ## Abstract
 
 Unlock the future of Revenue Management Systems! Learn how AI, cloud-native security, and dynamic pricing protection can revolutionize threat detection, compliance, and incident response. Discover game-changing strategies to safeguard sensitive data, boost revenue, and stay ahead
+
+## How to cite this talk
+
+Vikas Vallakonda, "Advancing Security and Compliance in Revenue Management Systems with AI and Cloud Solutions", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Vikas_Vallakonda__security_compliance_revenue
 
 ## Transcript
 

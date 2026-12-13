@@ -1,12 +1,16 @@
 # Harnessing Cloud Technologies for Intelligent Healthcare Solutions: A Data-Centric Perspective
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Praveen Valaboju](https://www.conf42.com/speaker_Praveen_Valaboju) (DevOps Engineer @ LANDAUER). Page: https://www.conf42.com/Prompt_Engineering_2024_Praveen_Valaboju_healthcare_cloud_data
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Praveen Valaboju](https://www.conf42.com/speaker_Praveen_Valaboju) (DevOps Engineer @ LANDAUER), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Praveen_Valaboju_healthcare_cloud_data
 
 Video: https://www.youtube.com/watch?v=0RwuFYDr8t4
 
 ## Abstract
 
 Discover how advanced cloud technologies and AI are transforming healthcare! This session unveils innovative strategies that boost productivity, cut costs, and enhance patient outcomes. Learn to leverage CI/CD, Kubernetes, and neural networks for smarter data management and streamlined processes.
+
+## How to cite this talk
+
+Praveen Valaboju, "Harnessing Cloud Technologies for Intelligent Healthcare Solutions: A Data-Centric Perspective", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Praveen_Valaboju_healthcare_cloud_data
 
 ## Transcript
 

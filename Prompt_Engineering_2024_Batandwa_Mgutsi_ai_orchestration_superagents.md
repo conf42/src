@@ -1,12 +1,16 @@
 # AI Orchestration: Getting Super Agents to Complete a Mission
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Batandwa Mgutsi](https://www.conf42.com/speaker_Batandwa_Mgutsi) (Junior Software Engineer @ BBD). Page: https://www.conf42.com/Prompt_Engineering_2024_Batandwa_Mgutsi_ai_orchestration_superagents
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Batandwa Mgutsi](https://www.conf42.com/speaker_Batandwa_Mgutsi) (Junior Software Engineer @ BBD), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Batandwa_Mgutsi_ai_orchestration_superagents
 
 Video: https://www.youtube.com/watch?v=2iBv8LBfHo0
 
 ## Abstract
 
 I will discuss how AI agents can be orchestrated to manage a business, particularly for individuals with side hustles. The focus will be on leveraging AI to "multiply efforts." I will also address safety concerns, challenges, and potential solutions to overcome these obstacles.
+
+## How to cite this talk
+
+Batandwa Mgutsi, "AI Orchestration: Getting Super Agents to Complete a Mission", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Batandwa_Mgutsi_ai_orchestration_superagents
 
 ## Transcript
 

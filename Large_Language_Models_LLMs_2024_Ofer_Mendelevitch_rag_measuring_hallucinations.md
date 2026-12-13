@@ -1,6 +1,6 @@
 # Measuring hallucinations in RAG
 
-A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Ofer Mendelevitch](https://www.conf42.com/speaker_Ofer_Mendelevitch) (Developer Relations @ Vectara). Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Ofer_Mendelevitch_rag_measuring_hallucinations
+A talk at [Conf42 Large Language Models (LLMs) 2024](https://www.conf42.com/llms2024) by [Ofer Mendelevitch](https://www.conf42.com/speaker_Ofer_Mendelevitch) (Developer Relations @ Vectara), April 11 2024. Page: https://www.conf42.com/Large_Language_Models_LLMs_2024_Ofer_Mendelevitch_rag_measuring_hallucinations
 
 Video: https://www.youtube.com/watch?v=Iif64GuH5m4
 
@@ -21,6 +21,10 @@ Developers building RAG applications want to overcome the inherent problem of ha
 - This is a chatbot built with the Victor APIs. It answers questions based on the information I crawled in the website. Full disclosure and warning, please don't use this website other than for demo purposes, and use your tax advisor to file your taxes.
 
 - I encourage you to sign up to our free account. It's actually pretty generous and allows you to get started with up to 50 megabytes of text and 15,000 queries a month. If you're a startup, take a look at our startups program.
+
+## How to cite this talk
+
+Ofer Mendelevitch, "Measuring hallucinations in RAG", Conf42 Large Language Models (LLMs) 2024, April 11 2024. https://www.conf42.com/Large_Language_Models_LLMs_2024_Ofer_Mendelevitch_rag_measuring_hallucinations
 
 ## Transcript
 

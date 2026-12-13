@@ -1,6 +1,6 @@
 # The Retry Storm That Ate My Budget: Debugging the Hidden Cost Loops in Agentic AI
 
-A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Yamini Rathamsetty](https://www.conf42.com/speaker_Yamini_Rathamsetty) (Senior Delivery Tech Leader @ AWS) and [Karthik Akula](https://www.conf42.com/speaker_Karthik_Akula) (Senior Technical Account manager @ AWS). Page: https://www.conf42.com/AI_Agents_2026_Yamini_Rathamsetty_Karthik_Akula_cost_loops_tokens
+A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Yamini Rathamsetty](https://www.conf42.com/speaker_Yamini_Rathamsetty) (Senior Delivery Tech Leader @ AWS) and [Karthik Akula](https://www.conf42.com/speaker_Karthik_Akula) (Senior Technical Account manager @ AWS), September 24 2026. Page: https://www.conf42.com/AI_Agents_2026_Yamini_Rathamsetty_Karthik_Akula_cost_loops_tokens
 
 Video: https://www.youtube.com/watch?v=6cfk3YbKLzE
 
@@ -13,6 +13,10 @@ Key Takeaways:
 - How to identify and instrument the five most expensive failure modes in agentic architectures
 - Circuit-breaker and token budgeting patterns that prevent runaway agent costs without killing autonomy
 - A cost-aware orchestration design that routes between agent complexity levels based on task economics
+
+## How to cite this talk
+
+Yamini Rathamsetty and Karthik Akula, "The Retry Storm That Ate My Budget: Debugging the Hidden Cost Loops in Agentic AI", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Yamini_Rathamsetty_Karthik_Akula_cost_loops_tokens
 
 ## Transcript
 

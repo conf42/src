@@ -1,6 +1,6 @@
 # Ent: Making Data Easy in Go
 
-A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Dmitry Vinnik](https://www.conf42.com/speaker_Dmitry_Vinnik) (Developer Advocate @ Facebook). Page: https://www.conf42.com/Golang_2021_Dmitry_Vinnik_ent_making_data_easy
+A talk at [Conf42 Golang 2021](https://www.conf42.com/golang2021) by [Dmitry Vinnik](https://www.conf42.com/speaker_Dmitry_Vinnik) (Developer Advocate @ Facebook), June 24 2021. Page: https://www.conf42.com/Golang_2021_Dmitry_Vinnik_ent_making_data_easy
 
 Video: https://www.youtube.com/watch?v=dOE_UEwzgMw
 
@@ -19,6 +19,10 @@ In this talk, we will learn how to use Ent when dealing with data schemas, inclu
 - Ent was originally open sourced by Facebook and it's Orm for go programming language. Orm is object relational mapping. It's a technique for converting data between incompatible type systems. Everything is about data, big or small. Most applications are data driven.
 
 - I hope that you will experiment with tools. Join these ent community. Don't just use it. More importantly, try to contribute back. That's the very nature of open source. Follow me on Twitter, go to my blog LinkedIn or email me direct.
+
+## How to cite this talk
+
+Dmitry Vinnik, "Ent: Making Data Easy in Go", Conf42 Golang 2021, June 24 2021. https://www.conf42.com/Golang_2021_Dmitry_Vinnik_ent_making_data_easy
 
 ## Transcript
 

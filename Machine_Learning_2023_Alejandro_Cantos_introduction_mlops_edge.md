@@ -1,6 +1,6 @@
 # Introduction to MLOps at the Edge
 
-A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Alejandro Cantos](https://www.conf42.com/speaker_Alejandro_Cantos) (VP of Product @ Barbara). Page: https://www.conf42.com/Machine_Learning_2023_Alejandro_Cantos_introduction_mlops_edge
+A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Alejandro Cantos](https://www.conf42.com/speaker_Alejandro_Cantos) (VP of Product @ Barbara), May 18 2023. Page: https://www.conf42.com/Machine_Learning_2023_Alejandro_Cantos_introduction_mlops_edge
 
 Video: https://www.youtube.com/watch?v=d9sD-rVCALE
 
@@ -29,6 +29,10 @@ With the exponential development in hardware processing capacity and the commodi
 - The idea here is that you could have as many devices as you wanted. You could operate them individually or group them by groups. Sending workloads, machine learning algorithms or anything to your edge devices is very easy.
 
 - Point number five is about applications. There you have a section devoted to many different use cases. You're going to see why it makes sense in these spaces to use edge computing. If you want to know more about what Apple applications make sense in the edge, just go to our website.
+
+## How to cite this talk
+
+Alejandro Cantos, "Introduction to MLOps at the Edge", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Alejandro_Cantos_introduction_mlops_edge
 
 ## Transcript
 

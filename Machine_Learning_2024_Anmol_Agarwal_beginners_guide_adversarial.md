@@ -1,6 +1,6 @@
 # A Beginner's Guide to Adversarial Machine Learning
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Anmol Agarwal](https://www.conf42.com/speaker_Anmol_Agarwal) (Senior Security Researcher @ Nokia). Page: https://www.conf42.com/Machine_Learning_2024_Anmol_Agarwal_beginners_guide_adversarial
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Anmol Agarwal](https://www.conf42.com/speaker_Anmol_Agarwal) (Senior Security Researcher @ Nokia), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Anmol_Agarwal_beginners_guide_adversarial
 
 Video: https://www.youtube.com/watch?v=QTqH2_Y9Kow
 
@@ -25,6 +25,10 @@ As we begin to rely on machine learning for daily tasks, threat actors will begi
 - Model scan is an open source tool from protect AI. You can use it to scan models to prevent malicious code from being loaded onto the model. It's a useful tool to use if you want to scan your machine learning model to see if it's secure.
 
 - Final open source industry solution we'll talk about is the adversarial threat landscape for artificial intelligence systems, or Atlas. It has tactics and techniques that adversaries can use to perform well known adversarial machine learning attacks. There are many open source tools to evaluate the security of machine learning.
+
+## How to cite this talk
+
+Anmol Agarwal, "A Beginner's Guide to Adversarial Machine Learning", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Anmol_Agarwal_beginners_guide_adversarial
 
 ## Transcript
 

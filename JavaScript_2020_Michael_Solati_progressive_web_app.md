@@ -1,6 +1,6 @@
 # Building (Progressive) Web Apps
 
-A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Michael Solati](https://www.conf42.com/speaker_Michael_Solati) (Developer Program Engineer @ Google). Page: https://www.conf42.com/JavaScript_2020_Michael_Solati_progressive_web_app
+A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Michael Solati](https://www.conf42.com/speaker_Michael_Solati) (Developer Program Engineer @ Google), September 30 2020. Page: https://www.conf42.com/JavaScript_2020_Michael_Solati_progressive_web_app
 
 Video: https://www.youtube.com/watch?v=MNkeHzckoJk
 
@@ -21,6 +21,10 @@ Most people think if they want to build an app they must build two apps for Andr
 - Lighthouse is an open source and automated tool for improving the quality of web pages. It's going two enable a PWA to load instantly, regardless of what the network state is. By pre caching key assets and resources, we can eliminate the dependence of the network. Introducing a service worker to your site can be super, super easy.
 
 - With the manifest in place, our app can now live like a native application on a user's screen. The application iOS fast integrated, reliable and engaging. If you guys want to check out the application, test it.
+
+## How to cite this talk
+
+Michael Solati, "Building (Progressive) Web Apps", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Michael_Solati_progressive_web_app
 
 ## Transcript
 

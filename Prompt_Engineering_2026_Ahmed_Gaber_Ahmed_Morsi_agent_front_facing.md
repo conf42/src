@@ -1,6 +1,6 @@
 # What Running a front facing AI Agent Taught Us About Prompt Engineering
 
-A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Ahmed Gaber](https://www.conf42.com/speaker_Ahmed_Gaber) (Director of Product Engineering @ Nowlun) and [Ahmed Morsi](https://www.conf42.com/speaker_Ahmed_Morsi) (Product Engineer @ Nowlun). Page: https://www.conf42.com/Prompt_Engineering_2026_Ahmed_Gaber_Ahmed_Morsi_agent_front_facing
+A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Ahmed Gaber](https://www.conf42.com/speaker_Ahmed_Gaber) (Director of Product Engineering @ Nowlun) and [Ahmed Morsi](https://www.conf42.com/speaker_Ahmed_Morsi) (Product Engineer @ Nowlun), October 29 2026. Page: https://www.conf42.com/Prompt_Engineering_2026_Ahmed_Gaber_Ahmed_Morsi_agent_front_facing
 
 Video: https://www.youtube.com/watch?v=794OxfKswF4
 
@@ -11,6 +11,10 @@ Getting an AI agent to work in a demo is easy. Keeping it reliable once real cus
 In this talk, I share what we learned taking a customer-facing AI agent from pilot to production. We'll look at why a single large system prompt breaks down under real traffic, and how moving to a structured approach (intent detection, grounded tool calls, and clear handoff rules to humans) made the agent more predictable. I'll cover how we used real failures and escalations as our evaluation set, what we log on every conversation so prompt changes can be tied to actual outcomes, and the guardrails we added for topics where a wrong answer has a real cost.
 
 Attendees will leave with a practical checklist for designing, testing, and monitoring prompts for any agent that talks directly to customers.
+
+## How to cite this talk
+
+Ahmed Gaber and Ahmed Morsi, "What Running a front facing AI Agent Taught Us About Prompt Engineering", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Ahmed_Gaber_Ahmed_Morsi_agent_front_facing
 
 ## Transcript
 

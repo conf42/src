@@ -1,12 +1,16 @@
 # AI-Powered Fraud Detection in Cloud-Native Digital Payments: Real-Time Security and Future Innovations
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Sandeep Katuri](https://www.conf42.com/speaker_Sandeep_Katuri) (Lead React Developer). Page: https://www.conf42.com/Cloud_Native_2025_Sandeep_Katuri_fraud_detection_digital_payments_security
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Sandeep Katuri](https://www.conf42.com/speaker_Sandeep_Katuri) (Lead React Developer), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Sandeep_Katuri_fraud_detection_digital_payments_security
 
 Video: https://www.youtube.com/watch?v=BSBjjMKi9OE
 
 ## Abstract
 
 AI is revolutionizing cloud-native digital payments! With fraud losses hitting $48B by 2025, can AI stop the surge? Discover real-time fraud detection, predictive analytics, and quantum-secure encryption—cut fraud by 40%, speed up transactions by 25%, and secure the future of fintech
+
+## How to cite this talk
+
+Sandeep Katuri, "AI-Powered Fraud Detection in Cloud-Native Digital Payments: Real-Time Security and Future Innovations", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Sandeep_Katuri_fraud_detection_digital_payments_security
 
 ## Transcript
 

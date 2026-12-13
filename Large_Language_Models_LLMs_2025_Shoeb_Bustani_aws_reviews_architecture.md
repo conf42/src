@@ -1,12 +1,16 @@
 # Accelerate AWS Well-Architected reviews with Generative AI
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Shoeb Bustani](https://www.conf42.com/speaker_Shoeb_Bustani) (Senior Enterprise Solutions Architect @ AWS). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Shoeb_Bustani_aws_reviews_architecture
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Shoeb Bustani](https://www.conf42.com/speaker_Shoeb_Bustani) (Senior Enterprise Solutions Architect @ AWS), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Shoeb_Bustani_aws_reviews_architecture
 
 Video: https://www.youtube.com/watch?v=Dzl9ipXv2g0
 
 ## Abstract
 
 Transform your AWS Well-Architected reviews with generative AI. Turn time-consuming manual assessments into automated, intelligent evaluations that deliver deeper insights and actionable recommendations in minutes instead of days. Save time, reduce oversights, and scale efficiently.
+
+## How to cite this talk
+
+Shoeb Bustani, "Accelerate AWS Well-Architected reviews with Generative AI", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Shoeb_Bustani_aws_reviews_architecture
 
 ## Transcript
 

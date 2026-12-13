@@ -1,6 +1,6 @@
 # RAG Beyond Chatbots: Transforming Customer Support with Observable Intelligence
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Vaibhav Fanindra Mahajan](https://www.conf42.com/speaker_Vaibhav_Fanindra_Mahajan). Page: https://www.conf42.com/Observability_2025_Vaibhav_Fanindra_Mahajan_rag_chatbots
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Vaibhav Fanindra Mahajan](https://www.conf42.com/speaker_Vaibhav_Fanindra_Mahajan), June 5 2025. Page: https://www.conf42.com/Observability_2025_Vaibhav_Fanindra_Mahajan_rag_chatbots
 
 Video: https://www.youtube.com/watch?v=FgzLD1b_n74
 
@@ -15,6 +15,10 @@ We'll explore RAG's observable advantages with precise metrics: 95% reduction in
 The presentation explores implementation requirements through an observability lens, examining how organizations achieving the highest ROI focused on knowledge base instrumentation and monitoring. Companies with properly structured and observable repositories demonstrated 3.5x higher retrieval accuracy than those using unprocessed document collections. We'll conclude with emerging trends in the observability space, including multimodal RAG systems showing 57% improvement for visually-oriented support issues and proactive support capabilities reducing ticket creation by up to 30%.
 
 This data-driven exploration equips customer experience leaders with actionable insights into how observable RAG architectures can transform support operations while significantly reducing operational costs and creating sustainable competitive advantage.
+
+## How to cite this talk
+
+Vaibhav Fanindra Mahajan, "RAG Beyond Chatbots: Transforming Customer Support with Observable Intelligence", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Vaibhav_Fanindra_Mahajan_rag_chatbots
 
 ## Transcript
 

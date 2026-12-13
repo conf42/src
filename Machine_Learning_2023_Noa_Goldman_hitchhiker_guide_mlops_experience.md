@@ -1,6 +1,6 @@
 # A Hitchhiker's Guide to the MLOps Experience
 
-A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Noa Goldman](https://www.conf42.com/speaker_Noa_Goldman) (Lead Product Manager @ Dagshub). Page: https://www.conf42.com/Machine_Learning_2023_Noa_Goldman_hitchhiker_guide_mlops_experience
+A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Noa Goldman](https://www.conf42.com/speaker_Noa_Goldman) (Lead Product Manager @ Dagshub), May 18 2023. Page: https://www.conf42.com/Machine_Learning_2023_Noa_Goldman_hitchhiker_guide_mlops_experience
 
 Video: https://www.youtube.com/watch?v=BAfR1Mx5DPs
 
@@ -25,6 +25,10 @@ The ML engineering landscape is data-driven and constantly evolving, presenting 
 - Final thing is models and the approach spoiler alert is pretty similar to data and experiments. You have to keep track of your models, you have to be able to access your model really easily. Also to reproduce to production easily and without having to involve anyone else in this.
 
 - That's it. Feel free to tell me about your mlops experience and how you overcome those challenges. What are the challenges of your ML engineers on their daily job. Thank you so much.
+
+## How to cite this talk
+
+Noa Goldman, "A Hitchhiker's Guide to the MLOps Experience", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Noa_Goldman_hitchhiker_guide_mlops_experience
 
 ## Transcript
 

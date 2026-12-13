@@ -1,6 +1,6 @@
 # Leverage Power of Machine Learning with ONNX
 
-A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Ron Lyle Dagdag](https://www.conf42.com/speaker_Ron_Lyle_Dagdag) (Lead Software Engineer @ Spacee). Page: https://www.conf42.com/Machine_Learning_2021_Ron_Lyle_Dagdag_Leverage_Power_ONNX
+A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Ron Lyle Dagdag](https://www.conf42.com/speaker_Ron_Lyle_Dagdag) (Lead Software Engineer @ Spacee), July 29 2021. Page: https://www.conf42.com/Machine_Learning_2021_Ron_Lyle_Dagdag_Leverage_Power_ONNX
 
 Video: https://www.youtube.com/watch?v=vGhBnFUzem8
 
@@ -25,6 +25,10 @@ Have you ever wanted to make your apps "smarter"? This session will cover what e
 - As long as we can integrate it to our application, not just existing application or any greenfield application, we can start incorporating these machine learning models through Onnx. Use the right tool for the right job and how you can efficiently run it on a target platform.
 
 - Ron Dagdag is a lead software engineer at Spacey. He is a 50 year Microsoft MVP. The best way to contact him is through LinkedIn or Twitter. Have a good day.
+
+## How to cite this talk
+
+Ron Lyle Dagdag, "Leverage Power of Machine Learning with ONNX", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Ron_Lyle_Dagdag_Leverage_Power_ONNX
 
 ## Transcript
 

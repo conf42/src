@@ -1,6 +1,6 @@
 # Successful Go for microservices architecture
 
-A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Herve Ah-Leung](https://www.conf42.com/speaker_Herve_AhLeung) (Senior Software Engineer @ Smartnumbers). Page: https://www.conf42.com/Golang_2022_Herve_AhLeung_successful_microservices_architecture
+A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Herve Ah-Leung](https://www.conf42.com/speaker_Herve_AhLeung) (Senior Software Engineer @ Smartnumbers), March 31 2022. Page: https://www.conf42.com/Golang_2022_Herve_AhLeung_successful_microservices_architecture
 
 Video: https://www.youtube.com/watch?v=ycKBGzOHBgQ
 
@@ -36,6 +36,10 @@ What will be shared:
 - Go offers advantages but also limitations. The first limitation with go is how to organize our folders and packages. It really help us by organizing those packaging in meaningful context.
 
 - Go is an efficient language which brings so much high quality to the services. What else could we do with go in order to have even better successful Microservices architecture?
+
+## How to cite this talk
+
+Herve Ah-Leung, "Successful Go for microservices architecture", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Herve_AhLeung_successful_microservices_architecture
 
 ## Transcript
 

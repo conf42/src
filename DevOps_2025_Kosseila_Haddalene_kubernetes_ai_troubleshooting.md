@@ -1,12 +1,16 @@
 # Give Your managed kubernetes Troubleshooting Skills a Superpower with AI and K8sGPT
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Kosseila Haddalene](https://www.conf42.com/speaker_Kosseila_Haddalene) (Founder @ cloudthrill). Page: https://www.conf42.com/DevOps_2025_Kosseila_Haddalene_kubernetes_ai_troubleshooting
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Kosseila Haddalene](https://www.conf42.com/speaker_Kosseila_Haddalene) (Founder @ cloudthrill), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Kosseila_Haddalene_kubernetes_ai_troubleshooting
 
 Video: https://www.youtube.com/watch?v=CqozFYxfqJs
 
 ## Abstract
 
 Troubleshooting K8s clusters, including Oracle OKE, is challenging for DevOps teams. Enter K8sGPT era: a new tool leveraging AI to provide real-time insights and context analysis. Join this session to see how it integrates with AI (OpenAI, Cohere, or Ollama) to enhance Kubernetes operations.
+
+## How to cite this talk
+
+Kosseila Haddalene, "Give Your managed kubernetes Troubleshooting Skills a Superpower with AI and K8sGPT", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Kosseila_Haddalene_kubernetes_ai_troubleshooting
 
 ## Transcript
 

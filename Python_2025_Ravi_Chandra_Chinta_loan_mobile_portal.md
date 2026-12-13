@@ -1,12 +1,16 @@
 # Transforming Loan Applications with a Mobile-First Borrower Portal
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Ravi Chandra Chinta](https://www.conf42.com/speaker_Ravi_Chandra_Chinta) (Principal Salesforce Developer & Architect @ Temple View Capital). Page: https://www.conf42.com/Python_2025_Ravi_Chandra_Chinta_loan_mobile_portal
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Ravi Chandra Chinta](https://www.conf42.com/speaker_Ravi_Chandra_Chinta) (Principal Salesforce Developer & Architect @ Temple View Capital), February 6 2025. Page: https://www.conf42.com/Python_2025_Ravi_Chandra_Chinta_loan_mobile_portal
 
 Video: https://www.youtube.com/watch?v=orodWcDYrb0
 
 ## Abstract
 
 Discover how we transformed loan applications with a cutting-edge, mobile-first borrower portal! Learn how Python-powered innovations slashed processing time by 40%, boosted customer satisfaction by 35%, and delivered seamless, scalable solutions. Perfect for anyone modernizing financial platforms!
+
+## How to cite this talk
+
+Ravi Chandra Chinta, "Transforming Loan Applications with a Mobile-First Borrower Portal", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Ravi_Chandra_Chinta_loan_mobile_portal
 
 ## Transcript
 

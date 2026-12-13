@@ -1,12 +1,16 @@
 # Quantum-Powered IoT: Unlocking the Next Era of Intelligence & Security
 
-A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Gayathri Jeganmohan](https://www.conf42.com/speaker_Gayathri_Jeganmohan) (Software Engineer @ Microsoft). Page: https://www.conf42.com/Quantum_Computing_2025_Gayathri_Jeganmohan_quantum_iot_security
+A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Gayathri Jeganmohan](https://www.conf42.com/speaker_Gayathri_Jeganmohan) (Software Engineer @ Microsoft), June 19 2025. Page: https://www.conf42.com/Quantum_Computing_2025_Gayathri_Jeganmohan_quantum_iot_security
 
 Video: https://www.youtube.com/watch?v=NOpys6h6xMA
 
 ## Abstract
 
 With 75B IoT devices by 2035, quantum computing will revolutionize security, AI, and optimization, enabling 1000x faster processing and unbreakable encryption for next-gen IoT
+
+## How to cite this talk
+
+Gayathri Jeganmohan, "Quantum-Powered IoT: Unlocking the Next Era of Intelligence & Security", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Gayathri_Jeganmohan_quantum_iot_security
 
 ## Transcript
 

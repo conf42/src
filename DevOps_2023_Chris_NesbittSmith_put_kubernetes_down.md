@@ -1,6 +1,6 @@
 # Is It Time To Put Your Pet Kubernetes Down?
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Chris Nesbitt-Smith](https://www.conf42.com/speaker_Chris_NesbittSmith) (Consultant @ UK Government). Page: https://www.conf42.com/DevOps_2023_Chris_NesbittSmith_put_kubernetes_down
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Chris Nesbitt-Smith](https://www.conf42.com/speaker_Chris_NesbittSmith) (Consultant @ UK Government), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Chris_NesbittSmith_put_kubernetes_down
 
 Video: https://www.youtube.com/watch?v=6-UTY50pGx8
 
@@ -17,6 +17,10 @@ Chris will explores how Kubernetes is the new pet in town and the consequences t
 - Make your cloud vendors do more than just provide compute. Keep it stupid simple, or keep it simple stupid. And embrace the shared responsibility model on offer. Is it time to put your Kubernetes cluster down? Yes, it is.
 
 - Chris Nesbittsmith is the host of CNS me. Since I'm awful at self promotion especially on social media. CNS me contains this and other talks and they're all open source. Questions are very welcome on this or anything else.
+
+## How to cite this talk
+
+Chris Nesbitt-Smith, "Is It Time To Put Your Pet Kubernetes Down?", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Chris_NesbittSmith_put_kubernetes_down
 
 ## Transcript
 

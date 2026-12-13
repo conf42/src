@@ -1,12 +1,16 @@
 # Shaping Enterprise Transformation: Innovations with SAP S/4HANA Cloud, SAP BTP, and SAP AI
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Sravan Kumar Nendrambaka](https://www.conf42.com/speaker_Sravan_Kumar_Nendrambaka) (SAP S/4 HANA, Cloud). Page: https://www.conf42.com/Python_2025_Sravan_Kumar_Nendrambaka_transformation_enterprise_sap
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Sravan Kumar Nendrambaka](https://www.conf42.com/speaker_Sravan_Kumar_Nendrambaka) (SAP S/4 HANA, Cloud), February 6 2025. Page: https://www.conf42.com/Python_2025_Sravan_Kumar_Nendrambaka_transformation_enterprise_sap
 
 Video: https://www.youtube.com/watch?v=HW5gTJCUx3Y
 
 ## Abstract
 
 Unlock the future of enterprise innovation with SAP S/4HANA Cloud, SAP BTP, and SAP AI! Discover game-changing strategies to boost efficiency by 40%, slash IT costs by 25%, and leverage AI-driven insights for real-time decision-making. Learn how to transform operations and outpace the competition.
+
+## How to cite this talk
+
+Sravan Kumar Nendrambaka, "Shaping Enterprise Transformation: Innovations with SAP S/4HANA Cloud, SAP BTP, and SAP AI", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Sravan_Kumar_Nendrambaka_transformation_enterprise_sap
 
 ## Transcript
 

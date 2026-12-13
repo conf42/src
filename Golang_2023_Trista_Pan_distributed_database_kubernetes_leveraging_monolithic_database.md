@@ -1,6 +1,6 @@
 # Create the distributed database on Kubernetes leveraging your existing monolithic database
 
-A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Trista Pan](https://www.conf42.com/speaker_Trista_Pan) (Co-founder & CTO @ SphereEx). Page: https://www.conf42.com/Golang_2023_Trista_Pan_distributed_database_kubernetes_leveraging_monolithic_database
+A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Trista Pan](https://www.conf42.com/speaker_Trista_Pan) (Co-founder & CTO @ SphereEx), April 20 2023. Page: https://www.conf42.com/Golang_2023_Trista_Pan_distributed_database_kubernetes_leveraging_monolithic_database
 
 Video: https://www.youtube.com/watch?v=ueeS2C9d93k
 
@@ -21,6 +21,10 @@ This talk will provide you with an example case that demonstrates how to deploy 
 -  Apache Sharding Sophia is an open source project. Transfer any monolithic databases into a distributed one. Also provide more grateful features like I introduced before, rewrite it and auto scaling. Today I will use this sharding Sophia proxy to help you do this demo show.
 
 - Sharding Sophia on cloud is a ripple to provide the helm chart operators to help you automatically skill in, skill out and deploy this database cluster. When you use sharding Sophia proxy, actually you are using the distributed database system. Your computing nodes can directly visit your databases on the Kubernetes.
+
+## How to cite this talk
+
+Trista Pan, "Create the distributed database on Kubernetes leveraging your existing monolithic database", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Trista_Pan_distributed_database_kubernetes_leveraging_monolithic_database
 
 ## Transcript
 

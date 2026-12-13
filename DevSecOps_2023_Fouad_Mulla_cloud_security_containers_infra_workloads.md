@@ -1,6 +1,6 @@
 # Cracking the Code of Cloud Security: Protecting Containers Infrastructure and Workloads
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Fouad Mulla](https://www.conf42.com/speaker_Fouad_Mulla) (Digital Leader, Multi-Cloud Security Architect). Page: https://www.conf42.com/DevSecOps_2023_Fouad_Mulla_cloud_security_containers_infra_workloads
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Fouad Mulla](https://www.conf42.com/speaker_Fouad_Mulla) (Digital Leader, Multi-Cloud Security Architect), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Fouad_Mulla_cloud_security_containers_infra_workloads
 
 Video: https://www.youtube.com/watch?v=UonbyILnlSo
 
@@ -17,6 +17,10 @@ Are you ready to take your cloud and containers security to the next level? Join
 - Cloud containers, vulnerabilities and container security in the terms of devsecops. By using containers wisely and many lines under wisely, you can really enhance your application security. Using containers without thinking about security is a recipe for a disaster.
 
 - You can use any technology here. Always use trusted paste images. Regularly scan for vulnerabilities. Manage the secrets securely. Use the identity and access management on your cloud setup. Find the right balance between developer flexibility and the security.
+
+## How to cite this talk
+
+Fouad Mulla, "Cracking the Code of Cloud Security: Protecting Containers Infrastructure and Workloads", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Fouad_Mulla_cloud_security_containers_infra_workloads
 
 ## Transcript
 

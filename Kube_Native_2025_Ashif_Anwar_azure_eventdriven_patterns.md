@@ -1,12 +1,16 @@
 # Scaling Kubernetes-Native Systems with Event-Driven Patterns on Azure
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Ashif Anwar](https://www.conf42.com/speaker_Ashif_Anwar) (Principal Engineer - Software Engineering @ Wolters Kluwer). Page: https://www.conf42.com/Kube_Native_2025_Ashif_Anwar_azure_eventdriven_patterns
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Ashif Anwar](https://www.conf42.com/speaker_Ashif_Anwar) (Principal Engineer - Software Engineering @ Wolters Kluwer), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Ashif_Anwar_azure_eventdriven_patterns
 
 Video: https://www.youtube.com/watch?v=b4o5x4SQ5P4
 
 ## Abstract
 
 Unlock the power of Event-Driven Architecture on Azure to build scalable, resilient, and Kubernetes-native systems. Learn how to integrate Azure’s event services with AKS to drive agility, reduce latency, and optimize costs in real-world cloud-native apps.
+
+## How to cite this talk
+
+Ashif Anwar, "Scaling Kubernetes-Native Systems with Event-Driven Patterns on Azure", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Ashif_Anwar_azure_eventdriven_patterns
 
 ## Transcript
 

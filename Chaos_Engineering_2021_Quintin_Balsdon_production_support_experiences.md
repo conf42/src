@@ -1,6 +1,6 @@
 # Sleeping with one eye open: Experiences with production support
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Quintin Balsdon](https://www.conf42.com/speaker_Quintin_Balsdon) (Expert Software Engineer @ Zuhlke Group). Page: https://www.conf42.com/Chaos_Engineering_2021_Quintin_Balsdon_production_support_experiences
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Quintin Balsdon](https://www.conf42.com/speaker_Quintin_Balsdon) (Expert Software Engineer @ Zuhlke Group), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Quintin_Balsdon_production_support_experiences
 
 Video: https://www.youtube.com/watch?v=Hb8rRfi7_b0
 
@@ -34,6 +34,10 @@ I will cover the most vital aspects of software production support and include s
 - One of the things I would really encourage is doing wash ups. It allows you to communicate that you understood the problem. Also important to check your merging and release strategy. Having release notes can be very telling.
 
 - Having the buddy system employed on your support team is the best decision you can make. Making sure that people have access to the numbers they need to call to the right teams. Schedule management is not just about having a calendar in place, it's about connecting, collaborating and communicating.
+
+## How to cite this talk
+
+Quintin Balsdon, "Sleeping with one eye open: Experiences with production support", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Quintin_Balsdon_production_support_experiences
 
 ## Transcript
 

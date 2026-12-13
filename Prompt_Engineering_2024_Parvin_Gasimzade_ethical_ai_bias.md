@@ -1,12 +1,16 @@
 # Ethical AI Through Prompt Engineering: Mitigating Bias and Reducing Hallucinations in Conversational Systems
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Parvin Gasimzade](https://www.conf42.com/speaker_Parvin_Gasimzade) (Tech Lead @ Amazon). Page: https://www.conf42.com/Prompt_Engineering_2024_Parvin_Gasimzade_ethical_ai_bias
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Parvin Gasimzade](https://www.conf42.com/speaker_Parvin_Gasimzade) (Tech Lead @ Amazon), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Parvin_Gasimzade_ethical_ai_bias
 
 Video: https://www.youtube.com/watch?v=1PrYq3d-QQ4
 
 ## Abstract
 
 Join us for a deep dive into prompt engineering and discover how to combat AI's biggest challenges: bias and hallucination. Learn cutting-edge techniques like Chain of Thought and MRKL to enhance accuracy and inclusivity in AI, making your applications smarter and more reliable.
+
+## How to cite this talk
+
+Parvin Gasimzade, "Ethical AI Through Prompt Engineering: Mitigating Bias and Reducing Hallucinations in Conversational Systems", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Parvin_Gasimzade_ethical_ai_bias
 
 ## Transcript
 

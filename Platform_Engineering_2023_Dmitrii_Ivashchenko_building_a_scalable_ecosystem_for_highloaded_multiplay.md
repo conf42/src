@@ -1,6 +1,6 @@
 # Building a scalable ecosystem for high-loaded multiplayer game
 
-A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Dmitrii Ivashchenko](https://www.conf42.com/speaker_Dmitrii_Ivashchenko) (Lead Unity Developer @ MY.GAMES). Page: https://www.conf42.com/Platform_Engineering_2023_Dmitrii_Ivashchenko_building_a_scalable_ecosystem_for_highloaded_multiplay
+A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Dmitrii Ivashchenko](https://www.conf42.com/speaker_Dmitrii_Ivashchenko) (Lead Unity Developer @ MY.GAMES), September 7 2023. Page: https://www.conf42.com/Platform_Engineering_2023_Dmitrii_Ivashchenko_building_a_scalable_ecosystem_for_highloaded_multiplay
 
 Video: https://www.youtube.com/watch?v=GHmDqJxT03k
 
@@ -25,6 +25,10 @@ Upon completion of this presentation, you will have gained valuable insights int
 - Our current architecture combines various systems and components coordinated through photon cloud for real time multiplayer gaming. The gaming platform incorporates a range of specialized services to enhance user experience. The architecture consists of several key components and designed to handle specific functionalities.
 
 - Our game update system achieves zero downtime, ensuring an uninterrupted game experience for our players. Our setup involves three main elements, your client and two servers named alpha and beta. Two objective is to transition the game traffic seamlessly from alpha to beta, all while ensuring that players experience zero interruptions.
+
+## How to cite this talk
+
+Dmitrii Ivashchenko, "Building a scalable ecosystem for high-loaded multiplayer game", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Dmitrii_Ivashchenko_building_a_scalable_ecosystem_for_highloaded_multiplay
 
 ## Transcript
 

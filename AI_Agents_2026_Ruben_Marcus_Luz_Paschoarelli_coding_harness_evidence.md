@@ -1,12 +1,16 @@
 # The Harness Decides What to Trust: Running AI Coding Loops Without Shipping Fiction
 
-A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Ruben Marcus Luz Paschoarelli](https://www.conf42.com/speaker_Ruben_Marcus_Luz_Paschoarelli) (Senior AI Fullstack Engineer @ MultiVM Labs). Page: https://www.conf42.com/AI_Agents_2026_Ruben_Marcus_Luz_Paschoarelli_coding_harness_evidence
+A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Ruben Marcus Luz Paschoarelli](https://www.conf42.com/speaker_Ruben_Marcus_Luz_Paschoarelli) (Senior AI Fullstack Engineer @ MultiVM Labs), September 24 2026. Page: https://www.conf42.com/AI_Agents_2026_Ruben_Marcus_Luz_Paschoarelli_coding_harness_evidence
 
 Video: https://www.youtube.com/watch?v=4M5rn29gDAA
 
 ## Abstract
 
 AI coding does not fail because models are weak. It fails because the system around them trusts the wrong evidence. I will show the harness I use to turn agent output into something shippable: short specs, isolated git worktrees, model routing by role, browser-based verification, screenshot gates, regression hunters, and cost controls. The same operating style powers Ralph Starter, my portfolio build pipeline, and the benchmark loops behind public #1 results. The point is not use more agents. The point is that builders should not grade their own work, a passing build is not proof of a good UI, and every keep decision needs a ruler. Attendees will leave with a practical blueprint for building agent loops that stop on evidence instead of confidence.
+
+## How to cite this talk
+
+Ruben Marcus Luz Paschoarelli, "The Harness Decides What to Trust: Running AI Coding Loops Without Shipping Fiction", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Ruben_Marcus_Luz_Paschoarelli_coding_harness_evidence
 
 ## Transcript
 

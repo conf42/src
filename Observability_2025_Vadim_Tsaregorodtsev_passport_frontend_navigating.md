@@ -1,12 +1,16 @@
 # Observability Passport: Navigating the What, Where, and When of Your Frontend App
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Vadim Tsaregorodtsev](https://www.conf42.com/speaker_Vadim_Tsaregorodtsev) (Lead Software Engineer @ ETG). Page: https://www.conf42.com/Observability_2025_Vadim_Tsaregorodtsev_passport_frontend_navigating
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Vadim Tsaregorodtsev](https://www.conf42.com/speaker_Vadim_Tsaregorodtsev) (Lead Software Engineer @ ETG), June 5 2025. Page: https://www.conf42.com/Observability_2025_Vadim_Tsaregorodtsev_passport_frontend_navigating
 
 Video: https://www.youtube.com/watch?v=RFLefwDBR4Y
 
 ## Abstract
 
 We created an Observability Passport for every project — a single source of truth with links to logs, Sentry, telemetry, and security tools. I'll show how it simplifies diagnostics, speeds up incident response, and improves app stability and team transparency.
+
+## How to cite this talk
+
+Vadim Tsaregorodtsev, "Observability Passport: Navigating the What, Where, and When of Your Frontend App", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Vadim_Tsaregorodtsev_passport_frontend_navigating
 
 ## Transcript
 

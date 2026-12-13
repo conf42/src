@@ -1,6 +1,6 @@
 # Elastic Compute with Salesforce Functions
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Alba Rivas](https://www.conf42.com/speaker_Alba_Rivas) (Principal Developer Advocate @ Salesforce). Page: https://www.conf42.com/Cloud_Native_2022_Alba_Rivas_elastic_compute_salesforce_functions
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Alba Rivas](https://www.conf42.com/speaker_Alba_Rivas) (Principal Developer Advocate @ Salesforce), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Alba_Rivas_elastic_compute_salesforce_functions
 
 Video: https://www.youtube.com/watch?v=nC2Rrfhol1s
 
@@ -21,6 +21,10 @@ Everything from a practical approach showing code / running demos.
 - Trying out Salesforce is free. You can request an environment and to play with functions for free. Here we take a look at how to use the Salesforce CLI to deploy a salesforce function. All the code that we have seen today is public.
 
 - To finalize, I want to share some resources to summarize really the resources that I have shared along the talk. Discover Salesforce functions Trailhead is our tutorized learning platform. You can find us at developer salesforce. com. Follow us on Facebook, YouTube and LinkedIn.
+
+## How to cite this talk
+
+Alba Rivas, "Elastic Compute with Salesforce Functions", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Alba_Rivas_elastic_compute_salesforce_functions
 
 ## Transcript
 

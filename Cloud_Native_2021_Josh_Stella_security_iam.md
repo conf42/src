@@ -1,6 +1,6 @@
 # Locking Down the Security of IAM
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Josh Stella](https://www.conf42.com/speaker_Josh_Stella) (CTO @ Fugue). Page: https://www.conf42.com/Cloud_Native_2021_Josh_Stella_security_iam
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Josh Stella](https://www.conf42.com/speaker_Josh_Stella) (CTO @ Fugue), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Josh_Stella_security_iam
 
 Video: https://www.youtube.com/watch?v=fBI8nWRuPkg
 
@@ -35,6 +35,10 @@ In this talk, Fugue co-founder and CEO,  Josh Stella digs into how AWS IAM works
 - IAM isn't the only place we can put allowances and denials. In fact, it interacts with things like s three bucket policies. There are a million ways to do security well in AWS. There is no one right way.
 
 -  AWS, we're were talking and you've got my contact info now so thanks for attending, and good luck on your secure AWS. You've got the mental model, you got the piece parts. You can do it.
+
+## How to cite this talk
+
+Josh Stella, "Locking Down the Security of IAM", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Josh_Stella_security_iam
 
 ## Transcript
 

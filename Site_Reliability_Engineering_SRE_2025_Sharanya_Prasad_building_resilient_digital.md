@@ -1,12 +1,16 @@
 # Building Resilient Digital Infrastructures: Integrating Networking and Security for Agile, Secure Operations
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sharanya Prasad](https://www.conf42.com/speaker_Sharanya_Prasad) (Senior Product Manager). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sharanya_Prasad_building_resilient_digital
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sharanya Prasad](https://www.conf42.com/speaker_Sharanya_Prasad) (Senior Product Manager), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sharanya_Prasad_building_resilient_digital
 
 Video: https://www.youtube.com/watch?v=ng47D7y57PQ
 
 ## Abstract
 
 Unlock the power of converging networking & security to build resilient infrastructures. Discover how SDN, SASE, & Zero Trust streamline operations, reduce risks, and accelerate incident response, empowering your organization to stay secure & innovative in a digital-first world!
+
+## How to cite this talk
+
+Sharanya Prasad, "Building Resilient Digital Infrastructures: Integrating Networking and Security for Agile, Secure Operations", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sharanya_Prasad_building_resilient_digital
 
 ## Transcript
 

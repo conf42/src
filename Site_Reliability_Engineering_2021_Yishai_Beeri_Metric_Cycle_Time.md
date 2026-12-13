@@ -1,6 +1,6 @@
 # One Metric to Rule them All: Cycle Time
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Yishai Beeri](https://www.conf42.com/speaker_Yishai_Beeri) (CTO @ LinearB). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Yishai_Beeri_Metric_Cycle_Time
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Yishai Beeri](https://www.conf42.com/speaker_Yishai_Beeri) (CTO @ LinearB), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Yishai_Beeri_Metric_Cycle_Time
 
 Video: https://www.youtube.com/watch?v=N0Z-QRaBz1s
 
@@ -26,6 +26,10 @@ If you can game this metric, then you will realize huge gains for your entire de
 - Modern teams strive to have streamlined deployment. By having shorter cycles, smaller pieces of work that start and finish more quickly instead of longer, you get better predictability. Some of the benefits that elite teams get when they really reduce cycle time consistently.
 
 - Leonard: Cycle time is a great measure to look at the dev process. It focuses on context switching on work in progress, on dead value in the code base. He shows how dev teams can slash down their cycle time by up to four x in a very short time. Leonard invites everyone listening to this to join our dev underrated community.
+
+## How to cite this talk
+
+Yishai Beeri, "One Metric to Rule them All: Cycle Time", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Yishai_Beeri_Metric_Cycle_Time
 
 ## Transcript
 

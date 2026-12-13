@@ -1,6 +1,6 @@
 # Building Slack Applications with Bolt.js
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Alba Rivas](https://www.conf42.com/speaker_Alba_Rivas) (Principal Developer Advocate @ Salesforce). Page: https://www.conf42.com/JavaScript_2022_Alba_Rivas_slack_applications_boltjs
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Alba Rivas](https://www.conf42.com/speaker_Alba_Rivas) (Principal Developer Advocate @ Salesforce), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Alba_Rivas_slack_applications_boltjs
 
 Video: https://www.youtube.com/watch?v=pEPhcoyV474
 
@@ -15,6 +15,10 @@ Video: https://www.youtube.com/watch?v=pEPhcoyV474
 - Last year Salesforce acquired Slack. Third party vendors or solo developers can create custom applications over Slack to extend that native functionality. Here we show you how to create a custom Slack app using Salesforce as the backend.
 
 - Code is divided into different folders depending on what it is used for. All the code for the app is available at this URL. If you want to try out more apps, you can go to this official Slack sample URL. You can also look at Slack's new development platform which is currently in beta.
+
+## How to cite this talk
+
+Alba Rivas, "Building Slack Applications with Bolt.js", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Alba_Rivas_slack_applications_boltjs
 
 ## Transcript
 

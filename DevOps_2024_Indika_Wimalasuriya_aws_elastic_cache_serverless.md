@@ -1,6 +1,6 @@
 # Maximizing Speed, Costs and UX with AWS ElastiCache Serverless
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Indika Wimalasuriya](https://www.conf42.com/speaker_Indika_Wimalasuriya) (Associate Director - Managed Services @ Virtusa). Page: https://www.conf42.com/DevOps_2024_Indika_Wimalasuriya_aws_elastic_cache_serverless
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Indika Wimalasuriya](https://www.conf42.com/speaker_Indika_Wimalasuriya) (Associate Director - Managed Services @ Virtusa), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Indika_Wimalasuriya_aws_elastic_cache_serverless
 
 Video: https://www.youtube.com/watch?v=4PBB6X_f3X8
 
@@ -24,6 +24,10 @@ Solution: Amazon ElastiCache Serverless. Simplify operations, ensure high availa
 - One of the traps I feel like is over reliance on caching. The second one is not handling cash misses. The other important thing is security. You will have to figure out where. You'll have to implement security policies, processes and procedures.
 
 - Optimize your data with access patterns. You can reduce data transfer cost and improve all performance by focusing on the efficient serialization. Monitor and analyst continuously monitoring, understanding your cache hits, missed rates, latencies, response times. By following these four best practices you can get the more benefits the AWS elastic cache offering.
+
+## How to cite this talk
+
+Indika Wimalasuriya, "Maximizing Speed, Costs and UX with AWS ElastiCache Serverless", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Indika_Wimalasuriya_aws_elastic_cache_serverless
 
 ## Transcript
 

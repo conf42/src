@@ -1,6 +1,6 @@
 # Elephant in the Blameless War Room - Accountability
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Emily Arnott](https://www.conf42.com/speaker_Emily_Arnott) (Blog Content Writer @ Blameless) and [Christina Tan](https://www.conf42.com/speaker_Christina_Tan) (Strategy @ Blameless). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Emily_Arnott_Christina_Tan_elephant_in_the_room
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Emily Arnott](https://www.conf42.com/speaker_Emily_Arnott) (Blog Content Writer @ Blameless) and [Christina Tan](https://www.conf42.com/speaker_Christina_Tan) (Strategy @ Blameless), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Emily_Arnott_Christina_Tan_elephant_in_the_room
 
 Video: https://www.youtube.com/watch?v=uAsYYSGyx8c
 
@@ -30,6 +30,10 @@ How do you reconcile the ideals of blamelessness with a demand for blame? When i
 - When is it fair to hold someone accountable in the traditional sense where you are actually letting someone go? Have you accounted for all other contributing factors? This is a very distinct and separate process from incident resolution. This is performance management.
 
 - Twitter learned that accountability faces forward. Team that is accountable will take full ownership of improving reliability. There's no trade off between blameless culture and accountability. Leadership is critical in fostering a psychologically safe culture. It takes incredible empathy, stress tolerance and critical thinking to get blamelessness and accountability working together in harmony.
+
+## How to cite this talk
+
+Emily Arnott and Christina Tan, "Elephant in the Blameless War Room - Accountability", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Emily_Arnott_Christina_Tan_elephant_in_the_room
 
 ## Transcript
 

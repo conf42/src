@@ -1,6 +1,6 @@
 # Probabilistic Programming in Python
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Salman Saeed Khan](https://www.conf42.com/speaker_Salman_Saeed_Khan) (Associate Director @ Afiniti Europe Technologies). Page: https://www.conf42.com/Python_2024_Salman_Saeed_Khan_probabilistic_programming
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Salman Saeed Khan](https://www.conf42.com/speaker_Salman_Saeed_Khan) (Associate Director @ Afiniti Europe Technologies), February 29 2024. Page: https://www.conf42.com/Python_2024_Salman_Saeed_Khan_probabilistic_programming
 
 Video: https://www.youtube.com/watch?v=bH8XA9zIpwk
 
@@ -13,6 +13,10 @@ Unlock the power of probabilistic programming in Python with this presentation! 
 - Probabilistic programming addresses critical challenges in traditional machine learning and AI techniques. It enables us to embrace uncertainty, incorporate expert knowledge, and enhance transparency in the decision making. Finally, I will present the implementation of probabilistic models in Python.
 
 -  probabilistic programming is merely a programming framework for bayesian statistics. It inherently uncertainty within its parameters. The whole model architecture offers transparency and more explainable models. Here's a quick demo on implementing bayesian models in python.
+
+## How to cite this talk
+
+Salman Saeed Khan, "Probabilistic Programming in Python", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Salman_Saeed_Khan_probabilistic_programming
 
 ## Transcript
 

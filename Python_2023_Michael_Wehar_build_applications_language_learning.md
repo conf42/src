@@ -1,6 +1,6 @@
 # Using Python to Build Applications for Language Learning
 
-A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Michael Wehar](https://www.conf42.com/speaker_Michael_Wehar) (Professor @ Swarthmore College). Page: https://www.conf42.com/Python_2023_Michael_Wehar_build_applications_language_learning
+A talk at [Conf42 Python 2023](https://www.conf42.com/python2023) by [Michael Wehar](https://www.conf42.com/speaker_Michael_Wehar) (Professor @ Swarthmore College), March 9 2023. Page: https://www.conf42.com/Python_2023_Michael_Wehar_build_applications_language_learning
 
 Video: https://www.youtube.com/watch?v=shmYqKS7RcE
 
@@ -19,6 +19,10 @@ We demonstrate how Python developers can use API's to build applications and too
 - We post to about 30 different social media pages every hour across various social media platforms. We use some kind of API that allows us to interact with the social media platform. Right now, we're not actively using many Python based APIs to post to social media, but we have used some in the past.
 
 - Wath API enables Python developers to include the current word of the hour along with its definitions and translations within their APIs. You could incorporate this into your web apps or any type of application you have that's python based. It can be a great supplement that can help learners.
+
+## How to cite this talk
+
+Michael Wehar, "Using Python to Build Applications for Language Learning", Conf42 Python 2023, March 9 2023. https://www.conf42.com/Python_2023_Michael_Wehar_build_applications_language_learning
 
 ## Transcript
 

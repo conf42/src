@@ -1,6 +1,6 @@
 # The technology behind "The Best Country for observing the Northern Lights”
 
-A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Denys Makogon](https://www.conf42.com/speaker_Denys_Makogon) (Principal Software Developement @ Oracle). Page: https://www.conf42.com/Enterprise_Software_2021_Denys_Makogon_technology_the_best_country_for_observing_the_northern_lights
+A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Denys Makogon](https://www.conf42.com/speaker_Denys_Makogon) (Principal Software Developement @ Oracle), March 25 2021. Page: https://www.conf42.com/Enterprise_Software_2021_Denys_Makogon_technology_the_best_country_for_observing_the_northern_lights
 
 Video: https://www.youtube.com/watch?v=9r5_L0vpIPc
 
@@ -17,6 +17,10 @@ Having a background in data analysis, a bit of machine learning, I decided to so
 - The winning technology for me is yeah, Java for data science. One of the greatest things that happened to Java collection framework was the introduction of streams API. As long as the data can be effectively distributed with a parallel stream, the workload could be divided within a consumable amount of threads.
 
 - A new HTTP API framework. provides asynchronous and asynchronous request mechanics. Project loom will help to reduce the overhead of threads for an IO bone operation. Java has a lot to offer to data science and the data analysis. The ecosystem of Java is still growing.
+
+## How to cite this talk
+
+Denys Makogon, "The technology behind "The Best Country for observing the Northern Lights”", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Denys_Makogon_technology_the_best_country_for_observing_the_northern_lights
 
 ## Transcript
 

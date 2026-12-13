@@ -1,12 +1,16 @@
 # Cloud-Native AI for Fraud Prevention: Real-Time Risk Scoring with Machine Learning and Bayesian Networks
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Surendra Lakkaraju](https://www.conf42.com/speaker_Surendra_Lakkaraju) (Senior Software Development Engineer @ Amazon). Page: https://www.conf42.com/Cloud_Native_2025_Surendra_Lakkaraju_intelligence_protection_authentication
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Surendra Lakkaraju](https://www.conf42.com/speaker_Surendra_Lakkaraju) (Senior Software Development Engineer @ Amazon), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Surendra_Lakkaraju_intelligence_protection_authentication
 
 Video: https://www.youtube.com/watch?v=d4Nkmlfv9OQ
 
 ## Abstract
 
 Discover how cloud-native AI, real-time ML, and Bayesian networks slash fraud losses, boost accuracy to 95.2%, and cut false positives by 47%! Join us to explore scalable, AI-driven fraud prevention that keeps transactions fast & secure
+
+## How to cite this talk
+
+Surendra Lakkaraju, "Cloud-Native AI for Fraud Prevention: Real-Time Risk Scoring with Machine Learning and Bayesian Networks", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Surendra_Lakkaraju_intelligence_protection_authentication
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # From Fragmented Logs to Unified Insights: A Personal Journey in Scaling Observability
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Alok Ranjan](https://www.conf42.com/speaker_Alok_Ranjan) (Engineering Manager @ Dropbox). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Alok_Ranjan_fragmented_logs_unified
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Alok Ranjan](https://www.conf42.com/speaker_Alok_Ranjan) (Engineering Manager @ Dropbox), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Alok_Ranjan_fragmented_logs_unified
 
 Video: https://www.youtube.com/watch?v=IOgCtHvRwko
 
 ## Abstract
 
 At Dropbox, fragmented logs hindered clarity. I transformed observability with open-source tools, unifying container data. Join me for real-world lessons and personal insights on elevating DevOps culture and operational excellence.
+
+## How to cite this talk
+
+Alok Ranjan, "From Fragmented Logs to Unified Insights: A Personal Journey in Scaling Observability", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Alok_Ranjan_fragmented_logs_unified
 
 ## Transcript
 

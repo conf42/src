@@ -1,12 +1,16 @@
 # Building Resilient Asynchronous Commerce Systems: Observability Lessons from Event-Driven Architectures
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Anup Raja Sarabu](https://www.conf42.com/speaker_Anup_Raja_Sarabu) (Senior Technical Product Manager @ T-Mobile). Page: https://www.conf42.com/Observability_2025_Anup_Raja_Sarabu_asynchronous_eventdriven_commerce
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Anup Raja Sarabu](https://www.conf42.com/speaker_Anup_Raja_Sarabu) (Senior Technical Product Manager @ T-Mobile), June 5 2025. Page: https://www.conf42.com/Observability_2025_Anup_Raja_Sarabu_asynchronous_eventdriven_commerce
 
 Video: https://www.youtube.com/watch?v=7tAZrdT7vIU
 
 ## Abstract
 
 Discover how observability transforms asynchronous commerce platforms. Uncover the secrets to building resilient systems with event-driven insights. Learn to master asynchronous workflows, distributed tracing, and real-time diagnostics for reliable digital transactions.
+
+## How to cite this talk
+
+Anup Raja Sarabu, "Building Resilient Asynchronous Commerce Systems: Observability Lessons from Event-Driven Architectures", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Anup_Raja_Sarabu_asynchronous_eventdriven_commerce
 
 ## Transcript
 

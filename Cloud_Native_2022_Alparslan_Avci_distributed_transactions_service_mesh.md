@@ -1,6 +1,6 @@
 # Distributed Transactions in Service Mesh
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Alparslan Avci](https://www.conf42.com/speaker_Alparslan_Avci) (Software Developer @ Zapata Computing). Page: https://www.conf42.com/Cloud_Native_2022_Alparslan_Avci_distributed_transactions_service_mesh
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Alparslan Avci](https://www.conf42.com/speaker_Alparslan_Avci) (Software Developer @ Zapata Computing), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Alparslan_Avci_distributed_transactions_service_mesh
 
 Video: https://www.youtube.com/watch?v=cD08bviNSt0
 
@@ -17,6 +17,10 @@ In this talk, we will discuss distributed transaction methodologies, talk about 
 - Two phase commit and distributed sagas are two approaches to solving the dual right problem. The advantages of the two phase commit are consistency and read write isolation. The disadvantages are blocking and scalability. The first approach is choreography and the second is orchestration.
 
 - We will have user service and product service and banking microservices in these pods. We will have the envoy proxies provided by the istio service meshes. These filters will be communicating to our own application which will be calling propeller app. Propeller app will store the transaction information on a hazelcast cluster.
+
+## How to cite this talk
+
+Alparslan Avci, "Distributed Transactions in Service Mesh", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Alparslan_Avci_distributed_transactions_service_mesh
 
 ## Transcript
 

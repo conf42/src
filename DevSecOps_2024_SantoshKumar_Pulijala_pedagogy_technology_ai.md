@@ -1,12 +1,16 @@
 # The Intersection of Pedagogy and Technology: A Comprehensive Guide to Careers in Educational AI and Digitalization from a DevSecOps Perspective
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [SantoshKumar Pulijala](https://www.conf42.com/speaker_SantoshKumar_Pulijala) (Senior .Net Developer @ HCL Global Systems Inc). Page: https://www.conf42.com/DevSecOps_2024_SantoshKumar_Pulijala_pedagogy_technology_ai
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [SantoshKumar Pulijala](https://www.conf42.com/speaker_SantoshKumar_Pulijala) (Senior .Net Developer @ HCL Global Systems Inc), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_SantoshKumar_Pulijala_pedagogy_technology_ai
 
 Video: https://www.youtube.com/watch?v=WUQFfDR5jkk
 
 ## Abstract
 
 Unlock the future of education! Join us as we navigate the ethical landscape of AI-driven educational technologies. Discover how to balance innovation with privacy, equity, and accountability. Learn actionable strategies to create a transparent, secure environment.
+
+## How to cite this talk
+
+SantoshKumar Pulijala, "The Intersection of Pedagogy and Technology: A Comprehensive Guide to Careers in Educational AI and Digitalization from a DevSecOps Perspective", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_SantoshKumar_Pulijala_pedagogy_technology_ai
 
 ## Transcript
 

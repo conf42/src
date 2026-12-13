@@ -1,6 +1,6 @@
 # Managing Secrets with Confidence: A Comprehensive Guide to Using Hashicorp Vault in Kubernetes Clusters
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Alain Lompo](https://www.conf42.com/speaker_Alain_Lompo) (Software Developer @ ISO-GRUPPE). Page: https://www.conf42.com/Cloud_Native_2023_Alain_Lompo_managing_secrets_hashicorp_vault_kubernetes_clusters
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Alain Lompo](https://www.conf42.com/speaker_Alain_Lompo) (Software Developer @ ISO-GRUPPE), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Alain_Lompo_managing_secrets_hashicorp_vault_kubernetes_clusters
 
 Video: https://www.youtube.com/watch?v=K1IDN5J-qsM
 
@@ -21,6 +21,10 @@ Securely manage secrets in Kubernetes with Hashicorp Vault. Learn best practices
 - All right, now let's see a bit of world scenarios that we could use with Hashicorp vaults. One of them will be storing application secrets. Another could be integrating with Kubernetes service accounts. Lets see a simple demo of injecting secrets into a pod with hashicorp vault.
 
 - Hashicorp vault can also be used in the context of CI CD pipelines. It's used in combination with various other tools such as GiT, sealed secrets and Argo CD. I would say Hashicorp vaults is really a very interesting secret management platform.
+
+## How to cite this talk
+
+Alain Lompo, "Managing Secrets with Confidence: A Comprehensive Guide to Using Hashicorp Vault in Kubernetes Clusters", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Alain_Lompo_managing_secrets_hashicorp_vault_kubernetes_clusters
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Low-Code Meets Public Code: Automating with Minimal Engineering
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Anoosha Cherukuri](https://www.conf42.com/speaker_Anoosha_Cherukuri) (State of Tennessee). Page: https://www.conf42.com/MLOps_2025_Anoosha_Cherukuri_low_code_meets
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Anoosha Cherukuri](https://www.conf42.com/speaker_Anoosha_Cherukuri) (State of Tennessee), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Anoosha_Cherukuri_low_code_meets
 
 Video: https://www.youtube.com/watch?v=1olXcU-PWIQ
 
 ## Abstract
 
 Explore how low-code platforms can augment public sector systems—saving time, reducing costs, and delivering faster.
+
+## How to cite this talk
+
+Anoosha Cherukuri, "Low-Code Meets Public Code: Automating with Minimal Engineering", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Anoosha_Cherukuri_low_code_meets
 
 ## Transcript
 

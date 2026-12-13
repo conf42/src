@@ -1,6 +1,6 @@
 # How to prove the safety of your software
 
-A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Marco Verleun](https://www.conf42.com/speaker_Marco_Verleun) (Linux / DevOps / Kubernetes Engineer @ i-share). Page: https://www.conf42.com/Python_2024_Marco_Verleun_prove_safety_software
+A talk at [Conf42 Python 2024](https://www.conf42.com/python2024) by [Marco Verleun](https://www.conf42.com/speaker_Marco_Verleun) (Linux / DevOps / Kubernetes Engineer @ i-share), February 29 2024. Page: https://www.conf42.com/Python_2024_Marco_Verleun_prove_safety_software
 
 Video: https://www.youtube.com/watch?v=jWeOeN59n98
 
@@ -15,6 +15,10 @@ During shopping for food, consumers have the ability to learn what the contents 
 - We use S bombs to be in control of our software or to convince others that software is safe to use. A bill of material tells you what is inside, just like a food label does. Once you know which packages you've got, you can easily match it against the database of known vulnerabilities.
 
 - There are many tools listed here to generate s bombs. It's pretty easy to do, it's easy to integrate in pipelines. But keep in mind that there are many scanners, but there are not all good.
+
+## How to cite this talk
+
+Marco Verleun, "How to prove the safety of your software", Conf42 Python 2024, February 29 2024. https://www.conf42.com/Python_2024_Marco_Verleun_prove_safety_software
 
 ## Transcript
 

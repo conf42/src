@@ -1,12 +1,16 @@
 # Transforming Incident Management in Healthcare IT: Leveraging AI, Data Analytics, and Cloud Solutions
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [VijayaAshwin Jagadeesan](https://www.conf42.com/speaker_VijayaAshwin_Jagadeesan) (Technical Architect). Page: https://www.conf42.com/Incident_Management_2024_VijayaAshwin_Jagadeesan_48_healthcare_ai_cloud
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [VijayaAshwin Jagadeesan](https://www.conf42.com/speaker_VijayaAshwin_Jagadeesan) (Technical Architect), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_VijayaAshwin_Jagadeesan_48_healthcare_ai_cloud
 
 Video: https://www.youtube.com/watch?v=2ATQsXei_jg
 
 ## Abstract
 
 Discover how AI, predictive analytics, and cloud solutions are revolutionizing incident management in healthcare IT! This talk will show you how to prevent system failures, boost operational efficiency, and ensure secure, seamless care.
+
+## How to cite this talk
+
+VijayaAshwin Jagadeesan, "Transforming Incident Management in Healthcare IT: Leveraging AI, Data Analytics, and Cloud Solutions", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_VijayaAshwin_Jagadeesan_48_healthcare_ai_cloud
 
 ## Transcript
 

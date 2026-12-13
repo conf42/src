@@ -1,6 +1,6 @@
 # Data data everywhere, No time to think 🤔
 
-A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Aman Sharma](https://www.conf42.com/speaker_Aman_Sharma) (CoFounder & CTO @ twimbit). Page: https://www.conf42.com/Python_2022_Aman_Sharma_data_everywhere
+A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Aman Sharma](https://www.conf42.com/speaker_Aman_Sharma) (CoFounder & CTO @ twimbit), January 27 2022. Page: https://www.conf42.com/Python_2022_Aman_Sharma_data_everywhere
 
 Video: https://www.youtube.com/watch?v=o5R1TNhgkIs
 
@@ -46,6 +46,10 @@ After attending this talk, you would be able to think more clearly through the d
 - Next step. I think visualizations is also something that everybody in the team needs to be aware about how to use different charts and methods. The final step in doing all these things is dashboarding. Basically presenting your findings in a very organized manner and making it available for everybody.
 
 - Aman Sharma presents a presentation on how to use visualization to find insights out of data. This was not a code 101 or DIY that you might be expecting, but this was more around how to bring that exposure. If you really like the presentation, please let me know the feedback.
+
+## How to cite this talk
+
+Aman Sharma, "Data data everywhere, No time to think 🤔", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Aman_Sharma_data_everywhere
 
 ## Transcript
 

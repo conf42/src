@@ -1,12 +1,16 @@
 # LLM-Audited EHR Pipelines: 87% Accuracy with 70% Fewer Resources
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Manikesh Iruku](https://www.conf42.com/speaker_Manikesh_Iruku) (Business Intelligence Engineer @ Amazon). Page: https://www.conf42.com/Kube_Native_2025_Manikesh_Iruku_ehr_pipelines_accuracy
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Manikesh Iruku](https://www.conf42.com/speaker_Manikesh_Iruku) (Business Intelligence Engineer @ Amazon), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Manikesh_Iruku_ehr_pipelines_accuracy
 
 Video: https://www.youtube.com/watch?v=iOU9S51BoDQ
 
 ## Abstract
 
 Discover how a Kubernetes-native, LLM-powered auditing system revolutionized healthcare data integrity boosting error detection by 67%, slashing audit time by 80%, and saving $340K annually. Real-world results, cutting-edge AI, and practical tips you can deploy. Don’t miss this session!
+
+## How to cite this talk
+
+Manikesh Iruku, "LLM-Audited EHR Pipelines: 87% Accuracy with 70% Fewer Resources", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Manikesh_Iruku_ehr_pipelines_accuracy
 
 ## Transcript
 

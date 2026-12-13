@@ -1,6 +1,6 @@
 # Incident Response? Let's do science instead
 
-A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Ivan Merrill](https://www.conf42.com/speaker_Ivan_Merrill) (Head of Solutions Engineering @ Fiberplane). Page: https://www.conf42.com/Platform_Engineering_2023_Ivan_Merrill_incident_response_lets_do_science_instead
+A talk at [Conf42 Platform Engineering 2023](https://www.conf42.com/platform2023) by [Ivan Merrill](https://www.conf42.com/speaker_Ivan_Merrill) (Head of Solutions Engineering @ Fiberplane), September 7 2023. Page: https://www.conf42.com/Platform_Engineering_2023_Ivan_Merrill_incident_response_lets_do_science_instead
 
 Video: https://www.youtube.com/watch?v=cB03JhntZVc
 
@@ -26,6 +26,10 @@ This talk looks at a more scientific-based approach to incident decision making 
 - A more scientificbased scientific approach to how humans perform and document incident investigations can improve reliability. We can apply Karl Popper's theory of false viability to creating hypotheses within incidents. But transferring this experience is really, really hard in most cases in many companies.
 
 - Think of lots and lots of different hypotheses. Keep it high level, though, and don't go too deep. Try and disprove as many of these as possible. Simplest is often the most common. All practitioner acts are a gamble. But hopefully by introducing more scientific method, by recording our actions, we can reduce this gamble.
+
+## How to cite this talk
+
+Ivan Merrill, "Incident Response? Let's do science instead", Conf42 Platform Engineering 2023, September 7 2023. https://www.conf42.com/Platform_Engineering_2023_Ivan_Merrill_incident_response_lets_do_science_instead
 
 ## Transcript
 

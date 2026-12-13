@@ -1,6 +1,6 @@
 # Manage service reliability by managing risk
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Jaiprakash Pherwani](https://www.conf42.com/speaker_Jaiprakash_Pherwani) (Offerings Lead @ Tata Consultancy Services). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Jaiprakash_Pherwani_manage_service_risk
+A talk at [Conf42 Site Reliability Engineering (SRE) 2024](https://www.conf42.com/sre2024) by [Jaiprakash Pherwani](https://www.conf42.com/speaker_Jaiprakash_Pherwani) (Offerings Lead @ Tata Consultancy Services), May 9 2024. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Jaiprakash_Pherwani_manage_service_risk
 
 Video: https://www.youtube.com/watch?v=fLlI72gv-k0
 
@@ -17,6 +17,10 @@ Setting up Service Level Objectives (SLOs) is one of the foundational tasks of S
 - Risk cataloging is a very vital part of your SRE work. Chaos engineering could be a vital role. It can help identify blind spots. Use chaos and many such principles to refine and build risk catalog.
 
 - With this, I come to an end. Hope you enjoyed my talk and any questions or any queries, I'm always available. If there is anything which is needed or any contact needed, please feel free to reach out. Thank you.
+
+## How to cite this talk
+
+Jaiprakash Pherwani, "Manage service reliability by managing risk", Conf42 Site Reliability Engineering (SRE) 2024, May 9 2024. https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Jaiprakash_Pherwani_manage_service_risk
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Terraform for Secure Multi-Cloud DevSecOps: Automating Scalable Infrastructure as Code
 
-A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Perumalsamy Ravindran](https://www.conf42.com/speaker_Perumalsamy_Ravindran) (Staff Software Engineer). Page: https://www.conf42.com/DevSecOps_2026_Perumalsamy_Ravindran_terraform_multicloud_iac
+A talk at [Conf42 DevSecOps 2026](https://www.conf42.com/devsecops2026) by [Perumalsamy Ravindran](https://www.conf42.com/speaker_Perumalsamy_Ravindran) (Staff Software Engineer), October 1 2026. Page: https://www.conf42.com/DevSecOps_2026_Perumalsamy_Ravindran_terraform_multicloud_iac
 
 Video: https://www.youtube.com/watch?v=IS2iYa-rsKM
 
@@ -15,6 +15,10 @@ The presentation also examines practical security controls, including policy-as-
 Drawing on enterprise cloud implementations, the discussion shares lessons learned from designing resilient multi-cloud platforms, improving deployment consistency, strengthening operational governance, and simplifying large-scale infrastructure management. Additional focus is given to monitoring, automated drift detection, infrastructure testing, and operational observability to support continuous improvement throughout the infrastructure lifecycle.
 
 Attendees will leave with practical patterns, implementation guidance, and operational insights for building secure, automated multi-cloud platforms that strengthen DevSecOps practices while accelerating software delivery and improving long-term infrastructure reliability.
+
+## How to cite this talk
+
+Perumalsamy Ravindran, "Terraform for Secure Multi-Cloud DevSecOps: Automating Scalable Infrastructure as Code", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Perumalsamy_Ravindran_terraform_multicloud_iac
 
 ## Transcript
 

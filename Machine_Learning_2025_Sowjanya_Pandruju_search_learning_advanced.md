@@ -1,12 +1,16 @@
 # Machine Learning for Advanced AI Search
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sowjanya Pandruju](https://www.conf42.com/speaker_Sowjanya_Pandruju) (AWS). Page: https://www.conf42.com/Machine_Learning_2025_Sowjanya_Pandruju_search_learning_advanced
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Sowjanya Pandruju](https://www.conf42.com/speaker_Sowjanya_Pandruju) (AWS), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Sowjanya_Pandruju_search_learning_advanced
 
 Video: https://www.youtube.com/watch?v=e_TkrXLQBhc
 
 ## Abstract
 
 This session explores the use of generative AI to build a product catalog similarity search solution with machine learning and PostgreSQL vector databases. Learn how to leverage AWS services to create powerful search solutions that enhance user experiences and drive better results across industries.
+
+## How to cite this talk
+
+Sowjanya Pandruju, "Machine Learning for Advanced AI Search", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Sowjanya_Pandruju_search_learning_advanced
 
 ## Transcript
 

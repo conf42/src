@@ -1,12 +1,16 @@
 # Mobile Application Security Assessments Automation with MobSF and Jenkins pipeline
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Sheshananda Reddy Kandula](https://www.conf42.com/speaker_Sheshananda_Reddy_Kandula) (Senior Security Engineer @ Adobe). Page: https://www.conf42.com/DevOps_2025_Sheshananda_Reddy_Kandula_mobile_security_automation
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Sheshananda Reddy Kandula](https://www.conf42.com/speaker_Sheshananda_Reddy_Kandula) (Senior Security Engineer @ Adobe), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Sheshananda_Reddy_Kandula_mobile_security_automation
 
 Video: https://www.youtube.com/watch?v=_-lzjTcFi0M
 
 ## Abstract
 
 With mobile app usage and attacks on the rise, automating Mobile AppSec is essential. MobSF, a powerful security platform for Android and iOS, integrates seamlessly with Jenkins pipelines to automate security assessments. This ensures consistent, efficient testing, strengthen app security at scale.
+
+## How to cite this talk
+
+Sheshananda Reddy Kandula, "Mobile Application Security Assessments Automation with MobSF and Jenkins pipeline", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Sheshananda_Reddy_Kandula_mobile_security_automation
 
 ## Transcript
 

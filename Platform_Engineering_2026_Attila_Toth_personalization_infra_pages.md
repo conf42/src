@@ -1,6 +1,6 @@
 # The hidden infra behind "For You" pages: Real-time AI personalization
 
-A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Attila Toth](https://www.conf42.com/speaker_Attila_Toth) (Senior Developer Educator @ ScyllaDB). Page: https://www.conf42.com/Platform_Engineering_2026_Attila_Toth_personalization_infra_pages
+A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Attila Toth](https://www.conf42.com/speaker_Attila_Toth) (Senior Developer Educator @ ScyllaDB), November 5 2026. Page: https://www.conf42.com/Platform_Engineering_2026_Attila_Toth_personalization_infra_pages
 
 Video: https://www.youtube.com/watch?v=KCmFRH9CVwo
 
@@ -18,6 +18,10 @@ In this talk, we cover the underlying systems that power these user facing recom
 - Meeting strict SLAs (p90, p95, p99, etc)
 
 By the end, attendees will learn how to design AI infrastructure that serves fresh features in milliseconds. They will also see real data models, latency numbers, and cost trade-offs from three production systems.
+
+## How to cite this talk
+
+Attila Toth, "The hidden infra behind "For You" pages: Real-time AI personalization", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Attila_Toth_personalization_infra_pages
 
 ## Transcript
 

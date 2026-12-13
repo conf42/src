@@ -1,6 +1,6 @@
 # Optimizing Observability with OpenTelemetry Collector for Budget-Friendly Insights
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Bruno Ferreira](https://www.conf42.com/speaker_Bruno_Ferreira) (Senior DevOps Engineer @ TheyDo). Page: https://www.conf42.com/DevOps_2024_Bruno_Ferreira_observability_opentelemetry_collector
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Bruno Ferreira](https://www.conf42.com/speaker_Bruno_Ferreira) (Senior DevOps Engineer @ TheyDo), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Bruno_Ferreira_observability_opentelemetry_collector
 
 Video: https://www.youtube.com/watch?v=AbnD9lsHStU
 
@@ -13,6 +13,10 @@ Explore OpenTelemetry Collector's practical implementation for enhanced observab
 - Brunfre: In this talk I will tell you about optimizing observability using the Opentelemetry collector for budget friendly Insights. He says the first tip is to be careful with the auto instrumentation. Brunfre: Do we really need all this data? And the answer is probably not.
 
 - You can have multiple tail samplers. You want first the traces with high latency and errors, and then sample. traces with specific attributes. The other 99% of the time won't be interesting for you, and you can either discard them or execute some random sampling.
+
+## How to cite this talk
+
+Bruno Ferreira, "Optimizing Observability with OpenTelemetry Collector for Budget-Friendly Insights", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Bruno_Ferreira_observability_opentelemetry_collector
 
 ## Transcript
 

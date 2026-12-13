@@ -1,12 +1,16 @@
 # Revolutionizing AI Deployment: Harnessing Edge Computing & TinyML for Autonomous IoT Solutions
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Pradeep Kumar Vattumilli](https://www.conf42.com/speaker_Pradeep_Kumar_Vattumilli) (Principal Data Engineer). Page: https://www.conf42.com/Golang_2025_Pradeep_Kumar_Vattumilli_edge_tinyml_ai
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Pradeep Kumar Vattumilli](https://www.conf42.com/speaker_Pradeep_Kumar_Vattumilli) (Principal Data Engineer), April 3 2025. Page: https://www.conf42.com/Golang_2025_Pradeep_Kumar_Vattumilli_edge_tinyml_ai
 
 Video: https://www.youtube.com/watch?v=uiGGq6Yz6Dw
 
 ## Abstract
 
 Unlock the future of AI with Edge Computing & TinyML! Ultra-low-power AI models (as small as 1mW) enable real-time decision-making, revolutionizing IoT. Discover how this game-changing combo boosts efficiency, slashes costs, and powers autonomous solutions across industries!
+
+## How to cite this talk
+
+Pradeep Kumar Vattumilli, "Revolutionizing AI Deployment: Harnessing Edge Computing & TinyML for Autonomous IoT Solutions", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Pradeep_Kumar_Vattumilli_edge_tinyml_ai
 
 ## Transcript
 

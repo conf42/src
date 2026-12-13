@@ -1,6 +1,6 @@
 # LMAO Helps During Outages
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Richard Lewis](https://www.conf42.com/speaker_Richard_Lewis) (Senior DevOps Consultant @ 3Cloud). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Richard_Lewis_lmao_outages
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Richard Lewis](https://www.conf42.com/speaker_Richard_Lewis) (Senior DevOps Consultant @ 3Cloud), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Richard_Lewis_lmao_outages
 
 Video: https://www.youtube.com/watch?v=cxMG6lfwjKo
 
@@ -13,6 +13,10 @@ This short fast pace talk is aimed towards those who might be on pager duty. Ric
 - Richard Lewis is a senior DevOps consultant with three cloud solutions. LMAO is an acronym for logs, Metrics, Alerts and an observability tool. Managing your alerts effectively requires certain things.
 
 - Having a playbook is one of those critical and key things, practicing for those outages. Having a playbook comes down to what you actually put in it. The practice of chaos engineering is something still being worked out.
+
+## How to cite this talk
+
+Richard Lewis, "LMAO Helps During Outages", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Richard_Lewis_lmao_outages
 
 ## Transcript
 

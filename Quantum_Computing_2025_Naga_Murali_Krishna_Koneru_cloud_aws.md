@@ -1,12 +1,16 @@
 # Quantum Computing Meets the Cloud: Harnessing AWS for the Next Computing Revolution
 
-A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Naga Murali Krishna Koneru](https://www.conf42.com/speaker_Naga_Murali_Krishna_Koneru) (Technical Architect @ Hexaware Technologies). Page: https://www.conf42.com/Quantum_Computing_2025_Naga_Murali_Krishna_Koneru_cloud_aws
+A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Naga Murali Krishna Koneru](https://www.conf42.com/speaker_Naga_Murali_Krishna_Koneru) (Technical Architect @ Hexaware Technologies), June 19 2025. Page: https://www.conf42.com/Quantum_Computing_2025_Naga_Murali_Krishna_Koneru_cloud_aws
 
 Video: https://www.youtube.com/watch?v=2t0g-I-vhBk
 
 ## Abstract
 
 Quantum computing is poised to transform industries by solving problems that are intractable for classical computers. With the advent of cloud-based quantum services like Amazon Braket, AWS is democratizing access to cutting-edge quantum hardware and hybrid quantum-classical solutions. This talk introduces the fundamentals of quantum computing, explores the unique challenges and opportunities it presents, and demonstrates how AWS is making quantum technology accessible for experimentation and real-world applications. Attendees will gain a clear understanding of quantum concepts, AWS’s quantum portfolio, and practical steps for getting started with quantum computing in the cloud.
+
+## How to cite this talk
+
+Naga Murali Krishna Koneru, "Quantum Computing Meets the Cloud: Harnessing AWS for the Next Computing Revolution", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Naga_Murali_Krishna_Koneru_cloud_aws
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Feature Flags as Incident Evidence: Safer AI-Assisted RCA Workflows
 
-A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Ishan Shah](https://www.conf42.com/speaker_Ishan_Shah) (Staff Software Engineer @ PayPal). Page: https://www.conf42.com/Feature_Flags_2026_Ishan_Shah_flags_incident_rca
+A talk at [Conf42 Feature Flags 2026](https://www.conf42.com/featureflags2026) by [Ishan Shah](https://www.conf42.com/speaker_Ishan_Shah) (Staff Software Engineer @ PayPal), October 15 2026. Page: https://www.conf42.com/Feature_Flags_2026_Ishan_Shah_flags_incident_rca
 
 Video: https://www.youtube.com/watch?v=gkSmIznZs9o
 
@@ -15,6 +15,10 @@ Beacon is a governed decision-control plane for AI-assisted incident response. I
 We will walk through the architecture patterns that make this boundary credible for teams that use feature flags as release controls, incident evidence, rollback candidates, and policy gates: typed evidence from metrics, logs, feature flags, Kubernetes context, and repository history; service-bounded retrieval for runbooks and architecture notes; confidence as a workflow signal rather than production authority; policy gates before action; and post-incident artifacts that preserve what the agent knew, what policy allowed, and who made the decision.
 
 Attendees will leave with a practical mental model for production-minded AI agents: evidence first, reasoning second, operator decision third, and an audit trail that survives the chat window.
+
+## How to cite this talk
+
+Ishan Shah, "Feature Flags as Incident Evidence: Safer AI-Assisted RCA Workflows", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Ishan_Shah_flags_incident_rca
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Using WebAssembly for in-database Machine Learning
 
-A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Akmal Chaudhri](https://www.conf42.com/speaker_Akmal_Chaudhri) (Senior Technical Evangelist @ SingleStore). Page: https://www.conf42.com/Machine_Learning_2023_Akmal_Chaudhri_webassembly_indatabase_ml
+A talk at [Conf42 Machine Learning 2023](https://www.conf42.com/ml2023) by [Akmal Chaudhri](https://www.conf42.com/speaker_Akmal_Chaudhri) (Senior Technical Evangelist @ SingleStore), May 18 2023. Page: https://www.conf42.com/Machine_Learning_2023_Akmal_Chaudhri_webassembly_indatabase_ml
 
 Video: https://www.youtube.com/watch?v=szdOtPWFuY4
 
@@ -19,6 +19,10 @@ Very few WebAssembly examples exist that show how to embed it within a database 
 - We're going to use a MySQl client to connect to single store and this is going to be running in the cloud. We're now ready to build the WASM module. And then obviously we need to deploy that into single storedb. Let's take a look at how that works.
 
 - Thank you very much for attending this session and for watching the video. If you'd like to contact me, please just send an email to team at and just mention my name. Have a great conference, enjoy the rest of your day.
+
+## How to cite this talk
+
+Akmal Chaudhri, "Using WebAssembly for in-database Machine Learning", Conf42 Machine Learning 2023, May 18 2023. https://www.conf42.com/Machine_Learning_2023_Akmal_Chaudhri_webassembly_indatabase_ml
 
 ## Transcript
 

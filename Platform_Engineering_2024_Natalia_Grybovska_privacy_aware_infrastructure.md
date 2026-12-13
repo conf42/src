@@ -1,12 +1,16 @@
 # Building Privacy Aware Infrastructure
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Natalia Grybovska](https://www.conf42.com/speaker_Natalia_Grybovska) (Software Engineer @ Meta). Page: https://www.conf42.com/Platform_Engineering_2024_Natalia_Grybovska_privacy_aware_infrastructure
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Natalia Grybovska](https://www.conf42.com/speaker_Natalia_Grybovska) (Software Engineer @ Meta), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Natalia_Grybovska_privacy_aware_infrastructure
 
 Video: https://www.youtube.com/watch?v=rmwSQnrS_-g
 
 ## Abstract
 
 Concepts of functional programming and performance optimization are my specialty when addressing challenges associated with big data. Let's connect to explore how I can help your organization build efficient data pipelines that drive business value.
+
+## How to cite this talk
+
+Natalia Grybovska, "Building Privacy Aware Infrastructure", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Natalia_Grybovska_privacy_aware_infrastructure
 
 ## Transcript
 

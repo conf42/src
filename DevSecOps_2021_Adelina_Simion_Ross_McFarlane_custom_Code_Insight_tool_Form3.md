@@ -1,6 +1,6 @@
 # Building our own custom Code Insight tool at Form3
 
-A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Adelina Simion](https://www.conf42.com/speaker_Adelina_Simion) (Technology Evangelist @ Form3) and [Ross McFarlane](https://www.conf42.com/speaker_Ross_McFarlane) (Technical Lead, Information Security @ Form3). Page: https://www.conf42.com/DevSecOps_2021_Adelina_Simion_Ross_McFarlane_custom_Code_Insight_tool_Form3
+A talk at [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021) by [Adelina Simion](https://www.conf42.com/speaker_Adelina_Simion) (Technology Evangelist @ Form3) and [Ross McFarlane](https://www.conf42.com/speaker_Ross_McFarlane) (Technical Lead, Information Security @ Form3), December 2 2021. Page: https://www.conf42.com/DevSecOps_2021_Adelina_Simion_Ross_McFarlane_custom_Code_Insight_tool_Form3
 
 Video: https://www.youtube.com/watch?v=UvOdp38QVMs
 
@@ -23,6 +23,10 @@ Join us to learn how we used Code Insight to scale and deliver faster than ever 
 - Form three has over 500 repositories in different languages such as terraform, GO, Java, Yaml. We needed a centralized source code scanning solution that could integrate well with development workflows. Code Insight project aims to address some of the problems that we were seeing with Sexcam.
 
 -  code insight is installed as a GitHub app on each of our repos. Even the quietest project has its code scanned every 24 hours. Centralizing the config keeps the honest people honest. And the infrastructure scales to meet our demands.
+
+## How to cite this talk
+
+Adelina Simion and Ross McFarlane, "Building our own custom Code Insight tool at Form3", Conf42 DevSecOps 2021, December 2 2021. https://www.conf42.com/DevSecOps_2021_Adelina_Simion_Ross_McFarlane_custom_Code_Insight_tool_Form3
 
 ## Transcript
 

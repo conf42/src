@@ -1,6 +1,6 @@
 # The Need for Speed (in your CI/CD setup)
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Zan Markan](https://www.conf42.com/speaker_Zan_Markan) (Developer Advocate @ CircleCI). Page: https://www.conf42.com/Cloud_Native_2021_Zan_Markan_need_for_speed_cicd_setup
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Zan Markan](https://www.conf42.com/speaker_Zan_Markan) (Developer Advocate @ CircleCI), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Zan_Markan_need_for_speed_cicd_setup
 
 Video: https://www.youtube.com/watch?v=wPMr6j-Dav4
 
@@ -26,6 +26,10 @@ This talk will cover tips, tricks, and tools that help you speed up builds - fro
 - For us, first thing to increase horsepower is add more resources to your builds. Next thing to do is start thinking if you can go parallel. By that I mean speeding up all your work by running it in different streams. We can also utilize the cache to essentially deduplicate parts of our work.
 
 - What is the right build time for your team? Time to recovery tends to be more important than actual kind of build times. Your signal, your CI CD's cargo, if you will, is the most precious cargo. Please reach out to Zan Markan if you have any further questions.
+
+## How to cite this talk
+
+Zan Markan, "The Need for Speed (in your CI/CD setup)", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Zan_Markan_need_for_speed_cicd_setup
 
 ## Transcript
 

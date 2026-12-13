@@ -1,6 +1,6 @@
 # Cameras, CACs & Clocks: Enterprise IoT Security Sucks - A Story of Two Million Interrogated Devices
 
-A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Brian Contos](https://www.conf42.com/speaker_Brian_Contos) (CSO @ Phosphorus Cybersecurity). Page: https://www.conf42.com/Incident_Management_2022_Brian_Contos_cameras_cacs_clocks_enterprise_iot
+A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Brian Contos](https://www.conf42.com/speaker_Brian_Contos) (CSO @ Phosphorus Cybersecurity), September 29 2022. Page: https://www.conf42.com/Incident_Management_2022_Brian_Contos_cameras_cacs_clocks_enterprise_iot
 
 Video: https://www.youtube.com/watch?v=9zoTHH0Rx-k
 
@@ -51,6 +51,10 @@ Attendee takeaways:
 - In hardening, you might say, you know what, I only want to run wired. Now I get into credentials and certs. These enterprise XioT security platforms can talk to all these devices. You can be very fine grained in how you push it out.
 
 - Brian Contos: Organizations don't know what they have, so discovery is so important. The XioT problem is growing exponentially. It's a much larger footprint than traditional endpoint devices or cloud combined. There are solutions now. Take a look at your IoT environment.
+
+## How to cite this talk
+
+Brian Contos, "Cameras, CACs & Clocks: Enterprise IoT Security Sucks - A Story of Two Million Interrogated Devices", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Brian_Contos_cameras_cacs_clocks_enterprise_iot
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # One year of SRE failures
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Bart Enkelaar](https://www.conf42.com/speaker_Bart_Enkelaar) (Lead SRE @ bol.com). Page: https://www.conf42.com/Chaos_Engineering_2021_Bart_Enkelaar_sre_failures
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Bart Enkelaar](https://www.conf42.com/speaker_Bart_Enkelaar) (Lead SRE @ bol.com), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Bart_Enkelaar_sre_failures
 
 Video: https://www.youtube.com/watch?v=MjGRhsBfrUo
 
@@ -25,6 +25,10 @@ This is the story of a scrappy team of Site Reliability Engineers trying to shif
 - Bolcom's SRE team helps develop the tooling and the practices to enable all other teams to find this balance between reliability and innovation in the right way. SRE really is a way to get DevOps right.
 
 - So yeah, that doesn't come quickly and you really need to engage with all the levels of the organization. It's really important to celebrate your successes, otherwise you're not going to have the stamina to ride it out to actual success. Have lots of fun with 42 chaos engineering and I'm looking forward to any kind of questions.
+
+## How to cite this talk
+
+Bart Enkelaar, "One year of SRE failures", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Bart_Enkelaar_sre_failures
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # I Don't Trust AI Agents (And Neither Should You): Building Production-Ready Architectures
 
-A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Morgan Willis](https://www.conf42.com/speaker_Morgan_Willis) (Principal Cloud Technologist @ AWS). Page: https://www.conf42.com/AI_Agents_2026_Morgan_Willis_production_guardrails_trust
+A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Morgan Willis](https://www.conf42.com/speaker_Morgan_Willis) (Principal Cloud Technologist @ AWS), September 24 2026. Page: https://www.conf42.com/AI_Agents_2026_Morgan_Willis_production_guardrails_trust
 
 Video: https://www.youtube.com/watch?v=feClaurFkbo
 
@@ -17,6 +17,10 @@ You’ll also see how multi-agent architectures can be designed so agents steer 
 We'll walk through a reference architecture that combines these layers, and you'll learn how each layer can catch failures.
 
 You should have basic familiarity with LLMs and AI agents. You'll leave with architecture patterns you can adapt and a clearer picture of what can go wrong and how to address common issues with AI agent trust and reliability.
+
+## How to cite this talk
+
+Morgan Willis, "I Don't Trust AI Agents (And Neither Should You): Building Production-Ready Architectures", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Morgan_Willis_production_guardrails_trust
 
 ## Transcript
 

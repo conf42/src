@@ -1,12 +1,16 @@
 # Doing more with Cloud API's
 
-A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Jason Lester](https://www.conf42.com/speaker_Jason_Lester) (Managing Architect @ Capgemini UK Ltd). Page: https://www.conf42.com/Remix_2026_Jason_Lester_productivity_teams_efficiency
+A talk at [Conf42 Remix 2026](https://www.conf42.com/remix2026) by [Jason Lester](https://www.conf42.com/speaker_Jason_Lester) (Managing Architect @ Capgemini UK Ltd), August 20 2026. Page: https://www.conf42.com/Remix_2026_Jason_Lester_productivity_teams_efficiency
 
 Video: https://www.youtube.com/watch?v=fWx5r87dHcA
 
 ## Abstract
 
 All the major Cloud vendors provide customers with a rich api based capability to manage your environment. In many cases these apis provide more functionality than is available through the Web console, but less easy to use. By extracting api output and loading into a database this allows you to perform complex analysis on that data, and build applications to enhance your Cloud experience
+
+## How to cite this talk
+
+Jason Lester, "Doing more with Cloud API's", Conf42 Remix 2026, August 20 2026. https://www.conf42.com/Remix_2026_Jason_Lester_productivity_teams_efficiency
 
 ## Transcript
 

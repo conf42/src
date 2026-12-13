@@ -1,6 +1,6 @@
 # Building Kubernetes apps? How about removing YAML and writing Go code instead!
 
-A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Abhishek Gupta](https://www.conf42.com/speaker_Abhishek_Gupta) (Principal Developer Advocate @ AWS). Page: https://www.conf42.com/Kube_Native_2022_Abhishek_Gupta_building_apps_removing_yaml_writing_go_code
+A talk at [Conf42 Kube Native 2022](https://www.conf42.com/kubenative2022) by [Abhishek Gupta](https://www.conf42.com/speaker_Abhishek_Gupta) (Principal Developer Advocate @ AWS), October 20 2022. Page: https://www.conf42.com/Kube_Native_2022_Abhishek_Gupta_building_apps_removing_yaml_writing_go_code
 
 Video: https://www.youtube.com/watch?v=Ytvb-vili9I
 
@@ -34,6 +34,10 @@ The attendees can expect to walk away with:
 - CDK plus provides a much better developer experience in terms of a very natural and intuitive API. What you saw here is actually a code first approach using the programming languages we are familiar with. If you want to learn more, there are lots of resources you can refer to. I've actually been writing up a series of blog posts.
 
 - One last thing before I let you go, I would really really appreciate it if you can provide your feedback. We really want to hear from you how your experience was and we always look for ways to improve. All you need to do is scan this QR code or go directly to this URL.
+
+## How to cite this talk
+
+Abhishek Gupta, "Building Kubernetes apps? How about removing YAML and writing Go code instead!", Conf42 Kube Native 2022, October 20 2022. https://www.conf42.com/Kube_Native_2022_Abhishek_Gupta_building_apps_removing_yaml_writing_go_code
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Golang-Powered Retail Distribution: Transforming Supply Chains Through Cloud-Native Innovation
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Srinivas Ankam](https://www.conf42.com/speaker_Srinivas_Ankam) (Cloud5 Solutions). Page: https://www.conf42.com/Golang_2025_Srinivas_Ankam_retail_distribution_supply
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Srinivas Ankam](https://www.conf42.com/speaker_Srinivas_Ankam) (Cloud5 Solutions), April 3 2025. Page: https://www.conf42.com/Golang_2025_Srinivas_Ankam_retail_distribution_supply
 
 Video: https://www.youtube.com/watch?v=iRUieuj-y0U
 
 ## Abstract
 
 Discover how Go-powered microservices are transforming retail supply chains! Learn practical patterns for building high-performance, sustainable systems using Golang, cloud-native architectures, and open source tools that deliver measurable business impact while slashing carbon emissions.
+
+## How to cite this talk
+
+Srinivas Ankam, "Golang-Powered Retail Distribution: Transforming Supply Chains Through Cloud-Native Innovation", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Srinivas_Ankam_retail_distribution_supply
 
 ## Transcript
 

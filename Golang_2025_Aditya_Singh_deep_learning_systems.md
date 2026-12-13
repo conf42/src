@@ -1,12 +1,16 @@
 # Evolving Architectures in Distributed Deep Learning: From Parameter Servers to ZeRO Systems
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Aditya Singh](https://www.conf42.com/speaker_Aditya_Singh) (MS in Computer Science @ UW - Madison). Page: https://www.conf42.com/Golang_2025_Aditya_Singh_deep_learning_systems
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Aditya Singh](https://www.conf42.com/speaker_Aditya_Singh) (MS in Computer Science @ UW - Madison), April 3 2025. Page: https://www.conf42.com/Golang_2025_Aditya_Singh_deep_learning_systems
 
 Video: https://www.youtube.com/watch?v=xmhfoVd3pww
 
 ## Abstract
 
 Discover the future of AI! Dive into the evolution of distributed training, from parameter servers to ZeRO systems. Explore how innovations like Ring-AllReduce, ZeRO optimizations, and advanced algorithms are transforming scalability, efficiency, and speed for massive AI models!
+
+## How to cite this talk
+
+Aditya Singh, "Evolving Architectures in Distributed Deep Learning: From Parameter Servers to ZeRO Systems", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Aditya_Singh_deep_learning_systems
 
 ## Transcript
 

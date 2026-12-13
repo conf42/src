@@ -1,6 +1,6 @@
 # AI-Driven Enterprise Intelligence: Enabling Real Time Decision Making in MLOps
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Terance Joseph Paulraj](https://www.conf42.com/speaker_Terance_Joseph_Paulraj) (Senior Data and BI Architect @ SQA CONCEPTS). Page: https://www.conf42.com/MLOps_2025_Terance_Joseph_Paulraj_code_configuration_building
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Terance Joseph Paulraj](https://www.conf42.com/speaker_Terance_Joseph_Paulraj) (Senior Data and BI Architect @ SQA CONCEPTS), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Terance_Joseph_Paulraj_code_configuration_building
 
 Video: https://www.youtube.com/watch?v=GJz2aMtP14s
 
@@ -13,6 +13,10 @@ The focus will be on how distributed data processing, machine learning models, r
 Another important theme is responsible AI. We will discuss the role of governance, bias detection, explainability methods, and compliance practices in ensuring that AI driven decision systems remain transparent and trustworthy. Ethical considerations are increasingly central to adoption, and we will examine approaches for balancing performance with fairness and accountability.
 
 Attendees will leave with a practical blueprint for building enterprise intelligence systems within their MLOps environments. This includes architectural considerations for cloud native infrastructure, strategies for machine learning integration, and methods for automating routine decisions while retaining human oversight where necessary. The session highlights how AI can move from fragmented pilots to cohesive, scalable platforms that improve agility, efficiency, and stakeholder confidence.
+
+## How to cite this talk
+
+Terance Joseph Paulraj, "AI-Driven Enterprise Intelligence: Enabling Real Time Decision Making in MLOps", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Terance_Joseph_Paulraj_code_configuration_building
 
 ## Transcript
 

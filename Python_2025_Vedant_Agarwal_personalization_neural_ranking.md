@@ -1,12 +1,16 @@
 # Mastering Real-Time Personalization: Innovations in Neural Ranking Architectures
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Vedant Agarwal](https://www.conf42.com/speaker_Vedant_Agarwal) (Senior Software Engineer - Machine Learning @ Walmart Global Tech). Page: https://www.conf42.com/Python_2025_Vedant_Agarwal_personalization_neural_ranking
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Vedant Agarwal](https://www.conf42.com/speaker_Vedant_Agarwal) (Senior Software Engineer - Machine Learning @ Walmart Global Tech), February 6 2025. Page: https://www.conf42.com/Python_2025_Vedant_Agarwal_personalization_neural_ranking
 
 Video: https://www.youtube.com/watch?v=ATKLVC9FncM
 
 ## Abstract
 
 Discover how cutting-edge neural ranking architectures are transforming real-time personalization! From embedding-based indexing to attention-driven insights, this talk unveils strategies to boost accuracy, cut latency, and skyrocket conversions—giving your business the edge it needs to thrive!
+
+## How to cite this talk
+
+Vedant Agarwal, "Mastering Real-Time Personalization: Innovations in Neural Ranking Architectures", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Vedant_Agarwal_personalization_neural_ranking
 
 ## Transcript
 

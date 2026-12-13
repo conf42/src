@@ -1,12 +1,16 @@
 # Prompting for Trust: Designing Transparent LLM Systems That Align With Human Judgment
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Raj Kommera](https://www.conf42.com/speaker_Raj_Kommera) (Senior Salesforce Developer @ University of Central Missouri). Page: https://www.conf42.com/Prompt_Engineering_2025_Raj_Kommera_trust_llm_judgment
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Raj Kommera](https://www.conf42.com/speaker_Raj_Kommera) (Senior Salesforce Developer @ University of Central Missouri), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Raj_Kommera_trust_llm_judgment
 
 Video: https://www.youtube.com/watch?v=BGFIkq3LaJA
 
 ## Abstract
 
 LLMs need more than clever prompts—they need trusted ones. Learn how to design prompt architectures that build transparency, context, and user confidence into every interaction. From attribution to audit trails, prompt for trust from the first token.
+
+## How to cite this talk
+
+Raj Kommera, "Prompting for Trust: Designing Transparent LLM Systems That Align With Human Judgment", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Raj_Kommera_trust_llm_judgment
 
 ## Transcript
 

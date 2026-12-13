@@ -1,6 +1,6 @@
 # Why Put Sec in DevOps – and How
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Greta Jocyte](https://www.conf42.com/speaker_Greta_Jocyte) (Senior Technical Program Manager @ Microsoft). Page: https://www.conf42.com/DevOps_2023_Greta_Jocyte_put_sec_in_devops
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Greta Jocyte](https://www.conf42.com/speaker_Greta_Jocyte) (Senior Technical Program Manager @ Microsoft), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Greta_Jocyte_put_sec_in_devops
 
 Video: https://www.youtube.com/watch?v=YX6xFsRLfo8
 
@@ -17,6 +17,10 @@ We often hear about how silos in organizations create issues and complexity arou
 - You should do threat modeling really whenever you're doing any major architectural changes. There are a ton of different frameworks out there that can help you go through the process of threat modeling. I highly recommend that you upskill at least one developers that is able to go through a threat modeling exercise.
 
 - The next thing I'd like to talk about is automation. There are different tools that you can use throughout your development processes to automate some of the security steps that you might need to take. Have you taken a look at your cloud provider security configuration?
+
+## How to cite this talk
+
+Greta Jocyte, "Why Put Sec in DevOps – and How", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Greta_Jocyte_put_sec_in_devops
 
 ## Transcript
 

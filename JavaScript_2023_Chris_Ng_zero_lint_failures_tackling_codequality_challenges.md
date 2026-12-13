@@ -1,6 +1,6 @@
 # Road to Zero Lint Failures: Tackling Code Quality Challenges at Scale
 
-A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Chris Ng](https://www.conf42.com/speaker_Chris_Ng) (Senior Staff Software Engineer @ LinkedIn). Page: https://www.conf42.com/JavaScript_2023_Chris_Ng_zero_lint_failures_tackling_codequality_challenges
+A talk at [Conf42 JavaScript 2023](https://www.conf42.com/js2023) by [Chris Ng](https://www.conf42.com/speaker_Chris_Ng) (Senior Staff Software Engineer @ LinkedIn), November 16 2023. Page: https://www.conf42.com/JavaScript_2023_Chris_Ng_zero_lint_failures_tackling_codequality_challenges
 
 Video: https://www.youtube.com/watch?v=MK9I0OVh90c
 
@@ -15,6 +15,10 @@ Lint rules improves developer productivity and minimizes errors. But what if you
 - All new rules must have existing failures resolved. Incentives, incentives, incentives. To get to zero in failures, everyone must chip in. Identify the owners, identify the errors, keep it up to date.
 
 - The road to zero lint failures took almost a year. The last 20% was really, really hard to get to zero. Sustainability is key. It's really important that it's not a chore.
+
+## How to cite this talk
+
+Chris Ng, "Road to Zero Lint Failures: Tackling Code Quality Challenges at Scale", Conf42 JavaScript 2023, November 16 2023. https://www.conf42.com/JavaScript_2023_Chris_Ng_zero_lint_failures_tackling_codequality_challenges
 
 ## Transcript
 

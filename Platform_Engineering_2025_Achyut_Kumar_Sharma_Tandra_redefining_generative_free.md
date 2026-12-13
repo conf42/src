@@ -1,12 +1,16 @@
 # Scalable, Code-Free ETL: How Generative AI is Redefining Data Integration
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Achyut Kumar Sharma Tandra](https://www.conf42.com/speaker_Achyut_Kumar_Sharma_Tandra) (Data Engineer @ Amazon). Page: https://www.conf42.com/Platform_Engineering_2025_Achyut_Kumar_Sharma_Tandra_redefining_generative_free
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Achyut Kumar Sharma Tandra](https://www.conf42.com/speaker_Achyut_Kumar_Sharma_Tandra) (Data Engineer @ Amazon), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Achyut_Kumar_Sharma_Tandra_redefining_generative_free
 
 Video: https://www.youtube.com/watch?v=e7lLh7kfmYI
 
 ## Abstract
 
 Unlock the future of data integration! Discover how Generative AI is revolutionizing ETL—eliminating code, accelerating pipelines, and empowering anyone to build data workflows with plain English. Say goodbye to bottlenecks and hello to agile, AI-powered data engineering.
+
+## How to cite this talk
+
+Achyut Kumar Sharma Tandra, "Scalable, Code-Free ETL: How Generative AI is Redefining Data Integration", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Achyut_Kumar_Sharma_Tandra_redefining_generative_free
 
 ## Transcript
 

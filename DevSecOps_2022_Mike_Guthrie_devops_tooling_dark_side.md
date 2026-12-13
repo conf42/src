@@ -1,6 +1,6 @@
 # Taking Your DevOps Tooling To The Dark Side
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Mike Guthrie](https://www.conf42.com/speaker_Mike_Guthrie) (Senior Devops Engineer @ NetFoundry). Page: https://www.conf42.com/DevSecOps_2022_Mike_Guthrie_devops_tooling_dark_side
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Mike Guthrie](https://www.conf42.com/speaker_Mike_Guthrie) (Senior Devops Engineer @ NetFoundry), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Mike_Guthrie_devops_tooling_dark_side
 
 Video: https://www.youtube.com/watch?v=T8UjctrFPAk
 
@@ -21,6 +21,10 @@ We support battle-hardened production applications every day. Learn how to prote
 - ZD allows controlled access between data centers. It's a massive step up from traditional networking or traditional VPN. The traffic is always encrypted from the source all the way to the destination. There's an SDK to create full end to end encryption from one application to another.
 
 - Netfoundry was challenged to try to dog food OpenZD and figure out how to use it internally. What he found was that it allowed him to step up his security game without introducing friction. And it really doesn't make the job harder.
+
+## How to cite this talk
+
+Mike Guthrie, "Taking Your DevOps Tooling To The Dark Side", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Mike_Guthrie_devops_tooling_dark_side
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Python as an OOP teaching tool in the Information Systems course at the State University of Minas Gerais (Brazil)
 
-A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Tiago Bacciotti Moreira](https://www.conf42.com/speaker_Tiago_Bacciotti_Moreira) (Professor of the Information Systems @ UEMG Ituiutaba Unit). Page: https://www.conf42.com/Python_2022_Tiago_Bacciotti_Moreira_oop_teaching_tool_in_the_Information_systems_course
+A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Tiago Bacciotti Moreira](https://www.conf42.com/speaker_Tiago_Bacciotti_Moreira) (Professor of the Information Systems @ UEMG Ituiutaba Unit), January 27 2022. Page: https://www.conf42.com/Python_2022_Tiago_Bacciotti_Moreira_oop_teaching_tool_in_the_Information_systems_course
 
 Video: https://www.youtube.com/watch?v=iCqvVAQnVwo
 
@@ -28,6 +28,10 @@ Lectures
 - A new survey shows academic performance as a possible source of evasion from the curses. To learn you need to effectively do and experiment. The teacher is still the central role in the teaching and learning process. Starting always started on a simple way and gradually increasing the challenge.
 
 - Chiago Baschi teaches object oriented programming at a Brazilian college. He uses tools and practices that are used in companies around the world. The classes were recorded and made available through YouTube channel. Students from other states also followed the project.
+
+## How to cite this talk
+
+Tiago Bacciotti Moreira, "Python as an OOP teaching tool in the Information Systems course at the State University of Minas Gerais (Brazil)", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Tiago_Bacciotti_Moreira_oop_teaching_tool_in_the_Information_systems_course
 
 ## Transcript
 

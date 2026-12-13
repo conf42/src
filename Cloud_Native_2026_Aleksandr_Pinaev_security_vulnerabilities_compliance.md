@@ -1,12 +1,16 @@
 # Cloud MCP Servers Under Fire: Security Risks, Vulnerability Patterns, and Practical Defenses
 
-A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Aleksandr Pinaev](https://www.conf42.com/speaker_Aleksandr_Pinaev) (Founder @ Swordfish Security). Page: https://www.conf42.com/Cloud_Native_2026_Aleksandr_Pinaev_security_vulnerabilities_compliance
+A talk at [Conf42 Cloud Native 2026](https://www.conf42.com/cloud2026) by [Aleksandr Pinaev](https://www.conf42.com/speaker_Aleksandr_Pinaev) (Founder @ Swordfish Security), April 23 2026. Page: https://www.conf42.com/Cloud_Native_2026_Aleksandr_Pinaev_security_vulnerabilities_compliance
 
 Video: https://www.youtube.com/watch?v=wqsypIAys7A
 
 ## Abstract
 
 As MCP servers become a new integration layer between AI systems, tools, and cloud services, they also create a new and often underestimated attack surface. Misplaced trust boundaries, excessive privileges, weak isolation, insecure tool exposure, and vulnerable connector logic can quickly turn MCP infrastructure into a high-impact security problem. In this talk, I will explore the main security risks associated with cloud-based MCP servers, propose a practical classification of vulnerability patterns, and show how these issues can affect real-world AI-enabled environments. I will also share actionable recommendations for building and operating MCP services more securely, including architecture choices, access control principles, validation strategies, and defensive monitoring approaches. The session is aimed at security engineers, cloud architects, AI platform teams, and anyone designing AI-connected cloud systems who wants to understand how to reduce risk before MCP becomes the next major blind spot.
+
+## How to cite this talk
+
+Aleksandr Pinaev, "Cloud MCP Servers Under Fire: Security Risks, Vulnerability Patterns, and Practical Defenses", Conf42 Cloud Native 2026, April 23 2026. https://www.conf42.com/Cloud_Native_2026_Aleksandr_Pinaev_security_vulnerabilities_compliance
 
 ## Transcript
 

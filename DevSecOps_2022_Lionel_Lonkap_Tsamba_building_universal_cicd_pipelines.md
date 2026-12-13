@@ -1,6 +1,6 @@
 # Building Universal CI/CD Pipelines
 
-A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Lionel Lonkap Tsamba](https://www.conf42.com/speaker_Lionel_Lonkap_Tsamba) (Senior DevOps & Cloud Engineer Consultant). Page: https://www.conf42.com/DevSecOps_2022_Lionel_Lonkap_Tsamba_building_universal_cicd_pipelines
+A talk at [Conf42 DevSecOps 2022](https://www.conf42.com/devsecops2022) by [Lionel Lonkap Tsamba](https://www.conf42.com/speaker_Lionel_Lonkap_Tsamba) (Senior DevOps & Cloud Engineer Consultant), December 1 2022. Page: https://www.conf42.com/DevSecOps_2022_Lionel_Lonkap_Tsamba_building_universal_cicd_pipelines
 
 Video: https://www.youtube.com/watch?v=86xI0DzmZWk
 
@@ -15,6 +15,10 @@ We are often tasked to create/maintain CI/CD pipelines which help streamline sof
 - As a DevOps engineer, we are often tasked to create CI CD pipelines. CI CD stands for continuous integration and continuous delivery. A universal CI CD pipeline will be built around a ubiquitous language that is semantically correct and that is platform agnostic.
 
 - Dagger could also replace in some part tasked managers, because everything is defined in your script as code. Make sure that if you choose to write your pipeline in dagger to use the right abstraction to not confuse newcomers. It's important to focus on semantics and less on technology and also that onboarding is also important.
+
+## How to cite this talk
+
+Lionel Lonkap Tsamba, "Building Universal CI/CD Pipelines", Conf42 DevSecOps 2022, December 1 2022. https://www.conf42.com/DevSecOps_2022_Lionel_Lonkap_Tsamba_building_universal_cicd_pipelines
 
 ## Transcript
 

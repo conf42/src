@@ -1,12 +1,16 @@
 # From Model to Production: Building Scalable MLOps Pipelines for Enterprise Systems
 
-A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Jimmy Katiyar](https://www.conf42.com/speaker_Jimmy_Katiyar) (Senior Product Manager @ SiriusXM). Page: https://www.conf42.com/MLOps_2025_Jimmy_Katiyar_model_production_building
+A talk at [Conf42 MLOps 2025](https://www.conf42.com/mlops2025) by [Jimmy Katiyar](https://www.conf42.com/speaker_Jimmy_Katiyar) (Senior Product Manager @ SiriusXM), September 18 2025. Page: https://www.conf42.com/MLOps_2025_Jimmy_Katiyar_model_production_building
 
 Video: https://www.youtube.com/watch?v=WLolfgNUN-c
 
 ## Abstract
 
 Transform your ML deployment chaos into production-ready systems! Learn battle-tested MLOps strategies from enterprise automation experience, covering pipeline design, monitoring, and scaling challenges that actually work in real-world environments.
+
+## How to cite this talk
+
+Jimmy Katiyar, "From Model to Production: Building Scalable MLOps Pipelines for Enterprise Systems", Conf42 MLOps 2025, September 18 2025. https://www.conf42.com/MLOps_2025_Jimmy_Katiyar_model_production_building
 
 ## Transcript
 

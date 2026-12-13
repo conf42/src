@@ -1,6 +1,6 @@
 # How to change culture, not just tools
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Christopher Harrison](https://www.conf42.com/speaker_Christopher_Harrison) (Senior Enterprise Advocate @ GitHub). Page: https://www.conf42.com/DevOps_2023_Christopher_Harrison_change_culture__not_just_tools
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Christopher Harrison](https://www.conf42.com/speaker_Christopher_Harrison) (Senior Enterprise Advocate @ GitHub), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Christopher_Harrison_change_culture__not_just_tools
 
 Video: https://www.youtube.com/watch?v=h_62AqF5OOA
 
@@ -19,6 +19,10 @@ The goal of this session is to talk through strategies for driving changes in cu
 - One big strategy that you can use is to start to form new teams. Diverse teams are inherently going to be more successful. If we're already making a big change, it's the perfect time to now start to implement additional changes.
 
 - Change, particularly when we're talking about cultural change, is bring to take time and there are going to be setbacks. What's going to bring about the change is defining those goals, defining the why, finding the right people to champion that.
+
+## How to cite this talk
+
+Christopher Harrison, "How to change culture, not just tools", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Christopher_Harrison_change_culture__not_just_tools
 
 ## Transcript
 

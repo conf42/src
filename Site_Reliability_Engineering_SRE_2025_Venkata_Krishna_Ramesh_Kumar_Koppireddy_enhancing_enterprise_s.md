@@ -1,12 +1,16 @@
 # Enhancing Enterprise Security with AI: A Strategic Framework for Automation and Threat Management
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Venkata Krishna Ramesh Kumar Koppireddy](https://www.conf42.com/speaker_Venkata_Krishna_Ramesh_Kumar_Koppireddy). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Venkata_Krishna_Ramesh_Kumar_Koppireddy_enhancing_enterprise_s
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Venkata Krishna Ramesh Kumar Koppireddy](https://www.conf42.com/speaker_Venkata_Krishna_Ramesh_Kumar_Koppireddy), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Venkata_Krishna_Ramesh_Kumar_Koppireddy_enhancing_enterprise_s
 
 Video: https://www.youtube.com/watch?v=U2RdHKTx8z4
 
 ## Abstract
 
 Unlock the future of cybersecurity with AI! Leverage automation, real-time threat detection, and proactive defense strategies to transform your security. Build resilient, efficient infrastructures that stay ahead of evolving threats. Secure your future today!
+
+## How to cite this talk
+
+Venkata Krishna Ramesh Kumar Koppireddy, "Enhancing Enterprise Security with AI: A Strategic Framework for Automation and Threat Management", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Venkata_Krishna_Ramesh_Kumar_Koppireddy_enhancing_enterprise_s
 
 ## Transcript
 

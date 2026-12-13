@@ -1,12 +1,16 @@
 # Transforming Data Security and Efficiency: The Strategic Shift to Cloud Database Systems
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Prashanth Reddy Kora](https://www.conf42.com/speaker_Prashanth_Reddy_Kora) (Cloud Database Engineer @ Centene Corporation). Page: https://www.conf42.com/DevSecOps_2024_Prashanth_Reddy_Kora_data_security_cloud
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Prashanth Reddy Kora](https://www.conf42.com/speaker_Prashanth_Reddy_Kora) (Cloud Database Engineer @ Centene Corporation), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Prashanth_Reddy_Kora_data_security_cloud
 
 Video: https://www.youtube.com/watch?v=gnfReOI5jTU
 
 ## Abstract
 
 Unlock the full potential of your data! Discover how cloud database systems are revolutionizing scalability, security, and cost-efficiency, delivering up to 300% performance gains and 40% cost savings. Join us to explore real-world wins and tackle challenges like migration and vendor lock-in.
+
+## How to cite this talk
+
+Prashanth Reddy Kora, "Transforming Data Security and Efficiency: The Strategic Shift to Cloud Database Systems", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Prashanth_Reddy_Kora_data_security_cloud
 
 ## Transcript
 

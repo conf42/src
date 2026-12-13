@@ -1,6 +1,6 @@
 # Building Automated Quality Gates into your CI pipelines
 
-A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Craig Risi](https://www.conf42.com/speaker_Craig_Risi) (QA Architect / Senior Manager @ REPL Group, Part of Accenture). Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Craig_Risi_automated_quality_gates_ci_pipelines
+A talk at [Conf42 Site Reliability Engineering 2023](https://www.conf42.com/sre2023) by [Craig Risi](https://www.conf42.com/speaker_Craig_Risi) (QA Architect / Senior Manager @ REPL Group, Part of Accenture), May 4 2023. Page: https://www.conf42.com/Site_Reliability_Engineering_2023_Craig_Risi_automated_quality_gates_ci_pipelines
 
 Video: https://www.youtube.com/watch?v=cBcmk1sn0vw
 
@@ -35,6 +35,10 @@ Letting your automated tests be the guardians for your quality success
 - If we don't have observability in our CI CD pipelines, we are losing out a lot of what value it can give us. The best thing to do is to take all the data, collect it from multiple sources and store it into a central location.
 
 - If we don't have some level of observability, we're not really understanding what's going on going on with our software. If you have that in place, you can start utilizing your quality gates to be able to build better software. I hope this talk has been helpful to many of you to start making changes in your software delivery process.
+
+## How to cite this talk
+
+Craig Risi, "Building Automated Quality Gates into your CI pipelines", Conf42 Site Reliability Engineering 2023, May 4 2023. https://www.conf42.com/Site_Reliability_Engineering_2023_Craig_Risi_automated_quality_gates_ci_pipelines
 
 ## Transcript
 

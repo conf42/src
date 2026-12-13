@@ -1,12 +1,16 @@
 # Innovative Approaches to Security: Micro-Segmentation's Impact on Cloud Environments
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Venkata Nedunoori](https://www.conf42.com/speaker_Venkata_Nedunoori) (Associate Director, Software Engineering @ dentsu international). Page: https://www.conf42.com/Cloud_Native_2025_Venkata_Nedunoori_security_segmentation_optimization
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Venkata Nedunoori](https://www.conf42.com/speaker_Venkata_Nedunoori) (Associate Director, Software Engineering @ dentsu international), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Venkata_Nedunoori_security_segmentation_optimization
 
 Video: https://www.youtube.com/watch?v=3v0pNOqp3Bg
 
 ## Abstract
 
 Step into the future of cybersecurity with the talk on "Innovative Approaches to Security: Micro-Segmentation's Impact on Cloud Environments"! Discover how micro-segmentation revolutionizes cloud security. Don't miss out on unlocking the secrets to safeguarding the cloud infrastructure!
+
+## How to cite this talk
+
+Venkata Nedunoori, "Innovative Approaches to Security: Micro-Segmentation's Impact on Cloud Environments", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Venkata_Nedunoori_security_segmentation_optimization
 
 ## Transcript
 

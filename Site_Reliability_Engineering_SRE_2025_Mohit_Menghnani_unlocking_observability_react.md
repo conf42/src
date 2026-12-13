@@ -1,12 +1,16 @@
 # Unlocking Observability with React & Node.js
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Mohit Menghnani](https://www.conf42.com/speaker_Mohit_Menghnani) (Staff Software Engineer @ Twilio). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Mohit_Menghnani_unlocking_observability_react
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Mohit Menghnani](https://www.conf42.com/speaker_Mohit_Menghnani) (Staff Software Engineer @ Twilio), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Mohit_Menghnani_unlocking_observability_react
 
 Video: https://www.youtube.com/watch?v=vvnI3mtHQVc
 
 ## Abstract
 
 This talk shares the secrets of observability with React and Node.js! We will discuss practical strategies for debugging, monitoring performance, and delivering seamless user experiences. The session will end with tips for reforming your dev workflow and ensuring your apps run flawlessly.
+
+## How to cite this talk
+
+Mohit Menghnani, "Unlocking Observability with React & Node.js", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Mohit_Menghnani_unlocking_observability_react
 
 ## Transcript
 

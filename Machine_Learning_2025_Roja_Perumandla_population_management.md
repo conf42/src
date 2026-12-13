@@ -1,6 +1,6 @@
 # Revolutionizing Healthcare Population Management: Using SMS Tech to Boost Engagement & Outcomes
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Roja Perumandla](https://www.conf42.com/speaker_Roja_Perumandla) (Director- Professional Services & Client Success @ ZeOmega). Page: https://www.conf42.com/Machine_Learning_2025_Roja_Perumandla_population_management
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Roja Perumandla](https://www.conf42.com/speaker_Roja_Perumandla) (Director- Professional Services & Client Success @ ZeOmega), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Roja_Perumandla_population_management
 
 Video: https://www.youtube.com/watch?v=0BHrAHnZ-jU
 
@@ -32,6 +32,10 @@ This scalable solution is pivotal for healthcare organizations transitioning to 
 - **47% improvement** in **care team utilization** - **41% increase** in **care plan adherence**
 ## Conclusion
 The SMS Member Engagement System sets the stage for future advancements in healthcare communication, delivering tangible benefits for both healthcare providers and patients. By streamlining workflows, improving patient outcomes, and supporting value-based care, this framework is a key enabler of more efficient and effective healthcare delivery.
+
+## How to cite this talk
+
+Roja Perumandla, "Revolutionizing Healthcare Population Management: Using SMS Tech to Boost Engagement & Outcomes", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Roja_Perumandla_population_management
 
 ## Transcript
 

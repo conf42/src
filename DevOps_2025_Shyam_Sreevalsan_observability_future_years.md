@@ -1,12 +1,16 @@
 # The future of Observability - the next 10 years
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Shyam Sreevalsan](https://www.conf42.com/speaker_Shyam_Sreevalsan) (Vice President - Strategy, Partnerships, Product @ Netdata). Page: https://www.conf42.com/DevOps_2025_Shyam_Sreevalsan_observability_future_years
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Shyam Sreevalsan](https://www.conf42.com/speaker_Shyam_Sreevalsan) (Vice President - Strategy, Partnerships, Product @ Netdata), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Shyam_Sreevalsan_observability_future_years
 
 Video: https://www.youtube.com/watch?v=8G1DBRCPces
 
 ## Abstract
 
 In the next decade, observability will transform through AI, real-time processing, and predictive analytics. This talk explores proactive monitoring, rapid troubleshooting, and deep system insights. Learn about AI-driven anomaly detection, open standards, and tackling distributed system complexities
+
+## How to cite this talk
+
+Shyam Sreevalsan, "The future of Observability - the next 10 years", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Shyam_Sreevalsan_observability_future_years
 
 ## Transcript
 

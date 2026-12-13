@@ -1,6 +1,6 @@
 # Breaking Into Blockchain Development with JavaScript
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Jay McCarthy](https://www.conf42.com/speaker_Jay_McCarthy) (CTO @ Reach Platform). Page: https://www.conf42.com/JavaScript_2021_Jay_McCarthy_Blockchain_Development
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Jay McCarthy](https://www.conf42.com/speaker_Jay_McCarthy) (CTO @ Reach Platform), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Jay_McCarthy_Blockchain_Development
 
 Video: https://www.youtube.com/watch?v=xawcd75C3M4
 
@@ -23,6 +23,10 @@ We've built the Reach library with JavaScript syntax so it's a linear move. You 
 - Blockchain programming is inherently dangerous. It exposes the entire database to control by arbitrary people on the outside world. The risk of writing the wrong program is higher because you can't update the program later. There are a wide variety of attacks and losses that have code about because programs fail to do this correctly.
 
 - Blockchains tend to be very quote, tribal. Reach is blockchain agnostic, which means that we allow you to go above the tribalism that tends to exist in the blockchain world. Reach provides automatic formal verification that makes it so that you won't make mistakes.
+
+## How to cite this talk
+
+Jay McCarthy, "Breaking Into Blockchain Development with JavaScript", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Jay_McCarthy_Blockchain_Development
 
 ## Transcript
 

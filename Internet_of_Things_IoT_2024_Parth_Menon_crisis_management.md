@@ -1,12 +1,16 @@
 # Building Solutions for Crisis Management: The Contact Tracing Journey at SAP Labs
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Parth Menon](https://www.conf42.com/speaker_Parth_Menon) (Software Engineer @ Meta). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Parth_Menon_crisis_management
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Parth Menon](https://www.conf42.com/speaker_Parth_Menon) (Software Engineer @ Meta), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Parth_Menon_crisis_management
 
 Video: https://www.youtube.com/watch?v=_49I2NJk5NA
 
 ## Abstract
 
 Whether you're an IoT developer, product manager, or technology strategist, this story will inspire new approaches to crisis management through technology.
+
+## How to cite this talk
+
+Parth Menon, "Building Solutions for Crisis Management: The Contact Tracing Journey at SAP Labs", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Parth_Menon_crisis_management
 
 ## Transcript
 

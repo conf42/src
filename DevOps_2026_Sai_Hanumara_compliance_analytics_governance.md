@@ -1,12 +1,16 @@
 # Cloud-Driven Compliance and Analytics for Scalable Provider Network Governance
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Sai Hanumara](https://www.conf42.com/speaker_Sai_Hanumara) (Lead SQL Developer @ L.A Care Health Plan). Page: https://www.conf42.com/DevOps_2026_Sai_Hanumara_compliance_analytics_governance
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Sai Hanumara](https://www.conf42.com/speaker_Sai_Hanumara) (Lead SQL Developer @ L.A Care Health Plan), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Sai_Hanumara_compliance_analytics_governance
 
 Video: https://www.youtube.com/watch?v=rq_Gxz_qCFk
 
 ## Abstract
 
 Discover how cloud-native compliance systems and analytics-driven DevOps pipelines can transform provider network governance, cutting costs, reducing audit risk, and boosting accuracy. Learn actionable strategies to build scalable, resilient health insurance systems.
+
+## How to cite this talk
+
+Sai Hanumara, "Cloud-Driven Compliance and Analytics for Scalable Provider Network Governance", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Sai_Hanumara_compliance_analytics_governance
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Embracing change: Policy-as-code for Kubernetes with OPA and Gatekeeper
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Ara Pulido](https://www.conf42.com/speaker_Ara_Pulido) (Developer Relations @ Datadog). Page: https://www.conf42.com/Cloud_Native_2021_Ara_Pulido_poilcyascode_kubernetes_opa_gatekeeper
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Ara Pulido](https://www.conf42.com/speaker_Ara_Pulido) (Developer Relations @ Datadog), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Ara_Pulido_poilcyascode_kubernetes_opa_gatekeeper
 
 Video: https://www.youtube.com/watch?v=l-3tBjuPv_I
 
@@ -25,6 +25,10 @@ In this talk we will demo Gatekeeper for Kubernetes environments. You’ll learn
 - In this demo, we are going to use some of these templates for the gatekeeper library. The reason why I'm doing this is because I wanted to show you again how easy is to reuse these things that are already coming out of the box. Let's see if everything is running here.
 
 - Gatekeeper uses two things to answer policy inquiry. It uses these policy in Rigo, but it also have the ability to have some data about that. So how am I able to in gatekeeper to add new data that is going to be used for that decision making? Let's go to the examples.
+
+## How to cite this talk
+
+Ara Pulido, "Embracing change: Policy-as-code for Kubernetes with OPA and Gatekeeper", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Ara_Pulido_poilcyascode_kubernetes_opa_gatekeeper
 
 ## Transcript
 

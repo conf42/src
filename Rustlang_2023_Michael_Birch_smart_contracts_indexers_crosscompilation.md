@@ -1,6 +1,6 @@
 # Turning smart contracts into indexers with cross-compilation in Rust
 
-A talk at [Conf42 Rustlang 2023](https://www.conf42.com/rustlang2023) by [Michael Birch](https://www.conf42.com/speaker_Michael_Birch) (Senior Software Engineer @ Aurora Labs). Page: https://www.conf42.com/Rustlang_2023_Michael_Birch_smart_contracts_indexers_crosscompilation
+A talk at [Conf42 Rustlang 2023](https://www.conf42.com/rustlang2023) by [Michael Birch](https://www.conf42.com/speaker_Michael_Birch) (Senior Software Engineer @ Aurora Labs), August 24 2023. Page: https://www.conf42.com/Rustlang_2023_Michael_Birch_smart_contracts_indexers_crosscompilation
 
 Video: https://www.youtube.com/watch?v=2keh5BniAes
 
@@ -19,6 +19,10 @@ In this talk I describe how functional programming patterns and conditional comp
 - Aurora is an ethereum scaling solution built on top of the near blockchain platform. Aurora claims to be compatible with many tools in the Ethereum ecosystem. All of the code is available on GitHub, it's all open source.
 
 - On most blockchains, calls to other contracts are synchronous, but on Nier, they are asynchronous. Rust can accomplish this using traits and type generics along with a little bit of conditional compilation. You can write business logic in a way that uses pure reusable code by abstracting away platform specific effects.
+
+## How to cite this talk
+
+Michael Birch, "Turning smart contracts into indexers with cross-compilation in Rust", Conf42 Rustlang 2023, August 24 2023. https://www.conf42.com/Rustlang_2023_Michael_Birch_smart_contracts_indexers_crosscompilation
 
 ## Transcript
 

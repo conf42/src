@@ -1,6 +1,6 @@
 # Event Streaming and Processing with Apache Pulsar
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Mary Grygleski](https://www.conf42.com/speaker_Mary_Grygleski) (Streaming Developer Advocate @ DataStax). Page: https://www.conf42.com/Cloud_Native_2022_Mary_Grygleski_event_streaming_processing_apache_pulsar
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Mary Grygleski](https://www.conf42.com/speaker_Mary_Grygleski) (Streaming Developer Advocate @ DataStax), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Mary_Grygleski_event_streaming_processing_apache_pulsar
 
 Video: https://www.youtube.com/watch?v=WU2RencI2vI
 
@@ -41,6 +41,10 @@ We’ll then take a look at Apache Pulsar which offers a very unique capability 
 - Pulsar provides lower latency and higher throughput. Flexible message processing model. Multi tenancy too. And basically it's good fit for bring use cases as well. Why is it better than kafka?
 
 - At Datastax we offer Astra streaming over here or lunar streams, right. Lunar streaming essentially is all free unless you want to purchase the enterprise support too. Please follow my Twitch stream every Wednesday at 02:00 p. m. Us central time. Follow me on Twitter and also my LinkedIn handle.
+
+## How to cite this talk
+
+Mary Grygleski, "Event Streaming and Processing with Apache Pulsar", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Mary_Grygleski_event_streaming_processing_apache_pulsar
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # AI-Powered Cloud Automation – How AI and ML are transforming cloud operations and resource management
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Rahul Amte](https://www.conf42.com/speaker_Rahul_Amte) (Senior Cloud Engineer @ Nivid Technologies). Page: https://www.conf42.com/Machine_Learning_2025_Rahul_Amte_automation_operations_cloud
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Rahul Amte](https://www.conf42.com/speaker_Rahul_Amte) (Senior Cloud Engineer @ Nivid Technologies), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Rahul_Amte_automation_operations_cloud
 
 Video: https://www.youtube.com/watch?v=_pQGVsutvJ0
 
 ## Abstract
 
 As cloud environments grow increasingly complex, organizations are leveraging AI and ML to automate infrastructure management, optimize resources, and enhance security.
+
+## How to cite this talk
+
+Rahul Amte, "AI-Powered Cloud Automation – How AI and ML are transforming cloud operations and resource management", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Rahul_Amte_automation_operations_cloud
 
 ## Transcript
 

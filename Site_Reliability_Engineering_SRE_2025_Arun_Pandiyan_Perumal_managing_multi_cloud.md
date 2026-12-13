@@ -1,12 +1,16 @@
 # Managing Multi-Cloud Complexity: How Effective SRE Can Reduce Operational Overhead and Improve Performance
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Arun Pandiyan Perumal](https://www.conf42.com/speaker_Arun_Pandiyan_Perumal) (Site Reliability Engineer @ Adobe). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Arun_Pandiyan_Perumal_managing_multi_cloud
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Arun Pandiyan Perumal](https://www.conf42.com/speaker_Arun_Pandiyan_Perumal) (Site Reliability Engineer @ Adobe), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Arun_Pandiyan_Perumal_managing_multi_cloud
 
 Video: https://www.youtube.com/watch?v=EZsB8OvgUNs
 
 ## Abstract
 
 Discover the keys to demystify multi-cloud complexity! Learn to explore how cutting-edge Site Reliability Engineering practices enhance system reliability, drastically reduce operational overhead, and achieve peak performance in multi-cloud infrastructures.
+
+## How to cite this talk
+
+Arun Pandiyan Perumal, "Managing Multi-Cloud Complexity: How Effective SRE Can Reduce Operational Overhead and Improve Performance", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Arun_Pandiyan_Perumal_managing_multi_cloud
 
 ## Transcript
 

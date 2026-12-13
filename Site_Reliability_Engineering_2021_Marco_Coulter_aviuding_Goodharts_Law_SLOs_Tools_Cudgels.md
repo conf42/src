@@ -1,6 +1,6 @@
 # Avoiding Goodhart's Law - Use SLO's as Tools Not Cudgels
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Marco Coulter](https://www.conf42.com/speaker_Marco_Coulter) (Technical Evangelist @ Tech-Whisperer.com). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Marco_Coulter_aviuding_Goodharts_Law_SLOs_Tools_Cudgels
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Marco Coulter](https://www.conf42.com/speaker_Marco_Coulter) (Technical Evangelist @ Tech-Whisperer.com), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Marco_Coulter_aviuding_Goodharts_Law_SLOs_Tools_Cudgels
 
 Video: https://www.youtube.com/watch?v=QviawstjmL8
 
@@ -31,6 +31,10 @@ This session takes Goodhart’s law from economic policy as a frame for reconsid
 -  negotiating is a key skill for any SRE. Preparing to engage is about gathering information. Also identify a facilitator. Facilitation is a very specific skill.
 
 - The negotiating meeting has a general flow, right? You have your warm up, and here you set the scope for the discussion, the application, the dimensions, the business value. Now it's time to schedule the meetings and get on with your negotiations.
+
+## How to cite this talk
+
+Marco Coulter, "Avoiding Goodhart's Law - Use SLO's as Tools Not Cudgels", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Marco_Coulter_aviuding_Goodharts_Law_SLOs_Tools_Cudgels
 
 ## Transcript
 

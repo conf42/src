@@ -1,6 +1,6 @@
 # Pushing Your Streaming Platform to the Limit
 
-A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Elad Leev](https://www.conf42.com/speaker_Elad_Leev) (Senior Data Platform Engineer @ Dojo). Page: https://www.conf42.com/Chaos_Engineering_2024_Elad_Leev_pushing_streaming_platform
+A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Elad Leev](https://www.conf42.com/speaker_Elad_Leev) (Senior Data Platform Engineer @ Dojo), February 15 2024. Page: https://www.conf42.com/Chaos_Engineering_2024_Elad_Leev_pushing_streaming_platform
 
 Video: https://www.youtube.com/watch?v=i5gjmRuBcgQ
 
@@ -17,6 +17,10 @@ Join us in this talk to learn the practical art of stress testing streaming plat
 - One of the best methods that I know of defining a system performance is the use method. It allows us to run benchmark on most of those common systems that we all use in a simple way. You can easily deploy OMB on every Kubernetes cluster or even deploy it outside of kubernetes.
 
 - The next bit is we have a unique opportunity to stress test our monitoring service and dashboards. Next, you might find the potential bottlenecks. If you run enough benchmark, like I said, different use cases, extreme cases, and so on, you can easily create some kind of system of recommendations.
+
+## How to cite this talk
+
+Elad Leev, "Pushing Your Streaming Platform to the Limit", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Elad_Leev_pushing_streaming_platform
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # The Art of Event Driven Observability with OpenTelemetry
 
-A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Henrik Rexed](https://www.conf42.com/speaker_Henrik_Rexed) (Cloud Native Advocate @ Dynatrace). Page: https://www.conf42.com/Observability_2023_Henrik_Rexed_event_driven_observability_opentelemetry
+A talk at [Conf42 Observability 2023](https://www.conf42.com/obs2023) by [Henrik Rexed](https://www.conf42.com/speaker_Henrik_Rexed) (Cloud Native Advocate @ Dynatrace), June 8 2023. Page: https://www.conf42.com/Observability_2023_Henrik_Rexed_event_driven_observability_opentelemetry
 
 Video: https://www.youtube.com/watch?v=IhV04iRGbks
 
@@ -25,6 +25,10 @@ The Open-Source community worked on a standard called OpenTelemetry. The project
 - Using spannings is great because at least it keep track properly on the consumers. But the major disadvantage that you lose is the connection between the consumer and the publisher. Depending on, on your implementation, you will have to decide if you need an end to end trace or the user of Spannings.
 
 - All right, so just a small teaser of the YouTube channel isn't observable. There's plenty of content covering opentelemetry and other observability framework or agents. By looking at it, it will help me to be more efficient in the way I'm producing new content. Thanks for watching, see you soon.
+
+## How to cite this talk
+
+Henrik Rexed, "The Art of Event Driven Observability with OpenTelemetry", Conf42 Observability 2023, June 8 2023. https://www.conf42.com/Observability_2023_Henrik_Rexed_event_driven_observability_opentelemetry
 
 ## Transcript
 

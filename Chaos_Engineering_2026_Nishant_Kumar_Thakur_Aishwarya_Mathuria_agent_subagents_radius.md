@@ -1,6 +1,6 @@
 # Break Your Own Agent: A Blast-Radius Experiment on 'Isolated' AI Subagents
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Nishant Kumar Thakur](https://www.conf42.com/speaker_Nishant_Kumar_Thakur) (Senior Computer Scientist @ Adobe) and [Aishwarya Mathuria](https://www.conf42.com/speaker_Aishwarya_Mathuria) (Computer Scientist @ Adobe). Page: https://www.conf42.com/Chaos_Engineering_2026_Nishant_Kumar_Thakur_Aishwarya_Mathuria_agent_subagents_radius
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Nishant Kumar Thakur](https://www.conf42.com/speaker_Nishant_Kumar_Thakur) (Senior Computer Scientist @ Adobe) and [Aishwarya Mathuria](https://www.conf42.com/speaker_Aishwarya_Mathuria) (Computer Scientist @ Adobe), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Nishant_Kumar_Thakur_Aishwarya_Mathuria_agent_subagents_radius
 
 Video: https://www.youtube.com/watch?v=b_QKXRKmXlU
 
@@ -25,6 +25,10 @@ The talk ends with three questions to ask about any "isolated" agent:
 - Is the boundary an OS, a VM, a container, or a proxy, or only a separate conversation?
 
 We also map the tool limit to the OWASP Agentic AI Top 10. It partly covers ASI02 (tool misuse) and does nothing for ASI03 (identity and privilege abuse).
+
+## How to cite this talk
+
+Nishant Kumar Thakur and Aishwarya Mathuria, "Break Your Own Agent: A Blast-Radius Experiment on 'Isolated' AI Subagents", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Nishant_Kumar_Thakur_Aishwarya_Mathuria_agent_subagents_radius
 
 ## Transcript
 

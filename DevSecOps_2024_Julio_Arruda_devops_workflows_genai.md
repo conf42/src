@@ -1,12 +1,16 @@
 # Improving DevOps workflows with GenAI
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Julio Arruda](https://www.conf42.com/speaker_Julio_Arruda) (Microsoft MVP / GitHub Star). Page: https://www.conf42.com/DevSecOps_2024_Julio_Arruda_devops_workflows_genai
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Julio Arruda](https://www.conf42.com/speaker_Julio_Arruda) (Microsoft MVP / GitHub Star), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Julio_Arruda_devops_workflows_genai
 
 Video: https://www.youtube.com/watch?v=l5gaCV80lIM
 
 ## Abstract
 
 GenAI is changing software development and DevOps life. In this call, I will show you how to use GenAI tools to empower your SDLC.
+
+## How to cite this talk
+
+Julio Arruda, "Improving DevOps workflows with GenAI", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Julio_Arruda_devops_workflows_genai
 
 ## Transcript
 

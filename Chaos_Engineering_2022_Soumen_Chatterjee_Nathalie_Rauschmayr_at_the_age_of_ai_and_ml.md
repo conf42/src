@@ -1,6 +1,6 @@
 # Chaos Engineering: At the age of AI and ML
 
-A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Soumen Chatterjee](https://www.conf42.com/speaker_Soumen_Chatterjee) (Partner Solution Architecture @ AWS) and [Nathalie Rauschmayr](https://www.conf42.com/speaker_Nathalie_Rauschmayr) (Senior Applied Scientist @ AWS). Page: https://www.conf42.com/Chaos_Engineering_2022_Soumen_Chatterjee_Nathalie_Rauschmayr_at_the_age_of_ai_and_ml
+A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Soumen Chatterjee](https://www.conf42.com/speaker_Soumen_Chatterjee) (Partner Solution Architecture @ AWS) and [Nathalie Rauschmayr](https://www.conf42.com/speaker_Nathalie_Rauschmayr) (Senior Applied Scientist @ AWS), March 10 2022. Page: https://www.conf42.com/Chaos_Engineering_2022_Soumen_Chatterjee_Nathalie_Rauschmayr_at_the_age_of_ai_and_ml
 
 Video: https://www.youtube.com/watch?v=NmpjMg62wuw
 
@@ -28,6 +28,10 @@ This session will guide you through building an approach of Chaos Engineering at
 - System design for detecting adversal inputs using Sagemaker model monitor and debugger. Every hour it will capture the layer representations that were recorded during the training. You can also use Amazon Sagemaker Studio to get some further insights.
 
 - We needed to build systems that embrace failures as a national occurrence. Let's build confident ML systems that withstand turbulent conditions and adversarial inputs every time it runs. And I would like to thank you all for your time today.
+
+## How to cite this talk
+
+Soumen Chatterjee and Nathalie Rauschmayr, "Chaos Engineering: At the age of AI and ML", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Soumen_Chatterjee_Nathalie_Rauschmayr_at_the_age_of_ai_and_ml
 
 ## Transcript
 

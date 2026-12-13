@@ -1,6 +1,6 @@
 # Building Voice AI for People Who Don’t Trust AI
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Pavel Shchekotov](https://www.conf42.com/speaker_Pavel_Shchekotov) (Co-Founder @ Denk Solutions). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Pavel_Shchekotov_voice_ai_trust
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Pavel Shchekotov](https://www.conf42.com/speaker_Pavel_Shchekotov) (Co-Founder @ Denk Solutions), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Pavel_Shchekotov_voice_ai_trust
 
 Video: https://www.youtube.com/watch?v=f2pBELR8CaI
 
@@ -15,6 +15,10 @@ The session focuses on designing conversational AI for audiences often ignored b
 Rather than treating the model itself as the main challenge, the talk explores the harder problem of building trust. Pavel shares practical lessons from deploying real-world voice agents, including conversation design, failure handling, latency expectations, speech interaction patterns, and why familiar interfaces like phone calls can dramatically lower adoption barriers.
 
 Attendees will leave with a grounded perspective on voice AI systems, along with practical ideas for building AI products that feel more accessible, trustworthy, and human for everyday users.
+
+## How to cite this talk
+
+Pavel Shchekotov, "Building Voice AI for People Who Don’t Trust AI", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Pavel_Shchekotov_voice_ai_trust
 
 ## Transcript
 

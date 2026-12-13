@@ -1,12 +1,16 @@
 # Securing AI-Driven Financial Operations: RAG & Agentic Systems at Scale
 
-A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Swamy Biru](https://www.conf42.com/speaker_Swamy_Biru) (Vice President Software Engineering @ JPMorganChase & Co). Page: https://www.conf42.com/DevSecOps_2025_Swamy_Biru_finance_rag_ai
+A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Swamy Biru](https://www.conf42.com/speaker_Swamy_Biru) (Vice President Software Engineering @ JPMorganChase & Co), December 4 2025. Page: https://www.conf42.com/DevSecOps_2025_Swamy_Biru_finance_rag_ai
 
 Video: https://www.youtube.com/watch?v=dgmWPi6218A
 
 ## Abstract
 
 Learn to secure AI-driven financial systems at massive scale. Covers DevSecOps patterns for RAG/LLM pipelines, real-time threat detection, and compliance automation achieving 40% efficiency gains with bulletproof security.
+
+## How to cite this talk
+
+Swamy Biru, "Securing AI-Driven Financial Operations: RAG & Agentic Systems at Scale", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Swamy_Biru_finance_rag_ai
 
 ## Transcript
 

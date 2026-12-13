@@ -1,12 +1,16 @@
 # SAP AI's Transformative Power: Technical Insights & Industry-Specific Applications
 
-A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Venkata Kalyan Chakravarthy Mandavilli](https://www.conf42.com/speaker_Venkata_Kalyan_Chakravarthy_Mandavilli) (SAP Project Manager @ Levi Strauss & Co.). Page: https://www.conf42.com/Quantum_Computing_2025_Venkata_Kalyan_Chakravarthy_Mandavilli_sap_ai_transformation
+A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Venkata Kalyan Chakravarthy Mandavilli](https://www.conf42.com/speaker_Venkata_Kalyan_Chakravarthy_Mandavilli) (SAP Project Manager @ Levi Strauss & Co.), June 19 2025. Page: https://www.conf42.com/Quantum_Computing_2025_Venkata_Kalyan_Chakravarthy_Mandavilli_sap_ai_transformation
 
 Video: https://www.youtube.com/watch?v=k2xCTw7bPA4
 
 ## Abstract
 
 Unlock the power of SAP AI to transform industries! Discover how AI-driven solutions in retail, healthcare, manufacturing, finance, and more are optimizing operations, reducing costs, and boosting productivity. Learn how SAP’s seamless, scalable AI innovations are reshaping the future of business!
+
+## How to cite this talk
+
+Venkata Kalyan Chakravarthy Mandavilli, "SAP AI's Transformative Power: Technical Insights & Industry-Specific Applications", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Venkata_Kalyan_Chakravarthy_Mandavilli_sap_ai_transformation
 
 ## Transcript
 

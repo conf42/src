@@ -1,12 +1,16 @@
 # Kube-Native AI Data Governance for Scalable Compliance in Modern Banking
 
-A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Ashish Dibouliya](https://www.conf42.com/speaker_Ashish_Dibouliya) (Managing Director – Data Architecture @ Webster Bank - USA). Page: https://www.conf42.com/Kube_Native_2025_Ashish_Dibouliya_banking_compliance_governance
+A talk at [Conf42 Kube Native 2025](https://www.conf42.com/kubenative2025) by [Ashish Dibouliya](https://www.conf42.com/speaker_Ashish_Dibouliya) (Managing Director – Data Architecture @ Webster Bank - USA), October 16 2025. Page: https://www.conf42.com/Kube_Native_2025_Ashish_Dibouliya_banking_compliance_governance
 
 Video: https://www.youtube.com/watch?v=bskB5_8MpWI
 
 ## Abstract
 
 Learn how a global bank slashed AI model delivery times by 30% with a cloud-native, Kubernetes-ready governance framework. From real-time drift detection to airtight compliance, discover how to scale AI responsibly without slowing innovation.
+
+## How to cite this talk
+
+Ashish Dibouliya, "Kube-Native AI Data Governance for Scalable Compliance in Modern Banking", Conf42 Kube Native 2025, October 16 2025. https://www.conf42.com/Kube_Native_2025_Ashish_Dibouliya_banking_compliance_governance
 
 ## Transcript
 

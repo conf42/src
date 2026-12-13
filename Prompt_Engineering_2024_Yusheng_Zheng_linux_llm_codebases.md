@@ -1,12 +1,16 @@
 # Can LLMs Understand the Linux Kernel? An LLM-Powered Approach to Understanding Large Codebases
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Yusheng Zheng](https://www.conf42.com/speaker_Yusheng_Zheng) (Founder @ eunomia-bpf). Page: https://www.conf42.com/Prompt_Engineering_2024_Yusheng_Zheng_linux_llm_codebases
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Yusheng Zheng](https://www.conf42.com/speaker_Yusheng_Zheng) (Founder @ eunomia-bpf), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Yusheng_Zheng_linux_llm_codebases
 
 Video: https://www.youtube.com/watch?v=mW0c_3KRAoQ
 
 ## Abstract
 
 Feel lost in massive codebases like the kernel? RAG and fine-tuning fall short on some questions. Since development is a social event, what if we could survey every developer about each commit? With Code-Survey, we treat AI as survey participants, turning unstructured data into actionable insights.
+
+## How to cite this talk
+
+Yusheng Zheng, "Can LLMs Understand the Linux Kernel? An LLM-Powered Approach to Understanding Large Codebases", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Yusheng_Zheng_linux_llm_codebases
 
 ## Transcript
 

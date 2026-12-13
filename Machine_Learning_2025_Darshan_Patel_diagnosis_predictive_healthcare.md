@@ -1,12 +1,16 @@
 # From Data to Diagnosis: Engineering AI-Powered Predictive Healthcare Systems
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Darshan Patel](https://www.conf42.com/speaker_Darshan_Patel) (Fairleigh Dickinson University). Page: https://www.conf42.com/Machine_Learning_2025_Darshan_Patel_diagnosis_predictive_healthcare
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Darshan Patel](https://www.conf42.com/speaker_Darshan_Patel) (Fairleigh Dickinson University), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Darshan_Patel_diagnosis_predictive_healthcare
 
 Video: https://www.youtube.com/watch?v=lJxnRw4T8pY
 
 ## Abstract
 
 Discover how our AI systems predict cardiac events days before symptoms appear, cutting emergency visits by 32% and saving millions. I'll reveal the exact data architecture that makes this possible and how we solved the explainability problem blocking clinical adoption.
+
+## How to cite this talk
+
+Darshan Patel, "From Data to Diagnosis: Engineering AI-Powered Predictive Healthcare Systems", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Darshan_Patel_diagnosis_predictive_healthcare
 
 ## Transcript
 

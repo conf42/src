@@ -1,6 +1,6 @@
 # Financial Network Analysis using Python
 
-A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Kalyan Prasad](https://www.conf42.com/speaker_Kalyan_Prasad) (Data Scientist & Analytics Manager @ Creative Crewz). Page: https://www.conf42.com/Python_2022_Kalyan_Prasad_financial_network_analysis
+A talk at [Conf42 Python 2022](https://www.conf42.com/python2022) by [Kalyan Prasad](https://www.conf42.com/speaker_Kalyan_Prasad) (Data Scientist & Analytics Manager @ Creative Crewz), January 27 2022. Page: https://www.conf42.com/Python_2022_Kalyan_Prasad_financial_network_analysis
 
 Video: https://www.youtube.com/watch?v=IpggeW9dO3A
 
@@ -60,6 +60,10 @@ I promise you; it is an interesting one!
 - Most of the asset classes are here are strongly correlated. The only thing which we are not able to figure out from this is which assets are similar to each other in terms of correlation to nodes. So we can improve this visual by taking a different layout approach. We can also use a minimum spanning tree to help us identify our goal.
 
 - In this talk we have seen how the history and graphs have been came to the picture. And we also understood why the power of Python graphs, why network X and why Python is so powerful for doing the complex network analysis. If you have any questions, feel free to ping me on the platform.
+
+## How to cite this talk
+
+Kalyan Prasad, "Financial Network Analysis using Python", Conf42 Python 2022, January 27 2022. https://www.conf42.com/Python_2022_Kalyan_Prasad_financial_network_analysis
 
 ## Transcript
 

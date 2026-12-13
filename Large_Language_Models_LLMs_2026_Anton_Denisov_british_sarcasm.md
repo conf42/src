@@ -1,6 +1,6 @@
 # Teaching and LLM to Catch British Sarcasm
 
-A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Anton Denisov](https://www.conf42.com/speaker_Anton_Denisov) (Revenue Growth @ Dwelly). Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Anton_Denisov_british_sarcasm
+A talk at [Conf42 Large Language Models (LLMs) 2026](https://www.conf42.com/llms2026) by [Anton Denisov](https://www.conf42.com/speaker_Anton_Denisov) (Revenue Growth @ Dwelly), June 18 2026. Page: https://www.conf42.com/Large_Language_Models_LLMs_2026_Anton_Denisov_british_sarcasm
 
 Video: https://www.youtube.com/watch?v=FTQTsFjrweY
 
@@ -11,6 +11,10 @@ Customer dissatisfaction is often expressed indirectly, especially in profession
 This talk covers the design and deployment of a sentiment analysis system that processes emails and phone conversations to identify dissatisfaction and churn risk. We'll explore the challenges of working with real-world communication, including ambiguous language, British politeness, incomplete data, and channel-specific behaviors.
 
 The session focuses on dataset design, labeling, prompt engineering, LLM-based classification, and the lessons learned from running the system in production.
+
+## How to cite this talk
+
+Anton Denisov, "Teaching and LLM to Catch British Sarcasm", Conf42 Large Language Models (LLMs) 2026, June 18 2026. https://www.conf42.com/Large_Language_Models_LLMs_2026_Anton_Denisov_british_sarcasm
 
 ## Transcript
 

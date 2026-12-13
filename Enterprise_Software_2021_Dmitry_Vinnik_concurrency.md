@@ -1,6 +1,6 @@
 # Back to the CompletableFuture: Concurrency in Action
 
-A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Dmitry Vinnik](https://www.conf42.com/speaker_Dmitry_Vinnik) (Developer Advocate @ Facebook). Page: https://www.conf42.com/Enterprise_Software_2021_Dmitry_Vinnik_concurrency
+A talk at [Conf42 Enterprise Software 2021](https://www.conf42.com/enterprise2021) by [Dmitry Vinnik](https://www.conf42.com/speaker_Dmitry_Vinnik) (Developer Advocate @ Facebook), March 25 2021. Page: https://www.conf42.com/Enterprise_Software_2021_Dmitry_Vinnik_concurrency
 
 Video: https://www.youtube.com/watch?v=it0Zo5QhlQk
 
@@ -29,6 +29,10 @@ With Threads and Runnables being the very first (and often last) things we used 
 -  completeable future gets you everything that future has, but now has additional interface implementation, which is completion stage. It allows you to transform, compose, chain, and combine basically anything that future had issues with. It's perfect for more intense concurrency.
 
 - Another example of Facebook open source library that I'll like to showcase really quickly is Litho. Litho is a great declarative framework for UI and Android. Think about designing for concurrency. Even if you're not ready for it, just continue learning.
+
+## How to cite this talk
+
+Dmitry Vinnik, "Back to the CompletableFuture: Concurrency in Action", Conf42 Enterprise Software 2021, March 25 2021. https://www.conf42.com/Enterprise_Software_2021_Dmitry_Vinnik_concurrency
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Monitoring is still the one thing nobody automated
 
-A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Eleftheria Batsou](https://www.conf42.com/speaker_Eleftheria_Batsou) (Developer Advocate @ UptimeRobot). Page: https://www.conf42.com/Platform_Engineering_2026_Eleftheria_Batsou_monitoring_automated_nobody
+A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Eleftheria Batsou](https://www.conf42.com/speaker_Eleftheria_Batsou) (Developer Advocate @ UptimeRobot), November 5 2026. Page: https://www.conf42.com/Platform_Engineering_2026_Eleftheria_Batsou_monitoring_automated_nobody
 
 Video: https://www.youtube.com/watch?v=0ZAasoB9Zjw
 
@@ -11,6 +11,10 @@ Your platform team automated the repo scaffold, the pipeline, the secrets, the i
 I work on monitoring, and this talk is about closing that gap from the command line. I'll walk through creating and managing monitors as part of a deploy rather than after it, what belongs in a template versus what genuinely varies per service, and the small operational details that bite you the first time, like which credentials have write permissions and which required flags people always forget. I'll also be honest about where a CLI is the wrong answer, and what monitoring you genuinely can't template because it depends on things your service doesn't own.
 
 Useful if you own a platform and want new services to arrive already being watched.
+
+## How to cite this talk
+
+Eleftheria Batsou, "Monitoring is still the one thing nobody automated", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Eleftheria_Batsou_monitoring_automated_nobody
 
 ## Transcript
 

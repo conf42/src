@@ -1,6 +1,6 @@
 # Athens to Algorithms: Zeno as a Tech Leader
 
-A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Andrew Murphy](https://www.conf42.com/speaker_Andrew_Murphy) (Founder @ Tech Leaders Launchpad). Page: https://www.conf42.com/DevOps_2024_Andrew_Murphy_athens__algorithms__zeno__tech_leader
+A talk at [Conf42 DevOps 2024](https://www.conf42.com/devops2024) by [Andrew Murphy](https://www.conf42.com/speaker_Andrew_Murphy) (Founder @ Tech Leaders Launchpad), January 25 2024. Page: https://www.conf42.com/DevOps_2024_Andrew_Murphy_athens__algorithms__zeno__tech_leader
 
 Video: https://www.youtube.com/watch?v=zI4_WOGbbok
 
@@ -23,6 +23,10 @@ Leadership calls for more than just technical prowess. It requires a mastery of 
 - Living with stoicism is constantly improvement as a leader. Living up to your full potential through empathy and constant learning and development. In doing this, we're setting an example for others to follow.
 
 - So I want to end with a quote from Zeno themselves, which is that man conquers the world by conquering himself. One of them that Zeno himself would advocate, is by living with the principles of stoicism. If you've got any questions, feel free to reach out to me.
+
+## How to cite this talk
+
+Andrew Murphy, "Athens to Algorithms: Zeno as a Tech Leader", Conf42 DevOps 2024, January 25 2024. https://www.conf42.com/DevOps_2024_Andrew_Murphy_athens__algorithms__zeno__tech_leader
 
 ## Transcript
 

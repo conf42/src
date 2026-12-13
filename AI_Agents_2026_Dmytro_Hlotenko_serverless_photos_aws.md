@@ -1,6 +1,6 @@
 # My Step Functions DAG Was a Lie: Going Agentic on 8,000 Photos
 
-A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Dmytro Hlotenko](https://www.conf42.com/speaker_Dmytro_Hlotenko) (Sr. Cloud Ops Engineer @ Sage). Page: https://www.conf42.com/AI_Agents_2026_Dmytro_Hlotenko_serverless_photos_aws
+A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Dmytro Hlotenko](https://www.conf42.com/speaker_Dmytro_Hlotenko) (Sr. Cloud Ops Engineer @ Sage), September 24 2026. Page: https://www.conf42.com/AI_Agents_2026_Dmytro_Hlotenko_serverless_photos_aws
 
 Video: https://www.youtube.com/watch?v=Nbi4urdt7_c
 
@@ -17,6 +17,10 @@ Imagine swapping the single photographer for the press agency. I'll show how to 
 I'll draw the parallels - where we broke through, where classic approaches still win, which weaknesses got replaced and what each agent does instead. You'll leave with a pattern for any rigid pipeline: which box is a guess, and what if it could reason instead?
 
 Last year I automated my hands. This year, my judgment.
+
+## How to cite this talk
+
+Dmytro Hlotenko, "My Step Functions DAG Was a Lie: Going Agentic on 8,000 Photos", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Dmytro_Hlotenko_serverless_photos_aws
 
 ## Transcript
 

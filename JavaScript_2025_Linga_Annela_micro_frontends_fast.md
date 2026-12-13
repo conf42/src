@@ -1,12 +1,16 @@
 # JavaScript Micro Frontends: Fast-Track AI Integration for Modern Web Apps
 
-A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Linga Annela](https://www.conf42.com/speaker_Linga_Annela) (Senior Web Developer @ Yotta Systems). Page: https://www.conf42.com/JavaScript_2025_Linga_Annela_micro_frontends_fast
+A talk at [Conf42 JavaScript 2025](https://www.conf42.com/js2025) by [Linga Annela](https://www.conf42.com/speaker_Linga_Annela) (Senior Web Developer @ Yotta Systems), October 30 2025. Page: https://www.conf42.com/JavaScript_2025_Linga_Annela_micro_frontends_fast
 
 Video: https://www.youtube.com/watch?v=-rhxpBNeH2o
 
 ## Abstract
 
 Stop letting monolithic JavaScript apps slow down your AI innovation! Learn how micro frontends with Module Federation unlock lightning-fast AI feature deployment. Real strategies, proven patterns, live demos. Transform your React/Vue/Angular apps into AI-powered experiences users love.
+
+## How to cite this talk
+
+Linga Annela, "JavaScript Micro Frontends: Fast-Track AI Integration for Modern Web Apps", Conf42 JavaScript 2025, October 30 2025. https://www.conf42.com/JavaScript_2025_Linga_Annela_micro_frontends_fast
 
 ## Transcript
 

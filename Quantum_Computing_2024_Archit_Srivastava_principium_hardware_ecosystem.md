@@ -1,6 +1,6 @@
 # Principium : Diving into the Quantum Hardware Ecosystem
 
-A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Archit Srivastava](https://www.conf42.com/speaker_Archit_Srivastava) (Senior Technical Consultant - Data Engineering @ o9 Solutions). Page: https://www.conf42.com/Quantum_Computing_2024_Archit_Srivastava_principium_hardware_ecosystem
+A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Archit Srivastava](https://www.conf42.com/speaker_Archit_Srivastava) (Senior Technical Consultant - Data Engineering @ o9 Solutions), June 27 2024. Page: https://www.conf42.com/Quantum_Computing_2024_Archit_Srivastava_principium_hardware_ecosystem
 
 Video: https://www.youtube.com/watch?v=BuZ85d0w58c
 
@@ -18,6 +18,10 @@ Different quantum architectures cater to different areas and problems that they 
 - The current global quantum computing market is approximately valued as at $500 million, which was in 2021. It is expected to reach nearly $1.7 billion by 2026. India is coming out as a key player in the strategic investments for quantum computing.
 
 - I tried to touch very slightly on how quantum computing can be used in the area of astrophysics. If interested, just reach, reach out to me on LinkedIn. And I hope that this talk gave you some information about how the quantum hardware ecosystem looks like.
+
+## How to cite this talk
+
+Archit Srivastava, "Principium : Diving into the Quantum Hardware Ecosystem", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Archit_Srivastava_principium_hardware_ecosystem
 
 ## Transcript
 

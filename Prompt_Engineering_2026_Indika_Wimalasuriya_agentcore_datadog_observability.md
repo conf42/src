@@ -1,6 +1,6 @@
 # Observing AWS AgentCore with Datadog: End-to-End Observability for Autonomous AI
 
-A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Indika Wimalasuriya](https://www.conf42.com/speaker_Indika_Wimalasuriya) (Director - SRE, Observability @ Virtusa). Page: https://www.conf42.com/Prompt_Engineering_2026_Indika_Wimalasuriya_agentcore_datadog_observability
+A talk at [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026) by [Indika Wimalasuriya](https://www.conf42.com/speaker_Indika_Wimalasuriya) (Director - SRE, Observability @ Virtusa), October 29 2026. Page: https://www.conf42.com/Prompt_Engineering_2026_Indika_Wimalasuriya_agentcore_datadog_observability
 
 Video: https://www.youtube.com/watch?v=CPCXvKH6pu0
 
@@ -15,6 +15,10 @@ Using Datadog APM, LLM Observability, Infrastructure Monitoring, Logs, and OpenT
 The session will show how observability can help engineers understand agent behavior, identify failed or unexpected tool calls, investigate latency and errors, detect abnormal token and cost consumption, and establish operational guardrails for production AI workloads.
 
 Attendees will leave with a practical reference architecture and an SRE-oriented methodology for moving from simply deploying AI agents to operating autonomous AI reliably at production scale.
+
+## How to cite this talk
+
+Indika Wimalasuriya, "Observing AWS AgentCore with Datadog: End-to-End Observability for Autonomous AI", Conf42 Prompt Engineering 2026, October 29 2026. https://www.conf42.com/Prompt_Engineering_2026_Indika_Wimalasuriya_agentcore_datadog_observability
 
 ## Transcript
 

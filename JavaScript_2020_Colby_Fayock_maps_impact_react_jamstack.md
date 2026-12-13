@@ -1,6 +1,6 @@
 # Building Maps with Impact on React and the JAMstack
 
-A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Colby Fayock](https://www.conf42.com/speaker_Colby_Fayock) (Front End Developer @ Element 84). Page: https://www.conf42.com/JavaScript_2020_Colby_Fayock_maps_impact_react_jamstack
+A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Colby Fayock](https://www.conf42.com/speaker_Colby_Fayock) (Front End Developer @ Element 84), September 30 2020. Page: https://www.conf42.com/JavaScript_2020_Colby_Fayock_maps_impact_react_jamstack
 
 Video: https://www.youtube.com/watch?v=zXcUTZsfT9s
 
@@ -23,6 +23,10 @@ We take for granted being able to find a gas station on our phone, but those map
 - The summer road trip demo can actually be used as a Gatsby starter. You can instantly spin up a new road trip mapping app. This works for anywhere in the world, not just the United States. The tools available make this accessible for anybody to use.
 
 - I just launched a course on egghead IO that walks you through building a map from scratch for a react app. I also have a bunch of free lessons available if you're not ready to quite dive into a course yet. Feel free to reach out if you have any questions about mapping or anything else about the jamstack.
+
+## How to cite this talk
+
+Colby Fayock, "Building Maps with Impact on React and the JAMstack", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Colby_Fayock_maps_impact_react_jamstack
 
 ## Transcript
 

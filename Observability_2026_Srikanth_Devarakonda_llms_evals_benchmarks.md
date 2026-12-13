@@ -1,6 +1,6 @@
 # From Benchmarks to Business Impact: Evaluating Generative AI in Production
 
-A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Srikanth Devarakonda](https://www.conf42.com/speaker_Srikanth_Devarakonda) (Software Development Engineer 5 @ Adobe). Page: https://www.conf42.com/Observability_2026_Srikanth_Devarakonda_llms_evals_benchmarks
+A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Srikanth Devarakonda](https://www.conf42.com/speaker_Srikanth_Devarakonda) (Software Development Engineer 5 @ Adobe), September 10 2026. Page: https://www.conf42.com/Observability_2026_Srikanth_Devarakonda_llms_evals_benchmarks
 
 Video: https://www.youtube.com/watch?v=chDuQddtZyo
 
@@ -15,6 +15,10 @@ The session also explores domain-specific evaluation approaches across use cases
 Finally, we present a continuous evaluation pipeline integrated into the AI lifecycle, emphasizing monitoring, traceability, and governance. By incorporating feedback loops and observable signals, organizations can ensure auditability and responsible AI adoption.
 
 By aligning evaluation strategies with real user interactions and business KPIs, this session equips practitioners to move beyond benchmarks toward building trustworthy, scalable, and production-ready generative AI systems.
+
+## How to cite this talk
+
+Srikanth Devarakonda, "From Benchmarks to Business Impact: Evaluating Generative AI in Production", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Srikanth_Devarakonda_llms_evals_benchmarks
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # AI-Driven DevSecOps: Redefining Quality, Security, and Speed with Generative AI & ML
 
-A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Baradwaj Bandi Sudakara](https://www.conf42.com/speaker_Baradwaj_Bandi_Sudakara) (Senior Software Engineer @ Ascension Health). Page: https://www.conf42.com/DevSecOps_2025_Baradwaj_Bandi_Sudakara_ai_ml_secure
+A talk at [Conf42 DevSecOps 2025](https://www.conf42.com/devsecops2025) by [Baradwaj Bandi Sudakara](https://www.conf42.com/speaker_Baradwaj_Bandi_Sudakara) (Senior Software Engineer @ Ascension Health), December 4 2025. Page: https://www.conf42.com/DevSecOps_2025_Baradwaj_Bandi_Sudakara_ai_ml_secure
 
 Video: https://www.youtube.com/watch?v=5xYaLtd5Iic
 
 ## Abstract
 
 See how Generative AI and ML transform DevSecOps into an intelligent, adaptive practice. Learn how AI-driven testing, security, and defect prevention accelerate releases, reduce risks, and scale resilience in modern pipelines.
+
+## How to cite this talk
+
+Baradwaj Bandi Sudakara, "AI-Driven DevSecOps: Redefining Quality, Security, and Speed with Generative AI & ML", Conf42 DevSecOps 2025, December 4 2025. https://www.conf42.com/DevSecOps_2025_Baradwaj_Bandi_Sudakara_ai_ml_secure
 
 ## Transcript
 

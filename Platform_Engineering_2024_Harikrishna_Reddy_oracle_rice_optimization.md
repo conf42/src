@@ -1,12 +1,16 @@
 # Unveiling Oracle RICE: A Comprehensive Guide to Optimizing Reports, Interfaces, Conversions, and Extensions
 
-A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Harikrishna Reddy](https://www.conf42.com/speaker_Harikrishna_Reddy) (Senior Enterprise Applications Engineer @ Medical College of Wisconsin). Page: https://www.conf42.com/Platform_Engineering_2024_Harikrishna_Reddy_oracle_rice_optimization
+A talk at [Conf42 Platform Engineering 2024](https://www.conf42.com/platform2024) by [Harikrishna Reddy](https://www.conf42.com/speaker_Harikrishna_Reddy) (Senior Enterprise Applications Engineer @ Medical College of Wisconsin), September 5 2024. Page: https://www.conf42.com/Platform_Engineering_2024_Harikrishna_Reddy_oracle_rice_optimization
 
 Video: https://www.youtube.com/watch?v=xWBHu-1Zcb0
 
 ## Abstract
 
 Unlock the full potential of Microsoft Fabric with RICE! Learn to boost efficiency by 30%, reduce data transfer errors by 40%, and cut migration time by 50%. Discover how tailored reports, seamless interfaces, and streamlined conversions can drive your success.
+
+## How to cite this talk
+
+Harikrishna Reddy, "Unveiling Oracle RICE: A Comprehensive Guide to Optimizing Reports, Interfaces, Conversions, and Extensions", Conf42 Platform Engineering 2024, September 5 2024. https://www.conf42.com/Platform_Engineering_2024_Harikrishna_Reddy_oracle_rice_optimization
 
 ## Transcript
 

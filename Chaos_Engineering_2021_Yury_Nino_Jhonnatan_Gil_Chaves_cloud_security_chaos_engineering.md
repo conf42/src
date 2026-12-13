@@ -1,6 +1,6 @@
 # Securing the Cloud: Empowering Developers to practice Security Chaos Engineering
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Yury Nino](https://www.conf42.com/speaker_Yury_Nino) (DevOps Engineer @ Aval Digital Labs) and [Jhonnatan Gil Chaves](https://www.conf42.com/speaker_Jhonnatan_Gil_Chaves) (DevOps Engineer @ Aval Digital Labs). Page: https://www.conf42.com/Chaos_Engineering_2021_Yury_Nino_Jhonnatan_Gil_Chaves_cloud_security_chaos_engineering
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Yury Nino](https://www.conf42.com/speaker_Yury_Nino) (DevOps Engineer @ Aval Digital Labs) and [Jhonnatan Gil Chaves](https://www.conf42.com/speaker_Jhonnatan_Gil_Chaves) (DevOps Engineer @ Aval Digital Labs), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Yury_Nino_Jhonnatan_Gil_Chaves_cloud_security_chaos_engineering
 
 Video: https://www.youtube.com/watch?v=W_wazXG70-Y
 
@@ -33,6 +33,10 @@ Methodology:
 - First focus obviously is the customers and the new features that generate with the value from the customers. Second focus that generates for this team is the security how to the security play a big important part of this SCE. An opportunity to involve business.
 
 - Use algorithm that use highest encryption keys, not 256 keys, could be in 1000. Don't leave clear data in logs. Use MFA for critical application actions. Enable CI and CD steps from security.
+
+## How to cite this talk
+
+Yury Nino and Jhonnatan Gil Chaves, "Securing the Cloud: Empowering Developers to practice Security Chaos Engineering", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Yury_Nino_Jhonnatan_Gil_Chaves_cloud_security_chaos_engineering
 
 ## Transcript
 

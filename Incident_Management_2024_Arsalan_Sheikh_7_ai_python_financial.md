@@ -1,12 +1,16 @@
 # Using AI & Python to Prototype Financial Analysis Solutions
 
-A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Arsalan Sheikh](https://www.conf42.com/speaker_Arsalan_Sheikh) (Treasury & Capital Markets @ ex-Oracle). Page: https://www.conf42.com/Incident_Management_2024_Arsalan_Sheikh_7_ai_python_financial
+A talk at [Conf42 Incident Management 2024](https://www.conf42.com/im2024) by [Arsalan Sheikh](https://www.conf42.com/speaker_Arsalan_Sheikh) (Treasury & Capital Markets @ ex-Oracle), October 17 2024. Page: https://www.conf42.com/Incident_Management_2024_Arsalan_Sheikh_7_ai_python_financial
 
 Video: https://www.youtube.com/watch?v=9IwiCaoqGEI
 
 ## Abstract
 
 I leverage the power of AI and Python to rapidly build prototypes for financial analysis solutions. If you're interested in streamlining your financial analysis process, let's chat!
+
+## How to cite this talk
+
+Arsalan Sheikh, "Using AI & Python to Prototype Financial Analysis Solutions", Conf42 Incident Management 2024, October 17 2024. https://www.conf42.com/Incident_Management_2024_Arsalan_Sheikh_7_ai_python_financial
 
 ## Transcript
 

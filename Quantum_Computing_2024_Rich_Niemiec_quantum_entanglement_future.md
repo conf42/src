@@ -1,6 +1,6 @@
 # Entanglement and a Quantum Computing Future
 
-A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Rich Niemiec](https://www.conf42.com/speaker_Rich_Niemiec) (Chief Innovation Officer @ Viscosity). Page: https://www.conf42.com/Quantum_Computing_2024_Rich_Niemiec_quantum_entanglement_future
+A talk at [Conf42 Quantum Computing 2024](https://www.conf42.com/quantum2024) by [Rich Niemiec](https://www.conf42.com/speaker_Rich_Niemiec) (Chief Innovation Officer @ Viscosity), June 27 2024. Page: https://www.conf42.com/Quantum_Computing_2024_Rich_Niemiec_quantum_entanglement_future
 
 Video: https://www.youtube.com/watch?v=UI4rQc-VOxE
 
@@ -21,6 +21,10 @@ What is it & why IT will be the most pressing topic as it's where the future is 
 - Are you leveraging the database AI, virtual reality, or mixed reality to help people see how that product's gonna look on the shelf? What about black mirror? Is there a potential dystopian future with technology hated in the nation?
 
 - With quantum entanglement, it's no longer spooky action at a distance. It may give you time to build some cool things with AI that are accelerated with quantum computers. But things to still worry about robots like Sophia. AI is going to help you make a bigger difference.
+
+## How to cite this talk
+
+Rich Niemiec, "Entanglement and a Quantum Computing Future", Conf42 Quantum Computing 2024, June 27 2024. https://www.conf42.com/Quantum_Computing_2024_Rich_Niemiec_quantum_entanglement_future
 
 ## Transcript
 

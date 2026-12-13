@@ -1,6 +1,6 @@
 # Plan for Unplanned Work: Game Days and Chaos Engineering
 
-A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Mandi Walls](https://www.conf42.com/speaker_Mandi_Walls) (DevOps Advocate @ PagerDuty). Page: https://www.conf42.com/Incident_Management_2022_Mandi_Walls_game_days_chaos_engineering
+A talk at [Conf42 Incident Management 2022](https://www.conf42.com/im2022) by [Mandi Walls](https://www.conf42.com/speaker_Mandi_Walls) (DevOps Advocate @ PagerDuty), September 29 2022. Page: https://www.conf42.com/Incident_Management_2022_Mandi_Walls_game_days_chaos_engineering
 
 Video: https://www.youtube.com/watch?v=WMwD5UHoREs
 
@@ -23,6 +23,10 @@ How do you plan for unplanned incidents? You practice with Chaos Engineering. St
 - Be very careful about deciding to run a surprise game day. Not everybody likes surprises. When's a good time to do this assessment of our reliability and resilience? Especially if you're in a sort of distributed microservices environment.
 
 - Don't game day right after a reorg. Don't wait until your busiest season and then game day, you're going to plan ahead. These tests are a way for your team to improve reliability. Make sure that everyone on the team is on board with taking those lessons and internalizing them.
+
+## How to cite this talk
+
+Mandi Walls, "Plan for Unplanned Work: Game Days and Chaos Engineering", Conf42 Incident Management 2022, September 29 2022. https://www.conf42.com/Incident_Management_2022_Mandi_Walls_game_days_chaos_engineering
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Mastering Event-Driven Architecture for Resilient and Fault-Tolerant Systems
 
-A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Muhammad Rizwan](https://www.conf42.com/speaker_Muhammad_Rizwan) (Software Engineer @ Procode). Page: https://www.conf42.com/Chaos_Engineering_2025_Muhammad_Rizwan_architecture_systems_event
+A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Muhammad Rizwan](https://www.conf42.com/speaker_Muhammad_Rizwan) (Software Engineer @ Procode), February 20 2025. Page: https://www.conf42.com/Chaos_Engineering_2025_Muhammad_Rizwan_architecture_systems_event
 
 Video: https://www.youtube.com/watch?v=m4CLl-LD4g0
 
 ## Abstract
 
 Discover how Event-Driven Architecture supports resilient, fault-tolerant systems. Muhammad Rizwan shares insights from real-world use cases, exploring failure isolation and self-healing through tools like Azure Event Grid. Strengthen your systems for chaos and uncertainty in complex tech landscape.
+
+## How to cite this talk
+
+Muhammad Rizwan, "Mastering Event-Driven Architecture for Resilient and Fault-Tolerant Systems", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Muhammad_Rizwan_architecture_systems_event
 
 ## Transcript
 

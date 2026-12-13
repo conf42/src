@@ -1,6 +1,6 @@
 # Gopher in an Event-Driven playground
 
-A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Tamimi](https://www.conf42.com/speaker_Tamimi) (Developer Advocate, Office of the CTO @ Solace). Page: https://www.conf42.com/Golang_2022_Tamimi_eventdriven_playground
+A talk at [Conf42 Golang 2022](https://www.conf42.com/golang2022) by [Tamimi](https://www.conf42.com/speaker_Tamimi) (Developer Advocate, Office of the CTO @ Solace), March 31 2022. Page: https://www.conf42.com/Golang_2022_Tamimi_eventdriven_playground
 
 Video: https://www.youtube.com/watch?v=XBkBpFYAHiw
 
@@ -38,6 +38,10 @@ If you are in a space that requires real-time processing of data and want to use
 - We have a live coding event on API twelveth. It will be live streamed on YouTube and LinkedIn and I'll probably also be live streaming it on Twitter. We have an Easter egg hunt event that is starting very soon. There's an EDA summit coming up on May 4 at edasummit. com.
 
 - So that is pretty much it, folks. I am more, more than happy to take any questions. If anybody has any questions, feel free to ask on the Discord channel. Feel free to reach out to me on Twitter at tweet to Tamimi or at solace devs.
+
+## How to cite this talk
+
+Tamimi, "Gopher in an Event-Driven playground", Conf42 Golang 2022, March 31 2022. https://www.conf42.com/Golang_2022_Tamimi_eventdriven_playground
 
 ## Transcript
 

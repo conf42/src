@@ -1,6 +1,6 @@
 # AI-Driven Data Platforms: The Transition from Manual Management to Self-Optimizing Systems
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Madhuri Koripalli](https://www.conf42.com/speaker_Madhuri_Koripalli) (Software Engineer @ Microsoft). Page: https://www.conf42.com/Machine_Learning_2025_Madhuri_Koripalli_self_optimizing_systems
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Madhuri Koripalli](https://www.conf42.com/speaker_Madhuri_Koripalli) (Software Engineer @ Microsoft), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Madhuri_Koripalli_self_optimizing_systems
 
 Video: https://www.youtube.com/watch?v=UlfdECiRYhc
 
@@ -12,6 +12,10 @@ Self-healing data pipelines address the substantial engineering resources typica
 Predictive resource optimization shifts management from reactive to proactive paradigms. Advanced workload forecasting models improve resource utilization, reducing cloud infrastructure costs for mid-sized deployments with substantial ROI within the first year.
 Finally, embedded governance transforms compliance from bottleneck to accelerator. Organizations implementing AI-driven governance frameworks reduce compliance audit preparation time while improving first-time audit success rates. These systems automatically detect and classify sensitive data with high accuracy, dramatically reducing data access request processing times.
 This presentation provides a roadmap for implementing these technologies in practical, scalable ways that simultaneously enhance operational efficiency, reduce costs, and accelerate innovation while maintaining appropriate controls.
+
+## How to cite this talk
+
+Madhuri Koripalli, "AI-Driven Data Platforms: The Transition from Manual Management to Self-Optimizing Systems", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Madhuri_Koripalli_self_optimizing_systems
 
 ## Transcript
 

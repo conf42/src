@@ -1,12 +1,16 @@
 # Combatting Antibiotic Resistance in UTI Treatment: Phase 3 Insights on Sulopenem vs. Ciprofloxacin
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Karthik Akinapelli](https://www.conf42.com/speaker_Karthik_Akinapelli) (Associate Director, Statistical Programing @ Takeda). Page: https://www.conf42.com/DevOps_2025_Karthik_Akinapelli_antibiotic_treatment_resistance
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Karthik Akinapelli](https://www.conf42.com/speaker_Karthik_Akinapelli) (Associate Director, Statistical Programing @ Takeda), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Karthik_Akinapelli_antibiotic_treatment_resistance
 
 Video: https://www.youtube.com/watch?v=2wCHiRSV_rU
 
 ## Abstract
 
 Discover how we’re revolutionizing UTI treatment in the fight against antibiotic resistance! Learn about sulopenem's groundbreaking success against multi-drug resistant pathogens, offering hope where other antibiotics fail. Join us for game-changing insights into the future of infection management!
+
+## How to cite this talk
+
+Karthik Akinapelli, "Combatting Antibiotic Resistance in UTI Treatment: Phase 3 Insights on Sulopenem vs. Ciprofloxacin", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Karthik_Akinapelli_antibiotic_treatment_resistance
 
 ## Transcript
 

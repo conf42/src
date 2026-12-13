@@ -1,12 +1,16 @@
 # Observability Starts Before the Outage: Synthetic Monitoring for Modern Systems
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Palak Bhawsar](https://www.conf42.com/speaker_Palak_Bhawsar) (DevOps Engineer @ Telstra). Page: https://www.conf42.com/Observability_2025_Palak_Bhawsar_synthetic_monitoring_outage
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Palak Bhawsar](https://www.conf42.com/speaker_Palak_Bhawsar) (DevOps Engineer @ Telstra), June 5 2025. Page: https://www.conf42.com/Observability_2025_Palak_Bhawsar_synthetic_monitoring_outage
 
 Video: https://www.youtube.com/watch?v=TG-z2QrLbPo
 
 ## Abstract
 
 What if you are asleep and your website fails? By the time you wake up, customers are frustrated and revenue is gone. In this talk, discover how synthetic monitoring lets you catch issues before users do, turning observability into a proactive shield, not just a postmortem tool.
+
+## How to cite this talk
+
+Palak Bhawsar, "Observability Starts Before the Outage: Synthetic Monitoring for Modern Systems", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Palak_Bhawsar_synthetic_monitoring_outage
 
 ## Transcript
 

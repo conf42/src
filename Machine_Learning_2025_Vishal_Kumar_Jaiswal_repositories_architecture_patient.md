@@ -1,12 +1,16 @@
 # AI and ML for Centralized Patient Data Repositories: Architecture, Security, and Optimization
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Vishal Kumar Jaiswal](https://www.conf42.com/speaker_Vishal_Kumar_Jaiswal) (Senior Manager - Software Engineering @ Optum). Page: https://www.conf42.com/Machine_Learning_2025_Vishal_Kumar_Jaiswal_repositories_architecture_patient
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Vishal Kumar Jaiswal](https://www.conf42.com/speaker_Vishal_Kumar_Jaiswal) (Senior Manager - Software Engineering @ Optum), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Vishal_Kumar_Jaiswal_repositories_architecture_patient
 
 Video: https://www.youtube.com/watch?v=z0SOGYE72_0
 
 ## Abstract
 
 Discover the future of healthcare with AI-driven centralized patient data repositories! Learn to design secure, scalable systems that boost performance, cut costs, and improve patient outcomes. Explore how machine learning and FHIR standards transform data management and streamline operations.
+
+## How to cite this talk
+
+Vishal Kumar Jaiswal, "AI and ML for Centralized Patient Data Repositories: Architecture, Security, and Optimization", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Vishal_Kumar_Jaiswal_repositories_architecture_patient
 
 ## Transcript
 

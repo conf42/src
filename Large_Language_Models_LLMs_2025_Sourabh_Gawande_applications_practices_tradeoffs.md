@@ -1,12 +1,16 @@
 # Practical tips for building AI applications using LLMs - Best practices and trade-offs
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Sourabh Gawande](https://www.conf42.com/speaker_Sourabh_Gawande) (Co-founder @ Kusho). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Sourabh_Gawande_applications_practices_tradeoffs
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Sourabh Gawande](https://www.conf42.com/speaker_Sourabh_Gawande) (Co-founder @ Kusho), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Sourabh_Gawande_applications_practices_tradeoffs
 
 Video: https://www.youtube.com/watch?v=aZo37Cyaprk
 
 ## Abstract
 
 Understand the problems and trade-offs you'll encounter when building an AI application on top of LLMs based on my learnings of building KushoAI, an AI agent used by 5000+ engineers to make API testing completely autonomous by leveraging LLMs.
+
+## How to cite this talk
+
+Sourabh Gawande, "Practical tips for building AI applications using LLMs - Best practices and trade-offs", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Sourabh_Gawande_applications_practices_tradeoffs
 
 ## Transcript
 

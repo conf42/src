@@ -1,6 +1,6 @@
 # Extending Redis with Rust
 
-A talk at [Conf42 Rustlang 2022](https://www.conf42.com/rustlang2022) by [Brian Sam-Bodden](https://www.conf42.com/speaker_Brian_SamBodden) (Developer Advocate @ Redis). Page: https://www.conf42.com/Rustlang_2022_Brian_SamBodden_extending_redis
+A talk at [Conf42 Rustlang 2022](https://www.conf42.com/rustlang2022) by [Brian Sam-Bodden](https://www.conf42.com/speaker_Brian_SamBodden) (Developer Advocate @ Redis), September 1 2022. Page: https://www.conf42.com/Rustlang_2022_Brian_SamBodden_extending_redis
 
 Video: https://www.youtube.com/watch?v=tAvLKsnNJVg
 
@@ -38,6 +38,10 @@ In this session, we'll live-code a Redis Module in Rust that implements a Finite
 - Now we can move on to implements the FSM allowed command. This method allows us to check whether an event can be applied to an object to transition to a different state. We are also going to register that command in our Redis module command declaration.
 
 - A simple toy state machine implemented as a Redis module. All the source code for today's demo can be found under my GitHub repositories. To learn more about Redis, visit us at Redis developer.
+
+## How to cite this talk
+
+Brian Sam-Bodden, "Extending Redis with Rust", Conf42 Rustlang 2022, September 1 2022. https://www.conf42.com/Rustlang_2022_Brian_SamBodden_extending_redis
 
 ## Transcript
 

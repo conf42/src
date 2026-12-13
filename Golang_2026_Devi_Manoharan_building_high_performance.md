@@ -1,6 +1,6 @@
 # Building High-Performance Claims Systems with AI and EDI Pipelines
 
-A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Devi Manoharan](https://www.conf42.com/speaker_Devi_Manoharan) (Senior Software Development Engineer in Test (SDET) @ ASTA CRS INC). Page: https://www.conf42.com/Golang_2026_Devi_Manoharan_building_high_performance
+A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Devi Manoharan](https://www.conf42.com/speaker_Devi_Manoharan) (Senior Software Development Engineer in Test (SDET) @ ASTA CRS INC), May 21 2026. Page: https://www.conf42.com/Golang_2026_Devi_Manoharan_building_high_performance
 
 Video: https://www.youtube.com/watch?v=YMtSrnLA9XU
 
@@ -15,6 +15,10 @@ The discussion focuses on designing scalable systems that automate high-volume t
 Emphasis is placed on building high-performance, concurrent processing pipelines that integrate AI models with existing systems. Real-world examples will illustrate how these architectures improve throughput, reduce errors, and maintain consistency under heavy workloads.
 
 Participants will gain a practical blueprint for designing scalable, efficient backend systems that support AI-driven workflows, along with key considerations for integration, performance, and operational reliability.
+
+## How to cite this talk
+
+Devi Manoharan, "Building High-Performance Claims Systems with AI and EDI Pipelines", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Devi_Manoharan_building_high_performance
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Leveraging AI and Predictive Analytics for Revenue Optimization in Enterprise Architecture
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Vikas Vallakonda](https://www.conf42.com/speaker_Vikas_Vallakonda) (Discovery Analytics). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vikas_Vallakonda_leveraging_ai_predictive
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Vikas Vallakonda](https://www.conf42.com/speaker_Vikas_Vallakonda) (Discovery Analytics), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vikas_Vallakonda_leveraging_ai_predictive
 
 Video: https://www.youtube.com/watch?v=oWhWX84dUxU
 
 ## Abstract
 
 Unlock the future of business with AI-driven revenue optimization! From dynamic pricing to predictive demand forecasting, AI boosts efficiency, improves customer experiences, and increases revenue by up to 16%. Learn how to leverage cutting-edge tools for long-term growth and a competitive edge.
+
+## How to cite this talk
+
+Vikas Vallakonda, "Leveraging AI and Predictive Analytics for Revenue Optimization in Enterprise Architecture", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vikas_Vallakonda_leveraging_ai_predictive
 
 ## Transcript
 

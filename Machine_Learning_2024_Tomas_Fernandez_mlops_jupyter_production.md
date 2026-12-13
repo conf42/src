@@ -1,6 +1,6 @@
 # MLOps: From Jupyter to Production
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Tomas Fernandez](https://www.conf42.com/speaker_Tomas_Fernandez) (Technical Editor @ Semaphore). Page: https://www.conf42.com/Machine_Learning_2024_Tomas_Fernandez_mlops_jupyter_production
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Tomas Fernandez](https://www.conf42.com/speaker_Tomas_Fernandez) (Technical Editor @ Semaphore), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Tomas_Fernandez_mlops_jupyter_production
 
 Video: https://www.youtube.com/watch?v=bddiQ21qrKY
 
@@ -18,6 +18,10 @@ In this short talk, we cover the whole process, starting from a Jupyter Notebook
 - We're going to add a train stage that will fine tune a convolutional neural network. The test file loads some images from Wikipedia and loads the model and tries to run the prediction. All of this is tracked using metadata in our git repository. The whole process took about 15 minutes.
 
 - We can use any continuous integration product. We just need to push our changes into the git repository and let the A CD system take over, drain and deploy for us. Once I run the continuous integration pipeline and continue deployment pipeline, I have the application running on hiking face.
+
+## How to cite this talk
+
+Tomas Fernandez, "MLOps: From Jupyter to Production", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Tomas_Fernandez_mlops_jupyter_production
 
 ## Transcript
 

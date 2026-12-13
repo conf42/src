@@ -1,6 +1,6 @@
 # Reliable AI-Driven UM Letters: Automating Compliance in Healthcare Systems
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Prakash Easwaran](https://www.conf42.com/speaker_Prakash_Easwaran) (Implementation Manager @ ZeOmega Inc). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Prakash_Easwaran_reliable_driven_letters
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Prakash Easwaran](https://www.conf42.com/speaker_Prakash_Easwaran) (Implementation Manager @ ZeOmega Inc), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Prakash_Easwaran_reliable_driven_letters
 
 Video: https://www.youtube.com/watch?v=xVvwaJHLB0g
 
@@ -13,6 +13,10 @@ This session examines the design and operation of a fully automated UM Letters a
 For Denial Letters, the session explores the controlled use of Generative AI to improve clarity and member understanding without sacrificing correctness. The AI component analyzes the full authorization lifecycle—including clinical notes and medical rationales—and translates complex medical decisions into member-readable language aligned with health literacy standards. To preserve safety and compliance, the workflow includes a human-in-the-loop verification step before release.
 
 Attendees will learn how SRE principles—fault isolation, automation, traceability, and defensive design—can be applied to AI-enabled correspondence systems in highly regulated healthcare environments, improving reliability while reducing appeals and enhancing the member experience.
+
+## How to cite this talk
+
+Prakash Easwaran, "Reliable AI-Driven UM Letters: Automating Compliance in Healthcare Systems", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Prakash_Easwaran_reliable_driven_letters
 
 ## Transcript
 

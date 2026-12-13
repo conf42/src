@@ -1,12 +1,16 @@
 # Enhancing IoT Development with AI-Powered Tools: Revolutionizing Productivity and Innovation
 
-A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Kartheek Medhavi Penagamuri Shriram](https://www.conf42.com/speaker_Kartheek_Medhavi_Penagamuri_Shriram) (Senior Software Engineer @ Microsoft). Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Kartheek_Medhavi_Penagamuri_Shriram_ai_development
+A talk at [Conf42 Internet of Things (IoT) 2024](https://www.conf42.com/iot2024) by [Kartheek Medhavi Penagamuri Shriram](https://www.conf42.com/speaker_Kartheek_Medhavi_Penagamuri_Shriram) (Senior Software Engineer @ Microsoft), December 19 2024. Page: https://www.conf42.com/Internet_of_Things_IoT_2024_Kartheek_Medhavi_Penagamuri_Shriram_ai_development
 
 Video: https://www.youtube.com/watch?v=WoLBnlvcaeo
 
 ## Abstract
 
 Unlock the future of IoT development with AI-powered tools that supercharge productivity! Learn how AI assistants, like GitHub Copilot, can accelerate your coding and optimize real-time IoT systems. Discover strategies for leveraging AI to innovate faster and solve complex IoT challenges.
+
+## How to cite this talk
+
+Kartheek Medhavi Penagamuri Shriram, "Enhancing IoT Development with AI-Powered Tools: Revolutionizing Productivity and Innovation", Conf42 Internet of Things (IoT) 2024, December 19 2024. https://www.conf42.com/Internet_of_Things_IoT_2024_Kartheek_Medhavi_Penagamuri_Shriram_ai_development
 
 ## Transcript
 

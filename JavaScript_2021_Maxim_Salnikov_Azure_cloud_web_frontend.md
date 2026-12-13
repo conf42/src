@@ -1,6 +1,6 @@
 # Azure cloud for the web frontend developers
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Maxim Salnikov](https://www.conf42.com/speaker_Maxim_Salnikov) (Developer Engagement Lead @ Microsoft). Page: https://www.conf42.com/JavaScript_2021_Maxim_Salnikov_Azure_cloud_web_frontend
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Maxim Salnikov](https://www.conf42.com/speaker_Maxim_Salnikov) (Developer Engagement Lead @ Microsoft), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Maxim_Salnikov_Azure_cloud_web_frontend
 
 Video: https://www.youtube.com/watch?v=fMAINcpXlIQ
 
@@ -15,6 +15,10 @@ In my technical session & demo, let's go through the full development flow: we s
 - You can use all the benefits of Azure static web app. Create static web apps and then follow some mini wizards to complete the steps. From building your code to having the new version deployed globally.
 
 - BPM techno which counts BPM. To make it working with azure static web apps we just need to provide build command. GitHub actions will do on every push to the source code repo and it basically builds your application. Learn where you will find guides from scratch on how to build your Azure static web app.
+
+## How to cite this talk
+
+Maxim Salnikov, "Azure cloud for the web frontend developers", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Maxim_Salnikov_Azure_cloud_web_frontend
 
 ## Transcript
 

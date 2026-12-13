@@ -1,6 +1,6 @@
 # Making VR More interesting with JavaScript and Brain.js
 
-A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Milecia McGregor](https://www.conf42.com/speaker_Milecia_McGregor) (Senior Software Engineer @ Conducto). Page: https://www.conf42.com/JavaScript_2020_Milecia_McGregor_vr_brainjs
+A talk at [Conf42 JavaScript 2020](https://www.conf42.com/js2020) by [Milecia McGregor](https://www.conf42.com/speaker_Milecia_McGregor) (Senior Software Engineer @ Conducto), September 30 2020. Page: https://www.conf42.com/JavaScript_2020_Milecia_McGregor_vr_brainjs
 
 Video: https://www.youtube.com/watch?v=gNHVXN3DP6o
 
@@ -29,6 +29,10 @@ If you are familiar with JavaScript, you can start making VR applications right 
 - The most overlooked area of all programming is just the ethical use of data. Choosing the best algorithm doesn't exist. If you're doing machine learning, just choose the algorithm that works best for your problem. Python is exceptional for machine learning when you're starting to get into heavier applications.
 
 - It's important to try to combine multiple areas of tech. Remember that ethics is important. Just try out different things and see what works the best for your application. The most fun part of all of tech is just to learn things that you're interested in.
+
+## How to cite this talk
+
+Milecia McGregor, "Making VR More interesting with JavaScript and Brain.js", Conf42 JavaScript 2020, September 30 2020. https://www.conf42.com/JavaScript_2020_Milecia_McGregor_vr_brainjs
 
 ## Transcript
 

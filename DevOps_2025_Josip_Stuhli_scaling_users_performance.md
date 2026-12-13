@@ -1,12 +1,16 @@
 # Scaling: from 0 to 25 million users
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Josip Stuhli](https://www.conf42.com/speaker_Josip_Stuhli) (CTO @ Sofascore). Page: https://www.conf42.com/DevOps_2025_Josip_Stuhli_scaling_users_performance
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Josip Stuhli](https://www.conf42.com/speaker_Josip_Stuhli) (CTO @ Sofascore), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Josip_Stuhli_scaling_users_performance
 
 Video: https://www.youtube.com/watch?v=XrpCdRDMAWQ
 
 ## Abstract
 
 Real-life examples from running a system that handles 25 million monthly active users generating 350 billion requests and 1 PB of data every month all without breaking the bank. Demystifying scale and showcasing easy low hanging fruit that is often overlooked.
+
+## How to cite this talk
+
+Josip Stuhli, "Scaling: from 0 to 25 million users", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Josip_Stuhli_scaling_users_performance
 
 ## Transcript
 

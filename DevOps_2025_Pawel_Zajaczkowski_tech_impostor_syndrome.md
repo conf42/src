@@ -1,6 +1,6 @@
 # Impostor syndrome in Tech
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Pawel Zajaczkowski](https://www.conf42.com/speaker_Pawel_Zajaczkowski) (Software Development Manager @ Xebia). Page: https://www.conf42.com/DevOps_2025_Pawel_Zajaczkowski_tech_impostor_syndrome
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Pawel Zajaczkowski](https://www.conf42.com/speaker_Pawel_Zajaczkowski) (Software Development Manager @ Xebia), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Pawel_Zajaczkowski_tech_impostor_syndrome
 
 Video: https://www.youtube.com/watch?v=BDlCnhEY1E4
 
@@ -13,6 +13,10 @@ You are not alone.
 According to research, Impostor Syndrome affects almost 90% of people working in IT. In this presentation, I will unravel this phenomenon, explore why it is so dominant in our industry, how one gets into a vicious circle and where it can lead to. I will discuss how the awareness of simple mechanisms will help you see your competencies and what tricks to use to defy the demons of insecurity. 
  
 *May contain traces of rubber ducks.
+
+## How to cite this talk
+
+Pawel Zajaczkowski, "Impostor syndrome in Tech", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Pawel_Zajaczkowski_tech_impostor_syndrome
 
 ## Transcript
 

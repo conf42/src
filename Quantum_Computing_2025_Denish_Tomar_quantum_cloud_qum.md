@@ -1,6 +1,6 @@
 # Clouds Aren't Ready for Quantum (But QUMs Are)
 
-A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Denish Tomar](https://www.conf42.com/speaker_Denish_Tomar) (Developer Relations Engineer @ Qumulus). Page: https://www.conf42.com/Quantum_Computing_2025_Denish_Tomar_quantum_cloud_qum
+A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Denish Tomar](https://www.conf42.com/speaker_Denish_Tomar) (Developer Relations Engineer @ Qumulus), June 19 2025. Page: https://www.conf42.com/Quantum_Computing_2025_Denish_Tomar_quantum_cloud_qum
 
 Video: https://www.youtube.com/watch?v=lpQ3maIbZi4
 
@@ -8,6 +8,10 @@ Video: https://www.youtube.com/watch?v=lpQ3maIbZi4
 
 Quantum computing is around the corner, but today's clouds still operate on chaotic, usage-based pricing.
 Let's explore why bundled, predictable resource models could be the key to surviving the quantum future without surprises or sky-high costs.
+
+## How to cite this talk
+
+Denish Tomar, "Clouds Aren't Ready for Quantum (But QUMs Are)", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Denish_Tomar_quantum_cloud_qum
 
 ## Transcript
 

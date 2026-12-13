@@ -1,12 +1,16 @@
 # Go Secure: Building Resilient Telemedicine Platforms with Military-Grade Protection
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Smita Verma](https://www.conf42.com/speaker_Smita_Verma) (Senior Technical Product Manager @ Adobe). Page: https://www.conf42.com/Golang_2025_Smita_Verma_telemedicine_security_resilience
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Smita Verma](https://www.conf42.com/speaker_Smita_Verma) (Senior Technical Product Manager @ Adobe), April 3 2025. Page: https://www.conf42.com/Golang_2025_Smita_Verma_telemedicine_security_resilience
 
 Video: https://www.youtube.com/watch?v=Dun4JaOBM94
 
 ## Abstract
 
 Discover how Go powers military-grade security for telemedicine platforms protecting millions of patient records daily. Learn battle-tested strategies to build impenetrable healthcare systems that maintain compliance without sacrificing performance or user experience.
+
+## How to cite this talk
+
+Smita Verma, "Go Secure: Building Resilient Telemedicine Platforms with Military-Grade Protection", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Smita_Verma_telemedicine_security_resilience
 
 ## Transcript
 

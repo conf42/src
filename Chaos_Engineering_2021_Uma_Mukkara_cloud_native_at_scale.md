@@ -1,6 +1,6 @@
 # Increasing Kubernetes Resilience for an SRE
 
-A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Uma Mukkara](https://www.conf42.com/speaker_Uma_Mukkara) (CEO @ Chaos Native). Page: https://www.conf42.com/Chaos_Engineering_2021_Uma_Mukkara_cloud_native_at_scale
+A talk at [Conf42 Chaos Engineering 2021](https://www.conf42.com/chaos2021) by [Uma Mukkara](https://www.conf42.com/speaker_Uma_Mukkara) (CEO @ Chaos Native), February 25 2021. Page: https://www.conf42.com/Chaos_Engineering_2021_Uma_Mukkara_cloud_native_at_scale
 
 Video: https://www.youtube.com/watch?v=yQiISxndExA
 
@@ -29,6 +29,10 @@ The number of micro services in a Kubernetes environment can grow into hundreds 
 - So other one that I want to touch upon is what about CNCF projects and Litmus? What are the integrations that are available? And we have recently integrated both with these workflow. Here is the quick summary of the Litmus roadmap.
 
 - The idea of v spinning off from my data is to provide more resources to the success of Litmus project. Acceleration of enterprise adoption of litmus is really by building a stronger community around Litmus. And I'm encouraging you to go ahead and give Litmus a try.
+
+## How to cite this talk
+
+Uma Mukkara, "Increasing Kubernetes Resilience for an SRE", Conf42 Chaos Engineering 2021, February 25 2021. https://www.conf42.com/Chaos_Engineering_2021_Uma_Mukkara_cloud_native_at_scale
 
 ## Transcript
 

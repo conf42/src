@@ -1,6 +1,6 @@
 # Build and orchestrate serverless generative AI applications
 
-A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Mohammed Fazalullah](https://www.conf42.com/speaker_Mohammed_Fazalullah) (Senior Developer Advocate @ AWS). Page: https://www.conf42.com/Cloud_Native_2024_Mohammed_Fazalullah_build_orchestrate_serverless
+A talk at [Conf42 Cloud Native 2024](https://www.conf42.com/cloud2024) by [Mohammed Fazalullah](https://www.conf42.com/speaker_Mohammed_Fazalullah) (Senior Developer Advocate @ AWS), March 21 2024. Page: https://www.conf42.com/Cloud_Native_2024_Mohammed_Fazalullah_build_orchestrate_serverless
 
 Video: https://www.youtube.com/watch?v=UhmOV51Hp10
 
@@ -23,6 +23,10 @@ In the journey to build versatile serverless generative AI applications, discove
 - Step functions has the ability to call virtually any SaaS application from a workflow with the integration with HTTPS endpoints. It provides a way to connect AWS services with services that are outside. One other way you can do this without writing code is by public HTTPs API integration on step functions.
 
 - Step functions is a great way to actually leverage chaining. It simplifies the way you invoke your foundational models. Once you have tried the feedback, you can then generate that video, sorry, the avatar for the video. All of this is serverless.
+
+## How to cite this talk
+
+Mohammed Fazalullah, "Build and orchestrate serverless generative AI applications", Conf42 Cloud Native 2024, March 21 2024. https://www.conf42.com/Cloud_Native_2024_Mohammed_Fazalullah_build_orchestrate_serverless
 
 ## Transcript
 

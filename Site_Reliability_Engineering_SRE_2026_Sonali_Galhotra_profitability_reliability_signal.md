@@ -1,6 +1,6 @@
 # Program Leadership in AI-Enabled Platform Systems: Reliability Signals from Complex Organizations
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Sonali Galhotra](https://www.conf42.com/speaker_Sonali_Galhotra) (Sr. Engineering Program Manager @ Sony Pictures). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Sonali_Galhotra_profitability_reliability_signal
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Sonali Galhotra](https://www.conf42.com/speaker_Sonali_Galhotra) (Sr. Engineering Program Manager @ Sony Pictures), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Sonali_Galhotra_profitability_reliability_signal
 
 Video: https://www.youtube.com/watch?v=VlJXYYFDMVg
 
@@ -13,6 +13,10 @@ Using gross, operating, and net profit ratios, the study evaluates how different
 Statistical analysis shows that differences in gross profitability between the two firms are significant, while operating and net profitability differences are not statistically distinct. For SRE practitioners, these findings offer a macro-level analogy to system behavior: innovation-heavy architectures can deliver strong top-line efficiency but introduce variability, while established systems often trade peak performance for predictability.
 
 The session invites SREs to think beyond traditional telemetry by exploring how financial metrics mirror system design choices, risk tolerance, and long-term sustainability in large socio-technical systems.
+
+## How to cite this talk
+
+Sonali Galhotra, "Program Leadership in AI-Enabled Platform Systems: Reliability Signals from Complex Organizations", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Sonali_Galhotra_profitability_reliability_signal
 
 ## Transcript
 

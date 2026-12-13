@@ -1,12 +1,16 @@
 # AI-Powered Dental Claims Processing: Automating Efficiency, Compliance, and Fraud Detection
 
-A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Pravesh Nikhare](https://www.conf42.com/speaker_Pravesh_Nikhare) (IT Business Analyst @ Delta Dental of California). Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Pravesh_Nikhare_dental_claims_fraud
+A talk at [Conf42 Large Language Models (LLMs) 2025](https://www.conf42.com/llms2025) by [Pravesh Nikhare](https://www.conf42.com/speaker_Pravesh_Nikhare) (IT Business Analyst @ Delta Dental of California), March 20 2025. Page: https://www.conf42.com/Large_Language_Models_LLMs_2025_Pravesh_Nikhare_dental_claims_fraud
 
 Video: https://www.youtube.com/watch?v=g5x8r7Z-b54
 
 ## Abstract
 
 Slow, error-prone dental insurance claims? Not anymore! Discover how AI-driven automation slashes processing time by 60%, cuts costs by 30%, and boosts fraud detection. Learn how rule-based AI, NLP, and blockchain are reshaping claims processing for faster approvals and smarter compliance!
+
+## How to cite this talk
+
+Pravesh Nikhare, "AI-Powered Dental Claims Processing: Automating Efficiency, Compliance, and Fraud Detection", Conf42 Large Language Models (LLMs) 2025, March 20 2025. https://www.conf42.com/Large_Language_Models_LLMs_2025_Pravesh_Nikhare_dental_claims_fraud
 
 ## Transcript
 

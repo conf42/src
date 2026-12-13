@@ -1,12 +1,16 @@
 # Optimizing AI Interactions: Techniques in Prompt Engineering for Enhanced Model Performance
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Reetha Vadakkekkara](https://www.conf42.com/speaker_Reetha_Vadakkekkara) (Azure Solutions Architect @ Walgreens Boots Alliance). Page: https://www.conf42.com/Prompt_Engineering_2024_Reetha_Vadakkekkara_ai_interactions_performance
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Reetha Vadakkekkara](https://www.conf42.com/speaker_Reetha_Vadakkekkara) (Azure Solutions Architect @ Walgreens Boots Alliance), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Reetha_Vadakkekkara_ai_interactions_performance
 
 Video: https://www.youtube.com/watch?v=Xt-tRiOrHhk
 
 ## Abstract
 
 I would like to share my experience and knowledge regarding prompt engineering with different GenAI tools.
+
+## How to cite this talk
+
+Reetha Vadakkekkara, "Optimizing AI Interactions: Techniques in Prompt Engineering for Enhanced Model Performance", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Reetha_Vadakkekkara_ai_interactions_performance
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Building Self-Healing Real-Time Streaming Pipelines with Go and AI
 
-A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Yogesh Pugazhendhi Duraisamy Rajamani](https://www.conf42.com/speaker_Yogesh_Pugazhendhi_Duraisamy_Rajamani) (Senior Data Enginee @ Ford Motor Company). Page: https://www.conf42.com/Golang_2026_Yogesh_Pugazhendhi_Duraisamy_Rajamani_building_self_healing
+A talk at [Conf42 Golang 2026](https://www.conf42.com/golang2026) by [Yogesh Pugazhendhi Duraisamy Rajamani](https://www.conf42.com/speaker_Yogesh_Pugazhendhi_Duraisamy_Rajamani) (Senior Data Enginee @ Ford Motor Company), May 21 2026. Page: https://www.conf42.com/Golang_2026_Yogesh_Pugazhendhi_Duraisamy_Rajamani_building_self_healing
 
 Video: https://www.youtube.com/watch?v=fFgQvozMapQ
 
@@ -11,6 +11,10 @@ Modern streaming platforms demand autonomously managed pipelines that can adapt 
 We explore how AI-driven anomaly detection, predictive autoscaling, and automated fault recovery can be implemented using Go-based control loops and orchestration layers. A closed-loop reinforcement learning control plane dynamically adjusts ingestion, messaging, and compute tiers to mitigate disruptions such as node failures, network congestion, schema drift, and burst traffic. The session also covers integration patterns with streaming ecosystems like Kafka, Pulsar, and Flink, while maintaining strong consistency guarantees and exactly-once semantics.
 
 Through real-world evaluation across diverse streaming workloads, we highlight measurable improvements in resilience, reduced recovery times, and stable throughput under burst conditions. Attendees will gain a practical, Go-centric blueprint for building autonomous, self-healing streaming infrastructures that combine cloud-native design with AI-driven operational intelligence—enabling resilient, adaptive data platforms for next-generation real-time systems.
+
+## How to cite this talk
+
+Yogesh Pugazhendhi Duraisamy Rajamani, "Building Self-Healing Real-Time Streaming Pipelines with Go and AI", Conf42 Golang 2026, May 21 2026. https://www.conf42.com/Golang_2026_Yogesh_Pugazhendhi_Duraisamy_Rajamani_building_self_healing
 
 ## Transcript
 

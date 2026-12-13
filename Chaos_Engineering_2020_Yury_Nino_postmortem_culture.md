@@ -1,6 +1,6 @@
 # Postmortem Culture: Learning from Failure
 
-A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [Yury Nino](https://www.conf42.com/speaker_Yury_Nino) (DevOps Engineer @ Aval Digital Labs). Page: https://www.conf42.com/Chaos_Engineering_2020_Yury_Nino_postmortem_culture
+A talk at [Conf42 Chaos Engineering 2020](https://www.conf42.com/chaos2020) by [Yury Nino](https://www.conf42.com/speaker_Yury_Nino) (DevOps Engineer @ Aval Digital Labs), January 23 2020. Page: https://www.conf42.com/Chaos_Engineering_2020_Yury_Nino_postmortem_culture
 
 Video: https://www.youtube.com/watch?v=JtLrlDNdJzg
 
@@ -17,6 +17,10 @@ Practicing Chaos Engineering and reproducing outages have taught us that the cul
 - Gaweta at this moment is a web application, provides the functionalities as a service. In the top bar we have four options to manage the event. In a second option we have the possibility to define or to provision the infrastructure required to run the Chaos game day. And in a final option we can see the postmortem and the actions provided by your team.
 
 - Sidney Decker told us to see the world with a different view. If something goes wrong and a human is involved, it is a symptom of a deeper trouble. Notice a cause of them. Thanks for listening.
+
+## How to cite this talk
+
+Yury Nino, "Postmortem Culture: Learning from Failure", Conf42 Chaos Engineering 2020, January 23 2020. https://www.conf42.com/Chaos_Engineering_2020_Yury_Nino_postmortem_culture
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Go-Powered Data Architecture: Solving Enterprise Growth Challenges at Scale
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Sanath Chilakala](https://www.conf42.com/speaker_Sanath_Chilakala) (Director, AI & Digital Solution Architecture @ NTT DATA). Page: https://www.conf42.com/Golang_2025_Sanath_Chilakala_data_architecture_scaling
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Sanath Chilakala](https://www.conf42.com/speaker_Sanath_Chilakala) (Director, AI & Digital Solution Architecture @ NTT DATA), April 3 2025. Page: https://www.conf42.com/Golang_2025_Sanath_Chilakala_data_architecture_scaling
 
 Video: https://www.youtube.com/watch?v=bKLl-Z2BF9M
 
 ## Abstract
 
 Discover how Go is revolutionizing enterprise data architecture to tame the 42.2% annual data growth beast! Learn battle-tested patterns and tools to transform data chaos into competitive advantage—where others see overwhelming complexity, you'll see opportunity
+
+## How to cite this talk
+
+Sanath Chilakala, "Go-Powered Data Architecture: Solving Enterprise Growth Challenges at Scale", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Sanath_Chilakala_data_architecture_scaling
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Enhancing Security and Compliance with Policy as Code (PaC) in Jenkins for DevOps Pipelines
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sarathe Krisshnan Jutoo Vijayaraghavan](https://www.conf42.com/speaker_Sarathe_Krisshnan_Jutoo_Vijayaraghavan) (Senior Consultant @ CGI Technologies). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sarathe_Krisshnan_Jutoo_Vijayaraghavan_enhancing_security_comp
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sarathe Krisshnan Jutoo Vijayaraghavan](https://www.conf42.com/speaker_Sarathe_Krisshnan_Jutoo_Vijayaraghavan) (Senior Consultant @ CGI Technologies), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sarathe_Krisshnan_Jutoo_Vijayaraghavan_enhancing_security_comp
 
 Video: https://www.youtube.com/watch?v=20VMpHWCpbk
 
 ## Abstract
 
 Automate security & compliance with Policy as Code (PaC) in Jenkins! Integrate PaC into your DevOps pipeline to enforce policies at every stage, reduce misconfigurations, and ensure continuous compliance. Achieve automated governance & robust security in modern development.
+
+## How to cite this talk
+
+Sarathe Krisshnan Jutoo Vijayaraghavan, "Enhancing Security and Compliance with Policy as Code (PaC) in Jenkins for DevOps Pipelines", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sarathe_Krisshnan_Jutoo_Vijayaraghavan_enhancing_security_comp
 
 ## Transcript
 

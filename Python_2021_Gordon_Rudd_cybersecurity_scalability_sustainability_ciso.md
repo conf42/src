@@ -1,6 +1,6 @@
 # Scalable, Sustainable Cybersecurity for Any Size Organization
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Gordon Rudd](https://www.conf42.com/speaker_Gordon_Rudd) (CEO @ Stone Creek Coaching). Page: https://www.conf42.com/Python_2021_Gordon_Rudd_cybersecurity_scalability_sustainability_ciso
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Gordon Rudd](https://www.conf42.com/speaker_Gordon_Rudd) (CEO @ Stone Creek Coaching), May 27 2021. Page: https://www.conf42.com/Python_2021_Gordon_Rudd_cybersecurity_scalability_sustainability_ciso
 
 Video: https://www.youtube.com/watch?v=04dSp07n8iM
 
@@ -35,6 +35,10 @@ This session will focus on how corporate size and growth rate actually dictate c
 - GRC, you want to have at least a monthly governance risk compliance meeting, your framework adjustments every twelve to 18 months. Your risk assessments need to be done annually. It's absolutely critical for our web application development. Everything's getting a web interface patches.
 
 - The other thing I want to make sure you understand is your cybersecurity roadmap. Number one thing to have in place, because cybersecurity is a team sport. Your EIQ, your emotional intelligence quotient, mission critical. If you can't control your emotions, you're worthless in a corporate environment.
+
+## How to cite this talk
+
+Gordon Rudd, "Scalable, Sustainable Cybersecurity for Any Size Organization", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Gordon_Rudd_cybersecurity_scalability_sustainability_ciso
 
 ## Transcript
 

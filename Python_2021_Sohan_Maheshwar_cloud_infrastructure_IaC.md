@@ -1,6 +1,6 @@
 # Build Cloud Infrastructure using Python
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Sohan Maheshwar](https://www.conf42.com/speaker_Sohan_Maheshwar) (Developer Advocate @ AWS). Page: https://www.conf42.com/Python_2021_Sohan_Maheshwar_cloud_infrastructure_IaC
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Sohan Maheshwar](https://www.conf42.com/speaker_Sohan_Maheshwar) (Developer Advocate @ AWS), May 27 2021. Page: https://www.conf42.com/Python_2021_Sohan_Maheshwar_cloud_infrastructure_IaC
 
 Video: https://www.youtube.com/watch?v=qSd7hhao3vk
 
@@ -21,6 +21,10 @@ This talk will show how you can build cloud infrastructure using Python and serv
 - CDK gives you something with the project structure that you can start with. For each module that you want to install within your CDK app, you need to install it into your project first. It converts that one line of code into a cloud formation template, which you can push.
 
 - The base one is called an l one construct is a cloud formation resource that's automatically generated. Layer three plus is purpose built constructs. These constructs are much simpler than cloud formation and require very little input. And I think this new paradigm will be very common in the near future.
+
+## How to cite this talk
+
+Sohan Maheshwar, "Build Cloud Infrastructure using Python", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Sohan_Maheshwar_cloud_infrastructure_IaC
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Develop a Video Editing app in 5 simple steps
 
-A talk at [Conf42 Mobile 2022](https://www.conf42.com/mobile2022) by [Giovanni Laquidara](https://www.conf42.com/speaker_Giovanni_Laquidara) (Developer Advocate @ Huawei). Page: https://www.conf42.com/Mobile_2022_Giovanni_Laquidara_develop_video_editing_app_in_5_steps
+A talk at [Conf42 Mobile 2022](https://www.conf42.com/mobile2022) by [Giovanni Laquidara](https://www.conf42.com/speaker_Giovanni_Laquidara) (Developer Advocate @ Huawei), February 17 2022. Page: https://www.conf42.com/Mobile_2022_Giovanni_Laquidara_develop_video_editing_app_in_5_steps
 
 Video: https://www.youtube.com/watch?v=QTSVYFubJ9c
 
@@ -21,6 +21,10 @@ We all know video content is the king nowadays and we all know as a developer th
 - We are offering these services for free and just with five steps you can achieve this. Your application will launch our video editor kit UI that will allow your user to maybe import some resources like some videos. Another SDK will enable you to customize even more feature of the video editor.
 
 - Huawei video editor kit fundamentals capability SDK. Learn how to build your own UI, how to enable your decided feature with it. Demo is compatible with all Android smartphones. Feel free to explore the source code.
+
+## How to cite this talk
+
+Giovanni Laquidara, "Develop a Video Editing app in 5 simple steps", Conf42 Mobile 2022, February 17 2022. https://www.conf42.com/Mobile_2022_Giovanni_Laquidara_develop_video_editing_app_in_5_steps
 
 ## Transcript
 

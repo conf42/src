@@ -1,6 +1,6 @@
 # 404: Observability Without Trade-offs Not Found - Until We Built Gigapipe
 
-A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Rita Lopes](https://www.conf42.com/speaker_Rita_Lopes) (Founder & CEO @ Gigapipe @ Gigapipe). Page: https://www.conf42.com/Observability_2026_Rita_Lopes_metrics_logging_tracing
+A talk at [Conf42 Observability 2026](https://www.conf42.com/obs2026) by [Rita Lopes](https://www.conf42.com/speaker_Rita_Lopes) (Founder & CEO @ Gigapipe @ Gigapipe), September 10 2026. Page: https://www.conf42.com/Observability_2026_Rita_Lopes_metrics_logging_tracing
 
 Video: https://www.youtube.com/watch?v=MzPk4IqL54A
 
@@ -19,6 +19,10 @@ In this talk, we'll cover three things:
 3. How you can get involved or run it yourself today: Gigapipe is open-source, under AGPLv3 license, runs as a single binary, and is live in production environments.
 
 This is a talk for engineers who've felt the weight of their observability stack and wondered if there's a better way. Spoiler: There is! And you can run it tonight.
+
+## How to cite this talk
+
+Rita Lopes, "404: Observability Without Trade-offs Not Found - Until We Built Gigapipe", Conf42 Observability 2026, September 10 2026. https://www.conf42.com/Observability_2026_Rita_Lopes_metrics_logging_tracing
 
 ## Transcript
 

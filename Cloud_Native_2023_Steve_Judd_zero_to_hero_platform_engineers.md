@@ -1,6 +1,6 @@
 # From zero to hero: how platform engineers are Zero Trust rainmakers
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Steve Judd](https://www.conf42.com/speaker_Steve_Judd) (Chief Architect @ Jetstack, a Venafi Company). Page: https://www.conf42.com/Cloud_Native_2023_Steve_Judd_zero_to_hero_platform_engineers
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Steve Judd](https://www.conf42.com/speaker_Steve_Judd) (Chief Architect @ Jetstack, a Venafi Company), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Steve_Judd_zero_to_hero_platform_engineers
 
 Video: https://www.youtube.com/watch?v=z_CuM68jIHM
 
@@ -17,6 +17,10 @@ Zero trust is hard but important; part of the answer is shifting security left i
 - There are challenges with introducing a zero trust approach into any environment. How do we solve these in a containerized world? Kubernetes has a bunch of native features that will help with this. Who's responsible for defining these policies, making sure that they're implemented and enforced?
 
 - Security teams deeply understand what security policies need to be introduced. But they probably don't have the right expertise in terms of Kubernetes knowledge. It's really the platform engineers folk that are going to be the ones responsible for implementing and probably enforcing these policies.
+
+## How to cite this talk
+
+Steve Judd, "From zero to hero: how platform engineers are Zero Trust rainmakers", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Steve_Judd_zero_to_hero_platform_engineers
 
 ## Transcript
 

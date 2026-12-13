@@ -1,6 +1,6 @@
 # Building CLI apps using Go
 
-A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Abhisek Pattnaik](https://www.conf42.com/speaker_Abhisek_Pattnaik) (Senior Software Engineer @ Impelsys). Page: https://www.conf42.com/Golang_2023_Abhisek_Pattnaik_building_cli_apps
+A talk at [Conf42 Golang 2023](https://www.conf42.com/golang2023) by [Abhisek Pattnaik](https://www.conf42.com/speaker_Abhisek_Pattnaik) (Senior Software Engineer @ Impelsys), April 20 2023. Page: https://www.conf42.com/Golang_2023_Abhisek_Pattnaik_building_cli_apps
 
 Video: https://www.youtube.com/watch?v=vBDkhEA-Lfs
 
@@ -19,6 +19,10 @@ Want to learn how to build command-line interface (CLI) apps using Go? Join this
 - We can use go fake it faker library which generates various types of valid random data. We can also generate data using custom functions using the faker API. Let's see how we can embed data in the CLI app so that we can generate this embedded data later after the build based on command line flags.
 
 - We will use this to generate XML file output with random data. We will have the CLI flags for specifying the output directory and the name of the XML file. Here we also output the embedded schema file along with the XML.
+
+## How to cite this talk
+
+Abhisek Pattnaik, "Building CLI apps using Go", Conf42 Golang 2023, April 20 2023. https://www.conf42.com/Golang_2023_Abhisek_Pattnaik_building_cli_apps
 
 ## Transcript
 

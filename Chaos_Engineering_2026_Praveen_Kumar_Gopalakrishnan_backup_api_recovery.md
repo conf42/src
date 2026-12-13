@@ -1,6 +1,6 @@
 # Your Backup Is Not Your Recovery: Rebuilding API Trust Without Rebuilding the Breach
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Praveen Kumar Gopalakrishnan](https://www.conf42.com/speaker_Praveen_Kumar_Gopalakrishnan) (Senior Technical Architect @ Salesforce). Page: https://www.conf42.com/Chaos_Engineering_2026_Praveen_Kumar_Gopalakrishnan_backup_api_recovery
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Praveen Kumar Gopalakrishnan](https://www.conf42.com/speaker_Praveen_Kumar_Gopalakrishnan) (Senior Technical Architect @ Salesforce), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Praveen_Kumar_Gopalakrishnan_backup_api_recovery
 
 Video: https://www.youtube.com/watch?v=vTkEjgTsDwE
 
@@ -13,6 +13,10 @@ This talk presents a five-step method for using the recovery window to reduce fr
 Instead of a binary allow or deny, which turns every policy decision into a potential outage, authorization supports six graded outcomes: allow, restricted, read-only, step-up authentication, quarantine, and deny. This lets systems degrade gracefully under suspicion instead of failing hard. An enforcement gateway wraps legacy APIs without rewrites, and seven indicators, such as implicit trust paths removed and mean time to revoke access, track progress on a synthetic API dependency graph.
 
 Attendees will leave with a recovery approach that treats every incident as a chance to remove hidden failure paths.
+
+## How to cite this talk
+
+Praveen Kumar Gopalakrishnan, "Your Backup Is Not Your Recovery: Rebuilding API Trust Without Rebuilding the Breach", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Praveen_Kumar_Gopalakrishnan_backup_api_recovery
 
 ## Transcript
 

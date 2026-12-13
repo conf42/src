@@ -1,6 +1,6 @@
 # Don't Panic! Effective Incident Response
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Daniel Afonso](https://www.conf42.com/speaker_Daniel_Afonso) (Senior Developer Advocate @ PagerDuty). Page: https://www.conf42.com/DevOps_2025_Daniel_Afonso_incident_response_effective
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Daniel Afonso](https://www.conf42.com/speaker_Daniel_Afonso) (Senior Developer Advocate @ PagerDuty), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Daniel_Afonso_incident_response_effective
 
 Video: https://www.youtube.com/watch?v=spcGidcmb4w
 
@@ -8,6 +8,10 @@ Video: https://www.youtube.com/watch?v=spcGidcmb4w
 
 In today’s world, service downtime significantly impacts any business. Responding quickly and proactively to issues can dramatically reduce the repercussions of any incident, both financially and reputationally.
 Let's review some lessons learned and help improve your Incident Response practices.
+
+## How to cite this talk
+
+Daniel Afonso, "Don't Panic! Effective Incident Response", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Daniel_Afonso_incident_response_effective
 
 ## Transcript
 

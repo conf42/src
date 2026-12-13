@@ -1,6 +1,6 @@
 # Building Event-Driven AI Agents for Proactive SAP Incident Management
 
-A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Pon Murugesh Devendren](https://www.conf42.com/speaker_Pon_Murugesh_Devendren) (Manager @ Deloitte). Page: https://www.conf42.com/AI_Agents_2026_Pon_Murugesh_Devendren_sap_incidents_events
+A talk at [Conf42 AI Agents 2026](https://www.conf42.com/agents2026) by [Pon Murugesh Devendren](https://www.conf42.com/speaker_Pon_Murugesh_Devendren) (Manager @ Deloitte), September 24 2026. Page: https://www.conf42.com/AI_Agents_2026_Pon_Murugesh_Devendren_sap_incidents_events
 
 Video: https://www.youtube.com/watch?v=bpD3D8ZEqUU
 
@@ -13,6 +13,10 @@ This session presents a practical event-driven multi-agent architecture that tra
 The presentation focuses on architectural patterns rather than products, covering event-driven agent activation, multi-agent coordination, contextual retrieval, recommendation workflows, observability, and human approval checkpoints before remediation actions are executed. It also explains why a custom Teams integration was chosen instead of a generic assistant connector, enabling richer notification logic, tailored escalation workflows, and operational conversations designed specifically for incident response.
 
 Attendees will gain practical insights into designing reliable AI agent systems, integrating them with enterprise operations, and balancing automation with governance. The session concludes with implementation lessons, operational trade-offs, and reusable architectural patterns that engineering teams can adopt to build intelligent, scalable, and trustworthy AI-powered operational platforms.
+
+## How to cite this talk
+
+Pon Murugesh Devendren, "Building Event-Driven AI Agents for Proactive SAP Incident Management", Conf42 AI Agents 2026, September 24 2026. https://www.conf42.com/AI_Agents_2026_Pon_Murugesh_Devendren_sap_incidents_events
 
 ## Transcript
 

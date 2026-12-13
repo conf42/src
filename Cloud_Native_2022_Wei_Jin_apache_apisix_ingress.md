@@ -1,6 +1,6 @@
 # Simpler and more flexible Kubernetes Ingress: Apache APISIX Ingress
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Wei Jin](https://www.conf42.com/speaker_Wei_Jin) (Software Engineer @ API7). Page: https://www.conf42.com/Cloud_Native_2022_Wei_Jin_apache_apisix_ingress
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Wei Jin](https://www.conf42.com/speaker_Wei_Jin) (Software Engineer @ API7), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Wei_Jin_apache_apisix_ingress
 
 Video: https://www.youtube.com/watch?v=bjumLUNzwUk
 
@@ -25,6 +25,10 @@ The outline of this sharing is as follows:
 - Apache API Six Ingress controller will be released in June 2021. Using API six ingredients has nature advantages. The declarative configuration is more readable and complex scenarios can be defined in a single result. If you want to add more features, just add plugins.
 
 -  Apache API six ingress does not combine controller and proxy like other ingresses. The advantage of this is that you can deploy them together or separately. More and more enterprise customers are using API six for production environments. That's what keeps our open source project going.
+
+## How to cite this talk
+
+Wei Jin, "Simpler and more flexible Kubernetes Ingress: Apache APISIX Ingress", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Wei_Jin_apache_apisix_ingress
 
 ## Transcript
 

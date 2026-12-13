@@ -1,6 +1,6 @@
 # Kubernetes drives SD-WAN
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Alberto Rodriguez-Natal](https://www.conf42.com/speaker_Alberto_RodriguezNatal) (Tech Lead @ Cisco). Page: https://www.conf42.com/Cloud_Native_2022_Alberto_RodriguezNatal_kubernetes_sd_wan
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Alberto Rodriguez-Natal](https://www.conf42.com/speaker_Alberto_RodriguezNatal) (Tech Lead @ Cisco), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Alberto_RodriguezNatal_kubernetes_sd_wan
 
 Video: https://www.youtube.com/watch?v=FoyTuv0VRIo
 
@@ -19,6 +19,10 @@ This talk will show how an SD-WAN controller, using Kubernetes configuration and
 - Netops and DevOps are in charge of either the SD one, the NetOps team, or the Kubernetes infrastructure and the client applications on the DevOps side. How we can help these two teams to integrate better so that the network plus application perform much better.
 
 - What about a service mesh metadata? Is there anything we can do there? We believe that the answer is yes and we are trying to work on that front right now. So hopefully you should see some ideas flowing in the right direction soon.
+
+## How to cite this talk
+
+Alberto Rodriguez-Natal, "Kubernetes drives SD-WAN", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Alberto_RodriguezNatal_kubernetes_sd_wan
 
 ## Transcript
 

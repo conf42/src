@@ -1,6 +1,6 @@
 # Prompt-Driven Microservice & Database Evolution: Using LLMs for Automated Schema Migration and DevOps Delivery
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Niraj Katkamwar](https://www.conf42.com/speaker_Niraj_Katkamwar) (Software Engineer @ Intuit). Page: https://www.conf42.com/Database_DevOps_2026_Niraj_Katkamwar_llm_agents_delivery
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Niraj Katkamwar](https://www.conf42.com/speaker_Niraj_Katkamwar) (Software Engineer @ Intuit), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Niraj_Katkamwar_llm_agents_delivery
 
 Video: https://www.youtube.com/watch?v=n7xbZUjdKxw
 
@@ -15,6 +15,10 @@ A core focus of this approach is aligning application and database changes withi
 This framework significantly reduces manual effort in feature delivery, accelerates release cycles, and improves collaboration between business stakeholders, developers, and data engineers. By enabling teams to define requirements in natural language and automatically generate synchronized application and database updates, it introduces a new paradigm for continuous delivery in microservice ecosystems.
 
 Real-world implementations demonstrate measurable gains in deployment speed, system stability, and schema governance. Attendees will gain practical insights into integrating LLM-driven automation into existing DevOps pipelines, with a focus on scalable, reliable, and database-centric system evolution.
+
+## How to cite this talk
+
+Niraj Katkamwar, "Prompt-Driven Microservice & Database Evolution: Using LLMs for Automated Schema Migration and DevOps Delivery", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Niraj_Katkamwar_llm_agents_delivery
 
 ## Transcript
 

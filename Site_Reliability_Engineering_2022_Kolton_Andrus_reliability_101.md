@@ -1,6 +1,6 @@
 # Reliability 101
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Kolton Andrus](https://www.conf42.com/speaker_Kolton_Andrus) (Founder & CTO @ Gremlin). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Kolton_Andrus_reliability_101
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Kolton Andrus](https://www.conf42.com/speaker_Kolton_Andrus) (Founder & CTO @ Gremlin), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Kolton_Andrus_reliability_101
 
 Video: https://www.youtube.com/watch?v=NMG_JWYN_28
 
@@ -23,6 +23,10 @@ In this 101 talk, I will share the basics every team should know to start their 
 - James Hamilton: If we're unwilling to do testing and to validate our recovery mechanisms, then likely those recovery mechanisms won't work when needed. We have to debug, diagnose and fix at the same time. We want to make sure they work and have confidence in them.
 
 - Go hit redundancy. Graduate to being able to lose a zone or a data center. Turn your disaster recovery plan from an academic paper exercise into a real live exercise. Lastly, and not to be understated, we need to be able to train our teams.
+
+## How to cite this talk
+
+Kolton Andrus, "Reliability 101", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Kolton_Andrus_reliability_101
 
 ## Transcript
 

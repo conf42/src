@@ -1,12 +1,16 @@
 # Automating Continuous Compliance for Scalable and Sustainable SaaS Delivery
 
-A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Pooja Ranjan](https://www.conf42.com/speaker_Pooja_Ranjan) (Engineering Manager @ Oracle America Inc.). Page: https://www.conf42.com/DevOps_2026_Pooja_Ranjan_compliance_saas_governance
+A talk at [Conf42 DevOps 2026](https://www.conf42.com/devops2026) by [Pooja Ranjan](https://www.conf42.com/speaker_Pooja_Ranjan) (Engineering Manager @ Oracle America Inc.), January 22 2026. Page: https://www.conf42.com/DevOps_2026_Pooja_Ranjan_compliance_saas_governance
 
 Video: https://www.youtube.com/watch?v=j-JAhJ5I8eQ
 
 ## Abstract
 
 Discover how automation-driven compliance powers resilient, scalable, and energy-efficient SaaS delivery. Learn practical frameworks that boost uptime, cut engineering waste, and turn DevOps compliance into a strategic advantage, not a bottleneck.
+
+## How to cite this talk
+
+Pooja Ranjan, "Automating Continuous Compliance for Scalable and Sustainable SaaS Delivery", Conf42 DevOps 2026, January 22 2026. https://www.conf42.com/DevOps_2026_Pooja_Ranjan_compliance_saas_governance
 
 ## Transcript
 

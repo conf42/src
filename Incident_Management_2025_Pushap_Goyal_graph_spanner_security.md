@@ -1,12 +1,16 @@
 # Accelerating Incident Response with Distributed Graph Technology: Leveraging Google Spanner Graph for Complex Security Incident Investigation
 
-A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Pushap Goyal](https://www.conf42.com/speaker_Pushap_Goyal) (Software Engineer @ Google). Page: https://www.conf42.com/Incident_Management_2025_Pushap_Goyal_graph_spanner_security
+A talk at [Conf42 Incident Management 2025](https://www.conf42.com/im2025) by [Pushap Goyal](https://www.conf42.com/speaker_Pushap_Goyal) (Software Engineer @ Google), October 2 2025. Page: https://www.conf42.com/Incident_Management_2025_Pushap_Goyal_graph_spanner_security
 
 Video: https://www.youtube.com/watch?v=A43DG52tAvQ
 
 ## Abstract
 
 Transform incident response with Google Spanner Graph! Trace complex attacks across distributed systems in real-time, eliminate data silos, and slash investigation times. See revolutionary graph technology turn chaotic incidents into clear attack stories.
+
+## How to cite this talk
+
+Pushap Goyal, "Accelerating Incident Response with Distributed Graph Technology: Leveraging Google Spanner Graph for Complex Security Incident Investigation", Conf42 Incident Management 2025, October 2 2025. https://www.conf42.com/Incident_Management_2025_Pushap_Goyal_graph_spanner_security
 
 ## Transcript
 

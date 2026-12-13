@@ -1,12 +1,16 @@
 # Aircraft Observability Revolution: How Digital Twins Transform Flight Data into Predictive Maintenance Insights
 
-A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Divakar Duraiyan](https://www.conf42.com/speaker_Divakar_Duraiyan) (Technical Architect @ Tata Consultancy Services). Page: https://www.conf42.com/Observability_2025_Divakar_Duraiyan_aircraft_digital_twins
+A talk at [Conf42 Observability 2025](https://www.conf42.com/obs2025) by [Divakar Duraiyan](https://www.conf42.com/speaker_Divakar_Duraiyan) (Technical Architect @ Tata Consultancy Services), June 5 2025. Page: https://www.conf42.com/Observability_2025_Divakar_Duraiyan_aircraft_digital_twins
 
 Video: https://www.youtube.com/watch?v=778XTZ5ob3w
 
 ## Abstract
 
 Discover how modern aircraft digital twins process 1.2TB of daily telemetry to predict failures 28 days in advance with 97% accuracy, slashing downtime and saving millions. See how aviation's cutting-edge observability techniques can revolutionize your monitoring strategy.
+
+## How to cite this talk
+
+Divakar Duraiyan, "Aircraft Observability Revolution: How Digital Twins Transform Flight Data into Predictive Maintenance Insights", Conf42 Observability 2025, June 5 2025. https://www.conf42.com/Observability_2025_Divakar_Duraiyan_aircraft_digital_twins
 
 ## Transcript
 

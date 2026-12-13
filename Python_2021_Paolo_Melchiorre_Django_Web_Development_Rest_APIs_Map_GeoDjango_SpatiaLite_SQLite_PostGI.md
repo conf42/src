@@ -1,6 +1,6 @@
 # Maps with Django
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Paolo Melchiorre](https://www.conf42.com/speaker_Paolo_Melchiorre) (CTO @ 20tab). Page: https://www.conf42.com/Python_2021_Paolo_Melchiorre_Django_Web_Development_Rest_APIs_Map_GeoDjango_SpatiaLite_SQLite_PostGI
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Paolo Melchiorre](https://www.conf42.com/speaker_Paolo_Melchiorre) (CTO @ 20tab), May 27 2021. Page: https://www.conf42.com/Python_2021_Paolo_Melchiorre_Django_Web_Development_Rest_APIs_Map_GeoDjango_SpatiaLite_SQLite_PostGI
 
 Video: https://www.youtube.com/watch?v=9dPQ0DDGVO4
 
@@ -31,6 +31,10 @@ more complex and interactive map based on PostGIS/PostgreSQL.
 - Django added the geographic functionality a few years ago in the country GIS module. To use Geodjango correctly, we need to change our database engine and use one of the compatible database backend. To easily insert new markers in the map, we use the Django admin interface.
 
 - The first one is read the documentation in the Django website. To find out more about my personal work with Python and Django, use all my contacts using this QR code. You can download this presentation from my website. Enjoy the tool in the conference.
+
+## How to cite this talk
+
+Paolo Melchiorre, "Maps with Django", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Paolo_Melchiorre_Django_Web_Development_Rest_APIs_Map_GeoDjango_SpatiaLite_SQLite_PostGI
 
 ## Transcript
 

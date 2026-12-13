@@ -1,6 +1,6 @@
 # Your Monitors Approved Every Bad Fix: What Happened When AI Agents Repaired 64 Broken Pipelines
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Akshay Sharma](https://www.conf42.com/speaker_Akshay_Sharma) (Lead Member of Technical Staff @ Salesforce). Page: https://www.conf42.com/Chaos_Engineering_2026_Akshay_Sharma_agents_pipelines_monitors
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Akshay Sharma](https://www.conf42.com/speaker_Akshay_Sharma) (Lead Member of Technical Staff @ Salesforce), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Akshay_Sharma_agents_pipelines_monitors
 
 Video: https://www.youtube.com/watch?v=WCo-VsOpZ3Y
 
@@ -13,6 +13,10 @@ The uncomfortable result: production-style monitors approved every harmful fix t
 This talk walks through the experiment like a chaos game day: how the failures were injected, where the agents fixed the symptom instead of the cause, and why “the job succeeded” is the wrong check for AI-made changes. I’ll close with pipeverify, an open-source tool and GitHub Action that checks a pipeline change against the source data before it ships.
 
 You’ll leave with a practical rule for letting agents touch production: decide whether to fix or page based on evidence, not green dashboards.
+
+## How to cite this talk
+
+Akshay Sharma, "Your Monitors Approved Every Bad Fix: What Happened When AI Agents Repaired 64 Broken Pipelines", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Akshay_Sharma_agents_pipelines_monitors
 
 ## Transcript
 

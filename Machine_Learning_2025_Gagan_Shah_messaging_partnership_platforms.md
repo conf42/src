@@ -1,12 +1,16 @@
 # The AI-Human Partnership: Transforming Professional Messaging Platforms for the Future
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Gagan Shah](https://www.conf42.com/speaker_Gagan_Shah) (Head of Product | Money products for Mid Market Businesses @ Intuit). Page: https://www.conf42.com/Machine_Learning_2025_Gagan_Shah_messaging_partnership_platforms
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Gagan Shah](https://www.conf42.com/speaker_Gagan_Shah) (Head of Product | Money products for Mid Market Businesses @ Intuit), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Gagan_Shah_messaging_partnership_platforms
 
 Video: https://www.youtube.com/watch?v=8ogFyIi-lsg
 
 ## Abstract
 
 Discover how we transformed LinkedIn's messaging with AI, boosting engagement by millions while maintaining authentic connections. Learn the ML breakthroughs behind smart replies and get actionable strategies to implement human-AI synergy in your own platforms.
+
+## How to cite this talk
+
+Gagan Shah, "The AI-Human Partnership: Transforming Professional Messaging Platforms for the Future", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Gagan_Shah_messaging_partnership_platforms
 
 ## Transcript
 

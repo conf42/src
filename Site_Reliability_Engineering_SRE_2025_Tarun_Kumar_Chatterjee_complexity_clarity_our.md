@@ -1,12 +1,16 @@
 # From Complexity to Clarity: Our Serverless Journey That Slashed Costs While Boosting Developer Velocity
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Tarun Kumar Chatterjee](https://www.conf42.com/speaker_Tarun_Kumar_Chatterjee) (.NET Senior Lead Developer @ Presidio). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Tarun_Kumar_Chatterjee_complexity_clarity_our
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Tarun Kumar Chatterjee](https://www.conf42.com/speaker_Tarun_Kumar_Chatterjee) (.NET Senior Lead Developer @ Presidio), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Tarun_Kumar_Chatterjee_complexity_clarity_our
 
 Video: https://www.youtube.com/watch?v=Lgki-2gTlqk
 
 ## Abstract
 
 Discover how we transformed our infrastructure with serverless, slashing costs while boosting developer productivity. I'll share our journey—challenges, solutions, and wins—giving you a practical roadmap to similar results. No theory, just battle-tested strategies you can implement today.
+
+## How to cite this talk
+
+Tarun Kumar Chatterjee, "From Complexity to Clarity: Our Serverless Journey That Slashed Costs While Boosting Developer Velocity", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Tarun_Kumar_Chatterjee_complexity_clarity_our
 
 ## Transcript
 

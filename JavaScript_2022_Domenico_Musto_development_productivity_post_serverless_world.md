@@ -1,6 +1,6 @@
 # Development productivity in a post serverless world
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Domenico Musto](https://www.conf42.com/speaker_Domenico_Musto) (Principal Engineer @ Chronomics). Page: https://www.conf42.com/JavaScript_2022_Domenico_Musto_development_productivity_post_serverless_world
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Domenico Musto](https://www.conf42.com/speaker_Domenico_Musto) (Principal Engineer @ Chronomics), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Domenico_Musto_development_productivity_post_serverless_world
 
 Video: https://www.youtube.com/watch?v=lR37KXqzrow
 
@@ -25,6 +25,10 @@ Warning: this talk might contain code
 - Pulumi lets you create an application in a single language. You need to tell Pulumi on which cloud provider I want this application to be created. Then you need to install the AWS NPM package. Finally, you can actually deploy the application.
 
 - Next pattern I want to talk about is infrastructure from code. The idea here would be that the system whats I built, it's decoupled from any cloud provider. And that infrastructure just becomes a sub resource of the application.
+
+## How to cite this talk
+
+Domenico Musto, "Development productivity in a post serverless world", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Domenico_Musto_development_productivity_post_serverless_world
 
 ## Transcript
 

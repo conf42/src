@@ -1,6 +1,6 @@
 # How to deal with technical debt: lessons learned from 300+ engineering teams
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Alexandre Omeyer](https://www.conf42.com/speaker_Alexandre_Omeyer) (CEO @ Stepsize). Page: https://www.conf42.com/JavaScript_2021_Alexandre_Omeyer_technical_deb_300_engineering_teams
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Alexandre Omeyer](https://www.conf42.com/speaker_Alexandre_Omeyer) (CEO @ Stepsize), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Alexandre_Omeyer_technical_deb_300_engineering_teams
 
 Video: https://www.youtube.com/watch?v=qZO6m7stVSg
 
@@ -42,6 +42,10 @@ Talk outline:
 - Tech debt can hinder your capacity to deliver value to the customer in many ways. You need to have conversations about tech debt in your usual sprint ceremonies. We built an editor first issue tracker that engineers can use to keep track of tech debt right in the code where it lives.
 
 - Tech debt is inevitable due to entropy in the code base. The best way to manage technical deb is to create an engineering culture of ownership. Use step size to track tank debt directly from the editor. By managing tech debt carefully, you can start using our product for free on stepsize. com.
+
+## How to cite this talk
+
+Alexandre Omeyer, "How to deal with technical debt: lessons learned from 300+ engineering teams", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Alexandre_Omeyer_technical_deb_300_engineering_teams
 
 ## Transcript
 

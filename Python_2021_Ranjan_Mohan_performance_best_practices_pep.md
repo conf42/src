@@ -1,6 +1,6 @@
 # Python - best practices
 
-A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Ranjan Mohan](https://www.conf42.com/speaker_Ranjan_Mohan) (Senior Software Engineer @ Thales). Page: https://www.conf42.com/Python_2021_Ranjan_Mohan_performance_best_practices_pep
+A talk at [Conf42 Python 2021](https://www.conf42.com/python2021) by [Ranjan Mohan](https://www.conf42.com/speaker_Ranjan_Mohan) (Senior Software Engineer @ Thales), May 27 2021. Page: https://www.conf42.com/Python_2021_Ranjan_Mohan_performance_best_practices_pep
 
 Video: https://www.youtube.com/watch?v=ioFwOt3_aWg
 
@@ -24,6 +24,10 @@ Python easily makes it to the top 5 on several reports for widely used programmi
 - Whenever we have huge list of values, there are two ways we can go about checking it. One is to use a for loop and then just check if the number is present within that. The other approach is simply to use the in. This is way more efficient in most of the scenarios.
 
 - Due to a time constraint, I had to restrict the number of best practices I could discuss with you folks. But I would love to hear feedback from you and any other best practices that you may recommend. And any constructive criticism feedback is more than welcome.
+
+## How to cite this talk
+
+Ranjan Mohan, "Python - best practices", Conf42 Python 2021, May 27 2021. https://www.conf42.com/Python_2021_Ranjan_Mohan_performance_best_practices_pep
 
 ## Transcript
 

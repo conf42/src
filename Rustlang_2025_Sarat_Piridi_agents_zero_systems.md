@@ -1,12 +1,16 @@
 # Building Rust-Powered Copilot Automation: Cross-Industry AI Process Systems
 
-A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Sarat Piridi](https://www.conf42.com/speaker_Sarat_Piridi) (Senior Engineer @ Hanwah- Qcells). Page: https://www.conf42.com/Rustlang_2025_Sarat_Piridi_agents_zero_systems
+A talk at [Conf42 Rustlang 2025](https://www.conf42.com/rustlang2025) by [Sarat Piridi](https://www.conf42.com/speaker_Sarat_Piridi) (Senior Engineer @ Hanwah- Qcells), August 21 2025. Page: https://www.conf42.com/Rustlang_2025_Sarat_Piridi_agents_zero_systems
 
 Video: https://www.youtube.com/watch?v=WdXl4mTDKRQ
 
 ## Abstract
 
 Watch Rust eliminate 90% of maintenance costs while processing millions of transactions! See real AI agents built in Rust that saved banks months of loan processing, retailers from inventory chaos, and manufacturers from supplier nightmares. Zero crashes, blazing speed!
+
+## How to cite this talk
+
+Sarat Piridi, "Building Rust-Powered Copilot Automation: Cross-Industry AI Process Systems", Conf42 Rustlang 2025, August 21 2025. https://www.conf42.com/Rustlang_2025_Sarat_Piridi_agents_zero_systems
 
 ## Transcript
 

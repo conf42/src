@@ -1,12 +1,16 @@
 # Building Resilient Healthcare Platforms at Scale: Engineering AI-Powered Solutions for 700M+ Global Senior Travelers
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Raphael Shobi A T](https://www.conf42.com/speaker_Raphael_Shobi_A_T) (Senior Software Engineer @ ATPCO). Page: https://www.conf42.com/Platform_Engineering_2025_Raphael_Shobi_A_T_solutions_senior_travelers
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Raphael Shobi A T](https://www.conf42.com/speaker_Raphael_Shobi_A_T) (Senior Software Engineer @ ATPCO), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Raphael_Shobi_A_T_solutions_senior_travelers
 
 Video: https://www.youtube.com/watch?v=kFgh5HI0NKA
 
 ## Abstract
 
 Built a healthcare platform serving 700M+ seniors globally? 12M daily API calls, 99.97% uptime, 200ms response times for LIFE-OR-DEATH alerts. From 6-hour deployments to 12 minutes. Kubernetes, chaos engineering, blockchain compliance—see how we solved impossible scale. Lives depend on it!
+
+## How to cite this talk
+
+Raphael Shobi A T, "Building Resilient Healthcare Platforms at Scale: Engineering AI-Powered Solutions for 700M+ Global Senior Travelers", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Raphael_Shobi_A_T_solutions_senior_travelers
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Prompt Engineering: Mastering the Art and Science of AI Communication
 
-A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Charlie Reynolds](https://www.conf42.com/speaker_Charlie_Reynolds) (Founder @ CTR Consulting). Page: https://www.conf42.com/Prompt_Engineering_2024_Charlie_Reynolds_promptengineering_science_art
+A talk at [Conf42 Prompt Engineering 2024](https://www.conf42.com/prompt2024) by [Charlie Reynolds](https://www.conf42.com/speaker_Charlie_Reynolds) (Founder @ CTR Consulting), November 14 2024. Page: https://www.conf42.com/Prompt_Engineering_2024_Charlie_Reynolds_promptengineering_science_art
 
 Video: https://www.youtube.com/watch?v=dbc-zMn1UZo
 
 ## Abstract
 
 Unlock the secrets behind crafting effective AI prompts that power everything from chatbots to code generation. Learn real-world techniques and best practices to optimize interactions with AI models, whether you're a developer, product manager, or tech enthusiast.
+
+## How to cite this talk
+
+Charlie Reynolds, "Prompt Engineering: Mastering the Art and Science of AI Communication", Conf42 Prompt Engineering 2024, November 14 2024. https://www.conf42.com/Prompt_Engineering_2024_Charlie_Reynolds_promptengineering_science_art
 
 ## Transcript
 

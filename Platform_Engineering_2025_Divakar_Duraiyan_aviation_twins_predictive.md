@@ -1,12 +1,16 @@
 # Engineering Predictive Platforms: How Digital Twins Are Transforming Aviation Maintenance at Scale
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Divakar Duraiyan](https://www.conf42.com/speaker_Divakar_Duraiyan) (Technical Architect @ Tata Consultancy Services). Page: https://www.conf42.com/Platform_Engineering_2025_Divakar_Duraiyan_aviation_twins_predictive
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Divakar Duraiyan](https://www.conf42.com/speaker_Divakar_Duraiyan) (Technical Architect @ Tata Consultancy Services), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Divakar_Duraiyan_aviation_twins_predictive
 
 Video: https://www.youtube.com/watch?v=1QjoeWnIcXc
 
 ## Abstract
 
 Discover how aviation-grade digital twins process 1.2TB of data daily to predict failures 28 days in advance, cut downtime by 92.7%, and save $9.5M per aircraft. Learn how platform engineering is powering the future of real-time, predictive maintenance at global scale.
+
+## How to cite this talk
+
+Divakar Duraiyan, "Engineering Predictive Platforms: How Digital Twins Are Transforming Aviation Maintenance at Scale", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Divakar_Duraiyan_aviation_twins_predictive
 
 ## Transcript
 

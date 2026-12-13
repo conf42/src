@@ -1,12 +1,16 @@
 # Python-Powered Data Warehousing: Building High-Performance Financial Analytics at Scale
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Bharath Gaddam](https://www.conf42.com/speaker_Bharath_Gaddam) (Senior Database Developer @ Campbellsville University). Page: https://www.conf42.com/Python_2025_Bharath_Gaddam_data_warehousing_scale
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Bharath Gaddam](https://www.conf42.com/speaker_Bharath_Gaddam) (Senior Database Developer @ Campbellsville University), February 6 2025. Page: https://www.conf42.com/Python_2025_Bharath_Gaddam_data_warehousing_scale
 
 Video: https://www.youtube.com/watch?v=Dj3KOknfWbk
 
 ## Abstract
 
 Discover how Python is transforming financial data warehousing, enabling 60% faster analytics at major banks. Get hands-on with scalable architectures, optimization techniques for billion-row datasets, and cloud integration patterns that cut costs by 35%. Real code, real performance, real impact.
+
+## How to cite this talk
+
+Bharath Gaddam, "Python-Powered Data Warehousing: Building High-Performance Financial Analytics at Scale", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Bharath_Gaddam_data_warehousing_scale
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Development, Customization, and Maintenance of White-Label Android Applications
 
-A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Dmitrii Nikitin](https://www.conf42.com/speaker_Dmitrii_Nikitin) (Android Team Leader @ Quadcode). Page: https://www.conf42.com/Chaos_Engineering_2025_Dmitrii_Nikitin_development_maintenance_applications
+A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Dmitrii Nikitin](https://www.conf42.com/speaker_Dmitrii_Nikitin) (Android Team Leader @ Quadcode), February 20 2025. Page: https://www.conf42.com/Chaos_Engineering_2025_Dmitrii_Nikitin_development_maintenance_applications
 
 Video: https://www.youtube.com/watch?v=W7IGcIBB02Y
 
 ## Abstract
 
 Discover how to efficiently develop Android white-label apps, from modularizing changes and building design systems to automating tests and streamlining release cycles. I'll share my experience how to publish apps quickly and independently, ensuring flexibility and scalability for diverse use cases
+
+## How to cite this talk
+
+Dmitrii Nikitin, "Development, Customization, and Maintenance of White-Label Android Applications", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Dmitrii_Nikitin_development_maintenance_applications
 
 ## Transcript
 

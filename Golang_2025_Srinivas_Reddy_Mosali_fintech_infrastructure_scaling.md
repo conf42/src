@@ -1,12 +1,16 @@
 # Zero Downtime, Zero Excuses: Scaling Fintech Infrastructure That Never Blinks
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Srinivas Reddy Mosali](https://www.conf42.com/speaker_Srinivas_Reddy_Mosali) (Senior Consultant - Systems Engineer @ Visa). Page: https://www.conf42.com/Golang_2025_Srinivas_Reddy_Mosali_fintech_infrastructure_scaling
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Srinivas Reddy Mosali](https://www.conf42.com/speaker_Srinivas_Reddy_Mosali) (Senior Consultant - Systems Engineer @ Visa), April 3 2025. Page: https://www.conf42.com/Golang_2025_Srinivas_Reddy_Mosali_fintech_infrastructure_scaling
 
 Video: https://www.youtube.com/watch?v=IfYdxScsrZY
 
 ## Abstract
 
 Learn how we scaled our fintech platform through a viral growth surge while maintaining 99.99% uptime. From AI-powered incident response to regulatory-compliant SRE practices, discover battle-tested strategies for building reliable financial systems at scale.
+
+## How to cite this talk
+
+Srinivas Reddy Mosali, "Zero Downtime, Zero Excuses: Scaling Fintech Infrastructure That Never Blinks", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Srinivas_Reddy_Mosali_fintech_infrastructure_scaling
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Machine Learning for Smarter Expense Management: Transforming Financial Data into Strategic Insights
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Vishal Gangarapu](https://www.conf42.com/speaker_Vishal_Gangarapu) (Executive Director - Finance Data Analytics & Transformation @ Mizuho). Page: https://www.conf42.com/Machine_Learning_2025_Vishal_Gangarapu_expense_insights_management
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Vishal Gangarapu](https://www.conf42.com/speaker_Vishal_Gangarapu) (Executive Director - Finance Data Analytics & Transformation @ Mizuho), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Vishal_Gangarapu_expense_insights_management
 
 Video: https://www.youtube.com/watch?v=d7WeekZDZ28
 
 ## Abstract
 
 Discover how ML transforms expense management from a financial burden into a strategic powerhouse! Learn to structure data for 91% accurate cost allocation, spot anomalies with 87% precision, and find hidden savings of 12-18%. Turn your financial data into your competitive edge.
+
+## How to cite this talk
+
+Vishal Gangarapu, "Machine Learning for Smarter Expense Management: Transforming Financial Data into Strategic Insights", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Vishal_Gangarapu_expense_insights_management
 
 ## Transcript
 

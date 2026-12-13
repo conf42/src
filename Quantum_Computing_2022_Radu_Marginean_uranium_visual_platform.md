@@ -1,6 +1,6 @@
 # Uranium - a visual quantum computing platform
 
-A talk at [Conf42 Quantum Computing 2022](https://www.conf42.com/quantum2022) by [Radu Marginean](https://www.conf42.com/speaker_Radu_Marginean) (Software Developer). Page: https://www.conf42.com/Quantum_Computing_2022_Radu_Marginean_uranium_visual_platform
+A talk at [Conf42 Quantum Computing 2022](https://www.conf42.com/quantum2022) by [Radu Marginean](https://www.conf42.com/speaker_Radu_Marginean) (Software Developer), June 30 2022. Page: https://www.conf42.com/Quantum_Computing_2022_Radu_Marginean_uranium_visual_platform
 
 Video: https://www.youtube.com/watch?v=MJFy3gucdIs
 
@@ -13,6 +13,10 @@ Many of the quantum circuits used in the NISQ era, and beyond, can be understood
 - Many of the quantum circuits used in the niscar and beyond can be understood visually as a collection of gates placed in a circuit. Circuits running one algorithm are often reused in more complicated ones. Uranium is a platform that intends to fill this unoccupied space.
 
 - In the future, we want to scale our editor to hundreds of, even perhaps thousands of qubits. Another interesting feature that we might try to add support for is running semi classical quantum algorithms like VQE and QA using our simulator. If you have any feedback, questions or feature requests, please contact us on Discord.
+
+## How to cite this talk
+
+Radu Marginean, "Uranium - a visual quantum computing platform", Conf42 Quantum Computing 2022, June 30 2022. https://www.conf42.com/Quantum_Computing_2022_Radu_Marginean_uranium_visual_platform
 
 ## Transcript
 

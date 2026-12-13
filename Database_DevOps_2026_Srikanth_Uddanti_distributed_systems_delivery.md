@@ -1,6 +1,6 @@
 # Modern Distributed Databases: Architecture, DevOps, and Operational Trade-offs
 
-A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Srikanth Uddanti](https://www.conf42.com/speaker_Srikanth_Uddanti) (Sr Manager, Software Development & Engineering @ Charles Schwab Inc). Page: https://www.conf42.com/Database_DevOps_2026_Srikanth_Uddanti_distributed_systems_delivery
+A talk at [Conf42 Database DevOps 2026](https://www.conf42.com/dbd2026) by [Srikanth Uddanti](https://www.conf42.com/speaker_Srikanth_Uddanti) (Sr Manager, Software Development & Engineering @ Charles Schwab Inc), June 4 2026. Page: https://www.conf42.com/Database_DevOps_2026_Srikanth_Uddanti_distributed_systems_delivery
 
 Video: https://www.youtube.com/watch?v=fc3KjkIWdD4
 
@@ -11,6 +11,10 @@ As organizations scale cloud-native platforms, traditional monolithic databases 
 We will examine foundational concepts such as the CAP theorem, replication models, sharding strategies, and consensus protocols like Raft and Paxos that enable modern distributed databases to maintain availability, performance, and fault tolerance. The talk will also highlight how DevOps-driven automation through infrastructure as code, configuration management, and continuous deployment improves database reliability, scalability, and operational efficiency in production environments.
 
 Additionally, the session will address modern security and governance practices including zero-trust infrastructure, certificate-based authentication, and distributed key management. Attendees will gain practical insights into managing distributed databases through DevOps methodologies, optimizing operational workflows, and building secure, scalable, and highly automated data platforms for modern enterprise and cloud-native applications.
+
+## How to cite this talk
+
+Srikanth Uddanti, "Modern Distributed Databases: Architecture, DevOps, and Operational Trade-offs", Conf42 Database DevOps 2026, June 4 2026. https://www.conf42.com/Database_DevOps_2026_Srikanth_Uddanti_distributed_systems_delivery
 
 ## Transcript
 

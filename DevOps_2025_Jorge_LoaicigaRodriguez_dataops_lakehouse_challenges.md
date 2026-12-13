@@ -1,12 +1,16 @@
 # Bring your DataOps to the Data Lakehouse: What are the benefits and how to navigate the common challenges
 
-A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Jorge Loaiciga-Rodriguez](https://www.conf42.com/speaker_Jorge_LoaicigaRodriguez) (Senior Platform Engineer @ Perelyn). Page: https://www.conf42.com/DevOps_2025_Jorge_LoaicigaRodriguez_dataops_lakehouse_challenges
+A talk at [Conf42 DevOps 2025](https://www.conf42.com/devops2025) by [Jorge Loaiciga-Rodriguez](https://www.conf42.com/speaker_Jorge_LoaicigaRodriguez) (Senior Platform Engineer @ Perelyn), January 23 2025. Page: https://www.conf42.com/DevOps_2025_Jorge_LoaicigaRodriguez_dataops_lakehouse_challenges
 
 Video: https://www.youtube.com/watch?v=bi8kpDUQlUc
 
 ## Abstract
 
 DataOps principles go well in tandem with Data Lakehouse architectures, and both help in aligning stakeholders, managing change, and driving trust in data. Backing up our considerations with real-world examples, let's voice some actionable points for overcoming the common implementation challenges.
+
+## How to cite this talk
+
+Jorge Loaiciga-Rodriguez, "Bring your DataOps to the Data Lakehouse: What are the benefits and how to navigate the common challenges", Conf42 DevOps 2025, January 23 2025. https://www.conf42.com/DevOps_2025_Jorge_LoaicigaRodriguez_dataops_lakehouse_challenges
 
 ## Transcript
 

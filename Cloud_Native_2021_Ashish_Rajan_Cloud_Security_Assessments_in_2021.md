@@ -1,6 +1,6 @@
 # Truth about running Cloud Security Assessments in 2021
 
-A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Ashish Rajan](https://www.conf42.com/speaker_Ashish_Rajan) (Producer and Host @ Cloud Security Podcast). Page: https://www.conf42.com/Cloud_Native_2021_Ashish_Rajan_Cloud_Security_Assessments_in_2021
+A talk at [Conf42 Cloud Native 2021](https://www.conf42.com/cloud2021) by [Ashish Rajan](https://www.conf42.com/speaker_Ashish_Rajan) (Producer and Host @ Cloud Security Podcast), April 29 2021. Page: https://www.conf42.com/Cloud_Native_2021_Ashish_Rajan_Cloud_Security_Assessments_in_2021
 
 Video: https://www.youtube.com/watch?v=LMa3gQR1jFU
 
@@ -37,6 +37,10 @@ If you are a seasoned Cloud Security Assessment running person or If you are loo
 - Another version that's coming out which is specifically for infrastructure as code, which I believe is almost like the next generation of cloud security. These are lists which are applicable across the board for the moment. So definitely check these out and obviously ask any questions if you have any.
 
 - You definitely need both continuous as well as point in time assessments. Running an assessment on premise is not the same as running assessment on cloud. A successful compliance certification doesn't really mean you're secure. Find your trusted advisor to get a real picture of risk in your cloud environment.
+
+## How to cite this talk
+
+Ashish Rajan, "Truth about running Cloud Security Assessments in 2021", Conf42 Cloud Native 2021, April 29 2021. https://www.conf42.com/Cloud_Native_2021_Ashish_Rajan_Cloud_Security_Assessments_in_2021
 
 ## Transcript
 

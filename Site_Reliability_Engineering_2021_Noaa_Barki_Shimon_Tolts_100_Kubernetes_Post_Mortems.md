@@ -1,6 +1,6 @@
 # What we learned from reading 100+ Kubernetes Post-Mortems
 
-A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Noaa Barki](https://www.conf42.com/speaker_Noaa_Barki) (Full-stack Developer @ Datree) and [Shimon Tolts](https://www.conf42.com/speaker_Shimon_Tolts) (CEO @ Datree). Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Noaa_Barki_Shimon_Tolts_100_Kubernetes_Post_Mortems
+A talk at [Conf42 Site Reliability Engineering 2021](https://www.conf42.com/sre2021) by [Noaa Barki](https://www.conf42.com/speaker_Noaa_Barki) (Full-stack Developer @ Datree) and [Shimon Tolts](https://www.conf42.com/speaker_Shimon_Tolts) (CEO @ Datree), September 30 2021. Page: https://www.conf42.com/Site_Reliability_Engineering_2021_Noaa_Barki_Shimon_Tolts_100_Kubernetes_Post_Mortems
 
 Video: https://www.youtube.com/watch?v=ah0DJT5DYJM
 
@@ -37,6 +37,10 @@ In this talk we have aggregated for you the insights we gathered, and in particu
 - The tree is basically the same as confidence and gatekeeper only. We have predefined rules and rule packs that you can enable and disable. And then finally it has a centralized management mechanism. I really hope that this will inspire you to start thinking about your policies.
 
 - Great. Thank you very much, Iman. And let us know if you have any questions. Bye.
+
+## How to cite this talk
+
+Noaa Barki and Shimon Tolts, "What we learned from reading 100+ Kubernetes Post-Mortems", Conf42 Site Reliability Engineering 2021, September 30 2021. https://www.conf42.com/Site_Reliability_Engineering_2021_Noaa_Barki_Shimon_Tolts_100_Kubernetes_Post_Mortems
 
 ## Transcript
 

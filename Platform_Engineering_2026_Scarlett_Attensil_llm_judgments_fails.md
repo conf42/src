@@ -1,6 +1,6 @@
 # How Many Judgments Can One LLM Make Before It Fails?
 
-A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Scarlett Attensil](https://www.conf42.com/speaker_Scarlett_Attensil) (Senior Developer Educator @ LaunchDarkly). Page: https://www.conf42.com/Platform_Engineering_2026_Scarlett_Attensil_llm_judgments_fails
+A talk at [Conf42 Platform Engineering 2026](https://www.conf42.com/platform2026) by [Scarlett Attensil](https://www.conf42.com/speaker_Scarlett_Attensil) (Senior Developer Educator @ LaunchDarkly), November 5 2026. Page: https://www.conf42.com/Platform_Engineering_2026_Scarlett_Attensil_llm_judgments_fails
 
 Video: https://www.youtube.com/watch?v=8kvVDKAAJl8
 
@@ -13,6 +13,10 @@ I built an experiment that keeps the criteria constant while varying how many sh
 In the documented five-criterion pilot, cost per thousand criteria fell from $0.593 to $0.318, with no statistically detectable accuracy change. That finding is specific to the comparison; it is not proof of equivalence or a universal packing limit.
 
 This talk walks through the experimental controls, a rubric-anchoring failure, and the limits of extending the study with synthetic corruptions. Attendees will leave with a method for testing a packing change before adopting it in a shared evaluation pipeline, including what to hold constant, which quality and cost measures to report, and when the evidence is too weak to justify rollout.
+
+## How to cite this talk
+
+Scarlett Attensil, "How Many Judgments Can One LLM Make Before It Fails?", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Scarlett_Attensil_llm_judgments_fails
 
 ## Transcript
 

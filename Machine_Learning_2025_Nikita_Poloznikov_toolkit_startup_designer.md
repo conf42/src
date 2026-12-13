@@ -1,12 +1,16 @@
 # AI-Powered Startup Toolkit for a Product Designer
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Nikita Poloznikov](https://www.conf42.com/speaker_Nikita_Poloznikov) (Head of Design @ Jazari). Page: https://www.conf42.com/Machine_Learning_2025_Nikita_Poloznikov_toolkit_startup_designer
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Nikita Poloznikov](https://www.conf42.com/speaker_Nikita_Poloznikov) (Head of Design @ Jazari), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Nikita_Poloznikov_toolkit_startup_designer
 
 Video: https://www.youtube.com/watch?v=Oc8rkzoFHco
 
 ## Abstract
 
 Discover how AI is transforming the product design workflow—from ideation to iteration—with a powerful toolkit that empowers designers to build smarter, faster, and more user-centric startups
+
+## How to cite this talk
+
+Nikita Poloznikov, "AI-Powered Startup Toolkit for a Product Designer", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Nikita_Poloznikov_toolkit_startup_designer
 
 ## Transcript
 

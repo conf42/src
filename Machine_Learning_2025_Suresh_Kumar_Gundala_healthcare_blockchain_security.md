@@ -1,6 +1,6 @@
 # Revolutionizing Healthcare with Enterprise Architecture: Distributed Systems, Blockchain, and Security
 
-A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Suresh Kumar Gundala](https://www.conf42.com/speaker_Suresh_Kumar_Gundala) (Karnataka State Open University). Page: https://www.conf42.com/Machine_Learning_2025_Suresh_Kumar_Gundala_healthcare_blockchain_security
+A talk at [Conf42 Machine Learning 2025](https://www.conf42.com/ml2025) by [Suresh Kumar Gundala](https://www.conf42.com/speaker_Suresh_Kumar_Gundala) (Karnataka State Open University), May 8 2025. Page: https://www.conf42.com/Machine_Learning_2025_Suresh_Kumar_Gundala_healthcare_blockchain_security
 
 Video: https://www.youtube.com/watch?v=IlTOlS0OREE
 
@@ -33,6 +33,10 @@ This session will cover the **strategic, phased implementation** of EA, starting
 - Empowering healthcare providers to meet **growing demands** - Real-world examples and **data-driven outcomes** showcasing EA's transformative impact
 ## Conclusion
 Join us to explore how **Enterprise Architecture (EA)** is shaping the future of healthcare by fostering a more **secure, interconnected, and efficient ecosystem** for patient care.
+
+## How to cite this talk
+
+Suresh Kumar Gundala, "Revolutionizing Healthcare with Enterprise Architecture: Distributed Systems, Blockchain, and Security", Conf42 Machine Learning 2025, May 8 2025. https://www.conf42.com/Machine_Learning_2025_Suresh_Kumar_Gundala_healthcare_blockchain_security
 
 ## Transcript
 

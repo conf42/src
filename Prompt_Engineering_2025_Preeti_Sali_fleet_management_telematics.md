@@ -1,12 +1,16 @@
 # Cloud Telematics for Fleet Management: Efficiency, Sustainability, and Insights
 
-A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Preeti Sali](https://www.conf42.com/speaker_Preeti_Sali) (Technical Program Manager @ Senior Technical Program Manager at Ford Motor Company). Page: https://www.conf42.com/Prompt_Engineering_2025_Preeti_Sali_fleet_management_telematics
+A talk at [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025) by [Preeti Sali](https://www.conf42.com/speaker_Preeti_Sali) (Technical Program Manager @ Senior Technical Program Manager at Ford Motor Company), November 6 2025. Page: https://www.conf42.com/Prompt_Engineering_2025_Preeti_Sali_fleet_management_telematics
 
 Video: https://www.youtube.com/watch?v=Qpu5C5MUzYg
 
 ## Abstract
 
 Discover how cloud-based telematics is revolutionizing fleet management. Learn how IoT, AI, and predictive analytics boost efficiency, cut costs, and drive sustainability while keeping fleets connected anywhere. Real-world results and future trends included.
+
+## How to cite this talk
+
+Preeti Sali, "Cloud Telematics for Fleet Management: Efficiency, Sustainability, and Insights", Conf42 Prompt Engineering 2025, November 6 2025. https://www.conf42.com/Prompt_Engineering_2025_Preeti_Sali_fleet_management_telematics
 
 ## Transcript
 

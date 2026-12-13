@@ -1,12 +1,16 @@
 # Building Scalable Developer Platforms: Engineering Excellence Through Integrated Tooling and Infrastructure
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Kommireddy Veera Venkata Subrahmanyam](https://www.conf42.com/speaker_Kommireddy_Veera_Venkata_Subrahmanyam) (Micron Technologies). Page: https://www.conf42.com/Platform_Engineering_2025_Kommireddy_Veera_Venkata_Subrahmanyam_tooling_integrated_excellence
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Kommireddy Veera Venkata Subrahmanyam](https://www.conf42.com/speaker_Kommireddy_Veera_Venkata_Subrahmanyam) (Micron Technologies), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Kommireddy_Veera_Venkata_Subrahmanyam_tooling_integrated_excellence
 
 Video: https://www.youtube.com/watch?v=KlpECPb47Qg
 
 ## Abstract
 
 End the infrastructure nightmare! Discover how elite teams built platforms that slashed deployment time 60% and tripled feature velocity. Get the battle-tested frameworks, real metrics, and proven strategies that transform DevOps chaos into unstoppable competitive advantage
+
+## How to cite this talk
+
+Kommireddy Veera Venkata Subrahmanyam, "Building Scalable Developer Platforms: Engineering Excellence Through Integrated Tooling and Infrastructure", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Kommireddy_Veera_Venkata_Subrahmanyam_tooling_integrated_excellence
 
 ## Transcript
 

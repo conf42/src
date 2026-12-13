@@ -1,12 +1,16 @@
 # Enhancing Cybersecurity with Multi-Factor Authentication and Zero-Trust Security Models: A Data-Driven Approach to Modern Defense Strategies
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sandeep Jarugula](https://www.conf42.com/speaker_Sandeep_Jarugula) (Senior Lead Java Full Stack Developer @ U.S. Bank). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sandeep_Jarugula_enhancing_cybersecurity_multi
+A talk at [Conf42 Site Reliability Engineering (SRE) 2025](https://www.conf42.com/sre2025) by [Sandeep Jarugula](https://www.conf42.com/speaker_Sandeep_Jarugula) (Senior Lead Java Full Stack Developer @ U.S. Bank), April 17 2025. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sandeep_Jarugula_enhancing_cybersecurity_multi
 
 Video: https://www.youtube.com/watch?v=8Y8foEPovEU
 
 ## Abstract
 
 Unlock the future of cybersecurity with Multi-Factor Authentication and Zero-Trust Security! Discover how these transformative frameworks reduce breaches by 99.9%, save millions, and protect critical data across industries. Learn actionable strategies to build a resilient
+
+## How to cite this talk
+
+Sandeep Jarugula, "Enhancing Cybersecurity with Multi-Factor Authentication and Zero-Trust Security Models: A Data-Driven Approach to Modern Defense Strategies", Conf42 Site Reliability Engineering (SRE) 2025, April 17 2025. https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sandeep_Jarugula_enhancing_cybersecurity_multi
 
 ## Transcript
 

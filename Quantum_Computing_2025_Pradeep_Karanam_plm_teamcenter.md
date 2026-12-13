@@ -1,12 +1,16 @@
 # Plugging Quantum Power into PLM, Teamcenter: Faster Product Choices, Safer Supply Chains
 
-A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Pradeep Karanam](https://www.conf42.com/speaker_Pradeep_Karanam) (Solutions Architect @ Facebook). Page: https://www.conf42.com/Quantum_Computing_2025_Pradeep_Karanam_plm_teamcenter
+A talk at [Conf42 Quantum Computing 2025](https://www.conf42.com/quantum2025) by [Pradeep Karanam](https://www.conf42.com/speaker_Pradeep_Karanam) (Solutions Architect @ Facebook), June 19 2025. Page: https://www.conf42.com/Quantum_Computing_2025_Pradeep_Karanam_plm_teamcenter
 
 Video: https://www.youtube.com/watch?v=O3MCMwLQ3VM
 
 ## Abstract
 
 Teamcenter already knows every part and option of your product, but when you ask big “What‑if?” questions can wait forever for an answer. We added a small sidecar that sends only the hardest parts of those questions to a cloud quantum computer. The result: option lists that appear 8× faster and purchase plans that cut shortage risk by one‑third without changing anyone’s daily workflow.
+
+## How to cite this talk
+
+Pradeep Karanam, "Plugging Quantum Power into PLM, Teamcenter: Faster Product Choices, Safer Supply Chains", Conf42 Quantum Computing 2025, June 19 2025. https://www.conf42.com/Quantum_Computing_2025_Pradeep_Karanam_plm_teamcenter
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Visually Testing Your Components
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Andrew Knight](https://www.conf42.com/speaker_Andrew_Knight) (The Automation Panda @ Applitools). Page: https://www.conf42.com/JavaScript_2022_Andrew_Knight_visually_testing_components
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Andrew Knight](https://www.conf42.com/speaker_Andrew_Knight) (The Automation Panda @ Applitools), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Andrew_Knight_visually_testing_components
 
 Video: https://www.youtube.com/watch?v=GO9GXUzokkk
 
@@ -27,6 +27,10 @@ We will use [Applitools Eyes](https://applitools.com/products-eyes/) as our visu
 - Two of our tests are unresolved this time both of these the header component. The shifting of the buttons is a pretty bad thing. We should go back to the code and update it to make sure that things will pass again. Using visual testing, we can quickly make the improvements and fixes.
 
 - What I recommend is to run your visual component tests from some sort of CI process. I actually created a GitHub action in this example repository so that I could run them. All you need to do is add the app tools eyes SDK to your project, declare some config, and run the tests.
+
+## How to cite this talk
+
+Andrew Knight, "Visually Testing Your Components", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Andrew_Knight_visually_testing_components
 
 ## Transcript
 

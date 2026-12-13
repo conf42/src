@@ -1,12 +1,16 @@
 # Revolutionizing Payor Operations: Leveraging Real-Time Data Integration for Enhanced Claims & Eligibility Processing
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Suman Neela](https://www.conf42.com/speaker_Suman_Neela) (Integration Developer @ AppsTek). Page: https://www.conf42.com/Golang_2025_Suman_Neela_payor_claims_integration
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Suman Neela](https://www.conf42.com/speaker_Suman_Neela) (Integration Developer @ AppsTek), April 3 2025. Page: https://www.conf42.com/Golang_2025_Suman_Neela_payor_claims_integration
 
 Video: https://www.youtube.com/watch?v=XxKi8BNwA5w
 
 ## Abstract
 
 Unlock the future of healthcare payor operations! Discover how real-time data integration, advanced middleware, AI, edge computing, and microservices can transform claims processing, improve accuracy, reduce costs, and revolutionize claims management and fraud detection!
+
+## How to cite this talk
+
+Suman Neela, "Revolutionizing Payor Operations: Leveraging Real-Time Data Integration for Enhanced Claims & Eligibility Processing", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Suman_Neela_payor_claims_integration
 
 ## Transcript
 

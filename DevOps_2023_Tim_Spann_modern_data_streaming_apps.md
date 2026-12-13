@@ -1,6 +1,6 @@
 # Building Modern Data Streaming Apps with Python
 
-A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Developer Advocate @ StreamNative). Page: https://www.conf42.com/DevOps_2023_Tim_Spann_modern_data_streaming_apps
+A talk at [Conf42 DevOps 2023](https://www.conf42.com/devops2023) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Developer Advocate @ StreamNative), January 26 2023. Page: https://www.conf42.com/DevOps_2023_Tim_Spann_modern_data_streaming_apps
 
 Video: https://www.youtube.com/watch?v=OBLRKO67xxE
 
@@ -23,6 +23,10 @@ We use the best streaming tools for the current applications with FLiPN. https:/
 - We have a free book out there for learning. Covers everything in pulsar. Scan that, get the full pDF. Or contact me through LinkedIn or through Twitter if it's still out there. Make it pretty easy.
 
 - Python app consuming data from a Raspberry PI, sending it to pulsar. Pretty straightforward, but makes for a nice way to do applications. Ask any questions to the different channels and I'll be very glad to get back to you.
+
+## How to cite this talk
+
+Tim Spann, "Building Modern Data Streaming Apps with Python", Conf42 DevOps 2023, January 26 2023. https://www.conf42.com/DevOps_2023_Tim_Spann_modern_data_streaming_apps
 
 ## Transcript
 

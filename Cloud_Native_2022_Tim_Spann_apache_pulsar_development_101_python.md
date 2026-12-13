@@ -1,6 +1,6 @@
 # Cloud Native Apache Pulsar Development 101 with Python
 
-A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Developer Advocate @ StreamNative). Page: https://www.conf42.com/Cloud_Native_2022_Tim_Spann_apache_pulsar_development_101_python
+A talk at [Conf42 Cloud Native 2022](https://www.conf42.com/cloud2022) by [Tim Spann](https://www.conf42.com/speaker_Tim_Spann) (Developer Advocate @ StreamNative), April 28 2022. Page: https://www.conf42.com/Cloud_Native_2022_Tim_Spann_apache_pulsar_development_101_python
 
 Video: https://www.youtube.com/watch?v=RFdafFaLvBw
 
@@ -27,6 +27,10 @@ After this session you will be able to build simple real-time streaming and mess
 - Apache pulsar and Flink are easy to use. Connecting into and out of pulsar is easy. Flink can connect to lots of different data stores. Please join the community if you're interested or have some more questions.
 
 - Pulsar makes everything easy, regardless of what type of streaming or messaging you intend to do. Start coding today with pulsar and python. Anybody who could speak websockets or someone could speak MqtT or Kafka, please start codings.
+
+## How to cite this talk
+
+Tim Spann, "Cloud Native Apache Pulsar Development 101 with Python", Conf42 Cloud Native 2022, April 28 2022. https://www.conf42.com/Cloud_Native_2022_Tim_Spann_apache_pulsar_development_101_python
 
 ## Transcript
 

@@ -1,12 +1,16 @@
 # Building Developer-Centric ML Inference Platforms: From Kubernetes Orchestration to Production Excellence
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Gangadharan Venkataraman](https://www.conf42.com/speaker_Gangadharan_Venkataraman) (Technical Lead, AI/ML Platform @ Starbucks). Page: https://www.conf42.com/Platform_Engineering_2025_Gangadharan_Venkataraman_inference_orchestration_kubernetes
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Gangadharan Venkataraman](https://www.conf42.com/speaker_Gangadharan_Venkataraman) (Technical Lead, AI/ML Platform @ Starbucks), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Gangadharan_Venkataraman_inference_orchestration_kubernetes
 
 Video: https://www.youtube.com/watch?v=JHxK3LhKCvo
 
 ## Abstract
 
 Transform your ML infrastructure from chaos to clarity! Learn battle-tested patterns for building Kubernetes-native ML platforms that scale to 30+ billion daily inferences while keeping developers happy. Real-world insights from Starbucks & eBay's production systems.
+
+## How to cite this talk
+
+Gangadharan Venkataraman, "Building Developer-Centric ML Inference Platforms: From Kubernetes Orchestration to Production Excellence", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Gangadharan_Venkataraman_inference_orchestration_kubernetes
 
 ## Transcript
 

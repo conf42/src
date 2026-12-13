@@ -1,6 +1,6 @@
 # Security Doesn't Have To Be a Nightmare
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Wiktoria Dalach](https://www.conf42.com/speaker_Wiktoria_Dalach) (Software and Security Engineer, Writer and Speaker). Page: https://www.conf42.com/Cloud_Native_2023_Wiktoria_Dalach_security_nightmare
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Wiktoria Dalach](https://www.conf42.com/speaker_Wiktoria_Dalach) (Software and Security Engineer, Writer and Speaker), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Wiktoria_Dalach_security_nightmare
 
 Video: https://www.youtube.com/watch?v=ZMjtDuF9TfU
 
@@ -15,6 +15,10 @@ How to build secure products? After a decade of coding, I moved to the security 
 - The problem with security is that from the product team perspective, the product people. treat security solely as an engineering problem. Instead of looking at security as an ocean, you can use the CIA triad. Ask questions for each of the categories for confidentiality, integrity, and availability.
 
 - Shifting security left is this new approach to security when we look at the SDL fee. It means let's shift security to the basically design phase. How do you implement the CI Triad in your organization?
+
+## How to cite this talk
+
+Wiktoria Dalach, "Security Doesn't Have To Be a Nightmare", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Wiktoria_Dalach_security_nightmare
 
 ## Transcript
 

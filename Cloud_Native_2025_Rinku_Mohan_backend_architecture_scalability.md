@@ -1,12 +1,16 @@
 # Low-Maintenance Backend Architectures for Scalable Applications
 
-A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Rinku Mohan](https://www.conf42.com/speaker_Rinku_Mohan) (Senior Software Engineer @ bettercoach). Page: https://www.conf42.com/Cloud_Native_2025_Rinku_Mohan_backend_architecture_scalability
+A talk at [Conf42 Cloud Native 2025](https://www.conf42.com/cloud2025) by [Rinku Mohan](https://www.conf42.com/speaker_Rinku_Mohan) (Senior Software Engineer @ bettercoach), March 6 2025. Page: https://www.conf42.com/Cloud_Native_2025_Rinku_Mohan_backend_architecture_scalability
 
 Video: https://www.youtube.com/watch?v=hrpmyOlzSHI
 
 ## Abstract
 
 Learn to build scalable, low-maintenance backends using Docker, Kubernetes, and cloud platforms, ensuring automation, fault tolerance, and cost efficiency.
+
+## How to cite this talk
+
+Rinku Mohan, "Low-Maintenance Backend Architectures for Scalable Applications", Conf42 Cloud Native 2025, March 6 2025. https://www.conf42.com/Cloud_Native_2025_Rinku_Mohan_backend_architecture_scalability
 
 ## Transcript
 

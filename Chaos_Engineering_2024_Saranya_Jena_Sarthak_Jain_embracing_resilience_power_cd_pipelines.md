@@ -1,6 +1,6 @@
 # Embracing Resilience: Unleashing the Power of Chaos Engineering in CD Pipelines
 
-A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Saranya Jena](https://www.conf42.com/speaker_Saranya_Jena) (Senior Software Engineer @ Harness) and [Sarthak Jain](https://www.conf42.com/speaker_Sarthak_Jain) (Senior Software Engineering @ Harness). Page: https://www.conf42.com/Chaos_Engineering_2024_Saranya_Jena_Sarthak_Jain_embracing_resilience_power_cd_pipelines
+A talk at [Conf42 Chaos Engineering 2024](https://www.conf42.com/chaos2024) by [Saranya Jena](https://www.conf42.com/speaker_Saranya_Jena) (Senior Software Engineer @ Harness) and [Sarthak Jain](https://www.conf42.com/speaker_Sarthak_Jain) (Senior Software Engineering @ Harness), February 15 2024. Page: https://www.conf42.com/Chaos_Engineering_2024_Saranya_Jena_Sarthak_Jain_embracing_resilience_power_cd_pipelines
 
 Video: https://www.youtube.com/watch?v=E7olMKjETFY
 
@@ -21,6 +21,10 @@ Unlock resilience in your CD pipeline! Join our talk on Chaos Engineering—proa
 - We have this cure step, but where is the rollback step? That means what strategy to adopt when this particular step fails. Here also you have other options like mark as access, retry and all other things. You can also add other steps in parallel or in serial.
 
 - Kyostep can be easily done with natively using the harness kiosk and harness CD pipelines. Instead of manual intervention, it can also be triggered using the webhooks. And I hope we have convinced you enough to add one more chaos step into your pipelines and ensure the continuous resilience of your application.
+
+## How to cite this talk
+
+Saranya Jena and Sarthak Jain, "Embracing Resilience: Unleashing the Power of Chaos Engineering in CD Pipelines", Conf42 Chaos Engineering 2024, February 15 2024. https://www.conf42.com/Chaos_Engineering_2024_Saranya_Jena_Sarthak_Jain_embracing_resilience_power_cd_pipelines
 
 ## Transcript
 

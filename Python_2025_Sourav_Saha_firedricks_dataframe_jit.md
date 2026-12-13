@@ -1,12 +1,16 @@
 # Introducing FireDucks: A Multithreaded DataFrame Library with JIT Compilation
 
-A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Sourav Saha](https://www.conf42.com/speaker_Sourav_Saha) (Senior Research Engineer @ NEC Corporation). Page: https://www.conf42.com/Python_2025_Sourav_Saha_firedricks_dataframe_jit
+A talk at [Conf42 Python 2025](https://www.conf42.com/python2025) by [Sourav Saha](https://www.conf42.com/speaker_Sourav_Saha) (Senior Research Engineer @ NEC Corporation), February 6 2025. Page: https://www.conf42.com/Python_2025_Sourav_Saha_firedricks_dataframe_jit
 
 Video: https://www.youtube.com/watch?v=FPUby5Ecqj0
 
 ## Abstract
 
 We introduce a couple of frequently occurring intricate performance issues in large-scale data processing using pandas, along with a compiler-accelerated high-performance DataFrame library named FireDucks to auto-detect and optimize those issues without any manual effort.
+
+## How to cite this talk
+
+Sourav Saha, "Introducing FireDucks: A Multithreaded DataFrame Library with JIT Compilation", Conf42 Python 2025, February 6 2025. https://www.conf42.com/Python_2025_Sourav_Saha_firedricks_dataframe_jit
 
 ## Transcript
 

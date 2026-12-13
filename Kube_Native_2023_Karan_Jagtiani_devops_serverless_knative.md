@@ -1,6 +1,6 @@
 # Beyond Traditional DevOps: A Dive into Serverless with Kubernetes using Knative
 
-A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Karan Jagtiani](https://www.conf42.com/speaker_Karan_Jagtiani) (SDE 2 @ HackerRank). Page: https://www.conf42.com/Kube_Native_2023_Karan_Jagtiani_devops_serverless_knative
+A talk at [Conf42 Kube Native 2023](https://www.conf42.com/kubenative2023) by [Karan Jagtiani](https://www.conf42.com/speaker_Karan_Jagtiani) (SDE 2 @ HackerRank), September 28 2023. Page: https://www.conf42.com/Kube_Native_2023_Karan_Jagtiani_devops_serverless_knative
 
 Video: https://www.youtube.com/watch?v=FFK3vTiZeaE
 
@@ -31,6 +31,10 @@ In an age where serverless is the buzz and Kubernetes reigns supreme, Karan dive
 - All right, so we are towards the end of this talk. Before we conclude, I would like to recap all the things that we covered. We looked at the serverless architecture and how those problems can be addressed. And lastly, we jumped into the demo where we saw knative in action.
 
 - I would like to thank Conf 42 for having me here and giving me this platform to talk about the things I love. If you want to reach out to me, if you have any questions, you can do so through the links provided on the slide here.
+
+## How to cite this talk
+
+Karan Jagtiani, "Beyond Traditional DevOps: A Dive into Serverless with Kubernetes using Knative", Conf42 Kube Native 2023, September 28 2023. https://www.conf42.com/Kube_Native_2023_Karan_Jagtiani_devops_serverless_knative
 
 ## Transcript
 

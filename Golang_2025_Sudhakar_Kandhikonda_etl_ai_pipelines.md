@@ -1,12 +1,16 @@
 # AI-Driven ETL Evolution: Harnessing Machine Learning for Scalable, Intelligent Data Pipelines
 
-A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Sudhakar Kandhikonda](https://www.conf42.com/speaker_Sudhakar_Kandhikonda) (Senior Software Engineer @ Lord Abbett). Page: https://www.conf42.com/Golang_2025_Sudhakar_Kandhikonda_etl_ai_pipelines
+A talk at [Conf42 Golang 2025](https://www.conf42.com/golang2025) by [Sudhakar Kandhikonda](https://www.conf42.com/speaker_Sudhakar_Kandhikonda) (Senior Software Engineer @ Lord Abbett), April 3 2025. Page: https://www.conf42.com/Golang_2025_Sudhakar_Kandhikonda_etl_ai_pipelines
 
 Video: https://www.youtube.com/watch?v=NbZ_dfUQA-0
 
 ## Abstract
 
 Unlock the future of data integration with AI-powered ETL! Learn how machine learning is transforming data pipelines, reducing processing time by 76%, cutting costs by 42%, and enhancing data quality. Join us for real-world case studies and insights into smarter, scalable solutions!
+
+## How to cite this talk
+
+Sudhakar Kandhikonda, "AI-Driven ETL Evolution: Harnessing Machine Learning for Scalable, Intelligent Data Pipelines", Conf42 Golang 2025, April 3 2025. https://www.conf42.com/Golang_2025_Sudhakar_Kandhikonda_etl_ai_pipelines
 
 ## Transcript
 

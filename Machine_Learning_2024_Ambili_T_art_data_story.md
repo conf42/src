@@ -1,6 +1,6 @@
 # The Art of Data Story Telling, Powered by Oracle Analytics
 
-A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Ambili T](https://www.conf42.com/speaker_Ambili_T) (Principal Consultant - Analytics @ Rittman Mead). Page: https://www.conf42.com/Machine_Learning_2024_Ambili_T_art_data_story
+A talk at [Conf42 Machine Learning 2024](https://www.conf42.com/ml2024) by [Ambili T](https://www.conf42.com/speaker_Ambili_T) (Principal Consultant - Analytics @ Rittman Mead), May 30 2024. Page: https://www.conf42.com/Machine_Learning_2024_Ambili_T_art_data_story
 
 Video: https://www.youtube.com/watch?v=WlqD_-HZYgI
 
@@ -25,6 +25,10 @@ Ever wondered why Oracle Analytics is rated the best in the critical data storyt
 - So you can see how exactly this data story is going to be presented to the external stakeholders. There's lots more that you can do with the help of Oracle analytics in terms of analysis or predictions or sentiments. So, so much can be done.
 
 - What makes a great data story? The first thing that you have to take into account is identifying your audience. It is possible with oracle analytics that you can transform data into compelling stories. We have a new course coming up which is data data storytelling.
+
+## How to cite this talk
+
+Ambili T, "The Art of Data Story Telling, Powered by Oracle Analytics", Conf42 Machine Learning 2024, May 30 2024. https://www.conf42.com/Machine_Learning_2024_Ambili_T_art_data_story
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Defining Steady States and Developing Hypotheses for Security Chaos Engineering
 
-A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Sakshyam Shah](https://www.conf42.com/speaker_Sakshyam_Shah) (Developer Relations Engineer @ Teleport). Page: https://www.conf42.com/Chaos_Engineering_2022_Sakshyam_Shah_steady_states_developing_hypotheses
+A talk at [Conf42 Chaos Engineering 2022](https://www.conf42.com/chaos2022) by [Sakshyam Shah](https://www.conf42.com/speaker_Sakshyam_Shah) (Developer Relations Engineer @ Teleport), March 10 2022. Page: https://www.conf42.com/Chaos_Engineering_2022_Sakshyam_Shah_steady_states_developing_hypotheses
 
 Video: https://www.youtube.com/watch?v=cYx5gVYj97Q
 
@@ -23,6 +23,10 @@ This talk explores how teams can use existing security frameworks and benchmarks
 - Security chaos experiments are a noble way to find unknowns in security. But then again, the experiments should be aligned with existing security process to gain adoption. Security chaos testing is more effective as organizations move closer to the highest level of security maturity model.
 
 - I would like to thank again the organizers for giving me an opportunity to speak at this conference. If you have any questions feel free to ping me. Have a great day.
+
+## How to cite this talk
+
+Sakshyam Shah, "Defining Steady States and Developing Hypotheses for Security Chaos Engineering", Conf42 Chaos Engineering 2022, March 10 2022. https://www.conf42.com/Chaos_Engineering_2022_Sakshyam_Shah_steady_states_developing_hypotheses
 
 ## Transcript
 

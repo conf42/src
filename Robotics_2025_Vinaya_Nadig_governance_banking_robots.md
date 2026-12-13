@@ -1,12 +1,16 @@
 # Unified AI Data Governance for Scalable, Compliant Robotics in Modern Banking
 
-A talk at [Conf42 Robotics 2025](https://www.conf42.com/robotics2025) by [Vinaya Nadig](https://www.conf42.com/speaker_Vinaya_Nadig) (Principal Engineer - Amazon Deliveries; Last Mile Transportation @ Amazon, Birla Institute of Technology and Science, Pilani). Page: https://www.conf42.com/Robotics_2025_Vinaya_Nadig_governance_banking_robots
+A talk at [Conf42 Robotics 2025](https://www.conf42.com/robotics2025) by [Vinaya Nadig](https://www.conf42.com/speaker_Vinaya_Nadig) (Principal Engineer - Amazon Deliveries; Last Mile Transportation @ Amazon, Birla Institute of Technology and Science, Pilani), November 20 2025. Page: https://www.conf42.com/Robotics_2025_Vinaya_Nadig_governance_banking_robots
 
 Video: https://www.youtube.com/watch?v=psG_E_D1g5I
 
 ## Abstract
 
 Discover how a Unified AI Data Governance Framework can supercharge robotics in banking cutting AI deployment time by 30%, ensuring global compliance, and enabling real-time oversight across massive, fast-moving data ecosystems.
+
+## How to cite this talk
+
+Vinaya Nadig, "Unified AI Data Governance for Scalable, Compliant Robotics in Modern Banking", Conf42 Robotics 2025, November 20 2025. https://www.conf42.com/Robotics_2025_Vinaya_Nadig_governance_banking_robots
 
 ## Transcript
 

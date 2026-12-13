@@ -1,6 +1,6 @@
 # Ten Ways to Doom Your DevSecOps
 
-A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Gene Gotimer](https://www.conf42.com/speaker_Gene_Gotimer) (DevOps Engineer @ Praeses). Page: https://www.conf42.com/DevSecOps_2023_Gene_Gotimer_doom_devsecops
+A talk at [Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) by [Gene Gotimer](https://www.conf42.com/speaker_Gene_Gotimer) (DevOps Engineer @ Praeses), November 30 2023. Page: https://www.conf42.com/DevSecOps_2023_Gene_Gotimer_doom_devsecops
 
 Video: https://www.youtube.com/watch?v=EkF-wapfsY0
 
@@ -15,6 +15,10 @@ Ten common organizational problems that virtually guarantee a less-than-successf
 - Metrics should measure desired outcomes. Too many metrics in a complex system leads to management. Focus on one metric or a few metrics at a time. Don't be trying to measure many, many metrics at once. And the last doom is unrealistic expectations.
 
 - In summary, the ten ways to doom your DevOps slow onboarding using the cloud. Having change control board change advisory boards being afraid to fail. unchanging culture having unchanging policies. Setting unrealistic expectations. Let me know on the conference 42 discord if you've seen these or other common problems when you've been adopting DevOps.
+
+## How to cite this talk
+
+Gene Gotimer, "Ten Ways to Doom Your DevSecOps", Conf42 DevSecOps 2023, November 30 2023. https://www.conf42.com/DevSecOps_2023_Gene_Gotimer_doom_devsecops
 
 ## Transcript
 

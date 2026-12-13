@@ -1,6 +1,6 @@
 # Improving the process of debugging JavaScript errors in Production for better end user experience and happier developers
 
-A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Finbar Fleming](https://www.conf42.com/speaker_Finbar_Fleming) (Customer Engineer @ Rollbar). Page: https://www.conf42.com/JavaScript_2022_Finbar_Fleming_debugging_errors_in_production
+A talk at [Conf42 JavaScript 2022](https://www.conf42.com/js2022) by [Finbar Fleming](https://www.conf42.com/speaker_Finbar_Fleming) (Customer Engineer @ Rollbar), November 17 2022. Page: https://www.conf42.com/JavaScript_2022_Finbar_Fleming_debugging_errors_in_production
 
 Video: https://www.youtube.com/watch?v=jCH-aLbcYUA
 
@@ -29,6 +29,10 @@ Learn how to improve how quickly you can fix errors in Production
 - If possible, try to add error monitoring to your application. You can make dramatic improvements quite quickly, and you can very quickly make it a part of your team's culture. Your customers and your colleagues will thank you.
 
 - I hope you take the next step in your journey to improve your capabilities around debugging production errors in your Javascript applications. You can try us out directly on rollbar. com or this here is a specific promo code for this conference and for the attendees of this conference.
+
+## How to cite this talk
+
+Finbar Fleming, "Improving the process of debugging JavaScript errors in Production for better end user experience and happier developers", Conf42 JavaScript 2022, November 17 2022. https://www.conf42.com/JavaScript_2022_Finbar_Fleming_debugging_errors_in_production
 
 ## Transcript
 

@@ -1,6 +1,6 @@
 # Infrastructure As Code for JS applications on AWS with TypeScript
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Denis Artyuhovich](https://www.conf42.com/speaker_Denis_Artyuhovich) (Senior Software Engineer @ DAZN). Page: https://www.conf42.com/JavaScript_2021_Denis_Artyuhovich_IAC_AWS_TypeScript
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Denis Artyuhovich](https://www.conf42.com/speaker_Denis_Artyuhovich) (Senior Software Engineer @ DAZN), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Denis_Artyuhovich_IAC_AWS_TypeScript
 
 Video: https://www.youtube.com/watch?v=8VOTE2FfrDo
 
@@ -28,6 +28,10 @@ We will use these AWS services (so you can expect a small intro about each of th
 - Terraform provides better options for back ends. It supports various databases, including DynamoDB, it supports s three bucket. Why we need to use typescript to coding for our infrastructure. When for many front end engineers it's needed.
 
 - All code samples are available in this repo. Plus there is one more repo which I'd like to share with you. Terraform typescript frontend infrastructure which has slightly more advanced structuring. Hope youll enjoy it and see you later.
+
+## How to cite this talk
+
+Denis Artyuhovich, "Infrastructure As Code for JS applications on AWS with TypeScript", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Denis_Artyuhovich_IAC_AWS_TypeScript
 
 ## Transcript
 

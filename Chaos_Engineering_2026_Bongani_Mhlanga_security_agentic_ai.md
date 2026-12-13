@@ -1,6 +1,6 @@
 # Trust me, bro? Is not a security stratergy in an agentic ai framework.
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Bongani Mhlanga](https://www.conf42.com/speaker_Bongani_Mhlanga) (Senior Software Engineer @ Sync Access). Page: https://www.conf42.com/Chaos_Engineering_2026_Bongani_Mhlanga_security_agentic_ai
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Bongani Mhlanga](https://www.conf42.com/speaker_Bongani_Mhlanga) (Senior Software Engineer @ Sync Access), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Bongani_Mhlanga_security_agentic_ai
 
 Video: https://www.youtube.com/watch?v=h-uV-7uv7kk
 
@@ -19,6 +19,10 @@ What attendees take away
 1. Who the agent acts as and what it may touch: narrow tool permissions and human approval for consequential actions reduce the damage when an injection gets through. Filters and detection alone do not make injection safe.
 2. How to test prompt and model changes before they ship, and why the change that skips the evals is the one that brings old bugs back.
 3. How to trace failures across model, retrieval, tools and cost - investigating inputs, tool calls and failures - and who owns the system when it acts badly.
+
+## How to cite this talk
+
+Bongani Mhlanga, "Trust me, bro? Is not a security stratergy in an agentic ai framework.", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Bongani_Mhlanga_security_agentic_ai
 
 ## Transcript
 

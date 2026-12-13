@@ -1,6 +1,6 @@
 # Unleashing Deploy Velocity with Feature Flags
 
-A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Travis Gosselin](https://www.conf42.com/speaker_Travis_Gosselin) (Principal Software Engineer @ SPS Commerce). Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Travis_Gosselin_unleashing_deploy_velocity_feature_flags
+A talk at [Conf42 Site Reliability Engineering 2022](https://www.conf42.com/sre2022) by [Travis Gosselin](https://www.conf42.com/speaker_Travis_Gosselin) (Principal Software Engineer @ SPS Commerce), June 9 2022. Page: https://www.conf42.com/Site_Reliability_Engineering_2022_Travis_Gosselin_unleashing_deploy_velocity_feature_flags
 
 Video: https://www.youtube.com/watch?v=44pJTqKfwv4
 
@@ -31,6 +31,10 @@ In this talk, we'll get started with some of the feature flagging basics before 
 - How you want to target it is critical. You got to think about from a delegation of that flag will downstream delegation of it want to use first name and last name or email in order to target users. You can also sunset features with it in an interesting way.
 
 - The value that that provides in terms of velocity, true CI decoupling, testing and production is just very high. It's not free, right? There's a price to pay for some of these things. But I do believe that it is absolutely worth it for the value you're going to get.
+
+## How to cite this talk
+
+Travis Gosselin, "Unleashing Deploy Velocity with Feature Flags", Conf42 Site Reliability Engineering 2022, June 9 2022. https://www.conf42.com/Site_Reliability_Engineering_2022_Travis_Gosselin_unleashing_deploy_velocity_feature_flags
 
 ## Transcript
 

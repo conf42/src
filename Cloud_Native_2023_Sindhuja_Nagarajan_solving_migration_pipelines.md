@@ -1,6 +1,6 @@
 # Solving Migration Pipelines
 
-A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Sindhuja Nagarajan](https://www.conf42.com/speaker_Sindhuja_Nagarajan) (Data Migration / Data Engineering Lead @ Chargebee). Page: https://www.conf42.com/Cloud_Native_2023_Sindhuja_Nagarajan_solving_migration_pipelines
+A talk at [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023) by [Sindhuja Nagarajan](https://www.conf42.com/speaker_Sindhuja_Nagarajan) (Data Migration / Data Engineering Lead @ Chargebee), March 30 2023. Page: https://www.conf42.com/Cloud_Native_2023_Sindhuja_Nagarajan_solving_migration_pipelines
 
 Video: https://www.youtube.com/watch?v=m7REpUKRRTM
 
@@ -22,6 +22,10 @@ There are industry wide standards that can be opted for any Migration but how wo
 - In database migrations, the key things you are looking at are the data has to be transferred completely. Then your database will not come up, of course, and duplicate free. You have plenty of ETL tools out there you can choose from.
 
 - Cloud migrations, of course is a relatively new thing for enterprise scale. But for a startup, if you are not developing in cloud, where are you developing? In cloud migrations you have to think about a lot of things. Everything comes from your six odds.
+
+## How to cite this talk
+
+Sindhuja Nagarajan, "Solving Migration Pipelines", Conf42 Cloud Native 2023, March 30 2023. https://www.conf42.com/Cloud_Native_2023_Sindhuja_Nagarajan_solving_migration_pipelines
 
 ## Transcript
 

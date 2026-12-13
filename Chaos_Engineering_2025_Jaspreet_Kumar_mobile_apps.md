@@ -1,12 +1,16 @@
 # Chaos Engineering in Mobile Apps: Building Resilient Systems Through Controlled Failure
 
-A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Jaspreet Kumar](https://www.conf42.com/speaker_Jaspreet_Kumar) (Lead Software Engineer @ Microsoft). Page: https://www.conf42.com/Chaos_Engineering_2025_Jaspreet_Kumar_mobile_apps
+A talk at [Conf42 Chaos Engineering 2025](https://www.conf42.com/chaos2025) by [Jaspreet Kumar](https://www.conf42.com/speaker_Jaspreet_Kumar) (Lead Software Engineer @ Microsoft), February 20 2025. Page: https://www.conf42.com/Chaos_Engineering_2025_Jaspreet_Kumar_mobile_apps
 
 Video: https://www.youtube.com/watch?v=Z67_HlXjEEE
 
 ## Abstract
 
 Want to break your mobile app... before your users do? Discover how chaos engineering can transform your app's reliability through controlled failure experiments. Learn battle-tested strategies from real-world case studies that reduced outages by 40% and slashed recovery times
+
+## How to cite this talk
+
+Jaspreet Kumar, "Chaos Engineering in Mobile Apps: Building Resilient Systems Through Controlled Failure", Conf42 Chaos Engineering 2025, February 20 2025. https://www.conf42.com/Chaos_Engineering_2025_Jaspreet_Kumar_mobile_apps
 
 ## Transcript
 

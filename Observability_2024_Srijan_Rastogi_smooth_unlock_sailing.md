@@ -1,6 +1,6 @@
 # No More Flying Blind - Unlock Observability for Smooth Sailing with GoFr
 
-A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Srijan Rastogi](https://www.conf42.com/speaker_Srijan_Rastogi) (Golang Developer @ gofr.dev). Page: https://www.conf42.com/Observability_2024_Srijan_Rastogi_smooth_unlock_sailing
+A talk at [Conf42 Observability 2024](https://www.conf42.com/obs2024) by [Srijan Rastogi](https://www.conf42.com/speaker_Srijan_Rastogi) (Golang Developer @ gofr.dev), June 13 2024. Page: https://www.conf42.com/Observability_2024_Srijan_Rastogi_smooth_unlock_sailing
 
 Video: https://www.youtube.com/watch?v=penoz7N1TLk
 
@@ -17,6 +17,10 @@ Streamline your Go development with GoFr. Its advanced logging features go beyon
 - Gopher provides three pillars of mapsibility: metrics, logs and traces. Think of metrics as gauges on your car's dashboard. Logs capture what's happening inside your code at a different point of time. Gopher also empowers you to create custom metrics for your specific use, case and needs.
 
 - Distributed tracing is a powerful technique for monitoring and debugging applications. By tracing requests across different services, we gain valuable insights into how our application is functioning as a whole. Visualizing the request flow helps pinpointing the bottleneckness and performance issues. Overall, distributed tracing empowers developers to build robust and scalable applications.
+
+## How to cite this talk
+
+Srijan Rastogi, "No More Flying Blind - Unlock Observability for Smooth Sailing with GoFr", Conf42 Observability 2024, June 13 2024. https://www.conf42.com/Observability_2024_Srijan_Rastogi_smooth_unlock_sailing
 
 ## Transcript
 

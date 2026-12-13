@@ -1,6 +1,6 @@
 # Five Tips for Success: How To Thrive At Your First Dev Job
 
-A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Riaz Virani](https://www.conf42.com/speaker_Riaz_Virani) (Curious Coder, Freelancer & Web Developer). Page: https://www.conf42.com/JavaScript_2021_Riaz_Virani_Five_Tips_for_Success
+A talk at [Conf42 JavaScript 2021](https://www.conf42.com/js2021) by [Riaz Virani](https://www.conf42.com/speaker_Riaz_Virani) (Curious Coder, Freelancer & Web Developer), October 28 2021. Page: https://www.conf42.com/JavaScript_2021_Riaz_Virani_Five_Tips_for_Success
 
 Video: https://www.youtube.com/watch?v=Eh6bbMJCgZs
 
@@ -31,6 +31,10 @@ During this talk, we'll go through 5 tips that are crucial for getting through t
 - Sometimes boot camps teaching way too many things or people on their own. Focus on one specific technology that your team needs help with and then specific expertise will give you the credibility and the ability over time to be productive.
 
 - Don't put your teammates on a pedestal. Your job is to communicate about the code across your team. Tell the senior developer what you found and ask for clarification. The earlier you can communicate, the better benefit you'll have.
+
+## How to cite this talk
+
+Riaz Virani, "Five Tips for Success: How To Thrive At Your First Dev Job", Conf42 JavaScript 2021, October 28 2021. https://www.conf42.com/JavaScript_2021_Riaz_Virani_Five_Tips_for_Success
 
 ## Transcript
 

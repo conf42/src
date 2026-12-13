@@ -1,6 +1,6 @@
 # Engineering Resilient Data Pipelines for Commissions and Trade Intelligence
 
-A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Sridhar V Potunuru](https://www.conf42.com/speaker_Sridhar_V_Potunuru) (Principal Integration Engineer @ Bright Horizons). Page: https://www.conf42.com/Chaos_Engineering_2026_Sridhar_V_Potunuru_pipelines_commissions_data
+A talk at [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) by [Sridhar V Potunuru](https://www.conf42.com/speaker_Sridhar_V_Potunuru) (Principal Integration Engineer @ Bright Horizons), December 3 2026. Page: https://www.conf42.com/Chaos_Engineering_2026_Sridhar_V_Potunuru_pipelines_commissions_data
 
 Video: https://www.youtube.com/watch?v=ZgTtfRxRlyg
 
@@ -15,6 +15,10 @@ The discussion examines common engineering challenges, including high-volume tra
 The session also covers modernizing legacy ETL systems such as DataStage while preserving critical financial business logic. Emphasis is placed on observability, scalable architecture, governance, and collaboration across engineering, finance, and compliance teams.
 
 Attendees will gain practical insights into designing reliable, auditable, and maintainable data pipelines that reduce operational risks and support accurate financial reporting.
+
+## How to cite this talk
+
+Sridhar V Potunuru, "Engineering Resilient Data Pipelines for Commissions and Trade Intelligence", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Sridhar_V_Potunuru_pipelines_commissions_data
 
 ## Transcript
 

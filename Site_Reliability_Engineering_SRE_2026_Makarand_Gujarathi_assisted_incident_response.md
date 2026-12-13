@@ -1,6 +1,6 @@
 # AI-Assisted Incident Response Using LLMs and MCP in Distributed Systems
 
-A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Makarand Gujarathi](https://www.conf42.com/speaker_Makarand_Gujarathi) (Senior Software Engineer @ Walmart). Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Makarand_Gujarathi_assisted_incident_response
+A talk at [Conf42 Site Reliability Engineering (SRE) 2026](https://www.conf42.com/sre2026) by [Makarand Gujarathi](https://www.conf42.com/speaker_Makarand_Gujarathi) (Senior Software Engineer @ Walmart), March 19 2026. Page: https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Makarand_Gujarathi_assisted_incident_response
 
 Video: https://www.youtube.com/watch?v=xZ1pT6BQKu0
 
@@ -13,6 +13,10 @@ This session presents a production-tested incident response architecture that ap
 The talk introduces context engineering as a foundational SRE practice for reliable AI-assisted diagnostics, covering the use of extensive schema documentation, curated query libraries, architecture diagrams, and incident pattern catalogs to ground model behavior in real production systems. Drawing from over 200 production incidents, we examine how these workflows reduce investigative effort, shorten time to resolution, and enable less-experienced engineers to perform advanced diagnostics while preserving human oversight and operational trust.
 
 Attendees will leave with concrete architectural patterns and operational lessons for integrating AI into real-world SRE incident response.
+
+## How to cite this talk
+
+Makarand Gujarathi, "AI-Assisted Incident Response Using LLMs and MCP in Distributed Systems", Conf42 Site Reliability Engineering (SRE) 2026, March 19 2026. https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Makarand_Gujarathi_assisted_incident_response
 
 ## Transcript
 

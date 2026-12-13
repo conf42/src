@@ -1,12 +1,16 @@
 # Platform-First SAP Integration: Orchestrating Enterprise Data Pipelines with Cloud-Native Automation
 
-A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Venkateswaran Petchiappan](https://www.conf42.com/speaker_Venkateswaran_Petchiappan) (Senior Solution Architect Lead @ Volkswagen). Page: https://www.conf42.com/Platform_Engineering_2025_Venkateswaran_Petchiappan_orchestrating_sap_pipelines
+A talk at [Conf42 Platform Engineering 2025](https://www.conf42.com/platform2025) by [Venkateswaran Petchiappan](https://www.conf42.com/speaker_Venkateswaran_Petchiappan) (Senior Solution Architect Lead @ Volkswagen), September 4 2025. Page: https://www.conf42.com/Platform_Engineering_2025_Venkateswaran_Petchiappan_orchestrating_sap_pipelines
 
 Video: https://www.youtube.com/watch?v=5uCEZv0sywU
 
 ## Abstract
 
 Platform engineers: Turn SAP nightmares into cloud-native wins! Sub-700ms response times, 40% overhead reduction, Kubernetes-native pipelines. Real Fortune 500 case studies reveal how to eliminate legacy complexity and supercharge developer experience. Actionable insights guaranteed!
+
+## How to cite this talk
+
+Venkateswaran Petchiappan, "Platform-First SAP Integration: Orchestrating Enterprise Data Pipelines with Cloud-Native Automation", Conf42 Platform Engineering 2025, September 4 2025. https://www.conf42.com/Platform_Engineering_2025_Venkateswaran_Petchiappan_orchestrating_sap_pipelines
 
 ## Transcript
 

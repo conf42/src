@@ -1,12 +1,16 @@
 # Leveraging AI in Fintech: Revolutionizing Security, Compliance, and Automation in DevSecOps
 
-A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Sudeep Meduri](https://www.conf42.com/speaker_Sudeep_Meduri) (Senior Software Engineer @ Google). Page: https://www.conf42.com/DevSecOps_2024_Sudeep_Meduri_ai_fintech_security
+A talk at [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024) by [Sudeep Meduri](https://www.conf42.com/speaker_Sudeep_Meduri) (Senior Software Engineer @ Google), December 5 2024. Page: https://www.conf42.com/DevSecOps_2024_Sudeep_Meduri_ai_fintech_security
 
 Video: https://www.youtube.com/watch?v=piK7iWjRjHU
 
 ## Abstract
 
 Discover how AI is transforming fintech security and compliance in DevSecOps! From automating fraud detection to streamlining regulatory processes, learn to harness AI for cutting-edge financial innovation while tackling ethical challenges. Unlock the future of secure, efficient, AI-driven finance!
+
+## How to cite this talk
+
+Sudeep Meduri, "Leveraging AI in Fintech: Revolutionizing Security, Compliance, and Automation in DevSecOps", Conf42 DevSecOps 2024, December 5 2024. https://www.conf42.com/DevSecOps_2024_Sudeep_Meduri_ai_fintech_security
 
 ## Transcript
 

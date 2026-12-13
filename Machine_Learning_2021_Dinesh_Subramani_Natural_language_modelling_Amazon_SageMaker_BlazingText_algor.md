@@ -1,6 +1,6 @@
 # Natural language modelling with Amazon SageMaker BlazingText algorithm
 
-A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Dinesh Subramani](https://www.conf42.com/speaker_Dinesh_Subramani) (Solutions Architect @ AWS). Page: https://www.conf42.com/Machine_Learning_2021_Dinesh_Subramani_Natural_language_modelling_Amazon_SageMaker_BlazingText_algor
+A talk at [Conf42 Machine Learning 2021](https://www.conf42.com/ml2021) by [Dinesh Subramani](https://www.conf42.com/speaker_Dinesh_Subramani) (Solutions Architect @ AWS), July 29 2021. Page: https://www.conf42.com/Machine_Learning_2021_Dinesh_Subramani_Natural_language_modelling_Amazon_SageMaker_BlazingText_algor
 
 Video: https://www.youtube.com/watch?v=Ta5Lq2kbiQQ
 
@@ -29,6 +29,10 @@ This is typically the first key step in building natural language processing (NL
 - Using the inbuilt algorithm is just one line of python code. The whole thing could be orchestrated in a CI CD fashion. There's a feature within Sagemaker that you could leverage. All of these tasks could be automated in a totally fashion.
 
 - Sage Maker could make your machine learning development lifecycle a lot simpler. Explore the natural language processing using some of the input algorithms we have within Sagemaker. Play with one of your favorite language of your choice and explore the world of machine learning within the AWS ecosystem.
+
+## How to cite this talk
+
+Dinesh Subramani, "Natural language modelling with Amazon SageMaker BlazingText algorithm", Conf42 Machine Learning 2021, July 29 2021. https://www.conf42.com/Machine_Learning_2021_Dinesh_Subramani_Natural_language_modelling_Amazon_SageMaker_BlazingText_algor
 
 ## Transcript
 
