@@ -169,6 +169,14 @@ try:
 except Exception as e:
     print("Couldn't read sponsors", e)
 
+# Retired sponsors (Marek 2026-12-13): a "status" of "retired" in the sheet's sponsors tab (closed, rebranded or no
+# longer relevant) keeps the company off the home page, /sponsor and /sponsorship; past event pages keep its logo and
+# link (sponsors_by_id stays complete).
+RETIRED_SPONSORS = {s.get("id") for s in context.get("sponsors") or [] if (s.get("status") or "").strip().lower() == "retired"}
+context["sponsors_active"] = [s for s in context.get("sponsors") or [] if s.get("id") not in RETIRED_SPONSORS]
+context["featured_sponsors"] = [sid for sid in context.get("featured_sponsors") or [] if sid not in RETIRED_SPONSORS]
+print("Retired sponsors (hidden on home, /sponsor, /sponsorship): %d" % len(RETIRED_SPONSORS))
+
 try:
     sponsor_subpages = sorted(read_csv("./_db/subpages.csv"), key=lambda x: x.get("Sponsor"))
     for subpage in sponsor_subpages:
@@ -614,7 +622,7 @@ context["brands"] = brands_context("./brands.yaml", context.get("events") or [],
 PARTNER_LEVELS = {"media", "newsletter", "podcast"}
 _paid = {sid for e in context.get("events") or [] for level, ids in (e.get("sponsors") or {}).items()
          if level not in PARTNER_LEVELS for sid in ids}
-context["paid_sponsors"] = [s for s in context.get("sponsors") or [] if s.get("id") in _paid]
+context["paid_sponsors"] = [s for s in context.get("sponsors_active") or [] if s.get("id") in _paid]
 print("Paid sponsors for the sponsorship page: %d of %d" % (len(context["paid_sponsors"]), len(context.get("sponsors") or [])))
 
 # MAIN PAGES
