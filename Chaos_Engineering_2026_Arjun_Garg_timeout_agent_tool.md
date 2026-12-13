@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=xfzPswIwSsA
 
 Chaos engineering is most valuable when it tests assumptions that ordinary success-path metrics cannot reveal. This session injects a deterministic lost response after an AI agent's mutating tool has committed an external effect. The agent observes a timeout, retries with a fresh request ID, and produces two effects for one logical operation. Using a public MCP reproduction and independent third-party replication, the session distinguishes transport request identity, logical-operation identity, and durable effect state. It compares caller-supplied idempotency keys, server-local ledgers, downstream cooperation, and reconciliation through independent read-back. Each defense has limitations: reserving a key does not establish that an external effect completed, and missing read-back does not necessarily establish non-execution. Attendees leave with a fault-injection matrix, positive and negative controls, and a recovery decision tree for safe retry, reconciliation, and explicitly unknown outcomes.
 
+## Key takeaways
+
+- A timeout only means the caller lost the response; it does not prove the action failed, so retrying a mutating agent tool with a fresh request ID can create a second order.
+- Keep transport request IDs, attempt IDs, logical operation IDs and effect references separate, and bind the operation key to the business parameters that change the effect.
+- Reserving a key before calling a remote service, or writing it only afterwards, leaves crash windows: recovery needs provider idempotency, lookup by operation reference or reconciliation.
+- Test with an independent oracle that counts real downstream effects, plus a positive control and a deliberately unprotected baseline that proves the harness can see duplicates.
+- When evidence is incomplete, return an explicit unknown state with an owner and a next check instead of a silent retry or a false failure.
+
 ## How to cite this talk
 
 Arjun Garg, "A Timeout Is Not a Failed Action: Chaos Testing AI Agent Tool Calls", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Arjun_Garg_timeout_agent_tool

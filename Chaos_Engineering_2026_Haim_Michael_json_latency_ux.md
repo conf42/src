@@ -16,6 +16,14 @@ This session walks through the architectural decisions behind this approach, inc
 
 Rather than introducing new infrastructure or exotic technologies, this talk demonstrates how rethinking data flow, shifting computation to the edge, and precomputing aggressively can unlock significant performance gains even in conventional environments.
 
+## Key takeaways
+
+- Most web apps pay an interaction tax: every filter, search or navigation is a round trip to the server and the database before the browser can render the result.
+- For read-heavy views, the server can precompute a JSON document from the relational database (still the single source of truth) and let the browser do the filtering and querying locally.
+- nana.events, built with PHP, MySQL and a vanilla JavaScript single page app, serves a small tiny.json first for slow connections, then the full events.json, and caches the data in local storage.
+- It is near zero latency, not zero: there are no round trips per interaction, but the download, JavaScript on the main thread and writes such as adding an event still cost time.
+- The pattern fits public, modest datasets where slightly stale data is acceptable, and fits poorly for huge or private data or when every client must see exactly the same state.
+
 ## How to cite this talk
 
 Haim Michael, "Zero-Latency UX with JSON Mirrors: Rethinking Data Access Beyond the Backend", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Haim_Michael_json_latency_ux

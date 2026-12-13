@@ -36,6 +36,14 @@ Sources:
 2. Mansoor, Phadke, Rana, "Verified Tool Calls Improve LLM Agent Reliability Under Non-Atomic Failures," arXiv:2608.02645, 2026 (fault types and rates).
 3. tau-bench, the pass^k estimator (Yao et al., 2024).
 
+## Key takeaways
+
+- A green eval only shows the agent works when every tool answers cleanly; with realistic faults a plain retry agent charged twice on about 10% of invoices and failed silently on 18% of runs.
+- Write the steady state against the backend, not the agent's report, and score what actually landed and what the agent said landed as two separate numbers.
+- Inject four tool-call faults (timeout after commit, delayed visibility, partial success, stale conflicts) at low, medium and high rates, seeded, sandboxed and in containers to keep the blast radius small.
+- Measure pass^k, not pass@1: an agent that succeeds 90% of the time succeeds eight runs in a row only about 43% of the time.
+- Only an idempotency key plus a polled ledger check plus an explicit unconfirmed outcome reached 0.0% silent failures and 98.5% pass^8 in agent-fault-lab, which runs in plain Python with no API keys.
+
 ## How to cite this talk
 
 Moeez Khan, "Your AI Agent Passed Every Eval. What Happens When a Tool Call Times Out?", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Moeez_Khan_agent_eval_tool

@@ -16,6 +16,14 @@ Then we move from imitation to imagination. A world model predicts the next stat
 
 The same gap appears in agentic AI, where actions change the state of external systems. The talk ends with a loop you can use there: observe real behaviour, generate the missing experience, train and evaluate in a sandbox, and validate in reality.
 
+## Key takeaways
+
+- The experience gap is the difference between the finite experience an agent learns from and the huge space of situations it meets, like horses, deer or a flock of sheep crossing the road.
+- More recorded data helps but does not close the gap: rare events are expensive to observe, expert demonstrations rarely contain recoveries, and passive data cannot show what would have happened otherwise.
+- Imitation breaks in a closed loop: small errors push the agent into states it has never seen, and it learns shortcuts such as copying its previous action or braking for brake lights instead of causes.
+- An action-conditioned world model predicts the next state from the current state and a candidate action, so a policy can be tested on counterfactuals and trained on imagined rollouts, including its own mistakes.
+- Imagination must stay grounded: learned world models can produce plausible but false futures, errors add up over long rollouts and policies can exploit the simulator, so validate against real-world experience.
+
 ## How to cite this talk
 
 Kaan Ozdogru, "The Experience Gap: Teaching AI to Act in a World It Has Never Seen", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Kaan_Ozdogru_agents_experience_imagination

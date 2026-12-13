@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=ycOKiA8TmH0
 
 A failed response and a failed operation are different fault models. This talk starts with a local simulation in which a record is changed but the caller receives no acknowledgement. We count the resulting writes after a blind retry and after a retry under an explicitly assumed durable idempotency contract. Further cases change the payload and version precondition. The exercise shows how to state the fault window, decide what evidence is independent of the caller, and preserve an unresolved state until authoritative evidence is available. Attendees receive a small fault-scenario matrix they can adapt to their own services. This is an instructional simulation, not a chaos experiment against a deployed system.
 
+## Key takeaways
+
+- A failed response is not a failed operation: the store may have committed the write even though the caller never received the acknowledgement.
+- In the local simulation a blind retry after a lost reply recorded two writes for one intended change, while a retry under a durable idempotency key bound to the payload recorded one.
+- Same key with a new payload, a stale version precondition and a payload changed after approval each need a defined answer, and HTTP standards such as RFC 9110 give the vocabulary but not the contract.
+- Count effects, not attempts: the caller's log and timeouts depend on the caller, while the system of record is the independent evidence of what persisted.
+- When the outcome cannot be resolved, keep it as a named unknown with an owner, and grade every contract claim as documented, tested, assumed or unknown.
+
 ## How to cite this talk
 
 Hanif Karimi, "Inject a Lost Response, Then Count the Writes", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Hanif_Karimi_response_writes_inject

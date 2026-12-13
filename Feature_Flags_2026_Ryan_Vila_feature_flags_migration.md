@@ -14,6 +14,14 @@ We’ll look at measuring performance, cost, and reliability throughout the tran
 
 Whether you’re moving workloads to the cloud, replacing APIs, or breaking a monolith into microservices, you’ll leave with a practical approach to incremental modernization: validate each change, retire legacy components as replacements prove themselves, and keep delivery moving while limiting disruption.
 
+## Key takeaways
+
+- Migrations fail through big-bang cutovers that bundle several changes, forward-only paths with no way to pause or step back, and no control over the blast radius.
+- Feature flags separate deployment from release, so a strangler fig migration can route traffic gradually from the legacy service to its replacement and retire the old one once the new one proves itself.
+- Roll out from internal users and test accounts to a small slice such as 1% or one region, and keep measuring latency, errors, error budget, cost and cohort behavior at every step.
+- Measuring from the point of change turns a 2% error rate lost in production noise into a clear 40% signal, which is why measurement beats monitoring alone.
+- Split moved a batch data pipeline to streaming behind a routing flag in one quarter, cutting cost by about 80% and processing time from 10 hours to 15 minutes with zero customer impact.
+
 ## How to cite this talk
 
 Ryan Vila, "Making Cloud-Native Migrations Gradual, Measurable, and Reversible", Conf42 Feature Flags 2026, October 15 2026. https://www.conf42.com/Feature_Flags_2026_Ryan_Vila_feature_flags_migration

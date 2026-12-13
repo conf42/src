@@ -14,6 +14,14 @@ You will take away six practices: start from risk, write experiments as hypothes
 
 For platform engineers, SREs and developers who use coding agents.
 
+## Key takeaways
+
+- AI agents now write code faster than humans can review it, so assurance shifts from checking that a change works to proving it survives failure before the release ships.
+- Most big outages, like the recent Microsoft 365 one, come from changes rather than attacks, so every change deserves a resilience test and guardrails such as load shedding.
+- Start from risk: let agents scan pipeline metadata, code, incidents, observability data and deployment configs to predict and rank risks, then prove them with chaos experiments.
+- Gate every environment on resilience evidence, use suppressions that expire, and count risks removed rather than experiments run.
+- Treat the agents themselves as systems under test: probe slow or failing model endpoints, tool timeouts, silent model swaps, approved tool use, token budgets and behavioral drift.
+
 ## How to cite this talk
 
 Uma Mukkara, "The Agent Ships Faster Than You Can Review: Chaos Engineering Best Practices for Agentic Developers", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Uma_Mukkara_chaos_shipping_agents

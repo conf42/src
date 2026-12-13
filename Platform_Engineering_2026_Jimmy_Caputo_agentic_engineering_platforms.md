@@ -8,6 +8,14 @@ Video: https://www.youtube.com/watch?v=Wmfh0QdAvyM
 
 What does a platform need when AI agents start writing code, running tests, and shipping changes? This talk looks at how engineering platforms can give agents the context, tools, and guardrails they need to work effectively. Jimmy will discuss how developer workflows, observability, and platform design can help teams adopt agents while keeping engineers in control.
 
+## Key takeaways
+
+- Development platforms were built for humans who carry tribal knowledge, know which test failures are noise and watch every deploy, and those assumptions break when agents do the work at scale.
+- Agents need explicit context (ownership, architecture, standards, environment state, incidents and intent) served from a single knowledge graph instead of rebuilt from many systems on every run.
+- Give agents one coherent orchestration platform with deterministic pipelines, so they do not reinvent the software delivery process, skip steps or waste tokens on every task.
+- Guardrails such as scoped access, limits and human approval steps work best from one central policy engine rather than thousands of copies of conventions across repos and IDEs.
+- Make observability a core part of the platform, use agent-friendly APIs, actionable errors and safe retries, and raise autonomy gradually, starting with one team or workflow.
+
 ## How to cite this talk
 
 Jimmy Caputo, "Agentic Engineering Platforms", Conf42 Platform Engineering 2026, November 5 2026. https://www.conf42.com/Platform_Engineering_2026_Jimmy_Caputo_agentic_engineering_platforms

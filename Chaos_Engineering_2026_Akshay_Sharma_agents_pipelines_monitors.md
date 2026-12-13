@@ -14,6 +14,14 @@ This talk walks through the experiment like a chaos game day: how the failures w
 
 You’ll leave with a practical rule for letting agents touch production: decide whether to fix or page based on evidence, not green dashboards.
 
+## Key takeaways
+
+- PipeMend tested Claude agents of three sizes on 64 broken data pipelines, graded by an oracle that rebuilds every table from clean data and never by the monitor that raised the alarm.
+- With full context (what changed, when and why) the stronger models fixed about 97% of fixable incidents and none of more than 1,200 fixes was harmful.
+- Remove one change note and the same models picked a wrong row every time, 40 out of 40, while production-style monitors passed 51 of 55 harmful fixes as green.
+- The monitor that detects an incident cannot verify the fix, and the model's own confidence score did not hold up on new seeds either, letting 12 of 15 unsafe fixes through.
+- Better evidence beat a bigger model: a short profile of the conflicting rows took failures from 40 out of 40 to 0 out of 30, and pipeverify adds an independent read-only check before a change ships.
+
 ## How to cite this talk
 
 Akshay Sharma, "Your Monitors Approved Every Bad Fix: What Happened When AI Agents Repaired 64 Broken Pipelines", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Akshay_Sharma_agents_pipelines_monitors

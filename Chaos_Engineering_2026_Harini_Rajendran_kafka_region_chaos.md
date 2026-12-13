@@ -22,6 +22,14 @@ Key takeaways:
 - How to validate recovery, not merely detect failures.
 - Practical lessons for turning architectural resilience assumptions into testable guarantees.
 
+## Key takeaways
+
+- Three regions with two brokers each, rack-aware placement, replication factor six and min in-sync replicas of three let Kafka survive a full region loss and still roll the remaining brokers one at a time.
+- Producers writing Tier Zero data must use acks=all, so when the ISR falls below the minimum Kafka rejects writes instead of compromising durability, and a test should prove exactly that.
+- The KRaft controller quorum needs its own plan: nine controllers with a static quorum, or five with the dynamic quorum in Kafka 3.9 and above, after manually removing unavailable voters.
+- A degraded WAN can be more dangerous than a dead region: cutting off a region with high latency and packet loss brought client latency back to normal once leaders were reelected.
+- Plan for recovery as well as failure: throttle replication catch-up so returning replicas do not overload the surviving regions, and repeat the tests after every significant change.
+
 ## How to cite this talk
 
 Harini Rajendran, "When a Region Fails: Chaos Engineering for Multi-Region Kafka", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Harini_Rajendran_kafka_region_chaos

@@ -25,6 +25,14 @@ reads, and controlled rollouts to uncover problems earlier.
 The goal is to give engineers practical ways to test migration safety,
 detect silent failures, and know when it's safe to cut over.
 
+## Key takeaways
+
+- Availability is not a correctness guarantee: a zero-downtime migration can show zero API errors, normal p99 latency and matching row counts while records are already wrong.
+- Five failures are easy to miss: dual-write inconsistencies, backfill races that overwrite live updates, schema drift, delayed or reordered events, and validation that only counts rows.
+- Each failure has a direct test: kill the process after the source commit, pause a backfill chunk and update its key, replay events out of order, or seed a known bad row the validator must find.
+- Shadow reads compare what source and target return to users, while record-level reconciliation covers cold records, tracking coverage, unresolved mismatches and time to converge.
+- Cut over on evidence, not a deadline: move reads and writes separately, rehearse write fencing and rollback with reverse replication, and keep reconciliation running after the cutover.
+
 ## How to cite this talk
 
 Saumya Tyagi, "Why Database Migrations Fail Silently", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Saumya_Tyagi_database_migration_fail

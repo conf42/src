@@ -14,6 +14,14 @@ This session examines the new attack surface created by agent ecosystems, tool i
 
 From agent frameworks to runtime interactions, this talk provides a security-first view of the emerging AI supply chain and the controls needed to govern it.
 
+## Key takeaways
+
+- A simple prompt like fix this failing test lets a coding agent read instruction files, load credentials, install dependencies and push code, so its blast radius is the whole workstation and everything connected to it.
+- From SolarWinds and Codecov to XZ Utils, LiteLLM and Shai-Hulud, supply chain attackers follow trust, and trust is now moving to agents, their tools and their configs.
+- Agent configs such as CLAUDE.md, AGENTS.md, skills, MCP servers and hooks are inherited and rarely reviewed; one scan found 1,103 artifacts on a single laptop, half of them unknown to its owner.
+- New risks include hooks acting like a .bashrc for agents, poisoned memory where five malicious documents in a million can hijack an answer, and hallucinated package names that attackers can register.
+- Treat agent configs as source code, give agents short-lived roles instead of static API keys, demand signed models and AI BOMs, red team models and push vendors for kill switches and cross-agent guardrails.
+
 ## How to cite this talk
 
 Roshan Piyush, "Rethinking Supply Chain Security in the Age of Agentic AI", Conf42 DevSecOps 2026, October 1 2026. https://www.conf42.com/DevSecOps_2026_Roshan_Piyush_supply_chain_security

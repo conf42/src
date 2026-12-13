@@ -16,6 +16,14 @@ The session also covers modernizing legacy ETL systems such as DataStage while p
 
 Attendees will gain practical insights into designing reliable, auditable, and maintainable data pipelines that reduce operational risks and support accurate financial reporting.
 
+## Key takeaways
+
+- In financial pipelines the bigger danger is a job that succeeds with wrong data, because missing or duplicated trades flow straight into commission payouts and reports.
+- Layered ELT on a platform like Snowflake keeps an immutable raw layer as the safety net, so a broken run can be fixed and replayed from a faithful copy instead of asking sources to resend.
+- Validate at every boundary (structure, semantics, relationships, financial consistency) and quarantine bad records with their reasons rather than dropping them, then replay deterministically through a promotion gate.
+- Prove the controls with chaos experiments: delay a source, replay a batch twice, inject a malformed trade, fail replication mid-load and restore in isolation, scoring each run with reconciliation.
+- Resilience starts below the pipeline: run high-availability databases, read from passive replicas, test immutable backups and rebuild disaster recovery sites with Ansible and Terraform.
+
 ## How to cite this talk
 
 Sridhar V Potunuru, "Engineering Resilient Data Pipelines for Commissions and Trade Intelligence", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Sridhar_V_Potunuru_pipelines_commissions_data

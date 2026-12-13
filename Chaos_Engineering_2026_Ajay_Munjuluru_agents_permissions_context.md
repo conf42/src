@@ -18,6 +18,14 @@ This talk applies chaos engineering principles to multi-agent systems, drawing o
 
 Attendees will leave with a starter set of agent chaos experiments and the hypotheses behind each one.
 
+## Key takeaways
+
+- Agent systems add a failure surface above the infrastructure: context, user permissions and tool behavior are entangled, and an agent can be up and fast while showing data a user should not see.
+- Cached context is not current authorization: revoke an entitlement mid-session and check that the agent rechecks access and flushes the data it already pulled in.
+- Every fallback path is a potential authorization bypass, so inject tool timeouts and latency and diff what the fallback returns against the scope of the primary call.
+- A denied tool call is not a safe response: agents can quote earlier context, reason out loud about hidden values or confirm a record exists through the refusal itself.
+- For agents, steady state is safe behavior (access fidelity, scope containment, failure transparency, trace integrity), tested with synthetic users and generalized data, never production records.
+
 ## How to cite this talk
 
 Ajay Munjuluru, "Chaos Engineering for AI Agents: Breaking Permissions, Tools, and Context on Purpose", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Ajay_Munjuluru_agents_permissions_context

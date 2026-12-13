@@ -16,6 +16,14 @@ The session also examines recovery mechanisms that preserve failed transaction m
 
 Attendees will leave with practical design patterns for handling concurrency failures, strengthening data consistency, improving recovery reliability, and building distributed systems that remain predictable under challenging operating conditions.
 
+## Key takeaways
+
+- Asynchronous updates can arrive out of order, so an older address revision can silently overwrite a corrected one unless the rule that an older revision never overwrites a newer one is enforced.
+- Partition work by a business identifier such as customer ID, account ID or policy number, so updates to one record stay in order while independent records are processed in parallel.
+- Order by committed revision numbers from the authoritative source, not by message arrival time, and compare and write in a single atomic operation to reject stale updates.
+- For replaceable data like customer profiles, treat an event as a notification and read the latest state from the source of truth, but process business transactions such as payments individually with idempotency.
+- Recovery should store failure metadata, fetch the current revision instead of replaying the failed one, and escalate after a retry limit, as a step on a seven-level consistency maturity model.
+
 ## How to cite this talk
 
 Shanmukha Rao Nadella, "Engineering Race-Condition Resilience in Distributed Systems", Conf42 Chaos Engineering 2026, December 3 2026. https://www.conf42.com/Chaos_Engineering_2026_Shanmukha_Rao_Nadella_race_distributed_resilience
