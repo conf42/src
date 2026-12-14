@@ -1,0 +1,43 @@
+# Conf42 SRE 2024: diagnose like a clinician, budget carbon like errors
+
+Conf42 Blog, 2026-12-14. https://www.conf42.com/blog/sre2024/sre-2024-roundup-diagnosis-chaos-and-budgets
+
+In short: The Conf42 SRE 2024 roundup: 26 talks on clinical troubleshooting, chaos experiments, SLOs for event systems, eBPF, AIOps, carbon budgets and SRE culture.
+
+[Conf42 Site Reliability Engineering 2024](https://www.conf42.com/sre2024) went out on May 9 with 26 talks, and the best of them treated reliability as a discipline with method rather than a pile of heroics. There was a scientific procedure for diagnosing incidents, a four-step loop for chaos experiments, a risk catalog measured in bad minutes per year, and an argument for running carbon budgets the way we already run error budgets. AI turned up too, mostly as a maturity model rather than a magic button, and the culture talks were unusually candid about what goes wrong when teams skip the boring parts.
+
+## How do you debug a production incident as a group?
+
+[Dan Slimmon](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Dan_Slimmon_clinical_troubleshooting_diagnose) of D2E gave the talk most on-call engineers should watch first. Clinical troubleshooting borrows from medicine: list symptoms, list hypotheses, pick actions that test them, repeat. His example of a service losing 40% of its throughput mid-day while a second team chases a related failure shows why an incident call without that structure turns into everyone re-explaining context to every new joiner.
+
+[Pravar Agrawal](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pravar_Agrawal_debugging_cluster_oncall) of IBM brought the Kubernetes version of the same discipline: common cluster issues, runbooks, ChatOps bots and in-cluster scripts. [Aleksei Popov](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Aleksei_Popov_maze_complexity_distributed_systems) of Stenn Technologies paired distributed-systems failure modes with a fix for each, from idempotency keys to fencing tokens, and [Dmitrii Pakhomov](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Dmitrii_Pakhomov_resilience_fintech_strategies) of Tinkoff walked through bulkheads, in-memory caches, reloadable config, fallbacks, retries and circuit breakers in Scala.
+
+## Break it on purpose, and know the risk
+
+[Hareesh Iyer](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Hareesh_Iyer_chaos_engineering_practical) of AWS started from outages like the Southwest Airlines meltdown of December 2022 and asked why testing never surfaces them, then laid out a four-step loop for running chaos experiments safely from a known steady state. [Peter De Tender](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Peter_De_Tender_stresstesting_azure_chaos) of Microsoft did the hands-on version in Azure Chaos Studio, from enabling targets to CPU pressure and AKS pod chaos. [Jaiprakash Pherwani](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Jaiprakash_Pherwani_manage_service_risk) of Tata Consultancy Services tied it together with a risk catalog, testing SLOs against the bad minutes per year each risk would cost.
+
+## SLOs, signals and a new budget
+
+[Ricardo Castro](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Ricardo_Castro_slos_eventbased_navigating) of FanDuel defined SLOs for event-driven systems by availability, freshness and correctness, checked with synthetic events. [Nikolay Sivko](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Nikolay_Sivko_zeroinstrumentation_observability_ebpf) of Coroot showed zero-instrumentation observability, mapping eBPF tracepoints to metrics, spans and profiles without changing a line of application code. [Pranay Prateek](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pranay_Prateek_scaling_opentelemetry_kafka) of SigNoz put Kafka between OpenTelemetry collectors so ingestion spikes queue up instead of dropping data.
+
+[Pini Reznik](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pini_Reznik_error_carbon_empowering) of re:cinq made the boldest proposal: add Software Carbon Intensity to the golden signals and manage carbon budgets the way SREs manage error budgets. It's the rare sustainability talk that comes with a mechanism instead of a guilt trip. [Serter Kazim Solak](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Serter_Kazim_Solak_visualization_techniques_datasets) of Yapı Kredi covered how to visualise large datasets with sampling, dimensionality reduction and interactive charts.
+
+## AI as a maturity curve
+
+The AI talks were more measured than the year's hype. [Michele Dodic and Anastasia Archangelskaya](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Michele_Dodic_Anastasia_Archangelskaya_journey_nextgen_aio) of Accenture described a five-stage AIOps journey ending in zero-touch operations, with eBPF data and a GenAI copilot guarding deploys. [Indika Wimalasuriya](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Indika_Wimalasuriya_amplifying_genai_reliability) of Virtusa mapped GenAI use cases across seven SRE pillars by feasibility and value, and [Asutosh Mourya](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Asutosh_Mourya_futureproofing_integrating_resilience) of Trilitech matched AI tools to five SRE jobs, from alert filtering to toil, along with the six reasons adoption stalls. [Chinmay Naik](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Chinmay_Naik_devops_mlops_scaling) of One2N supplied the production story: eKYC ML models scaled to more than 2 million requests a day on Nomad and GPUs.
+
+## Platforms and the infrastructure under them
+
+[Adam Gardner](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Adam_Gardner_reality_platform_engineering) of CNCF described platform engineering for up to a thousand developers at Dynatrace, run as a product and kept small on purpose. [Marco Pierobon](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Marco_Pierobon_challenges_platform_tips) of Thoughtworks listed the problems platform teams hit and how product thinking, MVPs and team topologies address them. [Alex Dejanu](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Alex_Dejanu_k8s_strategies_ask) of Systematic called Kubernetes a platform for building platforms and proved it with a live log-draining operator.
+
+[Harel Safra](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Harel_Safra_infrastructure_ends_practical) of Riskified wrote a Terraform provider from scratch, for the day the 4,100-plus published ones don't cover your API. [Ederson Brilhante](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Ederson_Brilhante_building_secure_flexible) of Cisco built hardened multi-cloud, multi-boot images with GitHub Actions, Packer, Terraform and Ansible, and [Joshua Fox](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Joshua_Fox_wafs_web_application) of DoiT International argued that a web application firewall breeds complacency, then named the cases where you should deploy one anyway.
+
+## The people side
+
+[Evgenii Korneev](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Evgenii_Korneev_resilient_teams_blueprint) of MyGig explained how to practise SRE without an SRE team, and the questions that tell you when to hire one. [Jorge Luis Castro Toribio](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Jorge_Luis_Castro_Toribio_building_reliable_community) of NTT DATA grew SRE skills across a large delivery organisation with a community of practice. [David Argent](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_David_Argent_avoid_agile_victim) of Salesforce, a self-described battle-scarred veteran of agile gone wrong, covered what to lock in before the first sprint, and [German Urikh](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_German_Urikh_code_review_tips) showed how to review code without wrecking your colleagues' morale.
+
+## Thanks to the sponsors
+
+[SREday](https://www.sreday.com/) was the diamond sponsor, with [StarterAI](https://www.starterai.dev/) as newsletter partner and [HockeyStick](https://www.hockeystick.show/) as podcast partner, alongside media partners including [Manning](https://www.manning.com), [Packt](https://www.packtpub.com/), [Kube Careers](https://kube.careers/) and [Kube Events](https://kube.events/).
+
+Every talk is on the [Conf42 SRE 2024 page](https://www.conf42.com/sre2024) and in the [YouTube playlist](https://www.youtube.com/playlist?list=PLIuxSyKxlQrBTHIrhimpYy2ysdU8Fr3Zk). The series continued with [Conf42 SRE 2025](https://www.conf42.com/sre2025).
