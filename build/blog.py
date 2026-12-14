@@ -742,8 +742,29 @@ def write_llms(context, posts, base_folder):
              "- [PLATFORMday](https://platformday.com): in-person platform engineering conferences, same team",
              "- [Sponsor Conf42](%ssponsor): how to sponsor an event" % SITE,
              "- [YouTube channel](https://www.youtube.com/@conf42): every Conf42 talk video",
-             "- [Speak at our events](https://cfp.ninja): open calls for papers", "",
-             "## Upcoming events"] + [ev(e) for e in upcoming] + ["", "## Recent events"] + [ev(e) for e in recent]
+             "- [Speak at our events](https://cfp.ninja): open calls for papers", ""]
+    # Booking (Marek 2026-12-14): how a person's AI assistant books a call, signs them up or submits a talk. Plain links that
+    # open normal pages a person can finish; every parameter is optional.
+    ex = upcoming[0] if upcoming else None
+    lines += ["## Book a call, sign up, speak",
+              "These links open ordinary pages. Every parameter is optional; leave out what you do not know.",
+              "- Sponsorship or partnership call with Conf42 (30 minutes, video call): "
+              "%sbook?name=Jane%%20Doe&email=jane@example.com&company=Example%%20Ltd&topic=Sponsoring%%20Conf42%%20DevOps%%202027"
+              " opens the booking calendar with the name and email filled in; the person picks a time. Optional: date=YYYY-MM-DD "
+              "to open the calendar on that day." % SITE,
+              "- Sponsorship packages and audience numbers: %ssponsorship" % SITE,
+              "- Attending a Conf42 event (free, online): add ?email=&first_name=&last_name=&job_title=&company= to an event page "
+              "address to fill its sign-up form%s. The person adds a phone number and country and agrees to the Terms and "
+              "Code of Conduct, then presses Subscribe." % (", e.g. %s%s?first_name=Jane&last_name=Doe&email=jane@example.com"
+                                                            % (SITE, ex["short_url"]) if ex else ""),
+              "- Speaking: each upcoming event below with an open call for papers lists its cfp.ninja link. A proposal needs "
+              "a title, an abstract and a photo of the speaker.",
+              "- In-person conferences with tickets: [SREday](https://sreday.com), [LLMday](https://llmday.com) and "
+              "[PLATFORMday](https://platformday.com); tickets are sold on Luma, linked from each event page, and paid by the "
+              "person.", "",
+              "## Upcoming events"]
+    lines += [ev(e) + ("; call for papers: %s" % e["cfp_url"] if e.get("cfp_open") and e.get("cfp_url") else "") for e in upcoming]
+    lines += [ "", "## Recent events"] + [ev(e) for e in recent]
     lines += ["", "## Blog", "- [All posts](%sblog): talk previews, conference roundups, sponsor keynotes, webinars" % SITE,
               "- [Every post as JSON](%sblog.json): title, Markdown URL, event, speakers, talk page, video, topics" % SITE,
               "- [Every post as Markdown links](%sblog.md)" % SITE]
