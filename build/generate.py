@@ -649,6 +649,22 @@ context["speaker_letters"] = [{"key": l, "label": l if l != "other" else "#", "s
 # /sponsor is gone (Marek 2026-12-13): the form and the calendar live on the home page; the old address redirects there
 with open(BASE_FOLDER + "/sponsor.html", "w") as f:
     f.write(redirect_page(context["base_path"] + "#sponsor"))
+# /book (Marek 2026-12-14): one stable address for a sponsorship call. A person lands on the Calendly page; an AI assistant
+# booking for its user adds what it knows (?name=&email=&company=&topic=&date=YYYY-MM-DD) and Calendly opens filled in
+# (name, email; company + topic go to the first question, a1). Documented for assistants in llms.txt.
+BOOKING_URL = "https://calendly.com/mark-conf42/30-sponsor-partner"
+with open(BASE_FOLDER + "/book.html", "w") as f:
+    f.write("""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book a call with Conf42</title><meta name="robots" content="noindex"><link rel="canonical" href="%(site)sbook">
+<script>(function(){var q=new URLSearchParams(location.search),o=new URLSearchParams(),g=function(k){return (q.get(k)||"").trim()};
+var n=g("name")||[g("first_name"),g("last_name")].filter(Boolean).join(" ");if(n)o.set("name",n);if(g("email"))o.set("email",g("email"));
+var a=[g("company")&&"Company: "+g("company"),g("topic")&&"Topic: "+g("topic")].filter(Boolean).join(". ");if(a)o.set("a1",a);
+if(/^\\d{4}-\\d{2}-\\d{2}$/.test(g("date"))){o.set("date",g("date"));o.set("month",g("date").slice(0,7))}else if(/^\\d{4}-\\d{2}$/.test(g("month")))o.set("month",g("month"));
+var s=o.toString();location.replace("%(cal)s"+(s?"?"+s:""))})();</script>
+<noscript><meta http-equiv="refresh" content="0; url=%(cal)s"></noscript>
+<p style="font-family:sans-serif;padding:2rem">Opening the Conf42 booking calendar&hellip; <a href="%(cal)s">Open it here</a></p></html>
+""" % {"site": context["base_path"], "cal": BOOKING_URL})
+context["booking_url"] = context["base_path"] + "book"
 for page in ["index.html", "podcast.html", "sponsorship.html", "code-of-conduct.html", "blog.html", "seradio.html", "hall-of-fame.html", "speakers.html", "stats.html", "testimonials.html", "support.html", "about.html", "panels.html", "brands.html", "404.html"]:
     with open(BASE_FOLDER + "/" + page, "w") as f:
         print("Writing out", page)
