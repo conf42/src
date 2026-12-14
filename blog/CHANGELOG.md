@@ -3,6 +3,11 @@
 Newest first. One entry per maintenance run (skill conf42-blog): published / scheduled / orphaned / enriched, and
 what's next.
 
+## 2026-12-14 - Nightly writer
+- 3 posts written from transcripts and queued (Status `queued`, released gradually by blog-rollout): 2 sponsored backfill posts, Syntasso / Abby Bangser (Cloud Native 2023, Kubernetes as a foundation, not a platform) and Senhasegura / Filipi Pires (DevSecOps 2021, Horusec SAST demo); 1 talk post, Anthony Laiuppa (Morning Consult, DevSecOps 2024, vulnerability management with VEX and code reachability).
+- Skipped: none from the plan. Nothing was due; no roundups or plugs were proposed.
+- Not done on purpose: `enrich` (37), orphan sweep, other backfill leftovers (rustlang2024 x16, cloud2024, iot2023, rustlang2023: one event per run), `_db/blog_golive.json` not committed (nightly commits only blog.csv and this file; `blog_plan golive` rebuilds it).
+
 ## 2026-12-10 - Nightly writer
 - 2 plug posts written and added with Status `hidden` (not queued): LLMday NYC Q1 (2027-03-02, Microsoft Experience Center; due 2027-02-16) and LLMday NYC Q2 (2027-06-10, same venue; due 2027-05-27). Both are paid events whose Luma event does not exist yet (empty `luma_evt`), so the CONF42 coupon can't be verified; lineups are empty too (CFP open), so the posts name no speakers. Flip Status to empty once the Luma event and the calendar-level CONF42 coupon exist.
 - Skipped: none otherwise. No sponsored posts, roundups or ready talk posts were due.
