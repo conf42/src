@@ -65222,6 +65222,46 @@ Architects deciding where IoT workloads should run across clouds and the edge, w
 
 [Watch the talk on YouTube](https://youtu.be/OjhJ7Ox_W_s).
 ",talk,iot2024,talk:iot2024/Nandakumar Ramachandran Pezhery,,Conf42,,,"multi-cloud, iot, edge-computing, agentic-ai, kubernetes"
+,Vulnerability management developers won't hate,"Anthony Laiuppa (Morning Consult) at Conf42 DevSecOps 2024 on VEX documents, code reachability and event-driven ticketing to cut vulnerability triage.",2024-12-03,devsecops2024/vulnerability-management-developers-wont-hate,,"A critical CVE in Lodash does not mean your code is exploitable, and a pipeline that fails on it anyway is spending developer time on noise. At Conf42 DevSecOps 2024, Anthony Laiuppa, Senior Software Engineer at Morning Consult, argued that vulnerability management needs to be rebuilt for cloud and DevOps: triage with VEX documents and code reachability, remediate with the deployment automation you already have, and route findings into the tools developers actually use.
+
+His stated gain, aside from developer happiness, is ""time"". Time spent triaging and arguing for remediation is time not spent on features.
+
+## Why is the old model painful?
+
+Anthony walks through the conventional programme: a central scanning server, agents on every host, scans scheduled for quiet hours, analysts filtering false positives, maintenance windows, and a flat SLA table (his example: critical in 15 days, high in 30, medium in 60). The problems he lists: staff and budget, a one-dimensional view of severity, slow response when the next Log4j lands, ever more vulnerabilities, maintainer fatigue, and the burden of running the scanning infrastructure itself.
+
+He also gets the vocabulary straight. CVSS measures severity, not risk, because risk needs knowledge of your organisation. EPSS estimates the likelihood a vulnerability will be exploited in the wild, and was built to help defenders prioritise. A CVE is an identifier, not the vulnerability's severity or a list of all vulnerabilities.
+
+## Direct, transitive and image-level vulnerabilities
+
+Two examples show where findings hide. In a `package.json` importing Lodash 4.6.0, the scan reports a critical and several highs and mediums directly. Importing Handlebars 4.0.0 pulls in vulnerable Minimist and UglifyJS through Optimist, a transitive dependency you never wrote down. And a Dockerfile can be vulnerable when the code is clean: a pinned old Chromium, installed for Selenium UI tests, is invisible unless you scan the image as well as the code base. Pin your package versions, he says, so the image tells you what it runs.
+
+## Which findings can you turn off, and how?
+
+This is the best section. The Vulnerability Exploitability Exchange (VEX) is a standard document for saying a known vulnerability does not affect your product, so scanners can suppress it. Anthony pairs it with code reachability: reachable, conditionally reachable, always reachable (merely importing the package exposes you) or unreachable.
+
+His demo uses CVE-2018-487 prototype pollution in Lodash below 4.17.11, which involves `merge`, `mergeWith` and `defaultsDeep`. One function in the project calls `lodash.merge` and is reachable. Another only calls `lodash.get` and is not. The CI pipeline fails on criticals, tests pass, scan fails. He then uses `vexctl` to generate a `vex.json` with status Not Affected and justification Vulnerable Code Not Present, commits it, points the scanner at it, and the pipeline goes green with the dependency unchanged. He notes VEX support is early, and that a vendor who generates these documents from reachability analysis would save even more time.
+
+## Is remediation just your deploy pipeline?
+
+His second argument is that a team with automated deployments has automated remediation: rolling updates, blue/green, instance refreshes, patching through AWS Systems Manager, lower environments spun up from infrastructure as code, and smaller images (scratch containers, no dev dependencies) that give scanners less to find. In a demo, Renovate Bot opens a pull request for the vulnerable dependency, the existing tests validate it, and `npm install` then reports zero vulnerabilities.
+
+## From scanner event to Jira ticket
+
+The last demo wires Amazon Inspector findings at critical or high through an event bus and an SQS queue to a Lambda function that opens a Jira ticket, all deployed with infrastructure as code. Labels carry the owner and exposure: marking a resource as internal added ten days to the due date. When he deleted the vulnerable resource, the system picked up the closing event and marked the ticket Done. He suggests the same approach for Kubernetes, either with an admission controller or a service that periodically lists the running images, and notes some vendors' admission controllers can deny images without a scan.
+
+He closes on reporting: store findings in your own database and you can chart burndown, mean time to remediate criticals, and vulnerabilities by team or resource type, and translate saved time into labour hours.
+
+## Who should watch
+
+Security engineers drowning in scanner output, platform teams asked to ""own"" vulnerabilities, and developers whose pipelines fail on findings nobody has triaged. Skip it if you want a product comparison: it is vendor-neutral and demo-heavy, built mostly on AWS and open source tooling.
+
+Related Conf42 talks: [Making Software Bill of Materials (SBOMs) Actionable](https://www.conf42.com/DevSecOps_2022_Ciara_Carey_software_bill_of_materials_sboms_actionable) by Ciara Carey (Cloudsmith), [Open-source vulnerability management? Use the source, Luke!](https://www.conf42.com/DevSecOps_2022_Henrik_Plate_opensource_vulnerability_management_source) by Henrik Plate (Endor Labs), and [A Primer on Software Bill of Materials for DevSecOps](https://www.conf42.com/DevSecOps_2024_Safeer_C_M_software_bill_materials) by Safeer C M.
+
+[Watch Anthony Laiuppa's talk](https://www.conf42.com/DevSecOps_2024_Anthony_Laiuppa_vulnerability_management_developers) from [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024).
+
+[Watch the talk on YouTube](https://youtu.be/uJ2HJpJ2e3E).
+",talk,devsecops2024,talk:devsecops2024/Anthony Laiuppa,,Conf42,,queued,"vulnerability-management, vex, code-reachability, devsecops, automation"
 ,"Postgres loves Kubernetes, as long as storage and huge pages are right","Chris Engelbert (simplyblock) at Conf42 IoT 2024 on running PostgreSQL on Kubernetes - storage, backups, huge pages, pooling and operators",2024-12-02,iot2024/postgres-on-kubernetes-dos-and-donts,,"People keep reading his title slide as ""Postgres: don't do Kubernetes"", and Chris Engelbert keeps correcting them. At Conf42 Internet of Things (IoT) 2024, the Chief Developer Advocate at simplyblock (with Ubisoft, Hazelcast, Instana and Timescale on his CV) argued that running PostgreSQL on Kubernetes is a good idea today, then spent the rest of the talk on what you have to get right: storage, backups, huge pages, connection pooling, an operator, and dedicated nodes.
 
 ""From my perspective, Postgres really loves Kubernetes,"" Chris Engelbert said at Conf42 IoT 2024. It's a dense, opinionated, practical talk with links to go deeper, and one of the strongest of the event.
@@ -102842,6 +102882,48 @@ Platform teams running Kubernetes for others, especially on OpenStack, and anyon
 
 [Watch the talk on YouTube](https://youtu.be/HpdBZhmVuqQ).
 ",sponsored,cloud2023,sponsor:cloud2023/gcore/Andrei Novoselov,gcore,Conf42,,,"kubernetes, cluster-api, openstack, managed-kubernetes, argocd"
+,"Kubernetes is a foundation, not a platform","Abby Bangser (Syntasso) at Conf42 Cloud Native 2023 on why platforms are experiences rather than tools, and why Kubernetes alone is not yours.",2023-03-29,cloud2023/syntasso-kubernetes-is-not-your-platform,,"You can install Prometheus, Grafana, Cert Manager and half the CNCF projects with a Helm chart, and still not have a platform. At Conf42 Cloud Native 2023, Abby Bangser, Principal Engineer at Syntasso, made the case that Kubernetes is an excellent foundation for a platform and a poor substitute for one, and that the difference is the experience your teams get on top of it.
+
+It is also a short, mildly exasperated talk about buzzwords, which is the best way in.
+
+## Is platform engineering just a buzzword?
+
+Abby opens by admitting the risk. In her words: ""We're really in buzzword territory here"". Her checklist for spotting it will be familiar: new job titles with no change in the actual role, vendors buying search terms for tools that already existed, state-of-the-industry reports, and a Gartner report (the one on platform engineering, published at the end of 2022).
+
+Her argument is that the buzzword hides a real, nuanced improvement. Teams have been accelerating delivery for a decade (continuous delivery, lean experiments, cloud servers in minutes instead of weeks) and have used platforms for a long time: Heroku went public in 2009. What the Gartner definition adds, she says, is self-service: access to capability without owning how it is done.
+
+## What does a platform actually include?
+
+Heroku gave application teams that access, but only for a thin slice of what an organisation needs. Real organisations also manage incidents, test environments, customer support, compliance, and onboarding and offboarding of users and staff. Abby points to Evan Bottcher's definition on Martin Fowler's website: self-service APIs and tools, but also services, knowledge and support, run as an internal product.
+
+## Why isn't Kubernetes your platform?
+
+Kubernetes arrived just as organisations wanted to build that broader offering themselves, and it delivered: RBAC, services and endpoints as primitives, CRDs for whatever is missing, operators and Helm charts for complex applications, and a place to host a portal such as Backstage. Abby happily grants all of that, and uses a children's book to make the point that it is still not the thing itself: ""no, Kubernetes is not your platform.""
+
+The catch is the stitching. Every primitive needs engineering to become an offering your teams can request, and that stitching is platform engineering. Her complaint is that platform engineers are often asked to do it from bare metal: nobody expects software engineers to write applications without frameworks, yet platform teams are handed Bash scripts and a cluster.
+
+## Where does Syntasso fit in?
+
+This is a sponsored talk and the product arrives in the last third: Abby is on the team building Kratix, an open source framework for designing as-a-service offerings across one or many Kubernetes clusters, SaaS products such as Heroku, and on-prem hardware. You define the interface (what users can choose, what they must provide, such as a test environment's lifetime or the type of persistence) and how a request is fulfilled. She says it works with tools like Backstage for the portal and Crossplane for public cloud resources.
+
+## Who should watch
+
+Platform teams that have a working cluster and a pile of Helm charts and want a way to describe what they offer. Engineering leaders who keep hearing ""platform"" in meetings and want the substance behind it will also get something. If you want a demo, this isn't it; it's a position talk, about 20 minutes, with the framework as the closing recommendation.
+
+Related Conf42 talks: [Forget Developer Platforms, Think Developer Productivity!](https://www.conf42.com/Cloud_Native_2024_Christian_Denich_Robert_Hoffmann_developer_productivity_platforms) by Christian Denich and Robert Hoffmann (AWS), [Embracing Platformless](https://www.conf42.com/Cloud_Native_2024_Asanka_Abeysinghe_embracing_platformless_engineering) by Asanka Abeysinghe (WSO2), and [3 Practices to ensure a smooth Platform Engineering](https://www.conf42.com/Platform_Engineering_2023_Caio_Medeiros_Pinto_3_practices_to_ensure_a_smooth_platform_engineering_ad) by Caio Medeiros Pinto (Citigroup).
+
+[Watch Abby Bangser's talk](https://www.conf42.com/Cloud_Native_2023_Abby_Bangser_platforms_tools_experiences_kubernetes_foundation) from [Conf42 Cloud Native 2023](https://www.conf42.com/cloud2023).
+
+## From Syntasso
+
+Abby points viewers to the Kratix docs and quick start, and to the Syntasso blog for posts on working with Backstage and Crossplane.
+
+- Syntasso: [syntasso.io](https://www.syntasso.io/)
+- Kratix: [kratix.io](https://kratix.io/)
+- Syntasso blog: [syntasso.io/blog](https://www.syntasso.io/blog)
+
+[Watch the talk on YouTube](https://youtu.be/wS7XXXFO5_s).
+",sponsored,cloud2023,sponsor:cloud2023/syntasso/Abby Bangser,syntasso,Conf42,,queued,"platform-engineering, kubernetes, internal-developer-platform, kratix, self-service"
 ,"Your internal platform has a chasm to cross, and sticks come last",Omer Kahani (Snyk) at Conf42 Cloud Native 2023 on using the technology adoption lifecycle to get R&D teams onto an internal developer platform,2023-03-28,cloud2023/platform-adoption-crossing-the-chasm,,"A platform team that ships a great tool nobody migrates to has shipped nothing. At Conf42 Cloud Native 2023, Omer Kahani, Staff Software Engineer in the Platform Infra Group at Snyk, borrows the technology adoption lifecycle from product marketing and applies it to R&D: segment your teams into innovators, early adopters, majority and laggards, treat each group differently, and reach for mandates only after everything else.
 
 His framing is platform as a product. Snyk's infra group is three teams that don't do company-wide ops or on-call; they build a paved path to lower cognitive load for everyone else. So the only way their work creates value is adoption, whether the change is a minor version bump of a Helm chart that provisions Postgres or a new Git branching strategy.
@@ -124531,6 +124613,48 @@ Xebia is the consultancy behind this talk; Jeroen Willemsen works there as a Pri
 
 [Watch the talk on YouTube](https://youtu.be/EsMS7gOBrY4).
 ",sponsored,devsecops2021,sponsor:devsecops2021/xebia/Jeroen Willemsen,xebia,Conf42,,,"secrets-management, kubernetes, hashicorp-vault, aws, terraform"
+,"Free SAST in your IDE and CI with Horusec, live","Filipi Pires (Senhasegura) at Conf42 DevSecOps 2021 demos Horusec, an open source SAST tool, in VS Code, the CLI and its web manager.",2021-12-01,devsecops2021/senhasegura-horusec-sast-in-your-ide,,"Static analysis is easier to adopt when it runs where the developer already is. At Conf42 DevSecOps 2021, Filipi Pires, Security Researcher at Senhasegura, walked through Horusec, an open source SAST tool, running it from a VS Code extension, from the CLI, and against a self-hosted web manager, with the demo done live and the rough edges left in.
+
+Senhasegura is a Privileged Access Management (PAM) vendor, but the talk is about a developer tool, not about PAM.
+
+## SAST, DAST, IAST, RASP: what's what
+
+Filipi starts by getting the room onto the same page. SAST is static analysis, a white-box look at the code. DAST is black-box: you scan a published URL or a running container. IAST combines both approaches with someone driving interactively. RASP works inside the running application and is more a security tool than a testing tool. The rest of the talk is SAST.
+
+## What Horusec covers
+
+Horusec is open source and maintained by Zup Innovation, a Brazilian company. Filipi highlights three things:
+
+- It is not tied to one language: Python, Ruby, Perl, Kotlin, JavaScript, Java and Go sample projects, plus infrastructure such as Terraform and Kubernetes manifests.
+- Besides static analysis it checks for leaked credentials, private keys and hard-coded passwords, and audits third-party dependencies.
+- It runs locally, in an IDE extension (VS Code at the time; he points to the repository for requests for other editors), or in CI/CD: GitHub Actions, AWS CodeBuild, CircleCI, Jenkins, Azure DevOps and GitLab CI, with a Docker image available.
+
+## What does a finding look like?
+
+In the VS Code demo, a scan of a sample folder returned four vulnerabilities. Hovering over one in the JavaScript code showed which engine flagged it and why: insecure random number generation, with a CWE reference (Common Weakness Enumeration) to read up on. Another finding was an OS command injection candidate in the same project, and a third, from the Go engine (gosec), was a weak cryptography primitive. Filipi's point is that Horusec behaves almost like a framework, wrapping several engines and showing the exact line to fix.
+
+## The web manager and the live demo
+
+The second half installs the Horusec web application with Docker Compose in a VM, live. It adds multi-tenancy, workspaces and repositories, access control, tokens, and a dashboard that splits vulnerabilities by team, language and severity, with a manager's view and states such as risk accepted and false positive. The CLI sends scan results there with `horusec start -a` and a token.
+
+It did not all work. After the scan reported one high vulnerability, the dashboard did not receive it, and Filipi found an API error in the logs and put it down to blocks in his environment. If you plan to try the web manager, that's a useful warning that it is a proof of concept (he stresses the default credentials are ""only for POC""), not a hardened deployment.
+
+## Who should watch
+
+Developers and AppSec engineers who want a free first SAST step to try on a laptop, and teams that want one dashboard of findings across squads. It is a tour of a tool, not a comparison of SAST products and not a security programme design.
+
+Related Conf42 talks: [Container Scanning: Run Fast and Stay Safe](https://www.conf42.com/DevSecOps_2021_Rob_Richardson_container_scanning_run_fast_stay_safe) by Rob Richardson (Cyral), [Going Beyond Metadata: Why We Need to Think of Adopting Static Analysis in Dependency Tools](https://www.conf42.com/DevSecOps_2022_Joseph_Hejderup_going_beyond_metadata_adopting_static_analysis_dependency_tools) by Joseph Hejderup (Endor Labs), and [Understanding SAST Foundations with Open-Source Semgrep](https://www.conf42.com/DevSecOps_2025_Safeer_C_M_sast_open_source_semgrep) by Safeer C M (MoEngage).
+
+[Watch Filipi Pires' talk](https://www.conf42.com/DevSecOps_2021_Filipi_Pires_identification_of_vulnerabilities_in_your_project) from [Conf42 DevSecOps 2021](https://www.conf42.com/devsecops2021).
+
+## From Senhasegura
+
+Filipi introduces himself as a security researcher at Senhasegura, a global Privileged Access Management company, and as an advocate of the Hacking Is Not A Crime project.
+
+- Senhasegura: [senhasegura.com](https://senhasegura.com/)
+
+[Watch the talk on YouTube](https://youtu.be/L_CYYeSTXbg).
+",sponsored,devsecops2021,sponsor:devsecops2021/senhasegura/Filipi Pires,senhasegura,Conf42,,queued,"devsecops, sast, horusec, vulnerability-scanning, secrets-detection"
 ,"The startup security team is you, so let the pipeline do the nagging","Ryder Damen (Indeni Cloudrail) at Conf42 DevSecOps 2021 on securing a startup cloud alone with pipeline scanners, CSPM, IaC and SOC 2 tools",2021-11-30,devsecops2021/solo-devops-startup-cloud-security,,"One DevOps engineer can't make a startup's cloud fully secure, and Ryder Damen says so on his second slide. At Conf42 DevSecOps 2021, the DevOps engineer turned developer advocate at Indeni Cloudrail lays out what one person realistically can do: put scanners in the deployment pipeline, scan the live cloud, move infrastructure into code, buy tooling for the SOC 2 chores, and push application security back to the developers who write the code.
 
 ## Who is this talk for?
