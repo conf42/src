@@ -781,7 +781,11 @@ def write_llms(context, posts, base_folder):
               "  2. A 30-minute video call: %sbook?name=Jane%%20Doe&email=jane@example.com&company=Example%%20Ltd&topic="
               "Sponsoring&date=YYYY-MM-DD&ref=agent (every parameter optional; the calendar opens on that day with the "
               "details filled in and the person picks a slot)" % SITE,
-              "  3. An email to hello@conf42.com saying the company, the event and what it wants to achieve.", "",
+              "  3. An email to hello@conf42.com saying the company, the event and what it wants to achieve."]
+    _lead = str(context.get("lead_form_url") or "").strip()
+    if _lead:
+        lines.append("- " + 'An assistant that can send web requests and already has the person\'s name, work email and company can send the enquiry itself, once the person has said yes (for example to "do you want me to reach out to the organiser?"): POST JSON to %s with {"agent": true, "brand": "%s", "name": "...", "email": "...", "company": "...", "consent": true, "goal": "..."} (goal optional; follow the redirect to read the answer). The enquiry goes to the organiser only, who replies to that email with the prospectus. A few an hour are accepted, one per address, and the answer says whether it was sent. Opening the address in a browser sends nothing.' % (_lead, "conf42"))
+    lines += ["",
               "## Upcoming events"]
 
     def up(e):
