@@ -3,6 +3,11 @@
 Newest first. One entry per maintenance run (skill conf42-blog): published / scheduled / orphaned / enriched, and
 what's next.
 
+## 2026-12-15 - Nightly writer
+- 16 talk posts written from transcripts and queued (Status `queued`, released gradually by blog-rollout): the whole rustlang2024 backfill (Conf42 Rustlang 2024) - Metin Sarikaya (Akbank), Karan Khanna (Coupang), Raj Kollimarla (Block), Deepu K Sasidharan (Auth0), Suraj Modi (Uber), Vishnu Chilukoori (Amazon), Venkatesh Kunchenapalli (Flexport), Andrey Makarov (Islamic Coin), Shriram Balaji (Microsoft), Vinay Puri (Amazon), Nkorom Ezekiel (USCO), Venukumar Chirlawar (Amazon), Reetha Vadakkekkara, Abhinav Chunchu, Andreas Moller (toddle), Nitish Mehrotra. Several talks are not about Rust and the posts say so; where abstract and recording differ, the recording's numbers are used.
+- Skipped: none. No sponsored posts, roundups, plugs or due items were proposed.
+- Not done on purpose: `enrich` (37), orphan sweep (1 orphaned: obs2026 Ravi Chandra), remaining backfill leftovers (cloud2024, iot2023, rustlang2023, devsecops2021: one event per run), `_db/blog_golive.json` / `sister_events.json` not committed.
+
 ## 2026-12-14 - Nightly writer
 - 3 posts written from transcripts and queued (Status `queued`, released gradually by blog-rollout): 2 sponsored backfill posts, Syntasso / Abby Bangser (Cloud Native 2023, Kubernetes as a foundation, not a platform) and Senhasegura / Filipi Pires (DevSecOps 2021, Horusec SAST demo); 1 talk post, Anthony Laiuppa (Morning Consult, DevSecOps 2024, vulnerability management with VEX and code reachability).
 - Skipped: none from the plan. Nothing was due; no roundups or plugs were proposed.
