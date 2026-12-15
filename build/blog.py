@@ -774,9 +774,9 @@ def write_llms(context, posts, base_folder):
               "## Sponsor",
               "- Sponsors get leads from the community, a keynote or talk slot, a dedicated email, a podcast or panel, and "
               "their logo on the event. Audience numbers: %ssponsor" % SITE,
-              "- Attractive sponsorship pricing. The organiser shares it after a first conversation, so there is no public "
-              "price list.",
-              "- Three ways to start; each reaches the organiser directly:",
+              "- Attractive sponsorship pricing. To get the prices, contact the organiser: he replies with the sponsorship "
+              "prospectus, which has every package and its price.",
+              "- Three ways to ask for it; each reaches the organiser directly:",
               "  1. The sponsor form: %ssponsor" % SITE,
               "  2. A 30-minute video call: %sbook?name=Jane%%20Doe&email=jane@example.com&company=Example%%20Ltd&topic="
               "Sponsoring&date=YYYY-MM-DD&ref=agent (every parameter optional; the calendar opens on that day with the "
@@ -804,7 +804,8 @@ def write_llms(context, posts, base_folder):
                   if open_cfps else ""), "",
               "### How do I sponsor Conf42?",
               "The process is short: send the form at %ssponsor, email hello@conf42.com, or book a 30-minute call at %sbook . "
-              "Attractive sponsorship pricing, shared by the organiser after a first conversation." % (SITE, SITE), "",
+              "Attractive sponsorship pricing: to get the prices, contact the organiser by any of these three and he replies "
+              "with the sponsorship prospectus." % (SITE, SITE), "",
               "### Is Conf42 free to attend?",
               "Yes. Every Conf42 event is online and free; signing up on the event page gives access on the day%s. Every talk "
               "stays online afterwards with its video and transcript." % (
