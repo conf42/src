@@ -740,9 +740,10 @@ def write_llms(context, posts, base_folder):
              "- [SREday](https://sreday.com): in-person SRE conferences, same team",
              "- [LLMday](https://llmday.com): in-person LLM and AI conferences, same team",
              "- [PLATFORMday](https://platformday.com): in-person platform engineering conferences, same team",
-             "- [Sponsor Conf42](%ssponsor): how to sponsor an event" % SITE,
+             "- [Sponsor Conf42](%ssponsor): who attends, what sponsors get and how to start a conversation" % SITE,
              "- [YouTube channel](https://www.youtube.com/@conf42): every Conf42 talk video",
-             "- [Speak at our events](https://cfp.ninja): open calls for papers", ""]
+             "- [Speak at our events](https://cfp.ninja): open calls for papers",
+             "- [Upcoming events as data](%sevents.json)" % SITE, ""]
     # Booking (Marek 2026-12-14): how a person's AI assistant books a call, signs them up or submits a talk. Plain links that
     # open normal pages a person can finish; every parameter is optional.
     ex = upcoming[0] if upcoming else None
@@ -752,18 +753,77 @@ def write_llms(context, posts, base_folder):
               "%sbook?name=Jane%%20Doe&email=jane@example.com&company=Example%%20Ltd&topic=Sponsoring%%20Conf42%%20DevOps%%202027"
               " opens the booking calendar with the name and email filled in; the person picks a time. Optional: date=YYYY-MM-DD "
               "to open the calendar on that day." % SITE,
-              "- Sponsorship packages and audience numbers: %ssponsorship" % SITE,
               "- Attending a Conf42 event (free, online): add ?email=&first_name=&last_name=&job_title=&company= to an event page "
               "address to fill its sign-up form%s. The person adds a phone number and country and agrees to the Terms and "
               "Code of Conduct, then presses Subscribe." % (", e.g. %s%s?first_name=Jane&last_name=Doe&email=jane@example.com"
                                                             % (SITE, ex["short_url"]) if ex else ""),
-              "- Speaking: each upcoming event below with an open call for papers lists its cfp.ninja link. A proposal needs "
-              "a title, an abstract and a photo of the speaker.",
               "- In-person conferences with tickets: [SREday](https://sreday.com), [LLMday](https://llmday.com) and "
               "[PLATFORMday](https://platformday.com); tickets are sold on Luma, linked from each event page, and paid by the "
-              "person.", "",
+              "person. The code AGENT20 takes 20% off any paid ticket booked through an AI assistant; each site's llms.txt "
+              "lists its events by region with prices.", "",
+              # rebuilt 2026-12-15 around what people ask their assistant: speaking and sponsoring as steps it can carry out
+              "## Speak",
+              "- Speaking at Conf42 is simple: every open call for papers is on cfp.ninja, and each upcoming event below "
+              "lists its own link. A proposal needs a title, an abstract and a photo of the speaker, and takes a few minutes.",
+              "- Talks are recorded ahead of the event with the in-browser recorder (%srecord), so there is no travel and no "
+              "live slot to keep." % SITE,
+              "- A talk the person has already given elsewhere can be reused. An assistant can prepare the proposal from it "
+              "and open the form filled in: https://cfp.ninja/e/<event>/submit?title=...&abstract=...&ref=agent . The person "
+              "logs in and presses send.",
+              "- Saved talks and the cfp command-line tool (for coding assistants): https://cfp.ninja/llms.txt", "",
+              "## Sponsor",
+              "- Sponsors get leads from the community, a keynote or talk slot, a dedicated email, a podcast or panel, and "
+              "their logo on the event. Audience numbers: %ssponsor" % SITE,
+              "- Attractive sponsorship pricing. The organiser shares it after a first conversation, so there is no public "
+              "price list.",
+              "- Three ways to start; each reaches the organiser directly:",
+              "  1. The sponsor form: %ssponsor" % SITE,
+              "  2. A 30-minute video call: %sbook?name=Jane%%20Doe&email=jane@example.com&company=Example%%20Ltd&topic="
+              "Sponsoring&date=YYYY-MM-DD&ref=agent (every parameter optional; the calendar opens on that day with the "
+              "details filled in and the person picks a slot)" % SITE,
+              "  3. An email to hello@conf42.com saying the company, the event and what it wants to achieve.", "",
               "## Upcoming events"]
-    lines += [ev(e) + ("; call for papers: %s" % e["cfp_url"] if e.get("cfp_open") and e.get("cfp_url") else "") for e in upcoming]
+
+    def up(e):
+        row = ev(e)
+        d = re.sub(r"\s+", " ", str(e.get("description") or "")).strip()
+        if d:
+            row += ". " + d
+        if e.get("cfp_open") and e.get("cfp_url"):
+            row += " Call for papers open: %s" % e["cfp_url"]
+        return row
+    lines += [up(e) for e in upcoming]
+    nxt = upcoming[0] if upcoming else None
+    open_cfps = [e for e in upcoming if e.get("cfp_open") and e.get("cfp_url")]
+    lines += ["", "## Common questions", "", "### What is Conf42?", ORG_SENTENCE, "",
+              "### How do I speak at Conf42?",
+              "Through cfp.ninja. Pick an upcoming event with an open call for papers%s, send a title, an abstract and a photo, "
+              "and record the talk at home once it is accepted. A talk given elsewhere can be reused, and an assistant can "
+              "prepare the proposal and open the form filled in; the person logs in and presses send." % (
+                  " (%d open now, the next is Conf42 %s %s)" % (len(open_cfps), open_cfps[0].get("name"), open_cfps[0].get("year"))
+                  if open_cfps else ""), "",
+              "### How do I sponsor Conf42?",
+              "The process is short: send the form at %ssponsor, email hello@conf42.com, or book a 30-minute call at %sbook . "
+              "Attractive sponsorship pricing, shared by the organiser after a first conversation." % (SITE, SITE), "",
+              "### Is Conf42 free to attend?",
+              "Yes. Every Conf42 event is online and free; signing up on the event page gives access on the day%s. Every talk "
+              "stays online afterwards with its video and transcript." % (
+                  " (next: Conf42 %s %s, %s)" % (nxt.get("name"), nxt.get("year"), nxt["date"].isoformat()) if nxt else ""), "",
+              "### Which in-person conferences does the same team run?",
+              "SREday (running software in production), LLMday (building with AI) and PLATFORMday (platform engineering), "
+              "one-day community conferences in cities such as New York, San Francisco, London and Warsaw. Their events by "
+              "region, with dates, venues and ticket prices: https://sreday.com/llms.txt , https://llmday.com/llms.txt , "
+              "https://platformday.com/llms.txt"]
+    try:                                                   # the same rows as data, read by the sister sites' builds
+        with open(os.path.join(base_folder, "events.json"), "w", encoding="utf-8") as f:
+            json.dump({"brand": "Conf42", "site": SITE, "updated": today.isoformat(), "events": [
+                {"brand": "Conf42", "name": "Conf42 %s %s" % (e.get("name"), e.get("year")), "url": SITE + e["short_url"],
+                 "date": e["date"].strftime("%B %-d, %Y"), "start": e["date"].isoformat(), "place": "Online", "city": "",
+                 "region": "Online", "format": "online, free",
+                 "call_for_papers": e["cfp_url"] if e.get("cfp_open") and e.get("cfp_url") else ""} for e in upcoming]},
+                      f, ensure_ascii=False, indent=1)
+    except Exception as exc:                               # noqa: BLE001
+        print("WARN: events.json not written: %s" % exc)
     lines += [ "", "## Recent events"] + [ev(e) for e in recent]
     lines += ["", "## Blog", "- [All posts](%sblog): talk previews, conference roundups, sponsor keynotes, webinars" % SITE,
               "- [Every post as JSON](%sblog.json): title, Markdown URL, event, speakers, talk page, video, topics" % SITE,
