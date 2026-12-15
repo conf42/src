@@ -659,7 +659,7 @@ with open(BASE_FOLDER + "/book.html", "w") as f:
 <script>(function(){var q=new URLSearchParams(location.search),o=new URLSearchParams(),g=function(k){return (q.get(k)||"").trim()};
 var n=g("name")||[g("first_name"),g("last_name")].filter(Boolean).join(" ");if(n)o.set("name",n);if(g("email"))o.set("email",g("email"));
 var a=[g("company")&&"Company: "+g("company"),g("topic")&&"Topic: "+g("topic")].filter(Boolean).join(". ");if(a)o.set("a1",a);
-if(/^\\d{4}-\\d{2}-\\d{2}$/.test(g("date"))){o.set("date",g("date"));o.set("month",g("date").slice(0,7))}else if(/^\\d{4}-\\d{2}$/.test(g("month")))o.set("month",g("month"));
+if(g("ref"))o.set("utm_source",g("ref").slice(0,40));if(/^\\d{4}-\\d{2}-\\d{2}$/.test(g("date"))){o.set("date",g("date"));o.set("month",g("date").slice(0,7))}else if(/^\\d{4}-\\d{2}$/.test(g("month")))o.set("month",g("month"));
 var s=o.toString();location.replace("%(cal)s"+(s?"?"+s:""))})();</script>
 <noscript><meta http-equiv="refresh" content="0; url=%(cal)s"></noscript>
 <p style="font-family:sans-serif;padding:2rem">Opening the Conf42 booking calendar&hellip; <a href="%(cal)s">Open it here</a></p></html>
@@ -673,6 +673,15 @@ for page in ["index.html", "podcast.html", "sponsorship.html", "code-of-conduct.
                                 meta=static_meta(page, context, context["facts"]), **context))
         if page not in ["index.html", "stats.html", "seradio.html", "sponsorship.html", "404.html"]:
             register_url(page.replace(".html",""))
+    # Sponsor prices (Marek 2026-12-15): shown to nobody, person or assistant, before they have been in touch. The public
+    # /sponsorship says "attractive pricing"; the priced copy goes to an unlisted address (metadata.yml
+    # sponsor_pricing_token) that is shared after first contact: noindex, never linked, not in the sitemap or llms.txt.
+    _sp_tok = _re.sub(r"[^A-Za-z0-9]", "", str(context.get("sponsor_pricing_token") or ""))
+    if page == "sponsorship.html" and len(_sp_tok) >= 8:
+        with open(BASE_FOLDER + "/sponsorship-%s.html" % _sp_tok, "w") as f:
+            f.write(template.render(page=page, canonical=get_canonical_url(page), sp_show_prices=True, noindex=True,
+                                    this_month=datetime.datetime.now(datetime.timezone.utc).strftime("%B %Y"),
+                                    meta=static_meta(page, context, context["facts"]), **context))
 
 # BLOG ARCHIVE PAGES (/blog/<period>) and SPEAKER LETTER PAGES (/speakers/<letter>)
 os.makedirs(BASE_FOLDER + "/blog", exist_ok=True)
