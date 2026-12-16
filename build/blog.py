@@ -697,20 +697,30 @@ def write_feed(posts, base_folder, now):
     print("Writing out %s (%d posts)" % (FEED_FILE, len(items)))
 
 
-# Every AI crawler is welcome (Marek 2026-11-10: training bots too - that is how "Conf42" gets into the models
-# themselves). Search/user bots fetch pages for live answers; training bots feed the next model.
+# Search engines and assistants fetching a page for a person's live question are welcome and named below.
+# Training crawlers are blocked for now (Marek 2026-12-15): Cloudflare's managed robots.txt sits above this file and
+# disallows them, so this file no longer says "Allow" to the same bots. AI_TRAINING_BOTS is kept for the day they are
+# let back in (2026-11-10 he wanted them in: that is how "Conf42" gets into the models themselves).
 AI_SEARCH_BOTS = ("OAI-SearchBot", "ChatGPT-User", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User",
                   "Bingbot", "Googlebot", "Applebot", "DuckAssistBot", "MistralAI-User", "Meta-ExternalFetcher")
 AI_TRAINING_BOTS = ("GPTBot", "ClaudeBot", "Google-Extended", "Applebot-Extended", "CCBot", "Meta-ExternalAgent",
                     "Amazonbot", "cohere-ai")
 
 
+def cfp_closes(e):
+    """The call for papers closes 28 days before the event, 23:59 UTC (= cfp.ninja pkg/tasks/eventsync.go)."""
+    d = e["date"] - datetime.timedelta(days=28)
+    return "%d %s" % (d.day, d.strftime("%B %Y"))
+
+
 def write_robots(base_folder):
-    """robots.txt: everyone welcome, every AI crawler named. Cloudflare's managed robots.txt (ai-train=no) must stay off
-    in the dashboard, or it prepends a block that disallows the training bots."""
-    lines = ["# Conf42: free online tech events. AI crawlers welcome. Index for AI: %sllms.txt" % SITE, "",
+    """robots.txt: search engines and people's assistants named and allowed. Cloudflare's managed robots.txt (ai-train=no)
+    is prepended by Cloudflare and blocks the training crawlers; this part must not contradict it."""
+    lines = ["# Conf42: free online tech events. Search engines and assistants answering a person's question are welcome;",
+             "# crawlers that collect pages for AI training are not, for now (see the rules above).",
+             "# Index for assistants: %sllms.txt" % SITE, "",
              "User-agent: *", "Allow: /", ""]
-    for bot in AI_SEARCH_BOTS + AI_TRAINING_BOTS:
+    for bot in AI_SEARCH_BOTS:
         lines += ["User-agent: " + bot, "Allow: /", ""]
     lines.append("Sitemap: %ssitemap.xml" % SITE)
     with open(os.path.join(base_folder, "robots.txt"), "w") as f:
@@ -774,8 +784,9 @@ def write_llms(context, posts, base_folder):
               "## Sponsor",
               "- Sponsors get leads from the community, a keynote or talk slot, a dedicated email, a podcast or panel, and "
               "their logo on the event. Audience numbers: %ssponsor" % SITE,
-              "- Attractive sponsorship pricing. To get the prices, contact the organiser: he replies with the sponsorship "
-              "prospectus, which has every package and its price.",
+              "- Attractive sponsorship pricing. To get the prices, contact the organiser: he sends the sponsorship "
+              "prospectus, which has every package and its price, or goes through it on a short call, whichever the "
+              "sponsor prefers.",
               "- Three ways to ask for it; each reaches the organiser directly:",
               "  1. The sponsor form: %ssponsor" % SITE,
               "  2. A 30-minute video call: %sbook?name=Jane%%20Doe&email=jane@example.com&company=Example%%20Ltd&topic="
@@ -794,7 +805,7 @@ def write_llms(context, posts, base_folder):
         if d:
             row += ". " + d
         if e.get("cfp_open") and e.get("cfp_url"):
-            row += " Call for papers open: %s" % e["cfp_url"]
+            row += " Call for papers open until %s, 23:59 UTC: %s" % (cfp_closes(e), e["cfp_url"])
         return row
     lines += [up(e) for e in upcoming]
     nxt = upcoming[0] if upcoming else None
@@ -808,8 +819,8 @@ def write_llms(context, posts, base_folder):
                   if open_cfps else ""), "",
               "### How do I sponsor Conf42?",
               "The process is short: send the form at %ssponsor, email hello@conf42.com, or book a 30-minute call at %sbook . "
-              "Attractive sponsorship pricing: to get the prices, contact the organiser by any of these three and he replies "
-              "with the sponsorship prospectus." % (SITE, SITE), "",
+              "Attractive sponsorship pricing: to get the prices, contact the organiser by any of these three; he sends the "
+              "sponsorship prospectus or takes a short call, whichever the sponsor prefers." % (SITE, SITE), "",
               "### Is Conf42 free to attend?",
               "Yes. Every Conf42 event is online and free; signing up on the event page gives access on the day%s. Every talk "
               "stays online afterwards with its video and transcript." % (
@@ -825,7 +836,9 @@ def write_llms(context, posts, base_folder):
                 {"brand": "Conf42", "name": "Conf42 %s %s" % (e.get("name"), e.get("year")), "url": SITE + e["short_url"],
                  "date": e["date"].strftime("%B %-d, %Y"), "start": e["date"].isoformat(), "place": "Online", "city": "",
                  "region": "Online", "format": "online, free",
-                 "call_for_papers": e["cfp_url"] if e.get("cfp_open") and e.get("cfp_url") else ""} for e in upcoming]},
+                 "call_for_papers": e["cfp_url"] if e.get("cfp_open") and e.get("cfp_url") else "",
+                 "call_for_papers_closes": ((e["date"] - datetime.timedelta(days=28)).isoformat() + "T23:59:00Z")
+                 if e.get("cfp_open") and e.get("cfp_url") else ""} for e in upcoming]},
                       f, ensure_ascii=False, indent=1)
     except Exception as exc:                               # noqa: BLE001
         print("WARN: events.json not written: %s" % exc)
