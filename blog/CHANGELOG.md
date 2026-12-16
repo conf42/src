@@ -3,6 +3,12 @@
 Newest first. One entry per maintenance run (skill conf42-blog): published / scheduled / orphaned / enriched, and
 what's next.
 
+## 2026-12-16 - Nightly writer
+- 1 talk post written from the transcript and queued (Status `queued`): Hareesh Iyer (AWS), Conf42 Cloud Native 2024, strangler fig / monolith to microservices (backfill, cloud2024).
+- 1 plug post written and added with Status `hidden` (not queued): LLMday San Francisco (2027-04-21, Sentry HQ; due 2027-04-07). Paid event; the CONF42 coupon can't be verified from here and the lineup is empty (CFP open), so no speakers are named. Flip Status to empty once the Luma event/coupon is confirmed.
+- Skipped: webinar recap `webinar:webinar-reliaburger-16-dec-2026` (webinars are not part of the nightly run; no Snoop doc).
+- Not done on purpose: `enrich` (37), orphan sweep (1 orphaned), remaining backfill leftovers (iot2023, rustlang2023, devsecops2021: one event per run), `_db/blog_golive.json` / `sister_events.json` not committed.
+
 ## 2026-12-15 - Nightly writer
 - 16 talk posts written from transcripts and queued (Status `queued`, released gradually by blog-rollout): the whole rustlang2024 backfill (Conf42 Rustlang 2024) - Metin Sarikaya (Akbank), Karan Khanna (Coupang), Raj Kollimarla (Block), Deepu K Sasidharan (Auth0), Suraj Modi (Uber), Vishnu Chilukoori (Amazon), Venkatesh Kunchenapalli (Flexport), Andrey Makarov (Islamic Coin), Shriram Balaji (Microsoft), Vinay Puri (Amazon), Nkorom Ezekiel (USCO), Venukumar Chirlawar (Amazon), Reetha Vadakkekkara, Abhinav Chunchu, Andreas Moller (toddle), Nitish Mehrotra. Several talks are not about Rust and the posts say so; where abstract and recording differ, the recording's numbers are used.
 - Skipped: none. No sponsored posts, roundups, plugs or due items were proposed.
