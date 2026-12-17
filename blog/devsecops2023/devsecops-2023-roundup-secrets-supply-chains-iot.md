@@ -1,0 +1,51 @@
+# Conf42 DevSecOps 2023: secrets in Git, poisoned packages and botnets of cameras
+
+Conf42 Blog, 2026-12-17. https://www.conf42.com/blog/devsecops2023/devsecops-2023-roundup-secrets-supply-chains-iot
+
+In short: The Conf42 DevSecOps 2023 roundup - 33 talks on secrets management, supply chain attacks, IoT botnets, Kubernetes security, observability and DevSecOps culture.
+
+[Conf42 DevSecOps 2023](https://www.conf42.com/devsecops2023) went out on November 30 with 33 talks, and the attackers in them were refreshingly unglamorous. They read old Git history, take over the npm account of a tired maintainer, log into cameras with the default password, and wait. The defensive talks matched: find the secret before it ships, know what your dependencies are, trap the intruder with a fake credential, and build a culture where security is part of the pipeline rather than a gate at the end.
+
+Speakers came from Gcore, Red Hat, Dell Technologies, Deloitte, Thoughtworks, New Relic, GitGuardian, Aiven, Altinity, Cerbos, Sevco Security, Semaphore, SPS Commerce, Fleet Device Management, EPAM Systems, OWASP and many smaller security shops.
+
+## Why do secrets keep ending up in Git?
+
+Because deleting a file doesn't delete it, as [Daniel Oates-Lee](https://www.conf42.com/DevSecOps_2023_Daniel_OatesLee_git_secrets_repos) of Punk Security reminded everyone. His talk covers what kinds of secrets leak, where they hide in history, and how Punk Security's SecretMagpie finds them across repos. [Alex Soto](https://www.conf42.com/DevSecOps_2023_Alex_Soto_kubernetes_secrets_secret) of Red Hat started from an uncomfortable default, a Kubernetes Secret is not secret at all, and showed how to manage them in the GitOps era. [Sam Gabrail](https://www.conf42.com/DevSecOps_2023_Sam_Gabrail_secrets_management_gitops_argocd_hashicorp_vault_injector) of TeKanAid Solutions demoed the full path with Argo CD and the HashiCorp Vault injector, from Kubernetes auth to a token to secrets in the pod.
+
+[Dwayne McDaniel](https://www.conf42.com/DevSecOps_2023_Dwayne_McDaniel_detecting_honeytokens) of GitGuardian flipped it: since attackers want your credentials, give them fake ones. Honeytokens turn a leaked credential into an alarm, and his horror stories explain why you want one. [Peleg Porat](https://www.conf42.com/DevSecOps_2023_Peleg_Porat_configurations_weak_link_chain) of Configu widened the lens to configuration in general, the unencrypted files and scattered settings that make it the weak link.
+
+## Who do you trust in your dependency tree?
+
+[Danish Tariq and Hassan Khan Yusufzai](https://www.conf42.com/DevSecOps_2023_Danish_Tariq_Hassan_Khan_Yusufzai_supply_chain_npm_attacks) researched account takeover of npm maintainers at scale, gathering packages from public sources to measure how many could be hijacked, and closed with prevention. [Leonid Akinin](https://www.conf42.com/DevSecOps_2023_Leonid_Akinin_trusty_package_ttps_oss_python) of EPAM Systems did the same for Python with live demonstrations of attacker tactics, techniques and procedures against open source packages, including campaigns aimed at Windows developers in 2023.
+
+[Marek Najmajer and Aleksander Baranowski](https://www.conf42.com/DevSecOps_2023_Marek_Najmajer_Aleksander_Baranowski_beyond_sbom_risk_assessment) of Linux Polska and EuroLinux went beyond the SBOM: 96% of companies use open source, few assess its risk in a structured way, and signals such as popularity and the distribution of maintainer activity over time help. [Travis Gosselin](https://www.conf42.com/DevSecOps_2023_Travis_Gosselin_fortifying_codebase_github) of SPS Commerce made the case for centralising on GitHub's own tooling, with a line worth repeating: over 90% of CVEs aren't present in the most recent dependency versions, so Dependabot and staying current is the single best habit.
+
+## What happens when the devices fight back?
+
+Gold sponsor Gcore sent its head of security, [Andrey Slastenov](https://www.conf42.com/DevSecOps_2023_Andrey_Slastenov_iot_5g_devices_ddos_threat_landscape), to explain how poorly secured IoT and 5G devices become DDoS weapons, with an increase of over 300% in IoT-driven DDoS attacks in the first half of 2023 alone. [Brian Contos](https://www.conf42.com/DevSecOps_2023_Brian_Contos_hacking_demos_secrets_asset_intelligence) of Sevco Security followed with an industrial robot hack and the numbers behind extended IoT: almost 5 million internet-accessible cameras, and about 50% of passwords on such devices still the default. [Susie Su](https://www.conf42.com/DevSecOps_2023_Susie_Su_revolution_iot_workforce) of Signify (Philips Lighting) looked at how AI and AIoT reshape DevOps and InfoSec roles.
+
+## Clusters, clouds, endpoints and code
+
+[Gufran Mirza](https://www.conf42.com/DevSecOps_2023_Gufran_Mirza_securing_kubernetes_istio_service_mesh) of TrustCore Systems secured Kubernetes service-to-service traffic with Istio: service accounts turned into certificate identities, mTLS between services and JWT for end users. [Fouad Mulla](https://www.conf42.com/DevSecOps_2023_Fouad_Mulla_cloud_security_containers_infra_workloads) covered container security, from public base images to running as non-root. [Joshua Arvin Lat](https://www.conf42.com/DevSecOps_2023_Joshua_Arvin_Lat_iac_security_best_practices) of NuWorks Interactive Labs went through infrastructure-as-code security, including what happens if the server running your IaC templates is the one that gets compromised. [Zach Wasserman](https://www.conf42.com/DevSecOps_2023_Zach_Wasserman_securing_endpoint_open_software) of Fleet Device Management applied DevOps practice to endpoints with osquery and Fleet across macOS, Linux and Windows.
+
+On application access, [Alex Olivier](https://www.conf42.com/DevSecOps_2023_Alex_Olivier_modernizing_auth_decoupled_abac) of Cerbos moved authorization from hard-coded roles to decoupled ABAC, with GDPR- and CCPA-style regional rules as the case that breaks the if statements.
+
+## Hunting the threats you already know about
+
+[Fulvio Colombrino](https://www.conf42.com/DevSecOps_2023_Fulvio_Colombrino_detect_known_unknowns) of Deloitte built detection analytics on MITRE's TTP-based hunting approach to catch known unknowns, explained with a wine metaphor. [Jagdsh Chand](https://www.conf42.com/DevSecOps_2023_Jagdsh_Chand_iterative_threat_modelling_agile_development) of Thoughtworks fitted threat modelling into agile sprints in five steps, with tight scoping and evil brainstorming that wears the attacker's hat without falling down rabbit holes. [Timo Pagel](https://www.conf42.com/DevSecOps_2023_Timo_Pagel_metricca_software_metrics_collection_analysis) of OWASP introduced MetricCA for automating security metrics from Jira and GitHub, and [Michal Davidson](https://www.conf42.com/DevSecOps_2023_Michal_Davidson_cybersecurity_security_domains) of Dell Technologies argued that cybersecurity is too general a word to hire for, and should be split into domains.
+
+## Observability as a security and design tool
+
+[Roni Dover](https://www.conf42.com/DevSecOps_2023_Roni_Dover_opentelemetry_code_prod) of Digma argued that OpenTelemetry should feed back into how developers write code, not just into dashboards. [Siddhartha Khare](https://www.conf42.com/DevSecOps_2023_Siddhartha_Khare_opentelemetry_path_observability) of New Relic covered where OpenTelemetry and its collector were heading. [Robert Hodges](https://www.conf42.com/DevSecOps_2023_Robert_Hodges_monitoring_open_source_analytics_visualization) of Altinity built fast, cheap monitoring on ClickHouse and Grafana, and [Muralidhar Basani](https://www.conf42.com/DevSecOps_2023_Muralidhar_Basani_simplifying_kafka_governance) of Aiven showed Klaw for governing thousands of Kafka topics, ACLs and schemas with self-service.
+
+## Culture eats pipelines
+
+[Tanya Janca](https://www.conf42.com/DevSecOps_2023_Tanya_Janca_more_than_pipelines) of We Hack Purple defined DevSecOps as AppSec plus DevOps and wove security through the three ways of DevOps, a reminder that there is much more to it than a pipeline. [Gene Gotimer](https://www.conf42.com/DevSecOps_2023_Gene_Gotimer_doom_devsecops) of Praeses listed ten reliable ways to doom it, from slow onboarding and change advisory boards to measuring too many metrics at once. [Romano Roth](https://www.conf42.com/DevSecOps_2023_Romano_Roth_architect_continuous_delivery) of Zuhlke covered architecting for continuous delivery, [Jhonnatan Gil Chaves](https://www.conf42.com/DevSecOps_2023_Jhonnatan_Gil_Chaves_security_development_continuous_delivery) of Globant added security to container delivery, and [Grzegorz Sztandera](https://www.conf42.com/DevSecOps_2023_Grzegorz_Sztandera_devopssup_extended_devops_one_team) of MakoLab told how his 24/7 DevOps-plus-support team grew from three people to ten.
+
+The AI talks were career talks: [Rich Niemiec](https://www.conf42.com/DevSecOps_2023_Rich_Niemiec_ai_machine_learning_101) of Viscosity North America gave an AI and machine learning 101, and [Tomas Fernandez](https://www.conf42.com/DevSecOps_2023_Tomas_Fernandez_technical_writing_ai_career_path) of Semaphore argued technical writing survives LLMs because so much of it is interviewing people. And [Chester Santos](https://www.conf42.com/DevSecOps_2023_Chester_Santos_instant_memory_training), a US memory champion, taught visualisation techniques for remembering anything, which is one way to stop writing passwords down.
+
+## Thanks to the sponsors
+
+[Gcore](https://gcore.com/) and [Teleport](https://goteleport.com/) were the gold sponsors, with [SREday](https://www.sreday.com/), [Sysdig](https://sysdig.com/) and [Uptime Labs](https://uptimelabs.io/) at silver and [unpack.tech](https://www.unpack.tech/) as newsletter partner, alongside media partners including [Manning](https://www.manning.com), [Packt](https://www.packtpub.com/), [Infosec Conferences](https://infosec-conferences.com), [Kube Careers](https://kube.careers/) and [Kube Events](https://kube.events/).
+
+Every talk is on the [Conf42 DevSecOps 2023 page](https://www.conf42.com/devsecops2023) and in the [YouTube playlist](https://youtube.com/playlist?list=PLIuxSyKxlQrD0aOqoNsHslCreSCfgLC-s). The series returned a year later as [Conf42 DevSecOps 2024](https://www.conf42.com/devsecops2024).
