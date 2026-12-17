@@ -3,6 +3,11 @@
 Newest first. One entry per maintenance run (skill conf42-blog): published / scheduled / orphaned / enriched, and
 what's next.
 
+## 2026-12-17 - Nightly writer
+- 1 talk post written from the transcript and queued (Status `queued`): Mayank Aggarwal (CG Infinity), Conf42 IoT 2023, wiring a current sensor into Salesforce, Slack and Azure DevOps (backfill, iot2023).
+- Skipped: webinar recap `webinar:webinar-reliaburger-16-dec-2026` (webinars are not part of the nightly run). No sponsored posts, roundups or plugs were proposed.
+- Not done on purpose: `enrich` (37), orphan sweep (1 orphaned), remaining backfill leftovers (rustlang2023, devsecops2021: one event per run), `_db/blog_golive.json` / `sister_events.json` not committed.
+
 ## 2026-12-16 - Nightly writer
 - 1 talk post written from the transcript and queued (Status `queued`): Hareesh Iyer (AWS), Conf42 Cloud Native 2024, strangler fig / monolith to microservices (backfill, cloud2024).
 - 1 plug post written and added with Status `hidden` (not queued): LLMday San Francisco (2027-04-21, Sentry HQ; due 2027-04-07). Paid event; the CONF42 coupon can't be verified from here and the lineup is empty (CFP open), so no speakers are named. Flip Status to empty once the Luma event/coupon is confirmed.
