@@ -1,181 +1,115 @@
-/* The WhatsApp bubble's chats for a day or a season (the dates are in community.js); the same file on all four sites. One chat per line; m = Monkey, l = Llama, p = Platypus, c = Space Corgi. After a change,
+/* The WhatsApp bubble's chats for a day or a season (the dates are in community.js); Conf42's own, with the space corgi. One chat per line; m = Monkey, l = Llama, p = Platypus, c = Space Corgi. After a change,
    raise V in community.js. No real people, companies or claims about the group. */
 waCommunity("days", {
   "Mondays": [
-    ["m:Good Monday, everyone.", "l:Is it?", "p:It is a Monday.", "m:I said what I could."],
+    ["m:Good Monday, everyone.", "l:Is it?", "c:I have been up for six sunrises. It is fine.", "p:Show-off."],
+    ["c:Morning! Who wants a walk?", "m:It is Monday.", "c:So, a fast walk?", "l:I will get my shoes."],
+    ["l:I have 200 unread messages.", "m:Start from the top.", "p:Or mark them all as read.", "c:Some of those were from me!"],
+    ["p:Monday stand-up! Who goes first?", "l:I am still sitting.", "c:I am floating. Does that count?"],
+    ["m:Coffee first, then the backlog.", "p:How many coffees?", "m:One per ticket.", "c:I will start growing beans."],
     ["p:What did we do last Friday?", "l:I wrote it down.", "p:What does it say?", "l:\"Fix this on Monday.\"", "m:Oh no."],
-    ["l:I have 200 unread messages.", "m:Start from the top.", "p:Or mark them all as read.", "l:Platypus, you are a genius."],
-    ["m:Coffee first, then the backlog.", "p:How many coffees?", "m:One per ticket.", "l:We need more beans."],
-    ["p:Monday stand-up! Who goes first?", "l:I am still sitting.", "m:I am still lying down.", "p:Great stand-up."],
-    ["p:How was your weekend?", "m:Short.", "l:Mine was two days.", "p:Exactly two. Suspicious."],
-    ["l:Is it Friday yet?", "m:It is Monday.", "p:Almost, then.", "l:I like your optimism."],
-    ["m:Who scheduled a meeting for 8am?", "p:A morning person.", "l:Find them.", "m:It was me. I am sorry."],
-    ["p:New week, new me!", "l:What changed?", "p:The date.", "m:Ship it."],
-    ["l:I forgot my password.", "m:You had it on Friday.", "l:That was a different llama.", "p:Reset the llama."],
-    ["m:The alerts waited until Monday.", "p:How polite.", "l:They queued up nicely.", "m:All sixty of them."],
-    ["p:Any blockers today?", "l:Gravity.", "m:Monday.", "p:Same thing."],
-    ["l:I made a to-do list!", "p:What is on it?", "l:\"Make a list.\"", "m:One done already."],
-    ["m:Say one nice thing about Mondays.", "l:They end.", "p:Beautiful."],
-    ["p:I am ready to ship!", "m:It is Monday morning.", "p:Then I am ready to warm up.", "l:I am ready for lunch."]
+    ["c:I had the best weekend!", "l:What did you do?", "c:I watched nine talks and a comet.", "m:I watched a progress bar."],
+    ["m:Any blockers today?", "l:Gravity.", "c:I can help with that one."]
   ],
   "Fridays": [
+    ["l:Small change, going out now.", "m:It is Friday.", "l:It is a very small change.", "c:I am putting my helmet on."],
+    ["p:Any plans for the weekend?", "m:Sleep.", "l:Grass.", "c:I was going to say grass!"],
+    ["c:Is it Friday everywhere yet?", "m:Nearly.", "c:I will go round once more."],
+    ["l:Friday demo time!", "p:What are we showing?", "l:A loading screen.", "c:Ooh, it spins!"],
+    ["m:Nobody touch anything until Monday.", "l:Define touch.", "m:Llama.", "c:I am sitting on my paws."],
+    ["m:Who is on call this weekend?", "p:Not me!", "l:Not me!", "c:I had my camera off. Is it me?"],
     ["l:Who restarted prod?", "m:Define restarted.", "p:Define prod.", "l:I miss Friday.", "m:It is Friday."],
-    ["l:Small change, going out now.", "m:It is Friday.", "l:It is a very small change.", "p:Cancelling my dinner."],
-    ["p:Any plans for the weekend?", "m:Sleep.", "l:Grass.", "p:Big weekend!"],
-    ["m:Nobody touch anything until Monday.", "l:Define touch.", "m:Llama.", "p:Taking the keyboard away."],
-    ["l:Friday demo time!", "p:What are we showing?", "l:A loading screen.", "m:It loads nicely."],
-    ["m:What time is it?", "p:Friday.", "l:That is not a time.", "m:It is a feeling."],
-    ["p:Can we merge this before the weekend?", "m:We can.", "l:Should we?", "m:There it is."],
-    ["l:I finished everything on my list!", "p:All of it?", "l:I shortened the list.", "m:Leadership material."],
-    ["m:Friday rule: if it works, do not touch it.", "l:And if it does not work?", "m:Same rule.", "p:I like the consistency."],
-    ["p:I queued it to ship on Monday.", "m:You are learning.", "p:At 00:01.", "l:So close."],
-    ["l:Is everybody already gone?", "p:I am here.", "m:I am always here.", "l:That sounds lonely."],
-    ["m:Who is on call this weekend?", "p:Not me!", "l:Not me!", "m:I know. I just like to ask."],
-    ["p:Happy Friday!", "l:What are we celebrating?", "p:Friday.", "m:Seems fair."],
-    ["l:One last question before the weekend.", "m:Is it quick?", "l:It has a diagram.", "p:Goodbye, everyone!"],
-    ["p:My brain closed at noon.", "m:Scheduled maintenance?", "p:Unplanned.", "l:Mine never opened."]
+    ["p:Happy Friday!", "c:Happy Friday!", "l:Happy Friday!", "m:Why is the pager smiling?"]
   ],
   "Weekends": [
-    ["l:It is the weekend. Why are you online?", "m:Just checking the graphs.", "p:For fun?", "m:They are good graphs."],
-    ["p:I went outside today.", "l:How was it?", "p:Great graphics.", "m:Any bugs?", "p:Several. I ate them."],
-    ["m:No laptops this weekend.", "l:I am on my phone.", "m:No phones.", "p:Typing this from the fridge."],
-    ["l:Weekend project time!", "p:A small one?", "l:I bought a rack of servers.", "m:See you next year."],
-    ["p:Lazy weekend?", "m:I fixed the home wifi.", "l:Did you restart it?", "m:I held a postmortem."],
-    ["m:What is for brunch?", "p:Shrimp.", "l:Hay.", "m:We need separate tables."],
-    ["l:I am not working today.", "p:You are in the work chat.", "l:I am visiting.", "m:Welcome."],
-    ["p:How long did you sleep?", "m:Until the first alert.", "l:Until noon.", "p:I sleep in shifts."],
-    ["l:I tried to relax.", "p:How did it go?", "l:I made a spreadsheet for it.", "m:Can you share it?"],
-    ["m:It is sunny outside.", "p:Is it documented?", "l:I will wait for the stable version."],
-    ["p:I cleaned my desk.", "l:What did you find?", "p:The desk!", "m:So it was there all along."],
-    ["l:What do you do without a screen?", "m:I look at the other screen.", "p:I swim.", "l:With a screen?"],
-    ["m:Today I will read a book.", "l:Which one?", "m:The incident handbook.", "p:Put it down, monkey."],
-    ["p:Board game night?", "l:I want to be the bank!", "m:I will watch the bank.", "p:As usual."],
-    ["l:I am learning to cook.", "p:What did you make?", "l:Smoke.", "m:I got the alert."]
+    ["l:It is the weekend. Why are you online?", "m:Just checking the graphs.", "p:For fun?", "c:I came for the company."],
+    ["p:I went outside today.", "l:How was it?", "p:Great graphics.", "c:I can see your garden from here. Nice garden."],
+    ["m:No laptops this weekend.", "l:I am on my phone.", "p:I am on the fridge.", "c:I am on a satellite. Not my choice."],
+    ["c:Anyone up for a movie?", "l:Is it about space?", "c:It is about a dog.", "m:Is it about you?", "c:Loosely."],
+    ["l:Weekend project time!", "p:A small one?", "l:I bought a rack of servers.", "c:I will bring the pizza."],
+    ["m:Today I will read a book.", "l:Which one?", "m:The incident handbook.", "c:Put it down. Come and play."],
+    ["p:I cleaned my desk.", "l:What did you find?", "p:The desk!", "c:Was my ball there?"],
+    ["c:I am catching up on the talks I missed.", "p:How many left?", "c:Who said I am counting?", "m:It is 61."]
   ],
   "Christmas, December 1-24": [
-    ["p:Got your presents ready?", "l:Ordered, not delivered.", "m:Eventually consistent presents.", "p:Merry some day soon!"],
-    ["m:Change freeze starts now.", "l:Even for the tree lights?", "m:Especially the tree lights.", "p:They are already blinking red."],
-    ["l:What do you want for Christmas?", "m:A quiet pager.", "p:A clean backlog.", "l:I asked for socks."],
-    ["p:Santa delivers everything in one night.", "m:No staging?", "p:Straight to production.", "l:Brave."],
-    ["m:Secret Santa time!", "l:Who did you get?", "m:That is a secret.", "p:Then rotate it."],
+    ["p:Got your presents ready?", "l:Ordered, not delivered.", "c:I saw your parcel go past.", "l:In which direction?"],
+    ["m:Change freeze starts now.", "l:Even for the tree lights?", "m:Especially the tree lights.", "c:I can see them from orbit. Well done."],
+    ["l:What do you want for Christmas?", "m:A quiet pager.", "p:A clean backlog.", "c:I asked for a ball. And world peace."],
+    ["p:Santa delivers everything in one night.", "m:No staging?", "p:Straight to production.", "c:We wave at each other every year."],
+    ["c:I knitted everyone a jumper!", "l:With what wool?", "c:I thought you knew.", "l:It did feel breezy."],
+    ["m:Secret Santa time!", "l:Who did you get?", "m:That is a secret.", "p:Then rotate it.", "c:I unwrapped mine already. Sorry."],
     ["l:Who put the lights on the server rack?", "m:They were always there.", "p:They are very festive.", "m:Those are errors."],
-    ["p:I wrote to Santa.", "l:What did you ask for?", "p:A reply in under 200 milliseconds.", "m:He is seasonal."],
-    ["m:The advent calendar is empty.", "l:It is only the first week!", "p:Somebody read ahead.", "l:I like to load early."],
-    ["l:How do reindeer scale?", "p:Horizontally.", "m:With a red leader.", "l:Election by nose."],
-    ["p:Who is coming to the office party?", "m:Me, with a laptop.", "l:Leave it at home.", "m:It is my plus one."],
-    ["m:Is the tree up?", "p:The tree is up.", "l:For how long?", "m:Four weeks. Best uptime this year."],
-    ["l:Santa checks his list twice.", "m:Good practice.", "p:I would automate that.", "l:Then who is naughty?"],
-    ["p:I wrapped the presents!", "l:In what?", "p:Another layer of wrapping.", "m:He is an architect."],
-    ["m:Snow is forecast.", "l:In the data warehouse?", "m:Outside.", "p:What is outside?"],
-    ["l:Only a few sleeps left!", "p:Async sleeps?", "m:Please just sleep.", "l:I am too excited."]
+    ["c:Is it snowing down there?", "p:A little!", "l:I am a snow llama.", "m:I am working from the bath."]
   ],
   "Christmas, December 25-28": [
-    ["p:Merry Christmas! Anything broken?", "m:Only the gravy.", "l:Rolling back to sandwiches.", "p:Best rollback ever."],
-    ["l:How much dessert is too much?", "m:I set an alert at six plates.", "l:And?", "p:It is firing."],
-    ["l:What did you get?", "p:A new keyboard!", "m:I got silence.", "l:The best gift of all."],
-    ["m:Nobody is deploying today.", "p:It is so peaceful.", "l:I can hear the fans.", "m:Merry Christmas, fans."],
-    ["p:The toy needs batteries.", "l:And an account.", "m:And an update.", "p:I will play with the box."],
-    ["m:Are you full?", "l:At 98 percent.", "p:I will expand the volume.", "l:There is cake? Make it 99."]
+    ["p:Merry Christmas! Anything broken?", "m:Only the gravy.", "l:Rolling back to sandwiches.", "c:Drop the gravy. I will handle it."],
+    ["c:Best day of the year!", "m:What did you get?", "c:A box!", "l:What was in it?", "c:There was something in it?"],
+    ["m:Nobody is deploying today.", "p:It is so peaceful.", "c:Can I sleep by the warm server?", "m:Everyone can."]
   ],
   "New Year, December 29 - January 5": [
-    ["m:New year, new me.", "p:Breaking changes?", "m:Minor fixes.", "l:Read the release notes."],
-    ["l:My resolution: write more docs.", "p:Where is it written down?", "l:Good point.", "m:Strong start."],
-    ["p:Happy New Year!", "m:Did the clocks survive?", "p:All but the oven.", "l:The oven is legacy."],
-    ["l:What was the best thing about last year?", "m:The part that worked.", "p:Which part?", "m:The end."],
-    ["p:I wrote the wrong year again.", "m:Every January.", "l:I hardcoded mine.", "p:Brave."],
-    ["m:Any big plans this year?", "l:Build more.", "p:Ship more.", "m:I see my plans are made."],
-    ["l:I joined a gym!", "p:How is it?", "l:It is a good sign-up page.", "m:That counts as cardio."],
-    ["p:Ten, nine, eight...", "m:Is this a launch?", "p:It is New Year!", "l:Can we roll back to summer?"],
-    ["m:My resolution is fewer alerts.", "p:And if you fail?", "m:I will be notified.", "l:Immediately."]
+    ["m:New year, new me.", "p:Breaking changes?", "m:Minor fixes.", "c:Please keep the cuddles. They are load-bearing."],
+    ["c:I saw midnight sixteen times!", "l:Did you celebrate each one?", "c:I am so tired.", "p:Happy New Year!"],
+    ["l:My resolution: write more docs.", "p:Where is it written down?", "l:Good point.", "c:Mine is to give a talk this year."],
+    ["p:Any big plans?", "l:Build more.", "p:Ship more!", "m:I see my plans are made.", "c:I will bring snacks."]
   ],
   "Valentine's Day, February 14": [
-    ["l:Roses are red.", "p:Violets are blue.", "m:The build is red too.", "l:I love you anyway."],
-    ["p:I got a card!", "l:From whom?", "p:\"No-reply.\"", "m:Mysterious. I like them."],
-    ["l:Be my dependency?", "p:That is the sweetest thing.", "m:Pin the version first."]
+    ["l:Roses are red.", "p:Violets are blue.", "m:The build is red too.", "c:And I still love you."],
+    ["c:I sent everyone a card!", "m:Mine is signed \"Anonymous\".", "p:There is a paw print on it.", "c:It could be anyone."]
   ],
   "Easter, Good Friday to Easter Monday": [
-    ["p:Easter egg hunt!", "m:In the garden?", "p:In the codebase.", "l:I found one from 2009."],
-    ["l:Who ate all the chocolate?", "m:Blameless, please.", "p:A platypus ate it.", "l:Thank you for your honesty."],
-    ["m:Why is there a rabbit in the queue?", "p:It multiplies messages.", "l:There are more now.", "m:Of course there are."],
-    ["p:I hid eggs all over the office.", "m:How many?", "p:I did not write it down.", "l:We will know by summer."],
-    ["l:I put all my eggs in one basket.", "m:One region?", "l:One basket.", "p:I felt a chill."],
-    ["m:Four days off!", "l:What will you do?", "m:Look at the garden.", "p:Is it green?", "m:All green."]
+    ["p:Easter egg hunt!", "m:In the garden?", "p:In the codebase.", "c:I have been training for this."],
+    ["l:Who ate all the chocolate?", "m:Blameless, please.", "p:A platypus ate it.", "c:Phew. I am not allowed chocolate."],
+    ["m:Why is there a rabbit in the queue?", "c:A rabbit? Where?", "l:Do not chase it.", "c:I am only looking. Quickly."]
   ],
   "UK bank holiday weekends in May and August": [
-    ["l:Bank holiday! What is the forecast?", "m:Rain.", "p:And later?", "m:Also rain, but with a day off."],
-    ["p:Three-day weekend!", "m:BBQ?", "l:Under an umbrella?", "p:We call it high availability."],
-    ["m:Are the trains running?", "p:Planned engineering works.", "l:At least they were planned.", "m:I respect that."],
-    ["p:I packed sun cream and a raincoat.", "l:Which one will you need?", "m:Both. By eleven.", "p:High availability."],
-    ["l:Shall we go to the seaside?", "p:So did everyone else.", "m:Load test at the beach.", "l:It is not scaling."],
-    ["m:Is the bank closed?", "p:The bank is on holiday.", "l:Where does a bank go?", "m:Somewhere with good interest."]
+    ["l:Bank holiday! What is the forecast?", "m:Rain.", "c:From above it looks like one big cloud.", "p:Perfect. Barbecue at two."],
+    ["p:Three-day weekend!", "m:Where are we going?", "c:The beach! The beach!", "l:So did everyone else."],
+    ["m:Is the bank closed?", "p:The bank is on holiday.", "c:Mine never closes. It is a hole in the garden."]
   ],
   "Europe, May 1 (from April 29)": [
-    ["m:Labour Day. We do not labour.", "l:Who made that rule?", "p:Somebody who needed a nap.", "m:A visionary."],
-    ["l:Are we off on the first?", "p:Most of Europe is.", "m:And the servers?", "p:They never joined the union."],
-    ["p:I labour all year.", "m:You ship all year.", "l:I build all year!", "m:And tomorrow we picnic."]
+    ["m:No work on the first of May.", "l:What do we do instead?", "c:Picnic. I checked the weather from upstairs."],
+    ["p:I labour all year.", "m:You ship all year.", "l:I build all year!", "c:And I cheer all year. Day off for everyone!"]
   ],
   "Europe, all of August": [
-    ["p:Is anyone in the office?", "m:It is August in Europe.", "l:So, no?", "m:See you in September."],
-    ["l:I emailed eleven people.", "p:Any replies?", "l:Eleven out-of-offices.", "m:A perfect response rate."],
-    ["m:Who can approve this?", "p:They are at the lake.", "l:And their deputy?", "p:Same lake."],
-    ["p:The café is closed until September.", "l:The office too.", "m:The internet?", "p:Open. But slow."],
-    ["l:I sent a calendar invite.", "m:For when?", "l:Next week.", "p:Adorable. It is August."],
-    ["m:Traffic is down 60 percent.", "l:An outage?", "m:A heatwave.", "p:Everyone is in the water."]
+    ["p:Is anyone in the office?", "m:It is August in Europe.", "c:I can see them. They are all at the lake."],
+    ["l:I emailed eleven people.", "p:Any replies?", "l:Eleven out-of-offices.", "c:I replied! I said woof."],
+    ["c:Why is it so quiet today?", "m:Half of Europe is on a beach.", "c:And we are here?", "p:Getting my towel."]
   ],
   "Summer holidays, July and August (UK, Europe, US)": [
-    ["m:My out-of-office is on.", "l:So why are you answering?", "m:I am not here.", "p:Me neither. Nice weather."],
-    ["p:Packed for the beach: towel, hat, laptop.", "m:Leave one at home.", "p:Fine. No hat.", "l:That is not the one."],
-    ["l:Who takes over while you are away?", "m:A very long document.", "p:And if it is wrong?", "m:I will send a postcard."],
-    ["m:The sea is nice today.", "p:Any waves?", "m:Small spikes.", "l:Within limits."],
-    ["l:I got a tan!", "p:You have wool.", "l:It is a very deep tan.", "m:Light green."],
-    ["p:What is your hotel like?", "m:Five nines.", "l:Stars?", "m:Nines. I chose it for the generator."],
-    ["l:I will not check my messages.", "m:You just replied.", "l:This is a farewell.", "p:See you in an hour."],
-    ["p:Best ice cream flavour?", "l:Grass.", "m:Banana.", "p:Why do I ask you two?"],
-    ["m:My flight is delayed.", "p:How long?", "m:The board says \"soon\".", "l:I know that status page."]
+    ["m:My out-of-office is on.", "l:So why are you answering?", "m:I am not here.", "c:I miss you already."],
+    ["p:Packed for the beach: towel, hat, laptop.", "m:Leave one at home.", "p:Fine. No hat.", "c:You can borrow my helmet."],
+    ["l:I got a tan!", "p:You have wool.", "l:It is a very deep tan.", "c:I have one too. Around the visor."],
+    ["c:Who is watching the house?", "m:The monitoring.", "c:Who is watching the monitoring?", "p:Enjoy your holiday, corgi."],
+    ["p:Best ice cream flavour?", "l:Grass.", "m:Banana.", "c:Dropped."]
   ],
   "US, Fourth of July (July 2-4)": [
-    ["m:Happy Fourth of July!", "l:Is that smoke on purpose?", "m:It is a cookout.", "p:Silencing the smoke alert."],
-    ["p:Ready for the fireworks?", "l:In the sky, this time?", "p:Yes. Not in production.", "m:Happy Fourth!"],
-    ["l:Who is on the grill?", "m:Me. I monitor the temperature.", "p:Is it stable?", "m:Medium rare."],
-    ["p:I brought potato salad.", "l:Whose recipe?", "p:Open source.", "m:I see many forks."],
-    ["m:The whole street is out tonight.", "l:An outage?", "m:A party!", "p:Scale up the lemonade."],
-    ["l:Why is the sky exploding?", "p:It was scheduled.", "m:My favourite kind of explosion."]
+    ["m:Happy Fourth of July!", "l:Is that smoke on purpose?", "m:It is a cookout.", "c:On my way. Save me a burger."],
+    ["p:Ready for the fireworks?", "l:In the sky, this time?", "c:I am in the sky!", "p:Duck at nine o'clock."],
+    ["m:Who is on the grill?", "p:Me!", "l:Is it stable?", "c:I am monitoring it. From very close."]
   ],
   "US, Labor Day weekend": [
-    ["l:Long weekend! Road trip?", "p:Who is driving?", "m:Not the platypus again.", "p:I know a golden path."],
-    ["m:Last cookout of the summer.", "p:Deprecated already?", "l:I was just getting used to it.", "m:Support ends Monday."],
-    ["p:No work until Tuesday!", "l:What do we do with ourselves?", "m:I brought a hammock.", "p:Single tenant?"]
+    ["l:Long weekend! Road trip?", "p:Who is driving?", "m:Not the platypus again.", "c:I call the window seat!"],
+    ["m:Last cookout of the summer.", "p:Deprecated already?", "c:I will support the leftovers."]
   ],
   "Halloween, October 25-31": [
-    ["p:What is your Halloween costume?", "l:A legacy system.", "p:Scary!", "m:Nobody dares to touch it."],
-    ["m:I heard a noise in the server room.", "l:A ghost?", "m:A server nobody owns.", "p:Worse."],
-    ["l:Trick or treat?", "p:What is the trick?", "l:I have root access.", "m:Give the llama all the candy."],
-    ["l:Boo!", "m:I have been on call for a year.", "l:And?", "p:Nothing scares the monkey."],
-    ["p:I carved a pumpkin.", "l:What is it?", "p:An error page.", "m:I screamed."],
-    ["m:What is the scariest sound?", "l:A ghost?", "p:A wolf?", "m:\"Quick question.\""],
-    ["l:I am dressed as a zombie process.", "m:Why?", "l:Nobody can stop me.", "p:I will get the parent."],
-    ["p:There is a monster under my desk.", "m:Those are cables.", "l:They moved.", "m:Those are old cables."],
-    ["m:Who turned the lights off?", "p:The budget.", "l:Spooky."]
+    ["p:What is your Halloween costume?", "l:A legacy system.", "m:Nobody dares to touch it.", "c:I am going as a cat. Tell no one."],
+    ["l:Trick or treat?", "c:Treat!", "l:I am asking you.", "c:Yes. Treat!"],
+    ["m:I heard a noise in the server room.", "l:A ghost?", "m:A server nobody owns.", "c:Can we keep it?"],
+    ["c:Something is howling outside.", "p:In space?", "c:Oh. That was me."],
+    ["p:I carved a pumpkin.", "l:What is it?", "p:An error page.", "m:I screamed."]
   ],
   "UK, Bonfire Night (November 5)": [
-    ["m:Remember, remember...", "l:To renew the certificate?", "m:The fifth of November.", "p:That is when it expired."],
-    ["p:Is that fire in the plan?", "m:Once a year.", "l:Can I bring old hardware?", "m:No. Yes. No."],
-    ["l:I can see fireworks!", "p:Ooh.", "m:Aah.", "l:Best release party ever."]
+    ["m:Remember, remember...", "l:To renew the certificate?", "m:The fifth of November.", "c:Loud bangs tonight. Who is coming under the blanket?"],
+    ["l:I can see fireworks!", "p:Ooh.", "m:Aah.", "c:From up here they look tiny. Much better."]
   ],
   "US, Thanksgiving week": [
-    ["m:Is the turkey ready?", "p:It is 90% done.", "l:It was 90% an hour ago.", "m:Like every migration."],
-    ["l:What are you thankful for?", "m:Backups.", "p:Tested backups?", "m:Let us not ruin dinner."],
-    ["p:How many guests are coming?", "m:Twelve.", "l:I invited the team.", "m:Forty. Autoscale the gravy."],
-    ["l:I only eat the sides.", "p:Me too.", "m:So who ordered a 20-pound turkey?", "p:It was a default value."],
-    ["m:Who is bringing pie?", "p:I shipped three.", "l:I built one!", "m:I will run the oven."],
-    ["p:Uncle asked what I do for work.", "l:What did you say?", "p:Computers.", "m:Good abstraction."]
+    ["m:Is the turkey ready?", "p:It is 90% done.", "l:It was 90% an hour ago.", "c:I can wait. I can wait. I cannot wait."],
+    ["l:What are you thankful for?", "m:Backups.", "p:Tested backups.", "c:You lot.", "m:Now I am crying into the gravy."],
+    ["p:How many guests are coming?", "m:Twelve.", "c:I told the pack!", "m:Forty. Autoscale the gravy."]
   ],
   "Black Friday to Cyber Monday": [
-    ["p:Black Friday traffic is here!", "m:We scaled for this.", "p:Enough?", "l:I bought three kettles. So far, so good."],
-    ["m:Did you buy anything on sale?", "l:A GPU, 40% off.", "p:What did it cost?", "l:Still all my money."],
-    ["l:It is 70 percent off!", "p:Off what?", "l:I did not check.", "m:Is it our servers?"],
-    ["p:I only bought what I needed.", "m:What did you need?", "p:A fog machine.", "l:For the cloud?"],
-    ["m:The checkout queue is holding.", "l:How can you tell?", "m:I stopped shaking.", "p:Have some cake."],
-    ["l:There are 400 items in my cart.", "p:Will you buy them?", "l:No, I am load testing.", "m:Please go home."]
+    ["m:The checkout queue is holding.", "l:How can you tell?", "m:I stopped shaking.", "c:Here, hold my paw."],
+    ["p:I only bought what I needed.", "m:What did you need?", "p:A fog machine.", "c:And we needed it. Very much."],
+    ["c:Everything is half price!", "l:What did you get?", "c:Half a sofa."]
   ]
 });
