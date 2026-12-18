@@ -125,7 +125,7 @@ compressed under 5 MB. They are in the event folder's `slides/`. Only decks: `py
 The app's **YouTube items** button (or `python -m factory chapters <short_url>`) writes `YouTube items.txt` in the
 event folder: per talk the **title** (`<short title> | <speakers> | Conf42 <Event> <YEAR>`, at most 100 characters; the event named the way earlier
 editions' YouTube titles did it, e.g. `Conf42 Prompt 2026`) and
-the **description** (abstract link, event, CFP, Discord, chapters). The thumbnails are on the event's teasers page:
+the **description** (abstract link, event, CFP, WhatsApp, chapters). The thumbnails are on the event's teasers page:
 `conf42.com/<event>/teasers#thumbnails`.
 
 ### Step 6 - A speaker uploads a new version

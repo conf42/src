@@ -5,7 +5,7 @@
     Read the abstract ➤ https://www.conf42.com/<talk page>
     Other sessions at this event ➤ https://www.conf42.com/<event short_url>
     Apply to speak ➤ https://cfp.ninja/?q=conf42&status=open
-    Join Discord ➤ https://discord.gg/yQneDJdJGV
+    Join WhatsApp ➤ https://chat.whatsapp.com/KS1ce0jAHmNGAiOAoZG6zo
 
     Chapters
     0:00 ...
@@ -148,6 +148,6 @@ def block(ev, cfg, row, chapters, written=None):
     lines = [title, ""] + ([] if row.get("banished") else [abstract_line(ev, cfg, row)]) + [
              "Other sessions at this event ➤ " + base + ev["short_url"],
              "Apply to speak ➤ " + str(yt.get("apply_url") or "https://cfp.ninja/?q=conf42&status=open"),
-             "Join Discord ➤ " + str(yt.get("discord_url") or "https://discord.gg/yQneDJdJGV"),
+             "Join WhatsApp ➤ " + str(yt.get("whatsapp_url") or "https://chat.whatsapp.com/KS1ce0jAHmNGAiOAoZG6zo"),
              "", "Chapters"] + ["%s %s" % (c["at"], c["title"]) for c in chapters]
     return title, lines
