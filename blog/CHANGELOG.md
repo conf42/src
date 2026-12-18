@@ -3,6 +3,11 @@
 Newest first. One entry per maintenance run (skill conf42-blog): published / scheduled / orphaned / enriched, and
 what's next.
 
+## 2026-12-18 - Nightly writer
+- 1 talk post written from the transcript and queued (Status `queued`): Ovidiu Ionescu (Ahold), Conf42 Rustlang 2023, Rust vs Java, affine types and enterprise adoption (backfill, rustlang2023).
+- Skipped: webinar recap `webinar:webinar-reliaburger-16-dec-2026` (webinars are not part of the nightly run). No sponsored posts, roundups or plugs were proposed.
+- Not done on purpose: `enrich` (37), orphan sweep (1 orphaned: obs2026 Ravi Chandra), remaining backfill leftover (devsecops2021: one event per run), `_db/blog_golive.json` / `sister_events.json` not committed.
+
 ## 2026-12-17 - Nightly writer
 - 1 talk post written from the transcript and queued (Status `queued`): Mayank Aggarwal (CG Infinity), Conf42 IoT 2023, wiring a current sensor into Salesforce, Slack and Azure DevOps (backfill, iot2023).
 - Skipped: webinar recap `webinar:webinar-reliaburger-16-dec-2026` (webinars are not part of the nightly run). No sponsored posts, roundups or plugs were proposed.
