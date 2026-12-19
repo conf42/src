@@ -378,8 +378,10 @@ def _image(post, linked, base_folder):
         return pick_picture_file(base_folder + "/", SPLASH_FOLDER + webinar["Splash"])
     sister = linked.get("sister")
     if sister and sister.get("card") and os.path.exists(os.path.join(base_folder, sister["card"])):
-        return sister["card"]   # the cover without its FREE / discount ball (blog_plan._card_copy)
-    if sister and sister.get("image"):
+        return sister["card"]   # our copy of the cover, without its FREE / discount ball (blog_plan._card_copy)
+    if sister:
+        print("WARN blog: no saved cover for %s - run blog_plan plan and commit docs/assets/blog/sisters" % sister.get("ref"))
+    if sister and sister.get("image") and "/og/" not in sister["image"]:   # /og/ names change on every rebuild there: never link them
         return sister["image"]
     return ""
 

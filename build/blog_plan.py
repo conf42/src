@@ -204,9 +204,10 @@ CARD_DIR = "docs/assets/blog/sisters"
 
 
 def _card_copy(url):
-    """the sister cover for the blog card without its FREE / discount ball (Marek 2026-11-11: the 16:9 crop cut it to
-    "FRE"): docs/assets/blog/sisters/<hash>.jpg, made once per cover; "" when there is no ball or the cover can't be
-    read (the card then shows the cover as it is)"""
+    """our own copy of the sister cover for the blog card: docs/assets/blog/sisters/<hash>.jpg, made once per cover (commit
+    it), without its FREE / discount ball when it has one (Marek 2026-11-11: the 16:9 crop cut it to "FRE"). Always a
+    copy: the sister sites rename /og/ pictures on rebuild and drop the old ones, so a link to theirs breaks (2026-12-19).
+    "" when the cover can't be read"""
     import hashlib
     import urllib.request
     if not url or "/og/" not in url:
@@ -217,10 +218,9 @@ def _card_copy(url):
     try:
         from PIL import Image
         raw = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "conf42-blog"}), timeout=20).read()
-        clean = remove_corner_ball(Image.open(io.BytesIO(raw)))
+        cover = Image.open(io.BytesIO(raw)).convert("RGB")
+        clean = remove_corner_ball(cover) or cover
     except Exception:
-        return ""
-    if clean is None:
         return ""
     os.makedirs(os.path.join(HERE, CARD_DIR), exist_ok=True)
     clean.save(os.path.join(HERE, out), quality=88, optimize=True)
