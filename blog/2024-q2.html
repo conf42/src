@@ -228,7 +228,7 @@ Articles, deep dives and lessons learned from the Conf42 community.
 <div class="tk-res-note" id="tk-res-note" aria-live="polite" hidden><b>Search results, not all posts</b><span id="tk-res-n"></span></div>
 <div id="bl-list">
 <div class="tk-track-row"><h2 class="tk-track">Posts from Q2 2024 (153)</h2></div>
-<div class="bl-month">
+<div class="bl-month" data-month="June 2024">
 <div class="tk-track-row"><h3 class="tk-track">June 2024</h3></div>
 <div class="row">
 <div class="col-12 col-sm-6 col-lg-3 d-flex bl-post" style="--ev: #8F6BA3;">
@@ -764,7 +764,7 @@ Articles, deep dives and lessons learned from the Conf42 community.
 </div>
 </div>
 </div></div>
-<div class="bl-month">
+<div class="bl-month" data-month="May 2024">
 <div class="tk-track-row"><h3 class="tk-track">May 2024</h3></div>
 <div class="row">
 <div class="col-12 col-sm-6 col-lg-3 d-flex bl-post" style="--ev: #198B91;">
@@ -1664,7 +1664,7 @@ Articles, deep dives and lessons learned from the Conf42 community.
 </div>
 </div>
 </div></div>
-<div class="bl-month">
+<div class="bl-month" data-month="April 2024">
 <div class="tk-track-row"><h3 class="tk-track">April 2024</h3></div>
 <div class="row">
 <div class="col-12 col-sm-6 col-lg-3 d-flex bl-post" style="--ev: #881E4B;">
@@ -2404,21 +2404,41 @@ Articles, deep dives and lessons learned from the Conf42 community.
       var q = document.getElementById('tk-q'), all = document.getElementById('tk-all'), list = document.getElementById('bl-list'), res = document.getElementById('bl-results');
       if (!q || !all) return;
       var months = [].slice.call(all.querySelectorAll('.bl-month')), more = document.getElementById('bl-more'),
-          cards = [].slice.call(all.querySelectorAll('.bl-post')).filter(function (t) { return !t.classList.contains('bl-big'); }), shown = 12;
+          cards = [].slice.call(all.querySelectorAll('.bl-post')).filter(function (t) { return !t.classList.contains('bl-big'); }), shown = 12,
+          total = more ? +more.getAttribute('data-total') : cards.length;
       // "Show 8 more" / "Show all": cards past `shown` carry bl-cut; a month with no shown card hides too
       function cut() {
         cards.forEach(function (t, i) { t.classList.toggle('bl-cut', i >= shown); });
         months.forEach(function (m) { if (!m.classList.contains('bl-featured')) m.classList.toggle('bl-cut', !m.querySelector('.bl-post:not(.bl-cut)')); });
-        var left = cards.length - shown;
+        var left = total - shown;
         if (!more) return;
         if (left <= 0) { more.remove(); more = null; return; }
         document.getElementById('bl-more-8').textContent = 'Show ' + Math.min(8, left) + ' more';
         var a = document.getElementById('bl-more-all'); if (a && left <= 8) a.remove();
       }
+      // past the cards the page came with, the next ones are built from /blog-search.json, under their month
+      function show(n) {
+        if (n <= cards.length) { shown = n; cut(); return; }
+        load().then(function () {
+          var have = {}, last = months[months.length - 1];
+          [].forEach.call(list.querySelectorAll('.bl-post a.card-body'), function (a) { have[a.getAttribute('href').replace(/^\./, '')] = 1; });
+          var rest = data.filter(function (p) { return p.u.charAt(0) === '/' && !have[p.u]; });   // posts on other sites: search only
+          total = cards.length + rest.length;
+          rest.slice(0, n - cards.length).forEach(function (p) {
+            if (last.getAttribute('data-month') !== p.m) {
+              last = document.createElement('div'); last.className = 'bl-month'; last.setAttribute('data-month', p.m);
+              last.innerHTML = '<div class="tk-track-row"><h3 class="tk-track">' + esc(p.m) + '</h3></div><div class="row"></div>';
+              list.insertBefore(last, more); months.push(last);
+            }
+            var row = last.querySelector('.row'); row.insertAdjacentHTML('beforeend', card(p)); cards.push(row.lastElementChild);
+          });
+          shown = n; cut();
+        });
+      }
       if (more) {
-        document.getElementById('bl-more-8').addEventListener('click', function () { shown += 8; cut(); this.blur(); });
+        document.getElementById('bl-more-8').addEventListener('click', function () { show(shown + 8); this.blur(); });
         var allBtn = document.getElementById('bl-more-all');
-        if (allBtn) allBtn.addEventListener('click', function () { shown = cards.length; cut(); });
+        if (allBtn) allBtn.addEventListener('click', function () { show(total); });
       }
       function fold(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }   // "garcia" finds "García"
       // slight typos, as on the conference pages: a typed word matches when it appears as is, or when a word of the post
@@ -2440,7 +2460,7 @@ Articles, deep dives and lessons learned from the Conf42 community.
       function load() {
         if (!loading) loading = fetch('/blog-search.json').then(function (r) { return r.json(); }).then(function (d) {
           data = d.map(function (p) { p._q = fold(p.q); p._w = p._q.split(/[^a-z0-9]+/).filter(Boolean); return p; });
-        });
+        }).catch(function (e) { loading = null; throw e; });   // a failed fetch: the next click tries again
         return loading;
       }
       function esc(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); }
