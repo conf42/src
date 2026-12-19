@@ -3,6 +3,11 @@
 Newest first. One entry per maintenance run (skill conf42-blog): published / scheduled / orphaned / enriched, and
 what's next.
 
+## 2026-12-19 - Nightly writer
+- 2 posts written and queued (Status `queued`): 1 talk post from the transcript, Mathieu Tortuyaux and Sayan Chowdhury (Microsoft), Conf42 DevSecOps 2021, hardening container hosts with auditd/SELinux/capabilities/seccomp (backfill, devsecops2021, the last leftover event); 1 plug, SREday Pune (2027-01-16, free, due 2027-01-02). The Pune lineup is still empty (CFP open), so no speakers are named.
+- Skipped: webinar recap `webinar:webinar-reliaburger-16-dec-2026` (webinars are not part of the nightly run). No sponsored posts or roundups were proposed.
+- Not done on purpose: `enrich` (37), orphan sweep (1 orphaned: obs2026 Ravi Chandra), `_db/blog_golive.json` / `sister_events.json` not committed.
+
 ## 2026-12-18 - Nightly writer
 - 1 talk post written from the transcript and queued (Status `queued`): Ovidiu Ionescu (Ahold), Conf42 Rustlang 2023, Rust vs Java, affine types and enterprise adoption (backfill, rustlang2023).
 - Skipped: webinar recap `webinar:webinar-reliaburger-16-dec-2026` (webinars are not part of the nightly run). No sponsored posts, roundups or plugs were proposed.
