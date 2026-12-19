@@ -1024,6 +1024,7 @@ def write_blog_search(posts, base_folder):
             rec["p"] = p["conf_pill"]
         if event and event.get("color"):
             rec["c"] = event["color"]
+        rec["m"] = p["Date"].strftime("%B %Y")   # the month heading when "Show more" / "Show all" goes past the page's own cards
         out.append(rec)
     with open(os.path.join(base_folder, "blog-search.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
