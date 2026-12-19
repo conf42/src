@@ -121,7 +121,7 @@ splash, webinar -> its splash, plug -> the sister event's own splash = the og:im
    push hundreds of live posts in one go. The GitHub workflow blog-rollout.yml releases them (36 every 4 h, see
    Backfill below); `blog/release.sh N` (`blog_plan release N`) by hand only when Marek asks. Google-safe = gradual.
 7. `env/bin/python -m build.generate` once (no loops) and open one new post's HTML to eyeball title/meta.
-8. Commit (`_db/blog.csv`, `_db/blog_golive.json`, `_db/sister_events.json`, `blog/CHANGELOG.md`) and push main directly.
+8. Commit (`_db/blog.csv`, `_db/blog_golive.json`, `_db/sister_events.json`, `docs/assets/blog/sisters/` = our copies of the plug covers, `blog/CHANGELOG.md`) and push main directly.
 9. Mirror to the Sheet: `python -m build.blog_plan export /tmp/blog.json`, then Sheets connector `update_values` on
    spreadsheet `1_-90A9g5_ACqeZl9bQuIHwfox2_-2gGh3cJMNjBrsHs`, tab `blog`, starting at `A1` (values only, never
    formatting; clear rows below the new end if the CSV shrank). Cells over 50,000 chars: say so, don't truncate.
