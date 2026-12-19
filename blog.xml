@@ -806,6 +806,39 @@
 &lt;p&gt;The series returned as &lt;a href="https://www.conf42.com/obs2024"&gt;Conf42 Observability 2024&lt;/a&gt; on June 13, 2024. The logs presumably still outnumbered the traces.&lt;/p&gt;</content>
 </entry>
 <entry>
+<title>Your app only writes logs? Teach the OTel Collector to emit traces</title>
+<link href="https://www.conf42.com/blog/obs2023/turn-logs-into-traces-otel-collector"/>
+<id>https://www.conf42.com/blog/obs2023/turn-logs-into-traces-otel-collector</id>
+<published>2026-12-19T00:00:00Z</published>
+<updated>2026-12-19T00:00:00Z</updated>
+<summary>Alberto Gastaldello and Andrea Caretta (Liquid Reply IT) at Conf42 Observability 2023 on patching an OTel Collector exporter to turn logs into trace spans</summary>
+<content type="html">&lt;p&gt;Some applications will never be instrumented: the vendor forbids agents, the code is closed, and all you get is a log stream. At Conf42 Observability 2023, Alberto Gastaldello and Andrea Caretta of Liquid Reply IT showed a way around that: if the logs already carry a trace ID, span ID and parent span ID, a modified OpenTelemetry Collector exporter can turn each log line into a real trace span and ship it to a tracing backend, next to the original log.&lt;/p&gt;
+&lt;p&gt;It's a short, focused talk: a quick tour of the pillars and OpenTelemetry, then the hack, then a demo.&lt;/p&gt;
+&lt;h2&gt;Why traces, and why OpenTelemetry?&lt;/h2&gt;
+&lt;p&gt;Andrea opens with the theory. Observability is a property of the system, not something you install. "It's a system attribute, of course, not an activity or a tool," Andrea Caretta said at Conf42 Observability 2023. RED metrics (rate, errors, duration) describe the symptoms; USE metrics (utilization, saturation, errors) help with root cause; logs are the system's diary. Traces are the pillar that ties one user action to the last query it fired at the database, a cause-and-effect view of a single request rather than an aggregate.&lt;/p&gt;
+&lt;p&gt;They focus on traces for a practical reason: at the time of the talk, tracing was the only OpenTelemetry signal whose spec had reached stable. Andrea also points out that new enterprise software increasingly emits OpenTelemetry data out of the box, often because those vendors won't let anyone install a monitoring agent on their product.&lt;/p&gt;
+&lt;h2&gt;How does a trace hang together?&lt;/h2&gt;
+&lt;p&gt;Alberto covers the plumbing every tracing newcomer needs: a trace is the request's full record, spans are its units, and the W3C Trace Context &lt;code&gt;traceparent&lt;/code&gt; and &lt;code&gt;tracestate&lt;/code&gt; headers carry the context between services. The trace ID names the whole tree, each span gets its own span ID, and the caller passes its ID on as the parent span ID.&lt;/p&gt;
+&lt;p&gt;The demo app is Sock Shop, with the orders, shipping, queue-master and carts services auto-instrumented by the OpenTelemetry Kubernetes operator. One checkout click produces the same trace in Dynatrace and in Grafana, which is the point of a standard data format: the backend stops mattering.&lt;/p&gt;
+&lt;h2&gt;The hack: crossing from the logs pipeline to traces&lt;/h2&gt;
+&lt;p&gt;Collector pipelines are split by signal. Receivers, processors and exporters are wired per pillar in the YAML &lt;code&gt;service&lt;/code&gt; section, and a trace stays a trace, a log stays a log. "What we found out breaks this model," Alberto Gastaldello said at Conf42 Observability 2023.&lt;/p&gt;
+&lt;p&gt;The team picked the exporter, the last point before data leaves the Collector, and built a version that reads the trace ID and span ID from a log record and writes them out as the key values of a span. The log still goes to Loki; the new span goes to Grafana Tempo and to Dynatrace. A broken end-to-end trace, with a gap where the log-only application sits, now has a properly formed span in the middle.&lt;/p&gt;
+&lt;p&gt;The sample input is an RFC 5424 syslog line with an &lt;code&gt;[opentelemetry trace_id=... span_id=... parent_span_id=...]&lt;/code&gt; structured-data block, received by the Collector's syslog receiver on UDP. The config also shows the &lt;code&gt;transform&lt;/code&gt; processor rewriting log attributes (setting severity, normalising &lt;code&gt;/user/{userId}/list/{listId}&lt;/code&gt;-style routes) before export.&lt;/p&gt;
+&lt;h2&gt;Did it work?&lt;/h2&gt;
+&lt;p&gt;In the demo they run their compiled Collector locally, and a Python script plays the uninstrumentable app, sending syslog events to it. In Grafana a Loki query finds the logs, and the Tempo integration jumps straight from a log to the trace with the same ID. Dynatrace shows the same trace under distributed traces.&lt;/p&gt;
+&lt;p&gt;The talk doesn't show the exporter's code or discuss upstreaming it, so treat it as a proof of concept and a pattern rather than a component you can download.&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Anyone stuck with a black-box application in the middle of an otherwise traced system, and anyone who wants a compact refresher on Collector receivers, processors and exporters. If your logs already carry trace context, this is a cheap way to get those hops back into your traces.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Bruno Ferreira on &lt;a href="https://www.conf42.com/DevOps_2024_Bruno_Ferreira_observability_opentelemetry_collector"&gt;observability with the OpenTelemetry Collector&lt;/a&gt; at Conf42 DevOps 2024.&lt;/li&gt;
+&lt;li&gt;Michael Haberman on &lt;a href="https://www.conf42.com/JavaScript_2021_Michael_Haberman_distributed_tracing_OpenTelemetry"&gt;distributed tracing with OpenTelemetry&lt;/a&gt; at Conf42 JavaScript 2021.&lt;/li&gt;
+&lt;li&gt;Henrik Rexed on &lt;a href="https://www.conf42.com/Observability_2023_Henrik_Rexed_event_driven_observability_opentelemetry"&gt;event-driven observability with OpenTelemetry&lt;/a&gt; at the same event.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Observability_2023_Alberto_Gastaldello_Andrea_Caretta_hacking_opentelemetry_manipulating_pillars"&gt;Watch Alberto Gastaldello and Andrea Caretta's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/aKgOt3rG8lo"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
 <title>One giant trace or span links? Tracing event-driven systems with OTel</title>
 <link href="https://www.conf42.com/blog/obs2023/span-links-for-event-driven-tracing"/>
 <id>https://www.conf42.com/blog/obs2023/span-links-for-event-driven-tracing</id>
@@ -945,6 +978,41 @@
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://www.conf42.com/Observability_2023_Sameer_Paradkar_beyond_monitoring"&gt;Watch Sameer Paradkar's talk&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://youtu.be/Muj_xY3So28"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Observability starts with the business process, not the tool config</title>
+<link href="https://www.conf42.com/blog/obs2023/observability-as-business-architecture"/>
+<id>https://www.conf42.com/blog/obs2023/observability-as-business-architecture</id>
+<published>2026-12-19T00:00:00Z</published>
+<updated>2026-12-19T00:00:00Z</updated>
+<summary>Aswin Kumar (Infosys Limited) at Conf42 Observability 2023 on a business-architecture blueprint for end-to-end, persona-based observability</summary>
+<content type="html">&lt;p&gt;Most observability programmes start as a tool rollout: pick a vendor, install the agents, build some dashboards. At Conf42 Observability 2023, Aswin Kumar, Senior Director at Infosys Limited, argued for the opposite order: start from the business processes (procure-to-pay and friends), work out which applications, events and teams sit under them, and only then wire up monitoring, so that a slow API can be traced to the business function it is hurting.&lt;/p&gt;
+&lt;p&gt;It is a short, high-level talk, closer to an architecture briefing for leads and architects than a hands-on session. No code, no demo, no numbers.&lt;/p&gt;
+&lt;h2&gt;What changed in observability?&lt;/h2&gt;
+&lt;p&gt;Aswin lists four shifts. SRE as a function is maturing, with processes and engineering teams working together on the ground. System health is now being correlated with business metrics such as sales, manufacturing output and customer experience. Generative AIOps (his term) promises insights from large language models and deep learning over the flood of operational data. And enterprise architecture has started to treat observability as a design input rather than an afterthought. "Observability is key in the design stage and that's how enterprise architects are working," Aswin Kumar said at Conf42 Observability 2023.&lt;/p&gt;
+&lt;h2&gt;Why one layer of monitoring isn't enough&lt;/h2&gt;
+&lt;p&gt;The picture he paints is familiar to anyone in a large enterprise: online, cloud, SaaS, partner and B2B applications (payments, supply, logistics) all feeding systems of record in the data layer, with cloud scale multiplying the transactions. His answer is multilayer observability, covering front-end applications, the integrations between them and the cloud underneath, with end-to-end visibility of each transaction and the business function it serves.&lt;/p&gt;
+&lt;h2&gt;The three-level blueprint&lt;/h2&gt;
+&lt;p&gt;The reference architecture has three levels:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Environments and teams&lt;/strong&gt;: dev, QA and production, with DevOps, QA and SRE teams working in them.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Events&lt;/strong&gt;: application logs, traces, network events, security threats, incidents, problems, storage data and user experience data, all of which need capturing and correlating. He notes that tools such as OpenTelemetry already do much of the collection.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;End-to-end business observability&lt;/strong&gt;: end-user experience, application performance, infrastructure, security monitoring, ITSM process performance and cloud monitoring, correlated together.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The gap he points at sits at the top. "But these applications do not have end to end business observability," Aswin Kumar said at Conf42 Observability 2023. The applications running under a business process are each monitored on their own, so no one can tell which process is hurting when one of them degrades.&lt;/p&gt;
+&lt;h2&gt;Personas and planned self-healing&lt;/h2&gt;
+&lt;p&gt;Two things make the approach distinctive in his framing. First, the views are persona-based: the head of DevOps, ITSM, SRE, network operations and cloud monitoring teams each get the slice of end-to-end observability they need. Second, once the architecture is in place, the patterns it reveals feed automation planning, from partial automation to self-healing, or runbooks SREs execute when an anomaly fires.&lt;/p&gt;
+&lt;p&gt;The claimed payoffs: AI/ML is easier to apply because logs, traces and metrics are collected together; incidents, whether security, application or cloud, get deeper correlation; and business process automation can find value-stream improvements, tie KPIs and SLAs to applications, and give teams a shared view of which business process is impacted and what to fix first.&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Enterprise architects and observability leads who have to sell observability to the business, or who inherited a tool-first rollout and want a framework for reorganising it. Engineers looking for implementation detail won't find it here; the talk stays at the blueprint level.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Sameer Paradkar on &lt;a href="https://www.conf42.com/Observability_2023_Sameer_Paradkar_beyond_monitoring"&gt;going beyond monitoring&lt;/a&gt; at the same event.&lt;/li&gt;
+&lt;li&gt;Or Rozenzweig on &lt;a href="https://www.conf42.com/Kube_Native_2024_Or_Rozenzweig_business_monitoring_pods_monitoring"&gt;business monitoring versus pods monitoring&lt;/a&gt; at Conf42 Kube Native 2024.&lt;/li&gt;
+&lt;li&gt;Birol Yildiz on &lt;a href="https://www.conf42.com/DevSecOps_2024_Birol_Yildiz_aiops_alert_noise"&gt;AIOps and alert noise&lt;/a&gt; at Conf42 DevSecOps 2024.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Observability_2023_Aswin_Kumar_intelligent_business_architecture_approach"&gt;Watch Aswin Kumar's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/fomtRk2I3kc"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>Students monitor, teachers observe. Observability 101 with RisingWave</title>
@@ -1222,6 +1290,37 @@
 &lt;p&gt;The series returned as &lt;a href="https://www.conf42.com/ml2024"&gt;Conf42 Machine Learning 2024&lt;/a&gt; on May 30, 2024, by which time nobody needed the fast animal demo explained twice.&lt;/p&gt;</content>
 </entry>
 <entry>
+<title>Keyword search finds nothing for fast animals, and a vector database finds a cheetah</title>
+<link href="https://www.conf42.com/blog/ml2023/vector-search-fast-animals-demo"/>
+<id>https://www.conf42.com/blog/ml2023/vector-search-fast-animals-demo</id>
+<published>2026-12-19T00:00:00Z</published>
+<updated>2026-12-19T00:00:00Z</updated>
+<summary>Zain Hasan (Weaviate) at Conf42 Machine Learning 2023 on how vector databases embed, index and search unstructured data, then feed LLMs context</summary>
+<content type="html">&lt;p&gt;Search 100,000 Wikipedia paragraphs for the exact string "fast animal" and you get an empty list. Ask a vector database for the concept and you get a gazelle, a cheetah and a bobcat. Zain Hasan, Senior Developer Advocate at Weaviate, used that contrast at Conf42 Machine Learning 2023 to explain what vector databases are, how they scale to billions of objects, and why they became the memory layer for large language models.&lt;/p&gt;
+&lt;p&gt;It is a genuine intro, as the title promises, with a live demo that goes further than most.&lt;/p&gt;
+&lt;h2&gt;What is wrong with keyword search?&lt;/h2&gt;
+&lt;p&gt;Keyword search is string matching. Search a set of articles for Python and it will not find one titled programming languages for data scientists, and it cannot tell the snake from the language anyway. Semantic search understands both the query and the documents and matches on meaning. Hasan remembers his first encounter with the idea as a light bulb moment: "why doesn't everybody just use vector databases?"&lt;/p&gt;
+&lt;h2&gt;How does a vector database understand data?&lt;/h2&gt;
+&lt;p&gt;Two hurdles stand in the way. First, making sense of unstructured data: text, images, audio, video. A machine learning model turns each object into a vector, and in the resulting vector space similar things land close together (the word cat near a photo of a cat, far from banana). Real spaces run to 300, 600 or 2,000 dimensions; more dimensions preserve more of the original, like summarising a book in a chapter instead of a page.&lt;/p&gt;
+&lt;p&gt;Second, doing it at scale. A vector database stores both the objects and their vectors, supports full CRUD as data changes, combines similarity search with structured filtering (only animals, then the ones you can cook), and answers many queries per second. Brute-force comparison against every vector would take hours, so it uses approximate nearest neighbour search, HNSW in Weaviate's case: a layered graph where you enter at a sparse top layer and descend, doing far fewer distance computations. The price is in the name: approximate, not guaranteed exact.&lt;/p&gt;
+&lt;h2&gt;What does Weaviate add?&lt;/h2&gt;
+&lt;p&gt;Weaviate is open source and modular: plug in an open model such as ResNet-50, one from Hugging Face, or a hosted one from OpenAI, Cohere or Google's PaLM (integrated, he notes, the week before), or bring your own vectors. Supported modalities are whatever your model understands. Results can be piped onward, to re-ranking, question answering or an LLM.&lt;/p&gt;
+&lt;h2&gt;The demo&lt;/h2&gt;
+&lt;p&gt;On Weaviate Cloud Services, Hasan loads 100,000 Wikipedia paragraphs with a schema that sets a multilingual text vectorizer and dot-product distance, batching 100 objects at a time. A query for a programming language used for machine learning returns Python, then C++, then central processing unit. Because the model is multilingual, he queries for great movies in Chinese and Hindi and vacation spots in Farsi and still gets relevant English articles back.&lt;/p&gt;
+&lt;p&gt;Then generative search, or retrieval augmented generation: find famous basketball players, then have OpenAI's model write interview questions for each one from the retrieved paragraph. A grouped task sends 15 retrieved documents at once to ask which player was most accomplished. The retrieval is not flawless (basketball's inventor James Naismith shows up among the players), which is a fair reminder that the LLM's answer is only as good as the context.&lt;/p&gt;
+&lt;p&gt;As Zain Hasan said at Conf42 Machine Learning 2023, "vector databases essentially act like long term memory for these large language models." Instead of copying relevant documents into a chat window by hand, the database does the filtering over millions of documents.&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Engineers who keep hearing about RAG and want the fundamentals in one sitting, and anyone choosing between keyword and semantic search. It is a vendor talk that shows Weaviate, but the concepts carry over to any vector database.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Laura Ham on &lt;a href="https://www.conf42.com/Machine_Learning_2022_Laura_Ham_build_search_application_vector_search_engine_weaviate"&gt;building a search application with Weaviate&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Stephen Batifol on &lt;a href="https://www.conf42.com/Machine_Learning_2024_Stephen_Batifol_vector_databases_work"&gt;how vector databases work&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Zain Hasan's follow-up on &lt;a href="https://www.conf42.com/Large_Language_Models_LLMs_2024_Zain_Hasan_chatbots_retrievalaugmented_building"&gt;building retrieval-augmented chatbots&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Machine_Learning_2023_Zain_Hasan_vector_databases"&gt;Watch Zain Hasan's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/h4yC0MGWrHQ"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
 <title>Put the ML model inside the event stream with Pulsar Functions</title>
 <link href="https://www.conf42.com/blog/ml2023/pulsar-functions-sentiment-analysis-java"/>
 <id>https://www.conf42.com/blog/ml2023/pulsar-functions-sentiment-analysis-java</id>
@@ -1253,565 +1352,392 @@
 &lt;p&gt;&lt;a href="https://youtu.be/0UMmAvQm_H8"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>You don't have to replace the CRM to give it a sensor</title>
-<link href="https://www.conf42.com/blog/iot2023/wire-a-sensor-into-salesforce"/>
-<id>https://www.conf42.com/blog/iot2023/wire-a-sensor-into-salesforce</id>
-<published>2026-12-18T00:00:00Z</published>
-<updated>2026-12-18T00:00:00Z</updated>
-<summary>Mayank Aggarwal (CG Infinity) at Conf42 IoT 2023 on wiring a current sensor into Salesforce, Slack and Azure DevOps with plain API calls.</summary>
-<content type="html">&lt;p&gt;Enterprise software has a blind spot: it cannot see the room it runs in. At Conf42 IoT 2023, Mayank Aggarwal, Senior Software Engineer at CG Infinity, shows how little it takes to fix that. A NodeMCU board and a current sensor feed readings into Salesforce, post an alert to Slack and open a ticket in Azure DevOps, all through ordinary HTTP calls and without touching what those systems already do.&lt;/p&gt;
-&lt;p&gt;It is a live demo talk, and it is a small-scale one: a home-built "miniature smart energy meter" standing in for what a retail energy company might deploy. That is the point. The pattern is what you take away, not the hardware.&lt;/p&gt;
-&lt;h2&gt;Why bother connecting IoT to enterprise software at all?&lt;/h2&gt;
-&lt;p&gt;Aggarwal starts from a limitation: "the biggest limitation of a software application or an enterprise application is that they cannot interact with the physical world standalone." Monitoring a machine's temperature, for example, is impossible without some sensor or actuator in the loop.&lt;/p&gt;
-&lt;p&gt;His list of payoffs is short and honest: less manual effort, better data collection that feeds analytics and forecasting, and a better customer experience as a result. He gives no figures, and neither does this post.&lt;/p&gt;
-&lt;h2&gt;Which myths stop enterprises from trying?&lt;/h2&gt;
-&lt;p&gt;He names three he has met in real organisations: that you must move off your legacy systems, that it means big changes to your IT infrastructure, and that maintenance will be heavy. His answer to the last one is the most careful. Maintenance depends on how complex the architecture is; a simple system stays cheap to keep, and a complex one does not. The demo is there to take down the first two.&lt;/p&gt;
-&lt;h2&gt;What did the demo actually wire up?&lt;/h2&gt;
-&lt;p&gt;The hardware is a NodeMCU, a Wi-Fi enabled microcontroller, and a current sensor measuring the current across a load. Three integrations hang off it:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Salesforce.&lt;/strong&gt; He wrote a REST resource class in Apex. The NodeMCU makes a GET call to its endpoint with the reading as part of the URL, and the Insert Usage method stores it as a record on a custom usage object. On screen, new readings appear in the org as the meter reports them. The account name is hard-coded to his own, which is fine for a demo.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Slack.&lt;/strong&gt; He enabled incoming webhooks on a small alert app installed in an IoT channel. When the board decides something is wrong, it POSTs to the webhook URL. A flag stops the message being sent more than once.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Azure DevOps.&lt;/strong&gt; The board calls Microsoft's work item API with an authorization header and a payload whose title is "current sensor failure", which creates a support ticket in the named project.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;How does the board know it failed?&lt;/h2&gt;
-&lt;p&gt;This is the neat bit. When the sensor is unplugged, the analog reading drops below forty. So the firmware treats values above forty as normal usage to forward to Salesforce, and values below forty as a hardware failure worth a Slack message and a ticket. He pulls the sensor out on camera and the Slack message and the ADO work item turn up. It is a crude threshold, and he does not pretend otherwise, but it makes the failure path testable in thirty seconds.&lt;/p&gt;
-&lt;h2&gt;What is the takeaway?&lt;/h2&gt;
-&lt;p&gt;His closing claim is that a thin layer of API calls in the middle is enough: the existing systems get new pieces of code and new functionality, "with minimal or no code changes in the existing functionalities". The hardware side needs some upkeep; the software side, in his experience, does not need much.&lt;/p&gt;
-&lt;p&gt;Treat it as a first-principles walkthrough, not a production design. Credentials sit in the firmware, and there is no queueing, retry or device management. Those are the questions you would add on the way from demo to fleet.&lt;/p&gt;
+<title>In Polars, method chaining is how the query planner gets to help</title>
+<link href="https://www.conf42.com/blog/ml2023/polars-chaining-lazy-query-planner"/>
+<id>https://www.conf42.com/blog/ml2023/polars-chaining-lazy-query-planner</id>
+<published>2026-12-19T00:00:00Z</published>
+<updated>2026-12-19T00:00:00Z</updated>
+<summary>Matt Harrison (MetaSnake) at Conf42 Machine Learning 2023 on Polars, with tight types, chained lazy queries, and why apply is the slow path</summary>
+<content type="html">&lt;p&gt;Matt Harrison, the Python and data science trainer behind MetaSnake and author of Effective Pandas, took a US government fuel economy dataset through Polars 0.17 at Conf42 Machine Learning 2023. The takeaway: write Polars as one long chain, because chaining is more readable and it hands the lazy query engine everything it needs to skip work.&lt;/p&gt;
+&lt;p&gt;He has opinions to back it. He has worked with data since 1999, built his own OLAP engine in Python in 2006, and has written several books on pandas. This talk is a live notebook, not slides.&lt;/p&gt;
+&lt;h2&gt;How much memory do the right types save?&lt;/h2&gt;
+&lt;p&gt;The dataset has 41,000 rows and 83 columns. Harrison keeps a subset of columns, which weighs about 8 MB, then tightens the types step by step. Polars checks casts strictly, unlike pandas 1: converting combined mileage to &lt;code&gt;Int8&lt;/code&gt; fails because values reach 131, so he moves to an unsigned 8-bit integer, which goes up to 255. Mileage, cylinders and displacement become &lt;code&gt;UInt8&lt;/code&gt;, range, fuel cost and year become &lt;code&gt;UInt16&lt;/code&gt;, and the frame drops to about 5.8 MB without losing data.&lt;/p&gt;
+&lt;p&gt;Strings get the same treatment. Drive, make and model become categoricals (4 MB). Then he uses the &lt;code&gt;str&lt;/code&gt; expression namespace to pull the number of speeds out of the transmission column with a regex and a boolean for manual gearboxes, and selects only the columns he needs: about 2.5 MB. Nulls in drive and cylinders turn out to be mostly electric vehicles, so he fills them deliberately. A timestamp column with EDT and EST suffixes gets string replacements, &lt;code&gt;strptime&lt;/code&gt; with UTC, then a conversion to New York time.&lt;/p&gt;
+&lt;h2&gt;Why chain at all?&lt;/h2&gt;
+&lt;p&gt;Harrison wraps the parenthesised chain in a function and then shows the payoff. Swap &lt;code&gt;read_csv&lt;/code&gt; for &lt;code&gt;scan_csv&lt;/code&gt;, make it lazy, end with &lt;code&gt;collect&lt;/code&gt;, and nothing runs until the end. Polars then reads only the columns the chain uses out of the 83, and can do predicate pushdown on top.&lt;/p&gt;
+&lt;p&gt;The usual objection is that chains are impossible to debug. He disagrees: a &lt;code&gt;pipe&lt;/code&gt; step can print the shape at any point, and another can save the intermediate frame to a global for inspection. "So I don't think that chaining is necessarily hard to debug," Matt Harrison said at Conf42 Machine Learning 2023.&lt;/p&gt;
+&lt;h2&gt;Where does Polars get slow?&lt;/h2&gt;
+&lt;p&gt;Function application. Converting miles per gallon to litres per 100 km with &lt;code&gt;apply&lt;/code&gt; took 4 milliseconds; the same result as plain arithmetic (235 divided by the column) took 150 microseconds. Each &lt;code&gt;apply&lt;/code&gt; pulls values out of the Arrow memory that Polars implements in Rust, turns them into Python objects, runs your function and writes them back. His advice: "You want to try and avoid crossing that, what I would call the rust to python boundary there."&lt;/p&gt;
+&lt;h2&gt;Aggregation, pivots and the pandas escape hatch&lt;/h2&gt;
+&lt;p&gt;The last part covers &lt;code&gt;group_by&lt;/code&gt; with &lt;code&gt;agg&lt;/code&gt;, a &lt;code&gt;when&lt;/code&gt;/&lt;code&gt;then&lt;/code&gt;/&lt;code&gt;otherwise&lt;/code&gt; expression that labels makes as US or other (it trips over the categorical type until he casts back to a string), and a &lt;code&gt;pivot&lt;/code&gt; to get one column per country. Polars has no plotting, so he hands results to pandas with &lt;code&gt;to_pandas&lt;/code&gt;, sets the year as the index, sorts it (Polars does not keep group order, because that would cost speed) and plots. The charts show combined mileage climbing around 2008 to 2010.&lt;/p&gt;
 &lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Salesforce, Slack or ADO developers who have been handed an IoT project and wonder where to begin, and IoT people who need to explain to an enterprise team why integration is mostly HTTP. If you already run a device fleet, skip it.&lt;/p&gt;
-&lt;h2&gt;Related talks&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.conf42.com/blog/iot2023/iot-is-always-wired-and-wireless"&gt;Every real IoT system is wired and wireless at once&lt;/a&gt;, on protocol choices for the device side.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.conf42.com/blog/iot2023/mock-the-probe-not-the-patient"&gt;Testing IoT end to end means mocking the probe, not the patient&lt;/a&gt;, on how to test a pipeline like this one.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.conf42.com/blog/iot2023/aiot-hacks-hurt-people-not-websites"&gt;When AI meets IoT, a hack stops being a website outage&lt;/a&gt;, for what the hard-coded credentials would cost you.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Internet_of_Things_IoT_2023_Mayank_Aggarwal_accelerate_enterprise_technology"&gt;Watch Mayank Aggarwal's talk&lt;/a&gt; or &lt;a href="https://www.conf42.com/iot2023"&gt;see the whole Conf42 IoT 2023 lineup&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/TvFVcNiqspk"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Testing IoT end to end means mocking the probe, not the patient</title>
-<link href="https://www.conf42.com/blog/iot2023/mock-the-probe-not-the-patient"/>
-<id>https://www.conf42.com/blog/iot2023/mock-the-probe-not-the-patient</id>
-<published>2026-12-18T00:00:00Z</published>
-<updated>2026-12-18T00:00:00Z</updated>
-<summary>Vipin Jain (Metacube Software) at Conf42 IoT 2023 on testing IoT end to end by splitting the system into layers and mocking each one</summary>
-<content type="html">&lt;p&gt;Assembling the whole IoT system and then testing it feels like the honest way to do end-to-end testing. At Conf42 IoT 2023, Vipin Jain, QA Head and Project Delivery Manager at Metacube Software, argues it is mostly the slow way: break the system into layers, give each block a clean interface, and automate around the blocks with stubs and virtual assets, so you find the broken protocol before the whole rig is built.&lt;/p&gt;
-&lt;p&gt;It is a strategy talk built around one worked example, not a tool demo. If you test software and someone just handed you a device, it is a good map of where to start.&lt;/p&gt;
-&lt;h2&gt;Why not just test the assembled system?&lt;/h2&gt;
-&lt;p&gt;Jain lists what goes wrong with the build-it-all-then-test habit most organisations follow. It does give a realistic simulation of the end user's experience, but the assembled system can't simulate every situation, building it is time-consuming and costly, and errors surface late, when a fix means reworking the setup and pushing back time to market.&lt;/p&gt;
-&lt;p&gt;IoT makes that worse for reasons he spells out: multi-layered systems, dissimilar technologies from low-level microcontrollers to server code, features that span layers, incompatible protocols between devices, and teams that sit far apart and write use cases that don't match. Then there's the deceptive simplicity of a device with almost no UI. Vipin Jain said at Conf42 IoT 2023: "I can write 100 test cases and can say that look, everything is working fine, but those 100 test cases are actually just testing the code which is written, which can be only 10% of the entire architecture".&lt;/p&gt;
-&lt;p&gt;He also walks through how IoT architecture grew from two layers to three to the seven-layer model in use today (physical devices, connectivity, edge computing, data accumulation, data abstraction, application, collaboration and process). Every one of those layers is a place to apply test logic, and that is the base of his strategy.&lt;/p&gt;
-&lt;h2&gt;A glucose monitor makes the stakes concrete&lt;/h2&gt;
-&lt;p&gt;The running example is a blood glucose tracking system: a wearable sensor patch, an insulin injector, a smartphone acting as middleware, and a cloud healthcare system that compares readings against the patient's history, flags unwanted patterns, alerts medical staff, and can push a dosing change back to the injector. If the patient can't respond, the system can send GPS data so an ambulance finds them.&lt;/p&gt;
-&lt;p&gt;That one product covers sensors, wireless hops to the phone, cloud storage, bandwidth, a human consultation queue and an actuator that injects a drug. Asking whether it works end to end is a lot of questions in one sentence.&lt;/p&gt;
-&lt;h2&gt;Deconstruct, then isolate&lt;/h2&gt;
-&lt;p&gt;His answer has two halves. First, deconstruct the system into perception, network, middleware, business and application layers, which only works if the system was designed to come apart into small blocks with well-defined interfaces. Testability is a design requirement, the same way automation has to be built into code before automation engineers can use it.&lt;/p&gt;
-&lt;p&gt;Second, isolate components and test early. For the glucose probe, dipping a sensor into a liquid with a known glucose level is neither practical nor scalable. Instead, intercept the &lt;code&gt;ReadProbe()&lt;/code&gt; call and redirect it to a stub or mock that returns reasonable values, hard-coded or read from a test data store. The probe drops out of the test, and everything downstream becomes automatable.&lt;/p&gt;
-&lt;p&gt;The server side gets the same treatment. A Node.js stub covers simple responses; for richer cases he recommends service virtualization, which can answer by input pattern, record real traffic and replay it, and even switch between the real system and a virtual asset. The prioritised queue of medical consultants, humans in the loop, is exactly the part you replace with a virtual equivalent.&lt;/p&gt;
-&lt;h2&gt;Unit or functional tests? Both, on purpose&lt;/h2&gt;
-&lt;p&gt;On the old argument, his recommendation is a blended approach. Unit tests matter more as complexity grows and pinpoint root causes quickly, but they are expensive, need an engineer to write them, and are brittle because they sit so close to the code. Functional tests break less often but make systemic bugs hard to trace. For the messaging layer, where MQTT or HTTP carry JSON or proprietary binary payloads over publish-subscribe or request-response, simple Python scripts work for a few scenarios but stop scaling once you go from a few hundred to a few thousand.&lt;/p&gt;
-&lt;p&gt;His closing line is the fair summary: "IoT testing is challenging, but it is not difficult."&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;QA leads and test engineers moving from web or mobile into connected devices, and embedded teams who want a vocabulary for talking to them. It stays at strategy level: no framework recommendations by name, no code.&lt;/p&gt;
+&lt;p&gt;pandas users weighing Polars, and anyone who learned Polars from the docs and never saw why lazy mode cares about chaining. It is a hands-on intro at the 0.17 API, so expect some method names to have moved since; the ideas have not.&lt;/p&gt;
 &lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Stefan Raus on &lt;a href="https://www.conf42.com/DevOps_2025_Stefan_Raus_arm_fpga_testing"&gt;testing on Arm and FPGA hardware&lt;/a&gt; at Conf42 DevOps 2025.&lt;/li&gt;
-&lt;li&gt;Barkatul Mujauddin on &lt;a href="https://www.conf42.com/Cloud_Native_2023_Barkatul_Mujauddin_api_testing"&gt;API testing&lt;/a&gt; at Conf42 Cloud Native 2023.&lt;/li&gt;
-&lt;li&gt;Ram Mohan Rao Chukka on &lt;a href="https://www.conf42.com/Kube_Native_2023_Ram_Mohan_Rao_Chukka_kuttl_improve_e2e_testing"&gt;improving end-to-end testing with KUTTL&lt;/a&gt; at Conf42 Kube Native 2023.&lt;/li&gt;
+&lt;li&gt;Matt Harrison's earlier &lt;a href="https://www.conf42.com/Python_2021_Matt_Harrison_Idiomatic_Pandas"&gt;Idiomatic Pandas&lt;/a&gt; at Conf42 Python 2021.&lt;/li&gt;
+&lt;li&gt;Sourav Saha on &lt;a href="https://www.conf42.com/Python_2025_Sourav_Saha_firedricks_dataframe_jit"&gt;FireDucks, a JIT-compiled dataframe library&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Tomas Neubauer on &lt;a href="https://www.conf42.com/Python_2024_Tomas_Neubauer_dataframes_process_streaming_data"&gt;dataframes for streaming data&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Internet_of_Things_IoT_2023_Vipin_Jain_endtoend_testing_strategy"&gt;Watch Vipin Jain's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/4DFHN2w9mzw"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href="https://www.conf42.com/Machine_Learning_2023_Matt_Harrison_polars_optimized_dataframe_library"&gt;Watch Matt Harrison's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/BBQPeLYpdLY"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Let the Vault agent fetch the secret so your app doesn't have to</title>
-<link href="https://www.conf42.com/blog/devsecops2023/vault-agent-injector-argocd-vault-unaware-apps"/>
-<id>https://www.conf42.com/blog/devsecops2023/vault-agent-injector-argocd-vault-unaware-apps</id>
-<published>2026-12-18T00:00:00Z</published>
-<updated>2026-12-18T00:00:00Z</updated>
-<summary>Sam Gabrail (TeKanAid Solutions) at Conf42 DevSecOps 2023 on moving hard-coded MongoDB credentials into Vault with the agent injector and Argo CD</summary>
-<content type="html">&lt;p&gt;Sam Gabrail, President of TeKanAid Solutions, used his Conf42 DevSecOps 2023 talk to take a small app with hard-coded database credentials and fix it without touching the application code: deploy it with Argo CD, then let the HashiCorp Vault agent injector drop the MongoDB username and password into the pod as files. The app never learns Vault exists.&lt;/p&gt;
-&lt;p&gt;It's a hands-on demo talk. Gabrail runs a DevOps and platform engineering academy, and the demo app, the repo and the Codespaces setup come from his course material, so you can follow along step by step.&lt;/p&gt;
-&lt;h2&gt;What's the starting point?&lt;/h2&gt;
-&lt;p&gt;The school app lets students enrol in courses: a Vue.js front end, a FastAPI back end and MongoDB, each a Kubernetes deployment with a ClusterIP service, installed with Helm on minikube inside GitHub Codespaces. The credentials are hard-coded, and the API logs say so. Anyone with access to the repo has the database password.&lt;/p&gt;
-&lt;p&gt;Step one is GitOps. Argo CD runs as a Kubernetes controller that compares the live state with the desired state in git and marks drift as OutOfSync; you can sync by hand or turn on auto-sync. Gabrail deletes the namespace, lets Argo CD recreate the app from a manifest pointing at the repo, and gets a real-life GitOps moment for free: a values file he forgot to change breaks the API pod, so he fixes it in git, pushes, and lets Argo CD reconcile.&lt;/p&gt;
-&lt;h2&gt;How does a pod prove who it is?&lt;/h2&gt;
-&lt;p&gt;The awkward question with any secrets manager is secret zero: how do you authenticate to get the first secret? Here the answer is Vault's Kubernetes auth method. The Vault agent in the pod presents the service account's JWT, Vault checks it with the Kubernetes API, and if Kubernetes vouches for the pod, Vault returns a token with a policy attached that allows reads from specific paths only.&lt;/p&gt;
-&lt;h2&gt;What does the injector change?&lt;/h2&gt;
-&lt;p&gt;The Vault agent injector is a mutating webhook. It watches pod create and update events for the annotation &lt;code&gt;vault.hashicorp.com/agent-inject: "true"&lt;/code&gt; and rewrites the pod spec to add Vault agent containers and a shared in-memory volume (at &lt;code&gt;/vault/secrets&lt;/code&gt; by default; the demo uses &lt;code&gt;/app/secrets&lt;/code&gt;). Two flavours:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Init container&lt;/strong&gt;: fills the volume before the app starts, which suits cron jobs such as backups.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Sidecar&lt;/strong&gt;: keeps authenticating and re-rendering as the pod runs, which suits long-lived services and matters once secrets change over time.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;From there you choose. A Vault-aware app can read the token file the agent writes and call Vault itself, at the cost of code changes. A Vault-unaware app gets its secrets rendered by Vault agent templates, which use the Consul Template project and Go templating, so the agent writes &lt;code&gt;schoolapp-mongodb-username&lt;/code&gt; and &lt;code&gt;schoolapp-mongodb-password&lt;/code&gt; files and the app reads files. You configure rendering either with annotations or with a ConfigMap, never both.&lt;/p&gt;
-&lt;h2&gt;The demo, end to end&lt;/h2&gt;
-&lt;p&gt;Vault goes in with Helm in its own namespace: init, unseal, log in with the root token, enable a KV v2 secrets engine, write the MongoDB credentials, add a policy for that path, and configure Kubernetes auth bound to the app's service account and namespace. On the root token he is blunt: "the root token is only for creating authentication methods and it is to be revoked in production environments," Gabrail said at Conf42 DevSecOps 2023.&lt;/p&gt;
-&lt;p&gt;Then the GitOps payoff: flip the Helm values to the injector-with-templates mode, commit, push, and Argo CD's diff shows the new annotations before you sync. After the sync the API pod has two containers, the logs report credentials from Vault KV via the injector, and exec-ing into the pod shows the token and the two rendered files. He also points out that Vault doesn't have to run in the cluster; only the injector does.&lt;/p&gt;
-&lt;h2&gt;What's the next step?&lt;/h2&gt;
-&lt;p&gt;Static KV secrets still mean long-lived credentials. Gabrail's recommendation is Vault's MongoDB dynamic secrets engine: the app gets just-in-time credentials with a TTL and asks for fresh ones when they expire, so nothing long-lived sits anywhere.&lt;/p&gt;
+<title>Your MLOps stack should be designed around the ML engineer's morning</title>
+<link href="https://www.conf42.com/blog/ml2023/mlops-tools-should-feel-like-home"/>
+<id>https://www.conf42.com/blog/ml2023/mlops-tools-should-feel-like-home</id>
+<published>2026-12-19T00:00:00Z</published>
+<updated>2026-12-19T00:00:00Z</updated>
+<summary>Noa Goldman (Dagshub) at Conf42 Machine Learning 2023 on designing MLOps around ML engineers' flows, from versioned data to simple deploys</summary>
+<content type="html">&lt;p&gt;Most MLOps tooling debates are about which tool. Noa Goldman, Lead Product Manager at Dagshub and a former software developer of about eight years, spent her Conf42 Machine Learning 2023 talk on a different question: what should the experience of building a model feel like for the ML engineer doing it? Her answer is a product manager's answer: stop choosing features, start mapping flows.&lt;/p&gt;
+&lt;p&gt;It is a UX talk about MLOps, not a tool tour. She says up front that by approaches she does not mean specific tools or technical integrations.&lt;/p&gt;
+&lt;h2&gt;Why is MLOps so hard to assemble?&lt;/h2&gt;
+&lt;p&gt;Goldman draws the lifecycle as three blocks: data (ingest, curate, annotate), experiments (code, train and tune, track and evaluate) and models (containerize, deploy, monitor, collect production data). Every step has a pile of open source and paid options, and stitching them together is, in her words, almost impossible to get right on the first go. On top sit the human problems: data quality, model selection, explaining results to people who are not ML engineers, and a field where team standards and best practices still have not settled the way they have in software development.&lt;/p&gt;
+&lt;h2&gt;Treat your data like you treat your code&lt;/h2&gt;
+&lt;p&gt;Her strongest idea comes straight from her software background. ML engineers should be data centric, which means constantly collecting new data from many sources, and that only stays manageable with data versioning: clear diffs between dataset versions, reproducible datasets, and the collaboration tools developers take for granted, such as pull requests, comments and issues on data.&lt;/p&gt;
+&lt;p&gt;Versioning alone is not enough. Engineers also need to find the data points that matter, so she argues for visualisation that shows the data next to its enrichment (metadata, annotations, predictions), fast filtering and sorting, and then an obvious next step: send the subset to annotation, or download it to retrain.&lt;/p&gt;
+&lt;h2&gt;Experiments are a communication problem&lt;/h2&gt;
+&lt;p&gt;Experiment tracking is the most mature part of the stack, she says, so the gap is not the hyperparameter table. It is the meeting afterwards. An engineer who believes a model is the right one still has to convince a manager, so tracking tools should produce visual outputs that non-ML stakeholders can read, ideally exportable, without the engineer walking someone through three tools.&lt;/p&gt;
+&lt;h2&gt;Deploying without filing a ticket&lt;/h2&gt;
+&lt;p&gt;For models she borrows from production software practice: a model registry as the one place where every version lives with its details, plus a deployment path ML engineers can use themselves. If a model misbehaves in production, rolling back should be fast and should not require a DevOps engineer. Even where the full process can't be self-service, engineers should be able to do most of it and understand the rest.&lt;/p&gt;
+&lt;h2&gt;Simplicity is a feature&lt;/h2&gt;
+&lt;p&gt;The closing section is the one worth stealing for any internal platform team. Goldman thinks many tools are missing simplification: so many capabilities that the core workflow gets buried. "Make sure you don't add extra abilities and features just because you think someone thinks it's cool," Noa Goldman said at Conf42 Machine Learning 2023. Her other rule: integrate tools ML engineers already love. If the team lives in pandas, pick tools that behave like pandas, so the new thing feels like home rather than homework.&lt;/p&gt;
+&lt;p&gt;The method behind all of it: think about what an ML engineer is trying to do when they wake up with a task, map that step by step, and build or buy for the flow instead of the feature list.&lt;/p&gt;
 &lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Kubernetes teams with credentials in values files who can't rewrite every service to call Vault directly. If you've never set up Vault's Kubernetes auth, the walkthrough is a clear first pass.&lt;/p&gt;
-&lt;p&gt;Related Conf42 talks:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Alex Soto on &lt;a href="https://www.conf42.com/DevSecOps_2023_Alex_Soto_kubernetes_secrets_secret"&gt;keeping Kubernetes secrets secret&lt;/a&gt; at the same event.&lt;/li&gt;
-&lt;li&gt;Alain Lompo on &lt;a href="https://www.conf42.com/Cloud_Native_2023_Alain_Lompo_managing_secrets_hashicorp_vault_kubernetes_clusters"&gt;managing secrets with HashiCorp Vault in Kubernetes clusters&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Ismael Hommani and Clement Loiselet on &lt;a href="https://www.conf42.com/DevOps_2023_Ismael_Hommani_Clement_Loiselet_flux_argocd"&gt;Flux and Argo CD&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/DevSecOps_2023_Sam_Gabrail_secrets_management_gitops_argocd_hashicorp_vault_injector"&gt;Watch Sam Gabrail's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/BLln0YLXITE"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Ten ways organisations sabotage their own DevSecOps</title>
-<link href="https://www.conf42.com/blog/devsecops2023/ten-ways-to-doom-devsecops"/>
-<id>https://www.conf42.com/blog/devsecops2023/ten-ways-to-doom-devsecops</id>
-<published>2026-12-18T00:00:00Z</published>
-<updated>2026-12-18T00:00:00Z</updated>
-<summary>Gene Gotimer (Praeses) at Conf42 DevSecOps 2023 on ten organisational habits that doom a DevSecOps adoption, and the fix for each</summary>
-<content type="html">&lt;p&gt;DevSecOps transformations rarely die because of tooling. They die because the organisation gets in its own way. Gene Gotimer, DevOps Engineer at government contractor Praeses, has been through enough transformations to count the ways, and at Conf42 DevSecOps 2023 he listed ten habits that virtually guarantee failure from the start, each with what to do instead.&lt;/p&gt;
-&lt;p&gt;It's a quick, dense talk with no fluff, and most viewers will recognise at least three of their own employers in it.&lt;/p&gt;
-&lt;h2&gt;Dooms one to three: fake speed&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;Slow onboarding.&lt;/strong&gt; If it takes days, weeks or months before a new hire contributes, it bores them, sets a slow pace and tells them how little you thought about their arrival. Have the laptop ready, the tools installed and the permissions granted, then pair, mob or ensemble with them, and practise that ahead of time.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;The pretend cloud.&lt;/strong&gt; Running your data centre in the cloud is not using the cloud. Of NIST's five essential characteristics, the one Gotimer sees missing most often is on-demand self-service. Put cloud resources behind a long ticketing and approval process, and executives get frustrated that the cloud didn't make anything faster, while the organisation is the thing stopping it.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Pretend agile.&lt;/strong&gt; A top-down, standardised process is not agile, which is driven by self-organising teams. His line about it lands: "But you say we have a stand up for an hour every day." The sign you aren't agile is status meetings, status reports, status roll-ups and monthly summaries of all of them. Invite stakeholders to stand-ups or reviews instead.&lt;/p&gt;
-&lt;h2&gt;Doom four: the change control board&lt;/h2&gt;
-&lt;p&gt;"Every production change must be approved by a group that has no idea what we do," Gene Gotimer said at Conf42 DevSecOps 2023, describing the change advisory board. You can't release several times a day if approval comes from a group that meets several times a month, and he cites the DORA research finding that such boards increase risk rather than reduce it.&lt;/p&gt;
-&lt;p&gt;The replacement is evidence. Show a disciplined process: pull request approvals, quality gates, least privilege, and infrastructure as code with immutable infrastructure, so it is always clear what is going to production.&lt;/p&gt;
-&lt;h2&gt;Dooms five to eight: culture&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;Afraid to fail.&lt;/strong&gt; No failure means no learning. Protect psychological safety aggressively and ruthlessly, aim for a generative culture in Westrum's sense, constrain the blast radius of experiments, and be loud and public about what you learned, good or bad.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Unchanging culture.&lt;/strong&gt; DevSecOps is a culture, not a set of tools, and it can't stop at the team boundary. Evangelise to other teams so they want what you have, and find a champion who keeps you out of trouble for doing things differently. His slide quote: "If you don't manage your culture, your culture will manage you."&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Unchanging policies.&lt;/strong&gt; Existing policies were usually written for monthly or yearly changes. Find out why a policy exists, then use automation to generate evidence that you meet its intent, instead of following it blindly or quietly ignoring it.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Too many decision makers.&lt;/strong&gt; If many people are responsible for a decision, nobody is. Gotimer reaches for the Office Space scene with eight bosses, and notes this usually traces back to fear of failure. Find a champion and highlight early wins so someone wants to take the credit.&lt;/p&gt;
-&lt;h2&gt;Dooms nine and ten: numbers and hope&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;Too many metrics.&lt;/strong&gt; Quoting Goodhart, a measure that becomes a target stops being a good measure. Too many metrics turn management into whack-a-mole. Pick one target metric, improve it, add process to protect it, then pick the next.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Unrealistic expectations.&lt;/strong&gt; DevOps won't make problems vanish; it usually shines a light on them. You will need more discipline, not less, and you will fail more often, not less. Set realistic expectations and people can see steady progress.&lt;/p&gt;
-&lt;h2&gt;Who should watch?&lt;/h2&gt;
-&lt;p&gt;Engineering managers, transformation leads and the engineers who keep explaining to them why the new pipeline didn't fix everything. It pairs well with any talk on tools, as the reason those tools stall.&lt;/p&gt;
+&lt;p&gt;Platform and MLOps teams building internal tooling, and anyone choosing an ML platform for a team. Expect principles and a product mindset rather than demos or code. Hardcore infrastructure engineers looking for architecture details can skip it.&lt;/p&gt;
 &lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Tanya Janca on &lt;a href="https://www.conf42.com/DevSecOps_2023_Tanya_Janca_more_than_pipelines"&gt;DevSecOps being more than pipelines&lt;/a&gt;, also at Conf42 DevSecOps 2023.&lt;/li&gt;
-&lt;li&gt;Grzegorz Sztandera on &lt;a href="https://www.conf42.com/DevSecOps_2023_Grzegorz_Sztandera_devopssup_extended_devops_one_team"&gt;DevOpsSup, an extended DevOps approach in one competency-diverse team&lt;/a&gt;, same event.&lt;/li&gt;
-&lt;li&gt;Christopher Harrison on &lt;a href="https://www.conf42.com/DevOps_2023_Christopher_Harrison_change_culture__not_just_tools"&gt;changing culture, not just tools&lt;/a&gt; at Conf42 DevOps 2023.&lt;/li&gt;
+&lt;li&gt;Alejandro Cantos gives an &lt;a href="https://www.conf42.com/Machine_Learning_2023_Alejandro_Cantos_introduction_mlops_edge"&gt;introduction to MLOps at the edge&lt;/a&gt; at the same event.&lt;/li&gt;
+&lt;li&gt;Tomas Fernandez on &lt;a href="https://www.conf42.com/Machine_Learning_2024_Tomas_Fernandez_mlops_jupyter_production"&gt;taking Jupyter work to production with MLOps&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Wojtek Kuberski on &lt;a href="https://www.conf42.com/Machine_Learning_2022_Wojtek_Kuberski_detect_silent_failures_ml_models"&gt;detecting silent failures in ML models&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/DevSecOps_2023_Gene_Gotimer_doom_devsecops"&gt;Watch Gene Gotimer's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/EkF-wapfsY0"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href="https://www.conf42.com/Machine_Learning_2023_Noa_Goldman_hitchhiker_guide_mlops_experience"&gt;Watch Noa Goldman's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/BAfR1Mx5DPs"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Writing is 20% of a technical writer's job, and that's the safe part</title>
-<link href="https://www.conf42.com/blog/devsecops2023/technical-writing-survives-ai"/>
-<id>https://www.conf42.com/blog/devsecops2023/technical-writing-survives-ai</id>
-<published>2026-12-18T00:00:00Z</published>
-<updated>2026-12-18T00:00:00Z</updated>
-<summary>Tomas Fernandez (Semaphore) at Conf42 DevSecOps 2023 on why technical writing stays a worthy career next to LLMs, and how to use them</summary>
-<content type="html">&lt;p&gt;Forrester's 2023 forecast put technical writers in the corner of the chart nobody wants to be in: high exposure to generative AI. Tomas Fernandez, Technical Writer at Semaphore, answered the obvious question at Conf42 DevSecOps 2023 with a short yes and a long "it depends". Writing is the part of the job language models can do; the other 80% is interviewing people, and that is where the career lives.&lt;/p&gt;
-&lt;p&gt;It is a short, opinionated talk built on five reasons, and it comes from someone who writes blogs, video content and ebooks for a living.&lt;/p&gt;
-&lt;h2&gt;Why is this leap different?&lt;/h2&gt;
-&lt;p&gt;Fernandez doesn't hand-wave the threat. Every technological leap had people crying about lost jobs, and sometimes they were right (there are no typesetters left), but new technology usually made more jobs than it destroyed. Language models are a different class of thing, he argues, because they produce text at scale and feel like they can think. There are already products that take code and output documentation, and Synthesia that can deliver a talk with a virtual avatar.&lt;/p&gt;
-&lt;h2&gt;Five reasons not to panic (too much)&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;1. The hype cycle.&lt;/strong&gt; Crypto has been through it; language models are just starting. In the early phase, the press prints the most extreme outcomes because fear sells.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;2. AI already failed to replace writers in a high-stakes business.&lt;/strong&gt; The 2023 Writers Guild of America strike ended with Hollywood settling with the guild. Back in tech, he points out that Google's State of DevOps 2023 report had AI as the lowest contributor to team performance.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;3. The limits are real.&lt;/strong&gt; Models trained on internet text inherit its misinformation, clutter and verbosity. Some companies can't use them at all for privacy or compliance reasons. Add context size limits and model updates shipped without notice.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;4. You can adapt.&lt;/strong&gt; This is the practical core (see below).&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;5. Writing is 20% of the job.&lt;/strong&gt; "You have to interview people, you have to talk to SMEs, to developers, to product managers," Tomas Fernandez said at Conf42 DevSecOps 2023. You have to put yourself in the users' shoes and prioritise information, which models struggle with.&lt;/p&gt;
-&lt;h2&gt;The uncanny valley of generated text&lt;/h2&gt;
-&lt;p&gt;The biggest problem with AI text, in his view, is not hallucination. It is the uncanny valley, the aversion people feel towards things that try to look human and nearly make it. He shows it with roboticist Hiroshi Ishiguro and his robot twin, then argues text has the same problem in a quieter form. Read enough unedited model output and you notice nobody is at the wheel, and there is no "I-ness" in it. For documentation that sounds minor, until you remember the reader has to trust it.&lt;/p&gt;
-&lt;h2&gt;Cyborg, director or Swiss army writer?&lt;/h2&gt;
-&lt;p&gt;His adoption spectrum is the most reusable idea in the talk. At one end, the cyborg publishes raw model output, usually under pressure to ship volume, and it shows: inaccurate, too long, slow to reach the point. At the other end, the classical writer can't or won't use AI, often for compliance reasons.&lt;/p&gt;
-&lt;p&gt;The middle has two roles:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;The director&lt;/strong&gt; prompts paragraph by paragraph, rewrites, goes back and forth, and keeps the big picture coherent, like a film director coaching actors.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;The Swiss army writer&lt;/strong&gt; (his own camp) uses the model where it beats him: outlining, writer's block, research, summarising, translation, editing, brainstorming, while still writing half or more of the text by hand.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;The middle is where he wants writers to be, so they don't become over-dependent and don't lose their skills. His bar for worrying is clear: until a model can sit down with a developer and ask the right questions, writers are safe.&lt;/p&gt;
-&lt;h2&gt;Who should watch?&lt;/h2&gt;
-&lt;p&gt;Technical writers, developer advocates and anyone who owns docs and has been asked whether a model could just do it. It is a short talk with no demo; the adoption spectrum is worth stealing for your own team discussion.&lt;/p&gt;
+<title>LLMs reason better when you stop asking them to do arithmetic</title>
+<link href="https://www.conf42.com/blog/ml2023/llm-reasoning-prompting-to-tools"/>
+<id>https://www.conf42.com/blog/ml2023/llm-reasoning-prompting-to-tools</id>
+<published>2026-12-19T00:00:00Z</published>
+<updated>2026-12-19T00:00:00Z</updated>
+<summary>Logesh Kumar Umapathi (Saama Technologies) at Conf42 Machine Learning 2023 on eliciting LLM reasoning with prompting, fine-tuning, iteration and tools</summary>
+<content type="html">&lt;p&gt;A 175-billion-parameter model can still fumble taking the last letter of three words. At Conf42 Machine Learning 2023, Logesh Kumar Umapathi, Lead ML Research Engineer at Saama Technologies, toured the research on getting reasoning out of large language models, from chain-of-thought prompting to agents that call tools. The thread running through it: play to the model's strengths and hand its weaknesses to something else.&lt;/p&gt;
+&lt;p&gt;It is a literature review of roughly a dozen papers, delivered as a guided reading list. Umapathi works on biomedical NLP and code generation and maintains mutate, an open source package for synthesizing data with LLMs.&lt;/p&gt;
+&lt;h2&gt;Why does reasoning need eliciting at all?&lt;/h2&gt;
+&lt;p&gt;He opens with a small ChatGPT experiment: asked to concatenate the last letters of a short list of words in one go, the model got the letters wrong. Broken into three questions (what are the words, what are their last letters, now join them), it got every step right. His explanation is that these models are trained for completion, not reasoning: "It still has the tendency to do text completion."&lt;/p&gt;
+&lt;p&gt;Reasoning in the literature is measured in three buckets: mathematical (GSM8K, SVAMP, AQuA, MAWPS), commonsense (ARC, CSQA, StrategyQA, with questions like whether Aristotle would have used a keyboard) and symbolic (last-letter concatenation and coin flips from Wei et al.). In the GPT-4 technical report he cites, the state of the art on GSM8K and ARC sat at 96% and 92%.&lt;/p&gt;
+&lt;h2&gt;Prompting the model to show its work&lt;/h2&gt;
+&lt;p&gt;Chain-of-thought prompting (Wei et al., 2022) gives few-shot examples that spell out intermediate steps, and the model imitates them. Self-consistency (Wang et al., 2022) samples several reasoning paths instead of one greedy answer and takes the majority vote.&lt;/p&gt;
+&lt;p&gt;The paper that gives this post its title is PAL, program-aided language models (Gao et al., 2023). Chain of thought still leaves the arithmetic to the LLM, and as Logesh Kumar Umapathi said at Conf42 Machine Learning 2023, "So we all know that llms lack even simple arithmetic abilities." PAL has the model write the solution as a Python program and lets the interpreter compute the answer, which beat chain of thought across the math benchmarks. Plan-and-Solve prompting (Wang et al., 2023) fixes zero-shot chain of thought by asking the model to first devise a plan, then carry it out step by step.&lt;/p&gt;
+&lt;h2&gt;Teaching smaller models to reason&lt;/h2&gt;
+&lt;p&gt;The fine-tuning section covers models that learn from their own correct answers. Ni et al. (2023) fine-tune GPT-Neo 2.7B on self-sampled solutions that match the gold answer, plus partially correct ones whose intermediate steps match. STaR (Zelikman et al., 2022) bootstraps rationales and, when the answer is wrong, hints the correct answer so the model writes a rationale for it; GPT-J's few-shot-then-fine-tuned score went from 5.8 to 10.7. Fu et al. (2023) distil chain-of-thought steps from GPT-3 into T5 and Flan-T5 models, and Distilling Step-by-Step (Hsieh et al.) trains small models on labels and rationales as separate tasks, letting them beat few-shot results from a 540-billion-parameter model.&lt;/p&gt;
+&lt;h2&gt;Solving it in rounds, then with tools&lt;/h2&gt;
+&lt;p&gt;Least-to-most prompting (Zhou et al., 2022) first asks for sub-questions, then answers them in sequence. Plan, Eliminate, and Track (Wu et al., 2023) splits an embodied agent into planner, eliminator, actor and tracker modules, which he compares to Auto-GPT and BabyAGI. Describe, Explain, Plan and Select (Wang et al., 2023) plays Minecraft with an explainer that diagnoses failed plans before replanning.&lt;/p&gt;
+&lt;p&gt;Tool use closes the talk. ReAct (Yao et al., 2023) interleaves thoughts, actions such as a Wikipedia search and observations until the model emits finish. Chameleon (Lu et al., 2023) has the LLM compose a sequence of tools, such as a text detector, knowledge retrieval, a table verbalizer, a Python program and a verifier, for science and tabular math questions.&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Engineers building on LLMs who want the research lineage behind today's agent frameworks in one sitting. It is from April 2023, so it predates much of what came next, but the papers it covers are still the foundation. Bring a notebook for the citations.&lt;/p&gt;
 &lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Susie Su on &lt;a href="https://www.conf42.com/DevSecOps_2023_Susie_Su_revolution_iot_workforce"&gt;what AI can and can't take from DevOps roles&lt;/a&gt;, also at Conf42 DevSecOps 2023.&lt;/li&gt;
-&lt;li&gt;Rich Niemiec's &lt;a href="https://www.conf42.com/DevSecOps_2023_Rich_Niemiec_ai_machine_learning_101"&gt;AI and machine learning 101&lt;/a&gt;, same event.&lt;/li&gt;
-&lt;li&gt;Aleksandra Drobnjak on &lt;a href="https://www.conf42.com/Machine_Learning_2026_Aleksandra_Drobnjak_documentation_artifacts_beginners"&gt;documentation artifacts for beginners&lt;/a&gt; at Conf42 Machine Learning 2026.&lt;/li&gt;
+&lt;li&gt;Ricardo Covo on &lt;a href="https://www.conf42.com/Machine_Learning_2024_Ricardo_Covo_unlocking_llm_potential"&gt;getting more out of LLMs&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Aditi Godbole on &lt;a href="https://www.conf42.com/Prompt_Engineering_2024_Aditi_Godbole_promptengineering_challenges_bestpractices"&gt;prompt engineering challenges and best practices&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Jonathan Harel on &lt;a href="https://www.conf42.com/Machine_Learning_2024_Jonathan_Harel_rise_ai_agents"&gt;the rise of AI agents&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/DevSecOps_2023_Tomas_Fernandez_technical_writing_ai_career_path"&gt;Watch Tomas Fernandez's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/miBgmjh_9TI"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href="https://www.conf42.com/Machine_Learning_2023_Logesh_Kumar_Umapathi_reasoning_planning_abilities_language_models"&gt;Watch Logesh Kumar Umapathi's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/1K6M7o7FTy4"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Security is six jobs, and most of them aren't hacking</title>
-<link href="https://www.conf42.com/blog/devsecops2023/security-is-six-domains-not-hacking"/>
-<id>https://www.conf42.com/blog/devsecops2023/security-is-six-domains-not-hacking</id>
-<published>2026-12-18T00:00:00Z</published>
-<updated>2026-12-18T00:00:00Z</updated>
-<summary>Michal Davidson (Dell Technologies) at Conf42 DevSecOps 2023 on splitting security into domains for careers, hiring, diversity and holistic design</summary>
-<content type="html">&lt;p&gt;Michal Davidson, Software and Security Architect at Dell Technologies, argued at Conf42 DevSecOps 2023 that "security" is too broad a word to build a career, a job ad or a secure system around. Split it into domains (compliance, network security, monitoring, cryptography, security architecture and hacking), she says, and you get clearer career paths, better hiring, and fewer systems with one door bolted shut and a window wide open.&lt;/p&gt;
-&lt;p&gt;Davidson leads public cloud security for Dell's PowerFlex software-defined storage, lectures on cyber security, and started her career as a developer who knew nothing about security. That background drives the talk.&lt;/p&gt;
-&lt;h2&gt;Why does the single blob hurt?&lt;/h2&gt;
-&lt;p&gt;Her first motivation is diversity. Fewer women work in security than in tech overall, and she thinks part of the reason is the image of the security expert as a hacker: the teenager in a basement who types for two minutes and is inside the bank. If that's the bar, plenty of capable people decide the field isn't for them. Her counter, which is the talk's thesis: "it is possible to become a security expert without necessarily knowing hacking," Davidson said at Conf42 DevSecOps 2023.&lt;/p&gt;
-&lt;p&gt;The second is hiring. Listings for "security engineer" or "security architect" share a title and describe entirely different skills. Naming the domain says what you actually need. The third is engineering: if a customer asks for federal compliance and all attention goes there, you get the padlocked door next to the open window. Holistic security means walking around the house and checking every domain.&lt;/p&gt;
-&lt;p&gt;She's explicit that her six are one way to cut it. Use five or ten if you like; the point is to cut it.&lt;/p&gt;
-&lt;h2&gt;What are the domains?&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;Compliance.&lt;/strong&gt; FedRAMP, the US executive order, SOC 2/3, ISO 27001, DISA STIG, HIPAA, PCI DSS, GDPR. These are third-party standards, so they must be generic, which makes them process-heavy and unable to capture your system's specifics. Compliance usually makes a system more secure. It does not make it secure.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Network security.&lt;/strong&gt; Classically perimeter, authentication (who?) and authorisation (what?). Cloud and zero trust added a constant third question: why is this identity doing this now? IAM, SSO and MFA now sit at the centre; data centre networks became VPCs and firewalls became security groups. Her caution: mutual TLS with the latest protocol is worthless if the private key behind the certificate can be stolen.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Monitoring.&lt;/strong&gt; Anomaly detection, IDS and IPS, and much of what gets sold as cloud security (CNAPP, CSPM, CWPP). Unusually, the experts here often come from data science and machine learning, not security, which makes it a natural entry point for those backgrounds.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Cryptography.&lt;/strong&gt; Her own way in, via smart cards. The maths behind it is accessible, and she recommends everyone in security learn the basics: symmetric vs asymmetric, encryption vs signing. Protocols like TLS make far more sense after that. Inside it sit embedded security (secure boot, trusted execution environments on phones under bring-your-own-device) and cryptanalysis, the fun cat-and-mouse part.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Security architecture.&lt;/strong&gt; Security reviews and threat modelling, which she urges you to do as early as possible: a review at the end produces a list that gets postponed to the next release, while the same effort at the start changes the design. It also means designing security products from building blocks, and never rolling your own crypto.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Hacking.&lt;/strong&gt; White-hat hacking, pen testing and reverse engineering. When she studied reverse engineering with tools like IDA and OllyDbg, the lesson was patience. She compares it to Sherlock piecing a shredded letter together: the film shows two minutes, the real job takes a week. The two-minute hack you see usually runs on someone else's long work.&lt;/p&gt;
+<title>A heart failure classifier in a Colab notebook, step by step</title>
+<link href="https://www.conf42.com/blog/ml2023/heart-failure-neural-network-colab"/>
+<id>https://www.conf42.com/blog/ml2023/heart-failure-neural-network-colab</id>
+<published>2026-12-19T00:00:00Z</published>
+<updated>2026-12-19T00:00:00Z</updated>
+<summary>Yogesh Seenichamy (State Farm) at Conf42 Machine Learning 2023 on building a Keras neural network that predicts heart disease from patient records</summary>
+<content type="html">&lt;p&gt;Heart disease causes one in five deaths in the United States, and the traditional ways of spotting heart failure early, clinical assessment, imaging and biomarkers, are slow, costly or not specific enough. At Conf42 Machine Learning 2023, Yogesh Seenichamy (State Farm) built a small neural network in Google Colab that predicts heart disease from routine patient data and reached about 79% accuracy in a handful of lines.&lt;/p&gt;
+&lt;p&gt;It is a beginner's walkthrough, and an honest one: he says plainly which choices were arbitrary and where a real project would go further.&lt;/p&gt;
+&lt;h2&gt;What problem is the model for?&lt;/h2&gt;
+&lt;p&gt;His numbers frame the stakes: one in five US deaths caused by heart disease, roughly 655,000 a year, and an average cost of $30,000 to treat heart failure. Clinical assessment relies on a doctor's reading of symptoms, history and an exam, which can lead to inconsistent diagnoses; imaging such as CT and MRI is expensive; biomarkers are not specific enough. Delays in diagnosis lead to worse outcomes. Machine learning, he argues, can spot patterns across many records that a single assessment misses, and published work already finds ML more accurate than traditional models for this.&lt;/p&gt;
+&lt;h2&gt;What data does it use?&lt;/h2&gt;
+&lt;p&gt;The dataset is the Kaggle heart failure prediction set, which combines records from several hospitals in the UCI Machine Learning Repository into one larger table, giving him more rows than any single source. Each row is a patient: numeric fields such as age, resting blood pressure, cholesterol and maximum heart rate, categorical ones such as sex, chest pain type, resting ECG result and ST slope, and a heart disease label of 0 or 1.&lt;/p&gt;
+&lt;h2&gt;How is the network built?&lt;/h2&gt;
+&lt;p&gt;Preprocessing is the classic sequence. Neural networks want numbers, so categorical columns get one-hot encoded: the chest pain column becomes one column per type, with a 1 in the matching one. Inputs are everything but the label. Scikit-learn's &lt;code&gt;train_test_split&lt;/code&gt; holds out 20% for testing (around 800 training rows and 200 test rows by his estimate), and a &lt;code&gt;StandardScaler&lt;/code&gt; keeps the inputs small.&lt;/p&gt;
+&lt;p&gt;The model is a Keras &lt;code&gt;Sequential&lt;/code&gt;: an input layer sized to the features, two hidden layers of 16 neurons with ReLU, and one sigmoid output neuron that reads as the probability of heart disease. He compiles with the Adam optimiser and an accuracy metric, then trains for 100 epochs with a 33% validation split. Predictions above 0.5 count as heart disease.&lt;/p&gt;
+&lt;p&gt;Yogesh Seenichamy said at Conf42 Machine Learning 2023 that "we got an accuracy of around 79%, which isn't too bad considering how few lines of code this really is." He is upfront that the architecture was not tuned: "to be honest, a lot of the choices are arbitrary." Trying different layer sizes and settings is the obvious next step.&lt;/p&gt;
+&lt;h2&gt;From notebook to something people can use&lt;/h2&gt;
+&lt;p&gt;The last step is deployment: host the trained model behind a simple web form where someone enters their age, blood pressure and the other fields and gets a prediction back. He built one while comparing models. The Colab notebook is linked from his slides.&lt;/p&gt;
 &lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Engineers curious about moving into security who don't see themselves as hackers, and managers writing security job descriptions. She ends with free starting points: the Cryptography and Software Security courses on Coursera, Cybrary for pen testing, and the Medium blogs of Taimur Ijlal (Cloud Security Guy) and Prof. Bill Buchanan.&lt;/p&gt;
-&lt;p&gt;Related Conf42 talks:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Tanya Janca on &lt;a href="https://www.conf42.com/DevSecOps_2023_Tanya_Janca_more_than_pipelines"&gt;DevSecOps being more than pipelines&lt;/a&gt; at the same event.&lt;/li&gt;
-&lt;li&gt;Jagdsh Chand on &lt;a href="https://www.conf42.com/DevSecOps_2023_Jagdsh_Chand_iterative_threat_modelling_agile_development"&gt;iterative threat modelling in agile development&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Gordon Rudd on &lt;a href="https://www.conf42.com/Golang_2021_Gordon_Rudd_306090dayplan_careerdevelopment_ciso_career_mapping_ciocareermapping_cyberse"&gt;cyber security career mapping&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/DevSecOps_2023_Michal_Davidson_cybersecurity_security_domains"&gt;Watch Michal Davidson's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/5v35b-JrVxM"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Your code shipped. Do you know if it even ran?</title>
-<link href="https://www.conf42.com/blog/devsecops2023/opentelemetry-feedback-loop-in-the-ide"/>
-<id>https://www.conf42.com/blog/devsecops2023/opentelemetry-feedback-loop-in-the-ide</id>
-<published>2026-12-18T00:00:00Z</published>
-<updated>2026-12-18T00:00:00Z</updated>
-<summary>Roni Dover (Digma) at Conf42 DevSecOps 2023 on continuous feedback, using OpenTelemetry traces in dev to catch N+1 queries and scaling problems</summary>
-<content type="html">&lt;p&gt;Roni Dover, Co-Founder and CTO of Digma, argued at Conf42 DevSecOps 2023 that the DevOps loop has a hole in the middle: continuous feedback from running code back to the developer. His fix is to switch on OpenTelemetry during development, read the traces while you code, and let tooling surface the problems instead of waiting for production to do it.&lt;/p&gt;
-&lt;p&gt;He's been a developer for over 25 years. The talk is half argument, half demo in a modified Spring PetClinic, and everything in it is open source or free. The last part shows Digma, his own free IntelliJ plugin, so expect some product.&lt;/p&gt;
-&lt;h2&gt;What do developers actually know about their code?&lt;/h2&gt;
-&lt;p&gt;Dover's first story sets the bar low on purpose. A developer refactored a data access layer, got it reviewed, wrote tests, shipped it, and a month later the team found it had never run because of a bad if statement. Asked why he hadn't checked, the developer answered: how?&lt;/p&gt;
-&lt;p&gt;"So in the spectrum of what do I know about my code? Sometimes it doesn't go even beyond do I know whether my code runs?" Dover said at Conf42 DevSecOps 2023.&lt;/p&gt;
-&lt;p&gt;The second story is the opposite: a strong engineer who printed per-iteration timings of a batch job to the console and watched the numbers scroll past like the Matrix, spotting regressions by feel. Dover doesn't recommend the spam, but he admires the ownership. Debuggers show one instant, tests give pass or fail, and APM dashboards grew up serving SREs, so developers get very little feedback in between. One VP of engineering told him his engineers thought the team's observability dashboards were screenshots.&lt;/p&gt;
-&lt;h2&gt;Why OpenTelemetry changes the economics&lt;/h2&gt;
-&lt;p&gt;OpenTelemetry merged OpenCensus and OpenTracing and, in Dover's words, is evolutionary rather than revolutionary. What's new is that everybody agrees on it, so Spring, FastAPI, ASP.NET, Kafka, RabbitMQ, Postgres and MongoDB libraries already emit it. In Java you attach the agent with an environment variable, no code changes, and you trade too little data for too much, which he calls the easier problem.&lt;/p&gt;
-&lt;p&gt;He focuses on tracing: a trace is the anatomy of a request, made of spans for each step.&lt;/p&gt;
-&lt;h2&gt;What did the traces find in a feature that passed its tests?&lt;/h2&gt;
-&lt;p&gt;He added a vaccinations feature to PetClinic, with an external mock API, a new table, Testcontainers integration tests and a code review. By the usual standards it was done. Then Jaeger showed what adding one pet really did:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;256 and 164 spans for single requests.&lt;/li&gt;
-&lt;li&gt;A classic N+1 select pattern from lazy-loaded ORM relationships around visits and types.&lt;/li&gt;
-&lt;li&gt;A pile of background HTTP calls from a leaky abstraction: touching the vaccine record silently called the external service.&lt;/li&gt;
-&lt;li&gt;Queries fired during view rendering, the open-session-in-view anti-pattern.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;All of it visible in a single trace, without changing the code. His team then had the tools and still didn't use them: one developer found too many issues that weren't his, another found nothing twice and stopped looking. Manual trace review behaves like manual testing did before CI, a chore nobody volunteers for.&lt;/p&gt;
-&lt;h2&gt;Making the feedback continuous&lt;/h2&gt;
-&lt;p&gt;His conclusion is that analysis has to be automatic, the way tests became continuous. In the demo, Digma reads the same OpenTelemetry data in the IDE and flags excessive HTTP calls, the N+1 query with its affected endpoints, 133 ms of DB queries hiding behind more than 7 seconds of asynchronous HTTP client time, and, from CI performance-test traces, a scaling issue: a roughly 3-second degradation per execution at about 31 concurrent calls, traced to an external owner-validation function.&lt;/p&gt;
-&lt;p&gt;He also points to continuousfeedback.org, his collection of OpenTelemetry setup guides, an open-source stack and a draft continuous feedback manifesto.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Backend developers who have OpenTelemetry in production but never open a trace locally, and team leads wondering why code review and green tests still let N+1 queries through. Java folks will get the most from the demo.&lt;/p&gt;
-&lt;p&gt;Related Conf42 talks:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Siddhartha Khare on &lt;a href="https://www.conf42.com/DevSecOps_2023_Siddhartha_Khare_opentelemetry_path_observability"&gt;OpenTelemetry's path to the future of observability&lt;/a&gt; at the same event.&lt;/li&gt;
-&lt;li&gt;Nicolas Frankel on &lt;a href="https://www.conf42.com/DevOps_2023_Nicolas_Frankel_opentelemetry_tracing"&gt;OpenTelemetry tracing&lt;/a&gt; at Conf42 DevOps 2023.&lt;/li&gt;
-&lt;li&gt;Dave McAllister on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Dave_McAllister_opentelemetry_production_apps"&gt;OpenTelemetry for production apps&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/DevSecOps_2023_Roni_Dover_opentelemetry_code_prod"&gt;Watch Roni Dover's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/cHNmUU4bjYU"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>OpenTelemetry's collector is where the savings live</title>
-<link href="https://www.conf42.com/blog/devsecops2023/opentelemetry-collector-tail-sampling-primer"/>
-<id>https://www.conf42.com/blog/devsecops2023/opentelemetry-collector-tail-sampling-primer</id>
-<published>2026-12-18T00:00:00Z</published>
-<updated>2026-12-18T00:00:00Z</updated>
-<summary>Siddhartha Khare (New Relic) at Conf42 DevSecOps 2023 on OpenTelemetry basics, the collector, tail-based sampling and who is adopting it</summary>
-<content type="html">&lt;p&gt;Siddhartha Khare, Technical Account Manager at New Relic, gave Conf42 DevSecOps 2023 a compact primer on OpenTelemetry: what it standardises, how instrumentation works, and why the collector, with tail-based sampling, is the piece that turns telemetry from a cost into something you can afford to keep.&lt;/p&gt;
-&lt;p&gt;It's an introductory talk, about 15 minutes, and it says so. If you have never configured an OTel pipeline, it's a good first stop. If you run one, the sampling section is the part to watch.&lt;/p&gt;
-&lt;h2&gt;Why does anyone need a standard?&lt;/h2&gt;
-&lt;p&gt;He opens with a number: companies typically use four to six tools to collect telemetry. Monitoring tells you red or green, up or down; observability, built on metrics, logs and traces, lets you understand the internal state of a system from its outputs. He walks through who uses it: developers to debug and find bottlenecks, DevOps and SREs for health and reliability, product managers to see how users actually interact with features.&lt;/p&gt;
-&lt;p&gt;OpenTelemetry, then a CNCF incubating project, came from merging OpenCensus and OpenTracing. If you've used Jaeger or Zipkin, he notes, you've already tasted the OpenTracing side. He credits its rise to four traits: ubiquity across languages, vendor neutrality, interoperable SDKs built on the same specification, and configurability. He cites Gartner's prediction that by 2025, 70% of cloud-native application monitoring would use open source instrumentation, and CNCF activity data placing OpenTelemetry second only to Kubernetes.&lt;/p&gt;
-&lt;h2&gt;Start automatic, then add context&lt;/h2&gt;
-&lt;p&gt;The building blocks are semantic conventions for common operations like HTTP calls and database queries, APIs and SDKs per signal, automatic instrumentation, and OTLP, the protocol that ships data to whichever backend you choose. His advice for teams starting out is automatic instrumentation first, since it takes far fewer lines than manual spans.&lt;/p&gt;
-&lt;p&gt;His closing caution is the line to keep. "Only collecting the telemetry data is not useful. The instrumentation should be including the contextual data to make more sense," Khare said at Conf42 DevSecOps 2023.&lt;/p&gt;
-&lt;h2&gt;What does the collector actually do?&lt;/h2&gt;
-&lt;p&gt;The collector runs as a standalone process and gives you one place to receive, process and export telemetry. It is built from three component types: receivers, processors and exporters, and the contrib repository already has many of each. Processors do the useful work: filtering, batching, adding attributes. It can also scrape infrastructure metrics, and his example pulls CPU, memory and network data from a host. Prometheus and Grafana integration was still experimental at the time.&lt;/p&gt;
-&lt;h2&gt;Head, tail or probabilistic sampling?&lt;/h2&gt;
-&lt;p&gt;Head-based sampling decides at the root span, before anything interesting has happened. Tail-based sampling waits, groups spans by trace ID, checks error status and duration, and forwards only the high-value traces. His demo config keeps only traces slower than 5,000 milliseconds, and the throughput and ingestion graphs drop the moment that policy kicks in, which in a metered backend means real money. Probabilistic sampling, keeping a fixed percentage, rounds out the options.&lt;/p&gt;
-&lt;p&gt;Exports in the demo go to Zipkin, Prometheus and New Relic's OTLP endpoint, the vendor-neutral promise in practice.&lt;/p&gt;
-&lt;h2&gt;Who is adopting it?&lt;/h2&gt;
-&lt;p&gt;His case study is Skyscanner, which paired open standards with observability and retired 12 internal and external systems, cut about 15 minutes from each merge request in its mobile build pipeline, and could build SLOs from any metric or event, back end or front end. He also lists AWS's distro (ADOT, usable as a Lambda layer), native support in .NET and on Azure, and Next.js shipping OpenTelemetry export out of the box.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Engineers about to pick an observability stack, and anyone whose tracing bill grows faster than their traffic. The tail-sampling config alone is worth the quarter hour.&lt;/p&gt;
-&lt;p&gt;Related Conf42 talks:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Roni Dover on &lt;a href="https://www.conf42.com/DevSecOps_2023_Roni_Dover_opentelemetry_code_prod"&gt;using OpenTelemetry while you code&lt;/a&gt; at the same event.&lt;/li&gt;
-&lt;li&gt;Nočnica Mellifera on &lt;a href="https://www.conf42.com/DevOps_2023_Nocnica_Mellifera_open_source_observability_opentelemetry"&gt;open source observability with OpenTelemetry&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Shubham Srivastava on &lt;a href="https://www.conf42.com/DevOps_2023_Shubham_Srivastava_observability_microservices_open_source"&gt;observability for microservices with open source&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/DevSecOps_2023_Siddhartha_Khare_opentelemetry_path_observability"&gt;Watch Siddhartha Khare's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/oN5SkGPmMwc"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Machine learning 101 starts with the business problem, not the model</title>
-<link href="https://www.conf42.com/blog/devsecops2023/ml-101-start-with-business-problem"/>
-<id>https://www.conf42.com/blog/devsecops2023/ml-101-start-with-business-problem</id>
-<published>2026-12-18T00:00:00Z</published>
-<updated>2026-12-18T00:00:00Z</updated>
-<summary>Rich Niemiec (Viscosity North America) at Conf42 DevSecOps 2023 on picking ML algorithms by business problem, from decision trees to RAG on Oracle</summary>
-<content type="html">&lt;p&gt;Most ML projects fail at the first question, not the last: nobody wrote down what they were trying to solve. Rich Niemiec, Chief Innovation Officer at Viscosity North America, spent his Conf42 DevSecOps 2023 talk on exactly that order of operations: business problem first, then the function, then the algorithm. The algorithms, explained in plain English, turn out to be the easy part.&lt;/p&gt;
-&lt;p&gt;Be clear about scope: this is a 101, and his abstract says outright that it is not for the experts. It is also a database person's tour, heavy on Oracle, with Twilight Zone episodes as the running gag.&lt;/p&gt;
-&lt;h2&gt;Problem, function, algorithm&lt;/h2&gt;
-&lt;p&gt;His recipe for supervised learning is a three-step funnel. Name a specific business problem: not making more money, but finding which customers look like your best ones. Pick the function: classification, clustering, anomaly detection, regression, attribute importance, association rules, time series. Only then choose among the algorithms for that function. Train on about 60% of the data, test and score on the other 40%, compare algorithms, then run the winner against the big data.&lt;/p&gt;
-&lt;p&gt;The slides push for precise problem statements. Targeting the best customers is poorly defined; customers who spent $500 or more in the most recent 18 months is something a model can work with.&lt;/p&gt;
-&lt;h2&gt;A plain-English tour of the algorithms&lt;/h2&gt;
-&lt;p&gt;This is the bulk of the talk and the most useful part for newcomers:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Decision trees&lt;/strong&gt;: a lawyer deciding whether to take a case, weighing the win, the loss and the costs. Niemiec uses one to predict who will buy a sports-logo credit card.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Random forest&lt;/strong&gt;: many decision trees, which smooths out the curvy line and keeps the model from fitting too closely.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Neural networks&lt;/strong&gt;: show it 1,000 cats and 1,000 dogs; the math under it is decades old, and backpropagation does the tuning. With deep learning, the model finds the features itself.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Anomaly detection&lt;/strong&gt;: what sits outside the sphere. Subtle-anomaly models are used in nuclear power plants, airliners and Oracle's Exadata hardware.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Clustering&lt;/strong&gt;: k-means by distance, and Oracle's O-Cluster by density.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Principal component analysis&lt;/strong&gt;: of 80 reasons a customer buys, maybe 20 matter. His aside on eigen (Dutch or German for your very own, so you go looking for your Eigen customer) is the best mnemonic in the talk.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Association rules&lt;/strong&gt;: the a priori algorithm and the classic bread, diapers and milk market basket.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;His point is not that you should implement these. It is that the code is short. Attribute importance for "who buys insurance" is a few lines of SQL against a table, and Oracle's AutoML tried every classification algorithm and generated a Python notebook in about four minutes for work that took him days.&lt;/p&gt;
-&lt;h2&gt;The DBA is most of the ML job&lt;/h2&gt;
-&lt;p&gt;One claim stands out for this audience. Data science is about 20% of an ML project, Niemiec argued; the rest is finding the right data, cleansing it and checking it for bias, which is DBA and developer work. "So we're moving from predictive to prescriptive right now," Rich Niemiec said at Conf42 DevSecOps 2023: the CFO doesn't want last quarter's numbers, but what to do to hit next quarter's.&lt;/p&gt;
-&lt;h2&gt;From transformers to RAG&lt;/h2&gt;
-&lt;p&gt;The last third covers generative AI. He traces it to the "Attention Is All You Need" transformer paper from Google Brain and one of its authors, Aidan Gomez, who went on to start Cohere. Oracle partnered with Cohere instead of building its own LLM, and added a vector database so you can query by image or document alongside JSON, graph, spatial and relational data. On hallucinations, the answer he shows is retrieval augmented generation over a company's own protected data.&lt;/p&gt;
-&lt;p&gt;There is a handful of figures along the way: ChatGPT reached 100 million users in two months, against 70 months for Uber, 30 for Instagram and nine for TikTok. APEX, Oracle's low-code tool, has around 2 million apps with about 3,000 built a day, according to him, and now generates SQL from plain English prompts.&lt;/p&gt;
-&lt;h2&gt;Who should watch?&lt;/h2&gt;
-&lt;p&gt;Developers and DBAs who want the vocabulary of ML before their first project, and managers who need to tell classification from clustering in a meeting. If you already ship models, skip it; if you run Oracle, there is a lot here for you.&lt;/p&gt;
+&lt;p&gt;Students and developers who want to see a complete, small supervised learning project on medical data from CSV to prediction. Practitioners will know every step; the value here is the clarity. Keep in mind it is a learning exercise on a public dataset, not a validated clinical tool.&lt;/p&gt;
 &lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Tomas Fernandez on &lt;a href="https://www.conf42.com/DevSecOps_2023_Tomas_Fernandez_technical_writing_ai_career_path"&gt;technical writing in the age of AI&lt;/a&gt;, also at Conf42 DevSecOps 2023.&lt;/li&gt;
-&lt;li&gt;Anmol Agarwal's &lt;a href="https://www.conf42.com/Machine_Learning_2024_Anmol_Agarwal_beginners_guide_adversarial"&gt;beginner's guide to adversarial ML&lt;/a&gt; at Conf42 Machine Learning 2024.&lt;/li&gt;
-&lt;li&gt;Eugene Neelou on &lt;a href="https://www.conf42.com/DevSecOps_2022_Eugene_Neelou_ai_introducing_mlsecops_for_software_20"&gt;MLSecOps for Software 2.0&lt;/a&gt; at Conf42 DevSecOps 2022.&lt;/li&gt;
+&lt;li&gt;Milecia McGregor on &lt;a href="https://www.conf42.com/Machine_Learning_2021_Milecia_McGregor_Convolutional_Neural_Networks"&gt;convolutional neural networks&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Aishwarya Pai on &lt;a href="https://www.conf42.com/MLOps_2025_Aishwarya_Pai_mlops_healthcare_scaling"&gt;scaling MLOps in healthcare&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Kamal Gupta on &lt;a href="https://www.conf42.com/Golang_2025_Kamal_Gupta_healthcare_ml"&gt;machine learning for healthcare&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/DevSecOps_2023_Rich_Niemiec_ai_machine_learning_101"&gt;Watch Rich Niemiec's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/AbEoMu7piQ4"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href="https://www.conf42.com/Machine_Learning_2023_Yogesh_Seenichamy_ml_healthcare"&gt;Watch Yogesh Seenichamy's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/rcBZIm7YdHk"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>A memory champion's pie fight beats your sticky notes</title>
-<link href="https://www.conf42.com/blog/devsecops2023/memory-champion-story-method-names"/>
-<id>https://www.conf42.com/blog/devsecops2023/memory-champion-story-method-names</id>
-<published>2026-12-18T00:00:00Z</published>
-<updated>2026-12-18T00:00:00Z</updated>
-<summary>Chester Santos (ChesterSantos.com) at Conf42 DevSecOps 2023 on memory training: visualise, add senses, make it absurd, and four steps for names</summary>
-<content type="html">&lt;p&gt;Chester Santos, the 2008 USA National Memory Champion, ran an interactive memory session at Conf42 DevSecOps 2023, and it is the one talk on the schedule with no pipelines in it. His claim: with three principles and a few minutes of practice you can memorise a random 15-word list forwards and backwards, and get much better at names.&lt;/p&gt;
-&lt;p&gt;Be clear about scope. This is a soft-skills workshop, not a security talk, and it ends by pointing at his paid online memory school. It is also genuinely fun, and the techniques work while you watch.&lt;/p&gt;
-&lt;h2&gt;What are the three principles?&lt;/h2&gt;
-&lt;p&gt;Santos starts with a guided exercise: picture two politicians debating in your living room, then a pie fight between them. Then hear it, smell it, touch it, taste it. The three principles fall out of that scene.&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;&lt;strong&gt;Turn information into pictures.&lt;/strong&gt; We remember faces and forget names because we see a face but never see a name. Make the abstract thing visual: Mike becomes a microphone, Alice becomes a white rabbit.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Add senses.&lt;/strong&gt; Each extra sense brings more of the brain into the encoding, which means more connections to retrieve it by. He cites his appearance on PBS's NOVA, where he trained host David Pogue and neuroscientists explained the extra brain areas the techniques recruit.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Make it strange.&lt;/strong&gt; We remember the absurd without effort. An elephant spraying water in the room you're sitting in would stay with you for life.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;h2&gt;Does the story method work on a real list?&lt;/h2&gt;
-&lt;p&gt;The live test: monkey, iron, rope, kite, house, paper, shoe, worm, envelope, pencil, river, rock, tree, cheese, dollar. He turns it into one absurd chain (a monkey dancing with a giant iron, a rope catching the iron, a kite on the other end crashing into a paper-covered house, and so on down to a cheese tree firing dollars) and you replay the story to recall the words. Watching it, you'll probably get most of the list back, which is the uncomfortable part.&lt;/p&gt;
-&lt;p&gt;"My brain is not different from anyone else's. I've just learned powerful techniques and gone through a little bit of training," Santos said at Conf42 DevSecOps 2023.&lt;/p&gt;
-&lt;p&gt;The second exercise shows it scales past random nouns. Giant machines smash gold and silver, vehicles rise out of the metal, medicine shoots from the windows, oil explodes from the medicine: you have just memorised the UK's top five exports (machinery, precious metals, vehicles, pharmaceuticals, oil). The images are cue cards, not exact copies. That is the bit worth stealing for presentations and customer meetings, where reciting the ten key facts without notes reads as expertise.&lt;/p&gt;
-&lt;h2&gt;Why does an engineer care?&lt;/h2&gt;
-&lt;p&gt;Santos calls the problem digital dependency: people who no longer know their own phone number, ride-hail drivers who are lost when the app dies after years in the same city. Memory is use it or lose it, he argues, and the 30-to-40-year stretch of routine work after school is where most of us stop training it. His counter-examples: a Malaysian competitor in his late sixties at the World Memory Championship who had memorised an English-Chinese dictionary by page and row, and workshop attendees in their sixties and seventies outscoring professionals in their twenties.&lt;/p&gt;
-&lt;h2&gt;Four steps for names&lt;/h2&gt;
-&lt;p&gt;The section most engineers will use on Monday:&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;Repeat the name immediately when introduced.&lt;/li&gt;
-&lt;li&gt;Ask one early question that uses the name.&lt;/li&gt;
-&lt;li&gt;Connect the name to anything you already know: a famous John, a friend with the same name.&lt;/li&gt;
-&lt;li&gt;Say goodbye using the name.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;Combine that with the visual trick, anchored on something distinctive about the person's look (the microphone tangled in Mike's hair), and he reckons 80% recall of people you meet is realistic.&lt;/p&gt;
+<title>Video is static content too, and generative AI could change the format</title>
+<link href="https://www.conf42.com/blog/ml2023/generative-ai-next-content-format"/>
+<id>https://www.conf42.com/blog/ml2023/generative-ai-next-content-format</id>
+<published>2026-12-19T00:00:00Z</published>
+<updated>2026-12-19T00:00:00Z</updated>
+<summary>Gaurab Patra (Flurgo) at Conf42 Machine Learning 2023 on GANs and LLMs combining into tools for crowdsourced, interactive multimodal content</summary>
+<content type="html">&lt;p&gt;Text, images, video, and then nothing new for a long time. Gaurab Patra, co-founder of Flurgo, argued at Conf42 Machine Learning 2023 that the next mainstream content format will be interactive, and that generative AI, GANs and language models together, is what finally makes it cheap enough to create. He ends with a demo: a gamified startup idea validator assembled from generated images and GPT-4.&lt;/p&gt;
+&lt;p&gt;This is a vision talk with a founder's thesis, not a technical walkthrough. Expect broad strokes on the models and a concrete example at the end.&lt;/p&gt;
+&lt;h2&gt;Why does content need a new format?&lt;/h2&gt;
+&lt;p&gt;He opens with the attention problem. By the time his talk ends, he says, almost 10,000 hours of content will be uploaded to YouTube, almost 6 million Instagram stories posted, almost 700 million messages sent and almost 20 million swipes made on dating apps. A creator, brand, marketer or employer has to stand out in that. His claim is that formats have stalled: "I consider video is also static content," Gaurab Patra said at Conf42 Machine Learning 2023, because nothing has fundamentally changed how content is made or consumed since. Interactive video exists, but making it, from ideation to implementation, is still too complicated.&lt;/p&gt;
+&lt;h2&gt;From touchscreens to no interface&lt;/h2&gt;
+&lt;p&gt;The first third maps how humans talk to machines. Human-to-human communication is multimodal: speech plus facial expressions, gestures, eye motion and touch. Human-to-machine interfaces are catching up step by step: graphical interfaces you tap and pinch, voice assistants like Alexa, gesture control in augmented reality, Google's Project Soli (a miniature radar sensor that reads hand gestures), brain-computer interfaces and haptics. The end state he calls no interface, connected sensors and models that act on your behalf.&lt;/p&gt;
+&lt;h2&gt;What generative AI brings&lt;/h2&gt;
+&lt;p&gt;The middle section is a primer. GANs, introduced by Ian Goodfellow and colleagues in 2014, pit a generator against a discriminator until the fakes pass. Language models are transformers that use self-attention to predict the next token from a learned probability distribution. He sees GANs' iterate-and-refine loop as a mirror of how human creativity works, and the pair, combined, as the engine for multimodal interfaces. He also sides with the camp that bigger is not the only way forward: privacy and on-device inference push for smaller, different architectures.&lt;/p&gt;
+&lt;p&gt;Open research areas he lists: more stable training (avoiding mode collapse), explainability, multimodal generation, controlled generation and incorporating prior knowledge such as knowledge graphs.&lt;/p&gt;
+&lt;h2&gt;Where does the crowd come in?&lt;/h2&gt;
+&lt;p&gt;Crowdsourced interactivity means different people contribute what they are good at, interfaces, backgrounds, the logic of how objects interact, with AI doing the heavy lifting in between. He applies it to idea generation, fast experimentation, refinement (extending a background, sharpening an image, tuning animations), multimodal interfaces and personalisation, such as an employee onboarding flow that adapts to each new hire.&lt;/p&gt;
+&lt;h2&gt;The demo&lt;/h2&gt;
+&lt;p&gt;His example starts with Stable Diffusion images of a unicorn running on Mars, ice and marble, then extends one into an endless scene for a platformer-style backdrop. GPT-4 turns a prompt for a gamified startup idea validator into UniCorner: it asks a founder for their idea (a decentralised investment platform), follows up on weak spots such as fractional ownership being illegal in India, and scores the founder's clarity. Flurgo is wiring those pieces into one creation tool. His closing line is the slide's: cooperate with machines, don't operate them. In the talk: "You will rather cooperate with your machines."&lt;/p&gt;
 &lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Anyone who speaks at conferences, works with customers or has ever walked out of an onboarding week with nothing in their head. Skip it if you came to Conf42 DevSecOps strictly for supply chain security.&lt;/p&gt;
-&lt;p&gt;Related Conf42 talks:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Michal Davidson on &lt;a href="https://www.conf42.com/DevSecOps_2023_Michal_Davidson_cybersecurity_security_domains"&gt;why security needs domains&lt;/a&gt;, a career talk from the same event.&lt;/li&gt;
-&lt;li&gt;Lauren Hayward Schaefer on &lt;a href="https://www.conf42.com/Python_2023_Lauren_Hayward_Schaefer_level_up_technical_career_writing"&gt;levelling up your technical career through writing&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Julie Gunderson and Ana Margarita Medina on &lt;a href="https://www.conf42.com/DevOps_2023_Julie_Gunderson_Ana_Margarita_Medina_dont_forget_humans"&gt;not forgetting the humans&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/DevSecOps_2023_Chester_Santos_instant_memory_training"&gt;Watch Chester Santos's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/StONGVJ9yTQ"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>A Kubernetes Secret is base64 in a trench coat</title>
-<link href="https://www.conf42.com/blog/devsecops2023/kubernetes-secret-base64-not-encryption"/>
-<id>https://www.conf42.com/blog/devsecops2023/kubernetes-secret-base64-not-encryption</id>
-<published>2026-12-18T00:00:00Z</published>
-<updated>2026-12-18T00:00:00Z</updated>
-<summary>Alex Soto (Red Hat) at Conf42 DevSecOps 2023 on securing Kubernetes secrets in git, in etcd and at runtime, and why Vault dynamic secrets win</summary>
-<content type="html">&lt;p&gt;Alex Soto, Director of Developer Experience at Red Hat, walked Conf42 DevSecOps 2023 through the three places a Kubernetes secret can leak in a GitOps setup: in git, in etcd, and inside the running pod. His answer for each is another layer, ending with HashiCorp Vault dynamic secrets, where nobody knows the password at all.&lt;/p&gt;
-&lt;p&gt;"A Kubernetes secret is not a secret at all by default," Soto said at Conf42 DevSecOps 2023, and the rest of the talk is the follow-up. He co-authored a book on Kubernetes secrets management, and the talk feels like a guided tour of it with live demos.&lt;/p&gt;
-&lt;h2&gt;Why is GitOps the trigger?&lt;/h2&gt;
-&lt;p&gt;Soto's GitOps model is two repositories: source code with CI that builds an image, and a config repo of manifests watched by Argo CD (or Flux). Promoting to production is a pull request from a staging branch to a production branch. Everything is code and everything is in git, which is lovely until the to-do app needs a PostgreSQL password and someone writes a Secret manifest. Its values are base64: encoding, not encryption. Anyone with repo access decodes them in one command.&lt;/p&gt;
-&lt;p&gt;His framing for the whole talk: there is no 100% secure system, only layers, so an attacker who breaks one meets the next.&lt;/p&gt;
-&lt;h2&gt;Phase one: secrets in git&lt;/h2&gt;
-&lt;p&gt;Two projects, both Kubernetes controllers:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Sealed Secrets.&lt;/strong&gt; &lt;code&gt;kubeseal&lt;/code&gt; fetches the controller's public key and turns a Secret into a SealedSecret with encrypted data. You delete the original, commit the sealed one, and only the controller in the cluster can decrypt it and materialise a normal Secret. Delete the SealedSecret and the Secret goes with it.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;External Secrets.&lt;/strong&gt; Nothing secret goes into git, only configuration: a store pointing at Vault, and an ExternalSecret naming the path and key, refreshed on an interval (15 seconds in his example). The controller pulls the value and creates the native Secret.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;His rule of thumb: Sealed Secrets if you live on Kubernetes Secrets, External Secrets if you already run a secrets manager. The Vault operator does the same and adds rolling updates when a secret changes.&lt;/p&gt;
-&lt;h2&gt;Phase two: secrets in etcd&lt;/h2&gt;
-&lt;p&gt;The harder part. By default etcd stores secrets unencrypted, so anyone with etcd access, its logs or its backups has them. Kubernetes added an encryption configuration, but the decryption key sits in etcd next to the data, which Soto compares to not encrypting at all against a serious attacker. Moving etcd outside the cluster is possible and, in his words, nobody does it. His recommendation is the KMS plugin, which hands encryption to an external system such as Vault, so an attacker needs to compromise two systems instead of one.&lt;/p&gt;
-&lt;h2&gt;Phase three: secrets at runtime&lt;/h2&gt;
-&lt;p&gt;Even with encrypted git and etcd, the pod gets plaintext. Environment variables are the worst option: &lt;code&gt;export&lt;/code&gt; shows them, and some monitoring tools log them. Volumes are better, an in-memory file system, but his demo execs into a pod and simply cats the password file. Reading from the Kubernetes API is safer but means a lot of YAML.&lt;/p&gt;
-&lt;p&gt;His preferred route is direct: the app talks to the secrets manager over HTTPS and keeps the value in its own memory. The costs are real: a new tool to learn and operate, and code changes. The payoff is auditing, rotation and dynamic secrets. With dynamic secrets, Vault sets the PostgreSQL password itself, rotates it on a schedule (60 minutes in his example), and gives the same value to the app, so no human, operator or developer ever knows it. In the demo a Quarkus app's datasource config names Vault as its credentials provider and contains no password.&lt;/p&gt;
-&lt;p&gt;"Remember, no secrets is the best secrets," he said, before closing with rotation and threat-detection tools like Falco, StackRox and Snyk.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Platform engineers adopting GitOps who haven't yet decided where secrets live, and anyone who encrypted etcd and assumed the job was done.&lt;/p&gt;
-&lt;p&gt;Related Conf42 talks:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Sam Gabrail on &lt;a href="https://www.conf42.com/DevSecOps_2023_Sam_Gabrail_secrets_management_gitops_argocd_hashicorp_vault_injector"&gt;Vault agent injection with Argo CD&lt;/a&gt; at the same event.&lt;/li&gt;
-&lt;li&gt;Michael Levan on &lt;a href="https://www.conf42.com/Cloud_Native_2023_Michael_Levan_kubernetes_secret_management_vault"&gt;Kubernetes secret management with Vault&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Gianluca Mardente on &lt;a href="https://www.conf42.com/Cloud_Native_2024_Gianluca_Mardente_scaling_secrets_kubernetes"&gt;scaling secrets across Kubernetes&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/DevSecOps_2023_Alex_Soto_kubernetes_secrets_secret"&gt;Watch Alex Soto's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/dOVSoQmrgwE"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Every Kafka topic needs an owner and a second pair of eyes</title>
-<link href="https://www.conf42.com/blog/devsecops2023/kafka-topics-need-owners-klaw"/>
-<id>https://www.conf42.com/blog/devsecops2023/kafka-topics-need-owners-klaw</id>
-<published>2026-12-18T00:00:00Z</published>
-<updated>2026-12-18T00:00:00Z</updated>
-<summary>Muralidhar Basani (Aiven) at Conf42 DevSecOps 2023 on governing thousands of Kafka topics, ACLs and schemas with self-service approvals in Klaw</summary>
-<content type="html">&lt;p&gt;Creating one Kafka topic, granting producer and consumer access and promoting it to a higher environment can take at least ten emails and two to three hours of command execution, not counting the time waiting for humans to reply. Muralidhar Basani, Staff Software Engineer at Aiven, opened his Conf42 DevSecOps 2023 talk with that and then showed the fix: Klaw, an open source toolkit that puts every topic, ACL, schema and connector behind a request, an approval and a named owning team.&lt;/p&gt;
-&lt;p&gt;Honest scope: Klaw is an Aiven open source project, Apache-licensed, and the talk is built around five demos of it. The governance problems he describes apply whatever tool you use.&lt;/p&gt;
-&lt;h2&gt;Why does Kafka get messy?&lt;/h2&gt;
-&lt;p&gt;Kafka is easy to adopt for its scalability, retention and reliability, and the trouble only shows once the project grows. Large companies end up with hundreds or thousands of topics, and the questions pile up. Who is allowed to produce or consume on this topic? Who owns it, its connector, its schema? How do you promote tested configs from lower to higher environments? Is access control really enforced? How do you back up the configuration for disaster recovery?&lt;/p&gt;
-&lt;p&gt;When the answers live in email threads and spreadsheets, nobody knows who ran which command, and manual releases cause outages. Schemas are the sharpest example. Basani points out that many Kafka consumer clients run into deserialisation issues when a new schema version is released on a topic, unless the right compatibility is set.&lt;/p&gt;
-&lt;p&gt;His analogy is a library: a pile of books where you can't find anything, against shelves that are categorised and track who has rented which book, and for how long.&lt;/p&gt;
-&lt;h2&gt;Why weren't existing tools enough?&lt;/h2&gt;
-&lt;p&gt;He credits CMAK (Kafka Manager from Yahoo) for its friendly UI, Julie GitOps for keeping metadata in Git with CI/CD, and Provectus's UI for Apache Kafka for observability and troubleshooting. The gap: a user can still create a topic or ACL directly on the cluster without approval, and nothing records ownership, so there is nobody to contact when something breaks.&lt;/p&gt;
-&lt;h2&gt;Governance, self-service, security, automation&lt;/h2&gt;
-&lt;p&gt;Klaw is built on four principles:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Governance&lt;/strong&gt;: roles, ownership, audit, naming conventions, and Klaw as the single source of truth. It detects manual changes on the cluster, notifies admins and can sync them.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Self-service&lt;/strong&gt;: teams create, promote, edit and claim topics, request producer and consumer access, schemas and connectors, without waiting on an infrastructure team.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Security&lt;/strong&gt;: Kerberos and SSL to the clusters, login through Active Directory or SSO, and ACL details (IP addresses, principals) masked for teams that don't own the topic.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Automation&lt;/strong&gt;: provisioning, promotion across environments, metadata sync and notifications on every request.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Under the hood are two Spring applications and a React UI. Ownership metadata and configs live in a metastore (H2 by default, MySQL or another RDBMS for production), and it connects to any number of Kafka clusters.&lt;/p&gt;
-&lt;h2&gt;The four-eyes principle, demoed five times&lt;/h2&gt;
-&lt;p&gt;Every change follows the same pattern: one user requests, another approves, only then does Klaw apply it to the cluster. The demos run it with two users, William and Jennifer: creating a topic, a consumer ACL on a topic owned by another team (the owning team decides), a schema request, and promoting a topic from dev to test.&lt;/p&gt;
-&lt;p&gt;Do you really need two people for this? Basani's answer is yes: topics and ACLs are infrastructure, and infrastructure as code gets peer-reviewed. Is ownership mandatory? Also yes. "Basically this ownership gives responsibility to them," Muralidhar Basani said at Conf42 DevSecOps 2023.&lt;/p&gt;
-&lt;h2&gt;Disaster recovery is a sync away&lt;/h2&gt;
-&lt;p&gt;The last demo is the most practical. A superadmin with sync permission pulls topic configuration from a cluster into Klaw; in the demo, 162 topics show as out of sync and get assigned to a team in one bulk action. It syncs in both directions, so after an outage Klaw can reinstate topics and ACLs on a new cluster. It syncs configuration only, never the messages on the topics.&lt;/p&gt;
-&lt;h2&gt;Who should watch?&lt;/h2&gt;
-&lt;p&gt;Platform teams running shared Kafka clusters for many product teams, and anyone whose topic requests currently arrive as emails or Jira tickets. Schema registry support covers Aiven's Karapace and Confluent Schema Registry.&lt;/p&gt;
+&lt;p&gt;Product people and creators curious where generative tools might take content formats, and anyone wanting a gentle tour of GANs and LLMs side by side. Engineers after implementation detail will find little here.&lt;/p&gt;
 &lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Natan Silnitsky on &lt;a href="https://www.conf42.com/Cloud_Native_2022_Natan_Silnitsky_migrating_multi_cluster_managed_kafka_0_downtime"&gt;migrating to multi-cluster managed Kafka with zero downtime&lt;/a&gt; at Conf42 Cloud Native 2022.&lt;/li&gt;
-&lt;li&gt;Dewan Ahmed on &lt;a href="https://www.conf42.com/DevSecOps_2022_Dewan_Ahmed_managing_credential_managed_database"&gt;who manages the credentials for your data infrastructure&lt;/a&gt; at Conf42 DevSecOps 2022.&lt;/li&gt;
-&lt;li&gt;Alex Olivier on &lt;a href="https://www.conf42.com/DevSecOps_2023_Alex_Olivier_modernizing_auth_decoupled_abac"&gt;decoupled authorization&lt;/a&gt;, also at Conf42 DevSecOps 2023.&lt;/li&gt;
+&lt;li&gt;Kirill Sidorets on &lt;a href="https://www.conf42.com/Machine_Learning_2024_Kirill_Sidorets_artificial_creative_future"&gt;AI and the creative future&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Michal Mikolajczak on &lt;a href="https://www.conf42.com/Machine_Learning_2024_Michal_Mikolajczak_unveiling_tomorrow_generative"&gt;what generative AI means for tomorrow&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Yashwanth Kotha on &lt;a href="https://www.conf42.com/Machine_Learning_2024_Yashwanth_Kotha_dynamic_user_interfaces"&gt;dynamic user interfaces&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/DevSecOps_2023_Muralidhar_Basani_simplifying_kafka_governance"&gt;Watch Muralidhar Basani's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/x9lX7rJ6yN4"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href="https://www.conf42.com/Machine_Learning_2023_Gaurab_Patra_generative_ai_crowdsourced_interactivity"&gt;Watch Gaurab Patra's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/m0XcKByFyqE"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Istio security in three demos - identity, strict mTLS, deny by default</title>
-<link href="https://www.conf42.com/blog/devsecops2023/istio-mtls-deny-all-kubernetes"/>
-<id>https://www.conf42.com/blog/devsecops2023/istio-mtls-deny-all-kubernetes</id>
-<published>2026-12-18T00:00:00Z</published>
-<updated>2026-12-18T00:00:00Z</updated>
-<summary>Gufran Mirza (TrustCore Systems) at Conf42 DevSecOps 2023 on securing Kubernetes traffic with Istio identities, strict mTLS, gateways and deny-all policies</summary>
-<content type="html">&lt;p&gt;Inside a default Kubernetes cluster, any service can call any other. Gufran Mirza, Co-Founder of TrustCore Systems, used his Conf42 DevSecOps 2023 talk to show how Istio closes that gap in three steps: give every workload a cryptographic identity, require mutual TLS between them, then deny everything and open access one rule at a time. Each step comes with a live demo where you watch requests get dropped.&lt;/p&gt;
-&lt;h2&gt;What does the sidecar actually do?&lt;/h2&gt;
-&lt;p&gt;Mirza starts with the service mesh basics. Without a mesh, routing, retries, circuit breakers and network policy live inside your application code. With Istio, that infrastructure logic moves into a sidecar proxy (Envoy, written in C++, named istio-proxy in the pod) that sits next to your container and intercepts all incoming and outgoing traffic. The proxy doesn't modify requests; it enforces policy, and when a request fails a policy, your application never sees it.&lt;/p&gt;
-&lt;p&gt;The practical win is independence. You can change network policy without rolling out the application, and vice versa. Sidecars can be injected by hand, automatically by labelling a namespace, or per deployment through annotations. He also notes that since Istio 1.5 the old separate components (Citadel for certificates, Mixer for telemetry, Galley for config validation) are consolidated into the single control plane.&lt;/p&gt;
-&lt;h2&gt;Identity comes before policy&lt;/h2&gt;
-&lt;p&gt;You can't write a rule that lets service A call service B until A and B have identities. In most clusters that identity is the Kubernetes service account; GCP service accounts, AWS IAM roles or on-prem user accounts also work.&lt;/p&gt;
-&lt;p&gt;The flow is neat. When a pod starts, the istio-proxy creates a key pair and sends a certificate signing request to the control plane, which signs a certificate scoped to the service account and returns it over the SDS API. Certificates live in memory, so deleting the container deletes the certificate, and the control plane rotates them before they expire.&lt;/p&gt;
-&lt;h2&gt;Permissive, strict, disabled&lt;/h2&gt;
-&lt;p&gt;Istio has two kinds of authentication: end-user authentication with JWTs, and service-to-service authentication with mTLS, which is the focus here. Mutual TLS has three modes: permissive (accept plain text and mTLS), strict (mTLS only) and disabled. You can set them mesh-wide, per namespace or per workload. "In general, we want mtls enabled within all of our service mesh applications," Gufran Mirza said at Conf42 DevSecOps 2023.&lt;/p&gt;
-&lt;p&gt;The first demo makes it concrete. An httpbin service runs in namespace foo inside the mesh with strict mTLS; a sleep pod runs in namespace bar with no sidecar. The sleep pod's request gets a connection reset from httpbin's sidecar. Delete the policy and the same call goes straight through.&lt;/p&gt;
-&lt;h2&gt;The front door: ingress gateway modes&lt;/h2&gt;
-&lt;p&gt;Exposing services to the outside world goes through the ingress gateway, a reverse proxy at the edge of the mesh that handles TLS. Mirza explains its three TLS modes:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;PASSTHROUGH&lt;/strong&gt;: the gateway doesn't terminate TLS; the client and the application pod do mTLS directly.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;SIMPLE&lt;/strong&gt;: server-side TLS terminated at the gateway, no client certificate needed.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;MUTUAL&lt;/strong&gt;: two-way TLS between client and gateway, terminated at the gateway.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;His second demo uses passthrough to an NGINX pod, accepting traffic only on port 443 for one hostname. A request with the client certificate works; port 80 fails with an SSL error, and a different hostname is dropped at the gateway. His advice on the gateway config is to be strict about what you accept, down to minimum TLS versions and cipher suites.&lt;/p&gt;
-&lt;h2&gt;Authorization: allow nothing, then open up&lt;/h2&gt;
-&lt;p&gt;The third step answers whether service A can send this request to service B. Istio authorization policies support ALLOW, DENY and CUSTOM actions, enforced at runtime by each Envoy proxy. Mirza's recommended starting point is the allow-nothing policy, then incremental ALLOW rules: the database is reachable from the back end, never the front end.&lt;/p&gt;
-&lt;p&gt;The demo has three services in namespace auth: inventory, users and a third service. One policy lets only the inventory service account make GET requests to the third service; the users service has a policy with no rules, so everything to it is denied. GET from inventory succeeds, POST is forbidden, users is unreachable. Delete the policies and everything opens up again, which is exactly the point.&lt;/p&gt;
-&lt;h2&gt;Who should watch?&lt;/h2&gt;
-&lt;p&gt;Kubernetes operators who installed Istio for traffic management and never turned on the security half, and anyone who needs a clear explanation of what mTLS modes and gateway TLS modes actually do. The YAML is on screen; this is a hands-on talk.&lt;/p&gt;
+<title>A fast detector plus a picky classifier beats one big vision model</title>
+<link href="https://www.conf42.com/blog/ml2023/cascade-detector-classifier-false-alarms"/>
+<id>https://www.conf42.com/blog/ml2023/cascade-detector-classifier-false-alarms</id>
+<published>2026-12-19T00:00:00Z</published>
+<updated>2026-12-19T00:00:00Z</updated>
+<summary>Argo Saakyan at Conf42 Machine Learning 2023 on cascading a high-recall detector into a crop classifier to cut false alarms without losing speed</summary>
+<content type="html">&lt;p&gt;A camera running around the clock sees more than 2 million frames a day, so even a tiny false positive rate turns into a steady stream of fake alarms. At Conf42 Machine Learning 2023, computer vision engineer and researcher Argo Saakyan showed a cheap way out of the usual speed-versus-accuracy trade-off: run two neural nets in cascade, a fast detector tuned for recall and a classifier that only checks what the detector flags.&lt;/p&gt;
+&lt;p&gt;It is a short, practical talk with one technique, explained well.&lt;/p&gt;
+&lt;h2&gt;What problem does the cascade solve?&lt;/h2&gt;
+&lt;p&gt;His running example is weapon detection on security cameras in a school or shopping centre. Paying guards to watch every screen is expensive, so a model watches the streams and alerts an operator. Two requirements pull against each other. The system must be fast, because more cameras means more frames per second per server and hardware is not free. And it must not cry wolf, because "that's more than 2 million frames per day per camera," Argo Saakyan said at Conf42 Machine Learning 2023. A faster net usually means a less accurate one, and a more accurate one usually means more GPUs.&lt;/p&gt;
+&lt;h2&gt;How do the two models split the work?&lt;/h2&gt;
+&lt;p&gt;The first model is a detector that runs on every frame, downscaled to 640 by 640. It is tuned for high recall at the expense of precision: it should almost never miss a gun, and it is allowed to mistake a phone for one.&lt;/p&gt;
+&lt;p&gt;The second model is a classifier that runs on the detector's crop, taken from the full-resolution frame, and only when the detector fires. Its job is to confirm or reject. It is trained not just on the target class but on the things the detector keeps confusing with it: phones, umbrellas, bags, plus a catch-all class for everything else.&lt;/p&gt;
+&lt;h2&gt;Why is it fast and more accurate?&lt;/h2&gt;
+&lt;p&gt;Speed first: the system runs at the speed of the detector, because "So 99% of the time second net is idle." That also means you can pick a really fast detector, since the classifier catches its mistakes.&lt;/p&gt;
+&lt;p&gt;Accuracy comes from several places at once: it is effectively an ensemble; the classifier sees a higher-resolution crop than the downscaled detector input; each model is trained on its own data; and each can be chosen for what it is good at instead of one model having to do both jobs. The classifier is also easy to retrain on real cases after deployment. His reported metrics show recall dipping slightly and precision rising noticeably, which is the trade you want when a human operator reviews every alert.&lt;/p&gt;
+&lt;h2&gt;Data and deployment advice&lt;/h2&gt;
+&lt;p&gt;For the detector, collect data as close to inference as possible: similar cameras, mounted at realistic heights and angles, with objects at realistic distances (nobody holds a gun 10 cm from a ceiling camera). For the classifier, run the detector with a low threshold to harvest plenty of false positives, look for recurring confusions such as phones, and give each its own class.&lt;/p&gt;
+&lt;p&gt;On deployment he recommends converting models to NVIDIA TensorRT, which he says makes them two to five times faster with less VRAM, and serving them through a model server such as Triton. His starting picks: YOLOv8 for the detector (it comes in sizes from nano to extra large and converts to TensorRT easily), EfficientNet or EfficientNetV2 for the classifier, and Makesense.ai for labelling.&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Engineers shipping object detection on video where alerts reach a human: security, retail, industrial inspection. If you already run detector-plus-verifier pipelines, this will be familiar; if your answer to false positives has been a bigger model, it is a useful 15 minutes.&lt;/p&gt;
 &lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Fouad Mulla on &lt;a href="https://www.conf42.com/DevSecOps_2023_Fouad_Mulla_cloud_security_containers_infra_workloads"&gt;protecting container infrastructure and workloads&lt;/a&gt;, also at Conf42 DevSecOps 2023.&lt;/li&gt;
-&lt;li&gt;Jason Dudash on &lt;a href="https://www.conf42.com/Cloud_Native_2022_Jason_Dudash_service_mesh_in_action"&gt;service mesh in action&lt;/a&gt; at Conf42 Cloud Native 2022.&lt;/li&gt;
-&lt;li&gt;Siddhartha Khare on &lt;a href="https://www.conf42.com/Platform_Engineering_2024_Siddhartha_Khare_istio_observability_road"&gt;Istio and the road to observability&lt;/a&gt; at Conf42 Platform Engineering 2024.&lt;/li&gt;
+&lt;li&gt;Mohsin Khan on &lt;a href="https://www.conf42.com/Machine_Learning_2022_Mohsin_Khan_product_defect_detection_computer_vision"&gt;product defect detection with computer vision&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Eduardo Dixo on &lt;a href="https://www.conf42.com/Machine_Learning_2021_Eduardo_Dixo_Object_Detection_Transformers_CNNs_Drone_Case_Study"&gt;object detection with transformers and CNNs, a drone case study&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Anton Solomonov on &lt;a href="https://www.conf42.com/Cloud_Native_2026_Anton_Solomonov_computer_vision_verification"&gt;computer vision for verification&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/DevSecOps_2023_Gufran_Mirza_securing_kubernetes_istio_service_mesh"&gt;Watch Gufran Mirza's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/aNqc9tzo4Bc"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href="https://www.conf42.com/Machine_Learning_2023_Argo_Saakyan_cascade_models_computer_vision_accuracy_performance"&gt;Watch Argo Saakyan's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/9PD0zdxTfDo"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Honeytokens, or how to make the attacker's favourite loot snitch</title>
-<link href="https://www.conf42.com/blog/devsecops2023/honeytokens-fake-keys-real-alerts"/>
-<id>https://www.conf42.com/blog/devsecops2023/honeytokens-fake-keys-real-alerts</id>
-<published>2026-12-18T00:00:00Z</published>
-<updated>2026-12-18T00:00:00Z</updated>
-<summary>Dwayne McDaniel (GitGuardian) at Conf42 DevSecOps 2023 on honeytokens, decoy credentials that alert you the moment an intruder tries them</summary>
-<content type="html">&lt;p&gt;Attackers who get inside go looking for hardcoded credentials, so give them some that only ring an alarm. At Conf42 DevSecOps 2023, &lt;a href="https://www.conf42.com/DevSecOps_2023_Dwayne_McDaniel_detecting_honeytokens"&gt;Dwayne McDaniel&lt;/a&gt;, Developer Advocate at GitGuardian, makes the case for honeytokens: decoy keys that look real, grant nothing, and tell you who tried them. He opens the talk by pasting an AWS key pair into a public GitHub repo, and closes it by showing who came knocking.&lt;/p&gt;
-&lt;h2&gt;Why bet on credentials as bait?&lt;/h2&gt;
-&lt;p&gt;Because that is what attackers want, and they are predictable about it. McDaniel walks through three breaches. At Uber in September 2022, an MFA-fatigued admin let an attacker in, who then found PowerShell scripts on a network share with hardcoded credentials, including admin access to the Thycotic PAM, and from there AWS, GCP, Slack and the HackerOne console. At AstraZeneca, test environment credentials sat on public GitHub for over a year while another developer had pushed real patient data into that same test environment. At CircleCI in January 2023, malware on a remote engineer's unpatched machine stole secrets from the internal network and customer applications.&lt;/p&gt;
-&lt;p&gt;The CircleCI one is the hook: an outside researcher noticed his honeytokens firing inside CircleCI and said so publicly before the official announcement. The scale numbers come from GitGuardian's own scanning of every public GitHub commit: 10 million secrets exposed in 2022, a 67% jump on the 6 million of 2021, and on average 5.5 commits out of every 1,000 leaking at least one secret.&lt;/p&gt;
-&lt;h2&gt;Deception is older than your threat model&lt;/h2&gt;
-&lt;p&gt;There is a fun history detour, from the Trojan horse and the inflatable tanks of the WWII Ghost Army to Cliff Stoll chasing a 75-cent billing error at Lawrence Berkeley National Laboratory in 1985 and inventing the honeypot along the way. Then Fred Cohen's Deception Toolkit in 1991, Augusto Paes de Barros coining the term honeytokens in 2003, Thinkst adding AWS keys to Canarytokens in 2016, and Kevin Mandia calling honeytokens early warning signs at RSA 2023. The arc is the useful bit: from fake systems to fake data to fake credentials that look exactly like the real thing.&lt;/p&gt;
-&lt;p&gt;"Honey token is a decoy credential that doesn't allow any real access," McDaniel said at Conf42 DevSecOps 2023. It looks identical to a real one, and using it raises an alert with at least the caller's IP address.&lt;/p&gt;
-&lt;h2&gt;How do you build one?&lt;/h2&gt;
-&lt;p&gt;The reference design is GitGuardian's open source ggcanary, built with Terraform on AWS: IAM users with no permissions at all, CloudTrail logging into an S3 bucket, a Lambda that matches access attempts against the list of decoy users, and a Slack message or an email via SES or SendGrid when one matches. He recommends deploying it in a region you use for nothing else. Other DIY routes are SpaceSiren (needs AWS know-how) and Thinkst's self-hosted canarytokens (needs Docker). Off the shelf there is the free canarytokens.org for one-off tokens (AWS keys, fake credit cards, PDFs), Thinkst Canary for scale, GitGuardian's Honeytoken module, and options inside Microsoft Sentinel, CrowdStrike and Proofpoint. It is a vendor talk with an honest vendor list, and he says plainly he is biased toward his employer.&lt;/p&gt;
-&lt;h2&gt;Where do they go, and where don't they?&lt;/h2&gt;
-&lt;p&gt;The rules are short and sensible:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Private places only&lt;/strong&gt;: private repos, CI, Jira, Slack, Vault. Nobody has a legitimate reason to touch them, so any use means trouble.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Never public&lt;/strong&gt;: AWS, GitHub, GitLab, GitGuardian and plenty of bots scan public code constantly and will set them off.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;One token per repo or environment&lt;/strong&gt;, so an alert points at exactly one place.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Automate it&lt;/strong&gt;, and treat it as a habit rather than a project: "If you added one new honey token per sprint, and your average sprint is three weeks, then you're going to get a lot of coverage in a year's time."&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Think blue team&lt;/strong&gt;: use the IP and user agent to block and rotate, not to hunt people down.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;The demo pays off the opening&lt;/h2&gt;
-&lt;p&gt;Remember that key he pasted into a public repo? Twenty-six minutes later it had been tried twelve times. First AWS itself, which scans for its own leaked keys, then GitGuardian, then two callers in the US and one in India with TruffleHog as the user agent, all calling get-caller-identity to see whether it worked. That is the best argument in the talk for keeping honeytokens out of public repos, and for how fast leaked keys get picked up.&lt;/p&gt;
-&lt;p&gt;His closing line is the thesis: "it's really hard to win if you only play defense." Cut the dwell time, break the attacker's playbook, and most of them move on.&lt;/p&gt;
+<title>BERTopic is a pipeline of swappable parts, and HDBSCAN is the clever one</title>
+<link href="https://www.conf42.com/blog/ml2023/bertopic-hdbscan-alexa-reviews"/>
+<id>https://www.conf42.com/blog/ml2023/bertopic-hdbscan-alexa-reviews</id>
+<published>2026-12-19T00:00:00Z</published>
+<updated>2026-12-19T00:00:00Z</updated>
+<summary>Abhiram Ravikumar and Jaspal Singh Jhass (Collinson) at Conf42 Machine Learning 2023 on BERTopic topic modelling and how HDBSCAN finds clusters</summary>
+<content type="html">&lt;p&gt;Nobody can read a million product reviews, but a topic model can tell you which thousand to read. At Conf42 Machine Learning 2023, Abhiram Ravikumar, Cloud Machine Learning Engineer, and Jaspal Singh Jhass, Lead Data Scientist, both at Collinson, ran BERTopic over Amazon Alexa reviews and then took apart the clustering step inside it, HDBSCAN. The takeaway: BERTopic is modular, so every stage can be swapped when something better comes along, and HDBSCAN earns its place by not forcing every point into a cluster.&lt;/p&gt;
+&lt;h2&gt;Why topic modelling for reviews?&lt;/h2&gt;
+&lt;p&gt;The framing is an Amazon Echo Dot. One review praises it for helping kids learn general knowledge and English; a tweet complains it will not work with the customer's phone and support will not pick up. Both matter, and nobody can sift hundreds of thousands of them by hand. A topic model has to cope with messy, unstructured text full of emojis and hashtags, and pull out themes worth acting on.&lt;/p&gt;
+&lt;h2&gt;What makes BERTopic a good fit?&lt;/h2&gt;
+&lt;p&gt;Ravikumar walks the pipeline: embed documents with sentence transformers (or a count vectorizer), reduce dimensions with UMAP, cluster with HDBSCAN, then describe each cluster with c-TF-IDF, a class-based variant of TF-IDF that avoids centroid-based keyword extraction. The selling point is that each block is replaceable. Unhappy with UMAP, try PCA. If a better clustering algorithm shows up next year, drop it in. As he put it at Conf42 Machine Learning 2023, "new advancements in clustering can be adapted very easily."&lt;/p&gt;
+&lt;p&gt;He also explains why not k-means: it makes you choose the number of clusters, forces every point into one with no outliers, and assumes neat spherical clusters. Real review data does none of that.&lt;/p&gt;
+&lt;h2&gt;What did it find in the Alexa reviews?&lt;/h2&gt;
+&lt;p&gt;The hands-on part runs in Google Colab on the Kaggle Amazon Alexa reviews dataset, using its verified reviews column. After a vectorizer config and a &lt;code&gt;fit_transform&lt;/code&gt;, the biggest topic (284 reviews) is about loving Alexa and the Echo Dot, and the intertopic distance map places Hulu and streaming next to the Fire Stick. The find he highlights is a gift topic: plenty of customers bought the device for friends and family. The notebook is on GitHub.&lt;/p&gt;
+&lt;h2&gt;How does HDBSCAN find dense regions?&lt;/h2&gt;
+&lt;p&gt;Jhass takes over, telling the audience to get their swimsuits ready, and starts from DBSCAN, which grows clusters by drawing a fixed-radius circle around each point. It is robust to outliers and needs no cluster count, but you have to pick the radius, and it is slow.&lt;/p&gt;
+&lt;p&gt;HDBSCAN drops the fixed radius. The core distance of a point is the distance to its k-th nearest neighbour; the mutual reachability distance between two points accounts for both of their core distances. His analogy is people in a park whose arm lengths differ: whoever you can reach is close. A minimum spanning tree over those distances links everything by the shortest paths, lifting it gives a cluster hierarchy, and pruning by a minimum cluster size condenses the tree. Clusters are then kept by a stability score that combines density and how long a cluster persists in the hierarchy. Points that belong nowhere stay as outliers.&lt;/p&gt;
+&lt;p&gt;On his benchmark chart HDBSCAN beats DBSCAN on speed as data grows, with k-means fastest but worst at clustering. For very large datasets he points to cuML's GPU-accelerated HDBSCAN. One assumption to remember: BERTopic treats every document as having one topic.&lt;/p&gt;
 &lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Security engineers and platform teams who own CI, repos or Vault and want a cheap tripwire. It is an introductory talk, well paced, with a live demo that lands. If you already run Canarytokens, skip to the best practices.&lt;/p&gt;
+&lt;p&gt;Data scientists doing review mining, support ticket triage or survey analysis, and anyone who has used BERTopic as a black box. The HDBSCAN half is one of the clearer spoken explanations of the algorithm around.&lt;/p&gt;
 &lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Dwayne McDaniel's earlier talk on &lt;a href="https://www.conf42.com/DevSecOps_2022_Dwayne_McDaniel_stop_committing_your_secrets_git_hooks"&gt;stopping secrets at commit time with git hooks&lt;/a&gt; at Conf42 DevSecOps 2022.&lt;/li&gt;
-&lt;li&gt;Daniel Oates-Lee on &lt;a href="https://www.conf42.com/DevSecOps_2023_Daniel_OatesLee_git_secrets_repos"&gt;secrets in git repos&lt;/a&gt; at the same event.&lt;/li&gt;
-&lt;li&gt;Brian Contos on &lt;a href="https://www.conf42.com/DevSecOps_2023_Brian_Contos_hacking_demos_secrets_asset_intelligence"&gt;hacking demos, secrets and asset intelligence&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Akshay Jain on &lt;a href="https://www.conf42.com/Machine_Learning_2024_Akshay_Jain_topic_modelling_text"&gt;topic modelling for text&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Daniel Svonava on &lt;a href="https://www.conf42.com/Machine_Learning_2023_Daniel_Svonava_vector_ops_embeddingpowered_apps"&gt;vector ops for embedding-powered apps&lt;/a&gt; at the same event.&lt;/li&gt;
+&lt;li&gt;Sujith Samuel on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2021_Sujith_Samuel_System_State_Clustering_eBPF_data"&gt;clustering system state from eBPF data&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/xe62lvbP-hM"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href="https://www.conf42.com/Machine_Learning_2023_Abhiram_Ravikumar_Jaspal_Singh_Jhass_data_to_discovery_clustering_bertopic_top"&gt;Watch the talk by Abhiram Ravikumar and Jaspal Singh Jhass&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/_a-mtDSpRYo"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Expired maintainer domains left 2,843 npm packages exposed</title>
-<link href="https://www.conf42.com/blog/devsecops2023/expired-maintainer-domains-npm-packages"/>
-<id>https://www.conf42.com/blog/devsecops2023/expired-maintainer-domains-npm-packages</id>
-<published>2026-12-18T00:00:00Z</published>
-<updated>2026-12-18T00:00:00Z</updated>
-<summary>Danish Tariq and Hassan Khan Yusufzai at Conf42 DevSecOps 2023 on npm account takeover via expired email domains, and RubyGems dependency confusion</summary>
-<content type="html">&lt;p&gt;Security researchers Danish Tariq and Hassan Khan Yusufzai presented at Conf42 DevSecOps 2023 a registry-wide study of one quiet npm weakness: maintainer accounts tied to email addresses on domains that have expired. Across more than 2.1 million packages they found 2,843 packages whose maintainers were exposed that way, with over 250,000 dependent repositories behind them.&lt;/p&gt;
-&lt;p&gt;The talk is a research report with defensive tooling, not a product pitch, and they open with a clear disclaimer that it is for awareness only. Tariq covers the supply chain background, Yusufzai the numbers.&lt;/p&gt;
-&lt;h2&gt;Why is the maintainer's email part of your supply chain?&lt;/h2&gt;
-&lt;p&gt;Tariq's framing is a cake: the chef made it, but if the butter or the pistachios go bad, the customer still gets sick. Software is the same, built from dependencies of dependencies. He shows Express's own dependency web to make the point that you trust far more than you install directly. He lists the main attack families: vulnerable dependencies (Log4Shell), typosquatting, repojacking, dependency confusion, and the focus here, account takeover.&lt;/p&gt;
-&lt;p&gt;An npm package is only as safe as its maintainers' accounts, and each account recovers through an email address. When that address sits on a custom domain that lapses, whoever registers the domain next can receive the account's recovery email. Tariq points to a real case reported by The Register, where a package with 36,000 dependent projects was exposed this way. The defensive version is simple: list every package you use, look up its maintainers' email domains, and check them against WHOIS expiry. Doing it by hand doesn't scale, so they published a small scanner (npm-account-hijacking-scanner on GitHub) that takes a package or a list and can run from a cron job or pipeline.&lt;/p&gt;
-&lt;h2&gt;How big is the problem across npm?&lt;/h2&gt;
-&lt;p&gt;Yusufzai's numbers, from a snapshot taken in late 2022:&lt;/p&gt;
+<title>Conf42 SRE 2023: the SLO is the contract, the culture is the hard part</title>
+<link href="https://www.conf42.com/blog/sre2023/conf42-sre-2023-roundup"/>
+<id>https://www.conf42.com/blog/sre2023/conf42-sre-2023-roundup</id>
+<published>2026-12-19T00:00:00Z</published>
+<updated>2026-12-19T00:00:00Z</updated>
+<summary>Conf42 Site Reliability Engineering 2023 roundup - 20 talks on building SLOs, SRE culture and anti-patterns, CI/CD gates, chaos training, access and GPT on logs</summary>
+<content type="html">&lt;p&gt;&lt;a href="https://www.conf42.com/sre2023"&gt;Conf42 Site Reliability Engineering 2023&lt;/a&gt; went out on May 4, 2023 with 20 talks, in what one speaker called the year of efficiency: layoffs, budget cuts and a lot of teams asked to prove their worth. The lineup's answer had two halves. The technical half was SLOs, built step by step and treated as contracts. The other half, and the bigger one, was about people: renamed ops teams, documents nobody updates, retros where nobody speaks up.&lt;/p&gt;
+&lt;p&gt;Every talk is on the &lt;a href="https://www.conf42.com/sre2023"&gt;event page&lt;/a&gt; and in the &lt;a href="https://youtube.com/playlist?list=PLIuxSyKxlQrBqE5ZeYNwKnI8Xrc52_aMg"&gt;YouTube playlist&lt;/a&gt;.&lt;/p&gt;
+&lt;h2&gt;How do you build your first SLO?&lt;/h2&gt;
+&lt;p&gt;Three talks from three team sizes agreed on the method. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Ramon_Medrano_Llamas_reliability_production"&gt;Ramon Medrano Llamas&lt;/a&gt; of Google built one from critical user journeys through SLIs, targets and alerts, with the arithmetic that every extra nine cuts the error budget by ten and costs about ten times as much. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Muhammad_Jihad_starting_slos_implementation"&gt;Muhammad Jihad&lt;/a&gt; of SocketSpace started from the four golden signals and gave the most practical tip of the day: set the first target below where the graph already sits.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Prathamesh_Sonpatki_policies_contracts_distributed_systems"&gt;Prathamesh Sonpatki&lt;/a&gt; of last9.io framed an SLO as an API contract for how a service behaves at runtime, a promise that keeps business, engineering and operations in balance. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Jayaganesh_Kalyanasundaram_product_management"&gt;Jayaganesh Kalyanasundaram&lt;/a&gt; of Google showed what a dedicated product manager does for an SRE team, including a rollback SLO that started at 40% and the error budget negotiations that made it survivable.&lt;/p&gt;
+&lt;h2&gt;Which numbers should wake you up?&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Gonzalo_Maldonado_incidents_align_platform_product_engineering"&gt;Gonzalo Maldonado&lt;/a&gt; of FireHydrant argued for business value proxy metrics, such as the ratio of logins to dashboard loads, so on-call can tell at 2am whether an incident is actually hurting the business before reading a single log. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Emily_Arnott_new_reliability"&gt;Emily Arnott&lt;/a&gt; of Blameless widened the definition of reliability to product health, customer happiness and sociotechnical resilience, which puts the people fixing the outage inside the metric.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Mandeep_Ubhi_bell_chaotic_cat"&gt;Mandeep Ubhi&lt;/a&gt; of DevSRE.org noted that a deploys-per-day target has no finish line until an SLO draws one, and &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Fabio_Alves_improve_efficiency_crises_time"&gt;Fabio Alves&lt;/a&gt; of FIAP made the efficiency-year case directly: well-defined SLOs save money, another dashboard does not.&lt;/p&gt;
+&lt;h2&gt;Renaming ops to SRE changes the door sign&lt;/h2&gt;
+&lt;p&gt;The culture track was the busiest. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Ricardo_Castro_antipattern_roadblocks_rebranding_operations_team"&gt;Ricardo Castro&lt;/a&gt; of FanDuel/Blip.pt took apart the most common anti-pattern, rebranding an operations team as SRE while tools and processes stay put. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Saurabh_Bangad_divided_responsibilities_united_devops__cultures"&gt;Saurabh Bangad&lt;/a&gt; of Google looked at enterprises where compliance splits teams by duty, and how to keep them from splitting on goals, metrics and change management too.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Florian_Hoeppner_Marco_Torre_Alexander_Schaper_open_communication"&gt;Florian Hoeppner, Marco Torre and Alexander Schaper&lt;/a&gt; of Accenture showed that psychological safety in SRE retros can be measured, and that it drops fast. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Yury_Nino_avoiding_dead_documents"&gt;Yury Nino&lt;/a&gt; of Google listed the documents an SRE team needs across a service's life and the one habit that keeps them alive: make docs part of code review. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Cam_Beaudoin_disability_inclusion_revolution"&gt;Cam Beaudoin&lt;/a&gt; of Accelerated Accessibility argued that accessibility programmes fail on two things, attitude and expertise, and that fixing both pays off for the business.&lt;/p&gt;
+&lt;h2&gt;The pipeline is where changes travel&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Safeer_CM_Garima_Bajpai_cicd_sre_devops_overlay"&gt;Safeer CM&lt;/a&gt; of Flipkart and the CD Foundation, with Garima Bajpai of Crowdbyte Solutions, made the point that every SRE practice is a change, and CI/CD is the road changes take, so it is the natural overlay between SRE and DevOps. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Craig_Risi_automated_quality_gates_ci_pipelines"&gt;Craig Risi&lt;/a&gt; of REPL Group, part of Accenture, treated automated quality gates as a speed feature: a pipeline that can say no fast lets everyone else move faster.&lt;/p&gt;
+&lt;h2&gt;Practice, access and a first look at GPT&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Chandra_Dixit_chaos_engineering_enablement"&gt;Chandra Dixit&lt;/a&gt; of HCL Cloud Native Labs described turning chaos experiments into a training path for more than 1,000 SREs, from pod deletes to GitOps workflows. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Jhonnatan_Gil_Chaves_observability_strongest_muscle"&gt;Jhonnatan Gil Chaves&lt;/a&gt; of Globant called observability the strongest SRE muscle and built it in a demo with cAdvisor, Prometheus and Grafana.&lt;/p&gt;
+&lt;p&gt;Gold sponsor Teleport sent &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Travis_Rodgers_automated_justintime_access_requests"&gt;Travis Rodgers&lt;/a&gt;, who described an ideal state of least privilege for everyone, with elevated access granted just in time through automated requests instead of standing privileged users, and showed it with the open-source Teleport. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Trista_Pan_achieve_scalability_availability_database_infrastructur"&gt;Trista Pan&lt;/a&gt; of SphereEx turned an existing PostgreSQL or MySQL into a sharded, highly available database on Kubernetes with ShardingSphere.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Clay_Langston_gpt_monitoring_logging_systems"&gt;Clay Langston&lt;/a&gt; of oak9 offered an early glimpse of what came next for the whole industry: few-shot prompts that summarise raw Azure AD log events, GPT-drafted regexes and a Kibana plugin, so the analyst reads a sentence instead of a JSON blob.&lt;/p&gt;
+&lt;h2&gt;Sponsors and what came next&lt;/h2&gt;
+&lt;p&gt;Thanks to gold sponsor &lt;a href="https://goteleport.com/"&gt;Teleport&lt;/a&gt;, silver sponsor &lt;a href="https://www.sreday.com/"&gt;SREday&lt;/a&gt;, startup sponsor &lt;a href="https://steadybit.com/"&gt;Steadybit&lt;/a&gt;, newsletter partner &lt;a href="https://www.unpack.tech/"&gt;unpack.tech&lt;/a&gt;, and media partners including &lt;a href="https://kube.careers/"&gt;Kube Careers&lt;/a&gt;, &lt;a href="https://www.manning.com"&gt;Manning&lt;/a&gt; and &lt;a href="https://www.packtpub.com/"&gt;Packt&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The series returned as &lt;a href="https://www.conf42.com/sre2024"&gt;Conf42 SRE 2024&lt;/a&gt; on May 9, 2024. The error budgets, as ever, were spent by March.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Renaming ops to SRE changes the door sign, not the work</title>
+<link href="https://www.conf42.com/blog/sre2023/sre-is-not-a-new-team-name"/>
+<id>https://www.conf42.com/blog/sre2023/sre-is-not-a-new-team-name</id>
+<published>2026-12-19T00:00:00Z</published>
+<updated>2026-12-19T00:00:00Z</updated>
+<summary>Ricardo Castro (FanDuel/Blip.pt) at Conf42 SRE 2023 on the anti-pattern of rebranding an operations team as SRE while tools and processes stay the same</summary>
+<content type="html">&lt;p&gt;Plenty of companies have an SRE team that used to be called Operations last quarter, and still does exactly what Operations did. Ricardo Castro, Founder &amp;amp; CTO at FanDuel/Blip.pt, spent his &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Ricardo_Castro_antipattern_roadblocks_rebranding_operations_team"&gt;Conf42 SRE 2023 talk&lt;/a&gt; on that anti-pattern: the rename that leaves the tools, processes and day-to-day interactions untouched. His fix starts with asking why you want SRE at all, before you pick a single tool.&lt;/p&gt;
+&lt;p&gt;It is a short, accessible talk, closer to a primer than a teardown, and a good one to send to a manager who has just ordered new business cards.&lt;/p&gt;
+&lt;h2&gt;How did we get here?&lt;/h2&gt;
+&lt;p&gt;Castro opens with a quick history lap: TCP/IP in 1983, the web at CERN in 1989, the first big internet companies in the late 90s, cloud computing making massive scale available to everyone, and the term DevOps in 2009. Google, facing massive growth in 2003, handed Ben Treynor Sloss a production team, and his definition stuck: SRE is what happens when you ask a software engineer to design an operations team.&lt;/p&gt;
+&lt;p&gt;The principles he lists are the familiar ones from the book: embrace risk, define SLOs, eliminate toil, monitor, automate, own release engineering, and strive for simplicity. Then he names the culprit behind the hype and the confusion at once. The 2016 Site Reliability Engineering book and its companions gave everyone a view inside Google, but they hold so much material that most organizations struggle to adopt even part of it, or to translate Google's reality into their own.&lt;/p&gt;
+&lt;h2&gt;What makes something an anti-pattern?&lt;/h2&gt;
+&lt;p&gt;He quotes his favourite definition: an anti-pattern is "a solution that initially looks like an attractive road lined with flowers, but further on leads into a maze filled with monsters." His example is the QWERTY layout. It was a sensible pattern for mechanical typewriters, where typing too fast jammed the type bars. We kept it for computers out of habit, and a pattern became an anti-pattern.&lt;/p&gt;
+&lt;p&gt;Rebranding ops as SRE fits the same mould, and Castro generalizes it to rebranding X to Y: agile and CI/CD have suffered the same treatment. The team gets a new name, maybe adopts Terraform, a configuration management tool or Kubernetes, and the daily work stays the same.&lt;/p&gt;
+&lt;h2&gt;How do you get out of it?&lt;/h2&gt;
+&lt;p&gt;His remedies, in order:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;2,118,539 packages collected, close to the whole registry.&lt;/li&gt;
-&lt;li&gt;6,789,211 maintainer email entries, 603,887 unique.&lt;/li&gt;
-&lt;li&gt;132,632 unique domains, of which 675 had expired.&lt;/li&gt;
-&lt;li&gt;Those domains matched 845 unique email addresses.&lt;/li&gt;
-&lt;li&gt;2,843 packages confirmed exposed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Educate yourself.&lt;/strong&gt; Read the books, but also find out what other organizations tried, what worked for them and what didn't. "Google is an amazing technology company, but most of the things will not be applicable to our own reality," Castro said at Conf42 SRE 2023.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Start with why.&lt;/strong&gt; What problem is SRE supposed to fix? Adopting a methodology because someone else did is how the rename happens in the first place.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Apply Pareto.&lt;/strong&gt; 80% of the results come from 20% of the effort, so map a few SRE practices onto the problem you actually have.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Use the Eisenhower matrix.&lt;/strong&gt; Urgent and important gets done, urgent but unimportant gets delegated, neither gets dropped. The planning win is in the important-but-not-urgent quadrant, because that work turns urgent if you ignore it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;When in doubt, invest in observability.&lt;/strong&gt; You cannot define, measure or assess reliability with SLOs without the data, and the data is what lets you change a system with less risk.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;The headline number looks small next to 2.1 million, which is why they turn to impact. Those 2,843 packages had 93,007 dependent packages, 257,687 dependent repositories, 50,390 contributors and 413,839 forks. The concentration is the scary part: maintainers average more than 11 packages each, and some single addresses maintain thousands. "So just imagine the impact here, how much of impact one expired domain can have on NPM packages," Yusufzai said at Conf42 DevSecOps 2023.&lt;/p&gt;
-&lt;p&gt;They also flag the gap their scan didn't cover: maintainer emails that appear in public breach dumps, where a reused password does the same job as an expired domain.&lt;/p&gt;
-&lt;h2&gt;And RubyGems?&lt;/h2&gt;
-&lt;p&gt;A second study looked at dependency confusion in Ruby. Out of 160,953 gems, they scanned 1,700 openly disclosed dependencies scraped from GitHub, Bitbucket and GitLab, and found 285 vulnerable or claimable, about 16%. They released GemScanner, which reads a Gemfile.lock and flags any gem behind its latest version, not just ones with a published CVE.&lt;/p&gt;
-&lt;h2&gt;What should you do about it?&lt;/h2&gt;
+&lt;h2&gt;The rest of the rogues' gallery&lt;/h2&gt;
+&lt;p&gt;He closes with the other SRE anti-patterns he covers in his other talks: missing observability, not assessing user satisfaction, poor incident management where teams put out one fire and move to the next without learning, the SRE hero who fixes everything alone, and poor automation.&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Engineering leaders about to stand up an SRE function, and engineers on a freshly renamed team wondering why nothing feels different. Experienced SREs will know the material; the value is in the framing, and in having a talk to point at.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;MFA everywhere.&lt;/strong&gt; npm and RubyGems started requiring MFA for top packages and have been extending it.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Treat updates as untrusted input.&lt;/strong&gt; Watch security bulletins, validate checksums, review code, and evaluate third parties' security posture.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Scan the dependency tree.&lt;/strong&gt; GitHub security alerts and Dependabot, GitLab scanning, npm audit and retire.js for Node, bundler-audit for Ruby, OWASP Dependency-Check for Java and .NET.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Keep an SBOM.&lt;/strong&gt; Their open source pick is CycloneDX with Dependency-Track, which gives you the inventory you need to answer "are we affected?" fast.&lt;/li&gt;
+&lt;li&gt;Niladri Choudhuri on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Niladri_Choudhuri_sre_antipatterns"&gt;SRE anti-patterns&lt;/a&gt; at Conf42 SRE 2022.&lt;/li&gt;
+&lt;li&gt;Mandi Walls on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2021_Mandi_Walls_automation_toil"&gt;automation and toil&lt;/a&gt; at Conf42 SRE 2021.&lt;/li&gt;
+&lt;li&gt;Julie Gunderson on &lt;a href="https://www.conf42.com/Chaos_Engineering_2021_Julie_Gunderson_postmortem_continuous_learning_blameless_culture"&gt;postmortems and a blameless culture&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/0VHIgUMXwTw"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Make docs part of code review, or watch your SRE playbooks rot</title>
+<link href="https://www.conf42.com/blog/sre2023/sre-docs-die-without-code-review"/>
+<id>https://www.conf42.com/blog/sre2023/sre-docs-die-without-code-review</id>
+<published>2026-12-19T00:00:00Z</published>
+<updated>2026-12-19T00:00:00Z</updated>
+<summary>Yury Nino (Google) at Conf42 Site Reliability Engineering 2023 on the documents SRE teams need across a service's life, and how to keep them alive</summary>
+<content type="html">&lt;p&gt;Every team has a playbook that was correct on the day it was written. At Conf42 Site Reliability Engineering 2023, Yury Nino, Cloud Infrastructure Engineer at Google Cloud, mapped the documents an SRE team needs across a service's life, from onboarding to decommissioning, and closed with the rule that keeps them from dying: if a change alters how someone has to behave, the change must include the doc update.&lt;/p&gt;
+&lt;p&gt;The talk builds on Google's "Why SRE documents matter" article and the Seeking SRE book. It is a catalogue with a point of view, useful as a checklist for any team auditing its own docs.&lt;/p&gt;
+&lt;h2&gt;Why do SRE documents matter, and why do they decay?&lt;/h2&gt;
+&lt;p&gt;Nino opens with the Stack Overflow 2022 developer survey: respondents named technical documentation as the top resource for learning to code, and the same people ranked documentation as the number two challenge they face. Missing, incomplete or outdated docs hurt velocity, quality and, for SREs, reliability.&lt;/p&gt;
+&lt;p&gt;The deeper problem is tribal knowledge. Operational principles passed on verbally have to be relearned, painfully, through trial and error. And documentation competes for time. The slides put SRE operational work at 35% of the week, leaving 65% for development, and documentation has to come out of that development budget. Many engineers also suspect it won't count in a performance review or promotion case.&lt;/p&gt;
+&lt;h2&gt;What documents does a service need?&lt;/h2&gt;
+&lt;p&gt;She sorts them into six groups.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;New service onboarding.&lt;/strong&gt; The core is the production readiness review (PRR), with documents answering pointed questions: the request flow from user to front end to back end, and which requests have different latency needs; expected traffic and growth during and after launch; single points of failure and how you survive an unavailable dependency; which manual processes remain and how they will be automated; which third-party code, data or services you depend on, and which partners depend on you. Alongside sit an SRE role document, written so developers don't equate SREs with an ops team, and an engagement model covering takeover criteria, SLO and error budget negotiation, launch and freeze criteria, status reports, staffing and roadmap planning.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Running a service.&lt;/strong&gt; Service overviews (architecture, dependencies, owners, links to dashboards), playbooks with verification, troubleshooting and escalation steps for each alert, postmortems (timeline, user impact, root cause, action items), technical, escalation and on-call policies, and SLAs.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Products SREs build.&lt;/strong&gt; Concept guides, quickstarts, how-tos, developer guides, codelabs, FAQ and support pages (with escalation flows and on-call info), and API references.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Reporting service state.&lt;/strong&gt; A quarterly service review and presentation covering performance, sustainability, risk and production health, plus on-call tickets, postmortems and SLO performance. It is also the team's chance to show the value of SRE.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Running the SRE team.&lt;/strong&gt; A team site and a team charter: the space the team operates in, its top two or three services, its principles and its links. At Google, she notes, many teams keep docs next to source code in an internal platform.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Onboarding new SREs.&lt;/strong&gt; On-call checklists covering production concepts, the front-end and back-end stack, automation, tooling and monitoring, and role-play training such as the Wheel of Misfortune, where a hypothetical on-call engineer works through a scripted outage, which also tests whether people can find the right documents under pressure.&lt;/p&gt;
+&lt;h2&gt;How do you keep documents alive?&lt;/h2&gt;
+&lt;p&gt;Her recommendations, drawn from what Google learned:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Communicate the value.&lt;/strong&gt; Leadership funds docs when you show data on their quality and impact; functional data is the convincing kind.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Create one repository.&lt;/strong&gt; Information scattered across sites, heads and Drive folders is information nobody finds. Interview stakeholders, inventory what exists, do a gap analysis, set up a structure, track the migration, archive the dead, and watch search terms and analytics.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Use templates.&lt;/strong&gt; With a good template, writing a simple doc is like filling in a form, and readers know where to look. The SRE book includes several, including a playbook template.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Define success metrics.&lt;/strong&gt; A service overview has high impact if people use it and incidents get resolved faster.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Work with technical writers.&lt;/strong&gt; They should partner with SREs on operational and product docs and improve the tooling.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Require docs in code review.&lt;/strong&gt; Nino is honest about the motivation problem: "Documentation is like testing. Nobody really wants to do it," Yury Nino said at Conf42 Site Reliability Engineering 2023. Code review is the lever: not every change needs a doc update, but any change that makes a developer, SRE or user behave differently does.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;AppSec and platform teams who own dependency policy, and open source maintainers still using a vanity-domain email for their registry account. Renew it, or move it.&lt;/p&gt;
-&lt;p&gt;Related Conf42 talks:&lt;/p&gt;
+&lt;p&gt;SRE leads setting up a new team or taking over services, and anyone who has opened a playbook mid-incident and found a command for a cluster that no longer exists. If you already run PRRs and docs-as-code, the value is the checklist itself.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Leonid Akinin on &lt;a href="https://www.conf42.com/DevSecOps_2023_Leonid_Akinin_trusty_package_ttps_oss_python"&gt;trusting open source Python packages&lt;/a&gt; at the same event.&lt;/li&gt;
-&lt;li&gt;Marek Najmajer and Aleksander Baranowski on &lt;a href="https://www.conf42.com/DevSecOps_2023_Marek_Najmajer_Aleksander_Baranowski_beyond_sbom_risk_assessment"&gt;risk assessment beyond the SBOM&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Simon Gurney on &lt;a href="https://www.conf42.com/DevOps_2023_Simon_Gurney_subdomain_hijacking_vulnerable"&gt;subdomain hijacking&lt;/a&gt;, the same expired-name problem one layer up.&lt;/li&gt;
+&lt;li&gt;Ramon Medrano Llamas on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Ramon_Medrano_Llamas_postmortem_culture_google"&gt;postmortem culture at Google&lt;/a&gt; at Conf42 SRE 2022.&lt;/li&gt;
+&lt;li&gt;Chinyere Chinekezi on &lt;a href="https://www.conf42.com/Incident_Management_2024_Chinyere_Chinekezi_12_incident_playbooks_response"&gt;12 incident playbooks&lt;/a&gt; at Conf42 Incident Management 2024.&lt;/li&gt;
+&lt;li&gt;Anurag Gupta on &lt;a href="https://www.conf42.com/Incident_Management_2023_Anurag_Gupta_generative_ai_fix_runbooks"&gt;using generative AI to fix runbooks&lt;/a&gt; at Conf42 Incident Management 2023.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/DevSecOps_2023_Danish_Tariq_Hassan_Khan_Yusufzai_supply_chain_npm_attacks"&gt;Watch Danish Tariq and Hassan Khan Yusufzai's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/hzzA9HoTbBo"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Yury_Nino_avoiding_dead_documents"&gt;Watch Yury Nino's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/upRhNddddbA"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>In the year of efficiency, SRE beats another dashboard</title>
+<link href="https://www.conf42.com/blog/sre2023/sre-as-an-answer-to-layoffs"/>
+<id>https://www.conf42.com/blog/sre2023/sre-as-an-answer-to-layoffs</id>
+<published>2026-12-19T00:00:00Z</published>
+<updated>2026-12-19T00:00:00Z</updated>
+<summary>Fabio Alves (FIAP) at Conf42 SRE 2023 on why SRE and well-defined SLOs, not dashboards, are the way to save money in a year of layoffs and budget cuts</summary>
+<content type="html">&lt;p&gt;Spring 2023 was the year of efficiency: budgets reviewed, hiring frozen, layoffs announced by the tens of thousands. Fabio Alves, MBA Professor at FIAP and a technology executive, used his &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Fabio_Alves_improve_efficiency_crises_time"&gt;Conf42 SRE 2023 talk&lt;/a&gt; to argue that the structural answer to that pressure is investing in SRE, with SLOs at its core, rather than cutting people or buying another reporting tool.&lt;/p&gt;
+&lt;p&gt;It is a business case talk, aimed more at the people who sign budgets than at the people who hold the pager.&lt;/p&gt;
+&lt;h2&gt;From digital transformation to digital efficiency&lt;/h2&gt;
+&lt;p&gt;Alves starts with a timeline. Virtualization, the mother of cloud computing, ended the era of buying a server before starting a project. Waterfall gave way to agile, agile brought DevOps and the end of the silo between development and operations, then came mobile and the iPhone. Covid-19 accelerated everything: a hot market, quiet quitting, developers holding two or three jobs at once, and a wave of Web 3.0, metaverse and NFT talk.&lt;/p&gt;
+&lt;p&gt;Then the bubble burst. Recession in many countries, inflation, budget cuts, and the layoff figures he puts on screen: about 27,000 positions at Amazon, 10,000 at Microsoft, 10% of the workforce at Salesforce, around 13% at Meta, 19,000 at Accenture. ChatGPT arrived at the same time and made everyone feel pressured to be more effective. He calls this the age of digital efficiency.&lt;/p&gt;
+&lt;p&gt;His motivation is personal. At a large company he worked at a few months earlier, he was responsible for a savings strategy, and the expectation was that adopting Power Platform and dashboards would make developers more efficient. He disagreed, and left. "I believe that you should do something more structural," Alves said at Conf42 SRE 2023.&lt;/p&gt;
+&lt;h2&gt;What is the business case?&lt;/h2&gt;
+&lt;p&gt;His list of reasons is a chain: more reliable systems mean fewer incidents, faster resolution keeps products available, and SRE and DevOps together raise agility. Collaboration between ops and dev builds trust and, he argues, lowers pressure on teams afraid for their jobs. The financial side is reduced downtime costs, better resource allocation (time moves from fixing bugs to building features), better scalability and lower maintenance costs.&lt;/p&gt;
+&lt;p&gt;He makes a specific point about consulting firms. When clients cut technology spend, consultancies feel it first, and when buyers pay the same money either way, a firm that ships with SRE practice (lower MTTR, better security, more reliable architecture) stands out.&lt;/p&gt;
+&lt;p&gt;He quotes adoption results for Google, LinkedIn, Netflix and Dropbox, such as a 50% lower incident rate at Google and 90% fewer outages at Dropbox. He gives no sources for these, so treat them as illustrations rather than benchmarks.&lt;/p&gt;
+&lt;h2&gt;Where are most companies on SRE maturity?&lt;/h2&gt;
+&lt;p&gt;From a state of SRE survey he cites, 6% of organizations are immature, 32% emerging and 42% maturing, which he reads as 80% of the market still having savings available from adopting SRE alongside DevOps. On where SREs spend their week, reducing MTTR leads at around 67-70%, followed by building and maintaining automation code at 60%, and security and running experiments to reduce production failure risk at over 50%.&lt;/p&gt;
+&lt;h2&gt;Why SLOs are the main event&lt;/h2&gt;
+&lt;p&gt;The same data shows 75% of respondents use SLOs to evaluate service levels, and Alves calls the SLO the heart of SRE, because it produces the error budget that makes experimenting, and occasionally being wrong, safe. The difficulty is data: too many sources, too many metrics, monitoring tools that don't make the SLO easy to get. He suggests SLO families for business and end-user views (availability, engagement, satisfaction, conversion), for performance (utilization, response time, traffic, saturation, success rate) and for mobile apps (adoption, availability, response time, crashes and the app store rating). Targets come mostly from end-user experience (26%), historical data and industry standards (24%) and current system behaviour (20%).&lt;/p&gt;
+&lt;p&gt;He ends on AIOps, which he expects generative AI to accelerate, and FinOps to stop unnecessary cloud spend.&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Engineering managers who need language to defend reliability work during a budget review. Practising SREs will find the SLO material familiar and the business framing useful.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Muhammad Jihad on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Muhammad_Jihad_starting_slos_implementation"&gt;starting an SLO implementation&lt;/a&gt; at Conf42 SRE 2023.&lt;/li&gt;
+&lt;li&gt;Fred Moyer on &lt;a href="https://www.conf42.com/Observability_2023_Fred_Moyer_slos_error_budgets_scale"&gt;SLOs and error budgets at scale&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Ricardo Castro on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Ricardo_Castro_alerting_slos_error_budget_policies"&gt;alerting on SLOs and error budget policies&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/qp8K-ZS7E5U"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Your deploys-per-day target has no finish line until an SLO draws one</title>
+<link href="https://www.conf42.com/blog/sre2023/slos-bell-the-chaotic-cat"/>
+<id>https://www.conf42.com/blog/sre2023/slos-bell-the-chaotic-cat</id>
+<published>2026-12-19T00:00:00Z</published>
+<updated>2026-12-19T00:00:00Z</updated>
+<summary>Mandeep Ubhi (DevSRE.org) at Conf42 Site Reliability Engineering 2023 on taming unintentional chaos in product development with SLOs, toil work and focused monitoring</summary>
+<content type="html">&lt;p&gt;Ten deploys a day becomes fifteen, then twenty, because nobody ever wrote down what good enough looks like. At Conf42 Site Reliability Engineering 2023, Mandeep Ubhi, Founder and CTO of DevSRE.org, called this kind of everyday disorder the "chaotic cat": unintentional chaos that walks into a team as quietly as Tom stalking Jerry. His argument is that SRE practices, moved left into the product lifecycle, are how you bell it.&lt;/p&gt;
+&lt;p&gt;The talk is short and concept-led. Chaos engineering, which Ubhi has written a book about, injects failures on purpose; this talk is about the failures nobody planned.&lt;/p&gt;
+&lt;h2&gt;Which cats are we talking about?&lt;/h2&gt;
+&lt;p&gt;Ubhi picks three themes.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Speed.&lt;/strong&gt; Without a defined target for deployment frequency, teams chase an undefined one, and every number is never quite good enough. His slides ask the pointed question: do customers even care whether you are in the Elite category?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Dependencies.&lt;/strong&gt; On other internal teams, on vendor products and vendor APIs. A feature can be finished and still stuck because an approval or an upgraded vendor API hasn't arrived, and incident time goes into finding the right team rather than fixing anything.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Measuring everything.&lt;/strong&gt; Modern tooling lets you measure almost anything, so teams do. "In my experience, measuring everything is as bad as measuring nothing," Mandeep Ubhi said at Conf42 Site Reliability Engineering 2023. Nobody can say which dashboard panels actually help.&lt;/p&gt;
+&lt;h2&gt;Why does product versus service matter?&lt;/h2&gt;
+&lt;p&gt;His root cause is a missing distinction. We talk about site or service reliability, rarely product reliability. A service is a running instance of a product; cloud providers build products, and customers consume them as services. Reliability, availability and performance matter once the product runs, so the question is how to build them in during development rather than treat SRE as an operations afterthought.&lt;/p&gt;
+&lt;p&gt;The bridge is the SLO, which he calls a balancing lever and a common language between the product paradigm (innovation, speed) and the service paradigm (stability). His example is a team adding multi-factor authentication to a login module. The user expectation is that login completes; the SLI is the ratio of successful login requests; the SLO is that 99% of logins, averaged over the previous 30 days, succeed. The product team can be as innovative as it likes as long as the new feature keeps that number, and the error budget is the margin.&lt;/p&gt;
+&lt;h2&gt;What counts as toil, and what doesn't?&lt;/h2&gt;
+&lt;p&gt;Chasing dependencies and waiting on other teams falls into the SRE bucket called toil: manual, repetitive, automatable, tactical, without enduring value, and growing linearly with the service. His slides separate it from overhead, which needs conscious attention, can't be automated and has strategic value. Examples of toil: setting up environments to reproduce a production issue, upgrading libraries to meet a mandate such as TLS 1.3 by Q2, and work about work, such as one-pagers on login latency.&lt;/p&gt;
+&lt;p&gt;He is realistic about it. Toil can't be eliminated, only reduced, and it shrinks through engineering (the whole lifecycle), not just automation scripts. His tips include setting toil-reduction goals once a quarter with monthly checkpoints, keeping a few hours aside for Friday hackathons, inviting experts from other teams to run dojos (and sponsoring lunch), borrowing extra people for a breather, and, the honest one, lowering the SLO.&lt;/p&gt;
+&lt;h2&gt;How do the three themes resolve?&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Speed&lt;/strong&gt;: the number of deployments is whatever the SLO allows. As long as deploys don't break the SLO, keep deploying; now there is a finish line.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Dependencies&lt;/strong&gt;: go with data. His example is a gaming app that integrates Discord. Rather than waiting on the vendor, probe the downstream dependency (or use its public status data), build trending data, and set your own SLOs with it in mind. He notes the approach has trade-offs.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Measuring everything&lt;/strong&gt;: tune monitoring to SLOs, add dependency monitoring (often missing next to application and infrastructure monitoring), and define SLOs for new features up front so they are baked into the code. The result is a higher signal-to-noise ratio and, over time, better MTTR and MTBF.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Team leads and engineering managers who feel their team is busy but not moving, and developers who think SRE is somebody else's job in production. It stays at the level of concepts and examples, so pair it with a hands-on SLO implementation talk.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Mandi Walls on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2021_Mandi_Walls_automation_toil"&gt;automation and toil&lt;/a&gt; at Conf42 SRE 2021.&lt;/li&gt;
+&lt;li&gt;Andrew Robinson on &lt;a href="https://www.conf42.com/Cloud_Native_2021_Andrew_Robinson_improving_reliability_health_check_dependency_management"&gt;health checks and dependency management&lt;/a&gt; at Conf42 Cloud Native 2021.&lt;/li&gt;
+&lt;li&gt;Prathamesh Sonpatki on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Prathamesh_Sonpatki_policies_contracts_distributed_systems"&gt;policies and contracts in distributed systems&lt;/a&gt; at Conf42 SRE 2023.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2023_Mandeep_Ubhi_bell_chaotic_cat"&gt;Watch Mandeep Ubhi's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/0mz86s5I4mo"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 </feed>
