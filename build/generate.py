@@ -637,6 +637,7 @@ BLOG_INDEX_POSTS = 48
 _blog_live = [p for p in posts if not p.get("ExternalURL")]
 context["blog_periods"] = blog_periods(posts)
 context["bl_list"] = _blog_live[:BLOG_INDEX_POSTS]
+context["bl_total"] = len(_blog_live)   # "Show more" / "Show all" on /blog fetch the rest from /blog-search.json
 SPEAKER_LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 def _letter(name):
     c = (name[:1] or "#").upper()
