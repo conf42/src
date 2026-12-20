@@ -5,9 +5,8 @@
         <h2 class="home-heading">Webinars <span class="wb-live"><span class="ev-dot"></span></span></h2>
         <div class="wb-grid{% if webinars|length > 1 %} wb-grid--multi{% endif %}">
           {% for w in webinars %}
-          <div class="wb-item">
           <a class="wb-card" href="{{ w.url }}" style="--wb: {{ w.Color or '#ff4fa3' }}" data-wb-start="{{ w.start_iso }}" data-wb-mins="{{ w.Duration or 60 }}">
-            {% if w.loop_path %}<video class="wb-card-img wb-loop" src="{{ w.loop_path | asset }}" poster="{{ w.thumbnail_path }}" autoplay muted loop playsinline preload="metadata" aria-label="{{ w.Title }}"></video>
+            {% if w.loop_path %}<video class="wb-card-img wb-loop" src="{{ w.loop_path }}" poster="{{ w.thumbnail_path }}" autoplay muted loop playsinline preload="metadata" aria-label="{{ w.Title }}"></video>
             {% else %}<img class="wb-card-img" src="{{ w.thumbnail_path | default(picture_placeholder, True) }}" alt="{{ w.Title }}" loading="lazy">{% endif %}
             <div class="wb-card-body">
               <h3 class="wb-title">{{ w.Title }}</h3>
@@ -27,9 +26,7 @@
               </div>
               {% endif %}
             </div>
-          </a>{% if w.sound_path %}
-            <button class="wb-honk" type="button" data-wb-sound="{{ w.sound_path | asset }}" aria-pressed="false" aria-label="Play the sound" title="Sound on"><i class="fe fe-volume-x" aria-hidden="true"></i></button>{% endif %}
-          </div>
+          </a>
           {% endfor %}
         </div>
         {% if webinars_previous %}
@@ -37,16 +34,13 @@
         <h3 class="wb-prev-heading">Previously</h3>
         <div class="wb-prev-grid">
           {% for w in webinars_previous %}
-          <div class="wb-item">
           <a class="wb-card wb-card--small" href="{{ w.url }}" style="--wb: {{ w.Color or '#ff4fa3' }}">
-            {% if w.loop_path %}<video class="wb-card-img wb-loop" src="{{ w.loop_path | asset }}" poster="{{ w.thumbnail_path }}" autoplay muted loop playsinline preload="metadata" aria-label="{{ w.Title }}"></video>
+            {% if w.loop_path %}<video class="wb-card-img wb-loop" src="{{ w.loop_path }}" poster="{{ w.thumbnail_path }}" autoplay muted loop playsinline preload="metadata" aria-label="{{ w.Title }}"></video>
             {% else %}<img class="wb-card-img" src="{{ w.thumbnail_path | default(picture_placeholder, True) }}" alt="{{ w.Title }}" loading="lazy">{% endif %}
             <div class="wb-card-body">
               <h4 class="wb-title">{{ w.Title }}</h4>
             </div>
-          </a>{% if w.sound_path %}
-            <button class="wb-honk" type="button" data-wb-sound="{{ w.sound_path | asset }}" aria-pressed="false" aria-label="Play the sound" title="Sound on"><i class="fe fe-volume-x" aria-hidden="true"></i></button>{% endif %}
-          </div>
+          </a>
           {% endfor %}
         </div>
         {% endif %}
@@ -61,37 +55,6 @@
         if (!('IntersectionObserver' in window)) return;
         var io = new IntersectionObserver(function (es) { es.forEach(function (e) { e.isIntersecting ? e.target.play().catch(function () {}) : e.target.pause(); }); });
         vids.forEach(function (v) { io.observe(v); });
-      })();
-      // sound: off by default, fetched only when someone clicks the horn; one card at a time, quiet while the card is off screen or the tab is hidden
-      (function () {
-        var on = null;  // the button whose sound is on
-        var label = function (b, playing) {
-          b.setAttribute('aria-pressed', playing); b.setAttribute('aria-label', playing ? 'Mute the sound' : 'Play the sound');
-          b.title = playing ? 'Sound off' : 'Sound on'; b.firstElementChild.className = 'fe fe-volume-' + (playing ? '2' : 'x');
-        };
-        var loop = function (b) { return b.parentNode.querySelector('.wb-loop'); };
-        var off = function () { if (on) { var v = loop(on); on.audio.pause(); if (v) v.playbackRate = 1; label(on, false); on = null; } };
-        // the moves sit on the beat, so the dance follows the music's clock: a nudge in speed for a small slip, a jump for a big one
-        var sync = function () {
-          var v = on && loop(on), a = on && on.audio; if (!v || v.paused || v.seeking || a.paused || !v.duration || !a.duration) return;
-          var times = a.duration / v.duration; if (Math.round(times) < 1 || Math.abs(times - Math.round(times)) > .03) return;  // only a track cut to the loop's length
-          var d = a.currentTime % v.duration - v.currentTime; d -= Math.round(d / v.duration) * v.duration;
-          if (Math.abs(d) > .25) { v.currentTime = a.currentTime % v.duration; v.playbackRate = 1; }
-          else v.playbackRate = Math.abs(d) < .02 ? 1 : 1 + Math.max(-.12, Math.min(.12, d));
-        };
-        var update = function () { if (on) { if (on.seen !== false && !document.hidden) on.audio.play().catch(off); else on.audio.pause(); } };
-        var io = 'IntersectionObserver' in window && new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.seen = e.isIntersecting; }); update(); });
-        document.addEventListener('visibilitychange', update);
-        document.querySelectorAll('.wb-honk').forEach(function (b) {
-          if (io) io.observe(b);
-          b.addEventListener('click', function () {
-            var same = on === b; off(); if (same) return;
-            if (!b.audio) { b.audio = new Audio(b.dataset.wbSound); b.audio.loop = true; b.audio.addEventListener('timeupdate', sync); b.audio.addEventListener('playing', sync); }
-            var v = loop(b);
-            b.audio.currentTime = 0; if (v && !v.paused) v.currentTime = 0;  // the dance and the beat start together
-            on = b; label(b, true); update();
-          });
-        });
       })();
       // date and time in the viewer's own timezone (the server-rendered text is the fallback)
       document.querySelectorAll('[data-wb-start]').forEach(function (el) {
