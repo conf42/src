@@ -2683,30 +2683,47 @@
 ## December 2026
 - [VSHN built APPUiO Cloud docs-first and let Conway's law win](https://www.conf42.com/blog/devops2023/vshn-appuio-cloud-devops-product.md) (Conf42 DevOps 2023): Adrian Kosmaczewski (VSHN AG) at Conf42 DevOps 2023 on building the APPUiO Cloud OpenShift platform with the Three Ways, async work and trust
 - [Terraform in a pipeline is CI/CD; GitOps means a controller reconciles it](https://www.conf42.com/blog/devops2023/terraform-gitops-with-flux-tf-controller.md) (Conf42 DevOps 2023): Roberth Strand (Amesto Fortytwo) at Conf42 DevOps 2023 on real GitOps for Terraform with Flux and the TF-controller on Kubernetes
+- [Terraform feature flags are just count, a ternary and a YAML file](https://www.conf42.com/blog/devops2023/terraform-feature-flags-count-zero.md) (Conf42 DevOps 2023): Prabesh Thapa at Conf42 DevOps 2023 on building feature flags in Terraform with count, conditional expressions and a config.yaml of toggles
+- [Let the cluster's Kubernetes version pick its add-ons, not a human with kubectl label](https://www.conf42.com/blog/devops2023/sveltos-labels-from-cluster-runtime-state.md) (Conf42 DevOps 2023): Gianluca Mardente (Cisco Systems) at Conf42 DevOps 2023 on Sveltos, which deploys add-ons across many clusters and relabels them from runtime state
+- [Page on burn rate, not on CPU: SLO alerts that let you sleep](https://www.conf42.com/blog/devops2023/slo-burn-rate-alerts-3am.md) (Conf42 DevOps 2023): Joe Blubaugh (Grafana Labs) at Conf42 DevOps 2023 on SLOs, error budgets and multi-window burn-rate alerts that only page for real user pain
+- [When security bans your temporary IP allow-list, move the build agent into the VNet](https://www.conf42.com/blog/devops2023/self-hosted-agent-inside-the-vnet.md) (Conf42 DevOps 2023): Hong Bu (Microsoft) at Conf42 DevOps 2023 on why a customer forced a self-hosted Azure DevOps agent inside the VNet and how to build one
 - [Generate SDKs as a service, then trace them before your users do](https://www.conf42.com/blog/devops2023/sdks-as-a-service-test-before-you-ship.md) (Conf42 DevOps 2023): DeveloperSteve Coochin (Lumigo) at Conf42 DevOps 2023 on OpenAPI Generator as a containerised SDK service, traced and tested end to end
 - [Before you bake in reliability, ask what it means to people](https://www.conf42.com/blog/devops2023/reliability-starts-with-questions.md) (Conf42 DevOps 2023): Ricardo Castro (FanDuel / Blip.pt) at Conf42 DevOps 2023 on starting a reliability engineering practice, from first questions to SLOs
+- [Python plus Apache Pulsar is enough for a one-person streaming app](https://www.conf42.com/blog/devops2023/python-pulsar-streaming-apps-devops.md) (Conf42 DevOps 2023): Tim Spann (StreamNative) at Conf42 DevOps 2023 on streaming apps in Python with Apache Pulsar, from schemas and functions to MQTT, Kafka and a Raspberry Pi
 - [A production-ready Kubernetes stack from Terraform plus Argo CD app of apps](https://www.conf42.com/blog/devops2023/production-kubernetes-from-one-terraform-apply.md) (Conf42 DevOps 2023): Abhimanyu Selvan (DigitalOcean) at Conf42 DevOps 2023 on Kubernetes Bootstrapper, Terraform and Argo CD wiring a day-two-ready cluster
 - [Your internal developer platform needs a product manager](https://www.conf42.com/blog/devops2023/platform-needs-a-product-manager.md) (Conf42 DevOps 2023): Gal Bashan (Cisco) at Conf42 DevOps 2023 on why platform engineering becomes another silo unless the IDP is run as a product, with a PM
 - [Start a platform team with one happy pilot team and free tools](https://www.conf42.com/blog/devops2023/platform-engineering-start-with-a-pilot-team.md) (Conf42 DevOps 2023): Serg Hospodarets (William Hill) at Conf42 DevOps 2023 on why platform engineering and how to start, from Docusaurus to Backstage and JHipster
+- [Your Kubernetes cluster is the new pet, and it should go](https://www.conf42.com/blog/devops2023/pet-kubernetes-cluster-put-down.md) (Conf42 DevOps 2023): Chris Nesbitt-Smith (UK Government) at Conf42 DevOps 2023 on why hand-built Kubernetes clusters became pets, and why vanilla managed services win
 
 ## November 2026
 - [Contract tests tell you which breaking changes aren't breaking](https://www.conf42.com/blog/devops2023/pact-contract-tests-safe-breaking-changes.md) (Conf42 DevOps 2023): Frank Kilcommins (SmartBear) at Conf42 DevOps 2023 on bi-directional contract testing with Pact and OpenAPI to evolve microservice APIs safely
+
+## December 2026
+- [Start OpenTelemetry tracing with a Java agent, then add spans by hand](https://www.conf42.com/blog/devops2023/opentelemetry-tracing-javaagent-first.md) (Conf42 DevOps 2023): Nicolas Frankel (Apache APISIX) at Conf42 DevOps 2023 on OpenTelemetry tracing across APISIX, Kotlin, Python and Rust, auto then manual instrumentation
+
+## November 2026
 - [Observability is time to understanding, and OpenTelemetry shortens it](https://www.conf42.com/blog/devops2023/opentelemetry-collector-time-to-understanding.md) (Conf42 DevOps 2023): Nočnica Mellifera (TelemetryHub) at Conf42 DevOps 2023 on why microservices hide the map, and how OpenTelemetry's collector and tracing bring it back
 
 ## December 2026
 - [From zero GitHub stars to 17,000, the ShardingSphere way](https://www.conf42.com/blog/devops2023/open-source-community-shardingsphere-lessons.md) (Conf42 DevOps 2023): Trista Pan (SphereEx) at Conf42 DevOps 2023 on growing an open source community, from project value and docs to a contributor path
+- [Put the Sec in DevOps by upskilling one developer, not the whole team](https://www.conf42.com/blog/devops2023/one-security-person-per-team.md) (Conf42 DevOps 2023): Greta Jocyte (Microsoft) at Conf42 DevOps 2023 on bringing a security mindset to dev teams with playbooks, threat modelling and automation
 - [DevOps fixed the outer loop and made the inner loop longer](https://www.conf42.com/blog/devops2023/okteto-cloud-dev-environments-inner-loop.md) (Conf42 DevOps 2023): Arsh Sharma (Okteto) at Conf42 DevOps 2023 on moving dev environments into the Kubernetes cluster so the inner loop runs against production-like infra
+- [Your CI/CD platform is production too, so trace it and predict it](https://www.conf42.com/blog/devops2023/observe-cicd-platform-predict-failures.md) (Conf42 DevOps 2023): Michele Dodic and Francesco Sbaraglia (Accenture) at Conf42 DevOps 2023 on tracing Jenkins with OpenTelemetry and predicting CI/CD health with ML
 - [Monitoring tells you the soup is salty, observability says who did it](https://www.conf42.com/blog/devops2023/observability-vs-monitoring-oversalted-soup.md) (Conf42 DevOps 2023): Sarah Morgan (TelemetryHub by Scout APM) at Conf42 DevOps 2023 on how observability differs from performance monitoring, and where OpenTelemetry fits
 - [A meta operating system for apps spread from cloud to IoT](https://www.conf42.com/blog/devops2023/nebulous-meta-os-cloud-continuum.md) (Conf42 DevOps 2023): Radoslaw Piliszek (7bulls.com) at Conf42 DevOps 2023 on NebulOuS, an EU-funded meta OS that brokers apps across cloud, fog, edge and IoT on Kubernetes
 - [Spend 10% more up front and skip 90% of the incidents](https://www.conf42.com/blog/devops2023/move-fast-without-breaking-things-shopify.md) (Conf42 DevOps 2023): Sinan Kucukkoseler (Shopify) at Conf42 DevOps 2023 on shipping fast without breaking things via priorities, walking skeletons and safe integrations
+- [Every microservice adds a pipeline, so plan the pipelines first](https://www.conf42.com/blog/devops2023/microservices-pipeline-planning-checklist.md) (Conf42 DevOps 2023): Gaston Cacheffo (Globant) at Conf42 DevOps 2023 on planning microservice CI/CD with trunk-based branches, promoted artifacts, templates and APM
+- [Tell Melodic your deadline and budget, and it picks the cloud machines](https://www.conf42.com/blog/devops2023/melodic-utility-function-multicloud-scaling.md) (Conf42 DevOps 2023): Maciej Riedl (7bulls.com) at Conf42 DevOps 2023 on Melodic and Morphemic, open-source multi-cloud deployment that reconfigures apps from live metrics
 - [One Log4Shell weekend, two teams, and what DORA says about the gap](https://www.conf42.com/blog/devops2023/log4shell-story-dora-capabilities.md) (Conf42 DevOps 2023): Nathen Harvey and Amanda Lewis (Google Cloud) at Conf42 DevOps 2023 on why capabilities like CI and loose coupling decide how a CVE weekend goes
 - [The real bill for instrumentation is distraction, not Datadog](https://www.conf42.com/blog/devops2023/instrumentation-is-a-liability.md) (Conf42 DevOps 2023): Prathamesh Sonpatki (Last9.io) at Conf42 DevOps 2023 on the hidden cost of instrumentation and why emitting less telemetry is the fix
 - [Run incident response, observability and capacity planning on yourself](https://www.conf42.com/blog/devops2023/incident-response-for-humans.md) (Conf42 DevOps 2023): Julie Gunderson (AWS) and Ana Margarita Medina (Lightstep) at Conf42 DevOps 2023 on applying reliability practices to humans to prevent burnout
 - [Humana put the change board inside the pipeline, and patented it](https://www.conf42.com/blog/devops2023/humana-greenlight-api-pipeline-compliance.md) (Conf42 DevOps 2023): Rupesh Kumar and Andrew Foster (Humana) at Conf42 DevOps 2023 on scaling DevOps in a regulated insurer with Greenlight API, a pipeline compliance gate
+- [Flux or Argo CD? Both deploy 200 apps in 90 seconds, so pick by model](https://www.conf42.com/blog/devops2023/flux-vs-argo-cd-model-not-speed.md) (Conf42 DevOps 2023): Ismael Hommani and Clement Loiselet (WeScale) at Conf42 DevOps 2023 compare Flux and Argo CD by model, user experience and a 200-deployment benchmark
 - [From dotnet new to Azure Container Registry, one Dockerfile at a time](https://www.conf42.com/blog/devops2023/dotnet-microservices-docker-azure-registry.md) (Conf42 DevOps 2023): Hamida Rebai (Microsoft) at Conf42 DevOps 2023 on containerising .NET microservices with Docker and pushing images to Azure Container Registry
 - [Measure DevSecOps maturity from the tools, not from a survey](https://www.conf42.com/blog/devops2023/devsecops-maturity-from-api-data.md) (Conf42 DevOps 2023): Sandeep Panghal (Tata Consultancy Services) and Juan Antonio Conde (Zurich) at Conf42 DevOps 2023 on DataHook, DevSecOps metrics pulled from tool APIs
 - [DataOps plus data mesh, or the data team that owns its infra](https://www.conf42.com/blog/devops2023/dataops-mesh-data-team-owns-infra.md) (Conf42 DevOps 2023): Agita Jaunzeme (VMware) at Conf42 DevOps 2023 on combining DataOps and data mesh so domain teams own pipelines and infrastructure
 - [DataOps is the old dev-versus-ops wall, rebuilt between data and infra teams](https://www.conf42.com/blog/devops2023/dataops-borrows-the-devops-playbook.md) (Conf42 DevOps 2023): Antoni Ivanov (VMware) at Conf42 DevOps 2023 on DataOps with Versatile Data Kit, letting infra teams set policy while data teams just deploy
+- [Your forgotten DNS records are someone else's free subdomain](https://www.conf42.com/blog/devops2023/dangling-dns-records-subdomain-takeover.md) (Conf42 DevOps 2023): Simon Gurney (Punk Security) at Conf42 DevOps 2023 on subdomain and NS takeovers, why DevOps delegation multiplies them, and DNS Reaper
 - [Your CI/CD is designed by your org chart, so plan it there](https://www.conf42.com/blog/devops2023/ci-cd-is-an-organisation-problem.md) (Conf42 DevOps 2023): Pawel Piwosz (EPAM Systems) at Conf42 DevOps 2023 on designing CI/CD at enterprise level, a mind map from Conway's law to SBOMs
 
 ## November 2026
@@ -2714,8 +2731,13 @@
 - [Your GitHub Actions secret is already in 13 places](https://www.conf42.com/blog/devops2023/github-actions-secrets-short-lived-certs.md) (Conf42 DevOps 2023): Kenneth DuMez (Teleport) at Conf42 DevOps 2023 on replacing static GitHub Actions secrets with short-lived certificates from Teleport Machine ID
 - [From chroot to Codespaces, the long war on works-on-my-machine](https://www.conf42.com/blog/devops2023/codespaces-ends-works-on-my-machine.md) (Conf42 DevOps 2023): Rizel Scarlett (GitHub) at Conf42 DevOps 2023 on why developers code inside containers and how GitHub Codespaces turns dev containers into config as code
 
-## December 2022
-- [The first event of its kind - Web 3.0 2022!](https://www.conf42.com/blog/2022-12-15-web3-the-last-event-of-the-year.md): Join us for the last event of the year
+## December 2026
+- [Conf42 Web 3.0 2022: smart contracts, leaky wristbands and zero trust](https://www.conf42.com/blog/web2022/web3-roundup-wallets-wearables-zero-trust.md) (Conf42 Web 3.0 2022): Conf42 Web 3.0 2022 roundup: crypto payments, Scaffold-ETH, the Zenroom crypto VM, Bluetooth LE attacks on wearables and zero trust for IoT
+- [Zero trust for IoT means a quarantine group for the chatty device](https://www.conf42.com/blog/web2022/zero-trust-iot-quarantine-the-chatty-device.md) (Conf42 Web 3.0 2022): Syed Rehan (AWS) at Conf42 Web 3.0 2022 on applying zero trust to IoT fleets with least-privilege policies, Device Defender ML Detect and quarantine
+- [Zenroom signs Ethereum and Bitcoin transactions from plain-English scripts](https://www.conf42.com/blog/web2022/zenroom-crypto-vm-in-plain-english.md) (Conf42 Web 3.0 2022): Andrea D'Intino (Forkbomb) at Conf42 Web 3.0 2022 on Zenroom, a deterministic crypto VM scripted in English-like Zencode for multi-chain interop
+- [Scaffold-ETH takes a dApp from yarn chain to a public URL in one sitting](https://www.conf42.com/blog/web2022/scaffold-eth-dapp-in-one-sitting.md) (Conf42 Web 3.0 2022): Kevin Jones (NGINX) at Conf42 Web 3.0 2022 on building, testing and shipping an Ethereum dApp with Scaffold-ETH, Hardhat and a self-adapting React UI
+- [A crypto checkout where the merchant never touches crypto](https://www.conf42.com/blog/web2022/crypto-checkout-that-settles-in-fiat.md) (Conf42 Web 3.0 2022): Filipe Castro (Utrust) at Conf42 Web 3.0 2022 on accepting crypto payments at checkout while settling in fiat, with no volatility risk for the merchant
+- [Your fitness band's BLE encryption ends at the phone's Bluetooth stack](https://www.conf42.com/blog/web2022/ble-encryption-ends-at-the-phone.md) (Conf42 Web 3.0 2022): Meghana Rao and Ananya M Gowda (Deep Armor) at Conf42 Web 3.0 2022 on how any Bluetooth-permitted app can read a wearable's decrypted data
 
 ## November 2026
 - [Ten thousand findings at release, or one or two per commit?](https://www.conf42.com/blog/devsecops2022/ten-thousand-findings-or-one-per-commit.md) (Conf42 DevSecOps 2022): Stefania Chaplin (GitLab) at Conf42 DevSecOps 2022 on moving security scans into the developer's merge request, with culture first and tools second
@@ -2724,15 +2746,45 @@
 - [Your autoscalers are only as good as your pod requests](https://www.conf42.com/blog/devsecops2022/kubernetes-autoscalers-trust-your-requests.md) (Conf42 DevSecOps 2022): Eli Birger (PerfectScale) at Conf42 DevSecOps 2022 on why HPA and Cluster Autoscaler can't fix bad pod requests, and how to right-size them
 - [If secure access isn't the easy path, secrets.txt wins](https://www.conf42.com/blog/devsecops2022/kubernetes-access-secrets-txt-short-lived-certs.md) (Conf42 DevSecOps 2022): Kenneth DuMez (Teleport) at Conf42 DevSecOps 2022 on why Kubernetes access breaks at scale and how SSO-backed short-lived certificates replace shared kubeconfigs
 - [Your database password is older than half your team](https://www.conf42.com/blog/devsecops2022/dynamic-database-credentials-with-vault.md) (Conf42 DevSecOps 2022): Dewan Ahmed (Aiven) at Conf42 DevSecOps 2022 on replacing static database passwords with short-lived, audited credentials from HashiCorp Vault
+
+## December 2026
+- [Conf42 DevSecOps 2022: your package manager is part of the attack surface](https://www.conf42.com/blog/devsecops2022/devsecops-2022-roundup-supply-chain-and-secrets.md) (Conf42 DevSecOps 2022): Conf42 DevSecOps 2022 roundup: SBOMs and package manager bugs, secrets in Git, DAST in CI/CD, threat modelling, cloud IAM, MLSecOps and platform lessons
+- [Wrap the secret scanner, then send its findings to the backlog](https://www.conf42.com/blog/devsecops2022/wrap-the-scanner-ship-findings-to-backlog.md) (Conf42 DevSecOps 2022): Audrey Long (Microsoft) at Conf42 DevSecOps 2022 on wrapping Yelp's detect-secrets for Azure DevOps and turning scan results into backlog bugs
+- [An error nobody traces is both happening and not happening](https://www.conf42.com/blog/devsecops2022/unobserved-errors-still-happen.md) (Conf42 DevSecOps 2022): DeveloperSteve Coochin (Lumigo) at Conf42 DevSecOps 2022 on tracing a Flask app from local debugging to OpenTelemetry on AWS ECS
+
+## November 2026
 - [API sprawl needs one control plane, whatever the APIs run on](https://www.conf42.com/blog/devsecops2022/universal-api-management-three-personas.md) (Conf42 DevSecOps 2022): Akshata Sawant (MuleSoft) at Conf42 DevSecOps 2022 on sustainable API management - design-time governance, policies and Flex Gateway for APIs on any cloud
 - [A 1999 threat model still fits your 2022 CI/CD pipeline](https://www.conf42.com/blog/devsecops2022/stride-threat-model-for-ci-cd-pipelines.md) (Conf42 DevSecOps 2022): Darren Richardson (Eficode) at Conf42 DevSecOps 2022 on applying Microsoft's STRIDE model to every trust boundary of a modern DevOps toolchain
+
+## December 2026
+- [Redundancy buys reliability and a bigger attack surface](https://www.conf42.com/blog/devsecops2022/redundancy-grows-the-attack-surface.md) (Conf42 DevSecOps 2022): Kalyan Dhokte (Cognizant Technology Solutions) at Conf42 DevSecOps 2022 on why SREs should own security in the pipeline, chaos experiments included
+- [Red team your own AWS account and tell nobody first](https://www.conf42.com/blog/devsecops2022/red-team-your-own-aws-without-warning.md) (Conf42 DevSecOps 2022): Josh Armitage (Contino) at Conf42 DevSecOps 2022 on a surprise red team against a consultancy's own AWS - 12 minutes to identify, 88 to contain
+
+## November 2026
 - [Your scanner matches names; the vulnerability lives in a method](https://www.conf42.com/blog/devsecops2022/reachability-beats-package-name-matching.md) (Conf42 DevSecOps 2022): Henrik Plate (Endor Labs) at Conf42 DevSecOps 2022 on code-centric vulnerability management with Eclipse Steady - fix commits, call graphs and bloat
+
+## December 2026
+- [No team wants your platform capability? You're building the wrong thing](https://www.conf42.com/blog/devsecops2022/platforms-need-launching-customers.md) (Conf42 DevSecOps 2022): Geert-Hinke Addink (Qxperts) and Hylke Stapersma (Nationale-Nederlanden) at Conf42 DevSecOps 2022 on building an internal platform teams adopt willingly
+- [A placeholder pod turns a four-minute node wait into seven seconds](https://www.conf42.com/blog/devsecops2022/placeholder-pods-cut-node-wait-to-seconds.md) (Conf42 DevSecOps 2022): Chris Nesbitt-Smith (UK Government) at Conf42 DevSecOps 2022 on why Kubernetes node scaling takes minutes and how low-priority placeholder pods pre-scale
+- [Constant patching isn't technical debt, it's technical inflation](https://www.conf42.com/blog/devsecops2022/patching-is-technical-inflation-not-debt.md) (Conf42 DevSecOps 2022): Giulio Vian (Unum) at Conf42 DevSecOps 2022 on why continuous updates aren't technical debt, and what rebuilding production every day takes
+
+## November 2026
 - [OpenTelemetry already sees your code in prod. Nobody looks](https://www.conf42.com/blog/devsecops2022/opentelemetry-feedback-loop-developers-skip.md) (Conf42 DevSecOps 2022): Roni Dover (Digma) at Conf42 DevSecOps 2022 on turning free OpenTelemetry data into continuous feedback developers actually use while coding
 - [You can't SSH into a container that died an hour ago](https://www.conf42.com/blog/devsecops2022/logs-as-the-devsecops-source-of-truth.md) (Conf42 DevSecOps 2022): Arfan Sharif (CrowdStrike) at Conf42 DevSecOps 2022 on centralised log management as the shared source of truth for dev, ops and security teams
+
+## December 2026
+- [Your roadmap needs a roadmap for how you'll ship it](https://www.conf42.com/blog/devsecops2022/flow-roadmap-how-you-ship-the-roadmap.md) (Conf42 DevSecOps 2022): Steve Pereira (Visible Value Stream Consulting) at Conf42 DevSecOps 2022 on flow engineering, four team maps that end in a flow roadmap
+- [Every new line of code is as risky as it was in 2016](https://www.conf42.com/blog/devsecops2022/every-line-as-risky-as-2016.md) (Conf42 DevSecOps 2022): Jon Peck (GitHub) at Conf42 DevSecOps 2022 on developer-first security, with dependency, secret and CodeQL scanning before code reaches main
+
+## November 2026
 - [Every dependency is code you outsourced to a stranger](https://www.conf42.com/blog/devsecops2022/every-dependency-is-outsourced-code.md) (Conf42 DevSecOps 2022): Ixchel Ruiz (JFrog) at Conf42 DevSecOps 2022 on vetting dependencies before you add them, and keeping the alerts that follow down to what matters
 
-## December 2022
-- [The DevSecOps event is here!](https://www.conf42.com/blog/2022-12-01-the-festive-vibe-with-devsecops.md): Feel the festive vibe with the best combo!
+## December 2026
+- [The digital nomad's first rule is to ask for the absurd](https://www.conf42.com/blog/devsecops2022/digital-nomad-rule-ask-for-the-absurd.md) (Conf42 DevSecOps 2022): Arafat Khan (Shopify) at Conf42 DevSecOps 2022 on working remotely from a ski hostel and across Canada by negotiating stays and testing cities cheaply
+- [Coding got you the job, influence gets you the career](https://www.conf42.com/blog/devsecops2022/coding-gets-the-job-influence-the-career.md) (Conf42 DevSecOps 2022): Tom Henricksen (Code is Easy) at Conf42 DevSecOps 2022 on why developers stall without soft skills, and his LUCK model for building influence
+- [Developers often know they're shipping the vulnerability](https://www.conf42.com/blog/devsecops2022/codeql-in-the-ide-before-commit.md) (Conf42 DevSecOps 2022): Joylynn Kirui (Microsoft) at Conf42 DevSecOps 2022 on defensive programming, ten secure coding standards and running CodeQL in the IDE
+- [Azure security starts with deleting your storage account keys](https://www.conf42.com/blog/devsecops2022/azure-security-stop-using-account-keys.md) (Conf42 DevSecOps 2022): Radu Vunvulea (Endava) at Conf42 DevSecOps 2022 on Azure security practices - Key Vault, RBAC, short-lived SAS tokens, column encryption and WAF
+- [A 15-year-old pen tester shows how your login form falls over](https://www.conf42.com/blog/devsecops2022/attacker-view-of-web-app-basics.md) (Conf42 DevSecOps 2022): Francesco Vecchi at Conf42 DevSecOps 2022 demos XSS, SQL injection, broken auth and LFI from the attacker's side, then the cheap fixes
 
 ## November 2026
 - [When every S3 bucket fails the CIS benchmark, the benchmark tells you nothing](https://www.conf42.com/blog/devsecops2022/when-every-s3-bucket-fails-cis.md) (Conf42 DevSecOps 2022): Chris Webber (Open Raven) at Conf42 DevSecOps 2022 on prioritising S3 risk by what data is inside, who can write to it, and what you can delete
@@ -2742,15 +2794,20 @@
 - [Your firewall can't see an adversarial example](https://www.conf42.com/blog/devsecops2022/mlsecops-every-ai-model-vulnerable-by-design.md) (Conf42 DevSecOps 2022): Eugene Neelou (Adversa) at Conf42 DevSecOps 2022 on MLSecOps, a stage-by-stage plan for securing AI pipelines that are vulnerable by design
 - [Your Rust crate declares 17 transitive dependencies and calls about 6](https://www.conf42.com/blog/devsecops2022/metadata-is-not-source-code.md) (Conf42 DevSecOps 2022): Joseph Hejderup (Endor Labs) at Conf42 DevSecOps 2022 on why dependency tools should use lightweight static analysis instead of manifest metadata
 - [Lyra searches a million movie titles in 41 microseconds, in JavaScript](https://www.conf42.com/blog/js2022/lyra-full-text-search-in-microseconds.md) (Conf42 JavaScript 2022): Michele Riva (NearForm) at Conf42 JavaScript 2022 on Lyra, a dependency-free full-text search engine in TypeScript that runs on every JavaScript runtime
-- [Stop waiting for the build. Evaluate the module instead](https://www.conf42.com/blog/js2022/repl-driven-development-kills-the-build-wait.md) (Conf42 JavaScript 2022): James Diacono (Equimaps) at Conf42 JavaScript 2022 on fast feedback loops, batch processing history and REPL-driven development in JavaScript
-- [A free invite-only site, and the Airtable injection hiding in it](https://www.conf42.com/blog/js2022/nextjs-airtable-invite-site-formula-injection.md) (Conf42 JavaScript 2022): Luciano Mammino (fourTheorem) at Conf42 JavaScript 2022 on a zero-cost invite site with Next.js, Vercel and Airtable, plus the formula injection to avoid
-- [If customers report your JavaScript errors, they are your monitoring](https://www.conf42.com/blog/js2022/your-customers-are-your-error-monitoring.md) (Conf42 JavaScript 2022): Finbar Fleming (Rollbar) at Conf42 JavaScript 2022 on why client-side errors go unseen in production and how error monitoring shortens the fix
-- [Generate your TypeScript types from the GraphQL schema](https://www.conf42.com/blog/js2022/typescript-graphql-end-to-end-type-safety.md) (Conf42 JavaScript 2022): Roy Derks (StepZen) at Conf42 JavaScript 2022 on end-to-end type safety by generating TypeScript types and hooks from a GraphQL schema
 
-## November 2022
-- [The language of Aliens](https://www.conf42.com/blog/2022-11-13-java-script-2022-the-alien-language.md): The final countdown to the Java Script 2022 event!
+## December 2026
+- [Conf42 JavaScript 2022: types without builds, compilers you write yourself](https://www.conf42.com/blog/js2022/conf42-javascript-2022-roundup.md) (Conf42 JavaScript 2022): The Conf42 JavaScript 2022 roundup - 35 talks on types, frameworks under the hood, WebAssembly, serverless, testing, search in the browser and code for humans.
 
 ## November 2026
+- [Stop waiting for the build. Evaluate the module instead](https://www.conf42.com/blog/js2022/repl-driven-development-kills-the-build-wait.md) (Conf42 JavaScript 2022): James Diacono (Equimaps) at Conf42 JavaScript 2022 on fast feedback loops, batch processing history and REPL-driven development in JavaScript
+- [A free invite-only site, and the Airtable injection hiding in it](https://www.conf42.com/blog/js2022/nextjs-airtable-invite-site-formula-injection.md) (Conf42 JavaScript 2022): Luciano Mammino (fourTheorem) at Conf42 JavaScript 2022 on a zero-cost invite site with Next.js, Vercel and Airtable, plus the formula injection to avoid
+
+## December 2026
+- [After serverless, the infrastructure is inferred from your code](https://www.conf42.com/blog/js2022/after-serverless-infrastructure-from-code.md) (Conf42 JavaScript 2022): Domenico Musto (Chronomics) at Conf42 JavaScript 2022 on platform as code and infrastructure from code, demoed with Pulumi and Serverless Cloud
+
+## November 2026
+- [If customers report your JavaScript errors, they are your monitoring](https://www.conf42.com/blog/js2022/your-customers-are-your-error-monitoring.md) (Conf42 JavaScript 2022): Finbar Fleming (Rollbar) at Conf42 JavaScript 2022 on why client-side errors go unseen in production and how error monitoring shortens the fix
+- [Generate your TypeScript types from the GraphQL schema](https://www.conf42.com/blog/js2022/typescript-graphql-end-to-end-type-safety.md) (Conf42 JavaScript 2022): Roy Derks (StepZen) at Conf42 JavaScript 2022 on end-to-end type safety by generating TypeScript types and hooks from a GraphQL schema
 - [Your APM ships raw spans home to compute a latency number](https://www.conf42.com/blog/kubenative2022/apm-should-decide-at-the-edge.md) (Conf42 Kube Native 2022): Shahar Azulay (groundcover) at Conf42 Kube Native 2022 on why centralised APM can't scale with microservices and how eBPF moves decisions to the edge.
 
 ## October 2022

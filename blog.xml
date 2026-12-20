@@ -616,6 +616,176 @@
 &lt;p&gt;&lt;a href="https://youtu.be/uWpE_rKilM8"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
+<title>Terraform feature flags are just count, a ternary and a YAML file</title>
+<link href="https://www.conf42.com/blog/devops2023/terraform-feature-flags-count-zero"/>
+<id>https://www.conf42.com/blog/devops2023/terraform-feature-flags-count-zero</id>
+<published>2026-12-20T00:00:00Z</published>
+<updated>2026-12-20T00:00:00Z</updated>
+<summary>Prabesh Thapa at Conf42 DevOps 2023 on building feature flags in Terraform with count, conditional expressions and a config.yaml of toggles</summary>
+<content type="html">&lt;p&gt;Terraform has no feature-flag keyword, and it doesn't need one. Prabesh Thapa, an SRE and DevOps engineer, showed at Conf42 DevOps 2023 that the whole pattern comes down to the count meta-argument, a conditional expression, and a place to keep your flags, ideally a config.yaml that describes the whole environment at a glance.&lt;/p&gt;
+&lt;p&gt;It is a short, beginner-friendly talk with a DigitalOcean demo, and the code is on GitHub.&lt;/p&gt;
+&lt;h2&gt;Why flags in infrastructure code?&lt;/h2&gt;
+&lt;p&gt;Feature flags, also called toggles or switches, have long been used in application code to turn features on and off without new code, fed from config files, environment variables or platforms like LaunchDarkly. Thapa's argument is that the same benefits carry over to infrastructure: provision resources selectively per environment (a small instance on dev, a bigger one on prod), scale up or down without code changes, control rollouts with blue-green or canary patterns, and debug more easily because you know which change was switched on when.&lt;/p&gt;
+&lt;h2&gt;The trick is count = 0&lt;/h2&gt;
+&lt;p&gt;The count meta-argument creates a given number of identical resources, and works on every resource type and on modules. The detail that makes flags possible: "if we set count to zero, then the resource will not be created at all." Combine that with Terraform's conditional expression, &lt;code&gt;condition ? true_val : false_val&lt;/code&gt;, and you have a toggle. Count plus conditional expression equals feature flags.&lt;/p&gt;
+&lt;h2&gt;Three kinds of toggle&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Environment toggles.&lt;/strong&gt; A variable called env defaults to dev. One DigitalOcean droplet resource, the puny VM (s-1vcpu-1gb), gets a count of 1 when env is dev and 0 otherwise. Another, the beefy VM (s-4vcpu-8gb), gets a count of 3 when env is prod and 0 otherwise. Run plan with the default and you get one small droplet; override env to prod and you get three big ones.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Resource toggles.&lt;/strong&gt; Same mechanism, but keyed on a dedicated flag rather than the environment: a load balancer with &lt;code&gt;count = var.provision_lb ? 1 : 0&lt;/code&gt;, the flag living in a locals block.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Module toggles.&lt;/strong&gt; Pass count to a module and the whole module becomes optional, which Terraform has supported since version 0.13. His demo gates a load balancer module and a database module this way.&lt;/p&gt;
+&lt;p&gt;He also points to further uses: blue-green deployments with DigitalOcean floating IPs, and canary releases with AWS ALB target groups.&lt;/p&gt;
+&lt;h2&gt;Where should the flags live?&lt;/h2&gt;
+&lt;p&gt;Two options. Flags in a locals block in main.tf are simple, and you reference them as &lt;code&gt;local.feature_flags.provision_lb&lt;/code&gt;. His favourite is a config.yaml loaded with &lt;code&gt;yamldecode(file("config.yaml"))&lt;/code&gt;, holding the environment name, the feature flags (provision_lb, provision_db) and the network layout of regions, VPCs, availability zones and subnets. His reason: you get a complete picture of the infrastructure without digging through variables and Terraform files. In the demo, flipping provision_lb and then provision_db to true in the YAML is all it takes for the next plan to add the load balancer and the database.&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Terraform users who copy whole directories per environment, or who comment out resources to disable them. Experienced HashiCorp users will know the pattern; this is a tidy refresher with a config-file layout worth borrowing.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Travis Gosselin on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Travis_Gosselin_unleashing_deploy_velocity_feature_flags"&gt;deploy velocity with feature flags&lt;/a&gt; at Conf42 SRE 2022.&lt;/li&gt;
+&lt;li&gt;Ran Isenberg on &lt;a href="https://www.conf42.com/DevSecOps_2022_Ran_Isenberg_level_up_cicd_smart_aws_feature_flags"&gt;smarter CI/CD with AWS feature flags&lt;/a&gt; at Conf42 DevSecOps 2022.&lt;/li&gt;
+&lt;li&gt;Roberth Strand on &lt;a href="https://www.conf42.com/DevOps_2023_Roberth_Strand_achieve_gitops_terraform_kubernetes"&gt;GitOps with Terraform and Kubernetes&lt;/a&gt;, from the same event.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/DevOps_2023_Prabesh_Thapa_feature_flags_terraform"&gt;Watch Prabesh Thapa's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/9mkNEazCtfY"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Let the cluster's Kubernetes version pick its add-ons, not a human with kubectl label</title>
+<link href="https://www.conf42.com/blog/devops2023/sveltos-labels-from-cluster-runtime-state"/>
+<id>https://www.conf42.com/blog/devops2023/sveltos-labels-from-cluster-runtime-state</id>
+<published>2026-12-20T00:00:00Z</published>
+<updated>2026-12-20T00:00:00Z</updated>
+<summary>Gianluca Mardente (Cisco Systems) at Conf42 DevOps 2023 on Sveltos, which deploys add-ons across many clusters and relabels them from runtime state</summary>
+<content type="html">&lt;p&gt;Running ten or a hundred Kubernetes clusters is easy now; keeping the same CNI, policy engine and other add-ons consistent across all of them is not. Gianluca Mardente, Principal Engineer at Cisco Systems, used his Conf42 DevOps 2023 talk to introduce Sveltos, his open-source project that deploys add-ons from one management cluster to every cluster matching a label selector, and that can set those labels itself based on what each cluster is actually running.&lt;/p&gt;
+&lt;p&gt;It is a short, focused tour of the project's core objects, illustrated with a Kyverno, Calico and Gatekeeper example.&lt;/p&gt;
+&lt;h2&gt;Where does Sveltos run?&lt;/h2&gt;
+&lt;p&gt;Sveltos is installed in a management cluster and manages add-ons in the clusters it can reach. It has built-in support for Cluster API, so any Cluster API-provisioned cluster is picked up with no extra steps. Other clusters, such as GKE or EKS, are registered with Sveltos and get their own SveltosCluster resource in the management cluster.&lt;/p&gt;
+&lt;h2&gt;One ClusterProfile, many clusters&lt;/h2&gt;
+&lt;p&gt;The main object is the ClusterProfile. Its spec has two parts: a cluster selector, which is a plain Kubernetes label selector, and a list of Helm charts. His example selects clusters labelled environment production and deploys the Kyverno chart, version 2.5.0. Label two workload clusters, and Sveltos notices the match and installs Kyverno on both.&lt;/p&gt;
+&lt;p&gt;Per-cluster values come from the management cluster at deploy time. For Calico, the profile tells Sveltos to read the pod CIDR from the Cluster instance's spec (the clusterNetwork pod CIDR blocks) at the moment it installs Calico. Besides the Cluster object, Sveltos can read from the infrastructure provider instance, the KubeadmControlPlane and Secrets.&lt;/p&gt;
+&lt;h2&gt;What happens when someone kubectl-deletes an add-on?&lt;/h2&gt;
+&lt;p&gt;Sveltos installs an agent in each managed cluster with one job: watch every resource Sveltos deployed and report changes. In the demo an admin runs kubectl delete on the Kyverno deployment. The agent flags the drift, the management cluster reconciles, and Kyverno comes back. In Mardente's words, "there is absolutely no admin intervention that is needed."&lt;/p&gt;
+&lt;h2&gt;Classifiers: labels from runtime state&lt;/h2&gt;
+&lt;p&gt;The part that sets Sveltos apart is the Classifier. With hundreds of clusters, he argued, "we cannot expect those management cluster admin to be the only one in charge of setting the labels on each clusters." A Classifier describes a runtime condition and the labels a matching cluster should get.&lt;/p&gt;
+&lt;p&gt;His example: one Classifier matches Kubernetes versions from 1.24 up to (but not including) 1.25 and adds the label gatekeeper=v3-9; a ClusterProfile for that label installs Gatekeeper 3.9.0. A second Classifier matches 1.25 and above and sets gatekeeper=v3-10, tied to a profile with Gatekeeper 3.10.0. Upgrade one cluster from 1.24.2 to 1.25.2 and the chain runs on its own: the cluster stops matching the first Classifier, gets the new label, matches the other profile, and Gatekeeper is upgraded. Nobody has to remember to relabel a cluster after an upgrade, which is exactly the step people forget. Classifiers can also match on any Kubernetes resource present in the cluster, not only the version.&lt;/p&gt;
+&lt;h2&gt;Snapshots and rollback&lt;/h2&gt;
+&lt;p&gt;A Snapshot resource tells Sveltos to record the deployed configuration on a schedule (hourly in his example). With sveltosctl, the CLI he wrote for the project, you can diff two snapshots and roll the configuration back to an earlier one. The abstract also describes a DryRun mode that previews which charts and resources would change in which clusters; the talk itself doesn't demo it.&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Platform teams running Cluster API or a fleet of managed clusters who are tired of per-cluster add-on scripts. If you already run Argo CD ApplicationSets or Flux, the Classifier idea is the part worth stealing. Docs and examples live at projectsveltos.io and github.com/projectsveltos.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Gianluca Mardente on &lt;a href="https://www.conf42.com/Cloud_Native_2024_Gianluca_Mardente_scaling_secrets_kubernetes"&gt;scaling secrets in Kubernetes&lt;/a&gt; at Conf42 Cloud Native 2024.&lt;/li&gt;
+&lt;li&gt;Ismael Hommani and Clement Loiselet on &lt;a href="https://www.conf42.com/DevOps_2023_Ismael_Hommani_Clement_Loiselet_flux_argocd"&gt;Flux or Argo CD&lt;/a&gt;, from the same event.&lt;/li&gt;
+&lt;li&gt;Utibeabasi Umanah on &lt;a href="https://www.conf42.com/Kube_Native_2022_Utibeabasi_Umanah_gitops_argocd"&gt;GitOps with Argo CD&lt;/a&gt; at Conf42 Kube Native 2022.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/DevOps_2023_Gianluca_Mardente_kubernetes_addons_multiple_cluster_runtime_state"&gt;Watch Gianluca Mardente's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/Xi2HvRfaNYI"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Page on burn rate, not on CPU: SLO alerts that let you sleep</title>
+<link href="https://www.conf42.com/blog/devops2023/slo-burn-rate-alerts-3am"/>
+<id>https://www.conf42.com/blog/devops2023/slo-burn-rate-alerts-3am</id>
+<published>2026-12-20T00:00:00Z</published>
+<updated>2026-12-20T00:00:00Z</updated>
+<summary>Joe Blubaugh (Grafana Labs) at Conf42 DevOps 2023 on SLOs, error budgets and multi-window burn-rate alerts that only page for real user pain</summary>
+<content type="html">&lt;p&gt;If your pager goes off because CPU is high while checkout works fine, your alerts are measuring the wrong thing. At Conf42 DevOps 2023, Joe Blubaugh, Principal Software Engineer at Grafana Labs, argues that service level objectives are the cure for noisy on-call: alert on the symptoms users feel, measure how fast you are spending your error budget, and only wake someone when that spend is fast enough to matter.&lt;/p&gt;
+&lt;p&gt;Blubaugh has spent ten years building and running distributed systems at Google, Twitter and startups, and he describes his relationship with on-call as love/hate. The talk is short, practical and ends with a table you can paste straight into your alerting rules.&lt;/p&gt;
+&lt;h2&gt;Why is bad on-call a retention problem?&lt;/h2&gt;
+&lt;p&gt;He opens with burnout, citing a figure that 75% of software engineers show symptoms of it. The causes he lists (unclear expectations, lack of autonomy, inability to unplug, inability to ship) map almost one-to-one onto bad on-call: nobody knows who owns the alert, you get paged at 3am for minor things, and you spend the day firefighting instead of committing code. People quit, and the institutional knowledge walks out with them. As he puts it, "No matter how good your system documentation is, you can't recover from huge turnover."&lt;/p&gt;
+&lt;p&gt;A good on-call shift, in his framing, has the right people on call for the right systems, and every alert is meaningful and actionable.&lt;/p&gt;
+&lt;h2&gt;What goes into an indicator?&lt;/h2&gt;
+&lt;p&gt;A service level is about the quality of service a system gives its users, not about a single microservice. You build an indicator in three steps: a prose question (can users sign in?), the metric that answers it (a &lt;code&gt;login_requests_count&lt;/code&gt; counter), and some math that turns it into a number between 0 and 1, such as non-5xx requests over all requests in a PromQL ratio. Common shapes are ratios (successful over total requests), thresholds (backup throughput over 40 Gbps) and percentiles (p99 latency under 500ms).&lt;/p&gt;
+&lt;h2&gt;How strict should the objective be?&lt;/h2&gt;
+&lt;p&gt;Less strict than your VP of engineering wants. His downtime table makes the point: 99% over 7 days allows 1 hour 41 minutes of total downtime, 99.9% over 28 days allows 40 minutes, and five nines over 28 days leaves you 25 seconds. His advice is to look at the last few months of the indicator, pick a target you already roughly meet, leave a safety margin and tighten later. A blanket top-down rule that every service must hit 99% sabotages a team on day one, before anyone knows how the system actually performs.&lt;/p&gt;
+&lt;h2&gt;Alerting is triage, not maintenance&lt;/h2&gt;
+&lt;p&gt;The core of the talk is the split between symptoms and causes. Pods running out of memory is a cause; checkout being broken is a symptom. Causes belong in regular system check-ups during working hours. Symptoms are what should page. "Alerting is not about maintaining systems," Blubaugh said at Conf42 DevOps 2023, and then the line that gives the talk its title: "You shouldn't be getting up at three in the morning for maintenance tasks. You should be getting up at three in the morning when something is broken."&lt;/p&gt;
+&lt;h2&gt;Burn rate, with two windows&lt;/h2&gt;
+&lt;p&gt;Treat the objective as a budget and errors as spending, like a startup's cash burn. He sorts burn into four buckets: sustained high or transient extremely high burn should wake you; sustained moderate burn is for the morning, but must be prioritised; sustained low burn is check-up work; transient moderate blips should not alert at all, because big systems always have a switch being replaced somewhere.&lt;/p&gt;
+&lt;p&gt;To avoid paging too early or too late, each alert checks the burn rate over a short and a long window at once. The long window stops brief spikes from paging; the short one makes the alert resolve quickly once things recover. His severity table:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Short window&lt;/th&gt;
+&lt;th&gt;Long window&lt;/th&gt;
+&lt;th&gt;Burn rate&lt;/th&gt;
+&lt;th&gt;Severity&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;5 minutes&lt;/td&gt;
+&lt;td&gt;1 hour&lt;/td&gt;
+&lt;td&gt;14.4x budget&lt;/td&gt;
+&lt;td&gt;urgent&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;30 minutes&lt;/td&gt;
+&lt;td&gt;6 hours&lt;/td&gt;
+&lt;td&gt;6x budget&lt;/td&gt;
+&lt;td&gt;high&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;2 hours&lt;/td&gt;
+&lt;td&gt;1 day&lt;/td&gt;
+&lt;td&gt;3x budget&lt;/td&gt;
+&lt;td&gt;moderate&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;6 hours&lt;/td&gt;
+&lt;td&gt;3 days&lt;/td&gt;
+&lt;td&gt;1x budget&lt;/td&gt;
+&lt;td&gt;low&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Teams whose pager is mostly noise, and anyone about to introduce SLOs and wondering where to start. It is an introduction, not a tour of tooling, and it is about 20 minutes well spent before you rewrite your alert rules.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Fred Moyer on &lt;a href="https://www.conf42.com/Observability_2023_Fred_Moyer_slos_error_budgets_scale"&gt;SLOs and error budgets at scale&lt;/a&gt; at Conf42 Observability 2023.&lt;/li&gt;
+&lt;li&gt;Einat Mahat on &lt;a href="https://www.conf42.com/Incident_Management_2023_Einat_Mahat_oncall_heroes_effective_practices"&gt;effective on-call practices&lt;/a&gt; at Conf42 Incident Management 2023.&lt;/li&gt;
+&lt;li&gt;Sylvain Kalache on &lt;a href="https://www.conf42.com/Observability_2026_Sylvain_Kalache_burnout_oncall_sre"&gt;health checks for your team&lt;/a&gt; at Conf42 Observability 2026.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/DevOps_2023_Joe_Blubaugh_bed_less_slo"&gt;Watch Joe Blubaugh's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/LpOskhXZMWQ"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>When security bans your temporary IP allow-list, move the build agent into the VNet</title>
+<link href="https://www.conf42.com/blog/devops2023/self-hosted-agent-inside-the-vnet"/>
+<id>https://www.conf42.com/blog/devops2023/self-hosted-agent-inside-the-vnet</id>
+<published>2026-12-20T00:00:00Z</published>
+<updated>2026-12-20T00:00:00Z</updated>
+<summary>Hong Bu (Microsoft) at Conf42 DevOps 2023 on why a customer forced a self-hosted Azure DevOps agent inside the VNet and how to build one</summary>
+<content type="html">&lt;p&gt;A Microsoft-hosted Azure DevOps agent lives on the public internet, and a customer's zero-trust security team will eventually notice. Hong Bu, Senior Program Manager at Microsoft, told that story at Conf42 DevOps 2023: a mid-project ban on her team's deployment workaround, a week of building a self-hosted agent pool inside the customer's virtual network, and a recorded demo of both the workaround and the fix.&lt;/p&gt;
+&lt;p&gt;Her first takeaway: security is the first thing to consider in a project, not the last.&lt;/p&gt;
+&lt;h2&gt;Why the hosted agent couldn't deploy&lt;/h2&gt;
+&lt;p&gt;The customer ran an Azure web app in front of resources inside a VNet. Deployments to an App Service go through its SCM site, the engine behind App Service deployments, and the customer had locked the SCM site so only requests from their virtual network were allowed. The Microsoft-hosted agent running the team's pipelines sits on the public network by design, so deployments failed with an IP-forbidden error.&lt;/p&gt;
+&lt;p&gt;The team had picked the hosted agent for good reasons: many ready-made VM images, pre-installed tools and runtime dependencies, and Microsoft maintains and patches it for you.&lt;/p&gt;
+&lt;h2&gt;The workaround that got a high-severity ticket&lt;/h2&gt;
+&lt;p&gt;The first fix was simple. Every hosted agent run gets an IP address, so the pipeline added that IP to the SCM site's access rules for the deployment window and removed it afterwards. In the demo she does it by hand, then shows the practical version: a PowerShell script that fetches the agent's runtime IP, adds the rule and removes it after the deployment.&lt;/p&gt;
+&lt;p&gt;It worked, until the customer's security team, running regular scans, raised a high-severity ticket. Even a temporary allow rule for a public IP broke their zero-trust policy. She explained the short window and Microsoft's own protections; they answered that nobody could guarantee the agent wouldn't be attacked during that window. As she put it, "I know this is something that I cannot further negotiate."&lt;/p&gt;
+&lt;h2&gt;Building the self-hosted agent pool&lt;/h2&gt;
+&lt;p&gt;The replacement was a self-hosted agent pool on a virtual machine scale set inside the same VNet, which the SCM site allows by default. The cost is that you own everything the hosted agent gave you for free, and you discover missing tools the slow way, when the pipeline fails on the new agent. The team split in two for a week: one half kept developing in their own subscription, the other built and tested the agent until every pipeline ran cleanly. They held the project timeline.&lt;/p&gt;
+&lt;p&gt;The demo walks through the steps:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Build a custom VM image with the tools your pipelines need (hers was about 8 GB). She recommends the GitHub actions/runner-images repository for step-by-step guidance.&lt;/li&gt;
+&lt;li&gt;Publish the image to an image gallery in Azure.&lt;/li&gt;
+&lt;li&gt;Create a virtual machine scale set from that image, inside the VNet that the SCM site allows.&lt;/li&gt;
+&lt;li&gt;In Azure DevOps project settings, add a new agent pool linked to the scale set. Its agents show up once the VMs are running.&lt;/li&gt;
+&lt;li&gt;Change the pool name in the pipeline YAML from the default hosted agent to the new pool, and rerun.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;The scale set lets the pool scale in and out with the pipeline workload, which takes some of the sting out of running your own agents.&lt;/p&gt;
+&lt;h2&gt;Talk to the security team on day one&lt;/h2&gt;
+&lt;p&gt;Her takeaways: cloud security is a shared responsibility, every organisation has its own requirements, and their security teams are busy, so start the conversation early. A self-hosted agent is more work than a hosted one, but it avoids big losses later. Her summary: "No pains no gains."&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Anyone running Azure DevOps against locked-down customer or enterprise networks, and program managers who want a concrete example of security requirements arriving late. If you already run self-hosted agents in a VNet, the demo will be familiar; the story is the useful part.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Karol Pieciukiewicz on &lt;a href="https://www.conf42.com/DevOps_2024_Karol_Pieciukiewicz_azure_devops_private_agents"&gt;Azure DevOps private agents&lt;/a&gt; at Conf42 DevOps 2024.&lt;/li&gt;
+&lt;li&gt;Greta Jocyte, also from Microsoft, on &lt;a href="https://www.conf42.com/DevOps_2023_Greta_Jocyte_put_sec_in_devops"&gt;why to put Sec in DevOps&lt;/a&gt; at Conf42 DevOps 2023.&lt;/li&gt;
+&lt;li&gt;Kenneth DuMez on &lt;a href="https://www.conf42.com/DevOps_2023_Kenneth_DuMez_static_shared_secrets_github_actions"&gt;static shared secrets in GitHub Actions&lt;/a&gt;, from the same event.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/DevOps_2023_Hong_Bu_vnet_public_network"&gt;Watch Hong Bu's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/jSWvsZt0qNA"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
 <title>Generate SDKs as a service, then trace them before your users do</title>
 <link href="https://www.conf42.com/blog/devops2023/sdks-as-a-service-test-before-you-ship"/>
 <id>https://www.conf42.com/blog/devops2023/sdks-as-a-service-test-before-you-ship</id>
@@ -681,6 +851,45 @@
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://www.conf42.com/DevOps_2023_Ricardo_Castro_baking_in_reliability"&gt;Watch Ricardo Castro's talk&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://youtu.be/Lw7JZxh8dL0"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Python plus Apache Pulsar is enough for a one-person streaming app</title>
+<link href="https://www.conf42.com/blog/devops2023/python-pulsar-streaming-apps-devops"/>
+<id>https://www.conf42.com/blog/devops2023/python-pulsar-streaming-apps-devops</id>
+<published>2026-12-20T00:00:00Z</published>
+<updated>2026-12-20T00:00:00Z</updated>
+<summary>Tim Spann (StreamNative) at Conf42 DevOps 2023 on streaming apps in Python with Apache Pulsar, from schemas and functions to MQTT, Kafka and a Raspberry Pi</summary>
+<content type="html">&lt;p&gt;Real-time data apps usually take a team, but Tim Spann, Developer Advocate at StreamNative, argued at Conf42 DevOps 2023 that a small one can be built by one person with Python and Apache Pulsar as the hub in the middle. His talk walks through what a Pulsar message carries, how schemas, functions and protocol handlers work from Python, how to script a cluster's setup, and ends with a Raspberry Pi tracking the planes over his house in New Jersey.&lt;/p&gt;
+&lt;p&gt;As he put it: "if the application is small enough, you could do this by yourself."&lt;/p&gt;
+&lt;h2&gt;Why Pulsar as the hub?&lt;/h2&gt;
+&lt;p&gt;His pitch is DevOps-shaped. Compute and storage are separate layers, so you can partition, rebalance and scale without taking things down. Clusters are managed from one place through REST endpoints, command-line tools or your automation of choice. Geo-redundancy is built in, and old data can be tiered off to cloud storage or Hadoop automatically. His community numbers: 560+ contributors, 10,000+ commits, 7,000+ Slack members and 1,000+ organisations using it.&lt;/p&gt;
+&lt;h2&gt;What goes into a message?&lt;/h2&gt;
+&lt;p&gt;The value is raw bytes, so anything fits, though JSON, Avro or Protobuf are the sensible choices. Then:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Set a key.&lt;/strong&gt; It helps partitioning, compaction, lookups and debugging, and the table API can keep the latest value per key. His advice is to always set one.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Properties&lt;/strong&gt; for extra key-value pairs, within reason; "don't put a whole database in there."&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A producer name&lt;/strong&gt;, otherwise you get a generated one.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A sequence ID&lt;/strong&gt;, assigned for you to keep ordering.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The schema registry is built in. In Python you define a record class, pass the schema to the producer, and Pulsar versions it; a message that doesn't match the contract is rejected. Avro, Protobuf and JSON are supported by default.&lt;/p&gt;
+&lt;h2&gt;Functions are your own little Lambda&lt;/h2&gt;
+&lt;p&gt;Pulsar Functions are where Python earns its place. A function is a class with a process method called for every message; the return value goes to the output topic, a context object gives access to topics, logs and state, and logs can be routed to their own topic, which another function can consume. His example runs the VADER sentiment library on a JSON field and adds the score to the output. Deploying is one CLI command naming the Python file, class, input topics, log topic and output topic, with options such as auto-ack. Functions can run inside Pulsar, on Kubernetes, or under the open-source Function Mesh project.&lt;/p&gt;
+&lt;h2&gt;Speak MQTT, Kafka or WebSockets&lt;/h2&gt;
+&lt;p&gt;Protocol handlers let existing clients talk to Pulsar unchanged: MQTT (MoP) for devices, AMQP (AoP) for older enterprise systems, Kafka (KoP) so standard Kafka libraries, Python's included, treat Pulsar as a broker, and WebSockets. He shows each from Python: Paho MQTT on port 1883, a WebSocket client sending base64-encoded payloads in a JSON envelope, and the stock kafka-python library.&lt;/p&gt;
+&lt;h2&gt;Scripting the cluster&lt;/h2&gt;
+&lt;p&gt;Pulsar is multi-tenant, so setup is a short script: create a tenant, a namespace, then topics named persistent://tenant/namespace/topic (persistent means kept until acknowledged or expired). The newer Pulsar shell runs these admin and messaging commands interactively or as a batch. The Python client supports Python 3; he suggested starting new projects on 2.11 and matching older clusters otherwise. Consumers get a subscription, a cursor in the broker, so a client that reconnects resumes where it left off.&lt;/p&gt;
+&lt;h2&gt;The Raspberry Pi demo&lt;/h2&gt;
+&lt;p&gt;A PiAware USB stick and antenna pick up aircraft near Newark and JFK, and a short Python app polls the device's local API, adds device stats like temperature, sets a unique key per record and sends the raw JSON to Pulsar, where a function cleans it up for Spark or Flink. A second app streams sensor readings with required fields because they land in a data lake. Others pull from WebSockets and Mastodon. Every one follows the same three steps: make a record, set a key, send it.&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Python developers new to streaming, and anyone choosing between Pulsar and Kafka who wants to see the developer experience. Pulsar regulars will know most of it; the code is in his GitHub, and the free Apache Pulsar in Action book he plugs covers the rest.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Tim Spann on &lt;a href="https://www.conf42.com/Cloud_Native_2022_Tim_Spann_apache_pulsar_development_101_python"&gt;Apache Pulsar development 101 with Python&lt;/a&gt; at Conf42 Cloud Native 2022.&lt;/li&gt;
+&lt;li&gt;David Kjerrumgaard on &lt;a href="https://www.conf42.com/Golang_2023_David_Kjerrumgaard_cloud_native_pulsar_apps"&gt;cloud-native Pulsar apps&lt;/a&gt; at Conf42 Golang 2023.&lt;/li&gt;
+&lt;li&gt;Mary Grygleski on &lt;a href="https://www.conf42.com/Cloud_Native_2022_Mary_Grygleski_event_streaming_processing_apache_pulsar"&gt;event streaming and processing with Apache Pulsar&lt;/a&gt; at Conf42 Cloud Native 2022.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/DevOps_2023_Tim_Spann_modern_data_streaming_apps"&gt;Watch Tim Spann's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/OBLRKO67xxE"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>A production-ready Kubernetes stack from Terraform plus Argo CD app of apps</title>
@@ -792,6 +1001,69 @@
 &lt;p&gt;&lt;a href="https://youtu.be/g_gHnBcdov8"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
+<title>Your Kubernetes cluster is the new pet, and it should go</title>
+<link href="https://www.conf42.com/blog/devops2023/pet-kubernetes-cluster-put-down"/>
+<id>https://www.conf42.com/blog/devops2023/pet-kubernetes-cluster-put-down</id>
+<published>2026-12-20T00:00:00Z</published>
+<updated>2026-12-20T00:00:00Z</updated>
+<summary>Chris Nesbitt-Smith (UK Government) at Conf42 DevOps 2023 on why hand-built Kubernetes clusters became pets, and why vanilla managed services win</summary>
+<content type="html">&lt;p&gt;Kubernetes was supposed to turn our servers into cattle, and it did. The trouble, Chris Nesbitt-Smith argues at Conf42 DevOps 2023, is that the cluster itself became the pet. The consultant, working with UK Government among others and running Kubernetes in production since version 0.4, gives a short, very funny and slightly self-loathing talk with a blunt answer to its own title question: "Is it time to put your Kubernetes cluster down? Yes, it is."&lt;/p&gt;
+&lt;h2&gt;Where did the pet come from?&lt;/h2&gt;
+&lt;p&gt;He starts with the history of pets versus cattle, usually traced to Bill Baker of Microsoft around 2006. Pets are Bob the mail server: when Bob goes down, the CEO cannot get his email and the sysadmins perform resuscitation rituals into the night. Cattle are web01 to web100, taken out the back and replaced. Kubernetes handles this beautifully for nodes and workloads, which get arbitrary names and are rescheduled when they fail.&lt;/p&gt;
+&lt;p&gt;So where is the pet? Look at what you do first with a brand-new cluster. It is not deploying anything the business cares about. It is installing the add-ons needed before it can run workloads at all, and the trend towards features living out of tree (flex volumes, policy, most of the SIG projects) makes that list longer. Then you need dev, integration, staging and QA clusters, plus separation between teams. Then an upgrade lands that patches a vulnerability you care about, and you are testing every app against every permutation.&lt;/p&gt;
+&lt;p&gt;That is day-two operations, and it is where versions drift and teams pick different ingress controllers (Kong here, NGINX there, Apache and Envoy elsewhere), each for good reasons. "Congratulations, you're now the proud owner of a pet shop," Nesbitt-Smith said at Conf42 DevOps 2023. Automate the creation and you have a pet factory.&lt;/p&gt;
+&lt;h2&gt;The grey layer that delivers nothing&lt;/h2&gt;
+&lt;p&gt;His model of a cloud estate has three tiers. Apps are what the boardroom can name: the website, the shopping cart, customer service tools. Infrastructure should be a commodity you consume with an SLA from the cloud vendor. Sandwiched between them sits the grey layer of operational enablers: log aggregation, certificate issuers, security policy, monitoring, service mesh. That is where the DevOps or SRE team lives, and unless your business is building those products, it delivers zero business value. Worse, by running it yourself you assume you are more competent than your multi-billion-dollar cloud vendor and tear up the shared responsibility model you moved to the cloud for.&lt;/p&gt;
+&lt;p&gt;It also wrecks hiring. The job spec becomes Kubernetes plus a CKA, on AWS, with Linkerd in some places and Istio in others, a mix of pod security policy, Kyverno and OPA, Terraform, Helm, Jenkins and GitHub Actions in a monorepo. You are back to hunting unicorns, and each new hire brings their own favourite tools to the pile.&lt;/p&gt;
+&lt;h2&gt;A Helm chart horror story&lt;/h2&gt;
+&lt;p&gt;The sharpest rant is about abstraction. Operators that create CRDs for other operators, mutating admission controllers, and Helm, which he calls a string-based templating engine where every community chart ends up exposing every parameter. His example: a nested chart maps a database replica count to a string value, a dependency that does not follow semver renames that value, and your three replicas silently become one. A plain YAML patch against the Deployment object, with a stable versioned API and schema validation, would never have done that.&lt;/p&gt;
+&lt;h2&gt;So what should you do?&lt;/h2&gt;
+&lt;p&gt;"Bin it. Bin it all, kill it with fire, and then learn to love vanilla." Keep it simple, embrace the shared responsibility model, and "Make your cloud vendors do more than just provide compute." A cluster earns the right to live only if you can bring it back immutably from code without anyone noticing. It is not exciting, he admits, and magpie engineers who chase shiny things may find the job less fun.&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Platform and SRE leads deciding how much of the cluster add-on stack to own, and anyone whose cluster has a name. It is opinion rather than a migration guide, and it is short enough for a coffee break.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Lian Li on why &lt;a href="https://www.conf42.com/Cloud_Native_2021_Lian_Li_kubernetes_wont_save_you"&gt;Kubernetes won't save you&lt;/a&gt; at Conf42 Cloud Native 2021.&lt;/li&gt;
+&lt;li&gt;Abby Bangser on why &lt;a href="https://www.conf42.com/Cloud_Native_2023_Abby_Bangser_platforms_tools_experiences_kubernetes_foundation"&gt;Kubernetes is a foundation, not a platform&lt;/a&gt; at Conf42 Cloud Native 2023.&lt;/li&gt;
+&lt;li&gt;Chris Nesbitt-Smith again, on &lt;a href="https://www.conf42.com/Cloud_Native_2023_Chris_NesbittSmith_proactive_cluster_autoscaling_kubernetes"&gt;proactive cluster autoscaling&lt;/a&gt; at Conf42 Cloud Native 2023.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/DevOps_2023_Chris_NesbittSmith_put_kubernetes_down"&gt;Watch Chris Nesbitt-Smith's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/6-UTY50pGx8"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Start OpenTelemetry tracing with a Java agent, then add spans by hand</title>
+<link href="https://www.conf42.com/blog/devops2023/opentelemetry-tracing-javaagent-first"/>
+<id>https://www.conf42.com/blog/devops2023/opentelemetry-tracing-javaagent-first</id>
+<published>2026-12-20T00:00:00Z</published>
+<updated>2026-12-20T00:00:00Z</updated>
+<summary>Nicolas Frankel (Apache APISIX) at Conf42 DevOps 2023 on OpenTelemetry tracing across APISIX, Kotlin, Python and Rust, auto then manual instrumentation</summary>
+<content type="html">&lt;p&gt;Auto-instrumentation is the free lunch of distributed tracing: one Java agent on the command line and your Spring Boot service shows up in Jaeger with spans you never wrote. Nicolas Frankel, a developer advocate with more than 20 years as a developer and architect, built a four-service demo at Conf42 DevOps 2023 to show how far that gets you with OpenTelemetry, and where you need a dependency and a couple of annotations to see what happens inside a component.&lt;/p&gt;
+&lt;p&gt;It is billed as a practical introduction and is exactly that: observability history and concepts first, then a working stack of Apache APISIX, Kotlin, Python, Rust and Jaeger under Docker Compose.&lt;/p&gt;
+&lt;h2&gt;From wall-of-screens monitoring to tracing&lt;/h2&gt;
+&lt;p&gt;He starts with the old model, people watching dashboards and spotting the slight anomaly that means trouble, which stops working once a request crosses a network of components. Observability has three pillars. Metrics have moved from CPU and memory to higher-level ones like requests per second or orders. Logging raises the questions of what to log (auto-instrumented logging is easy but can leak passwords into logs), which format (write JSON directly rather than parsing human-readable lines later), where (to the console, in a container world), and how to ship, store, search and eventually delete it.&lt;/p&gt;
+&lt;p&gt;Tracing is his focus, and he offers his own definition: "tracing is a set of techniques and tools that help follow a business request across the network through multiple components."&lt;/p&gt;
+&lt;h2&gt;Traces, spans and the W3C spec&lt;/h2&gt;
+&lt;p&gt;Zipkin, Jaeger and OpenTracing pioneered the field, each with its own interfaces. The W3C Trace Context specification standardised the two key concepts. A trace is the whole business transaction from entry point to the most deeply nested component and back. A span is one part of that trace inside a single component, linked to its parent span, so the parent-child chain reconstructs the flow.&lt;/p&gt;
+&lt;p&gt;OpenTelemetry implements that spec and goes beyond HTTP, for example through Kafka. It came from merging OpenTracing and OpenCensus, is a CNCF project under the Apache license, and its collector simply accepts and stores data in OpenTelemetry format. Jaeger and Zipkin both added OpenTelemetry-compatible collectors, so migrating an existing tracing setup is mostly a matter of formats and ports.&lt;/p&gt;
+&lt;h2&gt;The demo: one request, four runtimes&lt;/h2&gt;
+&lt;p&gt;The request enters through Apache APISIX, which is built on Nginx with OpenResty and LuaJIT for Lua scripting, and ships an OpenTelemetry plugin. Its config names the service, points at the collector and sets sampling per route; the demo samples 100%, which he flags as not what you want in production, and adds the route ID, request method and a custom header as span attributes.&lt;/p&gt;
+&lt;p&gt;Behind it sits a catalog service in Kotlin with Spring Boot, WebFlux, coroutines and R2DBC over H2, which calls a Python pricing service (Flask) and a Rust stock service (Axum). Jaeger runs as the all-in-one image.&lt;/p&gt;
+&lt;p&gt;For the JVM, auto-instrumentation is a Java agent: a multi-stage Dockerfile builds with a JDK, runs on a JRE, downloads the agent from GitHub and starts the jar with it. Developers write nothing. The first Jaeger trace already shows APISIX, the catalog, Spring's proxied repository calls, and the calls to stock and pricing, one going straight to the service and one back through the gateway. That is a feature: "In case you misconfigure something, you can check it through the traces," Frankel said at Conf42 DevOps 2023. The trace also shows the pricing and stock calls running in parallel, a cheap check that the coroutine code does what you meant.&lt;/p&gt;
+&lt;h2&gt;Manual spans for the inside of a component&lt;/h2&gt;
+&lt;p&gt;To see inside the catalog, he adds the OpenTelemetry annotations dependency and marks handler methods with @WithSpan, capturing the product ID with @SpanAttribute. One honest detail: he had to change the method signature to pass the ID explicitly just so it could be captured, since annotating the whole product object would record a memory reference. The rerun shows the extra spans and the custom header that the first run missed because of a header-name mix-up. Python got the same treatment, with the query logged manually.&lt;/p&gt;
+&lt;p&gt;His advice on order: auto-instrumentation doesn't couple your code to OpenTelemetry, so do it right away; add manual spans where you need business detail.&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Developers and SREs who haven't wired up tracing yet, especially on the JVM. If you already run OpenTelemetry in production, it is a refresher; the polyglot demo code is on GitHub.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Michael Haberman on &lt;a href="https://www.conf42.com/JavaScript_2021_Michael_Haberman_distributed_tracing_OpenTelemetry"&gt;distributed tracing with OpenTelemetry&lt;/a&gt; at Conf42 JavaScript 2021.&lt;/li&gt;
+&lt;li&gt;Dave McAllister on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Dave_McAllister_opentelemetry_production_apps"&gt;OpenTelemetry for production apps&lt;/a&gt; at Conf42 SRE 2022.&lt;/li&gt;
+&lt;li&gt;Nocnica Mellifera on &lt;a href="https://www.conf42.com/DevOps_2023_Nocnica_Mellifera_open_source_observability_opentelemetry"&gt;open-source observability with OpenTelemetry&lt;/a&gt;, from the same event.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/DevOps_2023_Nicolas_Frankel_opentelemetry_tracing"&gt;Watch Nicolas Frankel's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/isRejeQY3fI"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
 <title>From zero GitHub stars to 17,000, the ShardingSphere way</title>
 <link href="https://www.conf42.com/blog/devops2023/open-source-community-shardingsphere-lessons"/>
 <id>https://www.conf42.com/blog/devops2023/open-source-community-shardingsphere-lessons</id>
@@ -828,6 +1100,39 @@
 &lt;p&gt;&lt;a href="https://youtu.be/M_apOzweCgg"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
+<title>Put the Sec in DevOps by upskilling one developer, not the whole team</title>
+<link href="https://www.conf42.com/blog/devops2023/one-security-person-per-team"/>
+<id>https://www.conf42.com/blog/devops2023/one-security-person-per-team</id>
+<published>2026-12-20T00:00:00Z</published>
+<updated>2026-12-20T00:00:00Z</updated>
+<summary>Greta Jocyte (Microsoft) at Conf42 DevOps 2023 on bringing a security mindset to dev teams with playbooks, threat modelling and automation</summary>
+<content type="html">&lt;p&gt;Most developers aren't trained in security, and sending a whole team on a two-week course isn't going to happen. Greta Jocyte, Senior Technical Program Manager at Microsoft, used her Conf42 DevOps 2023 talk to lay out a cheaper path: write down your engineering practices, threat model the big changes, automate the boring checks, and get at least one person on the team properly upskilled so the knowledge spreads from there.&lt;/p&gt;
+&lt;p&gt;Her team works in a code-with model, with Microsoft engineers building alongside customers' developers, so these are habits she has had to install in other people's teams, not just her own.&lt;/p&gt;
+&lt;h2&gt;How expensive is getting this wrong?&lt;/h2&gt;
+&lt;p&gt;She sets the stakes with the IBM Security report for 2022: the average cost of a data breach globally is 4.35 million USD, rising to 5.57 million USD for organisations with high compliance failures. The figure that worries her more is time: "on average it takes 227 days for a team to be able to remediate that breach."&lt;/p&gt;
+&lt;h2&gt;Write the practices down&lt;/h2&gt;
+&lt;p&gt;Her first recommendation is the least glamorous one: document your engineering best practices. She once joined a team with a high security bar that had never written any of it down, which made it hard to keep up and turned onboarding into chaos. Starting points she names are the OWASP Top 10, the SANS Top 25 and Microsoft's own CSE Engineering Playbook.&lt;/p&gt;
+&lt;p&gt;What goes in: a pull request policy (how many reviewers, how to write constructive review comments), logging and error handling, and a vulnerability management policy that says how long you have to fix a finding of a given severity and what the escalation path is when you can't. The question she wants every developer to ask before committing is whether they have reviewed those practices.&lt;/p&gt;
+&lt;h2&gt;Threat model before the security team does&lt;/h2&gt;
+&lt;p&gt;Threat modelling should happen for any major architectural change, with a framework such as STRIDE or MITRE ATT&amp;amp;CK, and tools like OWASP Threat Dragon to walk you through it. Her story here is the best part of the talk. A customer required threat models for major changes, so her team documented a whole platform, held meetings with the customer's security team and waited for weeks, almost months. The answer: the security team couldn't do it, because they had only ever worked with on-premise systems.&lt;/p&gt;
+&lt;p&gt;So the team ran the threat model itself, using one or two people with expertise, checked it with a Microsoft security expert and handed it back. It built trust with the customer, and the developers kept thinking about hardening for the rest of the build. That is where her central tip comes from: "I also highly recommend that you upskill at least one developers that is able to go through a threat modeling exercise."&lt;/p&gt;
+&lt;p&gt;The engineer's checklist for any new component is short: is the data encrypted at rest, is it encrypted in transit, and who has access and how is that enforced?&lt;/p&gt;
+&lt;h2&gt;Automate, then ask what the tools miss&lt;/h2&gt;
+&lt;p&gt;The automation list is practical: container and dependency scanning, static code analysis, git commit hooks with credential scanners (her demo uses git-secrets, installed with a single make install), automated secrets rotation and pre-built security frameworks instead of home-made auth. For container scanning she names Trivy, Aqua, the Dependency-Check plugin for SonarQube and Mend (formerly WhiteSource). Then the caveat: tools have gaps, so the developer question is what your automated tools are not catching.&lt;/p&gt;
+&lt;h2&gt;Your cloud defaults are not your cloud provider's problem&lt;/h2&gt;
+&lt;p&gt;Infrastructure is the last pillar: Kubernetes security practices, runtime security and binary authorisation, and the cloud provider's security configuration. Security in the cloud is shared, and she calls out Azure directly: many Azure services ship with a setting that lets services from other tenants or subscriptions talk to yours, and she disables it on every customer engagement. She also warns against over-engineering, such as recommending VPNs to a junior team with a simple setup; a phased plan that the team can maintain beats a perfect one it can't.&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Team leads and engineering managers who want a starting plan for DevSecOps without hiring a security team. Security specialists will find it introductory; the threat-modelling story is worth the time either way.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Darren Richardson on &lt;a href="https://www.conf42.com/DevSecOps_2022_Darren_Richardson_threat_modelling_cicd_environments"&gt;threat modelling CI/CD environments&lt;/a&gt; at Conf42 DevSecOps 2022.&lt;/li&gt;
+&lt;li&gt;Jagdsh Chand on &lt;a href="https://www.conf42.com/DevSecOps_2023_Jagdsh_Chand_iterative_threat_modelling_agile_development"&gt;iterative threat modelling in agile development&lt;/a&gt; at Conf42 DevSecOps 2023.&lt;/li&gt;
+&lt;li&gt;Simon Gurney on &lt;a href="https://www.conf42.com/DevOps_2023_Simon_Gurney_subdomain_hijacking_vulnerable"&gt;subdomain hijacking&lt;/a&gt;, from the same event.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/DevOps_2023_Greta_Jocyte_put_sec_in_devops"&gt;Watch Greta Jocyte's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/YX6xFsRLfo8"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
 <title>DevOps fixed the outer loop and made the inner loop longer</title>
 <link href="https://www.conf42.com/blog/devops2023/okteto-cloud-dev-environments-inner-loop"/>
 <id>https://www.conf42.com/blog/devops2023/okteto-cloud-dev-environments-inner-loop</id>
@@ -858,6 +1163,45 @@
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://www.conf42.com/DevOps_2023_Arsh_Sharma_devops_friendlier_for_developers"&gt;Watch Arsh Sharma's talk&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://youtu.be/kpSifbUkPiI"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Your CI/CD platform is production too, so trace it and predict it</title>
+<link href="https://www.conf42.com/blog/devops2023/observe-cicd-platform-predict-failures"/>
+<id>https://www.conf42.com/blog/devops2023/observe-cicd-platform-predict-failures</id>
+<published>2026-12-20T00:00:00Z</published>
+<updated>2026-12-20T00:00:00Z</updated>
+<summary>Michele Dodic and Francesco Sbaraglia (Accenture) at Conf42 DevOps 2023 on tracing Jenkins with OpenTelemetry and predicting CI/CD health with ML</summary>
+<content type="html">&lt;p&gt;The moment you most need your pipeline is the outage, when a hotfix has to ship now. At Conf42 DevOps 2023, Michele Dodic, SRE DevOps Specialist at Accenture, and Francesco Sbaraglia, SRE Tech Lead at Accenture, treat the CI/CD platform as the critical system it is: instrument Jenkins with OpenTelemetry, define KPIs for the platform itself, and train a model to predict its health half an hour ahead.&lt;/p&gt;
+&lt;p&gt;It is a vendor-specific demo (Splunk Observability Cloud and Splunk IT Service Intelligence on top of the OpenTelemetry collector), but the KPI list and the architecture carry over to any stack.&lt;/p&gt;
+&lt;h2&gt;Why watch a pipeline at all?&lt;/h2&gt;
+&lt;p&gt;Sbaraglia lists the challenges: SRE and DevOps teams need a CI/CD platform that is reliable with predictable failures, data for proactive capacity management, and a working path to deploy hotfixes and bugfixes during outages. And yet, "Most of the time the CI CD platform is black box," Sbaraglia said at Conf42 DevOps 2023.&lt;/p&gt;
+&lt;h2&gt;Which KPIs describe a CI/CD platform?&lt;/h2&gt;
+&lt;p&gt;Their architecture is a standard one: a commit triggers Jenkins, which spins up a dynamic agent pod on Kubernetes and deploys to production. What they add is telemetry from every run, and a KPI set for the platform:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Speed of the CD pipeline, and hotfix/bugfix deployment speed in particular. A faster hotfix deploy is directly a lower MTTR.&lt;/li&gt;
+&lt;li&gt;Build and test success rate.&lt;/li&gt;
+&lt;li&gt;Deployments per month, per pipeline and per application.&lt;/li&gt;
+&lt;li&gt;Lead time from commit to deployment.&lt;/li&gt;
+&lt;li&gt;Change success rate: successful builds or deployments over the total.&lt;/li&gt;
+&lt;li&gt;Availability of the CI/CD platform itself.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;A side benefit: the engineer deploying no longer opens Jenkins to check on a release, because the status lives in the observability platform. In a light moment, they also asked ChatGPT to suggest SLIs for a CI/CD platform and compared its list with theirs.&lt;/p&gt;
+&lt;h2&gt;One agent on the controller, not one per worker&lt;/h2&gt;
+&lt;p&gt;Dodic walks through the OpenTelemetry side: logs, metrics and traces (their golden triangle) next to the golden signals of latency, traffic, errors and saturation. The collector enriches all three signals uniformly, so they carry the same attribute names describing the Kubernetes pod they came from. The practical win is that OpenTelemetry is attached to the Jenkins controller, and "we don't have to install anything on each single Jenkins agent."&lt;/p&gt;
+&lt;p&gt;In Sbaraglia's part of the demo, each pipeline run becomes a trace with a span per stage. Pod allocation comes first, which is where a saturated Kubernetes cluster shows up as a slow start. Checking out the Jenkinsfile took around 16 seconds, compiling the deployment YAML 47 seconds, and both are visible as candidates for trimming. One stage is an SRE gate: if the production service has already consumed its error budget, the pipeline blocks the deployment. Out of the box they also get request rate, latency and error rate for the Jenkins controller.&lt;/p&gt;
+&lt;h2&gt;Can a model see a pipeline outage coming?&lt;/h2&gt;
+&lt;p&gt;Their AI-driven approach runs in three stages: observe, engage, act. Two service health KPIs feed it: CI/CD pipeline reliability and an end-to-end score from a scheduled smoke-test pipeline that exercises every stage of a fake build. In Splunk ITSI, the KPIs roll up into a service tree (Vault for secrets, the Kubernetes cluster, Jenkins) with a health score.&lt;/p&gt;
+&lt;p&gt;Dodic then trains a random forest regressor on 14 days of KPI data with a 70/30 train/test split, checks predicted average and worst-case health on the test set, and applies the model to predict the Jenkins reliability service's health score for the next 30 minutes. From there the plan is predictive alerting and zero-touch automation: scripts that fix the platform or add resources before the disruption lands. The automated remediation was out of scope for the demo.&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Platform teams who own Jenkins or another shared CI system and get blamed when it is slow, and SREs curious what tracing a pipeline looks like. Expect a guided demo, not a deep look at model accuracy. Their closing advice fits the scope: "start simple and scale fast."&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Nicolas Frankel with a &lt;a href="https://www.conf42.com/DevOps_2023_Nicolas_Frankel_opentelemetry_tracing"&gt;practical introduction to OpenTelemetry tracing&lt;/a&gt; at Conf42 DevOps 2023.&lt;/li&gt;
+&lt;li&gt;Pawel Piwosz on &lt;a href="https://www.conf42.com/DevOps_2023_Pawel_Piwosz_cicd_enterprise_level"&gt;planning CI/CD at enterprise level&lt;/a&gt; at Conf42 DevOps 2023.&lt;/li&gt;
+&lt;li&gt;Francesco Sbaraglia and Michele Dodic again, on &lt;a href="https://www.conf42.com/Chaos_Engineering_2024_Francesco_Sbaraglia_Michele_Dodic_accelerating_resilience_ebpf"&gt;resilience with AI and eBPF&lt;/a&gt; at Conf42 Chaos Engineering 2024.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/DevOps_2023_Michele_Dodic_Francesco_Sbaraglia_aidriven_devops_cicd_pipelines"&gt;Watch Michele Dodic and Francesco Sbaraglia's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/Xi6bZ4tl-Qk"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>Monitoring tells you the soup is salty, observability says who did it</title>
@@ -970,6 +1314,82 @@
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://www.conf42.com/DevOps_2023_Sinan_Kucukkoseler_move_fast_without_breaking_things"&gt;Watch Sinan Kucukkoseler's talk&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://youtu.be/7vR1PkEUtfg"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Every microservice adds a pipeline, so plan the pipelines first</title>
+<link href="https://www.conf42.com/blog/devops2023/microservices-pipeline-planning-checklist"/>
+<id>https://www.conf42.com/blog/devops2023/microservices-pipeline-planning-checklist</id>
+<published>2026-12-20T00:00:00Z</published>
+<updated>2026-12-20T00:00:00Z</updated>
+<summary>Gaston Cacheffo (Globant) at Conf42 DevOps 2023 on planning microservice CI/CD with trunk-based branches, promoted artifacts, templates and APM</summary>
+<content type="html">&lt;p&gt;Every microservice you add is another repository, another pipeline, another set of variables and another place for logs to hide. Gaston Cacheffo, Tech Manager at Globant, used his Conf42 DevOps 2023 talk to hand teams a planning guide for exactly that multiplication: how to set up branches, pipelines, configuration, QA and tracing so that shipping many small services doesn't take more ceremony than shipping one monolith.&lt;/p&gt;
+&lt;p&gt;It is a practical checklist rather than a tutorial on any single tool, built with Globant solution architect Luis Pulido, and it reads like the notes of someone who has sat through a few too many release-planning meetings.&lt;/p&gt;
+&lt;h2&gt;Why do microservices make DevOps harder?&lt;/h2&gt;
+&lt;p&gt;The benefits are the familiar ones: fault isolation, data isolation (each service owns its domain and schema), independent scaling and independent deployment. The catch is that each of those multiplies the components a team must operate. As Cacheffo put it, the relation between microservices and DevOps is a multiplier: "Your team will have to deal with the microservices the more components in your architecture."&lt;/p&gt;
+&lt;p&gt;His list of challenges is honest. Developers burn time merging code across feature, hotfix, dev, release and main branches. Small changes get bundled into a giant release that has to travel through every environment together. Retro-compatibility stops being optional because services are promoted independently. QA becomes a bottleneck when validation is manual. Database changes need extra coordination. And debugging gets slow because the logs are no longer in one place.&lt;/p&gt;
+&lt;p&gt;He opens the challenges section with a question worth asking your own team: "have you ever thought about how much time a developer dedicates to exclusively code new features?"&lt;/p&gt;
+&lt;h2&gt;Fewer branches, more automation&lt;/h2&gt;
+&lt;p&gt;The branch strategy is the base everything else automates on, so he argues for trunk-based development (or something close, like GitHub flow) and against elaborate branching models. "The more branches, the more automation complexity," Cacheffo said at Conf42 DevOps 2023. He points viewers to Viktor Farcic's DevOps Toolkit channel for the longer argument.&lt;/p&gt;
+&lt;p&gt;Three supporting habits:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Git tags for versioning.&lt;/strong&gt; Tags need no commits, and the version can flow into pipeline triggers, environment config, logs and traces.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Build validation on pull requests.&lt;/strong&gt; Pipelines that check for vulnerabilities, regressions, build integrity and performance become part of the PR completion policy.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Version your APIs.&lt;/strong&gt; When a change can't stay backwards compatible, publish a new API version through the API manager and give consumers room to migrate.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Keep the services small by moving roles out&lt;/h2&gt;
+&lt;p&gt;Lightweight microservices means stripping out anything that isn't the service's job. Authentication and app roles go to the API manager or an external identity provider (he names Google, Facebook, Microsoft and Okta), with JWT claims passed down in headers. His advice on writing your own IdP is blunt: you will spend a lot of time and probably end up halfway there with something insecure.&lt;/p&gt;
+&lt;h2&gt;Build once, promote the artifact&lt;/h2&gt;
+&lt;p&gt;On pipelines, split integration from deployment and promote the same artifact through environments instead of rebuilding per stage. His reasoning is incident-shaped: during a production outage you don't want to hear that "code shouldn't be there" or that it isn't what was tested. Shared pipeline templates let one change roll out to every service. Schema changes run from the pipeline with tools such as Flyway or Liquibase, and API definitions are extracted at build time (Swashbuckle for .NET, the springdoc OpenAPI Maven plugin for Spring Boot) and pushed to the API manager.&lt;/p&gt;
+&lt;p&gt;Configuration gets a simple two-by-two policy: sensitive values go to a vault whether or not they vary by environment, non-sensitive environment-specific values go to a pipeline library or variable group, and the rest stay in app property files. Shared infrastructure settings such as base URLs and external domains can live in Kubernetes ConfigMaps so they change independently of service releases.&lt;/p&gt;
+&lt;h2&gt;QA, tracing and the feature-flag endgame&lt;/h2&gt;
+&lt;p&gt;QA belongs close to developers and automated; UAT is for business users. For observability he prefers an APM tool over plain logs, with business events sent there instead of dashboards querying the service databases, plus daily ingestion caps and sampling in production. Feature flags are his candidate for the holy grail of microservices: they separate business releases from continuous deployment. The closing list covers canary deployments, a configuration server, infrastructure as code and a center of excellence to standardise all of it.&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Team leads and platform engineers about to split a monolith, or already drowning in per-service pipelines. Experienced platform teams will recognise most of the list; the value is having it in one place to argue from.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Ricardo Castro on &lt;a href="https://www.conf42.com/Cloud_Native_2023_Ricardo_Castro_cicd_builddeploy_automation"&gt;CI/CD build and deploy automation&lt;/a&gt; at Conf42 Cloud Native 2023.&lt;/li&gt;
+&lt;li&gt;Nicolas Frankel's &lt;a href="https://www.conf42.com/DevOps_2023_Nicolas_Frankel_opentelemetry_tracing"&gt;practical introduction to OpenTelemetry tracing&lt;/a&gt;, from the same event.&lt;/li&gt;
+&lt;li&gt;Prabesh Thapa on &lt;a href="https://www.conf42.com/DevOps_2023_Prabesh_Thapa_feature_flags_terraform"&gt;feature flags in Terraform&lt;/a&gt;, also at Conf42 DevOps 2023.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/DevOps_2023_Gaston_Cacheffo_microservices"&gt;Watch Gaston Cacheffo's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/cZCbfHBqzlQ"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Tell Melodic your deadline and budget, and it picks the cloud machines</title>
+<link href="https://www.conf42.com/blog/devops2023/melodic-utility-function-multicloud-scaling"/>
+<id>https://www.conf42.com/blog/devops2023/melodic-utility-function-multicloud-scaling</id>
+<published>2026-12-20T00:00:00Z</published>
+<updated>2026-12-20T00:00:00Z</updated>
+<summary>Maciej Riedl (7bulls.com) at Conf42 DevOps 2023 on Melodic and Morphemic, open-source multi-cloud deployment that reconfigures apps from live metrics</summary>
+<content type="html">&lt;p&gt;Most autoscalers react to CPU. Melodic reacts to whether your job will finish on time and what it costs. Maciej Riedl, Software Developer at 7bulls.com, demoed the open-source platform at Conf42 DevOps 2023: you describe the application and its constraints once, in a cloud-agnostic model, and Melodic solves for the cheapest set of machines across providers that meets them, then keeps re-solving as metrics arrive. Its extension, Morphemic, adds forecasting so the reconfiguration can happen before the load shows up.&lt;/p&gt;
+&lt;p&gt;One note on scope: despite the serverless in the title, the demo deploys virtual machines for a Spark workload. The ideas, constraint solving and a utility function over live metrics, are the point.&lt;/p&gt;
+&lt;h2&gt;What do you give it?&lt;/h2&gt;
+&lt;p&gt;Cloud credentials (the demo has AWS plus an OpenStack cloud at the University of Oslo) and a model of the application written in CAMEL, a cloud-agnostic modelling language. The model holds the components, hardware requirements as ranges rather than hard-coded values (minimum and maximum RAM, for instance), custom variables, and the metrics to collect. There is a drag-and-drop CAMEL Designer for people who'd rather not write it by hand. Upload, pick the credentials, press the big green button.&lt;/p&gt;
+&lt;h2&gt;What happens after the green button?&lt;/h2&gt;
+&lt;p&gt;The deployment view shows five steps, and he walks through the main ones:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Fetching offers.&lt;/strong&gt; Melodic asks each cloud provider what machines and operating systems it offers.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Generating the constraint problem&lt;/strong&gt; from the limits in the CAMEL model.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Reasoning.&lt;/strong&gt; A solver finds concrete values for the variables that maximise a utility function.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Deploying.&lt;/strong&gt; Machines are started, software such as Java installed, and metric collection wired up.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;"Best" is whatever you define. The utility function can be far more elaborate than a price-to-performance ratio, and there is a graphical tool for building custom ones. With no metrics yet, the first solution is minimal: one master, one worker.&lt;/p&gt;
+&lt;h2&gt;The demo: 576 computations in 60 minutes&lt;/h2&gt;
+&lt;p&gt;The test application is Genome, which Riedl described as a real-case scenario built with the University of Bialystok: feature selection over large genomic and genetic data sets, an exhaustive search over tuples that is expensive but easy to parallelise. A Spark master schedules the jobs, and Melodic decides how many workers there should be.&lt;/p&gt;
+&lt;p&gt;The run starts with 576 computations and a CAMEL constraint that they all finish within 60 minutes, at the lowest cost. Grafana shows six application metrics, including time left and estimated time. With one worker, estimated time is above time left, so Melodic reconfigures on its own, running the same reasoning and deploying steps with real data this time. Worker cardinality goes from one to two, estimated time drops below time left, and the indicator turns green. The master stays at one, the limit set in the model. Riedl's point, as he said at Conf42 DevOps 2023: "So you can see I haven't interfered with the application at all from the moment I started it."&lt;/p&gt;
+&lt;p&gt;The same loop can scale down: if the job is running far ahead of the deadline, a worker can be stopped to save money.&lt;/p&gt;
+&lt;h2&gt;Morphemic adds forecasting&lt;/h2&gt;
+&lt;p&gt;Morphemic, the extension, brings a forecasting module. A larger Genome run, almost 800 simulations over seven to eight hours, shows predicted metric values from several time-series models: ARIMA, TFT, N-BEATS, CNN and Prophet, combined by an ensemble because some single models are not very accurate. The value is proactive scaling: if requests always climb after 5 p.m., the platform learns that and adds nodes before the spike. Also in development, he said, is changing the architecture itself, for example moving a component from CPU to GPU nodes.&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Teams running batch or scientific workloads with deadlines across more than one cloud, and anyone curious about deployment as an optimisation problem rather than a rule-based autoscaler. The talk shows the dashboards and the loop, not the CAMEL model in depth.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Adrienne Tacke on &lt;a href="https://www.conf42.com/Cloud_Native_2021_Adrienne_Tacke_multicloud_magic_clusters"&gt;multicloud clusters&lt;/a&gt; at Conf42 Cloud Native 2021.&lt;/li&gt;
+&lt;li&gt;Chris Nesbitt-Smith on &lt;a href="https://www.conf42.com/Cloud_Native_2023_Chris_NesbittSmith_proactive_cluster_autoscaling_kubernetes"&gt;proactive cluster autoscaling in Kubernetes&lt;/a&gt; at Conf42 Cloud Native 2023.&lt;/li&gt;
+&lt;li&gt;Efi Merdler-Kravitz on &lt;a href="https://www.conf42.com/Cloud_Native_2021_Efi_MerdlerKravitz_cicd_serverless"&gt;CI/CD for serverless&lt;/a&gt; at Conf42 Cloud Native 2021.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/DevOps_2023_Maciej_Riedl_autonomous_multicloud_serverless_deployment_optimized_management"&gt;Watch Maciej Riedl's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/07xrPFjb3Go"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>One Log4Shell weekend, two teams, and what DORA says about the gap</title>
@@ -1111,6 +1531,67 @@
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://www.conf42.com/DevOps_2023_Rupesh_Kumar_Andrew_Foster_humana_devops_journey"&gt;Watch Rupesh Kumar and Andrew Foster's talk&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://youtu.be/YJ-AW7hwKhQ"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Flux or Argo CD? Both deploy 200 apps in 90 seconds, so pick by model</title>
+<link href="https://www.conf42.com/blog/devops2023/flux-vs-argo-cd-model-not-speed"/>
+<id>https://www.conf42.com/blog/devops2023/flux-vs-argo-cd-model-not-speed</id>
+<published>2026-12-20T00:00:00Z</published>
+<updated>2026-12-20T00:00:00Z</updated>
+<summary>Ismael Hommani and Clement Loiselet (WeScale) at Conf42 DevOps 2023 compare Flux and Argo CD by model, user experience and a 200-deployment benchmark</summary>
+<content type="html">&lt;p&gt;Flux and Argo CD answer the same question, how to do GitOps on Kubernetes, with very different philosophies, and that difference should drive your choice more than speed. Ismael Hommani and Clement Loiselet of WeScale, who run both in production, made that case at Conf42 DevOps 2023: their benchmark found both tools deploy roughly 1,400 objects in about a minute and a half, while Argo CD used close to three times Flux's memory day to day.&lt;/p&gt;
+&lt;p&gt;They open with one firm rule, which Hommani said at Conf42 DevOps 2023: "we strongly discourage you to install both on Kubernetes cluster."&lt;/p&gt;
+&lt;h2&gt;Why GitOps at all?&lt;/h2&gt;
+&lt;p&gt;The classic push pipeline imperatively describes how to deploy, needs kubectl and cluster credentials inside the CI runtime, and has to be rewired for every new platform. GitOps flips that: an agent in the cluster pulls declared state from Git and reconciles it. No deployment tooling or secrets in the pipeline, and Git permissions become the collaboration model between dev and ops. Kubernetes suits it because it is already declarative and runs reconciliation loops.&lt;/p&gt;
+&lt;h2&gt;How do the models differ?&lt;/h2&gt;
+&lt;p&gt;Both tools are operators, but they model GitOps differently.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Flux&lt;/strong&gt; is a set of small CRDs from the GitOps Toolkit. Sources say where to watch: GitRepository, Bucket, OCI repositories, HelmRepository and HelmChart. A Kustomization says which path in a source to apply; a HelmRelease wraps a Helm release. Kustomizations can contain further sources, so the cluster's state becomes a directed acyclic graph, with explicit dependsOn ordering between objects of the same kind. Create a cycle and the Kustomization at its origin fails to sync.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Argo CD&lt;/strong&gt; centres on one CRD, the Application: sources (plain YAML, Kustomize, Helm, Jsonnet, plus config management plugins) and a destination cluster, which need not be the one Argo CD runs on. Applications can point to other Applications (the app-of-apps pattern), sync phases can run hook jobs such as creating a database before a sync, and AppProjects group applications with permissions and allowed namespaces, clusters and resource kinds.&lt;/p&gt;
+&lt;p&gt;Hommani's summary: Flux is keep-it-simple, built from things a Kubernetes person already knows, while Argo CD adds a logical layer that makes Kubernetes an implementation detail, which suits developers who don't care about Kubernetes and explains why it ships with a UI.&lt;/p&gt;
+&lt;p&gt;The same split shows up in fleets and tenancy. Argo CD is multi-cluster and multi-tenant by design, with AppProjects, RBAC and SSO in its UI. Flux needs an instance per cluster, though a central root repository holding every installation's source can manage them all; tenants are emulated with Kubernetes RBAC plus Git provider permissions on per-tenant repositories.&lt;/p&gt;
+&lt;h2&gt;What is each like to run?&lt;/h2&gt;
+&lt;p&gt;Loiselet took the user-experience half. Flux installs via its CLI bootstrap or Terraform and syncs from a root repository from the start, including its own manifests, so you can pre-load a repo and stand up a pre-production cluster from production's manifests fast. Developers need only Git: "They only need to know about a git commit git revert." There's no UI out of the box (Grafana dashboards or the separately installed Weaveworks web UI fill the gap), and no safety net: delete a manifest in Git and it's gone from the cluster.&lt;/p&gt;
+&lt;p&gt;Argo CD installs with Helm or plain manifests, needs no initial repository, and comes in HA, non-HA and core-only (no UI) flavours; he recommends non-HA. It doesn't manage itself. Configuring an Application has many options, but the web UI helps, and the defaults are cautious: it won't prune removed resources unless told to, and syncs can require a manual button press, handy for production.&lt;/p&gt;
+&lt;p&gt;One warning applies to both: using a GitOps tool to upgrade itself is risky, because a broken upgrade leaves nothing to revert with. Use a second tool, and read the release notes.&lt;/p&gt;
+&lt;h2&gt;The benchmark&lt;/h2&gt;
+&lt;p&gt;On AWS EKS with five t3.large nodes, they deployed 200 deployments (one pod each, roughly 1,400 Kubernetes objects) from 100 Git repositories and 100 Helm releases, comparing Argo CD 2.6.0 (non-HA) with Flux 0.38.3, core components only:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Phase&lt;/th&gt;
+&lt;th&gt;Argo CD&lt;/th&gt;
+&lt;th&gt;Flux&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Idle&lt;/td&gt;
+&lt;td&gt;240 MiB&lt;/td&gt;
+&lt;td&gt;300 MiB&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Initial sync&lt;/td&gt;
+&lt;td&gt;3.9 CPU, 2.2 GiB&lt;/td&gt;
+&lt;td&gt;2 CPU, 1.2 GiB&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Day to day&lt;/td&gt;
+&lt;td&gt;0.3 CPU, 1.4 GiB&lt;/td&gt;
+&lt;td&gt;0.3 CPU, 500 MiB&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Both took about 1 minute 30 seconds to deploy everything. The day-to-day row matters most, since that is where the tools spend almost all their time. They attribute Argo CD's appetite to its do-everything Application design and note that its memory grows with the number of objects tracked.&lt;/p&gt;
+&lt;h2&gt;So which one?&lt;/h2&gt;
+&lt;p&gt;Argo CD if you want manual gates before production, a rich UI for developers, and defaults that won't delete things by accident. Flux if your users know Kubernetes well, understand that Git changes hit the cluster directly, and Git plus Kubernetes RBAC is enough.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Utibeabasi Umanah on &lt;a href="https://www.conf42.com/Kube_Native_2022_Utibeabasi_Umanah_gitops_argocd"&gt;GitOps with Argo CD&lt;/a&gt; at Conf42 Kube Native 2022.&lt;/li&gt;
+&lt;li&gt;Leonardo Murillo on &lt;a href="https://www.conf42.com/Cloud_Native_2021_Leonardo_Murillo_gitops_multicloud_crossplane_flux2"&gt;multicloud GitOps with Crossplane and Flux 2&lt;/a&gt; at Conf42 Cloud Native 2021.&lt;/li&gt;
+&lt;li&gt;Gianluca Mardente on &lt;a href="https://www.conf42.com/DevOps_2023_Gianluca_Mardente_kubernetes_addons_multiple_cluster_runtime_state"&gt;managing Kubernetes add-ons across clusters with Sveltos&lt;/a&gt;, from the same event.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/DevOps_2023_Ismael_Hommani_Clement_Loiselet_flux_argocd"&gt;Watch Ismael Hommani and Clement Loiselet's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/IDIzO55Mz5g"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>From dotnet new to Azure Container Registry, one Dockerfile at a time</title>
@@ -1268,6 +1749,38 @@
 &lt;p&gt;&lt;a href="https://youtu.be/UjJ4ox9lLqo"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
+<title>Your forgotten DNS records are someone else's free subdomain</title>
+<link href="https://www.conf42.com/blog/devops2023/dangling-dns-records-subdomain-takeover"/>
+<id>https://www.conf42.com/blog/devops2023/dangling-dns-records-subdomain-takeover</id>
+<published>2026-12-20T00:00:00Z</published>
+<updated>2026-12-20T00:00:00Z</updated>
+<summary>Simon Gurney (Punk Security) at Conf42 DevOps 2023 on subdomain and NS takeovers, why DevOps delegation multiplies them, and DNS Reaper</summary>
+<content type="html">&lt;p&gt;Delete the GitHub Pages site, forget the DNS record, and anyone can serve content from your subdomain with no proof of ownership. Simon Gurney, co-founder of Punk Security, demoed exactly that at Conf42 DevOps 2023, then went one level up and brute-forced an AWS Route 53 name-server delegation. His point: the DevOps habits of buying SaaS instead of building and letting teams own their own DNS make these leftovers more common, and a scheduled scan catches them cheaply.&lt;/p&gt;
+&lt;h2&gt;A two-minute refresher on how DNS resolves&lt;/h2&gt;
+&lt;p&gt;He starts with the plumbing, because the attacks live in it. 13 root servers, hard-coded into resolvers as root hints, point to the TLD servers (Nominet runs .co.uk). The TLD servers hold NS records pointing at wherever you host your zone, such as Azure, AWS or Cloudflare, and that zone holds the A, AAAA, CNAME and NS records you actually edit. Everything along the way is cached, which matters later: adding a record takes effect fast, removing one lingers.&lt;/p&gt;
+&lt;h2&gt;Attack one: the GitHub Pages leftover&lt;/h2&gt;
+&lt;p&gt;A subdomain CNAMEs to GitHub Pages, and the site is gone (or was never set up). Ping it and you get one of GitHub Pages' handful of IPs; browse it and you get GitHub's 404 page. That is a detectable condition. In the demo he adds the domain to his own repository's Pages settings, GitHub checks only that DNS points at GitHub Pages, and his content is live. "So as an attacker with no authentication, no method of proving that that domain is mine, I can serve content for it."&lt;/p&gt;
+&lt;h2&gt;Attack two: brute-forcing a Route 53 delegation&lt;/h2&gt;
+&lt;p&gt;NS delegation is how central ops gives a dev team its own zone: create a hosted zone for a dev subdomain in AWS, copy its four name servers into an NS record in the parent zone. The trap is a mismatch. In his demo the zone is created under one name and the parent's NS record points at a different one, so the name servers listed in the parent know nothing about it.&lt;/p&gt;
+&lt;p&gt;An attacker reads those name servers with nslookup, then keeps asking Route 53 for a hosted zone with that name, deleting every zone that lands on the wrong servers and keeping the ones that match until all four are covered. The servers are less random than you'd expect, so he puts it at around five minutes, slowed mainly by AWS rate limiting. His Python script for this is deliberately unreleased. There are mitigations on AWS's side, such as recently deleted zones being held back, so not every finding is exploitable.&lt;/p&gt;
+&lt;h2&gt;How is DevOps making it worse?&lt;/h2&gt;
+&lt;p&gt;Three ways, by his account. Core-versus-context thinking, which he credits to Gene Kim, pushes teams onto SaaS for blogs, forums and auth, so more records point at services that later get dropped. Ticket handoffs between developers and the ops team that owns DNS leave gaps of a week or two, a race an attacker can win. And Terraform plus copy-paste makes a wrong NS block hard to spot in a pull request, while per-PR environments make delegation more common than ever. He is clear that he still advocates infrastructure as code.&lt;/p&gt;
+&lt;h2&gt;What can an attacker do with it?&lt;/h2&gt;
+&lt;p&gt;Credible phishing links on your real domain; his examples from HackerOne disclosures include signup.uber.com. With an NS takeover they control MX records too, so they can send and receive mail from that subdomain. The nastiest one pairs a takeover with loosely scoped cookies: a session cookie set on the parent domain (leading dot) is sent to every subdomain, so "just by having an image tag we can steal their session tokens," Gurney said at Conf42 DevOps 2023. His demo removes the dot and the cookie stops flowing.&lt;/p&gt;
+&lt;h2&gt;Defence is mostly hygiene&lt;/h2&gt;
+&lt;p&gt;DNS is treated as set-and-forget, so audit it and add a removal step. Run a bug bounty, and widen pen tests beyond web apps to DNS, git and other auxiliary services. Then automate: Punk Security's open-source DNS Reaper runs in Docker, pulls records from AWS, Azure, Cloudflare, DigitalOcean, zone transfers or BIND files, and checks them against nearly 60 signatures, matching both the record and the web response. It reports potential and confirmed findings to screen, CSV and JSON; his demo scan took 1.68 seconds. Run it as a pipeline step after DNS changes to fail a bad deployment, or as a one-off audit of years of accumulated records.&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Anyone who owns a DNS zone with more than a handful of records, and platform teams that hand out delegated zones. The DNS primer is gentle enough for newcomers; the Route 53 brute force will interest the experts.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Atif Siddiqui on &lt;a href="https://www.conf42.com/Platform_Engineering_2024_Atif_Siddiqui_hybrid_dns_route_53"&gt;hybrid DNS with Route 53&lt;/a&gt; at Conf42 Platform Engineering 2024.&lt;/li&gt;
+&lt;li&gt;Greta Jocyte on &lt;a href="https://www.conf42.com/DevOps_2023_Greta_Jocyte_put_sec_in_devops"&gt;why to put Sec in DevOps&lt;/a&gt;, from the same event.&lt;/li&gt;
+&lt;li&gt;Kenneth DuMez on &lt;a href="https://www.conf42.com/DevOps_2023_Kenneth_DuMez_static_shared_secrets_github_actions"&gt;static shared secrets in GitHub Actions&lt;/a&gt;, also at Conf42 DevOps 2023.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/DevOps_2023_Simon_Gurney_subdomain_hijacking_vulnerable"&gt;Watch Simon Gurney's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/-1_0nqy2Bak"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
 <title>Your CI/CD is designed by your org chart, so plan it there</title>
 <link href="https://www.conf42.com/blog/devops2023/ci-cd-is-an-organisation-problem"/>
 <id>https://www.conf42.com/blog/devops2023/ci-cd-is-an-organisation-problem</id>
@@ -1308,512 +1821,27 @@
 &lt;p&gt;&lt;a href="https://youtu.be/Iv4QJCGDCRA"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Twenty small CLI tools are a better Rust tutorial than a big project</title>
-<link href="https://www.conf42.com/blog/rustlang2023/twenty-cli-exercises-learn-rust"/>
-<id>https://www.conf42.com/blog/rustlang2023/twenty-cli-exercises-learn-rust</id>
-<published>2026-12-19T00:00:00Z</published>
-<updated>2026-12-19T00:00:00Z</updated>
-<summary>Jim Lynch at Conf42 Rustlang 2023 on learning Rust through 20 small, test-driven CLI exercises, from argument parsing to a travelling salesman solver</summary>
-<content type="html">&lt;p&gt;The fastest way out of tutorial purgatory is a pile of small, finished programs. At Conf42 Rustlang 2023, &lt;a href="https://www.conf42.com/Rustlang_2023_Jim_Lynch_building_cli_tools"&gt;Jim Lynch&lt;/a&gt;, a software engineer with about ten years in the trade, walks through his open source set of 20 Rust command line exercises, each one small enough to finish in an evening and each one a reason to write tests.&lt;/p&gt;
-&lt;p&gt;He's upfront about where he's coming from. "I wouldn't consider myself a rust expert," Jim Lynch said at Conf42 Rustlang 2023, after a language path that went from ActionScript 3, Java and VBA through TypeScript and Clojure to Rust. That makes this a good first talk for people who have read the book and still haven't shipped anything.&lt;/p&gt;
-&lt;h2&gt;Why a CLI tool, of all things?&lt;/h2&gt;
-&lt;p&gt;Because it's what &lt;code&gt;cargo new&lt;/code&gt; gives you anyway. A command line tool is the default project shape, it's small and isolated, and it lets you practise one thing at a time. In his words: "These CLi tools are usually small, isolated projects, which makes it easy to just practice one specific thing."&lt;/p&gt;
-&lt;p&gt;There's also a practical payoff. Rust has no garbage collector or virtual machine to boot, so a CLI written in it starts instantly. Tools in Go, Python or Node.js often carry a split second of startup delay, and Jim points out that some people find exactly that annoying. He also brings up the well-known Discord post about moving a service from Go to Rust, where garbage collection showed up as regular latency spikes.&lt;/p&gt;
-&lt;h2&gt;The exercises are really about testing&lt;/h2&gt;
-&lt;p&gt;The part worth stealing is the framing. Each exercise is a chance to practise "not just writing the rust code to complete the task, but also to practice writing automated tests to make sure your rust code works." The slides push it further: use the exercises to practise TDD.&lt;/p&gt;
-&lt;p&gt;His practical advice is to put tests where Cargo expects them:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Unit tests live in the same file as the code they test, for example &lt;code&gt;src/lib.rs&lt;/code&gt;, under &lt;code&gt;#[cfg(test)]&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Integration tests go in a &lt;code&gt;tests/&lt;/code&gt; folder next to &lt;code&gt;src/&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;Get used to the testing macros such as &lt;code&gt;assert!&lt;/code&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;The README in the repo also shows how to get code coverage with tarpaulin and, if you want to get serious, mutation testing.&lt;/p&gt;
-&lt;h2&gt;What's in the box&lt;/h2&gt;
-&lt;p&gt;Every exercise has the same parts: a title, a made-up real-world backstory, the goal, suggestions for tests, a list of the skills it practises, sometimes a bonus idea, and a hints file for when you're stuck. The idea is to build your own Rust toolbox, a folder of working snippets you can copy from next time.&lt;/p&gt;
-&lt;p&gt;The 20 exercises climb gently:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Basics&lt;/strong&gt;: hello world, splitting code across files and modules, argument parsing with positional args and long or short flags, reading environment variables (so your API keys never end up hard-coded and pushed).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Text and data&lt;/strong&gt;: a table of chairs rendered in the terminal, Fibonacci, an apology letter generator with placeholders and file I/O, a birthday countdown with date handling.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Interactive&lt;/strong&gt;: a yes/no prompt that waits for input, an agile stand-up questionnaire, a pizza order, a higher-or-lower guessing game and a five-letter word game.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Real-world I/O&lt;/strong&gt;: an image resizer, a GitHub project scaffolder, a JSON GET request, reading and writing an S3 bucket, database CRUD with any database you like, and an audio stutter effect.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;The finale&lt;/strong&gt;: the travelling salesman problem over a weighted graph.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;How to use it&lt;/h2&gt;
-&lt;p&gt;Fork &lt;a href="https://github.com/JimLynchCodes/rust-cli-exercises"&gt;rust-cli-exercises&lt;/a&gt; so you can push your own solutions, install the toolchain with rustup, then run &lt;code&gt;cargo run&lt;/code&gt; and &lt;code&gt;cargo test&lt;/code&gt; in each project. The exercises are independent, so do them in any order. His own answers live in a separate &lt;a href="https://github.com/JimLynchCodes/rust-cli-examples"&gt;rust-cli-examples&lt;/a&gt; repo, which he describes as his personal solutions rather than the only or best ones. Both are MIT licensed, and he would like more contributors, from typo fixes to new exercises. For the database exercise in particular he'd like to see examples against lots of different databases.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;People learning Rust who want a structured set of small wins, and anyone who mentors juniors and needs a ready-made exercise list. It's an overview of the exercises, not a live-coding session. Rust veterans can skip it.&lt;/p&gt;
-&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Joe Skeen on &lt;a href="https://www.conf42.com/Rustlang_2023_Joe_Skeen_love_unit_testing"&gt;falling in love with unit testing&lt;/a&gt;, also at Conf42 Rustlang 2023.&lt;/li&gt;
-&lt;li&gt;Abhisek Pattnaik on &lt;a href="https://www.conf42.com/Golang_2023_Abhisek_Pattnaik_building_cli_apps"&gt;building CLI apps&lt;/a&gt; at Conf42 Golang 2023, for the Go side of the same idea.&lt;/li&gt;
-&lt;li&gt;Lais Lima on &lt;a href="https://www.conf42.com/Golang_2023_Lais_Lima_creating_cli"&gt;creating a CLI&lt;/a&gt; at Conf42 Golang 2023.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Rustlang_2023_Jim_Lynch_building_cli_tools"&gt;Watch Jim Lynch's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/MgaXliEYVCU"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>A bootloader should do almost nothing, and Rust helps it do that safely</title>
-<link href="https://www.conf42.com/blog/rustlang2023/rustboot-secure-bootloader-bosch-sbb"/>
-<id>https://www.conf42.com/blog/rustlang2023/rustboot-secure-bootloader-bosch-sbb</id>
-<published>2026-12-19T00:00:00Z</published>
-<updated>2026-12-19T00:00:00Z</updated>
-<summary>Yashwanth Singh M (Bosch Global Software Technologies) at Conf42 Rustlang 2023 on rustBoot and Secure Building Blocks, signed firmware and safe updates</summary>
-<content type="html">&lt;p&gt;The safest bootloader is the one with the least code in it. At Conf42 Rustlang 2023, &lt;a href="https://www.conf42.com/Rustlang_2023_Yashwanth_Singh_M_sbb_secure_building_blocks"&gt;Yashwanth Singh M&lt;/a&gt;, Firmware Security Engineer at Bosch Global Software Technologies, presented Secure Building Blocks (SBB), an open source set of modular security components for embedded, IoT and automotive systems, and spent most of the talk on its centrepiece: rustBoot, a standalone secure bootloader written entirely in Rust.&lt;/p&gt;
-&lt;h2&gt;Why Rust, when the field already runs on C?&lt;/h2&gt;
-&lt;p&gt;He starts by admitting the burden of proof. In automotive and embedded work, tried and tested C code is already running in the field, so a new language has to justify itself. The team shortlisted systems languages without a garbage collector, then looked at the data on memory safety. The figures he cites: around 70% of high-severity bugs in Chromium are memory safety bugs, Apple's OS releases show roughly 60% of vulnerabilities in that class (60.4% for version 14, 66.3% for 12), and Project Zero found memory corruption at the root of 68% of the issues it tracked.&lt;/p&gt;
-&lt;p&gt;His argument is that Rust removes that class by construction. Pointers are checked at compile time unless you opt into &lt;code&gt;unsafe&lt;/code&gt;, &lt;code&gt;Send&lt;/code&gt; and &lt;code&gt;Sync&lt;/code&gt; stop data races at the type level, and the compiler can verify the absence of undefined behaviour. He estimates the language handles about 70% of the problem. The other 30% is design, which is where SBB comes in.&lt;/p&gt;
-&lt;h2&gt;Secure Building Blocks, plugged in where needed&lt;/h2&gt;
-&lt;p&gt;SBB is meant to slot into existing stacks rather than replace them: secure boot, secure update, trusted firmware, secure authentication, secure communication, secure storage and secure processing, each as its own block. The crypto is designed to be swappable. If an elliptic curve breaks tomorrow, a different curve, or eventually a post-quantum algorithm, should drop in without rewriting the system. The benefits he lists include a smaller trusted computing base, less boot time complexity and no vendor lock-in.&lt;/p&gt;
-&lt;h2&gt;The bootloader that refuses features&lt;/h2&gt;
-&lt;p&gt;rustBoot's design goals come from one idea: a bootloader handles only the bare essentials and offloads the rest to the firmware. No network stack, no USB, not even UART unless it's needed. His reasoning: "if you increase the size of your bootloader, you're going to increase the attack surface." Every protocol you add gives an attacker another way in.&lt;/p&gt;
-&lt;p&gt;The other goals follow from that: comply with the key requirements of the IETF SUIT standard, keep updates reliable, be predictable as well as fast, and use zero dynamic memory allocation, so no heap. Updates matter because the hardware outlives the crypto: "Hardware can stay for hundreds of years, but your software has to be updated every single time."&lt;/p&gt;
-&lt;p&gt;At the time of the talk rustBoot supported Arm Cortex-M and Cortex-A parts from families including STM, nRF, NXP, Raspberry Pi and ESP, aarch64 Linux booting, multi-slot flash partitioning, elliptic curve signatures via the RustCrypto crates, anti-rollback through version numbers, power-interruptible updates with fallback, and its own Rust-based signing tool. Arm TrustZone support was in a pull request.&lt;/p&gt;
-&lt;h2&gt;How a signed boot actually works&lt;/h2&gt;
-&lt;p&gt;The middle of the talk is a clear walkthrough of the chain of trust. Immutable ROM code, flashed at manufacture, is the root of trust. It holds a public key, typically in one-time programmable fuses, where integrity matters and confidentiality doesn't. The developer signs a digest of the firmware with a private key, and at boot the digest is recomputed and checked against the signature before control moves on.&lt;/p&gt;
-&lt;p&gt;rustBoot splits execution into two stages. In the pre-handover stage, the boot ROM hands control to rustBoot, which checks every byte of a 256-byte header on the firmware: magic bytes, image size, timestamp, image type, the firmware digest, the digest of the embedded public key and the signature. In the post-handover stage, the firmware runs and uses a tiny rustBoot API to trigger and confirm updates. A new image downloads into an update partition, control returns to the bootloader, it verifies the image and swaps the partitions. A failed check or an interrupted update rolls back to the previous firmware.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Embedded and firmware engineers weighing Rust for security-critical code, and anyone who wants a plain-language tour of secure boot. Secure communication, storage and processing are left for another talk.&lt;/p&gt;
-&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;David Oyinbo on &lt;a href="https://www.conf42.com/Rustlang_2023_David_Oyinbo_building_safe_fast_software_future"&gt;building safe and fast software&lt;/a&gt; at Conf42 Rustlang 2023.&lt;/li&gt;
-&lt;li&gt;John Darrington on &lt;a href="https://www.conf42.com/Rustlang_2023_John_Darrington_nuclear_rust"&gt;Rust at a nuclear laboratory&lt;/a&gt;, from the same event.&lt;/li&gt;
-&lt;li&gt;Venukumar Chirlawar on &lt;a href="https://www.conf42.com/Rustlang_2024_Venukumar_Chirlawar_edge_computing_security"&gt;edge computing security&lt;/a&gt; at Conf42 Rustlang 2024.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Rustlang_2023_Yashwanth_Singh_M_sbb_secure_building_blocks"&gt;Watch Yashwanth Singh M's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/2Wr3n7lnre8"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Rust for Java programmers: what Rust has that Java doesn't</title>
-<link href="https://www.conf42.com/blog/rustlang2023/rust-for-java-programmers-personal-perspective"/>
-<id>https://www.conf42.com/blog/rustlang2023/rust-for-java-programmers-personal-perspective</id>
-<published>2026-12-19T00:00:00Z</published>
-<updated>2026-12-19T00:00:00Z</updated>
-<summary>Ovidiu Ionescu (Ahold) at Conf42 Rustlang 2023 on why Rust's affine types are its one real novelty over Java, and why enterprise adoption is a social problem.</summary>
-<content type="html">&lt;p&gt;Rust promises what Java promised in the 1990s: a better C++ with memory management done for you. At Conf42 Rustlang 2023, Ovidiu Ionescu, Full Stack Developer at Ahold, compared the two languages from a Java programmer's chair and landed on one thing Java simply doesn't have: affine types. Everything else, he argues, is a familiar hype cycle.&lt;/p&gt;
-&lt;h2&gt;Haven't we heard this pitch before?&lt;/h2&gt;
-&lt;p&gt;Ionescu opens with a list of past predictions that aged badly, from object-oriented XML to blockchains, and with a hardware example: vacuum tubes gave way to transistors, and the future may now be nanoscale vacuum tubes. In his words, "we're moving in a spiral, getting the same problems from a slightly different point of view."&lt;/p&gt;
-&lt;p&gt;Then the Java comparison. Java arrived as a simplified C++ with a garbage collector and a virtual machine, and you could still leak database connections and crash when moving between vendors' hardware. Rust arrives as a better C++ with memory managed by the type system instead of a collector. He is just as frank about the reality checks: the borrow checker makes you think about memory management a lot, and a buggy allocator can still crash Rust code. He also admits that years ago he saw Rust's first FOSDEM presentation, found it so bad that he decided Rust was a waste of time, and has changed his mind since.&lt;/p&gt;
-&lt;h2&gt;What does Rust have that Java doesn't?&lt;/h2&gt;
-&lt;p&gt;Affine types, in plain English: you can use a variable at most once. He demonstrates three consequences in the Rust playground, with the compiler doing the telling:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Ownership.&lt;/strong&gt; Assign a string from &lt;code&gt;a&lt;/code&gt; to &lt;code&gt;b&lt;/code&gt;, then print &lt;code&gt;a&lt;/code&gt;, and compilation fails because &lt;code&gt;a&lt;/code&gt; has moved. Pass a variable to a function and the function takes ownership too. All of this is checked at compile time, so there are no tests to write for it.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Closed files stay closed.&lt;/strong&gt; Write to a file, pass it to a function that consumes it, then try to write again: the compiler says the file has been dropped. The same trick helps with state machines where steps must happen in order. His mental model is money: if you hand it over, you no longer have it.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Borrowing.&lt;/strong&gt; You can borrow a reference read-only as often as you like, but a mutable borrow is exclusive. "So multiple reads or only one write." Two mutable references to the same string fail at compile time, and so does mixing a mutable one with a read-only one.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Ionescu calls this "a completely novel way of doing memory management", novel in the sense that a popular language finally ships it. He is careful about the terminology: Rust has affine types, not linear ones, though from the discussion groups he thinks the core team is considering the latter.&lt;/p&gt;
-&lt;h2&gt;Why enterprise Java is hard to replace&lt;/h2&gt;
-&lt;p&gt;The second half is the part most Rust talks skip. Enterprise Java, in his description, is services calling services with JSON, security checks and compliance on top, plus lots of caches that go wrong and configuration that is never tested enough. Nobody writes pure Java there; they write Spring, a stack of annotations that buys logging, security and more without hand-written code. He notes that few people can tell you exactly what &lt;code&gt;volatile&lt;/code&gt; does, and with Spring "Spring takes care of all the magic for you."&lt;/p&gt;
-&lt;p&gt;Rust's web frameworks are not there yet. He wrote an application in Actix, came back two years later and found it no longer compiled against the new version. He went to Hyper instead, which is lower level, and found that rebuilding what Spring gives for free (security, metrics, connection pooling, load balancing) was the hardest part of the exercise, and that it made him appreciate Spring for the first time.&lt;/p&gt;
-&lt;p&gt;His conclusion is that the obstacle to replacing Java with Rust is not technical but social: you may be the Rust expert, but your colleagues are the ones on call. One observation from his own career: the older programmers, who remember life before garbage collectors and virtual machines, are the most open to Rust.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Java and Kotlin developers who keep hearing that they should learn Rust and want an honest, sceptical walkthrough with live compiler errors, plus anyone deciding whether Rust belongs in an enterprise stack. If you already write Rust daily, the ownership section is a refresher, but the Spring comparison is worth the time.&lt;/p&gt;
-&lt;h2&gt;Related on Conf42&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.conf42.com/Rustlang_2024_Shriram_Balaji_unlinked_rustc_symbols"&gt;Shriram Balaji (Microsoft)&lt;/a&gt; on what rustc hands to the linker, for the layer under the borrow checker.&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.conf42.com/Rustlang_2024_Deepu_K_Sasidharan_kubernetes_containerless_webassembly"&gt;Deepu K Sasidharan (Auth0)&lt;/a&gt; on Rust and WebAssembly as an alternative to containers, a different take on shipping without a heavy runtime.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Rustlang_2023_Ovidiu_Ionescu_java_programmers_personal_perspective"&gt;Watch Ovidiu Ionescu's talk&lt;/a&gt; on the Conf42 site.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/huKvsVp9xIs"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Conf42 Quantum Computing 2023: get ready before the hardware is</title>
-<link href="https://www.conf42.com/blog/quantum2023/conf42-quantum-computing-2023-roundup"/>
-<id>https://www.conf42.com/blog/quantum2023/conf42-quantum-computing-2023-roundup</id>
-<published>2026-12-19T00:00:00Z</published>
-<updated>2026-12-19T00:00:00Z</updated>
-<summary>Conf42 Quantum Computing 2023 roundup - 17 talks on quantum readiness, Shor and post-quantum crypto, annealer benchmarks, QML, sensors and teams</summary>
-<content type="html">&lt;p&gt;&lt;a href="https://www.conf42.com/quantum2023"&gt;Conf42 Quantum Computing 2023&lt;/a&gt; went out on June 29, 2023 with 17 talks, and its most honest moment was a benchmark: a 31-minute queue for a 2-second quantum run. Nobody on the lineup pretended the hardware was ready. The argument, made from consultancies, startups, labs and universities, was that the time to learn, benchmark and prepare is before it is, because the organisations that wait will be hiring against everyone else when it arrives.&lt;/p&gt;
-&lt;p&gt;Every talk is on the &lt;a href="https://www.conf42.com/quantum2023"&gt;event page&lt;/a&gt; and in the &lt;a href="https://youtube.com/playlist?list=PLIuxSyKxlQrCmQL8wRn3F04VmD596oD7s"&gt;YouTube playlist&lt;/a&gt;.&lt;/p&gt;
-&lt;h2&gt;Is quantum real, or just hype?&lt;/h2&gt;
-&lt;p&gt;The getting-started track answered the question from several directions. &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Michal_Jankowski_real_or_hype"&gt;Michal Jankowski&lt;/a&gt; of Objectivity, part of Accenture, said the hype is justified and showed how to run a first proof of concept, queue time and all. &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Daniel_Goldsmith_Pippa_Spencer_Williams_business_benefits"&gt;Daniel Goldsmith and Pippa Spencer-Williams&lt;/a&gt; of Digital Catapult made the case for business users upskilling now, through the UK's Future Technology Access programme, with near-term use cases in optimisation, simulation of physical systems and quantum machine learning, and a quantum egg timer to explain superposition.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Quantum_Computing_2023_Vardaan_Sahgal_empowering_executives"&gt;Vardaan Sahgal&lt;/a&gt; of Womanium spoke to executives with no technical background: skip the physics, ask the right questions, and note that more than $36 billion of public money had already gone into quantum technologies. &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Emmanuel_Samir_Harris_unleashing_power_theory_practical_applications"&gt;Emmanuel Samir Harris&lt;/a&gt; packed the basics into one sitting, from Shor's and Grover's algorithms through hardware and error correction to a first three-qubit Qiskit circuit.&lt;/p&gt;
-&lt;h2&gt;How should a sector prepare?&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Quantum_Computing_2023_Abdullah_Alsalman_empowering_sector_readiness"&gt;Abdullah Alsalman&lt;/a&gt; laid out three routes to readiness: build a dedicated quantum office, partner with a vendor, or join a network, and proposed an international standards body for quantum. &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Alberto_Garcia_Garcia_start_grow_market"&gt;Alberto Garcia Garcia&lt;/a&gt; of Accenture told how he grew a quantum career on Friday evenings before the jobs existed, co-founded the quantum department in Iberia, and turned it into four steps anyone can copy. &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Sara_Marzella_technological_social_revolution"&gt;Sara Marzella&lt;/a&gt; argued that the field needs mixed, inclusive teams, and walked through which jobs quantum will change first.&lt;/p&gt;
-&lt;h2&gt;Your encrypted traffic has a shelf life&lt;/h2&gt;
-&lt;p&gt;Security got its own track, and it was the most urgent part of the day. &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Husayn_Gokal_securing_future"&gt;Husayn Gokal&lt;/a&gt; of CodersHQ explained how Shor's algorithm breaks RSA, why the 433 qubits of the day are nowhere near enough, and why that is little comfort: traffic stored now can be decrypted later. He finished on NIST's post-quantum replacements. &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Roberto_Magnani_ethics_artificial_intelligence"&gt;Roberto Magnani&lt;/a&gt; of AEIT Milan and EuropIA framed the same NIST work as part of a wider ethics agenda covering safety, security, privacy and fairness, with a plea not to repeat the move-fast mistakes of machine learning.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Quantum_Computing_2023_Trista_Pan_dynamic_data_masking_encryption_mysql_postgresql"&gt;Trista Pan&lt;/a&gt; of SphereEx brought the classical side of data protection: column encryption and dynamic data masking for MySQL and PostgreSQL, done once in ShardingSphere-Proxy instead of in every service.&lt;/p&gt;
-&lt;h2&gt;What can you run today?&lt;/h2&gt;
-&lt;p&gt;The deep-dive track was about near-term value. &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Peter_den_Haan_annealing_state_of_play"&gt;Peter den Haan&lt;/a&gt; of Objectivity benchmarked quantum and quantum-inspired annealers, from D-Wave's hybrid service to Toshiba's SQBM+, on five problem types against a Gurobi baseline (one of them a pizza parlour), and ranked D-Wave, mostly as a hybrid, first with Toshiba the strongest after it. &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Abhigyan_Mishra_algorithms_quantum_benefit_nisq_era"&gt;Abhigyan Mishra&lt;/a&gt; of BosonQ Psi made the case for quantum-inspired algorithms on classical hardware: you give up some of the theoretical speed-up and get scale you can use in the noisy NISQ era.&lt;/p&gt;
-&lt;p&gt;His colleague &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Karthiganesh_Durai_qml_next_big_thing"&gt;Karthiganesh Durai&lt;/a&gt; surveyed quantum machine learning, older than most people think, and the toolkits behind it: Qiskit, PennyLane and TensorFlow Quantum. &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Myron_Giannakis_qiskit_to_create_games"&gt;Myron Giannakis&lt;/a&gt; of the IEEE branch of the University of Patras turned BB84 quantum key distribution into a Qiskit game where students race to decrypt a message, which is the most fun anyone has had with the no-cloning theorem.&lt;/p&gt;
-&lt;h2&gt;Beyond computing: sensors, stars and teams&lt;/h2&gt;
-&lt;p&gt;Quantum is not only about computers. &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Amit_Modhwadia_gravity_quantum_sensors_gps_tech"&gt;Amit Modhwadia&lt;/a&gt; covered quantum accelerometers built on ultracold atoms, including the UK's first demonstrated one for navigation, and the promise of GPS-free positioning that is hard to jam. &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Archit_Srivastava_in_Ignotis_introduction_astrophysics"&gt;Archit Srivastava&lt;/a&gt; of Hewlett Packard Enterprise asked whether quantum signal processing could pull more out of the laser light in gravitational wave detectors like LIGO.&lt;/p&gt;
-&lt;p&gt;The AI track closed with people. &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Scott_M_Graffius_successful_ai_teams"&gt;Scott M. Graffius&lt;/a&gt; of Exceptional Agility went through 111 skills of successful AI teams and found that the common one is soft: team development, built on Bruce Tuckman's model from 1965.&lt;/p&gt;
-&lt;h2&gt;Sponsors and what came next&lt;/h2&gt;
-&lt;p&gt;Thanks to &lt;a href="https://www.unpack.tech/"&gt;unpack.tech&lt;/a&gt;, the newsletter partner, and the media partners including &lt;a href="https://www.manning.com"&gt;Manning&lt;/a&gt;, &lt;a href="https://www.packtpub.com/"&gt;Packt&lt;/a&gt; and &lt;a href="https://media7.com/"&gt;Media 7&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The series returned as &lt;a href="https://www.conf42.com/quantum2024"&gt;Conf42 Quantum Computing 2024&lt;/a&gt; on June 27, 2024, by which point the qubit counts had moved and RSA, for the record, still stood.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>The skill AI teams share is a 1965 model of team development</title>
-<link href="https://www.conf42.com/blog/quantum2023/tuckman-five-phases-for-ai-teams"/>
-<id>https://www.conf42.com/blog/quantum2023/tuckman-five-phases-for-ai-teams</id>
-<published>2026-12-19T00:00:00Z</published>
-<updated>2026-12-19T00:00:00Z</updated>
-<summary>Scott M. Graffius (Exceptional Agility) at Conf42 Quantum Computing 2023 on why Tuckman's five phases of team development make AI teams succeed</summary>
-<content type="html">&lt;p&gt;Out of 111 skills that AI teams draw on, Scott M. Graffius argues one decides whether they succeed, and it is not a framework or a model architecture. At Conf42 Quantum Computing 2023 the agile project management consultant, author and founder of Exceptional Agility makes the case that team development is what successful AI teams have in common, and walks through Bruce W. Tuckman's five phases with concrete things to do in each.&lt;/p&gt;
-&lt;p&gt;Yes, it is a people talk at a quantum conference. It is also a well-researched one: Graffius built it from 117 sources, most published in the previous ten years, with a full bibliography in the deck. One of them is the SRE Team Lifecycles chapter of Google's Site Reliability Engineering book, so the ops crowd is in good company.&lt;/p&gt;
-&lt;h2&gt;Why soft skills, of all things?&lt;/h2&gt;
-&lt;p&gt;He starts with a chart of 111 hard and soft skills that show up in AI teams, explicitly not exhaustive and never identical between two teams. At the category level, soft skills win, and he lines up support from Computerworld, the book chapter &lt;em&gt;In the AI Era, Soft Skills are the New Hard Skills&lt;/em&gt;, and the United States Artificial Intelligence Institute, which puts soft skills at the top of its most-wanted AI skills. Narrow that down and you get the team itself: IBM calls the team a key driver of a successful AI project, Microsoft warns not to underestimate team dynamics, and MIT calls teamwork crucial.&lt;/p&gt;
-&lt;h2&gt;What are the five phases?&lt;/h2&gt;
-&lt;p&gt;Tuckman, a Princeton psychology PhD, published forming, storming, norming and performing in 1965. In 1977 he and Mary Ann C. Jensen added adjourning, so anything you read describing four phases is the original, superseded version. Performance across the phases follows a curve: lowest in storming, highest in performing. Graffius uses the characteristics of each phase as diagnostic criteria, so you can tell where a team actually is. There is no fixed duration: storming might last a business day or the whole project.&lt;/p&gt;
-&lt;h2&gt;Forming: what should a lead do first?&lt;/h2&gt;
-&lt;p&gt;Forming happens whenever a team assembles or someone joins or leaves. Expect eagerness, politeness, safe topics, and a normal amount of anxiety and questioning. Whoever takes the lead (title does not matter: engineer, Scrum Master, PM or business analyst) should be visible, facilitate interactions, share everything already known about values, process and deadlines as early as possible, set clear expectations and answer questions fast. He also defends the humble icebreaker. "Icebreakers aren't just for people who have never worked together before," Scott M. Graffius said at Conf42 Quantum Computing 2023; a two-minute one gives an established team a fresh start too.&lt;/p&gt;
-&lt;h2&gt;Storming: how do you get out of it?&lt;/h2&gt;
-&lt;p&gt;Resistance, lower participation, conflict over opinions, jockeying for position and high emotions are all normal here. Two strategies stand out. First, actively request and encourage feedback, through any channel, any time, and then visibly handle it, rather than parking issues until a retrospective weeks away. Second, build trust by honouring commitments. His example is a new team whose first five daily stand-ups get cancelled in a row: no single cancellation is a problem, but the pattern tells people what your commitments are worth. As he puts it, "honoring your commitments goes a real long ways to building trust".&lt;/p&gt;
-&lt;h2&gt;Norming and performing: what changes for the leader?&lt;/h2&gt;
-&lt;p&gt;In norming, the second most productive phase, cohesion develops, purpose and goals are understood and earlier anxiety fades. The lead recognises individual and team efforts, offers learning opportunities and feedback while the work is live, and starts stepping back to monitor the team's energy.&lt;/p&gt;
-&lt;p&gt;Performing is the peak, which the literature correlates with happiness and success, the opposite of burnout. The team shows interdependence and self-management, high motivation, trust and empathy, and consistently ships. Here the advice is minimal intervention: lead from the side, celebrate successes during the work rather than only at the end, and encourage collective decision-making (which a performing team is probably doing already).&lt;/p&gt;
-&lt;h2&gt;Why does adjourning matter?&lt;/h2&gt;
-&lt;p&gt;Because projects end and teams disband, and that can bring real sadness, which is why some call it the mourning phase. It applies even when the same people carry on together, since it marks the end of a sprint, iteration or R&amp;amp;D cycle. Run a retrospective or post-project review and fold the lessons into future work, acknowledge individuals, and celebrate publicly. A leader thanking the team at a company meeting does more than please the team; it shows everyone else what the company values.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Engineering managers, tech leads, Scrum Masters and anyone forming a new AI or ML team. If you have already run a team through Tuckman's model, the value is in the specific strategies per phase and the bibliography.&lt;/p&gt;
-&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Nathen Harvey and Amanda Lewis on &lt;a href="https://www.conf42.com/DevOps_2023_Nathen_Harvey_Amanda_Lewis_building_highperforming_teams"&gt;building high-performing teams&lt;/a&gt; at Conf42 DevOps 2023.&lt;/li&gt;
-&lt;li&gt;Matty Stratton on &lt;a href="https://www.conf42.com/Chaos_Engineering_2020_Matty_Stratton_psychology"&gt;the psychology behind chaos engineering&lt;/a&gt; at Conf42 Chaos Engineering 2020.&lt;/li&gt;
-&lt;li&gt;Roberto Magnani on &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Roberto_Magnani_ethics_artificial_intelligence"&gt;ethics for quantum computing and AI&lt;/a&gt;, the other human-side talk of the event.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Quantum_Computing_2023_Scott_M_Graffius_successful_ai_teams"&gt;Watch Scott M. Graffius's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/u2qRKFbSKYE"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Encrypt and mask database columns in a proxy, not in a thousand services</title>
-<link href="https://www.conf42.com/blog/quantum2023/shardingsphere-proxy-masking-encryption-no-code"/>
-<id>https://www.conf42.com/blog/quantum2023/shardingsphere-proxy-masking-encryption-no-code</id>
-<published>2026-12-19T00:00:00Z</published>
-<updated>2026-12-19T00:00:00Z</updated>
-<summary>Trista Pan (SphereEx) at Conf42 Quantum Computing 2023 on column encryption and dynamic data masking for MySQL and PostgreSQL via ShardingSphere-Proxy</summary>
-<content type="html">&lt;p&gt;If you have a thousand microservices and a new rule that customer addresses must be encrypted at rest, you are not going to patch them one by one. Trista Pan, co-founder and CTO of SphereEx and a PMC member of Apache ShardingSphere, used her Conf42 Quantum Computing 2023 talk to show the alternative: put a SQL-aware proxy between the applications and MySQL or PostgreSQL, and let it encrypt, decrypt and mask specific columns with no application code changes.&lt;/p&gt;
-&lt;p&gt;It is a short, practical session, despite the event's name, and has nothing to do with qubits. The architecture comparison in the middle is the part worth keeping even if you never run ShardingSphere.&lt;/p&gt;
-&lt;h2&gt;Where in the data lifecycle does each control belong?&lt;/h2&gt;
-&lt;p&gt;She starts from data lifecycle management: generate or collect, store and manage, share and use, then archive or destroy. Each phase gets its own controls. Collection needs trusted data sources. Storage and movement need encryption in transit (SSL/TLS, which most databases already support through configuration) and at rest. Sharing needs masking, because production data used for analytics, testing or training should not carry real SSNs into a test environment; masking scrambles the values while keeping their structure usable. And at the end, data you no longer need should expire or be archived, ideally automatically, with time-to-live settings on table rows. On algorithms she recommends the mature, popular ones such as AES over inventing your own.&lt;/p&gt;
-&lt;h2&gt;Application, proxy or database: where should encryption live?&lt;/h2&gt;
-&lt;p&gt;Her comparison of the options is the most reusable part:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Application level.&lt;/strong&gt; Fine for a small case: developers call AES in the code. It does not scale across many services.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Proxy level.&lt;/strong&gt; A database proxy, firewall or gateway encrypts and masks on the way through. No application changes, and because a good proxy understands the query, policies can target individual columns.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Database level.&lt;/strong&gt; Depends entirely on what your database supports, and many encrypt or decrypt everything wholesale, which is inflexible.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;File or disk level.&lt;/strong&gt; Even blunter: the disk has no idea which bytes are a user's private data, so it encrypts everything and you pay the performance cost on all of it.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;She picks the proxy, for the two reasons above: zero code changes and partial, policy-driven encryption.&lt;/p&gt;
-&lt;h2&gt;How does ShardingSphere-Proxy do it?&lt;/h2&gt;
-&lt;p&gt;Apache ShardingSphere is a top-level Apache project, a distributed SQL engine for sharding, scaling and encryption on top of existing databases, which she says has more than 1,500 contributors. It ships two clients: ShardingSphere-JDBC, a lightweight Java framework you pull in through Maven, and ShardingSphere-Proxy, which presents itself as a MySQL or PostgreSQL server. Applications connect to the proxy exactly as they would to the database; the proxy parses each statement, rewrites it, and handles sharding, read/write splitting, distributed transactions, encryption and masking. Helm charts and operators deploy it on Kubernetes in one step.&lt;/p&gt;
-&lt;p&gt;Rules are written in DistSQL, ShardingSphere's SQL dialect. Next to a normal &lt;code&gt;CREATE TABLE&lt;/code&gt;, you create an encrypt rule naming the column and algorithm (AES in her example) and a mask rule for the column to mask.&lt;/p&gt;
-&lt;h2&gt;What does the demo show?&lt;/h2&gt;
-&lt;p&gt;A &lt;code&gt;t_user&lt;/code&gt; table with user id, name, telephone and address. Address gets an encrypt rule, telephone a mask rule. Insert rows through the proxy and query them back through the proxy: the address comes back as plain text, because the proxy fetched the ciphertext and decrypted it, while the telephone comes back partly masked. Query the database directly and the picture flips: the address column is ciphertext, and the telephone is stored in full, since masking is applied dynamically on read, not on write.&lt;/p&gt;
-&lt;p&gt;"Therefore for your application everything is transparent," Trista Pan said at Conf42 Quantum Computing 2023, while anyone who reaches the database itself, an attacker included, gets ciphertext. The steps (deploy the database, deploy the proxy, register the instance with DistSQL, create the table with both rules, insert, select) are in the deck so you can repeat it yourself.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Platform and database engineers facing a compliance requirement across many services, and anyone weighing proxy-level encryption against application or disk encryption. If you need key management, rotation or performance numbers, the talk does not cover them; bring your own questions to the ShardingSphere docs.&lt;/p&gt;
-&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Trista Pan on &lt;a href="https://www.conf42.com/Cloud_Native_2022_Trista_Pan_postgresql_distributed_secure_database_ecosystem"&gt;a distributed, secure PostgreSQL ecosystem&lt;/a&gt; at Conf42 Cloud Native 2022.&lt;/li&gt;
-&lt;li&gt;Siyuan Feng on &lt;a href="https://www.conf42.com/DevSecOps_2026_Siyuan_Feng_datamasking_testdata_validation"&gt;validating data masking in test data&lt;/a&gt; at Conf42 DevSecOps 2026.&lt;/li&gt;
-&lt;li&gt;Senthil Raja Chermapandian on &lt;a href="https://www.conf42.com/DevSecOps_2021_Senthil_Raja_Chermapandian_Encrypting_Data_Rest_cloudnative_apps"&gt;encrypting data at rest in cloud-native apps&lt;/a&gt; at Conf42 DevSecOps 2021.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Quantum_Computing_2023_Trista_Pan_dynamic_data_masking_encryption_mysql_postgresql"&gt;Watch Trista Pan's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/s7tHhyxuXg4"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>RSA is safe from today's 433 qubits - your stored traffic is not</title>
-<link href="https://www.conf42.com/blog/quantum2023/rsa-shor-qubit-math-store-now-decrypt-later"/>
-<id>https://www.conf42.com/blog/quantum2023/rsa-shor-qubit-math-store-now-decrypt-later</id>
-<published>2026-12-19T00:00:00Z</published>
-<updated>2026-12-19T00:00:00Z</updated>
-<summary>Husayn Gokal (CodersHQ) at Conf42 Quantum Computing 2023 on how Shor's algorithm threatens RSA, why it can't yet, and NIST's post-quantum replacements</summary>
-<content type="html">&lt;p&gt;Breaking RSA with Shor's algorithm is a numbers game, and in 2023 the numbers did not add up. At Conf42 Quantum Computing 2023, Husayn Gokal, an ambassador at the UAE's CodersHQ who also leads the QWorld chapter QuAE, puts the figures side by side: around 20 million qubits to crack RSA in hours, about 9.2 years with 2,000 qubits, and IBM's biggest machine at the time had 433 noisy ones. The catch is store now, decrypt later, which is why the NIST post-quantum algorithms matter today and not in ten years.&lt;/p&gt;
-&lt;p&gt;It is a short introductory talk, a good first explanation of the threat for developers who have never looked at it. Specialists will want to fact-check a couple of the simplifications, noted below.&lt;/p&gt;
-&lt;h2&gt;Which encryption is actually at risk?&lt;/h2&gt;
-&lt;p&gt;The classical public key trio, each with its home turf:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;RSA&lt;/strong&gt; (Rivest-Shamir-Adleman): web browsers, email, VPNs.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Diffie-Hellman&lt;/strong&gt;: key exchange in TLS, SSH and IPsec.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;ECC&lt;/strong&gt; (elliptic curve cryptography): Bitcoin, Ethereum and the rest of the crypto-asset world.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;All three rest on maths problems, factoring and discrete logarithms, that classical computers cannot solve in reasonable time at real key sizes. Gokal makes the point visually: factoring 15 by brute force is trivial, and then he puts an RSA-sized modulus with its two factors on screen, each factor a wall of digits.&lt;/p&gt;
-&lt;h2&gt;How does Shor's algorithm change the maths?&lt;/h2&gt;
-&lt;p&gt;His explanation is that a quantum computer can test all the candidate factors at once rather than one at a time, with the toy factoring of 15 needing about eight qubits. Take that as the popular shorthand. Shor's algorithm actually turns factoring into period finding and extracts the period with a quantum Fourier transform; superposition alone does not let you read out every answer at once. The conclusion is the same either way: a big enough, good enough quantum computer factors RSA moduli in polynomial time.&lt;/p&gt;
-&lt;h2&gt;How many qubits does it take?&lt;/h2&gt;
-&lt;p&gt;This is the useful part of the talk. Classically, the search is basically infinite. With about 20 million qubits, he cites an estimate of around 9 hours to break RSA. With a more realistic 2,000 qubits, about 9.2 years. "So basically infinity, but it still takes 9.2 years with 2000 qubits," Husayn Gokal said at Conf42 Quantum Computing 2023, and by then most stolen secrets would be worthless.&lt;/p&gt;
-&lt;p&gt;Then reality: the largest IBM machine had 433 qubits, and they are error-prone. Noise limits scaling, error correction and mitigation are not good enough yet and can stretch computation time a lot, and the hardware lives in dilution refrigerators to keep environmental noise out. "It's a very difficult task to actually remove or prevent errors in a quantum computer," he said.&lt;/p&gt;
-&lt;h2&gt;So why worry now?&lt;/h2&gt;
-&lt;p&gt;Store now, decrypt later (SNDL). Encrypted traffic is easy to capture by sniffing a network, and an attacker who cannot read it today can simply keep it: card data, transactions, anything long-lived, waiting for the day the qubits and the error correction exist. The data you encrypt in 2023 has to stay secret for as long as it is valuable, not just until the next hardware announcement.&lt;/p&gt;
-&lt;h2&gt;What replaces RSA?&lt;/h2&gt;
-&lt;p&gt;NIST ran a global competition to pick classical algorithms that resist quantum attack, and he walks through the winners:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;CRYSTALS&lt;/strong&gt;: covers key encapsulation (Kyber) and digital signatures (Dilithium), with several implementations, and his personal favourite.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Falcon&lt;/strong&gt;: compact digital signatures, so less storage and faster sending and verifying.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;SPHINCS+&lt;/strong&gt;: hash-based digital signatures, a different mathematical foundation from the lattice-based schemes.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;He also gives QuAE a closing plug: the group runs hackathons with CodersHQ, Qiskit-basics meetups, and once demoed NYU Abu Dhabi's two-qubit NMR quantum computer, a SpinQ machine, live on Zoom.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Developers and students who want the quantum threat to cryptography explained in one short sitting, with real numbers attached. If you are already planning a migration, go to the inventory-and-crypto-agility advice in the related talks.&lt;/p&gt;
-&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Roberto Magnani on &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Roberto_Magnani_ethics_artificial_intelligence"&gt;ethics for quantum computing and AI&lt;/a&gt;, including the migration steps to quantum-safe standards.&lt;/li&gt;
-&lt;li&gt;Robert Slade on &lt;a href="https://www.conf42.com/Quantum_Computing_2022_Robert_Slade_implications_for_security"&gt;the security implications of quantum computing&lt;/a&gt; at Conf42 Quantum Computing 2022.&lt;/li&gt;
-&lt;li&gt;Mathilde Raynal on &lt;a href="https://www.conf42.com/Golang_2021_Mathilde_Raynal_quantumresistant_native_go_programs"&gt;quantum-resistant native Go programs&lt;/a&gt; at Conf42 Golang 2021.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Quantum_Computing_2023_Husayn_Gokal_securing_future"&gt;Watch Husayn Gokal's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/e2ZfDrlZahc"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Quantum readiness - build an office, sign a vendor, or join a network</title>
-<link href="https://www.conf42.com/blog/quantum2023/quantum-readiness-office-partner-or-standards-body"/>
-<id>https://www.conf42.com/blog/quantum2023/quantum-readiness-office-partner-or-standards-body</id>
-<published>2026-12-19T00:00:00Z</published>
-<updated>2026-12-19T00:00:00Z</updated>
-<summary>Abdullah Alsalman at Conf42 Quantum Computing 2023 on three routes to quantum readiness for sectors and a proposed international quantum standards body</summary>
-<content type="html">&lt;p&gt;Abdullah Alsalman's talk at Conf42 Quantum Computing 2023 boils quantum readiness down to a choice of three routes for an industry sector or organisation: build an in-house quantum computing office, contract with an established quantum company, or plug into national and international quantum organisations. He then goes a step further than most readiness talks and proposes something that does not exist yet: government standards for the field and an international Quantum Computing Standards organisation (QCS) that would certify sectors.&lt;/p&gt;
-&lt;p&gt;It is a short, high-level governance talk of roughly ten minutes. The abstract promises real-world examples and a detailed analysis of the pros and cons of each route; the talk itself stays at the level of a framework, so treat it as a structured checklist rather than a case study.&lt;/p&gt;
-&lt;h2&gt;Why prepare before the technology is ready?&lt;/h2&gt;
-&lt;p&gt;His reasons are the standard ones, stated plainly: quantum computing can disrupt industries and markets, proactive preparation is the way not to fall behind, specialised experts and consultants can guide sectors through the complexity, and every sector needs a foundational understanding of the concepts to spot where quantum could make the biggest difference.&lt;/p&gt;
-&lt;h2&gt;What does readiness buy you?&lt;/h2&gt;
-&lt;p&gt;Three benefits, as he frames them:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Competitiveness&lt;/strong&gt;: better-informed decisions, cost reduction and room to explore new applications.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Security&lt;/strong&gt;: robust frameworks, risk assessments and governance that protect data against quantum-era threats and keep the organisation compliant.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Structured data&lt;/strong&gt;: data prepared for quantum algorithms, which he argues speeds processing and surfaces insights in large datasets.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Which of the three routes fits?&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;A dedicated quantum computing office.&lt;/strong&gt; An in-house team that writes tailored strategies, keeps sensitive work confidential and drives collaboration inside the sector. The most control, and presumably the biggest investment.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Contracts with quantum computing companies.&lt;/strong&gt; Partnering with established vendors gives access to proven technology and expertise and speeds things up, with the vendor helping assess what the sector actually needs.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Engagement with quantum organisations.&lt;/strong&gt; National and international bodies that guide sectors on risks and opportunities. His examples are the US National Quantum Coordination Office and the European Quantum Flagship.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;He leaves the weighing to the audience: the right mix depends on a sector's needs, goals and resources.&lt;/p&gt;
-&lt;h2&gt;What is the QCS proposal?&lt;/h2&gt;
-&lt;p&gt;Two recommendations aimed at governments rather than individual companies. First, government standards for the quantum computing field, to give guidance, reduce risk and make knowledge exchange the norm. His reasoning is about duplicated effort. "We don't want two companies work to solve the same solution," Abdullah Alsalman said at Conf42 Quantum Computing 2023; shared standards would let organisations swap knowledge and spread out across different problems.&lt;/p&gt;
-&lt;p&gt;Second, an international Quantum Computing Standards organisation, modelled on bodies like ISO, that would publish standards, provide guidance and certify sectors that meet them. He ties it to the Responsible Research and Innovation (RRI) principles, so the body would also anticipate the consequences of quantum services, not just their technical quality. He admits establishing it would be hard, and argues it would still be a significant step towards safe adoption across sectors and countries.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Policy people, public-sector technology leaders and anyone drafting an organisation's first quantum strategy who wants a simple frame for the build, buy or join decision. Engineers looking for technical depth will find more in the related talks.&lt;/p&gt;
-&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Vardaan Sahgal on &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Vardaan_Sahgal_empowering_executives"&gt;helping executives embrace quantum computing&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Daniel Goldsmith and Pippa Spencer-Williams on &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Daniel_Goldsmith_Pippa_Spencer_Williams_business_benefits"&gt;Digital Catapult's route into quantum for business&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Roberto Magnani on &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Roberto_Magnani_ethics_artificial_intelligence"&gt;ethics for quantum computing and AI&lt;/a&gt;, the regulatory side of the same question.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Quantum_Computing_2023_Abdullah_Alsalman_empowering_sector_readiness"&gt;Watch Abdullah Alsalman's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/I7nP1jLv-Zo"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Quantum-inspired algorithms trade some speed-up for scale you can use today</title>
-<link href="https://www.conf42.com/blog/quantum2023/quantum-inspired-algorithms-scale-on-classical-hardware"/>
-<id>https://www.conf42.com/blog/quantum2023/quantum-inspired-algorithms-scale-on-classical-hardware</id>
-<published>2026-12-19T00:00:00Z</published>
-<updated>2026-12-19T00:00:00Z</updated>
-<summary>Abhigyan Mishra (BosonQ Psi) at Conf42 Quantum Computing 2023 on why NISQ limits push quantum-inspired optimisation onto classical hardware</summary>
-<content type="html">&lt;p&gt;If today's quantum hardware cannot hold your problem, borrow the physics and run it on the GPUs you already have. That is the pitch Abhigyan Mishra, Qiskit Advocate at BosonQ Psi (BQP), makes at Conf42 Quantum Computing 2023: quantum-inspired algorithms give up part of the theoretical speed-up in exchange for scalability, and for expensive industrial optimisation problems that trade is often worth taking.&lt;/p&gt;
-&lt;p&gt;He spends the first half on why the NISQ era hurts, and the second on what quantum-inspired actually means. It is a teaching talk with a practitioner's bias toward optimisation.&lt;/p&gt;
-&lt;h2&gt;Why can't we just run it on a quantum computer?&lt;/h2&gt;
-&lt;p&gt;His tour of NISQ (noisy intermediate-scale quantum) limits is the clearest part:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Scale.&lt;/strong&gt; Around 120 usable qubits is, by his estimate, roughly the upper limit right now, and not every physical qubit is usable: some go to error correction, ancillas and support qubits.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Noise.&lt;/strong&gt; Qubits decohere and lose their state, and every gate adds error on top of the last one's. That caps circuit depth, and more qubits usually means deeper circuits.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Error correction.&lt;/strong&gt; Today's codes are not good enough, and the better the fidelity you want, the more qubits they eat.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Calibration and variability.&lt;/strong&gt; A qubit is a concept; the physical particles playing the role never behave perfectly identically.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Connectivity.&lt;/strong&gt; If two qubits are not neighbours on the chip, you route through SWAP gates, each built from three CNOTs. In his worked example, one logical two-qubit operation across the chip costs 48 physical gates.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;So what is quantum-inspired, then?&lt;/h2&gt;
-&lt;p&gt;Classical algorithms that simulate selected quantum-mechanical principles to get a performance benefit. The two he leans on are superposition and tunnelling. Superposition gets simulated by keeping amplitude-like parameters (the alpha and beta of a qubit state) for each candidate and nudging them toward better solutions, so one step effectively explores several candidates. Tunnelling is borrowed for annealing: instead of climbing the hill out of a local minimum, the search is allowed to go through it. Entanglement, he says, is close to impossible to simulate classically, so quantum-inspired methods don't rely on it.&lt;/p&gt;
-&lt;p&gt;The trade-off, in his words: "On a real quantum hardware. We expect huge performance bonus, but scalability is an issue." Quantum-inspired flips it: smaller gains, real scale.&lt;/p&gt;
-&lt;p&gt;He also files QAOA, VQE and quantum neural networks under the quantum-inspired umbrella and calls them "quantum ready", meaning the same algorithm can move to real hardware once it exists. That is a looser use of the term than many would choose, but the point stands: design for both.&lt;/p&gt;
-&lt;h2&gt;Where does it pay off?&lt;/h2&gt;
-&lt;p&gt;His speciality is quantum-inspired optimisation, split into evolutionary methods (quantum-inspired genetic algorithms, particle swarm, wolf optimisation) and annealing. The argument is about cost per evaluation. Gradient methods get stuck in local minima on non-convex functions; genetic algorithms escape them but burn compute evaluating whole populations. Simulated superposition lets a smaller population cover more ground, so the search converges in fewer generations.&lt;/p&gt;
-&lt;p&gt;The use cases he has worked on are airfoil and topology optimisation, where each fitness evaluation is a heavy simulation. "And the function which I'm trying to optimize is so computationally expensive that even if I'm able to reduce it by ten generations, the convergence rate, that means a lot," Abhigyan Mishra said at Conf42 Quantum Computing 2023.&lt;/p&gt;
-&lt;p&gt;He closes on why he likes the field: "So quantum inspired is sort of like one of my favorite things, because I get to enjoy quantum computing, and yet I don't have to worry too much about scalability."&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Engineers with nasty combinatorial or simulation-driven optimisation problems who keep being told to wait for fault-tolerant hardware. Also anyone who wants a patient, from-the-basics explanation of why NISQ machines struggle. If you want benchmarks, pair it with Peter den Haan's talk below; this one is conceptual.&lt;/p&gt;
-&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Peter den Haan's &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Peter_den_Haan_annealing_state_of_play"&gt;benchmark of quantum and quantum-inspired annealers&lt;/a&gt;, at the same event.&lt;/li&gt;
-&lt;li&gt;His BosonQ Psi colleague Karthiganesh Durai on &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Karthiganesh_Durai_qml_next_big_thing"&gt;quantum machine learning&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Sarah Choudhary on &lt;a href="https://www.conf42.com/Quantum_Computing_2025_Sarah_Choudhary_quantum_algorithms_problem"&gt;matching quantum algorithms to problems&lt;/a&gt; at Conf42 Quantum Computing 2025.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Quantum_Computing_2023_Abhigyan_Mishra_algorithms_quantum_benefit_nisq_era"&gt;Watch Abhigyan Mishra's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/RSI2-OQncKg"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Executives don't need superposition, they need the right questions</title>
-<link href="https://www.conf42.com/blog/quantum2023/quantum-for-executives-skip-the-physics"/>
-<id>https://www.conf42.com/blog/quantum2023/quantum-for-executives-skip-the-physics</id>
-<published>2026-12-19T00:00:00Z</published>
-<updated>2026-12-19T00:00:00Z</updated>
-<summary>Vardaan Sahgal (Womanium) at Conf42 Quantum Computing 2023 on what non-technical leaders should know before spending on quantum computing</summary>
-<content type="html">&lt;p&gt;You don't know how your phone works either, and you still make decisions about phones. That is the premise of Vardaan Sahgal's talk at Conf42 Quantum Computing 2023: an executive's job is not to understand Shor's algorithm but to know which business problems quantum might help with, how far off that help is, and how not to get dragged onto the hype train. Vardaan Sahgal is software head at Womanium, a Washington, DC nonprofit, leads its Quantum Solutions Launchpad and is an IBM Qiskit Advocate.&lt;/p&gt;
-&lt;p&gt;It is a short, explicitly non-technical session, and the second half is a pitch for Womanium's programmes. Engineers looking for circuits should look elsewhere; engineers who need to explain quantum to their VP may find the framing useful.&lt;/p&gt;
-&lt;h2&gt;Why should a leader care at all?&lt;/h2&gt;
-&lt;p&gt;He opens with money rather than physics. Worldwide public investment in quantum technologies has passed $36 billion, and an EY survey of 501 executives found 97% expect quantum computing to disrupt their sectors to a high or moderate extent. Add more than 100 active players, startups with heavy capital behind them and pure-play quantum companies going public, and his estimate is that early advantages could show up in the next four to five years.&lt;/p&gt;
-&lt;h2&gt;What is quantum computing, at board level?&lt;/h2&gt;
-&lt;p&gt;His analogy is a maze. A classical computer walks it path by path until it finds the exit. The tempting explanation is that a quantum computer checks every path faster, and he rejects it: the quantum machine is built differently and changes the rules of the game. For an executive, he argues, the mechanism can stay a black box, the same way the electronics inside a laptop do.&lt;/p&gt;
-&lt;p&gt;Then the necessary cold shower. No Schrödinger's cat doing your daily tasks, no Mars colonies, no time travel, no robot overlords. "Quantum computers are, they are not magic. They are still very much science," Vardaan Sahgal said at Conf42 Quantum Computing 2023. Classical and quantum machines will coexist, each in its own domain, and a realistic quantum advantage is still a long way off.&lt;/p&gt;
-&lt;h2&gt;Where will the first wins come from?&lt;/h2&gt;
-&lt;p&gt;Optimisation and chemical simulation lead, followed by quantum machine learning and cryptography, with finance, healthcare, engineering and defence as the industries most exposed. He leans on a McKinsey analysis of sectors quantum could affect in the next five to ten years, and then on four short case studies:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Optimisation&lt;/strong&gt;: Volkswagen exploring smart traffic management, and Quantum-South using quantum annealers in a hybrid approach to plan cargo loading in passenger aircraft holds. His rule of thumb: any problem that boils down to minimising a cost function, from staff timetables to delivery schedules, is worth at least trying on quantum.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Drug discovery&lt;/strong&gt;: Fujitsu pairing quantum computing with its digital drug platform, with the wider point that cheap, accurate chemistry simulation spills over into materials science, food technology and nanotechnology.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Finance&lt;/strong&gt;: JPMorgan Chase, QC Ware and the University of Paris combining deep reinforcement learning with quantum computing to improve a deep hedging model. The slides note honestly that today's prototype machines are not powerful enough to run financial applications like this at scale.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Security&lt;/strong&gt;: ID Quantique as an early quantum cryptography adopter, and SoftBank with SandboxAQ combining classical encryption with post-quantum cryptography, so systems stay secure against quantum attacks without giving up classical guarantees.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;On security his message is the familiar one, and still correct: a quantum computer that breaks today's encryption is likely decades away, but the time to prepare is now.&lt;/p&gt;
-&lt;h2&gt;What should an executive actually do?&lt;/h2&gt;
-&lt;p&gt;Get educated before getting excited. Understand the principles, the risks and the realistic scope of advantage, so decisions inside the organisation are informed rather than hype-driven. The rest of the talk lays out Womanium's three offerings: an annual month-long workforce training programme for technical people (over 2,000 participants from 80+ countries a year, per the slides), an on-demand executive education course tailored per organisation, and the Quantum Solutions Launchpad, which assembles a remote team to build a first quantum project for a company. He stresses that the organisation is a nonprofit whose funds go to scholarships, that it can give a vendor-neutral view of SDKs and hardware services, and that the client keeps full IP ownership of the project.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Executives, investors and policymakers who want a jargon-free 25 minutes on where quantum stands, and engineers who need an analogy for their leadership. Anyone wanting evidence beyond press-release case studies will want a more technical session alongside it.&lt;/p&gt;
-&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Michal Jankowski asks &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Michal_Jankowski_real_or_hype"&gt;whether quantum computing is real or just hype&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Abdullah Alsalman on &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Abdullah_Alsalman_empowering_sector_readiness"&gt;sector readiness for quantum solutions&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Alberto Garcia Garcia on &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Alberto_Garcia_Garcia_start_grow_market"&gt;starting and growing a career in the quantum market&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Quantum_Computing_2023_Vardaan_Sahgal_empowering_executives"&gt;Watch Vardaan Sahgal's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/vXViHRz1seo"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Do quantum ethics now, before quantum repeats machine learning's mistakes</title>
-<link href="https://www.conf42.com/blog/quantum2023/quantum-ethics-before-move-fast-break-things"/>
-<id>https://www.conf42.com/blog/quantum2023/quantum-ethics-before-move-fast-break-things</id>
-<published>2026-12-19T00:00:00Z</published>
-<updated>2026-12-19T00:00:00Z</updated>
-<summary>Roberto Magnani (AEIT Milan and EuropIA) at Conf42 Quantum Computing 2023 on the security, fairness, privacy and energy ethics of quantum computing</summary>
-<content type="html">&lt;p&gt;Machine learning was wired into business processes long before most organisations understood how much damage it could do. Roberto Magnani's argument at Conf42 Quantum Computing 2023 is that quantum computing is the chance to do it the other way round: work out the ethics while the machines are still small. An advisor at AEIT (the Italian association for electronics, electrotechnics, informatics and telecommunications) and a member of EuropIA, he covers four areas, safety, security, privacy and fairness, then adds energy, regulation and a concrete role for organisations: the digital ethics officer.&lt;/p&gt;
-&lt;p&gt;It is a policy and governance talk, dense with references, and the cryptography section is the most practical part for engineers.&lt;/p&gt;
-&lt;h2&gt;What does quantum break first?&lt;/h2&gt;
-&lt;p&gt;Public key cryptography. RSA, elliptic curves and discrete-log schemes get their strength from problems that Shor's algorithm solves quickly on a big enough quantum computer, so asymmetric crypto needs new maths. Symmetric crypto is hit by Grover's algorithm, but key and digest size decide the damage: AES with 256-bit keys is considered quantum safe. He maps the exposure to real systems: banking leans on symmetric crypto for core applications, connected cars on asymmetric crypto for vehicle-to-everything messages and firmware integrity, and blockchains on both public keys and hash functions, which means redesigning them around post-quantum cryptosystems.&lt;/p&gt;
-&lt;p&gt;The numbers he cites: breaking today's 80-bit-security systems classically costs somewhere between tens of thousands and hundreds of millions of dollars, and 112-bit systems should stay safe against classical attack for 30-40 years. On the quantum side, researchers estimate 160-bit elliptic curves fall to a 1,000-qubit machine and 1024-bit RSA to roughly 2,000 qubits.&lt;/p&gt;
-&lt;h2&gt;What should a security team do about it?&lt;/h2&gt;
-&lt;p&gt;Follow the standards work and start the inventory. He walks through NIST's first four quantum-resistant algorithms: CRYSTALS-Kyber for general encryption, chosen for small keys and speed; CRYSTALS-Dilithium as the primary signature algorithm, FALCON where smaller signatures are needed, and SPHINCS+ as a backup because it is hash-based rather than lattice-based like the other three. At the time of the talk NIST was asking experts to explore them but not to bake them into systems before the standard was final.&lt;/p&gt;
-&lt;p&gt;The migration steps, borrowed from IBM's introduction to quantum safe: discover and classify your data, build a crypto inventory (protocols, algorithms, key lengths, providers), then embrace crypto agility, running classical and quantum-safe algorithms side by side through what will be a multi-year transition. He also notes the physics route, quantum key distribution over fibre with photon polarisation, where any eavesdropper disturbs the key and gives themselves away.&lt;/p&gt;
-&lt;h2&gt;Where are the less obvious ethical risks?&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Access.&lt;/strong&gt; Few people or small companies will ever own a quantum computer, so who gets the knowledge and the cycles matters. The slides add the geopolitical angle: a quantum arms race with national programmes spending billions, and the militarisation risk that comes with it.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Bias and fairness.&lt;/strong&gt; Quantum machine learning inherits classical ML's bias problems (sample, labelling and historical bias) and is being aimed at the same high-stakes decisions: credit, hiring, sentencing. He points to research on formally verifying the fairness of quantum decision models, built on tensor networks in Google's TensorFlow Quantum and tested on income prediction and credit scoring. His mitigations are diverse teams, internal ethical guidelines, representative data, bias detection and external audits.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Privacy and explainability.&lt;/strong&gt; Faster processing of huge data volumes is an incentive to harvest even more of it. And the black-box problem gets worse. "With quantum computers, explainability is more of a physics problems than a programming problem," Roberto Magnani said at Conf42 Quantum Computing 2023.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Energy.&lt;/strong&gt; Cryogenic cooling is power-hungry, manufacturing has a raw-materials footprint, and quantum machines are nowhere near classical efficiency. He asks for efficiency research, renewable power, lifecycle assessments, recycling and policy standards.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;Which rules already apply?&lt;/h2&gt;
-&lt;p&gt;The EU AI Act targets AI, but he expects it to shape quantum applications too, especially its banned uses: real-time remote biometric identification in public spaces, biometric categorisation by sensitive traits, predictive policing, emotion recognition at work, school, borders and in law enforcement, and indiscriminate scraping of biometric data. He also cites the Rome Call for AI Ethics, signed in 2020 by the Pontifical Academy for Life, IBM, Microsoft, FAO and the Italian innovation ministry, with its six principles: transparency, inclusion, accountability, impartiality, reliability, and security and privacy.&lt;/p&gt;
-&lt;h2&gt;What should an organisation actually change?&lt;/h2&gt;
-&lt;p&gt;Appoint someone, or a team, to own it: a digital ethics officer, an idea from a January 2023 workshop in Dublin. The role needs deep knowledge of the company's digital processes, identifies the ethical exposure of projects, leads governance, advises across the organisation (not just developers), and builds evaluation and control tools. Above that, enterprises should agree in advance on the trigger events, a technical breakthrough or a competitor's move, that would make them act or invest more.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Security architects starting a post-quantum migration plan, engineering leaders building governance for AI and quantum work, and anyone who thinks ethics can wait until the hardware is ready.&lt;/p&gt;
-&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Husayn Gokal on &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Husayn_Gokal_securing_future"&gt;quantum cybersecurity and securing the future&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Mathilde Raynal on &lt;a href="https://www.conf42.com/Golang_2021_Mathilde_Raynal_quantumresistant_native_go_programs"&gt;quantum-resistant native Go programs&lt;/a&gt; at Conf42 Golang 2021.&lt;/li&gt;
-&lt;li&gt;Venus Garg on &lt;a href="https://www.conf42.com/Kube_Native_2025_Venus_Garg_ethical_ai_trust"&gt;ethical AI and trust&lt;/a&gt; at Conf42 Kube Native 2025.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Quantum_Computing_2023_Roberto_Magnani_ethics_artificial_intelligence"&gt;Watch Roberto Magnani's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/wKJv3TEljZ0"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Quantum computing in one sitting, from Shor to a three-qubit Qiskit circuit</title>
-<link href="https://www.conf42.com/blog/quantum2023/quantum-computing-survey-shor-grover-qiskit"/>
-<id>https://www.conf42.com/blog/quantum2023/quantum-computing-survey-shor-grover-qiskit</id>
-<published>2026-12-19T00:00:00Z</published>
-<updated>2026-12-19T00:00:00Z</updated>
-<summary>Emmanuel Samir Harris at Conf42 Quantum Computing 2023 on quantum basics, key algorithms, hardware, error correction and a first Qiskit circuit</summary>
-<content type="html">&lt;p&gt;If you want the whole field mapped on one page before diving into any part of it, Emmanuel Samir Harris's talk at Conf42 Quantum Computing 2023 is that page. The freelance software developer runs from qubits and a short history through Shor's and Grover's algorithms, hardware types, the Qiskit and Cirq frameworks and error correction, to a small Qiskit circuit and the challenges still blocking large machines. The takeaway is a sober one for a talk whose title promises to unleash quantum power: the applications are real candidates, but scale and noise decide when any of them pay off.&lt;/p&gt;
-&lt;p&gt;Be clear about the scope: this is a survey for newcomers, closer to a well-organised lecture than a field report. There are no benchmarks, and the success stories stay at the level of an unnamed leading airline.&lt;/p&gt;
-&lt;h2&gt;What do you need to know first?&lt;/h2&gt;
-&lt;p&gt;A qubit, unlike a bit, can sit in a superposition of zero and one, which lets a quantum computer work on many possible inputs at once for certain problems. Qubits can be built from trapped ions, superconducting circuits or single photons, and all of them are fragile: noise and error make it hard to hold a quantum state for long, which is why so much research goes into error correction and qubit quality.&lt;/p&gt;
-&lt;p&gt;The history segment runs from Richard Feynman's early-1980s proposal to simulate quantum systems with quantum hardware, through Peter Shor's 1994 factoring algorithm and Grover's search, to the first NMR and ion-trap experiments in the 1990s and IBM's 5-qubit and 16-qubit machines in 2016 and 2017.&lt;/p&gt;
-&lt;h2&gt;Which algorithms matter, and why?&lt;/h2&gt;
-&lt;p&gt;Two do most of the work in the talk:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Shor's algorithm&lt;/strong&gt; factors large integers efficiently, and since much of today's encryption rests on factoring being hard for classical computers, it would render many current schemes insecure.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Grover's algorithm&lt;/strong&gt; searches an unsorted list of N items in roughly the square root of N steps instead of N. Harris first calls this an exponential speed-up, then states it correctly later in the talk as a quadratic one, which is the version to remember.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Around them he lists the usual application areas: quantum simulation for drug discovery (with the caveat that modelling large biological systems precisely is still hard), route and supply-chain optimisation, quantum annealing for logistics and finance, fluid dynamics for aerospace, robotic control, quantum machine learning, and cryptography in both directions, breaking current schemes and building quantum key distribution and quantum-resistant encryption.&lt;/p&gt;
-&lt;h2&gt;What does the hardware and software stack look like?&lt;/h2&gt;
-&lt;p&gt;On hardware he contrasts superconducting qubits, popular because they scale but troubled by stability and noise, with trapped ions, which hold coherence longer. Topological qubits and photonic machines are the bets further out.&lt;/p&gt;
-&lt;p&gt;On software, Qiskit from IBM Quantum gives a high-level, accessible environment for building circuits and running them on simulators or real hardware; Cirq from Google offers lower-level, gate-by-gate control. Both come with active communities, tutorials and hackathons.&lt;/p&gt;
-&lt;h2&gt;How does error correction help?&lt;/h2&gt;
-&lt;p&gt;Qubits are disturbed by their environment, by hardware imperfections and by the fragility of the states themselves, and errors get more likely as machines grow. Quantum error correction codes add redundancy so errors can be detected and corrected without directly measuring the fragile state. The best known is the surface code, built on a two-dimensional grid of qubits; colour codes and other topological codes are also being explored. Fault tolerance, he argues, is the milestone that turns quantum computing from experiment into infrastructure.&lt;/p&gt;
-&lt;h2&gt;What does the demo show?&lt;/h2&gt;
-&lt;p&gt;A Jupyter notebook with Qiskit: a three-qubit, three-bit &lt;code&gt;QuantumCircuit&lt;/code&gt;, an X gate on qubit 1, Hadamards on all three, a CNOT from qubit 0 to 1, and measurement of everything, printed as an ASCII diagram. It is adapted from the Qiskit circuit-visualisation docs, and it is a sensible first step. "When building a quantum circuit, it is often helpful to draw the circuit," Emmanuel Samir Harris said at Conf42 Quantum Computing 2023, and calling &lt;code&gt;print&lt;/code&gt; or &lt;code&gt;draw()&lt;/code&gt; on the circuit is how you do it.&lt;/p&gt;
-&lt;h2&gt;What still stands in the way?&lt;/h2&gt;
-&lt;p&gt;Scaling up qubit counts, improving qubit stability and coherence times through materials science and engineering, and building the software tools that make all of it usable. His answer is collaboration across academia, industry and government, and across physics, computer science, mathematics and engineering.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Developers and students who want a structured overview before picking a direction, or a refresher on the vocabulary before reading papers. If you already write Qiskit, the more specialised talks below will serve you better.&lt;/p&gt;
-&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Abhigyan Mishra on &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Abhigyan_Mishra_algorithms_quantum_benefit_nisq_era"&gt;algorithms for quantum benefit in the NISQ era&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Karthiganesh Durai on &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Karthiganesh_Durai_qml_next_big_thing"&gt;quantum machine learning as the next big thing&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Myron Giannakis on &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Myron_Giannakis_qiskit_to_create_games"&gt;using Qiskit to create games&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Quantum_Computing_2023_Emmanuel_Samir_Harris_unleashing_power_theory_practical_applications"&gt;Watch Emmanuel Samir Harris's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/tW4EX987tlM"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Could quantum processing pull more out of LIGO's laser light?</title>
-<link href="https://www.conf42.com/blog/quantum2023/quantum-computing-gravitational-wave-detectors"/>
-<id>https://www.conf42.com/blog/quantum2023/quantum-computing-gravitational-wave-detectors</id>
-<published>2026-12-19T00:00:00Z</published>
-<updated>2026-12-19T00:00:00Z</updated>
-<summary>Archit Srivastava (Hewlett Packard Enterprise, AiQyaM) at Conf42 Quantum Computing 2023 on using quantum signal processing in gravitational wave detection</summary>
-<content type="html">&lt;p&gt;Most quantum use-case talks stop at portfolios and delivery routes. Archit Srivastava went somewhere stranger at Conf42 Quantum Computing 2023: gravitational wave observatories, where quantum noise is one of the main enemies, and where he proposes adding quantum processing before and after the measurement to separate signal from noise. A full stack data engineer at Hewlett Packard Enterprise and founder of the quantum hardware community AiQyaM, he is upfront that this is a research direction, not a result.&lt;/p&gt;
-&lt;p&gt;The title, In Ignotis, means into the unknown, and the talk is honest about how much of it is unknown. Treat it as a well-illustrated introduction to how detectors like LIGO work plus a sketch of where quantum computing might plug in.&lt;/p&gt;
-&lt;h2&gt;Why put quantum and astrophysics in the same talk?&lt;/h2&gt;
-&lt;p&gt;Because they sit at opposite ends of physics. Astrophysics deals with black holes and relativity on cosmic scales; quantum physics with the very small. Quantum gravity is the hypothetical theory joining them, with the graviton as its predicted particle, and Srivastava's longer-term hope is that better detection tools could one day help test it experimentally.&lt;/p&gt;
-&lt;p&gt;He also does a quick tour of today's quantum computers for context: the gold "chandelier" of a dilution refrigerator with the chip near absolute zero at the bottom, cloud access from IBM, Google, Microsoft and Amazon through SDKs such as Qiskit, PennyLane and Braket, and architectures from superconducting and trapped ions to photonics and D-Wave's annealers.&lt;/p&gt;
-&lt;h2&gt;How does a gravitational wave detector actually work?&lt;/h2&gt;
-&lt;p&gt;Gravitational waves are ripples in spacetime predicted by Einstein's general relativity, sent out strongest when massive bodies such as two black holes or neutron stars spiral into each other and merge. Everything that moves makes them; it is only a question of mass. "Even if I am moving my hand, it is creating gravitational wave ripples in the spacetime fabric," Archit Srivastava said at Conf42 Quantum Computing 2023, but a hand is nowhere near massive enough to be noticed.&lt;/p&gt;
-&lt;p&gt;The detectors are laser interferometers. A beam splitter sends light down two long vacuum arms, mirrors bounce it back, and when a wave passes, the mirrors shift by a minuscule amount and the light intensity at the detector changes. LIGO's first two sites, Livingston and Hanford, have kilometres-long arms; Virgo in Europe, the underground KAGRA in Japan, the 600-metre experimental GEO 600 in Germany and the planned LIGO-India site in Maharashtra join them. The space-based LISA is meant to escape the arm-length limits of building on Earth. Multiple sites matter because only a signal common to all of them counts as a wave, not a passing car.&lt;/p&gt;
-&lt;h2&gt;Where does quantum noise come in?&lt;/h2&gt;
-&lt;p&gt;The list of noise sources is long: seismic, gravity gradient, suspension, mirror coating Brownian noise, thermal effects from lasers heating mirrors that weigh tons. One of the biggest contributors is quantum shot noise, caused by quantum vacuum fluctuations, since the instrument is counting photons. Detectors already fight it with squeezed states of light, which raise the signal-to-noise ratio and help pick out faint wave signatures, and machine learning is already used to identify the waves of interest among the noise.&lt;/p&gt;
-&lt;h2&gt;What is the proposal?&lt;/h2&gt;
-&lt;p&gt;Two places to add quantum processing around the photodetector measurement:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Quantum signal pre-processing&lt;/strong&gt;: process the light before measurement to extract quantum information potentially hidden in the wave, using Hilbert space for a wider spectrum of data. He cites the GEO 600 team's work as the inspiration.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Quantum signal post-processing&lt;/strong&gt;: today's post-processing is classical, including its machine learning steps. A quantum equivalent, with quantum machine learning in place of classical models, might speed up processing and improve signal isolation, so errors are separated more efficiently.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;The foundation he points to is the 16-metre frequency-dependent squeezing experiment for the A+ upgrade of Advanced LIGO, together with GEO 600's efforts. His picture is a modular setup: optical or software stages, each targeting a particular quantum algorithm or optical technique, that could be swapped in after a wave is isolated.&lt;/p&gt;
-&lt;h2&gt;What does it add up to?&lt;/h2&gt;
-&lt;p&gt;His conclusions are carefully hedged: these methods might help explore quantum gravity, might lead to a hypothesis for experimentally proving gravitons, and may improve gravitational wave detection along the way. He also makes the spin-off argument familiar from CERN and LIGO: the engineering built for fundamental physics tends to end up in medicine and elsewhere.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Physics-curious engineers who want a clear explanation of interferometric detection, and quantum people looking for a less crowded application area to read about. Anyone wanting a worked quantum algorithm or measured speed-up will not find one here.&lt;/p&gt;
-&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Amit Modhwadia on &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Amit_Modhwadia_gravity_quantum_sensors_gps_tech"&gt;gravity, quantum sensors and the future of GPS&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Karthiganesh Durai on &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Karthiganesh_Durai_qml_next_big_thing"&gt;quantum machine learning as the next big thing&lt;/a&gt;, the post-processing ingredient here.&lt;/li&gt;
-&lt;li&gt;Archit Srivastava returned with &lt;a href="https://www.conf42.com/Quantum_Computing_2024_Archit_Srivastava_principium_hardware_ecosystem"&gt;a tour of the quantum hardware ecosystem&lt;/a&gt; at Conf42 Quantum Computing 2024.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Quantum_Computing_2023_Archit_Srivastava_in_Ignotis_introduction_astrophysics"&gt;Watch Archit Srivastava's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/Sp2FZ5s6Qhc"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>A quantum career built on Friday evenings, then four steps to copy it</title>
-<link href="https://www.conf42.com/blog/quantum2023/quantum-career-four-steps-accenture"/>
-<id>https://www.conf42.com/blog/quantum2023/quantum-career-four-steps-accenture</id>
-<published>2026-12-19T00:00:00Z</published>
-<updated>2026-12-19T00:00:00Z</updated>
-<summary>Alberto Garcia Garcia (Accenture) at Conf42 Quantum Computing 2023 on growing a quantum career before the jobs exist, and four steps to start now</summary>
-<content type="html">&lt;p&gt;Full-time quantum jobs are scarce, so the people who hold them mostly started before anyone paid them to. At Conf42 Quantum Computing 2023, Alberto Garcia Garcia, Quantum Computing Iberia Lead at Accenture, tells his own route from physics student to leading a quantum team, shows what that team builds for clients, and ends with four steps for anyone who wants in.&lt;/p&gt;
-&lt;p&gt;The abstract promises a talk about the quantum talent problem and a looming quantum winter; what you get is mostly a career story plus a tour of Accenture's quantum practice. Both are useful, as long as you know which one you are watching.&lt;/p&gt;
-&lt;h2&gt;How do you get into quantum without a quantum job?&lt;/h2&gt;
-&lt;p&gt;His timeline, roughly: physics at Universidad Complutense de Madrid from 2012, falling for quantum mechanics in his third year, then an Erasmus final year at TUM in Munich, taking every quantum subject he could. He wanted the quantum computing group at the Max Planck Institute but ended up in nuclear physics, analysing collision data from CERN's ALICE experiment, and wrote his thesis on quantum cryptography and the BB84 protocol.&lt;/p&gt;
-&lt;p&gt;Academia had to wait for personal reasons, so he joined Accenture's consulting finance practice in Madrid in 2017. That September, a managing director decided to start working on quantum computing; Alberto asked to join, and with a colleague co-founded the quantum computing team for Iberia. For the next few years his day job was data science, data engineering and BI in the applied intelligence department, while quantum happened on Friday afternoons, evenings and Saturday mornings. Sundays were off limits: "Sundays I need to rest because otherwise I get crazy," Alberto Garcia Garcia said at Conf42 Quantum Computing 2023.&lt;/p&gt;
-&lt;p&gt;Along the way: his first quantum project at BBVA in 2018, teaching in the Quantum Technologies master at Universidad Politécnica de Madrid from 2019, a master's in theoretical and computational chemistry to go deeper into drug discovery and protein folding, and in 2022 the move to Accenture's global quantum team, finally 100% of his time. His group has since become a Next Gen Computing team covering neuromorphic computing, quantum security, HPC and confidential computing too.&lt;/p&gt;
-&lt;h2&gt;What does a consulting quantum team actually build?&lt;/h2&gt;
-&lt;p&gt;He argues for top-down over bottom-up. Startups tend to take an algorithm and look for a use case; Accenture starts from the business problem and picks the algorithm that fits. The demos he shows:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Currency arbitrage&lt;/strong&gt; as a QUBO on a D-Wave annealer, finding the most profitable exchange cycle.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Molecular comparison&lt;/strong&gt; for virtual screening, combining Unity rendering with Qiskit on PubChem data.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Battery power scheduling&lt;/strong&gt;: when to charge and discharge against volatile energy prices, run on Fujitsu's Digital Annealer and Microsoft's QIO.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Aircraft loading&lt;/strong&gt; for an Airbus challenge, as a hybrid QUBO on D-Wave.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;PFAS chemistry&lt;/strong&gt;, not quantum but HPC: a record-breaking simulation of carbon-fluorine bond breaking on millions of vCPU cores on AWS, with Good Chemistry's iFCI algorithm and ICHEC.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;He also cites an Accenture survey from the New York metro area in which 97% agreed quantum computing will bring growth comparable to what AI did.&lt;/p&gt;
-&lt;h2&gt;The four steps&lt;/h2&gt;
-&lt;p&gt;His advice is blunt about the market: positions are few, hard to get, and usually want quantum plus something else. So: start studying quantum technologies now; apply to any open quantum position; add other skills (data science for applications, engineering for hardware); and stay tuned. The reason to start early: "when this moment arrives and you want to start, there will be a lot of people that already learn quantum computing and will be in front of you in this race."&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Students and early-career engineers weighing a move into quantum, and anyone curious how a consultancy turns QUBOs into client demos. If you want benchmarks rather than a career map, see Peter den Haan's talk below.&lt;/p&gt;
-&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Peter den Haan of Objectivity, part of Accenture, &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Peter_den_Haan_annealing_state_of_play"&gt;benchmarking annealers&lt;/a&gt; at the same event.&lt;/li&gt;
-&lt;li&gt;Sara Marzella on &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Sara_Marzella_technological_social_revolution"&gt;quantum as a technological and social revolution&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Vardaan Sahgal on &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Vardaan_Sahgal_empowering_executives"&gt;empowering executives&lt;/a&gt; to get ready for quantum.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Quantum_Computing_2023_Alberto_Garcia_Garcia_start_grow_market"&gt;Watch Alberto Garcia Garcia's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/CWiSUO-ymp4"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+<title>Conf42 Web 3.0 2022: smart contracts, leaky wristbands and zero trust</title>
+<link href="https://www.conf42.com/blog/web2022/web3-roundup-wallets-wearables-zero-trust"/>
+<id>https://www.conf42.com/blog/web2022/web3-roundup-wallets-wearables-zero-trust</id>
+<published>2026-12-20T00:00:00Z</published>
+<updated>2026-12-20T00:00:00Z</updated>
+<summary>Conf42 Web 3.0 2022 roundup: crypto payments, Scaffold-ETH, the Zenroom crypto VM, Bluetooth LE attacks on wearables and zero trust for IoT</summary>
+<content type="html">&lt;p&gt;Conf42 Web 3.0 2022 went out online on December 15, 2022, with a compact programme of five talks. Short did not mean narrow. The day covered a business case for taking crypto payments, a hands-on Ethereum build, a cryptographic virtual machine for blockchain interoperability, and two security talks about the devices at the edge of all this: fitness bands and IoT fleets. The common thread was trust. Who holds the keys, who can read the data, and what you have to verify before you let anything talk to your contract, your phone or your cloud.&lt;/p&gt;
+&lt;p&gt;All five talks are on the &lt;a href="https://www.conf42.com/web2022"&gt;Conf42 Web 3.0 2022 event page&lt;/a&gt; and in the &lt;a href="https://youtube.com/playlist?list=PLIuxSyKxlQrAsTNAFYvtqkH_XmSk-p1MV"&gt;YouTube playlist&lt;/a&gt;.&lt;/p&gt;
+&lt;h2&gt;Should a normal business take crypto?&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Web_30_2022_Filipe_Castro_cryptocurrency_confidence"&gt;Filipe Castro&lt;/a&gt;, founder and special projects director at Utrust, made the merchant's case. He separated the many things people call digital assets: Bitcoin and Ether with volatile prices, stablecoins such as USDC and USDT pegged to a fixed value, and the different issuer risks behind each. His numbers: almost 32% of SMEs in the US already accept cryptocurrency, and the ones that added it saw transaction volume grow by more than 100% in some cases. "Adding cryptocurrency as a means of payment will no longer be optional, but the status quo," Filipe Castro said at Conf42 Web 3.0 2022. Utrust's pitch, since this was a vendor talk, is a gateway that settles in fiat in the merchant's bank account, so the shop never holds the volatility, plus AML screening of the wallets on the other side.&lt;/p&gt;
+&lt;h2&gt;How fast can you ship a smart contract?&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Web_30_2022_Kevin_Jones_build_ethereum_easily_scaffoldeth"&gt;Kevin Jones&lt;/a&gt;, senior product manager at NGINX, did the live-coding slot with Scaffold-ETH. He started with the warnings every Web3 newcomer needs: everything on chain is a transaction, everything is public, so keep sensitive data off it and optimise, because every call costs gas. Then he built a contract, handed its ownership to his own address instead of a hard-coded one, made people pay to update its state, and noticed the obvious bug, that the money had nowhere to go. A withdraw function fixed the black hole. The rest of the talk covered the practical last mile: deploying to a testnet, verifying the contract, wiring the front end and connecting through MetaMask.&lt;/p&gt;
+&lt;h2&gt;Can blockchains talk to each other?&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Web_30_2022_Andrea_DIntino_zenroom_cryptographic_vm_blockchain_interop"&gt;Andrea D'Intino&lt;/a&gt;, co-founder of Forkbomb, showed Zenroom, a small cryptographic virtual machine that signs and verifies for Ethereum, Bitcoin and more, and does the heavier maths too, zero-knowledge proofs and multi-signatures for verifiable credentials included. Its most unusual feature is the language. Zenroom scripts are written in an English-like domain-specific language inspired by BDD and Gherkin, meant to be read by people who don't program. He also showed Zenswarm, a swarm of blockchain oracles built within the European Blockchain Services Infrastructure (EBSI) project, which moves data between chains or feeds a chain with data from the internet. All of it is open source.&lt;/p&gt;
+&lt;h2&gt;Your fitness band trusts every app on your phone&lt;/h2&gt;
+&lt;p&gt;The most uncomfortable demo of the day came from &lt;a href="https://www.conf42.com/Web_30_2022_Meghana_Rao_Ananya_M_Gowda_bluetooth_mobile_wearables_ecosystems"&gt;Meghana Rao and Ananya M Gowda&lt;/a&gt; of Deep Armor. They walked through the wearable ecosystem (device, phone, protocols, cloud backend) and how Bluetooth Low Energy pairing and its AES-128 link encryption are supposed to keep it safe. Then they attacked a Mi Band from the phone side. The root cause, in their words, is app trust: any Android or iOS app with the Bluetooth and Bluetooth admin permissions can read or rewrite the band's data, heart rate and step count included, just like the legitimate companion app. Encryption on the radio link does nothing against a malicious app sitting next to the good one. Their recommendations covered the whole chain, from the band's firmware to the mobile app and the cloud.&lt;/p&gt;
+&lt;h2&gt;Zero trust, applied to things&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Web_30_2022_Syed_Rehan_zero_trust_security_iot"&gt;Syed Rehan&lt;/a&gt;, senior global IoT developer evangelist at AWS, brought zero trust to device fleets. He went through the NIST and NCSC zero trust principles, then mapped them to devices: a unique identity and credential per device, the full identity lifecycle, least-privilege policies, devices that can keep working offline, and lean data enriched in the cloud. The demo used AWS IoT Core policies, AWS IoT Greengrass and the device client, then AWS IoT Device Defender: its audit flags overly permissive policies and can run a mitigation action, and its detect profiles can use machine learning instead of hand-set thresholds. AWS Security Hub pulled the findings into one view.&lt;/p&gt;
+&lt;p&gt;Read together, the two security talks are the useful counterweight to the rest of the day. A smart contract can be perfectly verified and still be fed by a phone that any app can talk to, or by a device whose policy lets it do anything.&lt;/p&gt;
+&lt;h2&gt;Sponsors&lt;/h2&gt;
+&lt;p&gt;Thanks to gold sponsor &lt;a href="https://bit.ly/3pYFWRA"&gt;Globant&lt;/a&gt;, and to the community and media partners who helped spread the word: &lt;a href="https://aws.amazon.com/"&gt;Amazon Web Services&lt;/a&gt;, &lt;a href="https://nownodes.io/"&gt;NowNodes&lt;/a&gt;, &lt;a href="https://www.manning.com"&gt;Manning Publications&lt;/a&gt;, &lt;a href="https://www.packtpub.com/"&gt;Packt&lt;/a&gt;, &lt;a href="https://bpbonline.com/"&gt;bpb online&lt;/a&gt;, &lt;a href="https://fortegrp.com/"&gt;Forte Group&lt;/a&gt;, &lt;a href="https://infosec-conferences.com"&gt;Infosec Conferences&lt;/a&gt;, &lt;a href="https://80.lv"&gt;80 Level&lt;/a&gt; and &lt;a href="https://devitjobs.uk/"&gt;Dev It Jobs&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Conf42 Web 3.0 2022 was a one-off, so the five recordings are the whole set. If the wristband demo made you look at your phone's Bluetooth permissions, it did its job.&lt;/p&gt;</content>
 </entry>
 </feed>
