@@ -69,7 +69,16 @@
           b.setAttribute('aria-pressed', playing); b.setAttribute('aria-label', playing ? 'Mute the sound' : 'Play the sound');
           b.title = playing ? 'Sound off' : 'Sound on'; b.firstElementChild.className = 'fe fe-volume-' + (playing ? '2' : 'x');
         };
-        var off = function () { if (on) { on.audio.pause(); label(on, false); on = null; } };
+        var loop = function (b) { return b.parentNode.querySelector('.wb-loop'); };
+        var off = function () { if (on) { var v = loop(on); on.audio.pause(); if (v) v.playbackRate = 1; label(on, false); on = null; } };
+        // the moves sit on the beat, so the dance follows the music's clock: a nudge in speed for a small slip, a jump for a big one
+        var sync = function () {
+          var v = on && loop(on), a = on && on.audio; if (!v || v.paused || v.seeking || a.paused || !v.duration || !a.duration) return;
+          var times = a.duration / v.duration; if (Math.round(times) < 1 || Math.abs(times - Math.round(times)) > .03) return;  // only a track cut to the loop's length
+          var d = a.currentTime % v.duration - v.currentTime; d -= Math.round(d / v.duration) * v.duration;
+          if (Math.abs(d) > .25) { v.currentTime = a.currentTime % v.duration; v.playbackRate = 1; }
+          else v.playbackRate = Math.abs(d) < .02 ? 1 : 1 + Math.max(-.12, Math.min(.12, d));
+        };
         var update = function () { if (on) { if (on.seen !== false && !document.hidden) on.audio.play().catch(off); else on.audio.pause(); } };
         var io = 'IntersectionObserver' in window && new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.seen = e.isIntersecting; }); update(); });
         document.addEventListener('visibilitychange', update);
@@ -77,8 +86,8 @@
           if (io) io.observe(b);
           b.addEventListener('click', function () {
             var same = on === b; off(); if (same) return;
-            if (!b.audio) { b.audio = new Audio(b.dataset.wbSound); b.audio.loop = true; }
-            var v = b.parentNode.querySelector('.wb-loop');
+            if (!b.audio) { b.audio = new Audio(b.dataset.wbSound); b.audio.loop = true; b.audio.addEventListener('timeupdate', sync); b.audio.addEventListener('playing', sync); }
+            var v = loop(b);
             b.audio.currentTime = 0; if (v && !v.paused) v.currentTime = 0;  // the dance and the beat start together
             on = b; label(b, true); update();
           });
