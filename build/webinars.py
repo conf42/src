@@ -31,6 +31,9 @@ def load_webinars(base_folder, path=WEBINARS_CSV):
         # optional silent loop next to the splash: <splash name>_loop.mp4 (Marek 2026-12-11); the splash stays as its poster
         loop = SPLASH_FOLDER + os.path.splitext(w["Splash"])[0] + "_loop.mp4" if w.get("Splash") else ""
         w["loop_path"] = loop if loop and os.path.isfile(base_folder + "/" + loop) else ""
+        # optional music next to it: <splash name>_sound.mp3 (Marek 2026-12-20); off until the visitor clicks the horn in the corner
+        sound = SPLASH_FOLDER + os.path.splitext(w["Splash"])[0] + "_sound.mp3" if w.get("Splash") else ""
+        w["sound_path"] = sound if sound and os.path.isfile(base_folder + "/" + sound) else ""
         w["picture"] = make_remote_address("headshots", w["Picture1"]) if w.get("Picture1") else ""
         # the presenters (a second one optional since 2026-10-13): name, job title, company, LinkedIn, headshot (static/headshots)
         w["hosts"] = [dict(name=w["Name%d" % k].strip(), title=(w.get("JobTitle%d" % k) or "").strip(),
@@ -46,6 +49,9 @@ def load_webinars(base_folder, path=WEBINARS_CSV):
     upcoming = sorted((w for w in webinars if not w["is_past"]), key=lambda w: w["start"])
     past = sorted((w for w in webinars if w["is_past"]), key=lambda w: w["start"], reverse=True)
     print("Webinars: %d upcoming, %d past" % (len(upcoming), len(past)))
+    for w in upcoming:
+        if not w["sound_path"]:
+            print("  no sound yet for %s: add <splash name>_sound.mp3 next to its splash" % w["Title"])
     # "Previously" (Marek 2026-11-24): up to three past ones as small tiles under the main cards, never one shown above
     previous = past[:3] if upcoming else past[1:4]
     return {"webinars": upcoming[:3] or past[:1], "webinars_past": not upcoming, "webinars_previous": previous}
