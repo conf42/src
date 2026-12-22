@@ -3014,28 +3014,43 @@
 - [Cloud tagging starts with one rule - tag everything new from today](https://www.conf42.com/blog/cloud2022/tag-every-new-cloud-resource.md) (Conf42 Cloud Native 2022): Tim Davis (env0) at Conf42 Cloud Native 2022 on why resource tags pay off for finance and security, and how to tag a backlog in baby steps
 - [Strangling a monolith one URI path at a time with Refactor Spaces](https://www.conf42.com/blog/cloud2022/strangler-fig-unicorn-shop-refactor-spaces.md) (Conf42 Cloud Native 2022): Lerna Ekmekcioglu (AWS) at Conf42 Cloud Native 2022 on the strangler fig pattern, moving a Spring Boot shop's basket to Lambda with Refactor Spaces
 - [StackHawk didn't need faster laptops, it needed Kubernetes to carry the deps](https://www.conf42.com/blog/cloud2022/stackhawk-dev-loop-compose-to-kotlin.md) (Conf42 Cloud Native 2022): Zachary Conger (StackHawk) at Conf42 Cloud Native 2022 on moving local microservice dependencies from Docker Compose to Kubernetes, then to Kotlin tooling
+- [Sharding and encrypting PostgreSQL without touching the application](https://www.conf42.com/blog/cloud2022/shardingsphere-sharding-encryption-postgresql.md) (Conf42 Cloud Native 2022): Trista Pan (SphereEx) at Conf42 Cloud Native 2022 on putting Apache ShardingSphere Proxy in front of PostgreSQL to shard tables and encrypt columns
+- [Your service mesh wants a new tablecloth every three months](https://www.conf42.com/blog/cloud2022/service-mesh-upgrades-cisco-app-security.md) (Conf42 Cloud Native 2022): Tim Szigeti (Cisco) at Conf42 Cloud Native 2022 on why service meshes and microservices break old networking and security habits, with Istio demos
+- [A service mesh moves five jobs out of your code, but not telemetry](https://www.conf42.com/blog/cloud2022/service-mesh-for-developers-five-jobs.md) (Conf42 Cloud Native 2022): Rosemary Wang (HashiCorp) at Conf42 Cloud Native 2022 on what a service mesh replaces in application code, shown with Consul and Envoy
 - [Let your SD-WAN read Kubernetes labels, then scale bandwidth with replicas](https://www.conf42.com/blog/cloud2022/sd-wan-reads-kubernetes-labels.md) (Conf42 Cloud Native 2022): Alberto Rodriguez-Natal (Cisco) at Conf42 Cloud Native 2022 on CN-WAN, which maps Kubernetes service metadata to per-microservice SD-WAN policies
+- [When Apex is too slow, Salesforce Functions bring Node and Java](https://www.conf42.com/blog/cloud2022/salesforce-functions-elastic-compute.md) (Conf42 Cloud Native 2022): Alba Rivas (Salesforce) at Conf42 Cloud Native 2022 on Salesforce Functions, elastic Node.js and Java compute built on Kubernetes and Buildpacks
 
 ## November 2026
 - [Rolling back a distributed saga from inside an Envoy filter](https://www.conf42.com/blog/cloud2022/saga-rollback-inside-envoy-filter.md) (Conf42 Cloud Native 2022): Alparslan Avci (Zapata Computing) at Conf42 Cloud Native 2022 on running saga compensation in an Istio Envoy filter, with Hazelcast holding the state
 
 ## December 2026
 - [Stop mocking the backend and run the real cluster locally](https://www.conf42.com/blog/cloud2022/real-kubernetes-beats-mocked-apis.md) (Conf42 Cloud Native 2022): Robert Stein (Blueshoe) at Conf42 Cloud Native 2022 on replacing mocked APIs with a local copy of the production Kubernetes setup
+- [RBAC as a Go sidecar with OPA, not a library in every service](https://www.conf42.com/blog/cloud2022/rbac-sidecar-opa-go.md) (Conf42 Cloud Native 2022): Federico Maggi (Mia-Platform) at Conf42 Cloud Native 2022 on distributed RBAC built as a Go sidecar with embedded Open Policy Agent and Rego policies
 - [Apache Pulsar for Python people, where the consumer picks the semantics](https://www.conf42.com/blog/cloud2022/pulsar-for-python-people.md) (Conf42 Cloud Native 2022): Tim Spann (StreamNative) at Conf42 Cloud Native 2022 on Apache Pulsar basics for Python developers, from schemas and functions to Presto and Flink SQL
+- [Serverless lost the perimeter, so your function has to defend itself](https://www.conf42.com/blog/cloud2022/owasp-serverless-top-ten-walkthrough.md) (Conf42 Cloud Native 2022): Tal Melamed (Contrast Security) at Conf42 Cloud Native 2022 on the serverless security top 10 and a Lambda exploit triggered by an email file name
+- [One Rego policy gate for every security scanner in your pipeline](https://www.conf42.com/blog/cloud2022/opa-one-policy-language-security-tools.md) (Conf42 Cloud Native 2022): David Melamed (Jit) at Conf42 Cloud Native 2022 on Open Policy Agent as a single decision point for SAST, secrets, SCA and DAST results in CI
 - [Your 10-second average just ate the alert - observability is a data problem](https://www.conf42.com/blog/cloud2022/observability-sampling-hides-the-outlier.md) (Conf42 Cloud Native 2022): Dave McAllister (NGINX) at Conf42 Cloud Native 2022 on how sampling, aggregation, drift and skew quietly hide the data observability depends on
 - [Why Oak9 moved its API monolith off Fargate onto EKS and Argo CD](https://www.conf42.com/blog/cloud2022/oak9-fargate-monolith-to-argo-cd.md) (Conf42 Cloud Native 2022): Ramesh Patel (Oak9) at Conf42 Cloud Native 2022 on leaving a Fargate monolith for EKS microservices, deployed by Jenkins and Argo CD
 - [Multicloud as a move button for your containers](https://www.conf42.com/blog/cloud2022/multicloud-container-move-button.md) (Conf42 Cloud Native 2022): Gilbert Cabillic (ScaleDynamics) at Conf42 Cloud Native 2022 on provisioning across AWS, Azure, GCP and OVH and moving containers on metrics and carbon
 - [The ML made the pods bigger, and the bill dropped by half](https://www.conf42.com/blog/cloud2022/ml-tuned-pods-got-bigger-and-cheaper.md) (Conf42 Cloud Native 2022): Giovanni Paolo Gibilisco (Akamas) at Conf42 Cloud Native 2022 on ML tuning of Kubernetes and JVM settings together to cut cost within SLOs
 - [Kubernetes policy that runs on your laptop, in CI and in the cluster](https://www.conf42.com/blog/cloud2022/kubernetes-policy-from-laptop-to-cluster.md) (Conf42 Cloud Native 2022): Noaa Barki (Datree) at Conf42 Cloud Native 2022 on enforcing Kubernetes policy with OPA, Conftest, Gatekeeper and Argo CD, from local test to cluster
+- [Before you containerise it, ask why five times](https://www.conf42.com/blog/cloud2022/kubernetes-monitoring-start-with-why.md) (Conf42 Cloud Native 2022): Rajalakshmi Srinivasan (Site24x7, Zoho Corp.) at Conf42 Cloud Native 2022 on Kubernetes adoption, its real costs and what a container monitoring tool must cover
 - [Your production container has no vim, and that is fine](https://www.conf42.com/blog/cloud2022/kubectl-debug-koolkits-and-production-snapshots.md) (Conf42 Cloud Native 2022): Shai Almog (Lightrun) at Conf42 Cloud Native 2022 on debugging Kubernetes in production with kubectl debug, KoolKits images and developer observability
 - [Karpenter skips the node group and picks the instance itself](https://www.conf42.com/blog/cloud2022/karpenter-picks-the-node-not-the-group.md) (Conf42 Cloud Native 2022): Raja Ganesan (AWS) at Conf42 Cloud Native 2022 on how Karpenter provisions right-sized nodes without node groups, versus Cluster Autoscaler
+- [Moving Java to the cloud needs a flight plan, with stops](https://www.conf42.com/blog/cloud2022/java-architect-cloud-flight-plan.md) (Conf42 Cloud Native 2022): Otavio Santana (Zup Innovation) at Conf42 Cloud Native 2022 on a staged flight plan for Java teams moving to the cloud, from first MVP to GitOps
+- [A 20-second bug fixed with routing rules, not a redeploy](https://www.conf42.com/blog/cloud2022/istio-demo-canary-circuit-breaker-mtls.md) (Conf42 Cloud Native 2022): Jason Dudash (Red Hat) at Conf42 Cloud Native 2022 on Istio service mesh, from the fallacies of distributed computing to canaries, circuit breakers and mTLS
+- [Scan the RDS snapshot, not the database, to find what will leak](https://www.conf42.com/blog/cloud2022/imperva-snapshot-cloud-database-posture.md) (Conf42 Cloud Native 2022): Mor Manor (Imperva) at Conf42 Cloud Native 2022 on scanning RDS snapshots in an isolated VPC to tie misconfigurations to the sensitive data at risk
 - [A Kubernetes cluster is a bunch of YAML, so manage the fleet from Git](https://www.conf42.com/blog/cloud2022/gitops-fleet-of-openshift-clusters.md) (Conf42 Cloud Native 2022): JJ Asghar (IBM) at Conf42 Cloud Native 2022 on GitOps for fleets of Kubernetes and OpenShift clusters, pull versus push, and a live Argo CD demo
+- [Ghost assets are gone from AWS but alive in your Terraform](https://www.conf42.com/blog/cloud2022/ghost-assets-haunt-terraform-state.md) (Conf42 Cloud Native 2022): Naor Paz (Firefly) at Conf42 Cloud Native 2022 on ghost assets, the top five types in 100+ AWS accounts, and how to detect, fix and prevent them
 - [One Slack-like messenger, three ways to spread its data across the globe](https://www.conf42.com/blog/cloud2022/geo-distributed-messenger-three-data-modes.md) (Conf42 Cloud Native 2022): Denis Magda (Yugabyte) at Conf42 Cloud Native 2022 on designing geo-distributed apps for latency, resilience and GDPR with three multi-region data modes
+- [Breakpoints in a Kubernetes sidecar setup, from your laptop](https://www.conf42.com/blog/cloud2022/gefyra-debug-sidecar-locally.md) (Conf42 Cloud Native 2022): Michael Schilonka (Unikube) at Conf42 Cloud Native 2022 on Gefyra, debugging a FastAPI app behind an OAuth2-Proxy sidecar in Kubernetes from local VS Code
 - [Cloud agnostic starts with the database you didn't pick](https://www.conf42.com/blog/cloud2022/four-decisions-for-cloud-agnostic-apps.md) (Conf42 Cloud Native 2022): Handoyo Sutanto (Lyrid) at Conf42 Cloud Native 2022 on four engineering decisions for cloud-agnostic apps and what portability costs up front
+- [Five open source security scanners, picked after testing hundreds](https://www.conf42.com/blog/cloud2022/five-open-source-security-tools-ci.md) (Conf42 Cloud Native 2022): Aviram Shmueli (Jit) at Conf42 Cloud Native 2022 on the five open source security tools Jit chose for SCA, secrets, IaC, DAST and containers
 - [Epsagon forked OpenTelemetry, regretted it, and became a distribution](https://www.conf42.com/blog/cloud2022/epsagon-opentelemetry-forks-to-distribution.md) (Conf42 Cloud Native 2022): Yosef Arbiv (Cisco) at Conf42 Cloud Native 2022 on Epsagon's path from proprietary tracing SDKs via OpenTelemetry forks to an OpenTelemetry distribution
 - [Infrastructure as code builds the Lego bricks, not the toy](https://www.conf42.com/blog/cloud2022/environment-as-code-after-iac.md) (Conf42 Cloud Native 2022): Adarsh Shah (zLifecycle) at Conf42 Cloud Native 2022 on how software engineering history shaped infrastructure, and why environment as code comes next
 - [When DynamoDB fails at 2:32am, the answer is upstream](https://www.conf42.com/blog/cloud2022/dynamodb-fails-trace-it-upstream.md) (Conf42 Cloud Native 2022): Erez Berkner (Lumigo) at Conf42 Cloud Native 2022 on tracing managed services end to end so you know which users a failure hurts
 - [DevOps means self-service, and Crossplane hides the 500 lines of YAML](https://www.conf42.com/blog/cloud2022/crossplane-internal-developer-platform.md) (Conf42 Cloud Native 2022): Viktor Farcic (Upbound) at Conf42 Cloud Native 2022 on internal developer platforms as the point of DevOps, demoed with Crossplane and Argo CD
+- [Cloud breaches are not misconfigured servers, they are bad design](https://www.conf42.com/blog/cloud2022/control-plane-attacks-are-design-bugs.md) (Conf42 Cloud Native 2022): Josh Stella (Snyk) at Conf42 Cloud Native 2022 on cloud control plane compromise attacks and five fundamentals, built on policy as code, to prevent them
 - [If you write CloudFormation by hand, AWS CDK is the easy upgrade](https://www.conf42.com/blog/cloud2022/cloudformation-users-should-try-aws-cdk.md) (Conf42 Cloud Native 2022): Roy Tal (Firefly) at Conf42 Cloud Native 2022 on why CloudFormation users should move to AWS CDK, and how importing an existing template works
 
 ## November 2026
@@ -3046,6 +3061,7 @@
 - [Start on App Runner, graduate to ECS and Fargate when the startup grows](https://www.conf42.com/blog/cloud2022/app-runner-first-ecs-later.md) (Conf42 Cloud Native 2022): Maish Saidel-Keesing (AWS) at Conf42 Cloud Native 2022 on taking a startup from an App Runner website to ECS and Fargate as needs grow
 - [Apache Pulsar does pub-sub and queues because storage moved out](https://www.conf42.com/blog/cloud2022/apache-pulsar-streaming-and-queuing.md) (Conf42 Cloud Native 2022): Mary Grygleski (DataStax) at Conf42 Cloud Native 2022 on event streaming basics and how Apache Pulsar's split of compute and storage fills Kafka's gaps
 - [An ingress controller that never reloads, and can live outside the cluster](https://www.conf42.com/blog/cloud2022/apache-apisix-ingress-controller-design.md) (Conf42 Cloud Native 2022): Wei Jin (API7) at Conf42 Cloud Native 2022 on the design of the Apache APISIX Ingress controller - dynamic config, plugins, a decoupled data plane
+- [Start network automation with Ansible by automating your show commands](https://www.conf42.com/blog/cloud2022/ansible-for-network-engineers-show-commands.md) (Conf42 Cloud Native 2022): Jason Belk (Cisco) at Conf42 Cloud Native 2022 on Ansible for network engineers, from inventory and Jinja2 templates to pre and post change checks
 - [300 lines of CloudFormation YAML, or under 30 lines of CDK](https://www.conf42.com/blog/cloud2022/300-lines-of-yaml-vs-30-lines-of-cdk.md) (Conf42 Cloud Native 2022): Robert Hoffmann (AWS) at Conf42 Cloud Native 2022 on replacing hand-written infrastructure templates with code, using AWS CDK and its level 2 constructs
 
 ## November 2026
@@ -3053,31 +3069,80 @@
 - [If banks moved their core to the cloud, your packages can follow](https://www.conf42.com/blog/cloud2022/banks-moved-core-to-cloud-packages-next.md) (Conf42 Cloud Native 2022): Ciara Carey (Cloudsmith) at Conf42 Cloud Native 2022 on why going cloud native is now worth the effort, with banking as the case study
 - [What Go actually does when you listen on port 0](https://www.conf42.com/blog/golang2022/port-zero-bind-ephemeral-syscalls.md) (Conf42 Golang 2022): Kazuki Higashiguchi (Autify) at Conf42 Golang 2022 on tracing net.Listen down to bind, listen and getsockname, and why port 0 means an ephemeral port
 - [Keep the Go services stable, move the business glue into a workflow](https://www.conf42.com/blog/golang2022/keep-go-core-move-orchestration-to-workflows.md) (Conf42 Golang 2022): Walter Demian Schroeder (Globant) at Conf42 Golang 2022 on keeping core logic in Go microservices and orchestrating business processes as workflows
+
+## December 2026
+- [Conf42 Golang 2022: inside the runtime, out to the edge](https://www.conf42.com/blog/golang2022/golang-2022-roundup-runtime-tests-edges.md) (Conf42 Golang 2022): The Conf42 Golang 2022 roundup - 13 talks on slices and maps in memory, Go gotchas, testing and load testing, serverless, events, TinyGo and pure-Go p2p
+- [Go testing from first test to Ginkgo, minus the copy-paste](https://www.conf42.com/blog/golang2022/table-driven-tests-mocks-ginkgo.md) (Conf42 Golang 2022): Francisco Daines (Walmart) at Conf42 Golang 2022 on Go unit testing basics, table-driven tests, testify mocks, test packages and BDD with Ginkgo
+- [Put a Go slice under a microscope and it starts sharing memory](https://www.conf42.com/blog/golang2022/slices-maps-channels-under-microscope.md) (Conf42 Golang 2022): Jesús Espino (Mattermost) at Conf42 Golang 2022 on how slices, maps and channels really behave in memory, read straight from the runtime with unsafe
+
+## November 2026
 - [Scala cold starts of one to two seconds pushed a telecom team to Go](https://www.conf42.com/blog/golang2022/scala-to-go-cold-starts-telephony.md) (Conf42 Golang 2022): Herve Ah-Leung (Smartnumbers) at Conf42 Golang 2022 on moving a fraud prevention team from Scala to Go microservices, and what Go did and did not fix
+
+## December 2026
+- [Peernet makes UDP act like TCP, in pure Go](https://www.conf42.com/blog/golang2022/peernet-p2p-udt-pure-go.md) (Conf42 Golang 2022): Akilan Selvacoumar (Peernet) at Conf42 Golang 2022 on a pure-Go p2p file-sharing protocol with NAT hole punching, decentralized search and UDT
+
+## November 2026
 - [One Go publisher, one JavaScript MQTT subscriber, same broker](https://www.conf42.com/blog/golang2022/gopher-mqtt-solace-event-mesh.md) (Conf42 Golang 2022): Tamimi (Solace) at Conf42 Golang 2022 on fitting Go into event-driven architecture, from Paho MQTT and Watermill to a multi-protocol broker
+
+## December 2026
+- [Nine Go gotchas that compile fine and still bite](https://www.conf42.com/blog/golang2022/go-gotchas-shadowing-defer-labels.md) (Conf42 Golang 2022): Ranjan Mohan (Menlo Security) at Conf42 Golang 2022 on Go gotchas from variable shadowing and shared slices to defer, loop closures and recover
+
+## November 2026
 - [A 202 Accepted proves nothing, so Form3 load tests the queue](https://www.conf42.com/blog/golang2022/f1-load-testing-async-in-go.md) (Conf42 Golang 2022): Adelina Simion and Andy Kuszyk (Form3) at Conf42 Golang 2022 on F1, their open source Go load tester for asynchronous systems
+
+## December 2026
+- [Data is the bottleneck now, and SpongeBob explains why](https://www.conf42.com/blog/golang2022/data-intensive-apps-spongebob-scale.md) (Conf42 Golang 2022): Joe Karlsson (SingleStore) at Conf42 Golang 2022 on reliability, scalability and maintainability when data, not CPU, is the constraint
+
+## November 2026
 - [TinyGo turns a Go developer into an IoT hobbyist without learning C](https://www.conf42.com/blog/golang2022/tinygo-arduino-dead-plants-and-post.md) (Conf42 Golang 2022): Liam Hampton (Microsoft) at Conf42 Golang 2022 on using TinyGo to put plain Go on an Arduino, from a soil moisture sensor to a letterbox alarm
 - [Deploy apps to Lambda, not fifty single-purpose functions](https://www.conf42.com/blog/golang2022/fiber-on-lambda-apps-not-functions.md) (Conf42 Golang 2022): Savas Ziplies (elipZis) at Conf42 Golang 2022 on running a full Fiber app on AWS Lambda with AWS SAM, one codebase that also runs locally
 - [Andela's pitch to engineers: 175,000 technologists, 96% placed, remote first](https://www.conf42.com/blog/golang2022/andela-remote-first-talent-marketplace.md) (Conf42 Golang 2022): Agnes Muthoni (Andela) at Conf42 Golang 2022 on how Andela screens, matches and places remote engineers from 90+ countries with global companies
-
-## March 2022
-- [Golang event is live!](https://www.conf42.com/blog/2022-03-30-may-the-gophers-be-with-you.md): May the Gophers be with you...
-
-## November 2026
 - [Chaos experiments become a release gate when SLOs decide the result](https://www.conf42.com/blog/ce2022/keptn-slo-quality-gates-chaos-stage.md) (Conf42 Chaos Engineering 2022): Ana Margarita Medina (Gremlin) at Conf42 Chaos Engineering 2022 on continuous reliability with Keptn, SLO quality gates and a chaos stage before production
 - [The chaos experiment doc that held the safe delete command](https://www.conf42.com/blog/ce2022/chaos-experiment-notes-cut-incident-time.md) (Conf42 Chaos Engineering 2022): Paul Marsicovetere (Formidable) at Conf42 Chaos Engineering 2022 on how a documented Kubernetes chaos experiment cut a later production incident short
+
+## December 2026
+- [Conf42 Chaos Engineering 2022: chaos moves into the pipeline](https://www.conf42.com/blog/ce2022/chaos-engineering-2022-roundup-break-it-in-ci.md) (Conf42 Chaos Engineering 2022): The Conf42 Chaos Engineering 2022 roundup - 24 talks on chaos in CI/CD, managed fault injection, security chaos, incident response, AIOps and game days
+
+## November 2026
 - [Black-hole one pod and the bank app shows an engineer error](https://www.conf42.com/blog/ce2022/black-hole-one-pod-then-two.md) (Conf42 Chaos Engineering 2022): Julie Gunderson (Gremlin) at Conf42 Chaos Engineering 2022 on chaos engineering and game days as the Accelerate path to tempo and stability
+
+## December 2026
+- [What chaos experiments actually find, and what to do with it](https://www.conf42.com/blog/ce2022/what-chaos-experiments-actually-find.md) (Conf42 Chaos Engineering 2022): Vishnu Vardhan Chikoti (Fanatics) at Conf42 Chaos Engineering 2022 on the weaknesses chaos experiments keep exposing and how to fix and share them
+
+## November 2026
 - [Security chaos needs a steady state, so borrow one from CIS and ATT&CK](https://www.conf42.com/blog/ce2022/security-chaos-steady-state-from-benchmarks.md) (Conf42 Chaos Engineering 2022): Sakshyam Shah (Teleport) at Conf42 Chaos Engineering 2022 on defining steady states for security chaos experiments from CIS benchmarks and MITRE ATT&CK
+
+## December 2026
+- [Distributed sagas bolted onto Istio, without redeploying the app](https://www.conf42.com/blog/ce2022/sagas-istio-envoy-filter-no-redeploy.md) (Conf42 Chaos Engineering 2022): Alparslan Avci (Zapata Computing) at Conf42 Chaos Engineering 2022 on running distributed sagas from an Envoy Lua filter in Istio, backed by Hazelcast
+
+## November 2026
 - [Test your ransomware defences before the ransom note does](https://www.conf42.com/blog/ce2022/ransomware-drills-with-security-chaos.md) (Conf42 Chaos Engineering 2022): Kennedy Torkura (Mitigant) at Conf42 Chaos Engineering 2022 on using security chaos engineering to verify cloud ransomware controls, backups and runbooks
+
+## December 2026
+- [Red teaming finds 35 bugs, fixes five, and bills you $64,000](https://www.conf42.com/blog/ce2022/owasp-purpleteam-security-tests-in-ci.md) (Conf42 Chaos Engineering 2022): Kim Carter (BinaryMist) at Conf42 Chaos Engineering 2022 on OWASP PurpleTeam, security regression tests that run in your build pipeline
+
+## November 2026
 - [When 100,000 agents check in, the agent is the riskiest part](https://www.conf42.com/blog/ce2022/osquery-fleet-agent-chaos-experiments-per-week.md) (Conf42 Chaos Engineering 2022): Zach Wasserman (Fleet) at Conf42 Chaos Engineering 2022 on keeping osquery agents and self-hosted Fleet servers resilient at 100,000-device scale
+
+## December 2026
+- [One git tag decides the account, region and Terraform state](https://www.conf42.com/blog/ce2022/multi-region-terraform-git-tag-pipelines.md) (Conf42 Chaos Engineering 2022): Lerna Ekmekcioglu and Jack Iu (AWS) at Conf42 Chaos Engineering 2022 on multi-region Terraform pipelines split into cells by region and environment
+- [Make the chaos experiment the gate before production](https://www.conf42.com/blog/ce2022/litmus-chaos-gate-in-jenkins-pipeline.md) (Conf42 Chaos Engineering 2022): Akram Riahi (WeScale) at Conf42 Chaos Engineering 2022 on running Litmus 2 chaos workflows in Jenkins and promoting only images that pass
+- [The chaos experiment that broke before the chaos started](https://www.conf42.com/blog/ce2022/gremlin-cockroachdb-experiment-that-fought-back.md) (Conf42 Chaos Engineering 2022): Rain Leander (Cockroach Labs) at Conf42 Chaos Engineering 2022 on trying to run Gremlin against CockroachDB, and what the failed setup taught
+- [Backups aren't a DR plan, and an untested DR plan isn't either](https://www.conf42.com/blog/ce2022/disaster-recovery-plans-need-fire-drills.md) (Conf42 Chaos Engineering 2022): Kyle Shelton (AWS) at Conf42 Chaos Engineering 2022 on picking a DR strategy from RTO and RPO, then proving it with chaos experiments
+- [Call it payment_avocado and keep coding, on the choice paradox](https://www.conf42.com/blog/ce2022/choice-paradox-for-developers.md) (Conf42 Chaos Engineering 2022): Fabricio Buzeto (bxblue) at Conf42 Chaos Engineering 2022 on beating developer choice paralysis by storing, delaying and modelling decisions
+- [Why a startup might pay its data collectors in tokens](https://www.conf42.com/blog/ce2022/blockchain-incentives-for-crowdsourced-data.md) (Conf42 Chaos Engineering 2022): Ignas Galvelis (Sky) at Conf42 Chaos Engineering 2022 on using blockchain incentives, ordering and on-chain governance to crowdsource data
+- [Can your AIOps tool tell a chaos experiment from an outage?](https://www.conf42.com/blog/ce2022/aiops-detects-litmus-latency-experiment.md) (Conf42 Chaos Engineering 2022): Michele Dodic (Accenture) at Conf42 Chaos Engineering 2022 on testing an AIOps setup with Litmus latency injection and Splunk Observability
+- [ML models have no steady state, so chaos testing has to change](https://www.conf42.com/blog/ce2022/adversarial-inputs-chaos-for-ml-models.md) (Conf42 Chaos Engineering 2022): Soumen Chatterjee and Nathalie Rauschmayr (AWS) at Conf42 Chaos Engineering 2022 on adversarial inputs and catching them in deep layers with SageMaker
+
+## November 2026
 - [Self-healing systems start with knowing which errors matter](https://www.conf42.com/blog/ce2022/self-healing-needs-error-fingerprints.md) (Conf42 Chaos Engineering 2022): Nick Hodges (Rollbar) at Conf42 Chaos Engineering 2022 on self-healing SaaS systems, where grouped critical errors trigger rollbacks or flag flips
 - [Your CVE scanner will not catch npm malware](https://www.conf42.com/blog/ce2022/npm-malware-is-not-a-cve.md) (Conf42 Chaos Engineering 2022): Feross Aboukhadijeh (Socket) at Conf42 Chaos Engineering 2022 on npm supply chain attacks, from typosquats to install scripts, and why CVE scans miss them
 - [Microsoft's chaos lesson - test failure scenarios, not single faults](https://www.conf42.com/blog/ce2022/azure-chaos-studio-scenarios-over-faults.md) (Conf42 Chaos Engineering 2022): John Engel-Kemnetz (Microsoft) at Conf42 Chaos Engineering 2022 on how 50+ Microsoft teams use Azure Chaos Studio, and why chaos often belongs in pre-production
 - [API-first means your front end can start before your back end](https://www.conf42.com/blog/ce2022/api-first-mocks-and-contract-tests.md) (Conf42 Chaos Engineering 2022): Arlemi Turpault (Postman) at Conf42 Chaos Engineering 2022 on API-first design with OpenAPI specs, mock servers and consumer-driven contract tests
 
-## February 2022
-- [Two weeks until Chaos Engineering event!](https://www.conf42.com/blog/2022-02-24-embrace-the-power-of-chaos.md): Embrace the power of chaos!
-- [The first edition of Conf42 Mobile is here!](https://www.conf42.com/blog/2022-02-16-are-unicorns-real.md): The latest tech you can have in your pocket!
+## December 2026
+- [Conf42 Mobile 2022: state machines, Compose and shipping without the store](https://www.conf42.com/blog/mobile2022/mobile-2022-roundup-state-swift-compose.md) (Conf42 Mobile 2022): The Conf42 Mobile 2022 roundup - 12 talks on Swift internals, Jetpack Compose, BLoC, React Native OTA updates, server-driven UI, accessibility, UX and CO2
+- [Server-driven UI lets the backend ship your mobile screens](https://www.conf42.com/blog/mobile2022/server-driven-ui-skips-the-store.md) (Conf42 Mobile 2022): Lucas Fonseca (Zup Innovation) at Conf42 Mobile 2022 on server-driven UI, so mobile apps can change screens and run A/B tests without a store release
 
 ## November 2026
 - [TDD works on legacy code once you pin down what already works](https://www.conf42.com/blog/python2022/tdd-legacy-code-characterization-tests-first.md) (Conf42 Python 2022): Gil Zilberfeld (TestinGil) at Conf42 Python 2022 on TDD in messy legacy Python, starting with characterization tests that lock in what works
