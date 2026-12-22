@@ -3210,19 +3210,30 @@
 
 ## December 2026
 - [Conf42 DevSecOps 2021 - security moves into the pull request](https://www.conf42.com/blog/devsecops2021/conf42-devsecops-2021-roundup.md) (Conf42 DevSecOps 2021): Conf42 DevSecOps 2021 roundup - the first edition, on scanning code and containers, policy as code, IaC done safely, secrets, and governance teams can live with
+- [Your Terraform pipeline needs three scanners, not one](https://www.conf42.com/blog/devsecops2021/three-terraform-scanners-not-one.md) (Conf42 DevSecOps 2021): Pawel Piwosz (EPAM Systems) at Conf42 DevSecOps 2021 on running Checkov, TFSec and Terrascan side by side, because each catches different misconfigurations
+- [Let a script read](https://www.conf42.com/blog/devsecops2021/threat-intel-from-twitter-to-casebook.md) (Conf42 DevSecOps 2021): Christopher Van Der Made (Cisco) at Conf42 DevSecOps 2021 on automating threat hunting by turning tweets and vendor blogs into enriched cases
+- [Treat Terraform like code, and never hand-edit the state file](https://www.conf42.com/blog/devsecops2021/terraform-state-drift-lessons-iac.md) (Conf42 DevSecOps 2021): Eran Bibi (Firefly) at Conf42 DevSecOps 2021 on Terraform habits for immutable infrastructure: modules, remote locked state, data blocks and drift checks
 
 ## November 2026
 - [No changes outside code, no tickets - Terraform your Okta for SOC 2](https://www.conf42.com/blog/devsecops2021/terraform-okta-instead-of-jira-tickets.md) (Conf42 DevSecOps 2021): Travis Gary (Teleport) at Conf42 DevSecOps 2021 on passing SOC 2 audits with Terraform and pull requests instead of Jira tickets, down to Okta access
 
 ## December 2026
+- [A TACO gives security, compliance and devs one language for pipelines](https://www.conf42.com/blog/devsecops2021/taco-common-language-for-pipeline-governance.md) (Conf42 DevSecOps 2021): Peter Maddison (Xodiac) at Conf42 DevSecOps 2021 on TACO, a control model that turns regulated-bank governance into automated pipeline checks
 - [The startup security team is you, so let the pipeline do the nagging](https://www.conf42.com/blog/devsecops2021/solo-devops-startup-cloud-security.md) (Conf42 DevSecOps 2021): Ryder Damen (Indeni Cloudrail) at Conf42 DevSecOps 2021 on securing a startup cloud alone with pipeline scanners, CSPM, IaC and SOC 2 tools
+- [SAST sees three apps where your serverless system has one](https://www.conf42.com/blog/devsecops2021/serverless-security-testing-needs-the-cloud.md) (Conf42 DevSecOps 2021): Tal Melamed (Contrast Security) at Conf42 DevSecOps 2021 on why SAST, DAST and IAST miss serverless flows, and testing from inside the cloud instead
+- [PIACERE, an EU-funded plan to make DevSecOps one pipeline](https://www.conf42.com/blog/devsecops2021/piacere-eu-devsecops-framework-blueprint.md) (Conf42 DevSecOps 2021): Radoslaw Piliszek (7bulls.com) at Conf42 DevSecOps 2021 on PIACERE, a Horizon 2020 framework that models, verifies, sandboxes and deploys IaC
 
 ## November 2026
 - [kubectl dry-run client mode needs your cluster anyway, so use kubeconform](https://www.conf42.com/blog/devsecops2021/kubeconform-beats-kubectl-dry-run-client.md) (Conf42 DevSecOps 2021): Eyar Zilberman (Datree) at Conf42 DevSecOps 2021 on Kubernetes schema validation, kubectl dry-run modes, kubeval vs kubeconform and filling the gaps
 
 ## December 2026
 - [If you can't manufacture an IoT device securely, it isn't secure](https://www.conf42.com/blog/devsecops2021/iot-security-starts-at-the-factory.md) (Conf42 DevSecOps 2021): Jonathan Williams (Twilio IoT) at Conf42 DevSecOps 2021 on threat models, secure boot and secure factory provisioning as day-one IoT design
+- [One operator, four secret stores, and developers who never see the value](https://www.conf42.com/blog/devsecops2021/external-secrets-operator-vault-to-pod.md) (Conf42 DevSecOps 2021): Jhonnatan Gil Chaves (AppGate) at Conf42 DevSecOps 2021 on syncing cloud and Vault secrets into Kubernetes with External Secrets Operator
+- [Encrypt data at rest high in the stack or accept a bigger attack surface](https://www.conf42.com/blog/devsecops2021/encryption-at-rest-four-layers.md) (Conf42 DevSecOps 2021): Senthil Raja Chermapandian (Ericsson) at Conf42 DevSecOps 2021 on four layers for encrypting data at rest and what each one costs you
+- [Start DevSecOps by scanning your binaries, not your source code](https://www.conf42.com/blog/devsecops2021/devsecops-quick-wins-scan-binaries-first.md) (Conf42 DevSecOps 2021): Sven Ruppert (JFrog) at Conf42 DevSecOps 2021 on SAST-first quick wins after SolarWinds, and why build info beats a bare SBOM
 - [DevOps was never just automation, and cloud engineering says so again](https://www.conf42.com/blog/devsecops2021/devops-was-never-just-automation.md) (Conf42 DevSecOps 2021): Matty Stratton (Pulumi) at Conf42 DevSecOps 2021 on cloud engineering as DevOps' CALMS principles applied to build, deploy and manage
+- [Kubernetes only protects itself, so scan the container in four places](https://www.conf42.com/blog/devsecops2021/container-scanning-four-places-to-scan.md) (Conf42 DevSecOps 2021): Rob Richardson (Cyral) at Conf42 DevSecOps 2021 on where to put container scanning (pipeline, registry, cluster, admission webhook) and a pragmatic fail policy
+- [A hardened Kubernetes cluster still sits on an OS you have to harden](https://www.conf42.com/blog/devsecops2021/container-host-hardening-flatcar.md) (Conf42 DevSecOps 2021): Mathieu Tortuyaux and Sayan Chowdhury (Microsoft) at Conf42 DevSecOps 2021 on hardening the container host with auditd, SELinux, capabilities and seccomp
 
 ## November 2026
 - [Cloud Custodian turns cloud compliance into YAML instead of glue functions](https://www.conf42.com/blog/devsecops2021/cloud-custodian-yaml-instead-of-glue-functions.md) (Conf42 DevSecOps 2021): Ismael Hommani and Tanguy Combe (WeScale) at Conf42 DevSecOps 2021 on policy as code with Cloud Custodian across AWS, Azure and GCP, with a live GCP demo
@@ -3243,19 +3254,59 @@
 - [TypeScript strict true is a start, not the whole rulebook](https://www.conf42.com/blog/js2021/typescript-strict-true-is-not-everything.md) (Conf42 JavaScript 2021): Daniel Danielecki (Capgemini) at Conf42 JavaScript 2021 on what each TypeScript strict compiler option catches, and what strict mode still leaves off
 - [Try the framework before you install a state library](https://www.conf42.com/blog/js2021/try-the-framework-before-a-state-library.md) (Conf42 JavaScript 2021): Joshua Arvin Lat (NuWorks Interactive Labs) at Conf42 JavaScript 2021 on when React, Angular and Vue.js apps really need Redux, NgRx or Vuex.
 - [Rebuild one page when someone asks for it, not the whole site](https://www.conf42.com/blog/js2021/isr-rebuild-one-page-not-the-site.md) (Conf42 JavaScript 2021): Facundo Giuliani (Storyblok) at Conf42 JavaScript 2021 on Next.js Incremental Static Regeneration, static pages rebuilt per page in the background
+
+## December 2026
+- [Conf42 JavaScript 2021 - the platform can do more than your framework](https://www.conf42.com/blog/js2021/conf42-javascript-2021-roundup.md) (Conf42 JavaScript 2021): Conf42 JavaScript 2021 roundup - 39 talks on micro frontends, browser APIs and web components, React performance, testing, static generation and dev careers
+- [Keep WordPress for the editors, serve the readers static files](https://www.conf42.com/blog/js2021/wordpress-as-headless-cms-nextjs.md) (Conf42 JavaScript 2021): Colby Fayock (Applitools) at Conf42 JavaScript 2021 on running WordPress headless behind Next.js, so every page is built at compile time and served from storage
+
+## November 2026
 - [Keep the monolith, call it the app shell, and carve pages out of it](https://www.conf42.com/blog/js2021/westwing-app-shell-module-federation.md) (Conf42 JavaScript 2021): Trishul Goel (Westwing) at Conf42 JavaScript 2021 on splitting a front-end monolith into micro frontends with webpack 5 Module Federation and an app shell
+
+## December 2026
+- [A promise won't save your frozen UI, a Web Worker will](https://www.conf42.com/blog/js2021/web-workers-keep-the-ui-thread-free.md) (Conf42 JavaScript 2021): Atila Fassina (SAP) at Conf42 JavaScript 2021 on concurrency vs parallelism in JavaScript and moving heavy work into Web Workers, with Comlink for types
+- [Your framework is tech debt, and the browser is the way out](https://www.conf42.com/blog/js2021/web-components-instead-of-a-framework.md) (Conf42 JavaScript 2021): Andrew Desmarais (Meltwater) at Conf42 JavaScript 2021 on building whole apps with web components, from Shadow DOM and slots to routing and state
+- [vee-validate v4 turns a Vue form into one place to declare fields](https://www.conf42.com/blog/js2021/vee-validate-v4-forms-without-friction.md) (Conf42 JavaScript 2021): Abdelrahman Awad (Octopods) at Conf42 JavaScript 2021 on vee-validate v4, from search-and-replace adoption to schemas, the composition API and devtools
+- [Stop writing web tests in your backend's language](https://www.conf42.com/blog/js2021/test-in-javascript-not-your-backend-language.md) (Conf42 JavaScript 2021): Dmitry Vinnik (Facebook) at Conf42 JavaScript 2021 on user-centric web testing in JavaScript, from Jasmine and Jest to WebDriverJS, Protractor, TestCafe and Cypress
+- [Treat your tech debt like an error budget, and spend it](https://www.conf42.com/blog/js2021/tech-debt-budget-like-error-budget.md) (Conf42 JavaScript 2021): Alexandre Omeyer (Stepsize) at Conf42 JavaScript 2021 on managing tech debt by size, with ownership, sprint budgets and quarterly business cases
+- [Only tests left? Write them first, and let bowling prove it](https://www.conf42.com/blog/js2021/tdd-bowling-kata-business-flows.md) (Conf42 JavaScript 2021): Tal Doron (NICE) at Conf42 JavaScript 2021 on why developers dislike tests and how TDD with business-flow tests fixes it, live-coding the bowling kata in Jest
+- [Storybook replaces the local hacks you write to see a button state](https://www.conf42.com/blog/js2021/storybook-stops-janky-button-code.md) (Conf42 JavaScript 2021): Milecia McGregor (Iterative) at Conf42 JavaScript 2021 on component-driven development with Storybook in Redwood, from generated stories to documented states
+- [Giving a JavaScript app spidey senses with anomaly detection](https://www.conf42.com/blog/js2021/spidey-senses-anomaly-detection-javascript.md) (Conf42 JavaScript 2021): Ron Lyle Dagdag (Spacee) at Conf42 JavaScript 2021 on anomaly detection for JS apps, from outlier basics to Azure Anomaly Detector on a Raspberry Pi
+- [Point it at a database, get REST, GraphQL and gRPC for free](https://www.conf42.com/blog/js2021/service-engine-database-to-three-apis.md) (Conf42 JavaScript 2021): Joe Wingard (CMI/Compas) at Conf42 JavaScript 2021 on Service Engine, which surveys a database and auto-provisions validated REST, GraphQL and gRPC CRUD
+
+## November 2026
 - [Redux Toolkit slices are ducks that finally won](https://www.conf42.com/blog/js2021/redux-ducks-to-redux-toolkit.md) (Conf42 JavaScript 2021): Sergii Zhuravel (Absio) at Conf42 JavaScript 2021 on structuring React/Redux apps by feature, from ducks and re-ducks to Redux Toolkit slices.
+
+## December 2026
+- [Your React app is slow because of your re-renders, not React](https://www.conf42.com/blog/js2021/react-rerenders-memo-children-state.md) (Conf42 JavaScript 2021): Assaf Krintza (Livecycle) at Conf42 JavaScript 2021 on cutting React reconciliation work with production builds, React.memo, children props and local state
+
+## November 2026
 - [Write the play, let the compiler build the state machine](https://www.conf42.com/blog/js2021/reach-blockchain-programs-as-a-script.md) (Conf42 JavaScript 2021): Jay McCarthy (Reach Platform) at Conf42 JavaScript 2021 on why smart contracts are low-level state machines and how Reach compiles them from JavaScript
+
+## December 2026
+- [Quick Apps bring the WeChat mini program idea to Android](https://www.conf42.com/blog/js2021/quick-apps-light-apps-no-install.md) (Conf42 JavaScript 2021): Martin Alvarez-Espinar (Huawei Technologies) at Conf42 JavaScript 2021 on Quick Apps, Vue-like light apps for Android that run without installation
+- [Why your design system breaks micro frontends, and the split that fixes it](https://www.conf42.com/blog/js2021/provider-consumer-design-system-micro-frontends.md) (Conf42 JavaScript 2021): Azizi Yazit (Trovicor Intelligence) at Conf42 JavaScript 2021 on a provider-consumer design system with headless UI for independently deployed micro frontends
+- [Distributed tracing in Node.js starts with one tracer file](https://www.conf42.com/blog/js2021/opentelemetry-nodejs-one-tracer-file.md) (Conf42 JavaScript 2021): Michael Haberman (Aspecto) at Conf42 JavaScript 2021 on how OpenTelemetry traces requests across Node.js services, and the one file you need to start
+- [Micro frontends, or how to swap Angular for React one app at a time](https://www.conf42.com/blog/js2021/micro-frontends-evolution-not-revolution.md) (Conf42 JavaScript 2021): Tomasz Krajewski (Frontend House) at Conf42 JavaScript 2021 on micro frontend foundations, shell apps, mixed-stack teams and step-by-step migration
+
+## November 2026
 - [Your APM finds the crime scene, not the line of code](https://www.conf42.com/blog/js2021/lightrun-logs-without-a-redeploy.md) (Conf42 JavaScript 2021): Shai Almog (Lightrun) at Conf42 JavaScript 2021 on adding logs, snapshots and metrics to running Node.js servers instead of a redeploy cycle
+
+## December 2026
+- [JavaScript's weird parts stop being weird when you think like the compiler](https://www.conf42.com/blog/js2021/javascript-weirdness-think-like-compiler.md) (Conf42 JavaScript 2021): Rob Richardson (Cyral) at Conf42 JavaScript 2021 on hoisting, scope, this, the event loop and async/await, explained through how the engine runs code
+- [Incremental static generation is not just a Next.js trick](https://www.conf42.com/blog/js2021/isg-for-nuxt-on-layer0-edge.md) (Conf42 JavaScript 2021): Rishi Raj Jain (Layer0 by Limelight Networks) at Conf42 JavaScript 2021 on incremental static generation for Nuxt.js by caching SSR pages at the edge
+- [Your fake checkbox div needs more JavaScript than the real thing](https://www.conf42.com/blog/js2021/html-forms-first-javascript-second.md) (Conf42 JavaScript 2021): Austin Gil (Reveal Biosciences) at Conf42 JavaScript 2021 on enhancing native HTML forms with JavaScript instead of rebuilding them, so they work without it
+- [Your first dev job is a communication job with some code in it](https://www.conf42.com/blog/js2021/first-dev-job-ask-for-help-early.md) (Conf42 JavaScript 2021): Riaz Virani at Conf42 JavaScript 2021 on five habits for a first dev job, from asking for help with a deadline to writing pseudocode before syntax
+- [Elm's pitch for the front end - if it compiles, it works](https://www.conf42.com/blog/js2021/elm-compiler-ships-no-runtime-errors.md) (Conf42 JavaScript 2021): Jordane Grenat (Viseo) at Conf42 JavaScript 2021 on Elm, a typed functional language for web apps that rules out null crashes at compile time
+- [Clean code is a habit, so let a Git hook build it for you](https://www.conf42.com/blog/js2021/clean-code-habit-git-hooks.md) (Conf42 JavaScript 2021): Karan Balkar (LTI) at Conf42 JavaScript 2021 on making clean code automatic with Husky hooks, ESLint, Prettier, commitlint and nvm before the first feature
+- [A production front end on AWS, written in TypeScript with CDKTF](https://www.conf42.com/blog/js2021/cdktf-typescript-frontend-on-aws.md) (Conf42 JavaScript 2021): Denis Artyuhovich (DAZN) at Conf42 JavaScript 2021 on building S3, Route 53, CloudFront and ACM hosting for a JS app with CDK for Terraform in TypeScript
+- [A front end developer's cloud wish list, answered by git push](https://www.conf42.com/blog/js2021/azure-static-web-apps-frontend-wishlist.md) (Conf42 JavaScript 2021): Maxim Salnikov (Microsoft) at Conf42 JavaScript 2021 on shipping a front end app with Azure Static Web Apps, from first push to global hosting and local emulation
+- [A/B test code is a sandcastle, so build it to wash away](https://www.conf42.com/blog/js2021/ab-tests-are-sandcastles-not-houses.md) (Conf42 JavaScript 2021): Bill Coloe (Lovevery) at Conf42 JavaScript 2021 on writing A/B test code that ships fast, avoids flicker and survives single-page apps
+
+## November 2026
 - [A test with no assertions should fail, and Testy makes sure it does](https://www.conf42.com/blog/js2021/testy-testing-tool-fails-empty-tests.md) (Conf42 JavaScript 2021): Nahuel Garbezza (10Pines) at Conf42 JavaScript 2021 on Testy, a zero-dependency JavaScript testing tool built with students to teach TDD
 - [Good work rarely gets you promoted on its own. Visibility does](https://www.conf42.com/blog/js2021/raise-your-profile-to-get-promoted.md) (Conf42 JavaScript 2021): Lauren Hayward Schaefer (MongoDB) at Conf42 JavaScript 2021 on why developers must raise their profile to get promoted, and ten ways to do it
 - [Your Electron app feels off because of eight small details](https://www.conf42.com/blog/js2021/electron-app-feel-native-on-every-os.md) (Conf42 JavaScript 2021): Kilian Valkhof (Polypane) at Conf42 JavaScript 2021 on the eight details that make an Electron app feel native on Windows, macOS and Linux.
 - [Seven browser APIs that let a web app act like a native one](https://www.conf42.com/blog/js2021/browser-apis-close-native-gap.md) (Conf42 JavaScript 2021): Francesco Leardini (Trivadis) at Conf42 JavaScript 2021 on browser APIs from Screen Wake Lock to Contact Picker that close the gap with native apps
-
-## October 2021
-- [JavaScript 2021 is ready!](https://www.conf42.com/blog/2021-10-27-java-script-event.md): Come and see what's on the table.
-
-## November 2026
 - [SSH keys never expire, and OpenSSH certificates have existed since 2010](https://www.conf42.com/blog/sre2021/ssh-certificates-expire-keys-dont.md) (Conf42 Site Reliability Engineering 2021): Allen Vailliencourt (Teleport) at Conf42 SRE 2021 on why short-lived SSH certificates beat public keys, with a ssh-keygen and bastion demo.
 - [Set the SLO, then break things on purpose to see if it holds](https://www.conf42.com/blog/sre2021/slos-and-chaos-engineering-reduce-trauma.md) (Conf42 Site Reliability Engineering 2021): Julie Gunderson (Gremlin) and Mandi Walls (PagerDuty) at Conf42 Site Reliability Engineering 2021 on SLOs as team tools and chaos experiments that test them
 - [During a major incident, the incident commander outranks the CEO](https://www.conf42.com/blog/sre2021/incident-commander-outranks-the-ceo.md) (Conf42 Site Reliability Engineering 2021): Quintessence Anx (PagerDuty) at Conf42 Site Reliability Engineering 2021 on the incident command system, its roles, and why a wrong call beats no call
