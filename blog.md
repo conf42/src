@@ -3108,6 +3108,7 @@
 
 ## December 2026
 - [What chaos experiments actually find, and what to do with it](https://www.conf42.com/blog/ce2022/what-chaos-experiments-actually-find.md) (Conf42 Chaos Engineering 2022): Vishnu Vardhan Chikoti (Fanatics) at Conf42 Chaos Engineering 2022 on the weaknesses chaos experiments keep exposing and how to fix and share them
+- [Chaos on serverless means breaking config and code, not hosts](https://www.conf42.com/blog/ce2022/serverless-chaos-with-fis-and-failure-lambda.md) (Conf42 Chaos Engineering 2022): Gunnar Grosch (AWS) at Conf42 Chaos Engineering 2022 on serverless chaos via config and code faults, with AWS FIS as the stop button
 
 ## November 2026
 - [Security chaos needs a steady state, so borrow one from CIS and ATT&CK](https://www.conf42.com/blog/ce2022/security-chaos-steady-state-from-benchmarks.md) (Conf42 Chaos Engineering 2022): Sakshyam Shah (Teleport) at Conf42 Chaos Engineering 2022 on defining steady states for security chaos experiments from CIS benchmarks and MITRE ATT&CK
@@ -3125,7 +3126,9 @@
 - [When 100,000 agents check in, the agent is the riskiest part](https://www.conf42.com/blog/ce2022/osquery-fleet-agent-chaos-experiments-per-week.md) (Conf42 Chaos Engineering 2022): Zach Wasserman (Fleet) at Conf42 Chaos Engineering 2022 on keeping osquery agents and self-hosted Fleet servers resilient at 100,000-device scale
 
 ## December 2026
+- [Chaos testing without observability is just chaos](https://www.conf42.com/blog/ce2022/observability-before-you-break-things.md) (Conf42 Chaos Engineering 2022): Narmatha Bala (Microsoft CSE) at Conf42 Chaos Engineering 2022 on golden signals, SLOs and alerts that make chaos tests readable
 - [One git tag decides the account, region and Terraform state](https://www.conf42.com/blog/ce2022/multi-region-terraform-git-tag-pipelines.md) (Conf42 Chaos Engineering 2022): Lerna Ekmekcioglu and Jack Iu (AWS) at Conf42 Chaos Engineering 2022 on multi-region Terraform pipelines split into cells by region and environment
+- [Once a human is paged, the outage lasts at least 20 minutes](https://www.conf42.com/blog/ce2022/minimize-incident-impact-ttd-ttr-tbf.md) (Conf42 Chaos Engineering 2022): Ayelet Sachto (Google) at Conf42 Chaos Engineering 2022 on cutting incident impact by shrinking time to detect, time to repair and failure frequency
 - [Make the chaos experiment the gate before production](https://www.conf42.com/blog/ce2022/litmus-chaos-gate-in-jenkins-pipeline.md) (Conf42 Chaos Engineering 2022): Akram Riahi (WeScale) at Conf42 Chaos Engineering 2022 on running Litmus 2 chaos workflows in Jenkins and promoting only images that pass
 - [The chaos experiment that broke before the chaos started](https://www.conf42.com/blog/ce2022/gremlin-cockroachdb-experiment-that-fought-back.md) (Conf42 Chaos Engineering 2022): Rain Leander (Cockroach Labs) at Conf42 Chaos Engineering 2022 on trying to run Gremlin against CockroachDB, and what the failed setup taught
 - [Backups aren't a DR plan, and an untested DR plan isn't either](https://www.conf42.com/blog/ce2022/disaster-recovery-plans-need-fire-drills.md) (Conf42 Chaos Engineering 2022): Kyle Shelton (AWS) at Conf42 Chaos Engineering 2022 on picking a DR strategy from RTO and RPO, then proving it with chaos experiments
@@ -3142,29 +3145,92 @@
 
 ## December 2026
 - [Conf42 Mobile 2022: state machines, Compose and shipping without the store](https://www.conf42.com/blog/mobile2022/mobile-2022-roundup-state-swift-compose.md) (Conf42 Mobile 2022): The Conf42 Mobile 2022 roundup - 12 talks on Swift internals, Jetpack Compose, BLoC, React Native OTA updates, server-driven UI, accessibility, UX and CO2
+- [Migrating a seven-year-old Android app to Compose, one screen at a time](https://www.conf42.com/blog/mobile2022/xml-to-compose-one-screen-at-a-time.md) (Conf42 Mobile 2022): Ahmed Tikiwa (Luno) at Conf42 Mobile 2022 on moving an XML app to Jetpack Compose screen by screen with ComposeView, state hoisting and lazy lists
+- [Your loading screen is already a state machine, so write it like one](https://www.conf42.com/blog/mobile2022/swift-state-machines-enum-plus-wrapper.md) (Conf42 Mobile 2022): Frank Courville (School of Swift) at Conf42 Mobile 2022 on turning state diagrams into Swift enums, wrapper classes and composable child state machines
 - [Server-driven UI lets the backend ship your mobile screens](https://www.conf42.com/blog/mobile2022/server-driven-ui-skips-the-store.md) (Conf42 Mobile 2022): Lucas Fonseca (Zup Innovation) at Conf42 Mobile 2022 on server-driven UI, so mobile apps can change screens and run A/B tests without a store release
+- [A native diehard's case for React Native: the killer feature is OTA updates](https://www.conf42.com/blog/mobile2022/react-native-killer-feature-ota-updates.md) (Conf42 Mobile 2022): Nicola Zaghini (Phorest Salon Software) at Conf42 Mobile 2022 on why over-the-air updates, not code reuse, sold React Native for 4,000 white-label apps
+- [Your one UX hire is not a unicorn, so stop treating them like one](https://www.conf42.com/blog/mobile2022/one-ux-hire-is-not-a-unicorn.md) (Conf42 Mobile 2022): Jessica Wirt (truematter) at Conf42 Mobile 2022 on why no single person can do UX alone, and how to make one UX hire count
+- [Four Swift features that quietly do something else, explained in SIL](https://www.conf42.com/blog/mobile2022/obscure-swift-sil-autoclosure-default-values.md) (Conf42 Mobile 2022): Pawel Lopusinski (Glovo) at Conf42 Mobile 2022 on four Swift surprises, from structs turning into NSObjects to autoclosure retain cycles
+- [iOS gives you the Secure Enclave; the rest of the app is on you](https://www.conf42.com/blog/mobile2022/ios-secure-coding-file-protection-cryptokit.md) (Conf42 Mobile 2022): Julio Cesar Fernandez Munoz (Apple Coding Academy) at Conf42 Mobile 2022 on how iOS security works and what developers must add with CryptoKit
+- [A video editor inside your Android app, in five steps and one SDK](https://www.conf42.com/blog/mobile2022/huawei-video-editor-kit-five-steps.md) (Conf42 Mobile 2022): Giovanni Laquidara (Huawei) at Conf42 Mobile 2022 on adding video editing to an Android app with HMS Core Video Editor Kit, from setup to timelines
+- [Getting your first iOS job? Record the interview and pick the supervisor](https://www.conf42.com/blog/mobile2022/first-ios-job-record-your-interviews.md) (Conf42 Mobile 2022): Ivan Besarab (Innit.inc) at Conf42 Mobile 2022 on starting as an iOS developer, from courses and GitHub to the first job and career moves
+- [Your app's carbon footprint starts on the iPhone battery screen](https://www.conf42.com/blog/mobile2022/devs-carbon-footprint-starts-at-battery-screen.md) (Conf42 Mobile 2022): Manuel Carrasco Molina (StuFF mc) at Conf42 Mobile 2022 on what developers and their companies can do about CO2, from battery drain to flights
+- [BLoC in Flutter is events in, states out, and no setState](https://www.conf42.com/blog/mobile2022/bloc-events-in-states-out.md) (Conf42 Mobile 2022): Abhishek Doshi (Somnio Software) at Conf42 Mobile 2022 on Flutter state management with BLoC, from widget state to a counter app without setState
+- [Android accessibility checks are one Espresso line away](https://www.conf42.com/blog/mobile2022/android-accessibility-one-line-espresso.md) (Conf42 Mobile 2022): Nav Singh (Manulife) at Conf42 Mobile 2022 on making Android apps accessible in XML and Compose, and testing it with TalkBack, Scanner and Espresso
 
 ## November 2026
 - [TDD works on legacy code once you pin down what already works](https://www.conf42.com/blog/python2022/tdd-legacy-code-characterization-tests-first.md) (Conf42 Python 2022): Gil Zilberfeld (TestinGil) at Conf42 Python 2022 on TDD in messy legacy Python, starting with characterization tests that lock in what works
+
+## December 2026
+- [Conf42 Python 2022: trust no package, profile everything, teach better](https://www.conf42.com/blog/python2022/python-2022-roundup-packages-profilers-classrooms.md) (Conf42 Python 2022): The Conf42 Python 2022 roundup - 24 talks on supply chain security, eBPF profiling, sidecars, data that outgrows pandas, ML experiments and teaching
+
+## November 2026
 - [Rushed cloud migrations skipped the boring security settings](https://www.conf42.com/blog/python2022/cloud-security-basics-teams-skip.md) (Conf42 Python 2022): Radu Vunvulea (Endava) at Conf42 Python 2022 on the simple Azure security fixes rushed pandemic migrations skipped, from preview features to RBAC
+
+## December 2026
+- [Teaching OOP in Python to stop a 69% dropout rate](https://www.conf42.com/blog/python2022/teaching-oop-in-python-without-dropouts.md) (Conf42 Python 2022): Tiago Bacciotti Moreira at Conf42 Python 2022 on an eight-step way to teach object-oriented programming in Python that keeps students engaged
+- [A correlation heatmap hides structure that a stock network shows](https://www.conf42.com/blog/python2022/stock-correlation-networks-with-networkx.md) (Conf42 Python 2022): Kalyan Prasad (Creative Crewz) at Conf42 Python 2022 on turning ETF return correlations into NetworkX graphs and minimum spanning trees
+- [The snake game is secretly a math lesson](https://www.conf42.com/blog/python2022/snake-game-is-secretly-math-class.md) (Conf42 Python 2022): Jeronimo Medina Madruga at Conf42 Python 2022 on teaching math with Python, games and music instead of a hundred repeated integrals
+- [A live Wikipedia edits dashboard in Python, Kafka and Pinot](https://www.conf42.com/blog/python2022/realtime-wikipedia-dashboard-pinot-kafka-streamlit.md) (Conf42 Python 2022): Mark Needham (StarTree) at Conf42 Python 2022 on building an auto-refreshing analytics dashboard with Streamlit, Apache Pinot and Apache Kafka
+- [Don't touch the tested container, bolt a Python sidecar onto the pod](https://www.conf42.com/blog/python2022/python-sidecars-for-kubernetes-pods.md) (Conf42 Python 2022): Moshe Zadka (Palo Alto Networks) at Conf42 Python 2022 on small Python sidecars for readiness, metrics and scheduled jobs in Kubernetes pods
+- [Shrink the pandas DataFrame before you rent a bigger machine](https://www.conf42.com/blog/python2022/pandas-memory-tricks-before-buying-ram.md) (Conf42 Python 2022): Marco Carranza (Teamcore Tech) at Conf42 Python 2022 on pandas memory tricks, then Vaex, Modin and PySpark as data outgrows one machine
+- [Kubernetes is an API to compute, and OpenShift ships the rest](https://www.conf42.com/blog/python2022/openshift-from-git-repo-to-live-route.md) (Conf42 Python 2022): JJ Asghar (IBM) at Conf42 Python 2022 on taking a tiny Flask app from a GitHub repo to a live OpenShift route with webhook-driven rebuilds
+
+## November 2026
 - [Minimum viable security is five jobs in your CI pipeline](https://www.conf42.com/blog/python2022/minimum-viable-security-in-ci.md) (Conf42 Python 2022): David Melamed (Jit) at Conf42 Python 2022 on minimum viable security, wiring Bandit, Gitleaks, Safety, ZAP and an MFA check into GitHub Actions
+
+## December 2026
+- [Malicious packages have authors, so hunt them like attackers](https://www.conf42.com/blog/python2022/malicious-packages-are-attackers-not-bugs.md) (Conf42 Python 2022): Tzachi Zornstain (Checkmarx) at Conf42 Python 2022 on why malicious open-source packages need threat hunting, not patch management
+- [Imposter syndrome never leaves, so learn to read it as a signal](https://www.conf42.com/blog/python2022/imposter-syndrome-is-a-signal.md) (Conf42 Python 2022): Mihailo Joksimovic (JAGGAER) at Conf42 Python 2022 on why imposter syndrome can't be beaten, only fought, and six tools for doing it
+- [Run a Flask app inside Google Colab and share it through ngrok](https://www.conf42.com/blog/python2022/flask-in-colab-public-via-ngrok.md) (Conf42 Python 2022): Shweta Mishra (Tata Consultancy Services) at Conf42 Python 2022 on serving a Flask app from Google Colab with a public ngrok URL, no local setup
+- [Stop picking the best forecaster and let a network blend them](https://www.conf42.com/blog/python2022/ensembling-forecasters-beats-picking-one.md) (Conf42 Python 2022): Pawel Skrzypek (Omphalos Fund) and Anna Warno (7bulls.com) at Conf42 Python 2022 on ensembling time series forecasters, up to a neural ensembler
+- [Your Python profile is lying by omission, and eBPF fills in the C](https://www.conf42.com/blog/python2022/ebpf-profiler-sees-native-python-frames.md) (Conf42 Python 2022): Yonatan Goldschmidt (Granulate) at Conf42 Python 2022 on PyPerf, an eBPF profiler that samples every Python process plus native and kernel stacks
+- [Stop tracking ML experiments in a spreadsheet, let DVC bundle them](https://www.conf42.com/blog/python2022/dvc-experiments-beat-the-spreadsheet.md) (Conf42 Python 2022): Milecia McGregor (Iterative) at Conf42 Python 2022 on DVC experiments that snapshot code, data and hyperparameters so any model can be rebuilt exactly
+- [Dev containers turned a failed hackathon into 3-hour onboarding](https://www.conf42.com/blog/python2022/dev-containers-onboarding-in-hours.md) (Conf42 Python 2022): Yshay Yaacobi (Livecycle) at Conf42 Python 2022 on dev containers, SOPS, Tilt and k3d for repos that build and run on day one
+
+## November 2026
 - [Python decorators are the foil, your function is the chocolate](https://www.conf42.com/blog/python2022/decorators-wrap-callables-around-callables.md) (Conf42 Python 2022): Andrew Knight (Applitools) at Conf42 Python 2022 on how Python decorators work, how to write and test them, and when not to use them
+
+## December 2026
+- [Python is secure by design, its third-party packages are not](https://www.conf42.com/blog/python2022/bandit-safety-semgrep-for-python-packages.md) (Conf42 Python 2022): Gajendra Deshpande (Eyesec Cyber Security Solutions) at Conf42 Python 2022 on scanning Python code and dependencies with Bandit, Safety and Semgrep
+- [Your APM says what broke, not which line, so ask the server](https://www.conf42.com/blog/python2022/apm-says-what-broke-not-why.md) (Conf42 Python 2022): Shai Almog (Lightrun) at Conf42 Python 2022 on continuous observability, adding logs, snapshots and metrics to running production code
+
+## November 2026
 - [Security automation starts with knowing how you would attack yourself](https://www.conf42.com/blog/python2022/python-scripts-for-cloud-security.md) (Conf42 Python 2022): Joshua Arvin Lat (NuWorks Interactive Labs) at Conf42 Python 2022 on pragmatic cloud security automation with Python, boto3 and CloudFormation
 - [To learn like a child, get good at falling down](https://www.conf42.com/blog/python2022/fall-down-play-and-stay-curious.md) (Conf42 Python 2022): Rain Leander (Cockroach Labs) at Conf42 Python 2022 on regressing to a child's mindset of falling, bravery, play and curiosity to grow as an engineer
 - [Your data project needs a five-person sprint, not more data](https://www.conf42.com/blog/python2022/data-projects-need-a-sprint-not-more-data.md) (Conf42 Python 2022): Aman Sharma (Twimbit) at Conf42 Python 2022 on why data projects stall and a four-step sprint, plus diagrams, no-code tools and dashboards, to get insights out
 
 ## January 2022
-- [Our very first 2022 event!](https://www.conf42.com/blog/2022-01-26-our-very-first-2022-event.md): You just can’t miss it!
-- [Microsoft loves Conf42 Python!](https://www.conf42.com/blog/2022-01-25-microsoft-loves-conf42-python.md): Join us online on January 27th, 2022!
 - [Excited to see you in 2022!](https://www.conf42.com/blog/2022-01-01-happy-new-year.md): Happy New Year to all of our favourite tech geeks!
 
 ## November 2026
 - [The Twitch leak shows nobody cares about your servers, only what they can reach](https://www.conf42.com/blog/devsecops2021/twitch-breach-blast-radius-segment-access.md) (Conf42 DevSecOps 2021): Josh Stella (Fugue) at Conf42 DevSecOps 2021 uses the 2021 Twitch leak to show cloud breach damage is set by IAM segmentation, not by how attackers got in
 - [One Kubernetes policy, written twice - OPA in CI and in the cluster](https://www.conf42.com/blog/devsecops2021/kubernetes-policies-opa-conftest-gatekeeper.md) (Conf42 DevSecOps 2021): Noaa Barki and Shimon Tolts (Datree) at Conf42 DevSecOps 2021 on centralized Kubernetes policy with OPA, Conftest in CI and Gatekeeper at admission
 - [Terraform builds the Lego pieces, Environment as Code builds the toy](https://www.conf42.com/blog/devsecops2021/environment-as-code-above-terraform-runs.md) (Conf42 DevSecOps 2021): Adarsh Shah (CompuZest) at Conf42 DevSecOps 2021 on why scaling IaC breaks down and Environment as Code, a control plane over many Terraform runs
+
+## December 2026
+- [Conf42 DevSecOps 2021 - security moves into the pull request](https://www.conf42.com/blog/devsecops2021/conf42-devsecops-2021-roundup.md) (Conf42 DevSecOps 2021): Conf42 DevSecOps 2021 roundup - the first edition, on scanning code and containers, policy as code, IaC done safely, secrets, and governance teams can live with
+
+## November 2026
 - [No changes outside code, no tickets - Terraform your Okta for SOC 2](https://www.conf42.com/blog/devsecops2021/terraform-okta-instead-of-jira-tickets.md) (Conf42 DevSecOps 2021): Travis Gary (Teleport) at Conf42 DevSecOps 2021 on passing SOC 2 audits with Terraform and pull requests instead of Jira tickets, down to Okta access
+
+## December 2026
+- [The startup security team is you, so let the pipeline do the nagging](https://www.conf42.com/blog/devsecops2021/solo-devops-startup-cloud-security.md) (Conf42 DevSecOps 2021): Ryder Damen (Indeni Cloudrail) at Conf42 DevSecOps 2021 on securing a startup cloud alone with pipeline scanners, CSPM, IaC and SOC 2 tools
+
+## November 2026
 - [kubectl dry-run client mode needs your cluster anyway, so use kubeconform](https://www.conf42.com/blog/devsecops2021/kubeconform-beats-kubectl-dry-run-client.md) (Conf42 DevSecOps 2021): Eyar Zilberman (Datree) at Conf42 DevSecOps 2021 on Kubernetes schema validation, kubectl dry-run modes, kubeval vs kubeconform and filling the gaps
+
+## December 2026
+- [If you can't manufacture an IoT device securely, it isn't secure](https://www.conf42.com/blog/devsecops2021/iot-security-starts-at-the-factory.md) (Conf42 DevSecOps 2021): Jonathan Williams (Twilio IoT) at Conf42 DevSecOps 2021 on threat models, secure boot and secure factory provisioning as day-one IoT design
+- [DevOps was never just automation, and cloud engineering says so again](https://www.conf42.com/blog/devsecops2021/devops-was-never-just-automation.md) (Conf42 DevSecOps 2021): Matty Stratton (Pulumi) at Conf42 DevSecOps 2021 on cloud engineering as DevOps' CALMS principles applied to build, deploy and manage
+
+## November 2026
 - [Cloud Custodian turns cloud compliance into YAML instead of glue functions](https://www.conf42.com/blog/devsecops2021/cloud-custodian-yaml-instead-of-glue-functions.md) (Conf42 DevSecOps 2021): Ismael Hommani and Tanguy Combe (WeScale) at Conf42 DevSecOps 2021 on policy as code with Cloud Custodian across AWS, Azure and GCP, with a live GCP demo
+
+## December 2026
+- [A bank's security pipeline that every release must pass and no team can edit](https://www.conf42.com/blog/devsecops2021/bank-security-pipeline-nobody-can-bypass.md) (Conf42 DevSecOps 2021): Manuel Schuller at Conf42 DevSecOps 2021 on a shared security pipeline that gates every bank release and an immutable bill of materials
+
+## November 2026
 - [Every place you can hide a secret, and how each one leaks](https://www.conf42.com/blog/devsecops2021/wrongsecrets-every-place-secrets-leak.md) (Conf42 DevSecOps 2021): Jeroen Willemsen (Xebia) at Conf42 DevSecOps 2021 on why no single secrets store is enough, from hard-coded strings to Vault, AWS and Terraform state
 
 ## December 2026
@@ -3173,11 +3239,6 @@
 ## November 2026
 - [Most of your app is other people's code - a first SCA talk](https://www.conf42.com/blog/devsecops2021/sca-101-know-whats-inside-your-apps.md) (Conf42 DevSecOps 2021): Magno Logan (Trend Micro) at Conf42 DevSecOps 2021 on software composition analysis, SBOMs and why open source dependencies are your biggest attack surface
 - [Form3 moved code scanning out of 500 repos and into one place](https://www.conf42.com/blog/devsecops2021/form3-code-insight-central-scanning-every-repo.md) (Conf42 DevSecOps 2021): Adelina Simion and Ross McFarlane (Form3) at Conf42 DevSecOps 2021 on Code Insight, a central GitHub app that scans every PR and every repo nightly
-
-## December 2021
-- [DevSecOps event gift - wrapped for you!](https://www.conf42.com/blog/2021-12-01-christmas-is-coming.md): Only one day away.
-
-## November 2026
 - [WebAssembly is JavaScript's helper, not its replacement](https://www.conf42.com/blog/js2021/webassembly-ports-cpp-and-go-to-browser.md) (Conf42 JavaScript 2021): Tamas Piros (Cloudinary) at Conf42 JavaScript 2021 on using WebAssembly next to JavaScript, porting a C++ image tool and a Go analyser to the browser
 - [TypeScript strict true is a start, not the whole rulebook](https://www.conf42.com/blog/js2021/typescript-strict-true-is-not-everything.md) (Conf42 JavaScript 2021): Daniel Danielecki (Capgemini) at Conf42 JavaScript 2021 on what each TypeScript strict compiler option catches, and what strict mode still leaves off
 - [Try the framework before you install a state library](https://www.conf42.com/blog/js2021/try-the-framework-before-a-state-library.md) (Conf42 JavaScript 2021): Joshua Arvin Lat (NuWorks Interactive Labs) at Conf42 JavaScript 2021 on when React, Angular and Vue.js apps really need Redux, NgRx or Vuex.

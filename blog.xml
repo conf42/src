@@ -927,6 +927,50 @@
 &lt;p&gt;&lt;a href="https://youtu.be/H4ZqAkOfTcw"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
+<title>Chaos on serverless means breaking config and code, not hosts</title>
+<link href="https://www.conf42.com/blog/ce2022/serverless-chaos-with-fis-and-failure-lambda"/>
+<id>https://www.conf42.com/blog/ce2022/serverless-chaos-with-fis-and-failure-lambda</id>
+<published>2026-12-22T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<summary>Gunnar Grosch (AWS) at Conf42 Chaos Engineering 2022 on serverless chaos via config and code faults, with AWS FIS as the stop button</summary>
+<content type="html">&lt;p&gt;You can't SSH into a Lambda function to kill a process, so how do you run chaos experiments on it? At Conf42 Chaos Engineering 2022, Gunnar Grosch, Senior Developer Advocate at AWS, answers with two live demos: break the configuration around your functions and break the code inside them, and let AWS Fault Injection Simulator (FIS) roll everything back when an alarm fires.&lt;/p&gt;
+&lt;p&gt;The method stays the same as on servers. Gunnar Grosch said at Conf42 Chaos Engineering 2022 that "the chaos engineering part is the same no matter if it's serverless or if it's say, server full". What changes is where you're allowed to put your hands.&lt;/p&gt;
+&lt;h2&gt;What do you lose when there's no server?&lt;/h2&gt;
+&lt;p&gt;Serverless removes the undifferentiated heavy lifting of running servers, and with it your access to the environment. On EC2 or containers, environment manipulation (stressing CPU, killing processes) is often where teams start. On Lambda, DynamoDB, API Gateway, S3, SQS and SNS that door is closed.&lt;/p&gt;
+&lt;p&gt;That leaves three fault-injection techniques:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Configuration manipulation&lt;/strong&gt;: throttling, concurrency limits, denying access with IAM or resource policies, VPC attachments, CORS mistakes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Network manipulation&lt;/strong&gt;: packet loss, bandwidth limits, latency, blocked connectivity via security groups, NACLs, network firewalls, HTTP proxies or NAT instances.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Code manipulation&lt;/strong&gt;: different API responses, disk exhaustion, corrupted messages, injected latency.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The hypotheses come from a list of serverless weak spots he walks through: error handling (are your dead-letter queues actually catching anything?), timeout values that are only right in steady state, events and messages that go missing when something fails, and third-party dependencies you simply trust to be there.&lt;/p&gt;
+&lt;h2&gt;Latency is the Swiss Army knife&lt;/h2&gt;
+&lt;p&gt;His favourite single experiment is adding latency to a function. One fault simulates several failures at once: slow runtime or code, slow upstream and downstream integrations, timeouts that are set too tight, and cold starts.&lt;/p&gt;
+&lt;h2&gt;Demo one: set Lambda concurrency to zero, then undo it&lt;/h2&gt;
+&lt;p&gt;The example app is deliberately plain: API Gateway in front of a Lambda reading from DynamoDB, plus an SQS queue drained by another Lambda into a DynamoDB table. The questions: what if SQS can't invoke the function because it's throttled, what if that invocation stops entirely, what if the function loses its DynamoDB permissions?&lt;/p&gt;
+&lt;p&gt;You could flip reserved concurrency to zero in the console and remember to flip it back. Instead he runs an FIS experiment template that uses the SSM start-automation-execution action. An SSM document sets the function's concurrency to zero, sleeps, then rolls back. In the demo the function shows as throttled for a one-minute experiment, then returns to its original setting without anyone touching it.&lt;/p&gt;
+&lt;p&gt;The point of using a managed service rather than CLI commands is the safeguards. He describes them as a blast-radius guard, saying "they act as this automated stop button".&lt;/p&gt;
+&lt;h2&gt;Demo two: failure-lambda behind a parameter&lt;/h2&gt;
+&lt;p&gt;For code faults he shows failure-lambda, an npm package for Node.js functions (there is chaos-lambda for Python). You install it, import it, and wrap your handler. Its behaviour lives in a JSON parameter in Parameter Store or AWS AppConfig: enabled or not, a failure mode, a rate, and mode-specific settings.&lt;/p&gt;
+&lt;p&gt;On a small demo site with three identical functions loading images from DynamoDB, normal invocations take roughly 150 to 200 milliseconds. He then turns on:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;latency&lt;/strong&gt; between 100 and 400 milliseconds on function one, which visibly slows down next to the other two;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;status code&lt;/strong&gt; 404 at a rate of 0.5 on function two, so about half the requests fail to load a new image;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;deny list&lt;/strong&gt; for S3 and DynamoDB on function three, which then stops loading images entirely.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Doing that by editing parameters by hand is, as he admits, very manual. So he moves it into FIS too: one route is an SSM document that writes a new parameter value and a rollback value, the other was an experimental put-parameter action AWS was trying out at the time. Finally he adds a CloudWatch alarm as the stop condition, forces the alarm state from the CLI, and FIS halts the experiment and restores the parameter on its own. That last trick, testing the stop button by pressing it on purpose, is worth stealing.&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Teams running Lambda-heavy, event-driven systems who have read the chaos engineering principles and wondered how any of it applies without hosts. It's a practical, demo-driven half hour, and it is AWS-specific: FIS, SSM, Parameter Store and CloudWatch all appear by name.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Samuel Baruffi on &lt;a href="https://www.conf42.com/Chaos_Engineering_2023_Samuel_Baruffi_cloud_aws_fault_injection_simulator_fis"&gt;AWS Fault Injection Simulator&lt;/a&gt; at Conf42 Chaos Engineering 2023.&lt;/li&gt;
+&lt;li&gt;Gunnar Grosch returns with &lt;a href="https://www.conf42.com/Chaos_Engineering_2024_Gunnar_Grosch_hypothesis_development_resilience_modeling"&gt;hypothesis development and resilience modeling&lt;/a&gt; at Conf42 Chaos Engineering 2024.&lt;/li&gt;
+&lt;li&gt;Sakshyam Shah on &lt;a href="https://www.conf42.com/Chaos_Engineering_2022_Sakshyam_Shah_steady_states_developing_hypotheses"&gt;steady states and developing hypotheses&lt;/a&gt;, from the same event.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Chaos_Engineering_2022_Gunnar_Grosch_serverless_aws_fault_injection_simulator"&gt;Watch Gunnar Grosch's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/xNhWZkBslUQ"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
 <title>Distributed sagas bolted onto Istio, without redeploying the app</title>
 <link href="https://www.conf42.com/blog/ce2022/sagas-istio-envoy-filter-no-redeploy"/>
 <id>https://www.conf42.com/blog/ce2022/sagas-istio-envoy-filter-no-redeploy</id>
@@ -992,6 +1036,45 @@
 &lt;p&gt;&lt;a href="https://youtu.be/ELSwfpQ6o48"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
+<title>Chaos testing without observability is just chaos</title>
+<link href="https://www.conf42.com/blog/ce2022/observability-before-you-break-things"/>
+<id>https://www.conf42.com/blog/ce2022/observability-before-you-break-things</id>
+<published>2026-12-22T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<summary>Narmatha Bala (Microsoft CSE) at Conf42 Chaos Engineering 2022 on golden signals, SLOs and alerts that make chaos tests readable</summary>
+<content type="html">&lt;p&gt;Breaking a system on purpose only teaches you something if you can see what broke. That's the whole argument of Narmatha Bala, Senior Software Engineering Manager at Microsoft CSE, at Conf42 Chaos Engineering 2022: before you inject a single fault, know what normal looks like, which signals will move, and who gets paged when they do.&lt;/p&gt;
+&lt;p&gt;Narmatha Bala said at Conf42 Chaos Engineering 2022 that "chaos engineering without doing observability will just lead to chaos". Her talk is a compact checklist for avoiding that, drawn from her work running the observability chapter of the CSE Engineering Playbook.&lt;/p&gt;
+&lt;h2&gt;What does "normal" look like?&lt;/h2&gt;
+&lt;p&gt;Chaos experiments start from a steady state and a hypothesis, then measure the deviation. Her definition of observability fits that loop neatly: the ability to answer new questions with existing data. To describe normal she uses three groups of attributes:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Service health&lt;/strong&gt;: is the API answering 200 OK?&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Resource health&lt;/strong&gt;: CPU, memory, disk I/O under stress.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Business transaction KPIs&lt;/strong&gt;: logins per second, searches per second, whatever the business actually counts.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;None of these helps much on its own. They become useful when they land on a dashboard built for a specific stakeholder. An SRE running a chaos test needs a different view from everyone else, and throwing every metric onto one combined dashboard serves nobody. Alerts, in her framing, are the end result of a dashboard.&lt;/p&gt;
+&lt;h2&gt;The golden signals, with numbers attached&lt;/h2&gt;
+&lt;p&gt;To decide what to measure she reaches for Google SRE's four golden signals: traffic, latency, errors and saturation. Her worked example sets a baseline of roughly 200 requests per second, 500 milliseconds per request, zero errors, CPU under 20% and memory under 50%. Then the chaos test pushes traffic to 500 or 600 requests per second, and you watch how latency drifts, whether timeouts start appearing, and which resources saturate first.&lt;/p&gt;
+&lt;h2&gt;Logs that don't talk to each other aren't observability&lt;/h2&gt;
+&lt;p&gt;The most relatable part is a story from earlier in her career. The team had logs and alerts in place and felt confident, until production troubleshooting showed the logs were atomic: no correlation between components, no context, so finding the cause took far too long.&lt;/p&gt;
+&lt;p&gt;An actionable failure, as she defines it, is one where the time from spotting a problem to recovering from it is minimal. That takes logs with enough runtime context to point at the problem area, correlation of cause and effect across components, and ingestion plus analytics engines that can actually crunch the volume. Logging everything isn't the same as being able to read it.&lt;/p&gt;
+&lt;h2&gt;Use SLOs to decide when chaos is allowed&lt;/h2&gt;
+&lt;p&gt;She runs through the SLA, SLO and error budget basics with a mapping provider and a ride-sharing app: the SLA promises maps available 99.99% of the time and two weeks' notice before API changes, the SLOs are what the provider's team must hit to keep that promise, and the error budget at 99.99% works out to about 52 minutes a year.&lt;/p&gt;
+&lt;p&gt;The chaos-specific twist is how SLOs shape the experiment. Before testing, they tell you which failures are critical for users (is a little buffering on a streaming service an incident, or does it fix itself?). During testing, they tell you when not to inject: if user experience is already deteriorating, adding more uncertainty is the wrong move. And with live feedback from the golden signals you can decide whether to turn the traffic up or back off.&lt;/p&gt;
+&lt;h2&gt;Treat each chaos run as an audit of your alerts&lt;/h2&gt;
+&lt;p&gt;A chaos test is also a rehearsal for your alerting. While the system degrades, she suggests asking: which alarms are missing, are they measuring causes or only symptoms, are the thresholds right, and does each alert reach the team that owns the fix? A threshold set too low brings alert fatigue, and people stop reacting to pages. Better to discover that during a planned experiment than at 3am.&lt;/p&gt;
+&lt;p&gt;Her closing advice: start small with the auto-instrumentation your tooling already gives you, correlate distributed logs and traces, iterate on instrumentation as you find gaps, and celebrate the learnings when something turns out not to work.&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;Intermediate practitioners whose chaos experiments produce more confusion than insight. It's a short, principles-level talk with no tool demos, and a good companion to anything more hands-on.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Ayelet Sachto on &lt;a href="https://www.conf42.com/Chaos_Engineering_2022_Ayelet_Sachto_reliable_systems_minimize_incidents_impact"&gt;minimizing incident impact&lt;/a&gt;, from the same event.&lt;/li&gt;
+&lt;li&gt;Vishnu Vardhan Chikoti on &lt;a href="https://www.conf42.com/Chaos_Engineering_2022_Vishnu_Vardhan_Chikoti_utilising_results_from_chaos_experiments"&gt;using the results of chaos experiments&lt;/a&gt; at Conf42 Chaos Engineering 2022.&lt;/li&gt;
+&lt;li&gt;Quintessence Anx on &lt;a href="https://www.conf42.com/Chaos_Engineering_2021_Quintessence_Anx_monitoring_sensory_friendly"&gt;sensory-friendly monitoring&lt;/a&gt; at Conf42 Chaos Engineering 2021.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Chaos_Engineering_2022_Narmatha_Bala_observability_confidence_observability_practices"&gt;Watch Narmatha Bala's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/KEP0VZUhQ40"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
 <title>One git tag decides the account, region and Terraform state</title>
 <link href="https://www.conf42.com/blog/ce2022/multi-region-terraform-git-tag-pipelines"/>
 <id>https://www.conf42.com/blog/ce2022/multi-region-terraform-git-tag-pipelines</id>
@@ -1034,6 +1117,44 @@
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://www.conf42.com/Chaos_Engineering_2022_Lerna_Ekmekcioglu_Jack_Iu_multi_region_terraform_deployments_with_terraform_b"&gt;Watch Lerna Ekmekcioglu and Jack Iu's talk&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://youtu.be/l3gvFLi-4FA"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Once a human is paged, the outage lasts at least 20 minutes</title>
+<link href="https://www.conf42.com/blog/ce2022/minimize-incident-impact-ttd-ttr-tbf"/>
+<id>https://www.conf42.com/blog/ce2022/minimize-incident-impact-ttd-ttr-tbf</id>
+<published>2026-12-22T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<summary>Ayelet Sachto (Google) at Conf42 Chaos Engineering 2022 on cutting incident impact by shrinking time to detect, time to repair and failure frequency</summary>
+<content type="html">&lt;p&gt;Failures will happen, so the useful question is how much they hurt. At Conf42 Chaos Engineering 2022, Ayelet Sachto, Strategic Cloud Engineer at Google (and at the time an SRE on GKE SRE in London), splits the painful window into three parts you can attack separately: time to detect, time to repair, and time between failures.&lt;/p&gt;
+&lt;p&gt;Her most quotable number comes from Google's own experience. Ayelet Sachto said at Conf42 Chaos Engineering 2022 that "once a human is involved, the outage will be at least 20 to 30 minutes", which is the case for automation and self-healing in one sentence.&lt;/p&gt;
+&lt;h2&gt;What counts as an incident?&lt;/h2&gt;
+&lt;p&gt;She starts with definitions, briefly. An incident is an issue escalated because it's too big to handle alone and needs an immediate, organised response; not every page becomes one. Then the vocabulary: SLIs tell you how the service is doing right now, SLOs set a target over a window, SLAs say what you'll do (a refund, say) if you miss it, so SLOs must be stricter than SLAs. User happiness is measured per user journey, and the ones that matter most are critical user journeys.&lt;/p&gt;
+&lt;h2&gt;Time to detect: alert on what users feel&lt;/h2&gt;
+&lt;p&gt;Time to detect (TTD) runs from the moment an outage starts to the moment a human is notified. Her levers:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Align SLIs as closely as possible with what users expect, whether those users are people or other services, and review them periodically.&lt;/li&gt;
+&lt;li&gt;Align alerts with SLOs.&lt;/li&gt;
+&lt;li&gt;Pick the measurement strategy that fits the data: streams, logs or batch processing.&lt;/li&gt;
+&lt;li&gt;Balance speed against noise. Alerting too fast causes alert fatigue, alerting too slowly hurts customers.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Noisy and non-actionable alerts are, she says, the complaints Google hears most often from operations, DevOps and SRE teams alike. Only page on things that need immediate action, send them only to the owners, and route the rest to the right place: a ticket, a dashboard, or a metric you pull when debugging.&lt;/p&gt;
+&lt;h2&gt;Time to repair means mitigate, not fix&lt;/h2&gt;
+&lt;p&gt;Time to repair (TTR) runs from the alert to mitigation, and she stresses that word. It's not the time to land a code fix; it's the time to stop the customer impact, for example by shifting traffic to another region.&lt;/p&gt;
+&lt;p&gt;This part is mostly human. Unprepared on-callers mean longer repairs, so train them: disaster recovery testing, shadowing, Wheel of Misfortune exercises. Use a clear incident process; Google's IMAG protocol is based on the Incident Command System used by firefighters and medics, with defined roles, tasks and communication channels. Write playbooks, start simple, and let new joiners update them during onboarding (see it, fix it). Watch shift load, because exhausted responders repair slowly. And build dashboards per audience: a manager's SLO view is not a troubleshooting dashboard.&lt;/p&gt;
+&lt;h2&gt;Time between failures: ship smaller, break on purpose&lt;/h2&gt;
+&lt;p&gt;Time between failures runs from the end of one outage to the start of the next. Beyond fixing what risk analysis turns up, she recommends avoiding global changes, using progressive and canary rollouts over hours, days or weeks, wiring automated testing and automatic rollback into CI/CD, building in redundancy and graceful degradation, and practising chaos engineering and automated disaster recovery tests to find issues before they find you.&lt;/p&gt;
+&lt;h2&gt;Let the postmortems choose your priorities&lt;/h2&gt;
+&lt;p&gt;The last tool is the blameless postmortem: assume good intentions and fix the system that allowed the incident, not the people. Her practical tip goes further: once you have a critical mass of postmortems, mine them for patterns and let them decide where to invest. She encourages customers to keep a shared repository and share it broadly across internal teams.&lt;/p&gt;
+&lt;h2&gt;Who should watch&lt;/h2&gt;
+&lt;p&gt;On-call engineers and team leads who want a structured way to argue for investment in alerting, training or rollout tooling. It's a well-organised overview rather than a deep technical talk, and it comes with a curated list of Google SRE resources.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Paul Marsicovetere on &lt;a href="https://www.conf42.com/Chaos_Engineering_2022_Paul_Marsicovetere_optimizing_incident_response"&gt;optimizing incident response&lt;/a&gt;, from the same event.&lt;/li&gt;
+&lt;li&gt;Julie Gunderson on &lt;a href="https://www.conf42.com/Chaos_Engineering_2021_Julie_Gunderson_postmortem_continuous_learning_blameless_culture"&gt;postmortems, continuous learning and blameless culture&lt;/a&gt; at Conf42 Chaos Engineering 2021.&lt;/li&gt;
+&lt;li&gt;Ramon Medrano Llamas on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Ramon_Medrano_Llamas_postmortem_culture_google"&gt;postmortem culture at Google&lt;/a&gt; at Conf42 SRE 2022.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Chaos_Engineering_2022_Ayelet_Sachto_reliable_systems_minimize_incidents_impact"&gt;Watch Ayelet Sachto's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/u24KSshT2js"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
 <title>Make the chaos experiment the gate before production</title>
@@ -1322,6 +1443,86 @@
 &lt;p&gt;The full lineup is on the &lt;a href="https://www.conf42.com/mobile2022"&gt;Conf42 Mobile 2022 page&lt;/a&gt;. Three weeks later the series moved to breaking things on purpose at &lt;a href="https://www.conf42.com/ce2022"&gt;Conf42 Chaos Engineering 2022&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
+<title>Migrating a seven-year-old Android app to Compose, one screen at a time</title>
+<link href="https://www.conf42.com/blog/mobile2022/xml-to-compose-one-screen-at-a-time"/>
+<id>https://www.conf42.com/blog/mobile2022/xml-to-compose-one-screen-at-a-time</id>
+<published>2026-12-22T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<summary>Ahmed Tikiwa (Luno) at Conf42 Mobile 2022 on moving an XML app to Jetpack Compose screen by screen with ComposeView, state hoisting and lazy lists</summary>
+<content type="html">&lt;p&gt;You do not have to rewrite an Android app to get it onto Jetpack Compose. At Conf42 Mobile 2022, Ahmed Tikiwa, Senior Software Engineer (Android) at Luno, showed how he moved Up Next TV Series Manager, a side project in production on Google Play since 2015, from XML layouts to Compose one screen at a time, keeping fragments and Jetpack Navigation in place until the very end.&lt;/p&gt;
+&lt;p&gt;It is a practitioner's migration log, with the code for every screen and the gotchas he hit along the way.&lt;/p&gt;
+&lt;h2&gt;Why bother leaving XML?&lt;/h2&gt;
+&lt;p&gt;Tikiwa's case against the imperative approach is the familiar one: an XML tree of widgets, &lt;code&gt;findViewById&lt;/code&gt; to walk it, and manual &lt;code&gt;setText&lt;/code&gt; calls to keep it in sync with state. Set a value on a node that has already been removed and you get an exception; the more views, the more maintenance. Compose replaces that with Kotlin functions that describe the UI for a given state. He quotes Monzo on how much easier code is to trace when it all lives in Kotlin, often in one file, and Twitter on collapsing a theming layer spread over several XML files into one Kotlin file.&lt;/p&gt;
+&lt;p&gt;He also admits he put off learning it. When he did, it was the official Compose pathway on the Android Developers site (quiz and badge included) plus two Udemy courses, because he learns visually.&lt;/p&gt;
+&lt;h2&gt;Which migration strategy?&lt;/h2&gt;
+&lt;p&gt;The Android docs offer two: bottom-up (buttons and text views first, then their parents) and top-down (fragments and containers first, then the small pieces). Interoperability is what makes either possible: Compose code can sit next to XML, because Google knows a full overhaul is expensive.&lt;/p&gt;
+&lt;p&gt;Tikiwa went screen by screen. In each fragment's layout he deleted everything (TextViews, RecyclerViews, a NestedScrollView, the ConstraintLayout, a LinearProgressIndicator) and left a single &lt;code&gt;ComposeView&lt;/code&gt; as the container. The fragment references it through data binding and calls &lt;code&gt;setContent&lt;/code&gt;. Once navigation moves to Compose Navigation, the fragments and the ComposeViews go away.&lt;/p&gt;
+&lt;h2&gt;What broke?&lt;/h2&gt;
+&lt;p&gt;Composition disposal. By default, Compose disposes of the composition when the view detaches from the window, and inside a fragment that is not what you want. Ahmed Tikiwa said at Conf42 Mobile 2022: "without adding this set view composition strategy, my app actually crashed." The fix is &lt;code&gt;setViewCompositionStrategy&lt;/code&gt; with &lt;code&gt;DisposeOnViewTreeLifecycleDestroyed&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Theming was the other bridge. Wrapping each screen in &lt;code&gt;MdcTheme&lt;/code&gt; from the Material theme adapter reads the existing XML theme and maps it onto Compose's Material theme, so migrated and unmigrated screens look the same. Once everything is Compose, he can write his own theme files and drop the adapter.&lt;/p&gt;
+&lt;h2&gt;What does a migrated screen look like?&lt;/h2&gt;
+&lt;p&gt;The search screen is the worked example. &lt;code&gt;SearchScreen&lt;/code&gt; gets its ViewModel through &lt;code&gt;hiltViewModel()&lt;/code&gt;, turns the ViewModel's LiveData into state with &lt;code&gt;observeAsState&lt;/code&gt;, and lays out a full-screen &lt;code&gt;Surface&lt;/code&gt; with a &lt;code&gt;Column&lt;/code&gt;. A &lt;code&gt;Box&lt;/code&gt;, Compose's FrameLayout, stacks the progress indicator on top of the results so the list does not jump when loading finishes.&lt;/p&gt;
+&lt;p&gt;The core concept is state hoisting: keep composables as stateless as possible and push state up to the caller. His rule of thumb is that state comes down and events go up. &lt;code&gt;SearchArea&lt;/code&gt; takes the results plus two callbacks, &lt;code&gt;onTextSubmit&lt;/code&gt; and &lt;code&gt;onResultClick&lt;/code&gt;, and &lt;code&gt;SearchScreen&lt;/code&gt; decides what they mean: tell the ViewModel about the query, or call the NavController to open show details. The query itself lives in &lt;code&gt;rememberSaveable&lt;/code&gt;, so it survives process recreation.&lt;/p&gt;
+&lt;p&gt;The RecyclerView, adapter, view holder and item layout all disappear in favour of &lt;code&gt;LazyColumn&lt;/code&gt;. The dashboard reuses one &lt;code&gt;ShowsRow&lt;/code&gt; composable built on &lt;code&gt;LazyRow&lt;/code&gt; for yesterday, today and tomorrow's schedule. The Trakt favourites screen uses &lt;code&gt;LazyVerticalGrid&lt;/code&gt;. Small reusable pieces such as a &lt;code&gt;SectionHeadingText&lt;/code&gt; keep headings consistent across the app.&lt;/p&gt;
+&lt;h2&gt;What is left?&lt;/h2&gt;
+&lt;p&gt;His to-do list is honest: the toolbar and bottom app bar, Compose Navigation with &lt;code&gt;Scaffold&lt;/code&gt; instead of &lt;code&gt;Surface&lt;/code&gt;, replacing &lt;code&gt;observeAsState&lt;/code&gt; with mutable state, animations, and tests for the composables. The app is now open source, with the migration on a feature branch. His advice is to go step by step: early composables feel like a lot of code, but once they are reusable, the next screen goes much faster.&lt;/p&gt;
+&lt;h2&gt;Who should watch?&lt;/h2&gt;
+&lt;p&gt;Android developers with a large XML codebase who want to start on Compose without a big-bang rewrite. If you already write Compose daily, the ComposeView and theme adapter sections are still a useful checklist for the legacy corners.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Nav Singh on &lt;a href="https://www.conf42.com/Mobile_2022_Nav_Singh_accessibility__android"&gt;accessibility in Android&lt;/a&gt;, including Compose semantics, also at Conf42 Mobile 2022.&lt;/li&gt;
+&lt;li&gt;Abhishek Doshi on &lt;a href="https://www.conf42.com/Mobile_2022_Abhishek_Doshi_Manage_blocks_of_your_app_bloc__flutter"&gt;managing app state with BLoC in Flutter&lt;/a&gt;, the same declarative ideas on another toolkit.&lt;/li&gt;
+&lt;li&gt;Nicola Zaghini on &lt;a href="https://www.conf42.com/Mobile_2022_Nicola_Zaghini_dreaming_reactnative_crossplatform"&gt;React Native and cross-platform&lt;/a&gt; at Conf42 Mobile 2022.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Mobile_2022_Ahmed_Tikiwa_xml_transforming_large_app_jetpack_compose"&gt;Watch Ahmed Tikiwa's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/EF317oTdrnM"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Your loading screen is already a state machine, so write it like one</title>
+<link href="https://www.conf42.com/blog/mobile2022/swift-state-machines-enum-plus-wrapper"/>
+<id>https://www.conf42.com/blog/mobile2022/swift-state-machines-enum-plus-wrapper</id>
+<published>2026-12-22T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<summary>Frank Courville (School of Swift) at Conf42 Mobile 2022 on turning state diagrams into Swift enums, wrapper classes and composable child state machines</summary>
+<content type="html">&lt;p&gt;Every iOS app has a screen that loads remote content, fails, retries, comes back empty and finally shows data, and almost none of them call it what it is: a state machine. At Conf42 Mobile 2022, Frank Courville, Chief Instructor and Content Director at School of Swift, showed how to draw that state diagram and translate it into Swift with two pieces, a state definition enum and a wrapper class, and then how to keep big state machines manageable by nesting smaller ones.&lt;/p&gt;
+&lt;p&gt;It is a clear, code-first talk with a sample project behind it.&lt;/p&gt;
+&lt;h2&gt;What is wrong with coordinators?&lt;/h2&gt;
+&lt;p&gt;Courville opens with the coordinator pattern in UIKit, popularised by Soroush Khanlou back in the Objective-C days, and still his go-to pattern. Its weak spots: nothing in a coordinator tells you the order of view controllers, you wade through several files to see how each one talks to it, and it is hard to test whether a flow still works after a change. State machines answer all three.&lt;/p&gt;
+&lt;p&gt;His definition: a pattern to represent a finite number of states and enforce known transitions between those states. Finite, because you model your problem, not the world. Known, because every transition has a name. Enforced, because nobody can reach in and set an arbitrary state. The traffic light is the textbook case: green, amber, red, each transition labelled by the timer that fires it.&lt;/p&gt;
+&lt;h2&gt;How do you turn a diagram into Swift?&lt;/h2&gt;
+&lt;p&gt;Draw the remote-content diagram first: loading, error, empty and data, with arrows for received error, retry, received empty data and received data. Then part one, the state definition enum. The states are the cases; the transitions are a nested &lt;code&gt;Event&lt;/code&gt; enum (did receive error, did trigger reload, did receive empty data, did receive data), scoped inside the state enum because nothing else should use it. A mutating &lt;code&gt;handleEvent&lt;/code&gt; switches over the tuple of current state and event:&lt;/p&gt;
+&lt;pre&gt;&lt;code class="language-swift"&gt;mutating func handleEvent(event: Event) {
+  switch (self, event) {
+  case (.loading, .didReceiveError): self = .error
+  case (.loading, .didReceiveData): self = .data
+  case (.loading, .didReceiveEmptyData): self = .empty
+  case (.empty, .didTriggerReload), (.error, .didTriggerReload): self = .loading
+  default: break // log the invalid transition
+  }
+}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;The compiler insists the switch is exhaustive, which he counts as the compiler being on your side. Listing every combination is wordy but forces you to revisit them when states are added; a default case is shorter.&lt;/p&gt;
+&lt;h2&gt;What should an invalid transition do?&lt;/h2&gt;
+&lt;p&gt;Not crash, he argues. A &lt;code&gt;fatalError&lt;/code&gt; suits very strict applications, but UI race conditions can trigger an invalid transition and take the app down for nothing. Ignore it and log, to Crashlytics or another remote log if you want to audit production behaviour, and at least to the console so you notice during development.&lt;/p&gt;
+&lt;h2&gt;What does the wrapper class add?&lt;/h2&gt;
+&lt;p&gt;Part two, &lt;code&gt;RemoteContentStateMachine&lt;/code&gt;, holds the state privately, starting in loading, and tells the outside world about changes. Combine, RxSwift or a closure would work; he uses a weak delegate with a &lt;code&gt;didSet&lt;/code&gt; on the state so a notification is never forgotten. Public methods (receive error, reload, receive data) are the only way in. &lt;code&gt;receiveData&lt;/code&gt; is where light business logic belongs: an empty array sends the empty-data event, anything else sends the data event. A &lt;code&gt;start&lt;/code&gt; method controls when the initial state goes out.&lt;/p&gt;
+&lt;p&gt;A container view controller adopts the delegate and swaps between loading, error, empty and data child view controllers, each self-contained and reusable elsewhere. Side effects live there too: entering loading fires the network request. A single giant view controller becomes small parts, and the state machine is trivially easy to test.&lt;/p&gt;
+&lt;h2&gt;How do you stop a state machine from growing out of control?&lt;/h2&gt;
+&lt;p&gt;With a war story. Courville once worked on a large multinational's Internet of Things app with about a dozen devices, each with its own pairing flow, and new devices arriving practically every quarter. Frank Courville said at Conf42 Mobile 2022 that its state machine "was like 5000 lines long and incredibly difficult to modify without introducing bugs."&lt;/p&gt;
+&lt;p&gt;His fix is composition. Complex state machines contain sub-machines, so extract them. In the example, empty and data become one loaded state whose associated value is a child state machine with its own states (empty, data, refresh) and events, adding pull-to-refresh. The parent's &lt;code&gt;handleEvent&lt;/code&gt; simply forwards the relevant events to the child.&lt;/p&gt;
+&lt;p&gt;He closes with implicit state machines to look for in your own code: an onboarding flow where back should not always mean the previous screen, form field validation from empty through entering data and validating to valid or error, and the push-notification priming prompt before the system one.&lt;/p&gt;
+&lt;h2&gt;Who should watch?&lt;/h2&gt;
+&lt;p&gt;iOS developers with tangled view controllers or coordinators they cannot test. The pattern is not Swift-specific, but Swift enums with associated values make it particularly clean.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Ilya Kaznacheev on &lt;a href="https://www.conf42.com/Golang_2021_Ilya_Kaznacheev_ddd_fsm_state_machine"&gt;DDD and finite state machines&lt;/a&gt; at Conf42 Golang 2021.&lt;/li&gt;
+&lt;li&gt;Abhishek Doshi on &lt;a href="https://www.conf42.com/Mobile_2022_Abhishek_Doshi_Manage_blocks_of_your_app_bloc__flutter"&gt;BLoC state management in Flutter&lt;/a&gt;, also at Conf42 Mobile 2022.&lt;/li&gt;
+&lt;li&gt;Pawel Lopusinski on &lt;a href="https://www.conf42.com/Mobile_2022_Pawel_Lopusinski_obscure_swift"&gt;obscure Swift&lt;/a&gt; at Conf42 Mobile 2022.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Mobile_2022_Frank_Courville_swift_power_of_state_machines"&gt;Watch Frank Courville's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/DXSWUkXUFPw"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+</entry>
+<entry>
 <title>Server-driven UI lets the backend ship your mobile screens</title>
 <link href="https://www.conf42.com/blog/mobile2022/server-driven-ui-skips-the-store"/>
 <id>https://www.conf42.com/blog/mobile2022/server-driven-ui-skips-the-store</id>
@@ -1362,495 +1563,343 @@
 &lt;p&gt;&lt;a href="https://youtu.be/IvI91JNzhx8"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Render video frames as SVG, encode them with libav, skip the browser</title>
-<link href="https://www.conf42.com/blog/rustlang2022/svg-frames-video-pipeline-in-rust"/>
-<id>https://www.conf42.com/blog/rustlang2022/svg-frames-video-pipeline-in-rust</id>
-<published>2026-12-21T00:00:00Z</published>
-<updated>2026-12-21T00:00:00Z</updated>
-<summary>Dmitriy Kovalenko (Lightsource) at Conf42 Rustlang 2022 on building videos from code in Rust with SVG frames, libav encoding and a GPU renderer</summary>
-<content type="html">&lt;p&gt;The most popular video editors people use for TikTok-style content render their frames through a browser, HTML and CSS. Dmitriy Kovalenko, Lead Software Engineer at Lightsource, used his Conf42 Rustlang 2022 talk to show the alternative he spent about a year and a half building: fframes, a Rust framework where every frame is an SVG, rendering is parallel on the CPU (or tessellated on the GPU), and encoding goes straight through libav instead of a pile of PNGs on disk.&lt;/p&gt;
-&lt;p&gt;It doubles as a compact primer on how video actually works, which is reason enough to watch it.&lt;/p&gt;
-&lt;h2&gt;Why Rust for video at all?&lt;/h2&gt;
-&lt;p&gt;His argument is about memory, not fashion. Kovalenko said at Conf42 Rustlang 2022: "you will notice that the main problem of video is memory and garbage collector." A 4K frame is a loop over roughly 8 million pixels, and you do that for every frame. A runtime that pauses to collect garbage mid-render is a runtime that drops frames.&lt;/p&gt;
-&lt;h2&gt;What is a video file, really?&lt;/h2&gt;
-&lt;p&gt;He walks through it from the container down. MP4 is a container, not a codec; it holds an image stream and an audio stream, each split into frames with separate presentation and decoding timestamps, because an encoder may need the next frame to decode the current one. Audio frames bundle samples, typically 48,000 per second. The codec is the maths for making a sequence of images smaller: HEVC (H.265), his pick for the codec that should be used everywhere, has a specification of over 700 pages.&lt;/p&gt;
-&lt;p&gt;Nobody wants to implement 700 pages, so libav (the library half of FFmpeg) does it. The lazy path is one FFmpeg command over a folder of numbered PNGs, which is how many free mobile and web editors work. The faster path calls libav's C API from Rust and encodes manually: raw image, convert to YUV, send to the encoder, get a packet, stamp it, write it to the container. The YUV step gets a nice history detour: it is a leftover from analogue TV, where colour had to ride on top of a black-and-white signal without breaking old sets.&lt;/p&gt;
-&lt;h2&gt;Why SVG for frames?&lt;/h2&gt;
-&lt;p&gt;The frame-rendering problem is where the talk gets opinionated. Kovalenko said at Conf42 Rustlang 2022 that "today, surprisingly, browser is still the most popular way to render any kind of static content." OBS overlays and GitHub's social preview images are both rendered in a browser.&lt;/p&gt;
-&lt;p&gt;His list of requirements for a frame format: fixed dimensions, easy to animate, GPU-friendly, specified, and above all debuggable. SVG ticks every box. In fframes you write SVG inside a Rust macro, with Rust expressions and animations inline, and the same definition feeds two things: a Wasm bridge that drives a live editor preview, and a renderer that turns frames into images for the encoder. You can design a frame in Figma, copy it as SVG and paste it into the macro.&lt;/p&gt;
-&lt;p&gt;For rendering he started on resvg, the Rust SVG library with around 1,500 tests that he says renders SVG more precisely than Chrome, and now runs his own fork tuned for sequential frames, so unchanged parts are not re-rendered.&lt;/p&gt;
-&lt;h2&gt;CPU first, GPU when it blurs&lt;/h2&gt;
-&lt;p&gt;The CPU renderer simplifies SVG ahead of time to plain paths, then uses Rayon to give each core its own chunk of frames; the chunks are encoded so they can be concatenated at the end. That is fast until you hit shadows, gradients and blur, which force multiple passes over every pixel. For those he built a GPU renderer from scratch that tessellates paths into vertices and indices. He is upfront that it was not yet fully compatible with SVG, and that on a simple hello-world video the parallel CPU path is still competitive; the GPU wins on full-page blurred gradients.&lt;/p&gt;
-&lt;p&gt;Audio gets the same treatment: decode, mix, encode, plus an API that hands you frequency data so you can draw a visualiser. That was how the project started, as a podcast visualiser, and he quotes an hour of podcast video rendered in about 15 minutes on CPU alone.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Rust developers curious about multimedia, and anyone generating video from data who is currently shelling out to a headless browser. It is part product launch (fframes opened its beta at the talk), part codec primer; the primer stands on its own.&lt;/p&gt;
-&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Alfonso Graziano on &lt;a href="https://www.conf42.com/JavaScript_2023_Alfonso_Graziano_videos_react"&gt;creating videos with React&lt;/a&gt;, the browser-side take on the same idea.&lt;/li&gt;
-&lt;li&gt;Giovanni Laquidara on &lt;a href="https://www.conf42.com/Mobile_2022_Giovanni_Laquidara_develop_video_editing_app_in_5_steps"&gt;building a video editing app&lt;/a&gt; at Conf42 Mobile 2022.&lt;/li&gt;
-&lt;li&gt;Dmitry Kudryavtsev on &lt;a href="https://www.conf42.com/Rustlang_2022_Dmitry_Kudryavtsev_supercharge_nodejs"&gt;Rust native modules versus WebAssembly&lt;/a&gt; at the same event.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Rustlang_2022_Dmitriy_Kovalenko_programmatic_videos"&gt;Watch Dmitriy Kovalenko's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/1m9bZ8ztl6s"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Zero-cost means zero extra cost, and a dozen ways to collect on it</title>
-<link href="https://www.conf42.com/blog/rustlang2022/clippy-newtypes-and-enum-dispatch"/>
-<id>https://www.conf42.com/blog/rustlang2022/clippy-newtypes-and-enum-dispatch</id>
-<published>2026-12-21T00:00:00Z</published>
-<updated>2026-12-21T00:00:00Z</updated>
-<summary>Tim McNamara (AWS) at Conf42 Rustlang 2022 on idiomatic Rust tips, from Clippy pre-commit hooks and newtypes to enum dispatch</summary>
-<content type="html">&lt;p&gt;A zero-cost abstraction is not free; it is just something you could not have written better by hand. Tim McNamara, Senior Software Engineer at AWS, opens his Conf42 Rustlang 2022 talk with that definition and then spends half an hour on practical ways to write Rust that stays fast and stays readable for the next person on the team.&lt;/p&gt;
-&lt;p&gt;It is a tips talk built from before-and-after code, so it rewards having an editor open.&lt;/p&gt;
-&lt;h2&gt;What does zero-cost actually promise?&lt;/h2&gt;
-&lt;p&gt;McNamara said at Conf42 Rustlang 2022: "So zero cost, in the sense of zero cost abstractions actually means zero additional cost." He suggests zero marginal cost as the more precise phrase, and adds the trade-off that makes Rust Rust: the cost is measured at runtime, so it is fine for builds to take longer if the program runs faster.&lt;/p&gt;
-&lt;p&gt;His three go-to references are the Rust API Guidelines, the Clippy lint index (hundreds of checks, each with an explanation) and the idiomatic-rust repository.&lt;/p&gt;
-&lt;h2&gt;Idioms are for your teammates&lt;/h2&gt;
-&lt;p&gt;McNamara said at Conf42 Rustlang 2022: "Programming is a team sport, and writing software is easier than reading software." So follow the conventions. Java-style getters and setters mostly do not belong in Rust, with an exception for wrapper types like the NonZero integers or Cell, where a get method returning the inner value makes sense. Use the as, to and into naming conventions for conversions.&lt;/p&gt;
-&lt;p&gt;The underrated one: eagerly implement the common traits (PartialEq, Clone, Hash) on your public types. Because of the orphan rule, your users cannot implement a foreign trait for your foreign type; their only way out is a newtype wrapper, which is just annoying.&lt;/p&gt;
-&lt;p&gt;He also shares his git pre-commit hook: cargo fmt check, then cargo check, then Clippy, in that order of cost, with an environment variable escape hatch for when you really need to commit something broken.&lt;/p&gt;
-&lt;h2&gt;Small changes that help callers&lt;/h2&gt;
-&lt;p&gt;Accept a string slice rather than a reference to a String, and a slice rather than a reference to a boxed value. Deref coercion means callers holding the owned type can still call you, so the narrower signature costs nobody anything.&lt;/p&gt;
-&lt;p&gt;For generic functions, he shows a monomorphisation trick: keep the generic public function as a thin shim that converts its input and calls a private non-generic inner function marked not to inline. Only the shim gets copied per type; the body exists once.&lt;/p&gt;
-&lt;h2&gt;Make the compiler do the testing&lt;/h2&gt;
-&lt;p&gt;He nudges towards formal methods via the cheapest possible entry point, readme-driven development: write the document describing how the program should behave before writing it. Then property testing with the proptest crate, and fuzzing, which he says is far easier than it sounds.&lt;/p&gt;
-&lt;p&gt;The type-system tips are the strongest section:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Newtypes.&lt;/strong&gt; Two thermometers both read 20, one in Celsius and one in Fahrenheit, and the naive average is 44. Wrapping f32 in unit types turns that logic bug into a compile error, which is the better failure.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Return enums, not booleans.&lt;/strong&gt; A bool ten lines after the call that produced it tells you nothing; a two-variant enum documents itself.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Make illegal states unrepresentable.&lt;/strong&gt; Instead of a validate method people forget to call, put validation in the constructor and return a Result. His example is a building whose height must be non-zero.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Option around a reference is free.&lt;/strong&gt; References are never null, so the compiler uses the spare bit pattern and the Option takes no extra space.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Do not fake inheritance with Deref.&lt;/strong&gt; It is a known antipattern; use a trait with a default method or write the facade by hand.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;The third kind of polymorphism&lt;/h2&gt;
-&lt;p&gt;Everyone knows generics (static dispatch) and trait objects (dynamic dispatch). McNamara argues for a third: an enum that lists every concrete type, matched in the calling code. The enum_dispatch crate removes the boilerplate, and he cites its benchmarks showing around ten times speed-ups even over the static dispatch case. He pairs it with design advice: if your trait needs more than two or three methods implemented, it is probably too broad. Most standard library traits need just one.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Rust developers past the borrow-checker stage who want their code to read like the ecosystem's. Beginners get a lot from the newtype and constructor sections; experienced Rustaceans will likely argue with at least one tip, which he explicitly invites.&lt;/p&gt;
-&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Joe Skeen on &lt;a href="https://www.conf42.com/Rustlang_2023_Joe_Skeen_love_unit_testing"&gt;unit testing in Rust&lt;/a&gt; at Conf42 Rustlang 2023.&lt;/li&gt;
-&lt;li&gt;Shriram Balaji on &lt;a href="https://www.conf42.com/Rustlang_2024_Shriram_Balaji_unlinked_rustc_symbols"&gt;rustc, symbols and static libraries&lt;/a&gt;, for what monomorphisation leaves in your binary.&lt;/li&gt;
-&lt;li&gt;Andrei Marinica on &lt;a href="https://www.conf42.com/Rustlang_2022_Andrei_Marinica_blockchain_environment"&gt;pushing Rust to the limit in a blockchain environment&lt;/a&gt;, where the never type and monomorphisation go much further.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Rustlang_2022_Tim_McNamara_maximum_benefit_zerocost_abstractions"&gt;Watch Tim McNamara's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/2Py4tQWBrkg"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Conf42 Quantum Computing 2022: circuits, networks and the bill for security</title>
-<link href="https://www.conf42.com/blog/quantum2022/conf42-quantum-computing-2022-roundup"/>
-<id>https://www.conf42.com/blog/quantum2022/conf42-quantum-computing-2022-roundup</id>
-<published>2026-12-21T00:00:00Z</published>
-<updated>2026-12-21T00:00:00Z</updated>
-<summary>The Conf42 Quantum Computing 2022 roundup - three talks on a Rust-powered visual circuit editor, quantum networking at Cisco and what qubits mean for security.</summary>
-<content type="html">&lt;p&gt;&lt;a href="https://www.conf42.com/quantum2022"&gt;Conf42 Quantum Computing 2022&lt;/a&gt; went out on June 30, 2022 with three talks, and it is a compact evening that covers the stack from the bottom up: how you build a circuit, how you connect quantum machines to each other, and what the whole thing does to the security people who will inherit it. None of the speakers sold a quantum future around the corner. All three were careful about what works today, what is a research problem and what is marketing.&lt;/p&gt;
-&lt;p&gt;The talks are on the &lt;a href="https://www.conf42.com/quantum2022"&gt;event page&lt;/a&gt; and in the &lt;a href="https://youtube.com/playlist?list=PLIuxSyKxlQrABCnQvr28Waaz9obEmkZxi"&gt;YouTube playlist&lt;/a&gt;. Three talks, one sitting, no excuses.&lt;/p&gt;
-&lt;h2&gt;What does a circuit editor look like when it's built for people?&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Quantum_Computing_2022_Radu_Marginean_uranium_visual_platform"&gt;Radu Marginean&lt;/a&gt;, a software developer, presented Uranium, an open source, free visual platform for building quantum circuits. His starting point is that most circuits of the NISQ era can be understood visually, as gates placed on wires, and that circuits written for one algorithm keep getting reused inside bigger ones. Uranium pairs a drag-and-drop editor with a simulator, and it handles the details that trip up newcomers: what a measure gate does to the displayed probability distribution, and the big-endian versus little-endian qubit ordering that textbooks and hardware vendors disagree on. It supports both.&lt;/p&gt;
-&lt;p&gt;The numbers are the nerdy highlight. The simulator is written in Rust and compiled to WebAssembly, simulates circuits of up to 27 qubits in the browser and up to 32 offline, and runs a 20-qubit circuit with 300 gates in under a second. Circuits export to other platforms, so you can send them to IBM Quantum hardware or its larger simulators. The roadmap mentioned editing circuits of hundreds or thousands of qubits and running semi-classical algorithms such as VQE through the simulator. Rust fans who only watch Conf42 Rustlang should take note.&lt;/p&gt;
-&lt;h2&gt;Can you network quantum computers?&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Quantum_Computing_2022_Sam_Samuel_communication_challenges_scaling_quantum"&gt;Sam Samuel&lt;/a&gt;, CTO of the Mobility Business Group at Cisco, took the problem one level up. Scaling quantum computers will mean connecting them, and he walked from qubit basics to the networking problems that appear once you try. He opened with the money: investment in quantum technologies had passed a billion dollars on a chart he admitted was two years old, spread across quantum computing, quantum software and quantum communication.&lt;/p&gt;
-&lt;p&gt;The core of the talk is how you move entanglement around a network. Entanglement swapping lets two nodes that never touched share an entangled pair, hop by hop, through measurements and local operations at each intermediate node. The challenges are the familiar ones in a new costume: decoherence as qubits interact with their environment, loss along the link, and quantum error correction that protects you but needs many more qubits than you have. On the cryptography side, he separated Shor's algorithm, which threatens public-key schemes, from Grover's algorithm, which is less effective against longer symmetric keys, and pointed to the NIST competitions for post-quantum cryptography as the reason we are slightly ahead of the curve.&lt;/p&gt;
-&lt;h2&gt;What does quantum computing do to security?&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Quantum_Computing_2022_Robert_Slade_implications_for_security"&gt;Robert Slade&lt;/a&gt;, a malware researcher and long-time security author, closed the evening as the sceptic in the room. He started by untangling two things people mix up. "Quantum cryptography is not cryptography. It is basically just key exchange," Robert Slade said at Conf42 Quantum Computing 2022. Quantum decryption is the scary one, and his view was that the parallel brute force everyone fears is limited to Shor's algorithm and similar mod-function attacks, which today mainly puts RSA at risk.&lt;/p&gt;
-&lt;p&gt;He was also honest that the benefits are real. Optimisation problems of the travelling salesman kind (he used the 28,000 cities and towns of Norway as the example) map well onto quantum machines, and risk management is exactly that sort of problem: feed in every risk and let the machine find the most cost-effective arrangement of controls. Then came the bill. "In terms of security architecture, the news here is probably all bad," Robert Slade said at Conf42 Quantum Computing 2022: new architectures, more complexity and new vulnerabilities for the people who will have to secure them.&lt;/p&gt;
+<title>A native diehard's case for React Native: the killer feature is OTA updates</title>
+<link href="https://www.conf42.com/blog/mobile2022/react-native-killer-feature-ota-updates"/>
+<id>https://www.conf42.com/blog/mobile2022/react-native-killer-feature-ota-updates</id>
+<published>2026-12-22T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<summary>Nicola Zaghini (Phorest Salon Software) at Conf42 Mobile 2022 on why over-the-air updates, not code reuse, sold React Native for 4,000 white-label apps</summary>
+<content type="html">&lt;p&gt;Code reuse is the reason everyone gives for cross-platform, and according to Nicola Zaghini it is the wrong one. At Conf42 Mobile 2022, Zaghini, Engineering Manager at Phorest Salon Software and a native mobile engineer for most of his 13-year career, told how he pitched React Native to his CTO to save a product line of thousands of white-label apps, and why the feature that sold it was over-the-air updates.&lt;/p&gt;
+&lt;p&gt;He frames it as the talk he wished he had heard four years earlier, aimed squarely at skeptical native developers.&lt;/p&gt;
+&lt;h2&gt;Why did a scalability problem need a new framework?&lt;/h2&gt;
+&lt;p&gt;Zaghini spent years in the airline industry; if you have checked in for a flight on your phone, he says, there is a fair chance you used an app he built or architected. At Phorest, which makes software for hair, beauty, barber and spa businesses, he inherited a consumer product line headed for retirement. Every one of Phorest's 8,000-plus customers was eligible for its own branded native app. Now picture a single bug fix: rebuilding and resubmitting thousands of apps through two app stores. That does not scale, whatever your architecture.&lt;/p&gt;
+&lt;h2&gt;Does React Native feel native?&lt;/h2&gt;
+&lt;p&gt;His first job was convincing the CTO that quality would not suffer. His argument: with React Native, users touch the real native components. A scroll view bounces like a UIScrollView because it is one; labels are UILabels, buttons are UIButtons. There is no embedded browser and no custom widgets drawn on an OpenGL canvas that feel subtly too fast. His metaphor is puppets: the native components are the puppets, the JavaScript engine is the puppeteer you never see, and the bridge is the strings.&lt;/p&gt;
+&lt;p&gt;The numbers he shows are not a proof of concept: more than 4,000 apps live in the stores, about 12,000 daily active users and around 2,000 appointments booked per day, taking payments too, with theming per brand.&lt;/p&gt;
+&lt;h2&gt;What changed for the developers?&lt;/h2&gt;
+&lt;p&gt;He goes through the developer experience point by point. TypeScript, not JavaScript: typed and modern enough, he says, that Swift and Kotlin developers will not miss their old language. IDE support for debugging, completion and refactoring that he rates better than Xcode (he used AppCode back then for refactoring alone). Fast Refresh, which looks like a nice gimmick until you go back to compiling. React itself, declarative and even better with hooks. A large community for when you get stuck. His verdict made it onto a slide. Nicola Zaghini said at Conf42 Mobile 2022: "no money can convince me back to the previous way of working."&lt;/p&gt;
+&lt;h2&gt;What goes in the CTO pitch?&lt;/h2&gt;
+&lt;p&gt;Quality first, then the metrics. 98% code reuse in a typical app, with platform checks rare. But reuse is not the killer feature; what it implies is. A 50% cost reduction, which he says you can push further because React is fast to build with: his product owner and designer, also from native, were shocked to find the iOS app already ran on Android. A 50% time-to-market reduction when two developers share one codebase. Full resource utilisation, since any engineer can fix any bug. Uniformity and feature parity by design, which two separate codebases rarely achieve.&lt;/p&gt;
+&lt;p&gt;Then the real differentiator. Over-the-air updates shrink lead time and raise release frequency, the two numbers behind software delivery performance. Native fixes wait days for review, even with expedited requests to Apple. With OTA, he ships mission-critical fixes in about 30 minutes: find the code, write a test, fix, QA, out. Within the store rules: no big new features over the air, but tweaks to declared features and bug fixes are fine.&lt;/p&gt;
+&lt;h2&gt;How do you build the team?&lt;/h2&gt;
+&lt;p&gt;For the existing codebase, either extend it in a hybrid (brownfield) setup, replacing native chunks one at a time, or rewrite, remembering you now work at twice your usual speed. His warning: do not plan to live with the hybrid forever.&lt;/p&gt;
+&lt;p&gt;For people, you need buy-in, and you should expect both leavers and new converts. His story: during a React Native R&amp;amp;D spike at a previous company, his best Android engineer declared a bridging task impossible, asked for three more days, came back with a clean working solution, and later left for a company already doing React Native. He would not go back either.&lt;/p&gt;
+&lt;p&gt;The golden rule: keep experienced native iOS and Android developers on the team, because React Native has a native half to tame, and hire engineers with native experience who want to leave their comfort zone.&lt;/p&gt;
 &lt;h2&gt;Who should watch?&lt;/h2&gt;
-&lt;p&gt;Developers curious about quantum but allergic to linear algebra lectures should start with the Uranium demo, which makes circuits tangible in a browser tab. Network and infrastructure engineers get the most from the Cisco talk, which explains why a quantum internet is a hardware and physics problem before it is a protocol one. Security teams should watch Slade for a calm, jargon-light map of what to worry about and what to ignore.&lt;/p&gt;
-&lt;h2&gt;Thanks to the partners&lt;/h2&gt;
-&lt;p&gt;The event ran with media partners &lt;a href="https://www.manning.com"&gt;Manning&lt;/a&gt;, &lt;a href="https://www.packtpub.com/"&gt;Packt&lt;/a&gt;, &lt;a href="https://bpbonline.com/"&gt;bpb online&lt;/a&gt;, &lt;a href="https://infosec-conferences.com"&gt;Infosec Conferences&lt;/a&gt;, &lt;a href="https://80.lv"&gt;80 Level&lt;/a&gt;, &lt;a href="https://devitjobs.uk/"&gt;Dev It Jobs&lt;/a&gt;, &lt;a href="https://fortegrp.com/"&gt;Forte Group&lt;/a&gt;, &lt;a href="https://media7.com/"&gt;Media 7&lt;/a&gt; and &lt;a href="https://aws.amazon.com/"&gt;AWS&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The series came back as &lt;a href="https://www.conf42.com/quantum2023"&gt;Conf42 Quantum Computing 2023&lt;/a&gt; and has run every year since, with more qubits on every slide.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Uranium draws quantum circuits and simulates 27 qubits in a browser tab</title>
-<link href="https://www.conf42.com/blog/quantum2022/uranium-visual-quantum-circuit-editor"/>
-<id>https://www.conf42.com/blog/quantum2022/uranium-visual-quantum-circuit-editor</id>
-<published>2026-12-21T00:00:00Z</published>
-<updated>2026-12-21T00:00:00Z</updated>
-<summary>Radu Marginean at Conf42 Quantum Computing 2022 on Uranium, an open-source visual circuit editor with a Rust simulator running in the browser</summary>
-<content type="html">&lt;p&gt;Most quantum algorithms are easier to understand as a picture than as a list of gate calls. At Conf42 Quantum Computing 2022, software developer Radu Marginean showed &lt;a href="https://www.conf42.com/Quantum_Computing_2022_Radu_Marginean_uranium_visual_platform"&gt;Uranium&lt;/a&gt;, an open-source, free platform that pairs a drag-and-drop circuit editor with a simulator written in Rust and compiled to WebAssembly: up to 27 qubits in the browser, 32 offline, and export to Qiskit and OpenQASM when you want to leave.&lt;/p&gt;
-&lt;p&gt;It is a short talk, half motivation and half guided tour of the editor. If you have ever built a Grover circuit gate by gate in code and lost track of which qubit was which, it is aimed squarely at you.&lt;/p&gt;
-&lt;h2&gt;Why draw circuits at all?&lt;/h2&gt;
-&lt;p&gt;Marginean opens with two textbook circuits and makes the case that their structure is visual. Grover search on five qubits is a layer of Hadamard gates that puts the register into superposition, then an oracle that flips the phase of the state you are looking for, then the diffusion operator that inverts the amplitudes around their mean, repeated a few times so the marked state grows more likely with each round. Quantum phase estimation follows the same opening move: Hadamards on the control register, controlled-U operations on a target prepared in an eigenstate of U, phase kickback writing the phase bit by bit into the controls, and an inverse quantum Fourier transform before measurement.&lt;/p&gt;
-&lt;p&gt;Both algorithms also show up as building blocks inside bigger ones. That reuse is the core of his argument: if circuits are built out of smaller circuits with recognisable shapes, the tool should let you see and compose those shapes. In his view existing editors are rather limited here.&lt;/p&gt;
-&lt;p&gt;"Uranium is a platform that intends to fill this unoccupied space," Radu Marginean said at Conf42 Quantum Computing 2022.&lt;/p&gt;
-&lt;h2&gt;What the editor actually does&lt;/h2&gt;
-&lt;p&gt;The demo covers the productivity features that separate a real editor from a toy:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Drag a gate in once, then duplicate it, generate an array of copies, or select a region to copy, paste or erase.&lt;/li&gt;
-&lt;li&gt;Save small circuits in a project and reuse them as gates inside a larger circuit from the same project.&lt;/li&gt;
-&lt;li&gt;Generate circuits programmatically from a small Python API and import them into a project.&lt;/li&gt;
-&lt;li&gt;Add any number of controls to a gate, in the Z basis and also in the X or Y basis, and group gates into an aggregate gate that shares one set of controls (his example is a Steane error-correction code).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;The gate catalogue is long and goes past the usual suspects: square roots of the Pauli gates, the two extra Hadamard variants that rotate around the diagonals of the YZ and XY planes, iSWAP and parametric swaps, Ising gates native to trapped-ion hardware, the cross-resonance gate native to superconducting devices, plus Givens and Magic gates for chemistry-flavoured work.&lt;/p&gt;
-&lt;h2&gt;Measurement gates select a subspace, they don't sample&lt;/h2&gt;
-&lt;p&gt;One design choice is worth knowing before you click around. Uranium displays probability distributions rather than sampled shots. With no measure gates, you see results over the full Hilbert space of the circuit; adding measure gates narrows the output to the subspace they cover. The editor also lets you switch between big-endian ordering, which most textbooks use, and little-endian ordering, which many hardware platforms use. Anyone who has stared at a reversed bitstring from a real device will appreciate that toggle.&lt;/p&gt;
-&lt;h2&gt;How fast is a browser simulator?&lt;/h2&gt;
-&lt;p&gt;Faster than you would guess. The Rust simulator runs as WebAssembly, and Marginean's figure is a 20-qubit circuit with 300 gates simulated in under a second. He put it more simply: it "runs very fast in your browser, surprisingly fast."&lt;/p&gt;
-&lt;p&gt;For anything beyond that, Uranium can send a circuit to IBM Quantum devices straight from a project, using your own account. On his basic account he only saw real devices up to seven qubits, but IBM's cloud simulators, including a tensor-network simulator for up to 100 qubits, are also on the list. The roadmap he sketched: editing circuits with hundreds or thousands of qubits, and running semi-classical algorithms such as VQE and QAOA on the simulator.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Students and developers learning quantum algorithms who want to see what a circuit does without writing a notebook first, and anyone teaching the subject. If you already live in Qiskit, the export path means you can sketch in Uranium and keep your existing workflow.&lt;/p&gt;
+&lt;p&gt;Native mobile developers who are sure cross-platform is a toy, and engineering managers who maintain two codebases or many branded apps. If you want a deep technical comparison of renderers, look elsewhere; this is a decision story with numbers.&lt;/p&gt;
 &lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Vincent van Wingerden (Classiq) on &lt;a href="https://www.conf42.com/Quantum_Computing_2024_Vincent_van_Wingerden_programming_quantum_circuits"&gt;high-level programming for quantum circuits&lt;/a&gt; at Conf42 Quantum Computing 2024.&lt;/li&gt;
-&lt;li&gt;Myron Giannakis on &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Myron_Giannakis_qiskit_to_create_games"&gt;using Qiskit to create quantum games&lt;/a&gt; at Conf42 Quantum Computing 2023.&lt;/li&gt;
-&lt;li&gt;Pranav Srikanth (QuGain Quantum Technologies) on &lt;a href="https://www.conf42.com/Quantum_Computing_2024_Pranav_Srikanth_quantum_phase_operator"&gt;the elusive phase operator&lt;/a&gt; at Conf42 Quantum Computing 2024.&lt;/li&gt;
+&lt;li&gt;Lucas Cesar Nogueira Fonseca on &lt;a href="https://www.conf42.com/Mobile_2022_Lucas_Cesar_Nogueira_Fonseca_update_apps_perform_rollouts_no_going_through_stores__singl"&gt;updating apps and rolling out without going through the stores&lt;/a&gt;, also at Conf42 Mobile 2022.&lt;/li&gt;
+&lt;li&gt;Abhishek Doshi on &lt;a href="https://www.conf42.com/Mobile_2022_Abhishek_Doshi_Manage_blocks_of_your_app_bloc__flutter"&gt;BLoC state management in Flutter&lt;/a&gt; at Conf42 Mobile 2022.&lt;/li&gt;
+&lt;li&gt;Ahmed Tikiwa on &lt;a href="https://www.conf42.com/Mobile_2022_Ahmed_Tikiwa_xml_transforming_large_app_jetpack_compose"&gt;moving a large Android app to Jetpack Compose&lt;/a&gt; at Conf42 Mobile 2022.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/MJFy3gucdIs"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href="https://www.conf42.com/Mobile_2022_Nicola_Zaghini_dreaming_reactnative_crossplatform"&gt;Watch Nicola Zaghini's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/fEjsyMJwBm8"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Quantum computing will touch every security domain, not just RSA</title>
-<link href="https://www.conf42.com/blog/quantum2022/quantum-security-is-more-than-breaking-rsa"/>
-<id>https://www.conf42.com/blog/quantum2022/quantum-security-is-more-than-breaking-rsa</id>
-<published>2026-12-21T00:00:00Z</published>
-<updated>2026-12-21T00:00:00Z</updated>
-<summary>Robert Slade at Conf42 Quantum Computing 2022 on why quantum decryption is far off while quantum's effect on every security domain arrives sooner</summary>
-<content type="html">&lt;p&gt;Ask most people what quantum computing means for security and you get one answer: it breaks encryption. At Conf42 Quantum Computing 2022, malware researcher Robert Slade argued that &lt;a href="https://www.conf42.com/Quantum_Computing_2022_Robert_Slade_implications_for_security"&gt;universal quantum decryption&lt;/a&gt; is a long way off, and that the more interesting story is the dozen other places quantum machines will show up first: risk management, intrusion detection, biometrics, disaster response, forensics, and the brand new attack surface of the machines themselves.&lt;/p&gt;
-&lt;p&gt;Slade, a CISSP, structures the talk by security domain, and he says up front that it grew out of a set of blog posts he wrote years earlier. Expect a brisk tour with opinions, not maths.&lt;/p&gt;
-&lt;h2&gt;Quantum cryptography is not what you think&lt;/h2&gt;
-&lt;p&gt;His first job is to separate two things that keep getting conflated. Quantum cryptography is real, but it is the BB84 key-exchange protocol: elegant, able to detect eavesdropping, used by a handful of Swiss banks and sold commercially.&lt;/p&gt;
-&lt;p&gt;"Quantum cryptography is not cryptography. It is basically just key exchange," Robert Slade said at Conf42 Quantum Computing 2022.&lt;/p&gt;
-&lt;p&gt;It also needs dedicated single-mode fibre, which prompts his best line of the night: "if you've got dedicated, single mode fiber optic cable, why do you need cryptography, for crying out loud?" And as always in crypto, the implementation is what gets attacked, and quantum key distribution has collected plenty of implementation attacks.&lt;/p&gt;
-&lt;p&gt;Quantum decryption, on the other hand, is hypothesised. The brute-force, drop-the-key-out-in-one-step attack is limited to Shor's algorithm and similar approaches, which today means RSA is the exposed one. By the time a machine is big enough, he expects quantum-resistant algorithms to be in place.&lt;/p&gt;
-&lt;h2&gt;What can quantum machines actually do?&lt;/h2&gt;
-&lt;p&gt;He is blunt about the hardware. The gate-based machines of the day were barely past 100 qubits, test beds rather than workhorses. D-Wave's Orion line is an adiabatic machine that looks for the lowest-energy state, more an analogue quantum coprocessor than a full quantum computer, in the same family as the spaghetti sorter and the slide rule: special-purpose and very effective at that purpose.&lt;/p&gt;
-&lt;p&gt;From that he pulls three general capabilities that drive the rest of the talk: least-path problems (the travelling salesman; he cites a Norway tour of roughly 28,000 towns that took classical machines about a decade), simulation (climate and weather models, recalculated cell by cell), and pattern matching, where people are good and computers have been bad.&lt;/p&gt;
-&lt;h2&gt;Domain by domain&lt;/h2&gt;
-&lt;p&gt;Mapped onto security, the list is long:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Risk management&lt;/strong&gt;: instead of shuffling budget between controls in a giant spreadsheet, hand the whole model to a least-energy solver and get the optimal allocation in one shot.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Access control&lt;/strong&gt;: better biometric matching, fewer false positives and negatives, plus information-flow and covert-channel analysis.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Intrusion, malware and botnets&lt;/strong&gt;: pattern matching for detection, malware family attribution, and command-and-control and ownership analysis for fast-flux botnets. Spam filtering, already straining Bayesian analysis, gets a new tool too.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Business continuity&lt;/strong&gt;: impact analysis, testing plans by simulation, and real-time re-routing of disaster resources when the hurricane lands 20 miles from where it was forecast.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Cryptography&lt;/strong&gt;: quantum devices as sources of genuinely random, even tunably random, numbers, and simulation to find implementation flaws.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Law and investigation&lt;/strong&gt;: new forensic tools, and a new problem explaining their output to a court.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;The bad news is architecture&lt;/h2&gt;
-&lt;p&gt;"In terms of security architecture, the news here is probably all bad," he said. New architectures bring new vulnerabilities, noise, and hybrid quantum-classical systems that are harder to troubleshoot. Physical security gets strange: by his figures room temperature is 100 times hotter than interstellar space, and interstellar space is 1,000 times hotter than the core of a running Orion device. Lose power or cooling and you lose the computation outright. For the foreseeable future these will be remote, time-shared machines, so the data flying between classical and quantum halves needs protecting and authenticating.&lt;/p&gt;
-&lt;p&gt;He also raises a testing problem that has only grown since: how do you check the output of a system built to give answers you could not compute classically? His tentative answer is to cross-check, the way D-Wave votes across repeated runs, by running a neural network and a quantum assessment side by side and seeing whether they agree.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Security managers and CISSPs who want a structured map of where quantum lands in their domains, and anyone who needs a calm counterweight to quantum-apocalypse headlines. If you want post-quantum migration steps, pair it with a more hands-on talk.&lt;/p&gt;
+<title>Your one UX hire is not a unicorn, so stop treating them like one</title>
+<link href="https://www.conf42.com/blog/mobile2022/one-ux-hire-is-not-a-unicorn"/>
+<id>https://www.conf42.com/blog/mobile2022/one-ux-hire-is-not-a-unicorn</id>
+<published>2026-12-22T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<summary>Jessica Wirt (truematter) at Conf42 Mobile 2022 on why no single person can do UX alone, and how to make one UX hire count</summary>
+<content type="html">&lt;p&gt;Plenty of companies hire one UX person and expect them to fix the whole product. At Conf42 Mobile 2022, Jessica Wirt, Content Strategist at truematter, explained why that person does not exist, and how a team with budget for only one UX hire can still get most of the benefit: hire for the gap you actually have, put them inside the team, and let them spread the know-how.&lt;/p&gt;
+&lt;p&gt;It is a short, practical talk aimed at the people who write the job description and own the org chart, not at designers.&lt;/p&gt;
+&lt;h2&gt;Why can't one person do UX?&lt;/h2&gt;
+&lt;p&gt;Because UX is a property of the whole product team, not a job. Wirt starts with what UX is not. It is not a band-aid you slap on a badly built product. It is not a phase at the end of a project. And it is not something one person does alone. In her words, "there is no such thing as a UX phase or quick UX tag on to make surface level changes."&lt;/p&gt;
+&lt;p&gt;She splits the hands-on product team into five disciplines: developers, visual designers, content strategists, user researchers and information architects. Inside each one sits a smaller group of people who do that job with users in mind. A UX developer guards against features nobody needs and builds toward consistent, usable patterns. A UX-minded visual designer thinks in tasks, not just tone and style. User researchers watch real people use the product and get surprised regularly, because people never use software the way you expect.&lt;/p&gt;
+&lt;p&gt;Wirt is an example herself: her title is UX strategist, but her background is content strategy. That, she argues, is where the value is: someone with a home discipline who also really knows UX.&lt;/p&gt;
+&lt;h2&gt;What does good UX actually buy you?&lt;/h2&gt;
+&lt;p&gt;She shows a before-and-after of a healthcare website truematter rebuilt, the before being the familiar wall of links with no CMS behind it. The numbers she quotes from truematter client projects: a 45% increase in site traffic, a 65% reduction in maintenance over time, and a 465% increase in mobile use on a site similar to the healthcare one. Those come from a consultancy describing its own work, so treat them as what a full team can achieve, not a promise.&lt;/p&gt;
+&lt;h2&gt;How do you make a single UX hire work?&lt;/h2&gt;
+&lt;p&gt;This is the useful half. Her process has four steps.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Identify your gaps.&lt;/strong&gt; Before writing the job ad, map your team onto the five disciplines. Her example team is Romeo, a front-end developer, and Juliet, a back-end developer, which covers exactly one of the five. Also look for untapped skills: a developer who used to do visual design is a discipline you no longer need to hire for.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Prioritise by upcoming work.&lt;/strong&gt; A team of developers about to build a pile of forms will find the code easy and the copy hard, so hire a content strategist or information architect. A patient-facing healthcare app leans on design and on understanding patients, so hire a visual designer or a user researcher.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Support the new hire.&lt;/strong&gt; This is where most companies get it wrong. Wirt said at Conf42 Mobile 2022: "You treat your new hire like a UX unicorn, they will start to act like one." The unicorn's habitat, she adds, is the magical forest of LinkedIn, and you will not hear from them again. So never park the UX person on an island outside the team structure. Put them inside an existing team, doing real discipline work from day one, including reviewing other people's work.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Share the know-how.&lt;/strong&gt; Be realistic: one person will not turn the team into UX professionals. The target is a UX-happy team, where one person is the expert and everyone else applies the basics. That progress may be what earns the budget for the second hire.&lt;/p&gt;
+&lt;h2&gt;Who should watch?&lt;/h2&gt;
+&lt;p&gt;Engineering managers and product leads on mobile and web teams who are about to open a UX role, or who already have one and wonder why it is not working. Designers will recognise all of it; the talk is for the people around them.&lt;/p&gt;
 &lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Sam Samuel (Cisco) on &lt;a href="https://www.conf42.com/Quantum_Computing_2022_Sam_Samuel_communication_challenges_scaling_quantum"&gt;quantum communication challenges in scaling quantum computers&lt;/a&gt; at the same event.&lt;/li&gt;
-&lt;li&gt;Husayn Gokal on &lt;a href="https://www.conf42.com/Quantum_Computing_2023_Husayn_Gokal_securing_future"&gt;quantum cybersecurity and securing the future&lt;/a&gt; at Conf42 Quantum Computing 2023.&lt;/li&gt;
-&lt;li&gt;Mathilde Raynal (Kudelski Security) on &lt;a href="https://www.conf42.com/Golang_2021_Mathilde_Raynal_quantumresistant_native_go_programs"&gt;quantum-resistant native Go programs&lt;/a&gt; at Conf42 Golang 2021.&lt;/li&gt;
+&lt;li&gt;Nav Singh on &lt;a href="https://www.conf42.com/Mobile_2022_Nav_Singh_accessibility__android"&gt;accessibility in Android&lt;/a&gt;, also at Conf42 Mobile 2022.&lt;/li&gt;
+&lt;li&gt;Martin Alvarez-Espinar on &lt;a href="https://www.conf42.com/JavaScript_2021_Martin_AlvarezEspinar_Quick_Apps_frictionless_UX"&gt;Quick Apps and frictionless UX&lt;/a&gt; at Conf42 JavaScript 2021.&lt;/li&gt;
+&lt;li&gt;Elena Shabanova on &lt;a href="https://www.conf42.com/Machine_Learning_2024_Elena_Shabanova_building_design_system"&gt;building a design system&lt;/a&gt; at Conf42 Machine Learning 2024.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/G6zlcandHM8"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href="https://www.conf42.com/Mobile_2022_Jessica_Wirt_ux_unicorns_myth_of_oneperson_usability_team"&gt;Watch Jessica Wirt's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/WiWcP5OEn74"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>To scale quantum computers, first build a network that teleports</title>
-<link href="https://www.conf42.com/blog/quantum2022/quantum-internet-runs-on-entanglement-swapping"/>
-<id>https://www.conf42.com/blog/quantum2022/quantum-internet-runs-on-entanglement-swapping</id>
-<published>2026-12-21T00:00:00Z</published>
-<updated>2026-12-21T00:00:00Z</updated>
-<summary>Sam Samuel (Mobility Business Group, Cisco) at Conf42 Quantum Computing 2022 on why scaling quantum computers needs quantum networks and repeaters</summary>
-<content type="html">&lt;p&gt;You make a bigger computer by joining computers together, and quantum computers are no exception, except that the wire has to carry entanglement. At Conf42 Quantum Computing 2022, Sam Samuel, CTO of the Mobility Business Group at Cisco, walked from qubit basics through the threat to today's ciphers to the hard part: &lt;a href="https://www.conf42.com/Quantum_Computing_2022_Sam_Samuel_communication_challenges_scaling_quantum"&gt;the quantum communication challenges&lt;/a&gt; that stand between a lab machine and a quantum internet, which he puts roughly a decade out.&lt;/p&gt;
-&lt;p&gt;A long, deliberately general talk; networking engineers get the most from the second half.&lt;/p&gt;
-&lt;h2&gt;Where is the money going?&lt;/h2&gt;
-&lt;p&gt;He starts with investment. His chart counts about $1.5B in quantum startups, split roughly $950M into hardware, $300M into software and $200M into quantum communication and internet companies.&lt;/p&gt;
-&lt;h2&gt;Neven's law and the cipher clock&lt;/h2&gt;
-&lt;p&gt;Classical chips follow Moore's law, doubling per generation. Samuel contrasts it with Neven's law, named after Hartmut Neven, who noticed that the classical machines used to verify his quantum results were running out of steam far faster than expected: quantum computing power grows doubly exponentially, 2, 4, 16, 256 and onward.&lt;/p&gt;
-&lt;p&gt;Point that at factorisation and the RSA and elliptic-curve key exchanges in networks today start to look mortal, through Shor's algorithm. Symmetric ciphers are hit by Grover's algorithm instead, which is far less effective against longer keys. No doom, though: NIST's post-quantum competitions aim to keep defenders ahead. The real risk he flags is harvest-now, decrypt-later, where traffic is siphoned off and stored until a bad actor has a quantum computer to spend on it.&lt;/p&gt;
-&lt;h2&gt;Why connect quantum computers at all?&lt;/h2&gt;
-&lt;p&gt;Partly for raw scale, and partly because current machines are specialists: some are good at annealing and optimisation, others at factoring, rarely both.&lt;/p&gt;
-&lt;p&gt;"there's no such thing as a general quantum computer," Sam Samuel said at Conf42 Quantum Computing 2022.&lt;/p&gt;
-&lt;p&gt;So programs get split and routed to the right machine, which is a networking problem.&lt;/p&gt;
-&lt;h2&gt;Teleportation, then entanglement swapping&lt;/h2&gt;
-&lt;p&gt;The core of the talk is a careful, slide-by-slide build of the mechanics. The no-cloning theorem means an unknown quantum state cannot be copied, which is great for eavesdropping resistance and terrible for the usual store-and-forward networking. Instead you distribute a maximally entangled Bell pair to both ends of a link, perform a Bell state measurement between the qubit you want to send and your half of the pair, send two classical bits to the far end, and apply a local operation there. The state shows up at the far end without ever crossing the link, and since the classical bits travel no faster than light, relativity survives.&lt;/p&gt;
-&lt;p&gt;To go further, you chain segments. With pairs A, B and C, an entanglement-swapping measurement joins A to B, a second joins the result to C, and you have end-to-end entanglement. Swapping also doubles as routing: with quantum memories and a high enough entanglement distribution rate, you can steer entanglement to any source and sink you choose. The catch, from the paper by Sourabh Kumar, Nikolai Lauk and Christoph Simon that got Samuel interested in the field, is that entanglement generated at a given rate only propagates so far, so long links need quantum repeaters to regenerate it.&lt;/p&gt;
-&lt;h2&gt;What breaks first: qubits or the network?&lt;/h2&gt;
-&lt;p&gt;Both, in different ways. On the qubit side: errors programming initial states, decoherence from coupling with the environment, lifetimes measured in microseconds to milliseconds, gate operation errors, and photons absorbed by the fibre. Fidelity, a number between 0 and 1, tracks how healthy an entangled pair still is.&lt;/p&gt;
-&lt;p&gt;On the network side: pairs need high fidelity and purity before they set off; quantum error correction helps against decoherence, noise and loss but needs even more qubits; and synchronisation has to be far tighter than anything in today's networks, because a qubit's shelf life starts the moment it is entangled and every operation has to finish before it expires.&lt;/p&gt;
-&lt;h2&gt;How far away is the quantum internet?&lt;/h2&gt;
-&lt;p&gt;He leans on the 2016 work by Muralidharan and colleagues, which sorts repeaters into first, second and third generations depending on how error correction is applied to loss and operational error. Today, by his account, the field is still scratching around at first-generation repeaters.&lt;/p&gt;
-&lt;p&gt;"I think we are talking maybe ten years or so before we start to get to a reliable network at reasonable entanglement rates that can start to teleport at reasonable rates," he said, and then a few more years before a full quantum internet.&lt;/p&gt;
-&lt;p&gt;His closing sketch is a virtualised quantum data centre: a programmer writes an ordinary program, a compiler splits it into classical and quantum parts, and a manager places them. That leaves four open problems: compiling for mixed classical and quantum execution, networking quantum computers within a data centre, extending the rate and range of quantum links cost-effectively, and virtualising quantum data centre resources.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Network engineers and architects who want the teleportation and repeater story explained by someone from a networking company, and security people curious about the harvest-now risk.&lt;/p&gt;
+<title>Four Swift features that quietly do something else, explained in SIL</title>
+<link href="https://www.conf42.com/blog/mobile2022/obscure-swift-sil-autoclosure-default-values"/>
+<id>https://www.conf42.com/blog/mobile2022/obscure-swift-sil-autoclosure-default-values</id>
+<published>2026-12-22T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<summary>Pawel Lopusinski (Glovo) at Conf42 Mobile 2022 on four Swift surprises, from structs turning into NSObjects to autoclosure retain cycles</summary>
+<content type="html">&lt;p&gt;A pure Swift struct with no inheritance can pass an &lt;code&gt;is NSObject&lt;/code&gt; check, and that is one of the tamer findings in this talk. At Conf42 Mobile 2022, Pawel Lopusinski, iOS Developer at Glovo with about nine years of iOS behind him, took four everyday Swift features, bent them until they looked broken, then read the Swift Intermediate Language (SIL) to show why they actually behave as designed.&lt;/p&gt;
+&lt;p&gt;Bring a coffee; this one rewards attention. All samples come from Swift 5.5.1.&lt;/p&gt;
+&lt;h2&gt;What is SIL, and how do you read it?&lt;/h2&gt;
+&lt;p&gt;SIL is the intermediate step between your Swift source and the binary, where the compiler optimises and synthesises the generated parts, such as Codable conformances. Lopusinski uses SIL Inspector by Alex Blewitt (tip: it did not work when run from Xcode for him, but the built binary runs fine standalone) and Matt Godbolt's Compiler Explorer in the browser, which maps code to assembly.&lt;/p&gt;
+&lt;h2&gt;How does a struct become an NSObject?&lt;/h2&gt;
+&lt;p&gt;Swift has no base type; Objective-C has NSObject and &lt;code&gt;id&lt;/code&gt;. Swift's &lt;code&gt;Any&lt;/code&gt; holds anything, &lt;code&gt;AnyObject&lt;/code&gt; only classes. Cast an Int to NSNumber and bridging kicks in: the object is both NSNumber and Int, and also passes as Float, because the runtime checks whether the value can be represented without losing precision, not what it originally was. A 1.5 is a Float but not an Int.&lt;/p&gt;
+&lt;p&gt;Then the custom types. Assigning a plain struct to &lt;code&gt;AnyObject&lt;/code&gt; fails, but the error comes with a fix-it suggesting an explicit cast, and once applied it compiles. Ask whether that struct is an NSObject and the answer is yes. The Swift source explains it: classes are passed to Objective-C unchanged, types conforming to a private bridging protocol use their own bridging, and anything else gets boxed in an NSObject subclass. The reason is Swift Evolution proposal 116, which changed &lt;code&gt;id&lt;/code&gt; to import as &lt;code&gt;Any&lt;/code&gt; instead of &lt;code&gt;AnyObject&lt;/code&gt;, so structs could go straight into things like an NSError user info dictionary.&lt;/p&gt;
+&lt;h2&gt;Why does an autoclosure leak?&lt;/h2&gt;
+&lt;p&gt;&lt;code&gt;@autoclosure&lt;/code&gt; wraps the entire expression in a closure, so it may run later, more than once, or never. Pawel Lopusinski said at Conf42 Mobile 2022: "Whenever we see a method being called, we assume that it happens immediately." Autoclosure breaks that assumption, and Xcode's autocomplete just shows a plain String parameter.&lt;/p&gt;
+&lt;p&gt;His example: a class sets up a closed-source SDK in its init and passes it a method call on self through an escaping autoclosure. Because the whole expression is wrapped, self is captured strongly, and the class also holds the SDK strongly: a retain cycle. The usual weak-self closure, called inline, does not fix it. SIL shows your inner closure captures self weakly, but the generated autoclosure around it still captures self strongly. The fix is to define the weak closure outside the autoclosure expression, so the autoclosure only captures that closure. His API advice: if you make an autoclosure escaping, name the parameter so callers can tell.&lt;/p&gt;
+&lt;h2&gt;Which default value wins in a subclass?&lt;/h2&gt;
+&lt;p&gt;A &lt;code&gt;DatePrinter&lt;/code&gt; with a default argument of the current date, and an &lt;code&gt;EpochDatePrinter&lt;/code&gt; subclass overriding the method with a new default. Call it through a variable typed as the base class and the output looks stitched together: the subclass's implementation with the base class's default.&lt;/p&gt;
+&lt;p&gt;SIL explains why. The default value is not part of the method at all; it lives in a separate generator function chosen at the call site. The method is dispatched dynamically, but the default is picked statically from the type the compiler sees. Is that a bug? He leaves it open, noting that Kotlin rejects default values in overriding methods outright, and that protocols instead of inheritance avoid the trap.&lt;/p&gt;
+&lt;h2&gt;Can one type have two properties with the same name?&lt;/h2&gt;
+&lt;p&gt;Sort of. Swift forbids overloading properties, yet a protocol with an optional &lt;code&gt;String?&lt;/code&gt; requirement, a default implementation in an extension returning nil, and a conforming struct that declares a value without a type annotation gives you two. The struct's property is inferred as non-optional String, does not match the requirement, and the compiler happily uses the protocol default for it. Which value you get depends on the static type: direct access on the struct returns the string, access through the protocol existential goes through the witness table to the default nil.&lt;/p&gt;
+&lt;p&gt;Declaring the conformance in an extension gets you a near-miss warning, but stored properties cannot live in extensions, so the common pattern of declaring them in the type definition hides it. It gets nastier with third-party protocols and associated types; it was raised on the Swift forums and turned out to be required for library evolution, not a bug.&lt;/p&gt;
+&lt;h2&gt;Who should watch?&lt;/h2&gt;
+&lt;p&gt;Intermediate and senior iOS developers who want to know what the compiler really does with features they use daily. Newcomers get a tour of &lt;code&gt;@autoclosure&lt;/code&gt; and protocol extensions; everyone else gets a reason to open SIL Inspector.&lt;/p&gt;
 &lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Robert Slade on &lt;a href="https://www.conf42.com/Quantum_Computing_2022_Robert_Slade_implications_for_security"&gt;quantum computing's implications for security&lt;/a&gt; at the same event.&lt;/li&gt;
-&lt;li&gt;Rich Niemiec (Viscosity North America) on &lt;a href="https://www.conf42.com/Quantum_Computing_2024_Rich_Niemiec_quantum_entanglement_future"&gt;entanglement and a quantum computing future&lt;/a&gt; at Conf42 Quantum Computing 2024.&lt;/li&gt;
-&lt;li&gt;Chaitanya Kadiyala and Sadha Chilukoori on &lt;a href="https://www.conf42.com/Quantum_Computing_2024_Chaitanya_Kadiyala_Sadha_Chilukoori_quantum_network_management"&gt;quantum computing and network management with AI&lt;/a&gt; at Conf42 Quantum Computing 2024.&lt;/li&gt;
+&lt;li&gt;Frank Courville on &lt;a href="https://www.conf42.com/Mobile_2022_Frank_Courville_swift_power_of_state_machines"&gt;state machines in Swift&lt;/a&gt;, also at Conf42 Mobile 2022.&lt;/li&gt;
+&lt;li&gt;Julio Cesar Fernandez Munoz on &lt;a href="https://www.conf42.com/Mobile_2022_Julio_Cesar_Fernandez_Munoz_secure_coding"&gt;secure coding in iOS&lt;/a&gt; at Conf42 Mobile 2022.&lt;/li&gt;
+&lt;li&gt;Daniel Danielecki on &lt;a href="https://www.conf42.com/JavaScript_2021_Daniel_Danielecki_TypeScripts_Strict_Compiler"&gt;TypeScript's strict compiler options&lt;/a&gt; at Conf42 JavaScript 2021.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/lgUv1CYVT6M"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href="https://www.conf42.com/Mobile_2022_Pawel_Lopusinski_obscure_swift"&gt;Watch Pawel Lopusinski's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/I0zjYWjfPkg"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Conf42 SRE 2022: stop being the hero, start measuring</title>
-<link href="https://www.conf42.com/blog/sre2022/conf42-sre-2022-roundup"/>
-<id>https://www.conf42.com/blog/sre2022/conf42-sre-2022-roundup</id>
-<published>2026-12-21T00:00:00Z</published>
-<updated>2026-12-21T00:00:00Z</updated>
-<summary>The Conf42 Site Reliability Engineering 2022 roundup - 33 talks on SRE culture, SLOs and alerting, observability costs, overload, chaos and secure delivery.</summary>
-<content type="html">&lt;p&gt;&lt;a href="https://www.conf42.com/sre2022"&gt;Conf42 Site Reliability Engineering 2022&lt;/a&gt; went out on June 9, 2022 with 33 talks, and its loudest message was cultural: the SRE hero who saves every outage is a reliability risk, and the fix is shared knowledge, honest metrics and practice. The technical talks backed that up with SLO alerting, the real cost of metrics, overload protection at LinkedIn and Kubernetes chaos. Speakers came from Google, LinkedIn, AWS, Blameless, FireHydrant, Gremlin, Dynatrace, Logz.io, VictoriaMetrics, NGINX, Tailscale, incident.io and many more.&lt;/p&gt;
-&lt;p&gt;Every talk is on the &lt;a href="https://www.conf42.com/sre2022"&gt;event page&lt;/a&gt; and in the &lt;a href="https://youtube.com/playlist?list=PLIuxSyKxlQrD6irhy2GbMrApRWlc8mSFy"&gt;YouTube playlist&lt;/a&gt;.&lt;/p&gt;
-&lt;h2&gt;Why does the hero have to pass the ball?&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Malcolm_Preston_We_cant_all_be_shaq_pass_the_ball_make_it_happen"&gt;Malcolm Preston&lt;/a&gt; of FireHydrant compared the engineer who swoops in at 3am to Shaquille O'Neill: great for two points, but Shaq gets tired, gets hurt and burns out, so start with a runbook. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Kurt_Andersen_learning_team_casestudy"&gt;Kurt Andersen&lt;/a&gt; of Blameless told a LinkedIn case study where the first instinct, more data and Holt-Winters seasonality, mattered less than forming a learning team. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Niladri_Choudhuri_sre_antipatterns"&gt;Niladri Choudhuri&lt;/a&gt; of Xellentro listed SRE anti-patterns, from renaming ops to SRE to targeting 100% availability, and &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Rohit_Sinha_transformation_cultural_shift_data_science"&gt;Rohit Sinha&lt;/a&gt; of T-Systems treated SRE and data science as a transformation driver.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Kazuki_Higashiguchi_join_operational_works_devops_team"&gt;Kazuki Higashiguchi&lt;/a&gt; of Autify gave newcomers a way into operations: jump into problem reports and write down what you learn. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Paul_Marsicovetere_combat_sports_principles_sre"&gt;Paul Marsicovetere&lt;/a&gt; of Formidable brought five combat sports principles to on-call, rolling with the punches included, and &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Hila_Fish_migrating_entire_rd_scmbitbucket_gitlab"&gt;Hila Fish&lt;/a&gt; of Wix shared how she migrated an entire R&amp;amp;D organisation from Bitbucket Cloud to self-hosted GitLab on her own.&lt;/p&gt;
-&lt;h2&gt;Learning from incidents, on purpose&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Ramon_Medrano_Llamas_postmortem_culture_google"&gt;Ramon Medrano Llamas&lt;/a&gt; of Google walked through postmortem culture there: blameless, with criteria defined in advance, and action items classified into mitigation and prevention. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Lisa_Karlin_Curtis_incidents_levelup_teams"&gt;Lisa Karlin Curtis&lt;/a&gt; of incident.io explained how incidents, starting with a Postgres query plan gone wrong at GoCardless, accelerated her career. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Richard_Lewis_lmao_outages"&gt;Richard Lewis&lt;/a&gt; of 3Cloud gave the acronym of the day, LMAO (logs, metrics, alerts, observability), plus the case for playbooks.&lt;/p&gt;
-&lt;h2&gt;What should you alert on?&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Ricardo_Castro_alerting_slos_error_budget_policies"&gt;Ricardo Castro&lt;/a&gt; of Anova covered alerting on SLOs and the error budget policies that turn burn into decisions. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Michael_McAllister_four_golden_signals_monitoring_health_service"&gt;Michael McAllister&lt;/a&gt; of Teleport demonstrated the four golden signals (latency, traffic, errors, saturation) on a small two-tier service. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Abhijeet_Mishra_smoke_detectors_large_scale_production_systems"&gt;Abhijeet Mishra&lt;/a&gt; of last9.io built smoke detectors for large production systems, and &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Cristina_Buenahora_4_key_metrics_team_performance"&gt;Cristina Buenahora&lt;/a&gt; of Cortex used the four DORA metrics to answer whether your team is any good.&lt;/p&gt;
-&lt;h2&gt;How much observability can you afford?&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Dotan_Horovits_devops_observability_in_2022"&gt;Dotan Horovits&lt;/a&gt; of Logz.io brought the DevOps Pulse survey, where 68% of respondents believed their MTTR was improving. The data said otherwise: "nearly two thirds of the people take more than an hour to reach the full recovery," Dotan Horovits said at Conf42 SRE 2022. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Piyush_Verma_openmetrics_exporter"&gt;Piyush Verma&lt;/a&gt; of last9.io noted that 40% of your metrics might never be accessed and built an OpenMetrics exporter over CloudWatch and PromQL. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Aliaksandr_Valialkin_kubernetes_monitoring"&gt;Aliaksandr Valialkin&lt;/a&gt; of VictoriaMetrics explained why Kubernetes monitoring drowns you in metrics nobody standardised.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Dave_McAllister_opentelemetry_production_apps"&gt;Dave McAllister&lt;/a&gt; of NGINX shared lessons from adding OpenTelemetry to production apps, &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Samuel_Arogbonlo_logmetrics_prometheus"&gt;Samuel Arogbonlo&lt;/a&gt; of O(1) Labs turned logs into Prometheus metrics, &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Rajalakshmi_Srinivasan_observability_experiencedriven_economy"&gt;Rajalakshmi Srinivasan&lt;/a&gt; of Site24x7 tied observability to user experience, and &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Miriah_Peterson_data_reliability_engineering"&gt;Miriah Peterson&lt;/a&gt; of Weave argued that data pipelines need their own reliability engineers.&lt;/p&gt;
-&lt;h2&gt;Protecting services from load and from themselves&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Bryan_Barkley_Vivek_Deshpande_hodor_overload_linkedin"&gt;Bryan Barkley and Vivek Deshpande&lt;/a&gt; of LinkedIn presented Hodor, holistic overload detection and remediation for JVM microservices, which sheds load once a resource saturates. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Christian_Elsen_Lerna_Ekmekcioglu_reliable_multiregion_arch"&gt;Christian Elsen and Lerna Ekmekcioglu&lt;/a&gt; of AWS used Global Accelerator, with its 96 points of presence and traffic dials, for multi-region connectivity and blue/green failover. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Navendu_Pottekkat_sre_best_practices_api_design"&gt;Navendu Pottekkat&lt;/a&gt; of API7.ai moved API reliability into the Apache APISIX gateway, &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Priya_Singh_evolution_of_composable_architecture_graphql"&gt;Priya Singh&lt;/a&gt; of MuleSoft composed APIs with GraphQL, and &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Kolton_Andrus_reliability_101"&gt;Kolton Andrus&lt;/a&gt; of Gremlin taught Reliability 101: expect failure, keep it simple, question every critical dependency.&lt;/p&gt;
-&lt;h2&gt;Practise failure, ship safely&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Henrik_Rexed_kubernetes_chaos_engineering_production"&gt;Henrik Rexed&lt;/a&gt; of Dynatrace argued that Kubernetes' freedom needs chaos engineering to shine in production, and &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Eran_Levy_chaos_engineering_enhance_cloud_native_practices"&gt;Eran Levy&lt;/a&gt; of Cyren turned chaos workshops into on-call training. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Travis_Gosselin_unleashing_deploy_velocity_feature_flags"&gt;Travis Gosselin&lt;/a&gt; of SPS Commerce used feature flags to decouple deploy from release, and &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Andrew_Knight_open_testing"&gt;Andrew Knight&lt;/a&gt; of Applitools proposed opening tests like we open source.&lt;/p&gt;
-&lt;p&gt;On security, &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Martin_Wimpress_security_best_practices_production_ready_container"&gt;Martin Wimpress&lt;/a&gt; of Slim.ai gave five practices for production containers, with a base image comparison where Ubuntu, the largest image, had no critical or high vulnerabilities. &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Peter_ONeill_terraform_apply_secured_open_policy_agent"&gt;Peter ONeill&lt;/a&gt; of Styra secured terraform apply with Open Policy Agent, and &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Xe_Iaso_static_code_analysis"&gt;Xe Iaso&lt;/a&gt; of Tailscale showed how static analysis keeps incorrect code from setting production on fire at 3AM.&lt;/p&gt;
-&lt;h2&gt;Thanks to the sponsors&lt;/h2&gt;
-&lt;p&gt;Diamond sponsors &lt;a href="https://www.blameless.com/"&gt;Blameless&lt;/a&gt; and &lt;a href="https://firehydrant.io"&gt;FireHydrant&lt;/a&gt;, platinum sponsor &lt;a href="https://www.mulesoft.com/"&gt;MuleSoft&lt;/a&gt;, gold sponsors &lt;a href="https://www.cortex.io/"&gt;Cortex&lt;/a&gt;, &lt;a href="https://www.gremlin.com"&gt;Gremlin&lt;/a&gt; and &lt;a href="https://www.site24x7.com/"&gt;Site24x7&lt;/a&gt;, video sponsor &lt;a href="https://goteleport.com/"&gt;Teleport&lt;/a&gt; and silver sponsors &lt;a href="https://o1labs.org/"&gt;(0)1 Labs&lt;/a&gt;, &lt;a href="https://rootly.com/"&gt;Rootly&lt;/a&gt; and &lt;a href="https://www.styra.com/"&gt;Styra&lt;/a&gt; made it happen, with media partners including &lt;a href="https://devopsindiasummit.com/"&gt;DevOps India Summit&lt;/a&gt;, &lt;a href="https://www.manning.com"&gt;Manning&lt;/a&gt; and &lt;a href="https://www.packtpub.com/"&gt;Packt&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The series came back as &lt;a href="https://www.conf42.com/sre2023"&gt;Conf42 SRE 2023&lt;/a&gt;. Shaq still needs a day off.&lt;/p&gt;</content>
+<title>iOS gives you the Secure Enclave; the rest of the app is on you</title>
+<link href="https://www.conf42.com/blog/mobile2022/ios-secure-coding-file-protection-cryptokit"/>
+<id>https://www.conf42.com/blog/mobile2022/ios-secure-coding-file-protection-cryptokit</id>
+<published>2026-12-22T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<summary>Julio Cesar Fernandez Munoz (Apple Coding Academy) at Conf42 Mobile 2022 on how iOS security works and what developers must add with CryptoKit</summary>
+<content type="html">&lt;p&gt;The iPhone's hardware security is excellent, and it still does not protect the JSON file your app writes to disk. At Conf42 Mobile 2022, Julio Cesar Fernandez Munoz, Swift Developer Evangelist and podcaster at Apple Coding Academy, walked from the history of iOS security to the code a developer has to write: file protection classes, hashing and encryption with CryptoKit, and the easy leaks through app snapshots and backups.&lt;/p&gt;
+&lt;p&gt;Roughly half background, half Swift code you can lift into a project.&lt;/p&gt;
+&lt;h2&gt;How did iPhone security get here?&lt;/h2&gt;
+&lt;p&gt;He starts with Darwin, the BSD-based kernel under every Apple OS, then goes back to the first iPhone, which was far less secure than the phones of 2022. No third-party apps (the official answer was web apps), but code signing from day one: only code signed by Apple would run. A crypto coprocessor held two AES keys burned into the chip, a global GID key and a per-device UID key. Everything else was weak by modern standards: the passcode sat in the keychain unhashed, so clearing that record opened the phone to anyone; the keychain was an SQLite database where only password items were encrypted, all with one key; and the file system was not encrypted at all.&lt;/p&gt;
+&lt;p&gt;The modern picture rests on the Secure Enclave, introduced with the A7: a black box that encrypts and decrypts on request, holds Touch ID and Face ID data, and never lets keys leave the chip, with a unique key per file. On top sit entitlements controlling access to things like iCloud, ASLR, and execute-never memory pages so injected code cannot run.&lt;/p&gt;
+&lt;h2&gt;What does App Transport Security force on you?&lt;/h2&gt;
+&lt;p&gt;All networking goes through URLSession, so Alamofire and AFNetworking are wrappers around it. ATS has required modern TLS, strong certificate keys and forward-secret key agreement since the end of 2016, with narrow exceptions such as localhost while debugging.&lt;/p&gt;
+&lt;h2&gt;Which file protection class should you use?&lt;/h2&gt;
+&lt;p&gt;This is the most practical section. There are four classes:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;None&lt;/strong&gt;: no encryption beyond the file system being mounted.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Complete until first user authentication&lt;/strong&gt;: the default. Encrypted until the first passcode entry after boot, then readable even while the phone is locked, which is what music, podcasts, Bluetooth and location need.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Complete unless open&lt;/strong&gt;: encrypted when locked, except files already open, which are encrypted once the process closes them. Good for background uploads and downloads.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Complete&lt;/strong&gt;: encrypted and unreadable whenever the device is locked. His choice for most data.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;In code, that is a write with the atomic option (write to a temporary file, then move it into place) plus complete file protection.&lt;/p&gt;
+&lt;h2&gt;What should you never store in plain files?&lt;/h2&gt;
+&lt;p&gt;Anything sensitive. JSON, plists, Core Data and SQLite are all readable by anyone who gets at the files. Audit what the app stores before writing it, keep some data only on the server or in memory, use the system containers (keychain, HealthKit) where they exist, and encrypt local databases. Realm takes an encryption key; with Core Data you build a transparent encryption layer yourself. Even enum raw values in a sensitive data set should not be readable strings.&lt;/p&gt;
+&lt;h2&gt;How do you hash and encrypt with CryptoKit?&lt;/h2&gt;
+&lt;p&gt;Three building blocks, all in a few lines:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Random bytes&lt;/strong&gt; from &lt;code&gt;SecRandomCopyBytes&lt;/code&gt; into a byte array, turned into &lt;code&gt;Data&lt;/code&gt;: cryptographically secure random numbers to use as keys.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Password hashing&lt;/strong&gt; with HMAC-SHA256 and a symmetric key, stored as Base64, and validated by recomputing the authentication code, never by decrypting.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Encryption&lt;/strong&gt; with AES-GCM (or ChaCha20, the other algorithm he recommends), which gives confidentiality and integrity together and parallelises well. Seal the data with a key and authenticating data, store the combined sealed box, and open it later with the same pair. RC4 and 3DES are out.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;What about screenshots and backups?&lt;/h2&gt;
+&lt;p&gt;When an app goes to the background, iOS snapshots its last screen for the app switcher. In SwiftUI, the &lt;code&gt;privacySensitive&lt;/code&gt; modifier blurs a view in that state; in UIKit, observe the will-resign-active notification, cover the screen with a blank view controller, and dismiss it on did-become-active. And mark key files as excluded from backup through their URL resource values, because an unencrypted iTunes backup is the easy way into an app's files.&lt;/p&gt;
+&lt;h2&gt;Is any of this enough?&lt;/h2&gt;
+&lt;p&gt;No device is ever 100% secure, he says, and patching fast is the only defence against zero-days. His closing advice is to wrap these practices in your own Swift package and reuse it, keep third-party libraries updated, or skip them and go native. Julio Cesar Fernandez Munoz said at Conf42 Mobile 2022: "we don't know who is behind a third party library and we are relying on their good faith and good security practice blindly."&lt;/p&gt;
+&lt;h2&gt;Who should watch?&lt;/h2&gt;
+&lt;p&gt;iOS developers who store anything sensitive on the device and have never chosen a file protection class on purpose. Security engineers will know the theory; the CryptoKit and snapshot code is the reason to watch.&lt;/p&gt;
+&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Sheshananda Reddy Kandula on &lt;a href="https://www.conf42.com/DevOps_2025_Sheshananda_Reddy_Kandula_mobile_security_automation"&gt;mobile security automation&lt;/a&gt; at Conf42 DevOps 2025.&lt;/li&gt;
+&lt;li&gt;Rizel Scarlett on &lt;a href="https://www.conf42.com/JavaScript_2024_Rizel_Scarlett_56_jsonwebtokens_mobile_security"&gt;JSON web tokens and mobile security&lt;/a&gt; at Conf42 JavaScript 2024.&lt;/li&gt;
+&lt;li&gt;Pawel Lopusinski on &lt;a href="https://www.conf42.com/Mobile_2022_Pawel_Lopusinski_obscure_swift"&gt;obscure Swift&lt;/a&gt;, also at Conf42 Mobile 2022.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.conf42.com/Mobile_2022_Julio_Cesar_Fernandez_Munoz_secure_coding"&gt;Watch Julio Cesar Fernandez Munoz's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/9TMor_Yqypw"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Prometheus doesn't take logs, so parse them into metrics first</title>
-<link href="https://www.conf42.com/blog/sre2022/vector-turns-logs-into-prometheus-metrics"/>
-<id>https://www.conf42.com/blog/sre2022/vector-turns-logs-into-prometheus-metrics</id>
-<published>2026-12-21T00:00:00Z</published>
-<updated>2026-12-21T00:00:00Z</updated>
-<summary>Samuel Arogbonlo (O(1) Labs) at Conf42 Site Reliability Engineering 2022 on turning logs into Prometheus metrics with Vector, and actionable alerts</summary>
-<content type="html">&lt;p&gt;Your logs know why the server crashed; Prometheus only understands numbers. At Conf42 Site Reliability Engineering 2022, Samuel Arogbonlo, Senior Infrastructure Engineer at O(1) Labs (the team behind Mina Protocol), walked through using Vector, the open source observability data pipeline, to turn log lines into metrics Prometheus can scrape - and argued that the metrics you choose and the alerts you set matter more than the plumbing.&lt;/p&gt;
-&lt;p&gt;This is a short introductory talk: a good first look at the log-to-metric pattern, not a deep configuration walkthrough.&lt;/p&gt;
-&lt;h2&gt;Why bother with log metrics at all?&lt;/h2&gt;
-&lt;p&gt;Arogbonlo lists the use cases he sees: cutting total observability cost, improving performance and reliability of the observability stack, switching vendors without disrupting workflows, better data quality, and consolidating agents so you are not running one per tool.&lt;/p&gt;
-&lt;p&gt;His case for logs in SRE is the crash you cannot catch live. When a server dies before you can log in, restart it, tail the logs, and wait: the last line before it falls over often names the culprit, whether that is the image, the config or memory. Metrics are the other half, with a firm rule borrowed from the SRE literature on his slides: each exposed metric should serve a purpose, and you should resist exporting metrics just because they are easy to generate.&lt;/p&gt;
-&lt;h2&gt;The pipeline in five steps&lt;/h2&gt;
-&lt;p&gt;Vector sits between your servers and Prometheus. "Prometheus does not accept logs, it accepts metrics," Arogbonlo said at Conf42 Site Reliability Engineering 2022, and Vector is the converter. His best practices, in order:&lt;/p&gt;
+<title>A video editor inside your Android app, in five steps and one SDK</title>
+<link href="https://www.conf42.com/blog/mobile2022/huawei-video-editor-kit-five-steps"/>
+<id>https://www.conf42.com/blog/mobile2022/huawei-video-editor-kit-five-steps</id>
+<published>2026-12-22T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<summary>Giovanni Laquidara (Huawei) at Conf42 Mobile 2022 on adding video editing to an Android app with HMS Core Video Editor Kit, from setup to timelines</summary>
+<content type="html">&lt;p&gt;Building video editing into an Android app from scratch means timelines, codecs, effects and a UI people can actually use. At Conf42 Mobile 2022, Giovanni Laquidara, Developer Advocate at Huawei, showed the shortcut his employer sells: HMS Core Video Editor Kit, which gets a working editor screen into an app in five steps, plus a lower-level SDK for teams that want their own UI.&lt;/p&gt;
+&lt;p&gt;To be clear about scope: this is a vendor walkthrough of Huawei's own kit. Laquidara says it runs on Android smartphones from Android 7 up, not only Huawei devices.&lt;/p&gt;
+&lt;h2&gt;Why would an app need an editor at all?&lt;/h2&gt;
+&lt;p&gt;His starting point is that video is now the main content on phones, and the videos people share are rarely raw recordings: they add stickers, sound effects and text. Standalone editors exist, the social apps build their own, and Laquidara argues the Android editors on Google Play often lag behind their iOS counterparts because the work is hard. A drop-in kit is his answer for teams that want editing as a feature rather than a product.&lt;/p&gt;
+&lt;h2&gt;What are the five steps?&lt;/h2&gt;
+&lt;p&gt;Before step one there is a prerequisite: a Huawei ID and access to the AppGallery Connect developer console, which he says takes a couple of days.&lt;/p&gt;
 &lt;ol&gt;
-&lt;li&gt;Set up the source and web server configuration in vector.toml; a handful of lines in the docs gets it running.&lt;/li&gt;
-&lt;li&gt;Parse the logs before transforming them. Unparsed lines cannot become metrics, and he has seen people skip this step and wonder why nothing arrives.&lt;/li&gt;
-&lt;li&gt;Count deliberately. Decide what you actually want - request status, service status, how many 200s versus 404s - and count those components and strings, rather than shipping everything and drowning in it.&lt;/li&gt;
-&lt;li&gt;Expose the result with Vector's Prometheus exporter sink so Prometheus can scrape the URL.&lt;/li&gt;
-&lt;li&gt;Check the scrape on a dashboard before trusting it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Console setup.&lt;/strong&gt; Create the app in AppGallery Connect, enable Video Editor Kit under Manage APIs, note your API key, and download &lt;code&gt;agconnect-services.json&lt;/code&gt;, the configuration file that plays the same role as Google's services JSON.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Gradle.&lt;/strong&gt; Add Huawei's Maven repository and the AppGallery Connect plugin to the project build file, then apply the plugin and add the Video Editor UI SDK as a dependency in the app build file.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Permissions.&lt;/strong&gt; The list looks long, and he explains each one: internet because the kit is API-based, external storage read and write to import material and export the result, microphone to record voice-over, and vibrate, which is how the editor tells users they dropped a sticker or text outside the allowed area.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Export callback.&lt;/strong&gt; A mandatory &lt;code&gt;MediaExportCallback&lt;/code&gt;, so the SDK knows what to do once a video is exported. His sample just logs.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Launch.&lt;/strong&gt; Set a license ID (an identifier for your user, which you can use to assign quotas; a random UUID works for a demo), set the API key, register the callback, and launch the editor activity.&lt;/li&gt;
 &lt;/ol&gt;
-&lt;h2&gt;Alert on what needs a human&lt;/h2&gt;
-&lt;p&gt;The last practice is the one with the most opinion in it. A Kubernetes pod that restarts and recovers by itself should not page anyone; a crash loop or a down service should. Set thresholds that catch problems before users feel them without causing alert fatigue, and route notifications to the team that can act, in time, including whoever is on call. His closing line, from the slides: a good monitoring system pays dividends, and it is worth iterating until you get it right.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Engineers new to Prometheus or to Vector who want the shape of a log-to-metrics pipeline in one sitting. If you already run Vector in production, the alerting section is the part to keep; the rest will be familiar.&lt;/p&gt;
+&lt;p&gt;The result is a full editor screen: import clips, arrange them on a timeline, add stickers, effects and text, then export.&lt;/p&gt;
+&lt;h2&gt;Can you change what users see?&lt;/h2&gt;
+&lt;p&gt;Partly, from the console. Stickers, effects and other material come from Huawei's library, and the Video Editor Kit section of AppGallery Connect lets you choose which are available to your users. Custom material was not supported yet. Giovanni Laquidara said at Conf42 Mobile 2022: "But you still cannot upload your own resources." No custom PNG or GIF stickers; he described that as a future feature.&lt;/p&gt;
+&lt;h2&gt;And if the stock UI does not fit?&lt;/h2&gt;
+&lt;p&gt;That is what the second SDK is for, which Huawei calls the fundamental capability SDK. Swap the UI dependency for the plain video editor SDK and you get the engine without the screens. The structure is worth knowing even if you never touch this kit, because it is how most editing engines are shaped:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;A &lt;code&gt;HuaweiVideoEditor&lt;/code&gt; object, created once and initialised with its environment, attached to a layout of your own (a LinearLayout is enough) as its display.&lt;/li&gt;
+&lt;li&gt;A timeline inside it, made of lanes: a video lane for clips, images and transitions, an audio lane for music and sound, a sticker lane for stickers and text, and effect lanes for sound and video effects.&lt;/li&gt;
+&lt;li&gt;Append methods on each lane to add your own assets, playback control with a play callback and a play-timeline call taking start and end times, and an export manager that writes the final file with the properties you choose.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Both flavours are in Huawei's HMS Core GitHub organisation as a video editor demo, with the UI demo and the SDK demo in separate directories.&lt;/p&gt;
+&lt;h2&gt;Who should watch?&lt;/h2&gt;
+&lt;p&gt;Android developers who need video editing as a feature, not as their core product, and are fine with a Huawei account and a Huawei-hosted service behind it. If you want to understand editing internals, the lane-based timeline model is the useful part; the rest is setup.&lt;/p&gt;
 &lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Piyush Verma on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Piyush_Verma_openmetrics_exporter"&gt;choosing which metrics to emit with openmetrics-exporter&lt;/a&gt;, also at SRE 2022.&lt;/li&gt;
-&lt;li&gt;Ricardo Castro on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Ricardo_Castro_alerting_slos_error_budget_policies"&gt;alerting on SLOs and error budget policies&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Phil Wilkins on &lt;a href="https://www.conf42.com/Cloud_Native_2021_Phil_Wilkins_logs_fluentd"&gt;logs with Fluentd&lt;/a&gt; at Conf42 Cloud Native 2021.&lt;/li&gt;
+&lt;li&gt;Martin Alvarez-Espinar, also from Huawei, on &lt;a href="https://www.conf42.com/JavaScript_2021_Martin_AlvarezEspinar_Quick_Apps_frictionless_UX"&gt;Quick Apps and frictionless UX&lt;/a&gt; at Conf42 JavaScript 2021.&lt;/li&gt;
+&lt;li&gt;Dmitriy Kovalenko on &lt;a href="https://www.conf42.com/Rustlang_2022_Dmitriy_Kovalenko_programmatic_videos"&gt;programmatic videos&lt;/a&gt; at Conf42 Rustlang 2022.&lt;/li&gt;
+&lt;li&gt;Ahmed Tikiwa on &lt;a href="https://www.conf42.com/Mobile_2022_Ahmed_Tikiwa_xml_transforming_large_app_jetpack_compose"&gt;migrating a large app to Jetpack Compose&lt;/a&gt;, also at Conf42 Mobile 2022.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Samuel_Arogbonlo_logmetrics_prometheus"&gt;Watch Samuel Arogbonlo's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/hQXBC2F8Lig"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href="https://www.conf42.com/Mobile_2022_Giovanni_Laquidara_develop_video_editing_app_in_5_steps"&gt;Watch Giovanni Laquidara's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/QTSVYFubJ9c"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>The biggest base image ended up the safest container</title>
-<link href="https://www.conf42.com/blog/sre2022/ubuntu-beats-alpine-for-python-containers"/>
-<id>https://www.conf42.com/blog/sre2022/ubuntu-beats-alpine-for-python-containers</id>
-<published>2026-12-21T00:00:00Z</published>
-<updated>2026-12-21T00:00:00Z</updated>
-<summary>Martin Wimpress (Slim.ai) at Conf42 Site Reliability Engineering 2022 on container hardening, comparing base images by CVEs, and slimming a Python image</summary>
-<content type="html">&lt;p&gt;Smaller is safer, says the adage, and Martin Wimpress spent his Conf42 Site Reliability Engineering 2022 talk testing it. Wimpress, Senior Director of Developer Relations and Community at Slim.ai, built the same small Python Flask app on four base images, scanned each one, and found that Ubuntu 22.04, the largest of the four, had no critical or high vulnerabilities. After slimming it with the open-source DockerSlim, it came out within 5 MB of a slimmed Alpine image with zero known vulnerabilities.&lt;/p&gt;
-&lt;p&gt;It is a vendor talk (the analysis runs in Slim.ai's SaaS and Docker Desktop extension), but the practices and measurements hold up without the product. The title promises five practices; Wimpress admits at the end that he gave you more than five.&lt;/p&gt;
-&lt;h2&gt;The Dockerfile basics that matter for security&lt;/h2&gt;
-&lt;p&gt;His starting Dockerfile already follows the usual rules: official base image, a work directory, layers ordered to minimise cache invalidation, files copied only when needed, an exposed port, an ENTRYPOINT for proper signal handling. Then the security-specific changes:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Run as nobody.&lt;/strong&gt; Without a USER line the app runs as root, and an attacker who gets in has the container and every tool shipped in it. The unprivileged nobody account exists in Debian, Ubuntu, RHEL, Alpine and distroless.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Pin the base image.&lt;/strong&gt; The latest tag means no single source of truth for your bill of materials and surprise major-version bumps. He pins to a specific distro and language version (python:3.9.13-slim-bullseye) and lets security scanning drive updates.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Do run apt-get upgrade.&lt;/strong&gt; The old advice was to avoid it. His point: vendors refresh base images under the same tag, but there can be days between a fix landing in the package repositories and the new image reaching the registry. On a pinned, stable base, upgrades are security and severe bug fixes only.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Watch the layer cache.&lt;/strong&gt; Docker reuses a cached layer if the command text hasn't changed, so your apt-get line keeps installing old packages after the distro has shipped fixes. Keep your normal build, and add a nightly rebuild with the pull and no-cache flags.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Skip recommended packages.&lt;/strong&gt; On Ubuntu, installing Python with the no-install-recommends option saved about 266 MB.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;What is actually in the image?&lt;/h2&gt;
-&lt;p&gt;Scan every production image and generate SBOMs in the pipeline. For the talk he used docker scan (powered by Snyk) and docker sbom (powered by Syft), and mentions Trivy, Grype and Clair as alternatives worth trying.&lt;/p&gt;
-&lt;p&gt;"Knowing what's inside your container is critical to securing your software supply chain," Wimpress said at Conf42 Site Reliability Engineering 2022.&lt;/p&gt;
-&lt;h2&gt;Four base images, scanned&lt;/h2&gt;
-&lt;p&gt;The regular python:3.9.13-bullseye image is 915 MB. With the app and its eleven pip dependencies, the slimmer candidates came to 62 MB on Alpine 3.15, 72 MB on distroless, 135 MB on python slim-bullseye and 139 MB on Ubuntu 22.04. The vulnerability counts don't follow the sizes:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Alpine: 0.&lt;/li&gt;
-&lt;li&gt;Ubuntu 22.04: 15, none critical or high.&lt;/li&gt;
-&lt;li&gt;Distroless (Debian 11): 46, three critical and seven high, and with no apt-get inside, hard to patch.&lt;/li&gt;
-&lt;li&gt;python slim-bullseye (Debian 11): 84, thirteen critical and three high, all in system packages.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Why does Ubuntu beat its own parent? Wimpress, a Debian contributor himself, credits the commercial security team: Canonical commits to SLAs for mitigating critical and high vulnerabilities over a release's supported life, as do Red Hat and SUSE, while Debian is a community project doing its best. He gives one example: the glibc CVE-2021-3999 was still present in the Debian 11 images, already mitigated in Ubuntu, and never present in Alpine because it uses musl.&lt;/p&gt;
-&lt;h2&gt;So why not just use Alpine?&lt;/h2&gt;
-&lt;p&gt;Because of musl. Python, Node and some other languages can build much more slowly on Alpine and hit runtime bugs that come from musl versus glibc.&lt;/p&gt;
-&lt;p&gt;"Personally, I do not recommend using Alpine for Python apps, but it can be great for Go and Rust," Wimpress said.&lt;/p&gt;
-&lt;h2&gt;Slimming: Ubuntu's patching with Alpine's footprint&lt;/h2&gt;
-&lt;p&gt;DockerSlim analyses what the app actually uses, through static and dynamic tracing, and builds a new single-layer image containing only those files. On this simple app the reductions were 3 to 6 times (Ubuntu went from 139 MB to 25 MB); he says complex applications often see 10 to 30 times. Slim.ai's report on the top 100 public container images found more and more test, QA and infrastructure tooling left in production images, which is exactly what an attacker wants to find.&lt;/p&gt;
-&lt;p&gt;The catch: scanners often can't assess a slimmed image because the package metadata is gone, so checking is manual. In the demo he searches the Ubuntu image for the Python mailcap module, which carried two of the low-severity findings, finds it in the original and not in the slimmed one. The app never used it, so the vulnerability left with it. The same check cleared the medium findings in e2fsprogs, libsqlite3 and perl-base.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Anyone who writes Dockerfiles for production, especially Python teams that picked Alpine for its size. The base-image table and the layer-caching point are worth the time even if you never touch Slim.ai.&lt;/p&gt;
+<title>Getting your first iOS job? Record the interview and pick the supervisor</title>
+<link href="https://www.conf42.com/blog/mobile2022/first-ios-job-record-your-interviews"/>
+<id>https://www.conf42.com/blog/mobile2022/first-ios-job-record-your-interviews</id>
+<published>2026-12-22T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<summary>Ivan Besarab (Innit.inc) at Conf42 Mobile 2022 on starting as an iOS developer, from courses and GitHub to the first job and career moves</summary>
+<content type="html">&lt;p&gt;The most useful career tip in Ivan Besarab's short Conf42 Mobile 2022 talk costs nothing: record your technical interviews. Besarab, iOS Team Lead at Innit.inc, with seven years as an iOS engineer and about six teaching iOS courses, lays out a three-stage roadmap for people starting out (education, first job, building a career) with networking running underneath all three.&lt;/p&gt;
+&lt;p&gt;It is a ten-minute talk for beginners, and it says so. No code, just the advice a team lead gives a junior over lunch.&lt;/p&gt;
+&lt;h2&gt;What should you learn first?&lt;/h2&gt;
+&lt;p&gt;Start by finding out whether coding is for you: anyone can code, so give it a shot. Pick a course with no prerequisites and work through it lesson by lesson, assignment by assignment. Besarab prefers small chunks. The order he recommends is basics, then object-oriented programming together with UI (SwiftUI or Interface Builder, it does not matter which), then patterns, from delegation up to MVC, MVP and MVVM.&lt;/p&gt;
+&lt;p&gt;He measures the result by three things. The most important is being able to solve problems on your own: take a loop over a collection and work out the multidimensional version, search well, and adapt a Stack Overflow answer to your code. Second, a GitHub profile; as a hiring lead he wants to see how your study progressed through demo projects. Third, optional but a large plus, an app you actually shipped to the App Store, linked from your resume.&lt;/p&gt;
+&lt;p&gt;How long it takes varies. Some of his students became developers in two or three months, others took a year. Quality matters more than speed.&lt;/p&gt;
+&lt;h2&gt;How do you get through the first interview?&lt;/h2&gt;
+&lt;p&gt;Collect the technical requirements from real job ads into a list, then work through the blind spots. You do not need to know all of Foundation and UIKit, just the general things: how arrays and dictionaries work, objects versus structs, what Swift is.&lt;/p&gt;
+&lt;p&gt;Then the tip. Ivan Besarab said at Conf42 Mobile 2022 that you should "record your interview to get back to any question at any time." A failed interview becomes study material, on top of whatever feedback the interviewer gives you.&lt;/p&gt;
+&lt;p&gt;When the company asks whether you have questions, ask about the team you would join and, if possible, talk to its members. For a first job you will stay six months to two years, and a good supervisor bends the learning curve sharply upward. Besarab is blunt about the alternative: starting as the only developer on a team was not a good experience for him, and he does not recommend it. Finally, do not accept the first offer. Ask for another week, compare, then decide.&lt;/p&gt;
+&lt;h2&gt;When is it time to move?&lt;/h2&gt;
+&lt;p&gt;His red flags: your skills have not improved in two years, or your work has turned into routine tasks with no challenge. Then ask for a different team or change company. He also interviews at other companies about every six months, even when he is not planning to leave: he learns something every time, sees what other teams are building, and an offer in hand is a good argument for a raise.&lt;/p&gt;
+&lt;h2&gt;Why does networking sit under everything?&lt;/h2&gt;
+&lt;p&gt;Because a lot of his career decisions came from the people around him. Hackathons, conferences and meetups are where those connections start. His summary: invest in education, avoid being a solo developer on your first job, take on challenges, and remember that IT is as much about people as about software.&lt;/p&gt;
+&lt;h2&gt;Who should watch?&lt;/h2&gt;
+&lt;p&gt;People learning iOS development or just past their first course, and anyone mentoring them. Experienced developers will not learn new Swift here, though the six-monthly interview habit might start an argument at your next one-on-one.&lt;/p&gt;
 &lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Rob Richardson on &lt;a href="https://www.conf42.com/DevSecOps_2021_Rob_Richardson_container_scanning_run_fast_stay_safe"&gt;container scanning&lt;/a&gt; at Conf42 DevSecOps 2021.&lt;/li&gt;
-&lt;li&gt;Ciara Carey on &lt;a href="https://www.conf42.com/DevSecOps_2022_Ciara_Carey_software_bill_of_materials_sboms_actionable"&gt;making SBOMs actionable&lt;/a&gt; at Conf42 DevSecOps 2022.&lt;/li&gt;
-&lt;li&gt;Brian Vermeer on &lt;a href="https://www.conf42.com/Cloud_Native_2021_Brian_Vermeer_containers_breaking_in"&gt;breaking into containers&lt;/a&gt; at Conf42 Cloud Native 2021.&lt;/li&gt;
+&lt;li&gt;Namkat Cedrick on &lt;a href="https://www.conf42.com/Golang_2025_Namkat_Cedrick_career_experience_journey"&gt;how Go changed his career&lt;/a&gt; at Conf42 Golang 2025.&lt;/li&gt;
+&lt;li&gt;Lauren Hayward Schaefer on &lt;a href="https://www.conf42.com/Python_2023_Lauren_Hayward_Schaefer_level_up_technical_career_writing"&gt;levelling up a technical career through writing&lt;/a&gt; at Conf42 Python 2023.&lt;/li&gt;
+&lt;li&gt;Frank Courville on &lt;a href="https://www.conf42.com/Mobile_2022_Frank_Courville_swift_power_of_state_machines"&gt;state machines in Swift&lt;/a&gt;, the next step once the basics stick, at Conf42 Mobile 2022.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Martin_Wimpress_security_best_practices_production_ready_container"&gt;Watch Martin Wimpress's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/TDm-EN_afuY"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href="https://www.conf42.com/Mobile_2022_Ivan_Besarab_iOS_background_modes_timeframes_availability"&gt;Watch Ivan Besarab's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/sgrN905N0tA"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Valid Go is not correct Go, and staticcheck guards the gap</title>
-<link href="https://www.conf42.com/blog/sre2022/staticcheck-lets-sres-sleep"/>
-<id>https://www.conf42.com/blog/sre2022/staticcheck-lets-sres-sleep</id>
-<published>2026-12-21T00:00:00Z</published>
-<updated>2026-12-21T00:00:00Z</updated>
-<summary>Xe Iaso (Tailscale) at Conf42 Site Reliability Engineering 2022 on go vet and staticcheck blocking the trivial Go bugs that page SREs at 3 a.m.</summary>
-<content type="html">&lt;p&gt;Code that never reaches production cannot page you at 3 a.m. At Conf42 Site Reliability Engineering 2022, Xe Iaso, Archmage of Infrastructure at Tailscale, showed three Go bugs that compile cleanly and fail at runtime, how go vet and staticcheck catch them in CI, and why this is ultimately a talk about SRE health rather than linters.&lt;/p&gt;
-&lt;h2&gt;Why doesn't the compiler catch these?&lt;/h2&gt;
-&lt;p&gt;The Go spec describes valid programs, not correct ones. "The specification doesn't define what correct go code is, it only defines what valid go code is," Iaso said at Conf42 Site Reliability Engineering 2022. Proving correctness is an open research problem that, in Iaso's words, small scrappy startups like Google, Microsoft and Apple struggle with. Rust and Haskell make these mistakes harder, not impossible. Static analysis is the pragmatic middle path: closer to correct without porting everything to Rust.&lt;/p&gt;
-&lt;p&gt;Go also leaves these checks out of go build on purpose. The Go team would rather you compile buggy code than have the compiler reject valid code by accident, trusting tests, tools and human review to sit between the programmer and production. A subset of go vet checks with no known false positives runs automatically under go test; the rest belong in CI.&lt;/p&gt;
-&lt;p&gt;What static analysis can prove: resources you forgot to release, typos the compiler cannot see (often struct tags), invalid constants such as time formats, URLs and regular expressions, and a wide range of predictable crashes.&lt;/p&gt;
-&lt;h2&gt;Bug one: the deferred close in the wrong place&lt;/h2&gt;
-&lt;p&gt;Reading an HTTP response body without closing it leaks the connection, and eventually the server runs out of sockets at 3 a.m. The obvious fix, deferring the body close right after the GET call, is also wrong: if the request failed, the response is nil and the deferred close panics on the way out. go vet flags it with &lt;code&gt;using resp before checking for errors&lt;/code&gt;. Move the defer below the error check and it behaves.&lt;/p&gt;
-&lt;h2&gt;Bug two: the shadowed type assertion&lt;/h2&gt;
-&lt;p&gt;Go lets you scope variables to an if statement, which makes it easy to shadow a variable with a type assertion of the same name. When the assertion fails, the inner variable is a zero-valued int, so the error branch reports an unexpected type of int, about a value that was never an int. It will confuse you thoroughly. staticcheck catches it; the fix is to give the asserted value its own name, such as xInt.&lt;/p&gt;
-&lt;h2&gt;Bug three: the nil that isn't nil&lt;/h2&gt;
-&lt;p&gt;A custom error type with a pointer receiver, returned from a function whose return type is the error interface. If the function returns a nil pointer of that concrete type, the interface box still exists, so the not-nil check passes and calling Error() panics with a nil pointer dereference. staticcheck reports &lt;code&gt;doWork never returns a nil interface value&lt;/code&gt;. Returning an untyped nil instead fixes it.&lt;/p&gt;
-&lt;h2&gt;Why is this an SRE talk?&lt;/h2&gt;
-&lt;p&gt;Because the pager is a health problem. Iaso describes burnout from on-call that severely affected their health, a near panic attack the last time the pager went off, and permanent career changes made to never be in that position again. Pages should be for things that are measurably novel, not for errors that tooling could have blocked. Static analysis in CI will not make things perfect, but trivial errors stop shipping and people sleep better. "When the machines come to take our jobs, I hope that this is one of the first that they take," Iaso said.&lt;/p&gt;
-&lt;p&gt;Iaso closes by asking Go shops to sponsor Dominik Honnef, staticcheck's author, on GitHub: the better he sleeps, the better you sleep. For other languages, the honest advice is to research the equivalent tools with your team, because it is worth the teething pains.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Go developers who have not added staticcheck to CI yet (there is a GitHub Action for it), and anyone who needs a persuasive case for why on-call sleep is an engineering concern.&lt;/p&gt;
+<title>Your app's carbon footprint starts on the iPhone battery screen</title>
+<link href="https://www.conf42.com/blog/mobile2022/devs-carbon-footprint-starts-at-battery-screen"/>
+<id>https://www.conf42.com/blog/mobile2022/devs-carbon-footprint-starts-at-battery-screen</id>
+<published>2026-12-22T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<summary>Manuel Carrasco Molina (StuFF mc) at Conf42 Mobile 2022 on what developers and their companies can do about CO2, from battery drain to flights</summary>
+<content type="html">&lt;p&gt;Manuel Carrasco Molina has been writing software for 24 years and building for the iPhone since 2008, and at Conf42 Mobile 2022 he used his slot for something other than SwiftUI: a call for developers to treat CO2 as a technical concern. His argument is that every developer has two levers, the code and the company, and that both are bigger than they look.&lt;/p&gt;
+&lt;p&gt;Be warned, this is not a green-software benchmarking talk. Carrasco Molina describes himself as a political (h)activist: ten years with the Green party in Germany, local and regional council seats, and a sideline filming climate protests. About half the talk is activism; the other half is a checklist an iOS team can act on the same week.&lt;/p&gt;
+&lt;h2&gt;Why bring climate into a mobile conference?&lt;/h2&gt;
+&lt;p&gt;He opens with the curve everyone has seen: warming at roughly 1.2 degrees, with 1.5 as the line to hold. Then he gets local. The lignite pit a few kilometres from his home, which he calls the biggest polluter in Germany, produces as much CO2 every year as New Zealand. Next to it, what is left of the Hambach forest, saved by years of protest. His point: activists and politicians move these decisions, and Germany's coal exit discussion moved from 2045 to 2030 because people pushed.&lt;/p&gt;
+&lt;p&gt;He does not ask anyone to go vegan tomorrow. He took years himself, through pescatarian and vegetarian stages, before going vegan.&lt;/p&gt;
+&lt;h2&gt;What can you change in the code?&lt;/h2&gt;
+&lt;p&gt;This is the part iOS developers will bookmark.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Look at the battery list.&lt;/strong&gt; Settings, then Battery, is where users go when their phone dies early, and you do not want your app on it. His example is the Tagesschau news app, which had drained 27% of his battery in only 18 minutes of use. Something in there was working far harder than the user. He wants developers to profile energy in Xcode, where his example shows an app hitting location 30% of the time, and wants users to report hungry apps to their developers.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Keep it small.&lt;/strong&gt; Open the network inspector and you will probably find a 4 MB picture that could be 600 KB. Question the 100 MB video on the front page, and never autoplay it, which is bad for the planet and for the user.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Respect OLED.&lt;/strong&gt; A dark pixel on an OLED screen is a pixel that is switched off, so dark mode saves real energy on every iPhone since the X.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Ship less often.&lt;/strong&gt; He turned off automatic app updates, partly to avoid the apps that ship a new build every two-week sprint whether you need it or not, and partly because each manual update reminds him to delete apps he never opens.&lt;/p&gt;
+&lt;h2&gt;And the company?&lt;/h2&gt;
+&lt;p&gt;Run on 100% renewable energy, ideally from your own solar panels, otherwise from a pure renewable provider, not a mixed utility that also digs coal. He credits Apple for going carbon neutral and says it is not enough: he wants companies to aim for 200% renewable and carbon negative, as Ecosia does. Ecosia is also his search engine tip: founded by Christian Kroll, built on Bing results, and putting 80% of its profits into planting trees.&lt;/p&gt;
+&lt;p&gt;The rest of the list is office culture: vegan catering, bulk breakfast cereal in 10 kg packages, ceramic cups, reusable pizza packaging. And remote work: his company was moving into an office for 35 people with 70 employees. When you do commute, walk, bike or take the train, an EV is the worst acceptable case. He stopped flying in 2018 and took the train all day to iOSDevUK in Wales.&lt;/p&gt;
+&lt;p&gt;His closing ask is about what we build. Carrasco Molina said at Conf42 Mobile 2022: "Make an app that does good for the world, not just the next useless app."&lt;/p&gt;
+&lt;h2&gt;Who should watch?&lt;/h2&gt;
+&lt;p&gt;Mobile developers who want a concrete energy checklist, and engineering leads who set office, travel and hosting policy. If you came for measured carbon numbers per API call, this is the wrong talk; it is a wake-up call with practical tips attached.&lt;/p&gt;
 &lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Sylvain Kalache on &lt;a href="https://www.conf42.com/Observability_2026_Sylvain_Kalache_burnout_oncall_sre"&gt;burnout and on-call in SRE&lt;/a&gt; at Conf42 Observability 2026.&lt;/li&gt;
-&lt;li&gt;Joseph Hejderup on &lt;a href="https://www.conf42.com/DevSecOps_2022_Joseph_Hejderup_going_beyond_metadata_adopting_static_analysis_dependency_tools"&gt;static analysis for dependency tools&lt;/a&gt; at Conf42 DevSecOps 2022.&lt;/li&gt;
-&lt;li&gt;Niladri Choudhuri on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Niladri_Choudhuri_sre_antipatterns"&gt;SRE antipatterns&lt;/a&gt;, also at SRE 2022.&lt;/li&gt;
+&lt;li&gt;Neel Shah on &lt;a href="https://www.conf42.com/DevOps_2024_Neel_Shah_green_sustainable_software"&gt;green and sustainable software&lt;/a&gt; at Conf42 DevOps 2024.&lt;/li&gt;
+&lt;li&gt;Clifton Reddy on &lt;a href="https://www.conf42.com/DevSecOps_2024_Clifton_Reddy_green_code_sustainable"&gt;green code&lt;/a&gt; at Conf42 DevSecOps 2024.&lt;/li&gt;
+&lt;li&gt;Denis Ermakov on &lt;a href="https://www.conf42.com/DevOps_2025_Denis_Ermakov_coding_sustainable_development"&gt;coding for sustainable development&lt;/a&gt; at Conf42 DevOps 2025.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Xe_Iaso_static_code_analysis"&gt;Watch Xe Iaso's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/dSug-XCD8S4"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href="https://www.conf42.com/Mobile_2022_Manuel_Carrasco_Molina_how_devs_can_save_future_generations"&gt;Watch Manuel Carrasco Molina's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/DWg5iKLywZA"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Dynamic alerting needs high school statistics, not machine learning</title>
-<link href="https://www.conf42.com/blog/sre2022/smoke-detectors-high-school-math-alerting"/>
-<id>https://www.conf42.com/blog/sre2022/smoke-detectors-high-school-math-alerting</id>
-<published>2026-12-21T00:00:00Z</published>
-<updated>2026-12-21T00:00:00Z</updated>
-<summary>Abhijeet Mishra (last9.io) at Conf42 Site Reliability Engineering 2022 on smoke detectors that alert on rate, spikes, seasonality and missing metrics</summary>
-<content type="html">&lt;p&gt;Static thresholds made sense when Nagios checks returned 0, 1 or 2 and nobody had written a line of YAML. At Conf42 Site Reliability Engineering 2022, Abhijeet Mishra, Software Engineer on Last9's core data science team, argued that modern systems need dynamic alerting - and that you can build it from standard deviations and percentiles rather than a fleet of machine learning models.&lt;/p&gt;
-&lt;h2&gt;Why don't static thresholds work any more?&lt;/h2&gt;
-&lt;p&gt;Because the honest answer to every threshold question is that it depends. A handful of 5xx errors is noise at millions of requests and an SLO breach at hundreds. Container restarts matter relative to the desired count. One second of latency is too slow for an e-commerce page, fine for a data crunching job and blazing fast for a video editing pipeline. "There are no sitting ducks anymore. The ducks are armed and dangerous," Mishra said at Conf42 Site Reliability Engineering 2022.&lt;/p&gt;
-&lt;h2&gt;Aren't SLOs enough?&lt;/h2&gt;
-&lt;p&gt;No, because SLOs are lagging indicators: they tell you how the system did, not how it is about to do. His analogy is weather: a wet car means it rained, clouds and lightning mean it might.&lt;/p&gt;
-&lt;p&gt;He also separates request-based from window-based SLOs. A shop that serves 99% of requests successfully on a sale day can still have had a 30-minute window where every request failed and customers left for good; the request-based SLO looks fine. A window SLO - at least 99% of one-minute intervals over 24 hours had a success ratio of 95% or more - catches it. Payments care about successful transactions, so request-based fits; a streaming service cares about uninterrupted viewing, so windows fit.&lt;/p&gt;
-&lt;h2&gt;What does a smoke detector look for?&lt;/h2&gt;
-&lt;p&gt;Machine learning is ruled out on cost: one model per metric, trained and maintained, gets expensive fast as components multiply. Instead, Last9's smoke detector treats an anomaly as a deviation in one of three characteristics.&lt;/p&gt;
+<title>BLoC in Flutter is events in, states out, and no setState</title>
+<link href="https://www.conf42.com/blog/mobile2022/bloc-events-in-states-out"/>
+<id>https://www.conf42.com/blog/mobile2022/bloc-events-in-states-out</id>
+<published>2026-12-22T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<summary>Abhishek Doshi (Somnio Software) at Conf42 Mobile 2022 on Flutter state management with BLoC, from widget state to a counter app without setState</summary>
+<content type="html">&lt;p&gt;Every Flutter tutorial starts with a counter app and a call to setState, and every growing Flutter app eventually regrets it. At Conf42 Mobile 2022, Abhishek Doshi, Senior Flutter Engineer at Somnio Software and a Google Developer Expert for Dart and Flutter, explains what state actually is in Flutter, why it needs managing, and how the BLoC pattern (Business Logic Components) splits the work into events going one way and states coming back.&lt;/p&gt;
+&lt;p&gt;It is an introductory talk: a good first session if you have written some Flutter widgets and keep hearing that you should use BLoC without knowing what it buys you.&lt;/p&gt;
+&lt;h2&gt;What counts as state in Flutter?&lt;/h2&gt;
+&lt;p&gt;Doshi starts from the basics. In Flutter everything is a widget, and the properties of a widget are its state: the text you type into a text field is that field's state. He gives state three jobs. It holds information about the widget that can be read synchronously when the widget is built. It rebuilds the UI when you need it to, which is why setState exists. And it gives you control over the widget's lifecycle, which cuts both ways: mismanage it and the app can crash or leak memory.&lt;/p&gt;
+&lt;p&gt;State can live in one widget, one file or the whole app, depending on how you lay out the UI. That flexibility is exactly where the trouble starts.&lt;/p&gt;
+&lt;h2&gt;Why not just pass data down the tree?&lt;/h2&gt;
+&lt;p&gt;His example is the one every Flutter developer hits. Two screens, passing data from page one to page two at navigation time: easy. Five screens, and page five needs something from page one: you don't want to thread it through pages two, three and four. State management gives you access to that data wherever you need it, and the same applies to the classic async case of showing a loader while an API call is in flight and updating the UI when the data lands.&lt;/p&gt;
+&lt;p&gt;He lists the options (Provider, Riverpod, Redux, RxDart, BLoC) and notes that all of them sit on Flutter's InheritedWidget under the hood. BLoC can be built by hand with streams and sinks, but the flutter_bloc package already wraps them.&lt;/p&gt;
+&lt;h2&gt;The six names you need to know&lt;/h2&gt;
+&lt;p&gt;Most of the talk is a glossary, and a useful one. The core idea is a one-way loop, and the Google sign-in example makes it concrete: the UI adds a sign-in event carrying parameters such as a user id or email, the BLoC processes it (an API call, say), and sends back a success or failure state.&lt;/p&gt;
+&lt;p&gt;Abhishek Doshi said at Conf42 Mobile 2022: "event is something that you send from UI to block, and state is something that you send from block to UI".&lt;/p&gt;
+&lt;p&gt;Around that loop sit four widgets:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Rate.&lt;/strong&gt; Standard deviation over a sliding window flags sudden change. Worth it for a jump in 4xx errors or RDS queue depth; not for CPU going from 20% to 50%, unless it keeps climbing and stays there.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Amplitude.&lt;/strong&gt; Percentile-based cutoffs on historical data, for example the 95th percentile as an upper bound that adjusts as new values arrive. This stops a sparse-traffic service from paging every time it gets its first request in an hour.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Time of day.&lt;/strong&gt; The 4 a.m. database backup spikes network I/O every morning and fools both detectors above. Seasonality fixes it: to judge a value at 6:30 p.m., compare it with values from 6 to 7 p.m. in the past week. The window size depends on how predictable traffic is: an hour for a sports stream with known start times, 3 to 5 hours for e-commerce weekends and holidays.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;BlocProvider&lt;/strong&gt; supplies a BLoC instance to the widget tree. Wrapping MaterialApp gives one state for the whole app; wrap a single page instead if you want several instances of the same BLoC.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;BlocBuilder&lt;/strong&gt; rebuilds the UI from the current state.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;BlocListener&lt;/strong&gt; reacts to state without rebuilding, which is what you want for navigation, such as going to the home page once sign-in succeeds.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;BlocConsumer&lt;/strong&gt; is builder plus listener, for when you need both.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Combining characteristics adds context, and the number of characteristics firing at once gives a severity signal.&lt;/p&gt;
-&lt;h2&gt;What if the metrics stop arriving?&lt;/h2&gt;
-&lt;p&gt;Every method above assumes data is flowing. Loss of signal is its own alert. For a high-traffic service, any gap is suspicious. For a Lambda that fires roughly hourly, track the time between data points with percentile cutoffs: nothing for 75 minutes is fine, nothing for two hours is a problem.&lt;/p&gt;
-&lt;p&gt;Mishra ends without a silver bullet, and admits he still uses static thresholds for basics like uptime.&lt;/p&gt;
+&lt;p&gt;The builder-versus-listener split is the bit worth remembering. Navigation inside a builder is a classic source of odd rebuild bugs, and the talk gives a clean rule for where each kind of reaction belongs.&lt;/p&gt;
+&lt;h2&gt;The counter app, without setState&lt;/h2&gt;
+&lt;p&gt;The demo converts the default counter app to BLoC. A BlocProvider hands a counter BLoC to the home page, the event is an enum with an increment value, the BLoC maps the increment event to a new state with the incremented value, and a BlocBuilder renders that integer in a Text widget. The floating action button just adds an event. The whole file is 43 lines with formatting, and setState appears nowhere.&lt;/p&gt;
+&lt;p&gt;One caveat he flags himself: the demo uses the older mapEventToState style of the flutter_bloc API, and newer versions have simpler code, though the concept is the same. He is also candid about the cost: as an app grows, the sheer number of BLoCs, events and states can get confusing.&lt;/p&gt;
 &lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Anyone whose on-call rotation is drowning in threshold alerts, and teams about to buy an anomaly-detection feature who want to know what is likely inside it.&lt;/p&gt;
+&lt;p&gt;Flutter developers who are past their first app and want a mental model of state management before choosing a package, and anyone coming from web development (he compares widgets to HTML tags). If you already ship BLoC in production, this is too basic for you; the 2022-era API in the demo is also worth noting before you copy it.&lt;/p&gt;
 &lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Ricardo Castro on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Ricardo_Castro_alerting_slos_error_budget_policies"&gt;alerting on SLOs and error budget policies&lt;/a&gt;, also at SRE 2022.&lt;/li&gt;
-&lt;li&gt;Piyush Verma, Mishra's Last9 colleague, on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Piyush_Verma_openmetrics_exporter"&gt;openmetrics-exporter&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Yoav Nordmann on &lt;a href="https://www.conf42.com/Cloud_Native_2023_Yoav_Nordmann_anomaly_detection_apache_pinot_thirdeye"&gt;anomaly detection with Apache Pinot and ThirdEye&lt;/a&gt; at Conf42 Cloud Native 2023.&lt;/li&gt;
+&lt;li&gt;Frank Courville on &lt;a href="https://www.conf42.com/Mobile_2022_Frank_Courville_swift_power_of_state_machines"&gt;the power of state machines in Swift&lt;/a&gt;, the same event-to-state idea on iOS.&lt;/li&gt;
+&lt;li&gt;Joshua Arvin Lat on &lt;a href="https://www.conf42.com/JavaScript_2021_Joshua_Arvin_Lat_State_Management_React__Angular_Vuejs"&gt;state management in React, Angular and Vue.js&lt;/a&gt; at Conf42 JavaScript 2021.&lt;/li&gt;
+&lt;li&gt;Nicola Zaghini on &lt;a href="https://www.conf42.com/Mobile_2022_Nicola_Zaghini_dreaming_reactnative_crossplatform"&gt;cross-platform with React Native&lt;/a&gt;, for the other side of the cross-platform debate.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Abhijeet_Mishra_smoke_detectors_large_scale_production_systems"&gt;Watch Abhijeet Mishra's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/gWrR1nCT7ew"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href="https://www.conf42.com/Mobile_2022_Abhishek_Doshi_Manage_blocks_of_your_app_bloc__flutter"&gt;Watch Abhishek Doshi's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/oaPyPrO6d80"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 <entry>
-<title>Renaming your ops team to SRE is anti-pattern number one</title>
-<link href="https://www.conf42.com/blog/sre2022/renaming-ops-to-sre-is-the-first-antipattern"/>
-<id>https://www.conf42.com/blog/sre2022/renaming-ops-to-sre-is-the-first-antipattern</id>
-<published>2026-12-21T00:00:00Z</published>
-<updated>2026-12-21T00:00:00Z</updated>
-<summary>Niladri Choudhuri (Xellentro) at Conf42 Site Reliability Engineering 2022 on the SRE anti-patterns he keeps meeting, from renamed ops teams to tiered support</summary>
-<content type="html">&lt;p&gt;The quickest way to adopt SRE is to change the job titles on the operations team and carry on as before. Niladri Choudhuri, CEO of Xellentro, opened his Conf42 Site Reliability Engineering 2022 talk with exactly that as the first of ten anti-patterns he sees when talking to teams that say they practise SRE. The rest of the list is a tour of the ways organisations keep the vocabulary and skip the change.&lt;/p&gt;
-&lt;p&gt;It is a talk of principles and stories rather than tooling, and a fast one: each anti-pattern gets a few minutes.&lt;/p&gt;
-&lt;h2&gt;Why isn't a renamed ops team doing SRE?&lt;/h2&gt;
-&lt;p&gt;Choudhuri goes back to why Google created the role: growth that traditional operations could not keep up with. SRE is about reliability &lt;em&gt;as the system scales&lt;/em&gt;, whether that is new users (Zoom after lockdown started), a rising incident count, new technology or a faster stream of features. SREs automate to cut toil so people can spend their time on making the system more reliable, and they need the psychological safety to break things and learn, because a failure is the system's problem, not the person's. He also cites Google's 2020 book &lt;em&gt;Building Secure and Reliable Systems&lt;/em&gt;: a system that is not secure is not reliable either.&lt;/p&gt;
-&lt;h2&gt;Should users find the outage before you do?&lt;/h2&gt;
-&lt;p&gt;No, and the fix is SLOs plus alerts you can act on, on the service rather than on individual metrics. His analogy is the cockpit: hundreds of gauges, and the pilots watch four or five. Everything should be logged and traced, not everything should page. The goal is a shorter MTTR, which needs a shorter MTTD, which needs end-to-end knowledge of the system and of what normal looks like for each customer persona.&lt;/p&gt;
-&lt;p&gt;"Everything doesn't need to be alerted, everything needs to be logged, everything needs to be traced, but not alerted," Choudhuri said at Conf42 Site Reliability Engineering 2022.&lt;/p&gt;
-&lt;h2&gt;Measuring only up to your own edge&lt;/h2&gt;
-&lt;p&gt;Four nines on your servers mean little if the customer reaches you over mobile data with 95% availability. He argues for SLOs set with product teams from real data, and never 100% unless you build pacemakers or aircraft. Customer experience is a journey: Spotify sells a listening experience, not a song; Uber sells a trip from booking to payment.&lt;/p&gt;
-&lt;p&gt;His best story here came from Mehdi Daoudi, founder of Catchpoint. A client saw slow responses from California on AWS; AWS sent server logs showing all was well. Only the Catchpoint end-user data convinced AWS to dig, and it took five days to find that a change had routed Californian traffic to a server in Asia instead of North America. The server metrics were green the whole time.&lt;/p&gt;
-&lt;h2&gt;Alerts: fewer, specific, and carrying evidence&lt;/h2&gt;
-&lt;p&gt;Three anti-patterns cover alerting. False positives are worse than no alerts. A pager that rings all the time burns productivity, since nobody actually multitasks. And an alert that only says something is wrong wastes the responder's first minutes: it should carry the health information needed to diagnose, because a long MTTR eats the error budget that would have paid for features, security patches and chaos engineering.&lt;/p&gt;
-&lt;h2&gt;Pets, cattle and poultry&lt;/h2&gt;
-&lt;p&gt;The configuration management trap gets the talk's best anecdote. Early in his career he asked for a memory upgrade from 4 MB to 8 MB; the engineer took the 4 MB chip out of the desktop of a colleague who was away at a client for a month. When the colleague came back his machine would not boot, and nobody remembered why. Multiply that by millions of components and you get the case for infrastructure as code and immutable infrastructure: pets (named servers), then cattle (VMs), then poultry (containers), replaced rather than changed.&lt;/p&gt;
-&lt;h2&gt;Incidents without tiers, fixes beyond the point&lt;/h2&gt;
-&lt;p&gt;SREs belong in incident response, but not in an L1-to-L4 ladder. He wants one cross-functional team that owns the system end to end and swarms an incident, with Google's incident command roles for the big ones, and blameless postmortems shared across the organisation. He points to Monzo publishing a postmortem openly, which brought a reply from maintainers of the open-source component involved.&lt;/p&gt;
-&lt;p&gt;From there: think beyond point fixing (no release ships without a tested rollback script), stop treating the root cause as the place where you stop asking questions, and don't become a production-readiness gatekeeper that slows the flow. The final anti-pattern is treating SRE as automation alone: hiring developers to automate everything without measuring whether the automation helped. He has seen automation that made the work take longer than before.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Managers and team leads starting an SRE practice, or anyone who suspects their SRE team is the old ops team with new titles. Practitioners will know most of the list, but the Catchpoint story is a good one to bring to the next SLO meeting.&lt;/p&gt;
+<title>Android accessibility checks are one Espresso line away</title>
+<link href="https://www.conf42.com/blog/mobile2022/android-accessibility-one-line-espresso"/>
+<id>https://www.conf42.com/blog/mobile2022/android-accessibility-one-line-espresso</id>
+<published>2026-12-22T00:00:00Z</published>
+<updated>2026-12-22T00:00:00Z</updated>
+<summary>Nav Singh (Manulife) at Conf42 Mobile 2022 on making Android apps accessible in XML and Compose, and testing it with TalkBack, Scanner and Espresso</summary>
+<content type="html">&lt;p&gt;Most Android teams already have Espresso tests, and most of those tests could be checking accessibility for free. At Conf42 Mobile 2022, Nav Singh, Mobile Software Engineer at Manulife (and a GDG Montreal organiser and Google Developer Expert for Android), walked through the attributes that make an Android UI usable with a screen reader, then showed how to catch the misses with TalkBack, Accessibility Scanner and a single line in your UI tests.&lt;/p&gt;
+&lt;p&gt;It is a hands-on introduction, mostly XML views with a look at Jetpack Compose, ending in a live demo in Android Studio on a mirrored Pixel.&lt;/p&gt;
+&lt;h2&gt;Why should a product team care?&lt;/h2&gt;
+&lt;p&gt;Singh gives two reasons. Reach: according to the World Bank, 15% of the world's population has some type of disability, a user base many apps never considered. And versatility: accessible apps are easier for everyone, whether they are on a D-pad, a keyboard or one-handed on a bus.&lt;/p&gt;
+&lt;p&gt;On Android the main channel is spoken feedback: TalkBack reads out whatever is on screen as the user moves through it. Everything else in the talk is about making that readout make sense.&lt;/p&gt;
+&lt;h2&gt;What should you fix first?&lt;/h2&gt;
+&lt;p&gt;He lists four basics.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Task flows.&lt;/strong&gt; Important tasks such as resetting a password should not hide five or six taps deep behind a drawer, settings and profile. Users leave, and leave a bad rating on the way out.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Touch target size.&lt;/strong&gt; Fancy custom views drawn at 20 by 20 dp are hard to hit. Material guidelines say at least 48 dp. Stock buttons and Material Compose components already meet it; your custom view probably does not.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Labels.&lt;/strong&gt; Images that act or inform need a content description; decorative ones should be hidden from accessibility services.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Focus-based navigation.&lt;/strong&gt; Screen readers and D-pads follow the order of elements in the XML. If your layout needs another order, define it.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Which attributes do the work?&lt;/h2&gt;
+&lt;p&gt;The XML tour is the reference section of the talk:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;android:contentDescription&lt;/code&gt; for meaningful images, and &lt;code&gt;importantForAccessibility&lt;/code&gt; set to no (or a null description) for decorative ones.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;focusable&lt;/code&gt; and &lt;code&gt;screenReaderFocusable&lt;/code&gt; (Android P and up) to control what TalkBack stops on, and &lt;code&gt;accessibilityHeading&lt;/code&gt; (also P and up) for heading-to-heading navigation through long text like terms and conditions.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;nextFocusForward&lt;/code&gt;, plus the up, down, left and right variants, for custom focus order.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;labelFor&lt;/code&gt; to tie a TextView label to an EditText in older layouts that predate TextInputLayout.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;accessibilityLiveRegion&lt;/code&gt; for views that appear conditionally, such as a login error. Polite waits for TalkBack to finish its current sentence; assertive interrupts it.&lt;/li&gt;
+&lt;li&gt;Marking a list item's parent as focusable so a contact row with name, surname and date of birth is read as one item instead of five.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;In Compose the same ideas live in &lt;code&gt;contentDescription&lt;/code&gt; and &lt;code&gt;semantics&lt;/code&gt;, with properties for headings, live regions and focus order via focus requesters. His sample code is on GitHub.&lt;/p&gt;
+&lt;h2&gt;How do you test it?&lt;/h2&gt;
+&lt;p&gt;Manual first: turn on TalkBack and walk the app screen by screen. Then Accessibility Scanner from the Play Store, which snapshots a screen and flags colour contrast (with the current and suggested ratio and colours), touch target size and missing labels, in a report you can share with the team. Android Studio's lint already warns about missing descriptions and contrast problems while you edit XML. Google Play's pre-launch report adds an accessibility section before release. And user testing with real people.&lt;/p&gt;
+&lt;p&gt;The automated part is the hook. Nav Singh said at Conf42 Mobile 2022: "there is only a single line of code that you need to add and there is one dependency that you need to add to your build file and you will be good to go." Enable Espresso's accessibility checks, set them to run from the root view so one narrow test still audits the whole screen, and suppress known results by matcher (a specific contrast issue on a specific view id) when you need to.&lt;/p&gt;
+&lt;p&gt;The demo is honest about how this goes. After fixing the contrast and the missing description, he reran the tests expecting green, and both failed: a Compose view still lacked a label readable by screen readers. Which is exactly the point of putting the check in CI.&lt;/p&gt;
+&lt;h2&gt;Who should watch?&lt;/h2&gt;
+&lt;p&gt;Android developers who have never turned TalkBack on in their own app, and teams that want accessibility regressions to fail a build rather than reach a user. Compose-only teams will want the Compose docs alongside it, since most examples are XML.&lt;/p&gt;
 &lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;Ramon Medrano Llamas on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Ramon_Medrano_Llamas_postmortem_culture_google"&gt;postmortem culture at Google&lt;/a&gt;, also at Conf42 SRE 2022.&lt;/li&gt;
-&lt;li&gt;Ricardo Castro on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Ricardo_Castro_alerting_slos_error_budget_policies"&gt;alerting on SLOs and error budget policies&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;Mandi Walls on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2021_Mandi_Walls_automation_toil"&gt;automation and toil&lt;/a&gt; at Conf42 SRE 2021.&lt;/li&gt;
+&lt;li&gt;Ahmed Tikiwa on &lt;a href="https://www.conf42.com/Mobile_2022_Ahmed_Tikiwa_xml_transforming_large_app_jetpack_compose"&gt;moving a large app from XML to Jetpack Compose&lt;/a&gt;, also at Conf42 Mobile 2022.&lt;/li&gt;
+&lt;li&gt;Erissa Duvall on &lt;a href="https://www.conf42.com/Kube_Native_2023_Erissa_Duvall_accessibility_testing_101"&gt;accessibility testing 101&lt;/a&gt; at Conf42 Kube Native 2023.&lt;/li&gt;
+&lt;li&gt;Taslan A. Graham on &lt;a href="https://www.conf42.com/JavaScript_2023_Taslan_A_Graham_web_accessibility_testing_playwrightjs_axecore"&gt;web accessibility testing with Playwright and axe-core&lt;/a&gt; at Conf42 JavaScript 2023.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Niladri_Choudhuri_sre_antipatterns"&gt;Watch Niladri Choudhuri's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/57qGmSsLAgs"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>A postmortem without action items is just a well-formatted diary</title>
-<link href="https://www.conf42.com/blog/sre2022/postmortem-without-action-items-changes-nothing"/>
-<id>https://www.conf42.com/blog/sre2022/postmortem-without-action-items-changes-nothing</id>
-<published>2026-12-21T00:00:00Z</published>
-<updated>2026-12-21T00:00:00Z</updated>
-<summary>Ramon Medrano Llamas (Google) at Conf42 Site Reliability Engineering 2022 on blameless postmortems and why action items decide whether you learn anything</summary>
-<content type="html">&lt;p&gt;Writing the postmortem is the easy half. At Conf42 Site Reliability Engineering 2022, Ramon Medrano Llamas, Senior Staff SRE at Google in Zurich, walked through how Google writes, reviews and uses postmortems, and his main point was blunt: the document only matters if the action items get prioritised, done and closed. Everything else is paperwork.&lt;/p&gt;
-&lt;p&gt;It's a compact, practical tour of the process described in the Google SRE books, from the person who has to live with it on the authentication stack.&lt;/p&gt;
-&lt;h2&gt;Why does Google write postmortems at all?&lt;/h2&gt;
-&lt;p&gt;The starting point is error culture. Disks, machines and network links fail all the time underneath you, so 100% is the wrong reliability target for nearly everything, and the gap between the SLO and 100% becomes the error budget you spend on features, changes and rollouts. When something does fail, the postmortem is the written record: what state the system was in, what people did before and after, the user impact, the root causes and the trigger.&lt;/p&gt;
-&lt;p&gt;Ramon draws a clean line between those last two. The root cause is the latent flaw, maybe a bug committed years ago. The trigger is whatever finally exercised it: a feature flag flipped, a new version, a change in customer behaviour. Aviation and medicine have done this for decades; IT is catching up.&lt;/p&gt;
-&lt;h2&gt;Blameless means fixing systems, not people&lt;/h2&gt;
-&lt;p&gt;The talk is firm on blamelessness. Someone will always have pushed the release or pressed the button, but that person is not the root cause; the system that let one push take it down is. "So just to emphasize, let's fix systems and processes, not people, right?" Ramon said at Conf42 Site Reliability Engineering 2022.&lt;/p&gt;
-&lt;p&gt;The less-quoted corollary: don't celebrate heroism. If your reliability depends on one person who can be paged at any hour and pulls long nights, that dependency is itself a flaw. Action items that try to fix humans are a smell; fix the playbook, protect the dangerous flag, automate the risky step.&lt;/p&gt;
-&lt;h2&gt;When should you write one, and who owns it?&lt;/h2&gt;
-&lt;p&gt;Define the criteria before the incident: users affected, revenue lost, a severity scale. If the criteria are met, a postmortem is mandatory. If they would have been met without luck, you should write one. Near misses and interesting alerts are optional, lightweight write-ups with relaxed review, and they double as training material for new on-callers and a risk register for the service.&lt;/p&gt;
-&lt;p&gt;One person owns it, typically the incident commander or a tech lead or manager, and coordinates contributions from every team whose service caused or felt the outage. Readers come in three tiers: the team (every detail), the wider company (directors, architects, with an executive summary) and customers (a differently structured, higher-level document to regain trust, sometimes required by an SLA).&lt;/p&gt;
-&lt;h2&gt;What goes in it?&lt;/h2&gt;
-&lt;p&gt;The minimum is root cause, trigger, impact tied to business metrics, an action plan, and lessons learned split into what went well, what went poorly and where you got lucky. The luck column is the useful one: every lucky break is a candidate action item, because nobody wants reliability that depends on luck.&lt;/p&gt;
-&lt;p&gt;The worked example is the Shakespeare search outage from the SRE book: down for 66 minutes after a newly discovered sonnet sent traffic through the roof, an estimated 1.21 billion queries lost, a cascading failure from a file descriptor leak, mitigated by sending traffic to a sacrificial cluster and adding 10x capacity. Ramon admits the timeline is his favourite part, because it shows the outage started long before anyone was paged.&lt;/p&gt;
-&lt;h2&gt;Action items are the whole point&lt;/h2&gt;
-&lt;p&gt;The process is draft fast (dump every log and graph into the doc before you lose them), analyse, review, publish, then execute. "There's no difference between nothing and a postmortem without action items," he said, paraphrasing Ben Treynor Sloss's line that to users a postmortem without follow-up is indistinguishable from none.&lt;/p&gt;
-&lt;p&gt;To get root causes worth acting on, he recommends Five Whys, starting from the impact and asking until the answer is actionable, since there is almost always more than one cause. Balance band-aids with long-term fixes, think beyond prevention to detection and mitigation, and add a Detect-type item whenever users noticed before your monitoring did. Then review open items regularly and give executives visibility so closing them gets rewarded.&lt;/p&gt;
-&lt;p&gt;Google also keeps postmortems alive after publication: review clubs, a postmortem of the month, and Wheel of Misfortune sessions that replay an old incident to train new team members.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Teams starting a postmortem process, or teams whose postmortems quietly die in a shared drive. It is a 101 with Google's templates attached, not a story of a novel incident.&lt;/p&gt;
-&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Julie Gunderson on &lt;a href="https://www.conf42.com/Chaos_Engineering_2021_Julie_Gunderson_postmortem_continuous_learning_blameless_culture"&gt;postmortems and continuous learning&lt;/a&gt; at Conf42 Chaos Engineering 2021.&lt;/li&gt;
-&lt;li&gt;Yury Niño on &lt;a href="https://www.conf42.com/Chaos_Engineering_2020_Yury_Nino_postmortem_culture"&gt;postmortem culture&lt;/a&gt; at Conf42 Chaos Engineering 2020.&lt;/li&gt;
-&lt;li&gt;Noaa Barki and Shimon Tolts on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2021_Noaa_Barki_Shimon_Tolts_100_Kubernetes_Post_Mortems"&gt;100 Kubernetes post mortems&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Ramon_Medrano_Llamas_postmortem_culture_google"&gt;Watch Ramon Medrano Llamas's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/qgHWzQ2zcqQ"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>The OpenTelemetry Collector was the one piece that just worked</title>
-<link href="https://www.conf42.com/blog/sre2022/opentelemetry-collector-holds-mara-together"/>
-<id>https://www.conf42.com/blog/sre2022/opentelemetry-collector-holds-mara-together</id>
-<published>2026-12-21T00:00:00Z</published>
-<updated>2026-12-21T00:00:00Z</updated>
-<summary>Dave McAllister (NGINX) at Conf42 Site Reliability Engineering 2022 on instrumenting NGINX MARA with OpenTelemetry - traces, metrics, logs and the gotchas</summary>
-<content type="html">&lt;p&gt;Adding observability to an existing microservices app is less about picking a tool and more about surviving the language-specific gotchas. At Conf42 Site Reliability Engineering 2022, Dave McAllister, Senior OSS Technical Evangelist at NGINX, reported how his engineering team instrumented NGINX MARA, the Modern Application Reference Architecture, with OpenTelemetry - and why the OpenTelemetry Collector ended up carrying most of the weight.&lt;/p&gt;
-&lt;p&gt;He is upfront that it is a point-in-time snapshot, from work done five or six months before the talk, in a project that was moving fast.&lt;/p&gt;
-&lt;h2&gt;What were they instrumenting?&lt;/h2&gt;
-&lt;p&gt;MARA is a production-ready reference setup on Kubernetes, built around a banking app: a Python front end, a back end split between Python and Java (Spring Boot), and two PostgreSQL databases, with NGINX open source handling application networking, plus load generation and CI. Two languages and two frameworks meant any solution had to handle both and carry context across the hops.&lt;/p&gt;
-&lt;p&gt;The team started with a feature checklist across Elastic APM, Grafana, Graylog, Jaeger, OpenCensus, OpenTelemetry, StatsD, Zipkin and others, then threw it away: "this chart is very pretty and honestly kind of meaningless," McAllister said at Conf42 Site Reliability Engineering 2022, because Zipkin and Elastic APM solve different problems. The OpenCensus and OpenTracing sites both pointed to OpenTelemetry anyway.&lt;/p&gt;
-&lt;h2&gt;Logs: it works, but it eats resources&lt;/h2&gt;
-&lt;p&gt;OpenTelemetry logging was in early beta, so they did not trust it for production. Logs went through Filebeat as a Kubernetes DaemonSet into Elasticsearch (deployed via the Bitnami chart with separate ingest, coordinating, master and data nodes) and Kibana. It worked, but it was resource hungry, and queries outside the preloaded indexes got awkward.&lt;/p&gt;
-&lt;h2&gt;Tracing: Python easy, Java less so&lt;/h2&gt;
-&lt;p&gt;Tracing had hard requirements: it must not hurt quality of service, and it must cover both languages. The OpenTelemetry Collector worked as both agent and aggregator, feeding Jaeger. Python was straightforward: a couple of files, a requirements update, Bunyan for JSON logs, and trace IDs attached to log lines so a problem can be traced back through context.&lt;/p&gt;
-&lt;p&gt;Java was the hard part. Greenfield Java is fine; their existing Spring app was not. Spring Cloud Sleuth adds trace and span IDs, but its OpenTelemetry autoconfig was a milestone release tied to old OpenTelemetry versions, and they had to pull from Spring snapshots. Their workaround became a common telemetry module that adds standard trace names across languages, a no-op tracing implementation to measure the overhead of tracing, an error handler that writes to both logs and traces, extra attributes such as service name and instance ID, and the trace ID in a comment before every SQL statement, so you know which request produced which query. NGINX also has an OpenTelemetry module, published on the NGINX GitHub.&lt;/p&gt;
-&lt;h2&gt;Metrics: easy, with caveats&lt;/h2&gt;
-&lt;p&gt;They skipped Python metrics as not meaningful for the goal. Java already used Micrometer, the default metrics API in Spring, which exports Prometheus and StatsD. Because the Collector ingests Prometheus, StatsD or OTLP, Micrometer and OpenTelemetry were never in conflict: Micrometer to a Prometheus exporter, then into the Collector, and from there to any backend.&lt;/p&gt;
-&lt;h2&gt;What would he change?&lt;/h2&gt;
-&lt;p&gt;A more central store with easy correlation instead of several tools with different query languages, and a look at Loki, Graylog or the newer OpenTelemetry logging. The headline is simple: "the open telemetry collector is the thing that made this actually work," he said. The other lesson: auto-instrumentation is great when it gives you what you want, and you still need trace IDs in your logs.&lt;/p&gt;
-&lt;h2&gt;Who should watch&lt;/h2&gt;
-&lt;p&gt;Teams retrofitting tracing into a polyglot Kubernetes app, especially with legacy Spring in the mix. Some version details have aged; the architecture choices have not.&lt;/p&gt;
-&lt;h2&gt;Related Conf42 talks&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Nicolas Fränkel on &lt;a href="https://www.conf42.com/DevOps_2023_Nicolas_Frankel_opentelemetry_tracing"&gt;OpenTelemetry tracing&lt;/a&gt; at Conf42 DevOps 2023.&lt;/li&gt;
-&lt;li&gt;Yosef Arbiv on &lt;a href="https://www.conf42.com/Cloud_Native_2022_Yosef_Arbiv_opentelemetry_epsagon"&gt;OpenTelemetry at Epsagon&lt;/a&gt; at Conf42 Cloud Native 2022.&lt;/li&gt;
-&lt;li&gt;Dotan Horovits on &lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Dotan_Horovits_devops_observability_in_2022"&gt;tracing adoption in the 2022 DevOps Pulse survey&lt;/a&gt;, also at SRE 2022.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://www.conf42.com/Site_Reliability_Engineering_2022_Dave_McAllister_opentelemetry_production_apps"&gt;Watch Dave McAllister's talk&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://youtu.be/ODQPERg82yQ"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
+&lt;p&gt;&lt;a href="https://www.conf42.com/Mobile_2022_Nav_Singh_accessibility__android"&gt;Watch Nav Singh's talk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://youtu.be/Jp54CAdSnMM"&gt;Watch the talk on YouTube&lt;/a&gt;.&lt;/p&gt;</content>
 </entry>
 </feed>
