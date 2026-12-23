@@ -666,10 +666,12 @@ var s=o.toString();location.replace("%(cal)s"+(s?"?"+s:""))})();</script>
 <p style="font-family:sans-serif;padding:2rem">Opening the Conf42 booking calendar&hellip; <a href="%(cal)s">Open it here</a></p></html>
 """ % {"site": context["base_path"], "cal": BOOKING_URL})
 context["booking_url"] = context["base_path"] + "book"
+context["hof_titles"] = {p: static_meta(p, context, context["facts"])["title"] for p in ["hall-of-fame.html", "speakers.html"]}
 for page in ["index.html", "podcast.html", "sponsorship.html", "code-of-conduct.html", "blog.html", "seradio.html", "hall-of-fame.html", "speakers.html", "stats.html", "testimonials.html", "support.html", "about.html", "panels.html", "brands.html", "404.html"]:
     with open(BASE_FOLDER + "/" + page, "w") as f:
         print("Writing out", page)
-        template = env.get_template(page)
+        # /speakers is the Hall of fame opened on its Speakers tab (one page, two addresses; Marek 2026-12-23)
+        template = env.get_template("hall-of-fame.html" if page == "speakers.html" else page)
         f.write(template.render(page=page, canonical=get_canonical_url(page), this_month=datetime.datetime.now(datetime.timezone.utc).strftime("%B %Y"),
                                 meta=static_meta(page, context, context["facts"]), **context))
         if page not in ["index.html", "stats.html", "seradio.html", "sponsorship.html", "404.html"]:
