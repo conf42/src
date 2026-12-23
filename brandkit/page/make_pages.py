@@ -1,7 +1,7 @@
 # make_pages.py: writes the /mediakit/ template into every site (Marek 2026-11-09: "make the media kit look similar
 # (button designs, liquid glass shards, etc.)"). One body (mk.css + mk.js), two wrappers:
-#   sister sites (SREday, LLMday, PLATFORMday, PEC, DND): {% extends "_base.html" %}, the home page's ink-sweep glow +
-#   .lg-glass cards + Bootstrap theme buttons, the brand band like Past events;
+#   sister sites (SREday, LLMday, PLATFORMday): {% extends "_base.html" %}, the home page's ink-sweep glow +
+#   .lg-glass cards + Bootstrap theme buttons, the dark band with the header's lights like Past events;
 #   conf42.com: {% extends "base.html" %}, the event-page dark hero (ev-chip, ev-btn-glass) + Landkit cards and buttons.
 # Each generate.py renders it through Jinja with mk_home = the site's brand key. Run: python3 brandkit/page/make_pages.py
 import os
@@ -13,7 +13,7 @@ KIT = 'https://www.conf42.com/assets/brandkit/'
 GLOW = {'sreday': ('#713660', '113,54,96', '#713660 #098dcf #c46aa0 #5fb8e6'), 'llmday': ('#26986A', '38,152,106', '#26986A #098dcf #8fdc6a #2ec4b6'),
         'platformday': ('#E2971D', '226,151,29', '#E2971D #d0562b #f5c84c #415b78'), 'pec': ('#6b40d8', '107,64,216', '#6b40d8 #e8507a #f2a93b #2bb3c0'),
         'devopsnotdead': ('#2e9ad8', '46,154,216', '#2e9ad8 #098dcf #5fb8e6 #415b78'), 'conf42': ('#335eea', '51,94,234', '#335eea #7c69ef #42ba96 #7ea2d2')}
-SITES = {'website': 'sreday', 'llmday': 'llmday', 'platformday': 'platformday', '2026.promptengineering.rocks': 'pec', 'devopsnotdead': 'devopsnotdead'}
+SITES = {'website': 'sreday', 'llmday': 'llmday', 'platformday': 'platformday'}   # PEC is paused (2026-12-23), DevOpsNotDead retired: their pages stay as they are
 
 def sweep(c):
     a, b, d, e = c.split()
@@ -93,8 +93,7 @@ def sister(key):
 #mk > .glow-bg { position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: .55; background:
   %(sweep)s; }
 #mk .glow-bg::after { content: ""; position: absolute; inset: 0; opacity: .12; background-image: %(noise)s; }
-#mk .mk-cli { background: %(acc)s; }   /* the brand band, like Past events on the home page */
-#mk .mk-cli > .glow-bg { position: absolute; inset: 0; z-index: 0; opacity: .35; pointer-events: none; background: linear-gradient(115deg, transparent 20%%, rgba(255,255,255,.25) 45%%, transparent 70%%); }
+#mk .mk-cli > .glow-bg { display: none; }   /* the band has the header's lights, like Past events on the home page: .theme-bg-primary in _base.html */
 #mk .mk-cli > .container { position: relative; z-index: 1; }
 #mk .mk-chip { border: 1px solid rgba(255,255,255,.9); background: rgba(255,255,255,.6); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); color: #2a3644;
   border-radius: 999px; padding: 6px 13px; font-weight: 700; font-size: .85rem; cursor: pointer; box-shadow: inset 0 1px 0 #fff, 0 6px 16px -8px rgba(var(--mk-accent-rgb),.35); transition: background .2s, color .2s; }
@@ -107,7 +106,7 @@ def sister(key):
             + '<div id="mk" data-kit="%s" data-home="{{ mk_home }}">\n  <div class="glow-bg"></div>\n  <section class="mk-hero">\n    <div class="container">\n'
               '      <div class="mk-eyebrow">Conf42 family</div>\n      <h1 class="section-heading">Media kit</h1>\n'
               '      <p class="mk-lead">Logos, colours, banners, profile pictures, mascots and event artwork for all our brands. Pick a brand, find what you need, click PNG or SVG.</p>\n      ' % KIT
-            + SEARCH % tries + '\n    </div>\n  </section>\n' + BODY % dict(cli='', mk=mk, js=JS, tilt=TILT) + '\n{% endblock %}\n')
+            + SEARCH % tries + '\n    </div>\n  </section>\n' + BODY % dict(cli='section theme-bg-primary', mk=mk, js=JS, tilt=TILT) + '\n{% endblock %}\n')
 
 def conf42():
     acc, rgb, sw = GLOW['conf42']; tries = ''.join('<button type="button" class="btn btn-sm ev-btn ev-btn-glass">%s</button>' % t for t in TRIES)
