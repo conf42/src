@@ -3401,30 +3401,92 @@
 
 ## November 2026
 - [Typing biometrics, the second factor you are already doing](https://www.conf42.com/blog/ml2021/typing-biometrics-second-factor-you-already-do.md) (Conf42 Machine Learning 2021): Madalina Burci (TypingDNA) at Conf42 Machine Learning 2021 on keystroke dynamics as a second factor, with a live Postman demo of the TypingDNA API
+
+## December 2026
+- [Forecasting after M4, and why the naive baseline comes first](https://www.conf42.com/blog/ml2021/time-series-forecasting-nbeats-tft-ensembles.md) (Conf42 Machine Learning 2021): Pawel Skrzypek and Anna Warno (7bulls.com) at Conf42 Machine Learning 2021 on ES-Hybrid, N-BEATS, TFT and ensembling for time series forecasting
+- [TensorRT turns RetinaFace from 81 FPS into 190 on one GPU](https://www.conf42.com/blog/ml2021/tensorrt-deepstream-low-latency-python.md) (Conf42 Machine Learning 2021): Aditya Lohia (Tod'Aers) at Conf42 Machine Learning 2021 on cutting deep learning inference latency in Python with NVIDIA TensorRT and DeepStream
+- [Ten ways ML projects fail, and domain knowledge fixes the worst](https://www.conf42.com/blog/ml2021/ten-ml-project-failure-modes.md) (Conf42 Machine Learning 2021): Karl Weinmeister (Google) at Conf42 Machine Learning 2021 on ten common ML project failures, from missing baselines to drift, and the tools that help
+- [Stop shipping models, start shipping pipelines with SageMaker](https://www.conf42.com/blog/ml2021/sagemaker-pipelines-bert-review-classifier.md) (Conf42 Machine Learning 2021): Antje Barth (Amazon Web Services) at Conf42 Machine Learning 2021 on replacing hand-built models with SageMaker Pipelines and approval gates
+- [Check SageMaker for a two-line fix before you build it yourself](https://www.conf42.com/blog/ml2021/sagemaker-features-before-from-scratch.md) (Conf42 Machine Learning 2021): Joshua Arvin Lat (NuWorks Interactive Labs) at Conf42 Machine Learning 2021 on shipping ML on SageMaker by reusing built-in features, with time as the metric
+
+## November 2026
 - [Serving a PyTorch model from Lambda with the SAM CLI, and when not to](https://www.conf42.com/blog/ml2021/pytorch-model-lambda-container-sam-cli.md) (Conf42 Machine Learning 2021): Nicola Pietroluongo (AWS) at Conf42 Machine Learning 2021 on serving an ML model as a serverless API with Lambda container images and the AWS SAM CLI
+
+## December 2026
+- [ONNX is the PDF of machine learning models](https://www.conf42.com/blog/ml2021/onnx-train-anywhere-run-anywhere.md) (Conf42 Machine Learning 2021): Ron Lyle Dagdag (Spacee) at Conf42 Machine Learning 2021 on ONNX and ONNX Runtime for training in one framework and deploying anywhere
+- [Multilingual NLP in Python means stitching libraries together](https://www.conf42.com/blog/ml2021/multilingual-nlp-python-libraries-gaps.md) (Conf42 Machine Learning 2021): Gajendra Deshpande (KLS Gogte Institute of Technology) at Conf42 Machine Learning 2021 on multilingual NLP pipelines and the Python libraries that power them
+- [Monitor what your ML pipeline ships, not just what it burns](https://www.conf42.com/blog/ml2021/monitor-ml-output-like-a-product.md) (Conf42 Machine Learning 2021): Hila Fox (Augury) at Conf42 Machine Learning 2021 on monitoring the detection lifecycle of an AI engine with Grafana alerts and deploy tags
+- [Kubeflow as the middle road between managed ML and DIY](https://www.conf42.com/blog/ml2021/kubeflow-end-to-end-ml-platform.md) (Conf42 Machine Learning 2021): Mofizur Rahman (IBM) at Conf42 Machine Learning 2021 on Kubeflow as a portable, open source end-to-end ML platform on Kubernetes
+- [On drone footage, CNN detectors still beat the transformer](https://www.conf42.com/blog/ml2021/drone-car-detection-detr-vs-cnns.md) (Conf42 Machine Learning 2021): Eduardo Dixo (Continental) at Conf42 Machine Learning 2021 on Faster R-CNN, RetinaNet and DETR detecting cars in VisDrone aerial images
+
+## November 2026
 - [Teaching a model to read 2,000-year-old Roman coins](https://www.conf42.com/blog/ml2021/coin-search-augments-museum-curators.md) (Conf42 Machine Learning 2021): Nicolas Metallo (AWS) at Conf42 Machine Learning 2021 on cleaning up phone photos of ancient coins so visual search can match them to a museum collection
+
+## December 2026
+- [CNNs do your feature engineering, if you feed them enough images](https://www.conf42.com/blog/ml2021/cnns-pytorch-mnist-dvc-experiments.md) (Conf42 Machine Learning 2021): Milecia McGregor (Iterative) at Conf42 Machine Learning 2021 on how convolutions and max pooling work, with a PyTorch MNIST model tracked in DVC
+
+## November 2026
 - [A motion sensor says more than on or off, if you engineer the features](https://www.conf42.com/blog/ml2021/binary-iot-sensors-more-than-on-off.md) (Conf42 Machine Learning 2021): Nidal Albeiruti (AWS) at Conf42 Machine Learning 2021 on time windows, elapsed times and region features from binary IoT sensors, plus SageMaker Data Wrangler
 - [Extract, understand, then let a human check the low-confidence bits](https://www.conf42.com/blog/ml2021/textract-comprehend-kendra-document-understanding.md) (Conf42 Machine Learning 2021): Matteo Gabrielli (AWS) at Conf42 Machine Learning 2021 on document processing with Textract, Comprehend, Comprehend Medical, Kendra and Augmented AI
 - [Responsible AI in health starts with asking whether you need AI at all](https://www.conf42.com/blog/ml2021/responsible-ai-health-should-we-do-it.md) (Conf42 Machine Learning 2021): Tempest van Schaik (Microsoft) at Conf42 Machine Learning 2021 on turning responsible AI principles into review questions and fairness tooling for health
 - [Twenty models on a service built for one, and other deployment lessons](https://www.conf42.com/blog/ml2021/ml-deployment-mistakes-twenty-models-one-service.md) (Conf42 Machine Learning 2021): Marianna Diachuk (Restream) at Conf42 Machine Learning 2021 on five ML deployment mistakes: scaling, solo ownership, silos, no tests and no monitoring
 - [A contact centre that knows you are about to churn before you say so](https://www.conf42.com/blog/ml2021/amazon-connect-churn-aware-call-routing.md) (Conf42 Machine Learning 2021): Asif Mujawar (AWS) at Conf42 Machine Learning 2021 on Amazon Connect with Lex, Kendra, SageMaker and Neptune for churn-aware routing and agent matching
 - [Passwordless auth for a Go API, one bearer-token middleware at a time](https://www.conf42.com/blog/golang2021/did-tokens-protect-go-api-routes.md) (Conf42 Golang 2021): Mohammad Shahbaz Alam (Magic) at Conf42 Golang 2021 on protecting Go API routes with signed decentralized identity tokens instead of passwords
+
+## December 2026
+- [Conf42 Golang 2021 - from first program to secure enclaves](https://www.conf42.com/blog/golang2021/conf42-golang-2021-roundup.md) (Conf42 Golang 2021): Conf42 Golang 2021 roundup - the first Go edition, on learning Go, concurrency done right, Go in the cloud, post-quantum crypto and Go in unusual places
+- [WebRTC is a networking toolkit, not just video calls, and Go has Pion](https://www.conf42.com/blog/golang2021/webrtc-in-go-with-pion.md) (Conf42 Golang 2021): Sean Dubois (Apple) at Conf42 Golang 2021 on what WebRTC solves (NAT traversal, congestion control, head-of-line blocking) and building with Pion in Go
+- [A blockchain is a linked list with hashes, so build one over gRPC](https://www.conf42.com/blog/golang2021/toy-blockchain-go-grpc-streaming.md) (Conf42 Golang 2021): Luis Cardoza Bird (DEVotion) at Conf42 Golang 2021 on building a toy blockchain in Go and serving it over gRPC with a streaming endpoint
+- [Your terminal is a teletype in disguise, and Go can build one](https://www.conf42.com/blog/golang2021/terminal-emulator-pty-from-scratch.md) (Conf42 Golang 2021): Ishuah Kariuki (Hover Developer Services) at Conf42 Golang 2021 on the Linux TTY subsystem and building a small terminal emulator in Go on a PTY
+- [Give every domain its own state machine and let errors climb the tree](https://www.conf42.com/blog/golang2021/state-machines-per-domain-kubernetes.md) (Conf42 Golang 2021): Ilya Kaznacheev (MTS Cloud) at Conf42 Golang 2021 on running managed Kubernetes cluster creation as DDD aggregates with one state machine per domain
+
+## November 2026
 - [Six tiny Go services that run a team's release process](https://www.conf42.com/blog/golang2021/small-go-services-automate-gitlab-devops.md) (Conf42 Golang 2021): Oliver Fuerst (Restorepoint) at Conf42 Golang 2021 on the small single-binary Go tools that automate releases, GitLab issues, data race reports and library tags
+
+## December 2026
+- [Skaffold makes your laptop's Kubernetes feel like production](https://www.conf42.com/blog/golang2021/skaffold-helm-bazel-local-kubernetes.md) (Conf42 Golang 2021): Matan Cohen (Wix) at Conf42 Golang 2021 on Go development on local Kubernetes with Skaffold, Helm for dependencies and Bazel for smart rebuilds
+- [mTLS gRPC behind NGINX Ingress on KinD hinges on one controller flag](https://www.conf42.com/blog/golang2021/mtls-grpc-kind-nginx-ssl-passthrough.md) (Conf42 Golang 2021): Mahendra Bagul (InfraCloud Technologies) at Conf42 Golang 2021 on running an mTLS Go gRPC server behind the NGINX Ingress Controller on a local KinD cluster
+- [Learn Go concurrency by making merge sort stop waiting](https://www.conf42.com/blog/golang2021/merge-sort-goroutines-channels.md) (Conf42 Golang 2021): Jayaganesh Kalyanasundaram (Google) at Conf42 Golang 2021 on learning goroutines and channels by rewriting merge sort three times
+- [No cache in Traefik, so he learned Go and wrote one](https://www.conf42.com/blog/golang2021/learning-go-by-building-souin-cache.md) (Conf42 Golang 2021): Sylvain Combraque (Les-Tilleuls.coop) at Conf42 Golang 2021 on learning Go by building Souin, an HTTP cache for Traefik, plus the basics that tripped him up
+- [Post-quantum crypto in Go is faster than you'd think, just bigger](https://www.conf42.com/blog/golang2021/kyber-dilithium-post-quantum-go.md) (Conf42 Golang 2021): Mathilde Raynal (Kudelski Security) at Conf42 Golang 2021 on crystals-go, a side-channel-hardened Go port of the Kyber and Dilithium schemes
+- [Kafka is a log, and Go makes you want schemas for it](https://www.conf42.com/blog/golang2021/kafka-from-go-schemas-asyncapi.md) (Conf42 Golang 2021): Lorna Mitchell (Aiven.io) at Conf42 Golang 2021 on Apache Kafka from Go, Avro schemas with a registry, and describing streams with AsyncAPI
+- [Python's pickle is a tiny virtual machine, so he wrote one in Go](https://www.conf42.com/blog/golang2021/gopickle-python-pickle-in-go.md) (Conf42 Golang 2021): Marco Nicola (EXOP) at Conf42 Golang 2021 on GoPickle, a pure Go unpickler that loads Python pickle data and PyTorch models without Python
+
+## November 2026
 - [WaitGroup, mutex, atomic or channel? Match the primitive to the job](https://www.conf42.com/blog/golang2021/go-concurrency-primitives-which-job.md) (Conf42 Golang 2021): Piyush Verma (Last9.io) at Conf42 Golang 2021 on which Go concurrency primitive solves which problem, and the copy and channel mistakes that bite
 
-## June 2021
-- [Golang event is live!](https://www.conf42.com/blog/2021-06-24-golang-is-live.md): Say hello to gophers from around the world!
+## December 2026
+- [From go mod init to a scratch container in one sitting](https://www.conf42.com/blog/golang2021/go-basics-to-scratch-container.md) (Conf42 Golang 2021): Huseyin Babal (Hazelcast) at Conf42 Golang 2021 on Go basics for beginners, from modules and table tests to cross-compiled binaries in Docker
+- [Go is a great first language, once you hide the terminal](https://www.conf42.com/blog/golang2021/go-as-a-first-programming-language.md) (Conf42 Golang 2021): Miriah Peterson (Weave) at Conf42 Golang 2021 on teaching Go to people who have never coded, with a free, open source zero-to-hero course
+- [Generative art in Go is simple steps, repeated until it's art](https://www.conf42.com/blog/golang2021/generative-art-with-go.md) (Conf42 Golang 2021): Preslav Rachev (PSV) at Conf42 Golang 2021 on making generative art in Go with image.Image, the gg library and WebAssembly
+- [Ent is an ORM for Go that thinks in graphs, and it starts in four commands](https://www.conf42.com/blog/golang2021/ent-orm-for-go-quick-start.md) (Conf42 Golang 2021): Dmitry Vinnik (Facebook) at Conf42 Golang 2021 on Ent, the open source ORM for Go, from go get to your first generated schema and query
+- [Put a Go service in an SGX enclave with one extra command](https://www.conf42.com/blog/golang2021/ego-confidential-computing-go-enclaves.md) (Conf42 Golang 2021): Moritz Eckert (Edgeless Systems) at Conf42 Golang 2021 on confidential computing in Go with EGo, covering enclaves, remote attestation and sealing
+- [A new CISO's first 90 days, measured, assessed and planned](https://www.conf42.com/blog/golang2021/ciso-first-90-days-map.md) (Conf42 Golang 2021): Gordon Rudd (Stone Creek Coaching) at Conf42 Golang 2021 on a CISO's first 90 days, using a measure-assess-plan loop
+- [A few lines of Go, 829 lines of CloudFormation, thanks to the AWS CDK](https://www.conf42.com/blog/golang2021/aws-cdk-go-url-shortener.md) (Conf42 Golang 2021): Vincent Lesierse (AWS) at Conf42 Golang 2021 on defining AWS infrastructure in Go with the CDK, from construct levels to a Lambda URL shortener
+- [Your architecture rules belong in CI, not on a Confluence page](https://www.conf42.com/blog/golang2021/arch-go-architecture-rules-in-ci.md) (Conf42 Golang 2021): Francisco Daines (Walmart) at Conf42 Golang 2021 on Arch-Go, his tool that checks Go code against architecture rules written in YAML, in CI
+- [Thirty clusters per workshop is how you end up building a cloud](https://www.conf42.com/blog/golang2021/accidental-cloud-on-ibm-cloud.md) (Conf42 Golang 2021): Mofizur Rahman (IBM) at Conf42 Golang 2021 on how workshop cluster automation grew from Bash into a Go cloud interface on top of IBM Cloud
 
 ## November 2026
 - [Mattermost's database store is an onion of embedded Go structs](https://www.conf42.com/blog/golang2021/struct-embedding-store-layers-mattermost.md) (Conf42 Golang 2021): Jesus Espino (Mattermost) at Conf42 Golang 2021 on stacking cache, retry, search and timer layers over one store interface with struct embedding
 - [No QA team? Borrow quality management from the factory floor](https://www.conf42.com/blog/golang2021/quality-without-a-qa-team-tqm.md) (Conf42 Golang 2021): Dana Scheider (Envato) at Conf42 Golang 2021 on running software quality without dedicated QA staff, using Total Quality Management ideas
 - [Ten rules for ML engineering, starting with the apples you can't count](https://www.conf42.com/blog/python2021/ml-engineering-ten-rules-python.md) (Conf42 Python 2021): Joshua Arvin Lat (NuWorks Interactive Labs) at Conf42 Python 2021 on ten practices for building ML systems in Python, from coding rules to SageMaker
 - [Fix your dtypes, chain everything, and stop calling apply](https://www.conf42.com/blog/python2021/idiomatic-pandas-types-chains-no-apply.md) (Conf42 Python 2021): Matt Harrison (MetaSnake) at Conf42 Python 2021 on idiomatic pandas - right types, method chains, no inplace, no apply for maths
+
+## December 2026
+- [Conf42 Python 2021 - Pythonic code, pandas types and Python everywhere](https://www.conf42.com/blog/python2021/conf42-python-2021-roundup.md) (Conf42 Python 2021): Conf42 Python 2021 roundup - the first Python edition, on idiomatic Python and pandas, language internals, testing and builds, data apps, and Python in odd jobs
+
+## November 2026
 - [What happens when your query language needs a method called and()](https://www.conf42.com/blog/python2021/pythonic-query-language-woqlpy-terminusdb.md) (Conf42 Python 2021): Cheuk Ting Ho (TerminusDB) at Conf42 Python 2021 on designing WOQLpy, a Pythonic client and query language for the TerminusDB graph database
+
+## December 2026
+- [Python best practices, timed with a stopwatch instead of argued in a PR](https://www.conf42.com/blog/python2021/python-best-practices-measured-not-preached.md) (Conf42 Python 2021): Ranjan Mohan (Thales) at Conf42 Python 2021 on Python habits that pay off, from fail-fast checks to lazy imports, lru_cache and join, each one benchmarked
+- [The MySQL Shell speaks Python now, and you can teach it new tricks](https://www.conf42.com/blog/python2021/mysql-shell-python-mode-plugins.md) (Conf42 Python 2021): Dave Stokes (Oracle) at Conf42 Python 2021 on the MySQL Shell's Python mode, the X DevAPI document store and writing your own plugins and reports
+
+## November 2026
 - [Your web map doesn't need a third-party service, just GeoDjango](https://www.conf42.com/blog/python2021/geodjango-maps-spatialite-to-postgis.md) (Conf42 Python 2021): Paolo Melchiorre (20tab) at Conf42 Python 2021 on building web maps with GeoDjango, from a SpatiaLite file to PostGIS and a bounding-box API
 
-## May 2021
-- [The first edition of Conf42 Python is live!](https://www.conf42.com/blog/2021-05-27-python.md): Snakes and Pandas united
+## December 2026
+- [Reference counts free most Python objects. Cycles need the collector](https://www.conf42.com/blog/python2021/cpython-reference-counting-garbage-collector.md) (Conf42 Python 2021): Nisarg Shah (Fountain9) at Conf42 Python 2021 on how CPython allocates memory, counts references and uses a generational collector to break cycles
 
 ## November 2026
 - [Belonging in a remote team is a workout, not a happy hour](https://www.conf42.com/blog/python2021/remote-belonging-is-like-working-out.md) (Conf42 Python 2021): Najeeb Khan (Teamland) at Conf42 Python 2021 on building belonging in remote teams, stage by stage, with activities chosen for a goal
