@@ -97,7 +97,7 @@ def sister(key):
 #mk .mk-cli > .container { position: relative; z-index: 1; }
 #mk .mk-chip { border: 1px solid rgba(255,255,255,.9); background: rgba(255,255,255,.6); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); color: #2a3644;
   border-radius: 999px; padding: 6px 13px; font-weight: 700; font-size: .85rem; cursor: pointer; box-shadow: inset 0 1px 0 #fff, 0 6px 16px -8px rgba(var(--mk-accent-rgb),.35); transition: background .2s, color .2s; }
-#mk .mk-chip:hover { background: #fff; color: var(--mk-accent); }
+#mk .mk-chip:hover { background: rgba(255,255,255,.8); color: var(--brand-ink, var(--mk-accent)); }
 #mk .btn-sm { font-size: .85rem; padding: .4rem .8rem; }
 %(glass)s
 """ % dict(acc=acc, rgb=rgb, sweep=sweep(sw), noise=NOISE, glass=GLASS)
