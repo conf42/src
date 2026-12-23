@@ -1,11 +1,13 @@
 {% extends "base.html" %}
-{% from "_talk_badge.html" import talk_badge %}
+
 
 {# Speaker directory (/speakers), in the speaker profile's style (Marek 2026-12-03): compact navy band, the five people
    with the most talks, then every speaker as a card (photo, name, company, talk-count badge) under A-Z headings.
    Search covers name, company and the "expert in" topics; chips keep 2+/5+/10+ talks; "Most talks" re-sorts.
    speaker_dir = build/speakers.py directory(). The small badge is a CSS background per colour (spk-n-<tier>), not
    the inline SVG: 2,300 of those would triple the page. #}
+{# 2026-12-23: this template now draws the letter pages only. /speakers itself is the Speakers tab of the Hall of fame
+   (hall-of-fame.html); the body they share is _speakers_dir.html. #}
 {# AEO 2026-12-12: the 1.2 MB page became /speakers (the most talks, the letters, search) + one page per letter
    (/speakers/<letter>, letter + letter_cards from generate.py). On /speakers the grid fills from /speakers-search.json
    on the first search or chip; on a letter page its cards are in the HTML, photos with the speaker's name as alt. #}
@@ -29,113 +31,8 @@
       </div>
     </section>
 
-    <!-- MOST TALKS -->
-    {% if not on_letter and speaker_dir.top | length >= 3 %}
-    <section class="tk-more pt-6">
-      <div class="container">
-        <div class="tk-more-head"><h3>Most talks at Conf42</h3></div>
-        <div class="spk-peer-grid">
-          {% for p in speaker_dir.top %}
-          <a class="spk-peer" href="{{ p.name | speaker_url }}">
-            <img src="{{ p.picture | webp_sm }}" onerror="this.onerror=null;this.src='{{ p.picture }}'" alt="{{ p.name }}" loading="lazy">
-            {{ talk_badge(p.n, 't' ~ loop.index) }}
-            <b>{{ p.name }}</b>
-            <small>{{ [p.job, p.company] | select | join(', ') }}</small>
-          </a>
-          {% endfor %}
-        </div>
-      </div>
-    </section>
-    {% endif %}
-
-    <!-- EVERYONE -->
-    <section class="tk-more pt-6 pb-8">
-      <div class="container">
-        <div class="spk-tools" id="speaker-tools">
-          <div class="spk-filters">
-            <a class="tk-chip-btn{% if on_letter %} on{% endif %}" href="javascript:void(0);" data-min="1">{{ "Everyone" if on_letter else "Everyone (search)" }}</a>
-            <a class="tk-chip-btn" href="javascript:void(0);" data-min="2">2+ talks</a>
-            <a class="tk-chip-btn" href="javascript:void(0);" data-min="5">5+ talks</a>
-            <a class="tk-chip-btn" href="javascript:void(0);" data-min="10">10+ talks</a>
-            <span class="spk-sep"></span>
-            <a class="tk-chip-btn on" href="javascript:void(0);" data-sort="az">A to Z</a>
-            <a class="tk-chip-btn" href="javascript:void(0);" data-sort="n">Most talks</a>
-            <input type="search" id="speaker-filter" placeholder="Search by name, company or topic" autocomplete="off" aria-label="Search speakers">
-          </div>
-          <nav class="speaker-letters spk-letters" aria-label="Speakers by letter">
-            {% for l in speaker_letters %}{% if l.n %}<a href="./speakers/{{ l.slug }}" class="speaker-letter{% if on_letter and l.key == letter.key %} on{% endif %}" title="{{ l.n }} speakers">{{ l.label }}</a>{% endif %}{% endfor %}
-          </nav>
-          <div class="spk-count" id="speaker-count"></div>
-        </div>
-
-        <div class="spk-dir-grid" id="speaker-grid"{% if not on_letter %} data-index="1"{% endif %}>
-          {% if on_letter %}
-          {% for c in letter_cards %}
-          {% set tier = 15 if c.n >= 15 else 10 if c.n >= 10 else 6 if c.n >= 6 else 4 if c.n >= 4 else c.n %}
-          <a class="spk-dc" href="./{{ c.name | speaker_url }}" data-n="{{ c.n }}" data-q="{{ (c.name ~ ' ' ~ c.company ~ ' ' ~ c.job ~ ' ' ~ c.topics | join(' ')) | lower | e }}">
-            {% if c.picture %}<img src="{{ c.picture | webp_sm }}" onerror="this.onerror=null;this.src='{{ c.picture }}'" alt="{{ c.name }}" loading="lazy" width="56" height="56">{% else %}<span class="spk-dc-ph">{{ c.name[0] | upper }}</span>{% endif %}
-            <span><b>{{ c.name }}</b><small>{{ c.company or c.job }}</small></span>
-            <i class="spk-n spk-n-{{ tier }}">{{ c.n }}</i>
-          </a>
-          {% endfor %}
-          {% endif %}
-        </div>
-        {% if not on_letter %}<p class="spk-hint" id="speaker-hint">Pick a letter, search by name, company or topic, or pick a talk count.</p>{% endif %}
-        <div class="spk-empty" id="speaker-empty" hidden>Nobody matches. Try a shorter search.</div>
-      </div> <!-- / .container -->
-    </section>
+    {% include "_speakers_dir.html" %}
 
     </div>
-
-    <script>
-      // Speaker directory: search + talk-count chips + sort. A letter page filters its own cards; /speakers fetches
-      // every speaker from /speakers-search.json on the first search or chip and shows the matches (Everyone = all).
-      (function () {
-        var input = document.getElementById("speaker-filter"), countEl = document.getElementById("speaker-count"), grid = document.getElementById("speaker-grid");
-        var index = grid.hasAttribute("data-index"), hint = document.getElementById("speaker-hint");
-        var cards = [].slice.call(grid.querySelectorAll(".spk-dc")), total = cards.length, min = 1, sort = "az", timer, used = !index, loading = null;
-        function esc(s) { return String(s || "").replace(/[&<>"']/g, function (c) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]; }); }
-        function tier(n) { return n >= 15 ? 15 : n >= 10 ? 10 : n >= 6 ? 6 : n >= 4 ? 4 : n; }
-        function load() {
-          if (!loading) loading = fetch("/speakers-search.json").then(function (r) { return r.json(); }).then(function (d) {
-            grid.innerHTML = d.map(function (c) {
-              var img = c.p ? '<img src="' + esc(c.p) + '" onerror="this.onerror=null;this.src=\'' + esc(c.f) + '\'" alt="' + esc(c.n) + '" loading="lazy" width="56" height="56">'
-                            : '<span class="spk-dc-ph">' + esc(c.n.charAt(0).toUpperCase()) + '</span>';
-              return '<a class="spk-dc" href="' + esc(c.u) + '" data-n="' + c.k + '" data-q="' + esc(c.q) + '" hidden>' + img +
-                     '<span><b>' + esc(c.n) + '</b><small>' + esc(c.c) + '</small></span><i class="spk-n spk-n-' + tier(c.k) + '">' + c.k + '</i></a>';
-            }).join("");
-            cards = [].slice.call(grid.querySelectorAll(".spk-dc")); total = cards.length;
-          });
-          return loading;
-        }
-        function apply() {
-          if (index && !used) return;
-          var q = input.value.trim().toLowerCase(), shown = 0;
-          cards.forEach(function (c) {
-            var hit = +c.dataset.n >= min && (!q || c.dataset.q.indexOf(q) !== -1);
-            c.hidden = !hit;
-            if (hit) shown++;
-          });
-          if (hint) hint.hidden = true;
-          countEl.textContent = shown === total ? "" : "Showing " + shown.toLocaleString("en") + " of " + total.toLocaleString("en") + " speakers";
-          document.getElementById("speaker-empty").hidden = shown > 0;
-        }
-        function go() { if (index) { used = true; load().then(apply); } else apply(); }
-        function chips(attr, fn) {
-          var all = [].slice.call(document.querySelectorAll(".spk-tools [data-" + attr + "]"));
-          all.forEach(function (c) {
-            c.addEventListener("click", function () { all.forEach(function (x) { x.classList.toggle("on", x === c); }); fn(c.dataset[attr]); go(); });
-          });
-        }
-        chips("min", function (v) { min = +v; });
-        chips("sort", function (v) {
-          sort = v;
-          grid.classList.toggle("spk-by-n", v === "n");
-          var order = function () { cards.forEach(function (c) { c.style.order = v === "n" ? -c.dataset.n : ""; }); };
-          if (index) load().then(order); else order();
-        });
-        input.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(go, 100); });
-      })();
-    </script>
 
 {% endblock %}

@@ -6,7 +6,11 @@
    with five rankings + search + track filter, top speakers, top tracks, and where the audience is. Same look as the
    speaker profile (spk-*, tk-* classes). The page draws charts and the board in the browser from one JSON blob. #}
 {% block content %}
-    <div class="spk hof">
+    {# One page, two tabs (Marek 2026-12-23: "merge Our Speakers seamlessly into Hall of fame"): Content (the channel's
+       numbers, open by default) and Speakers (the directory). /speakers is this same page opened on the Speakers tab,
+       so old links and the letter pages keep working; the tabs switch in place and swap the address between the two. #}
+    {% set tab = "speakers" if page == "speakers.html" else "content" %}
+    <div class="spk hof-page">
 
     <!-- TOPBAR -->
     <section class="spk-hero py-5 py-md-8">
@@ -14,11 +18,19 @@
         <svg viewBox="0 0 1738 487" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 0h1420.92s713.43 457.505 0 485.868C707.502 514.231 0 0 0 0z" fill="url(#paint0_linear)"/><defs><linearGradient id="paint0_linear" x1="0" y1="0" x2="1049.98" y2="912.68" gradientUnits="userSpaceOnUse"><stop stop-color="currentColor" stop-opacity=".075"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs></svg>
       </div>
       <div class="container">
-        <span class="tk-eyebrow">{% if hof %}Conf42 on YouTube · updated <span id="hof-updated">{{ hof.updated }}</span>{% else %}Conf42 on YouTube{% endif %}</span>
-        <h1 class="display-3 fw-bold text-white mb-0">Hall of fame</h1>
+        <span class="tk-eyebrow" data-hof-eyebrow="content"{% if tab != "content" %} hidden{% endif %}>{% if hof %}Conf42 on YouTube · updated <span id="hof-updated">{{ hof.updated }}</span>{% else %}Conf42 on YouTube{% endif %}</span>
+        <span class="tk-eyebrow" data-hof-eyebrow="speakers"{% if tab != "speakers" %} hidden{% endif %}>{{ "{:,}".format(speaker_dir.cards | length) }} people · {{ "{:,}".format(speaker_dir.talks) }} talks</span>
+        <div class="hof-head">
+          <h1 class="display-3 fw-bold text-white mb-0">Hall of fame</h1>
+          <nav class="hof-tabs" aria-label="Hall of fame sections">
+            <a href="./hall-of-fame" data-hof-tab="content" data-title="{{ hof_titles['hall-of-fame.html'] | e }}"{% if tab == "content" %} class="is-current" aria-current="page"{% endif %}>Content</a>
+            <a href="./speakers" data-hof-tab="speakers" data-title="{{ hof_titles['speakers.html'] | e }}"{% if tab == "speakers" %} class="is-current" aria-current="page"{% endif %}>Speakers</a>
+          </nav>
+        </div>
       </div>
     </section>
 
+    <div class="hof" data-hof-pane="content"{% if tab != "content" %} hidden{% endif %}>
     {% if not hof %}
     <section class="tk-more pt-6 pb-8"><div class="container"><p class="lead">The numbers are being refreshed. Please check back shortly.</p></div></section>
     {% else %}
@@ -81,7 +93,7 @@
     {% if hof.speakers %}
     <section class="tk-more pt-7">
       <div class="container">
-        <div class="tk-more-head"><h3>Most watched speakers</h3><a href="https://www.conf42.com/speakers" class="tk-chip-btn">All speakers</a></div>
+        <div class="tk-more-head"><h3>Most watched speakers</h3><a href="./speakers" data-hof-tab="speakers" class="tk-chip-btn">All speakers</a></div>
         <div class="hof-speakers">
           {% for p in hof.speakers %}
           <a class="spk-dc hof-sp" href="{{ p.name | speaker_url }}">
@@ -143,8 +155,41 @@
       </div>
     </section>
     {% endif %}
+    </div>
+
+    <div class="spk-dir" data-hof-pane="speakers"{% if tab != "speakers" %} hidden{% endif %}>
+    {% include "_speakers_dir.html" %}
+    </div>
 
     </div>
+
+    <script>
+      // Content / Speakers: switch in place, and keep the address (/hall-of-fame or /speakers), the tab title and Back in step
+      (function () {
+        var tabs = [].slice.call(document.querySelectorAll('.hof-tabs a[data-hof-tab]'));
+        function each(sel, fn) { [].forEach.call(document.querySelectorAll(sel), fn); }
+        function show(name) {
+          each('[data-hof-pane]', function (p) { p.hidden = p.getAttribute('data-hof-pane') !== name; });
+          each('[data-hof-eyebrow]', function (p) { p.hidden = p.getAttribute('data-hof-eyebrow') !== name; });
+          tabs.forEach(function (t) {
+            var on = t.getAttribute('data-hof-tab') === name;
+            t.classList.toggle('is-current', on);
+            if (on) { t.setAttribute('aria-current', 'page'); document.title = t.getAttribute('data-title') || document.title; } else t.removeAttribute('aria-current');
+          });
+        }
+        function current() { return /\/speakers(\.html)?\/?$/.test(location.pathname) ? 'speakers' : 'content'; }
+        document.addEventListener('click', function (e) {
+          var a = e.target.closest && e.target.closest('a[data-hof-tab]');
+          if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;
+          var name = a.getAttribute('data-hof-tab');
+          e.preventDefault();
+          if (name !== current()) { try { history.pushState({ tab: name }, '', a.href); } catch (err) { location.href = a.href; return; } }
+          show(name);
+          if (!a.closest('.hof-tabs')) window.scrollTo(0, 0);      // "All speakers" further down the page: start at the top
+        });
+        window.addEventListener('popstate', function () { show(current()); });
+      })();
+    </script>
 {% endblock %}
 
 {% block scripts %}
