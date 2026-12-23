@@ -3474,19 +3474,38 @@
 
 ## December 2026
 - [Conf42 Python 2021 - Pythonic code, pandas types and Python everywhere](https://www.conf42.com/blog/python2021/conf42-python-2021-roundup.md) (Conf42 Python 2021): Conf42 Python 2021 roundup - the first Python edition, on idiomatic Python and pandas, language internals, testing and builds, data apps, and Python in odd jobs
+- [Streamlit lets data scientists skip the frontend ticket](https://www.conf42.com/blog/python2021/streamlit-data-apps-without-a-frontend.md) (Conf42 Python 2021): Steven Kolawole (SCITYLANA) at Conf42 Python 2021 on building data apps in plain Python with Streamlit, and where its convenience runs out
+- [Shopyo wants to give Flask the structure Django ships with](https://www.conf42.com/blog/python2021/shopyo-flask-with-django-organisation.md) (Conf42 Python 2021): Abdur-Rahmaan Janhangeer (Compiler Alchemy) at Conf42 Python 2021 on Shopyo, a framework adding Django-style modules, boxes and commands to Flask
+- [Counting trucks from orbit to measure a lockdown's economic cost](https://www.conf42.com/blog/python2021/satellite-data-economic-activity-lockdown.md) (Conf42 Python 2021): Aakash Gupta (ThinkEvolve Consulting) at Conf42 Python 2021 on measuring economic activity from open satellite data via NO2, truck counts and surface water
 
 ## November 2026
 - [What happens when your query language needs a method called and()](https://www.conf42.com/blog/python2021/pythonic-query-language-woqlpy-terminusdb.md) (Conf42 Python 2021): Cheuk Ting Ho (TerminusDB) at Conf42 Python 2021 on designing WOQLpy, a Pythonic client and query language for the TerminusDB graph database
 
 ## December 2026
+- [Pythonic code is a quality bar, and linters are the lint filter](https://www.conf42.com/blog/python2021/pythonic-code-pep8-linters-idioms.md) (Conf42 Python 2021): Ammara Laeeq at Conf42 Python 2021 on what makes code Pythonic, how the Zen of Python, PEP 8 and linters enforce it, and the idioms worth adopting
+- [Python is how architects get skyscrapers out of drawing tools](https://www.conf42.com/blog/python2021/python-in-architecture-skyscrapers.md) (Conf42 Python 2021): Tadeh Hakopian (HMC Architects) at Conf42 Python 2021 on using Python with Dynamo, Rhino, Blender and Ladybug Tools to design buildings faster
 - [Python best practices, timed with a stopwatch instead of argued in a PR](https://www.conf42.com/blog/python2021/python-best-practices-measured-not-preached.md) (Conf42 Python 2021): Ranjan Mohan (Thales) at Conf42 Python 2021 on Python habits that pay off, from fail-fast checks to lazy imports, lru_cache and join, each one benchmarked
+- [Your pandas dates are strings until you tell pandas otherwise](https://www.conf42.com/blog/python2021/pandas-dates-are-strings-until-you-ask.md) (Conf42 Python 2021): Reuven M. Lerner (Lerner Consulting) at Conf42 Python 2021 on timestamps, timedeltas, the dt accessor and resampling in pandas, live in Jupyter
+- [270 lines of CloudFormation YAML, or one line of Python](https://www.conf42.com/blog/python2021/one-line-of-python-one-vpc.md) (Conf42 Python 2021): Sohan Maheshwar (AWS) at Conf42 Python 2021 on infrastructure as code with the AWS CDK, from hand-clicked consoles to L3 constructs
+- [A decade of mistakes, and the CEO who wanted servers in a nuclear silo](https://www.conf42.com/blog/python2021/nuclear-silo-decade-of-mistakes.md) (Conf42 Python 2021): Bojan Miletic (Softerrific) at Conf42 Python 2021 on ten years of career mistakes, from deleting production to a nuclear silo pitch, and the lessons
+- [Stock forecasting where the naive baseline wins on error and loses money](https://www.conf42.com/blog/python2021/nbeats-forecasting-reinforcement-learning-trading.md) (Conf42 Python 2021): Paweł Skrzypek and Anna Warno (7bulls.com) at Conf42 Python 2021 on ML time series forecasting, N-BEATS and a reinforcement learning trading agent
 - [The MySQL Shell speaks Python now, and you can teach it new tricks](https://www.conf42.com/blog/python2021/mysql-shell-python-mode-plugins.md) (Conf42 Python 2021): Dave Stokes (Oracle) at Conf42 Python 2021 on the MySQL Shell's Python mode, the X DevAPI document store and writing your own plugins and reports
+- [Kafka from Python, explained one pizza order at a time](https://www.conf42.com/blog/python2021/kafka-explained-with-pizza-orders.md) (Conf42 Python 2021): Francesco Tisiot (Aiven.io) at Conf42 Python 2021 on Apache Kafka for event-driven apps - topics, partitions, consumer groups and Kafka Connect
+- [Stop writing tests by hand and let Hypothesis pick the inputs](https://www.conf42.com/blog/python2021/hypothesis-ghostwriter-stop-writing-tests.md) (Conf42 Python 2021): Zac Hatfield-Dodds (Australian National University) at Conf42 Python 2021 on property-based testing, the Hypothesis ghostwriter and adaptive fuzzing
 
 ## November 2026
 - [Your web map doesn't need a third-party service, just GeoDjango](https://www.conf42.com/blog/python2021/geodjango-maps-spatialite-to-postgis.md) (Conf42 Python 2021): Paolo Melchiorre (20tab) at Conf42 Python 2021 on building web maps with GeoDjango, from a SpatiaLite file to PostGIS and a bounding-box API
 
 ## December 2026
+- [Python forensics tools have to hold up in court, not just run](https://www.conf42.com/blog/python2021/forensics-in-python-must-hold-up-in-court.md) (Conf42 Python 2021): Gajendra Deshpande (KLS Gogte Institute of Technology) at Conf42 Python 2021 on building cyber forensic tools with hashlib, Whoosh, Pillow and Mutagen
+- [Your first data pipeline can run on Google Sheets and a cron job](https://www.conf42.com/blog/python2021/data-engineering-side-projects-google-sheets.md) (Conf42 Python 2021): Hui Xiang Chua (Essence) at Conf42 Python 2021 on starting data engineering side projects with Python scraping, ETL into Google Sheets and Data Studio
 - [Reference counts free most Python objects. Cycles need the collector](https://www.conf42.com/blog/python2021/cpython-reference-counting-garbage-collector.md) (Conf42 Python 2021): Nisarg Shah (Fountain9) at Conf42 Python 2021 on how CPython allocates memory, counts references and uses a generational collector to break cycles
+- [A context manager's real job is putting things back](https://www.conf42.com/blog/python2021/context-managers-put-things-back.md) (Conf42 Python 2021): Mason Egger (DigitalOcean) at Conf42 Python 2021 on building context managers with __enter__, __exit__ and contextlib, and handling exceptions in them
+- [Production Celery is a pipeline, a retry policy and a memory cap](https://www.conf42.com/blog/python2021/celery-pipelines-retries-and-flower.md) (Conf42 Python 2021): Vishrut Kohli (Grofers) at Conf42 Python 2021 on turning Celery into a production-ready task queue with pipelines, tuning, retries and monitoring
+- [Your Python build probably isn't reproducible. Bazel gets you most of the way](https://www.conf42.com/blog/python2021/bazel-hermetic-python-builds.md) (Conf42 Python 2021): Gaspare Vitta (FCA Fiat Chrysler Automobiles) at Conf42 Python 2021 on hermetic, reproducible Python and Flask builds with Bazel
+- [API integrations fail on a date field, so write the spec first](https://www.conf42.com/blog/python2021/api-integrations-fail-on-a-date-field.md) (Conf42 Python 2021): Jose Haro Peralta (microapis.io) at Conf42 Python 2021 on documentation-driven API development with OpenAPI, FastAPI, Prism and Dredd in CI
+- [git commit --amend does not delete your secrets](https://www.conf42.com/blog/python2021/amend-does-not-delete-your-secrets.md) (Conf42 Python 2021): Rob Richardson (Cyral) at Conf42 Python 2021 on what lives in the .git folder - objects, refs, hooks, config, index, reflog - built up from an empty repo
+- [Cybersecurity scales with the size of the company, not the size of the threat](https://www.conf42.com/blog/python2021/a-ciso-asks-are-we-safe.md) (Conf42 Python 2021): Gordon Rudd (Stone Creek Coaching) at Conf42 Python 2021 on why company size and maturity, not a vendor list, should shape a cybersecurity program
 
 ## November 2026
 - [Belonging in a remote team is a workout, not a happy hour](https://www.conf42.com/blog/python2021/remote-belonging-is-like-working-out.md) (Conf42 Python 2021): Najeeb Khan (Teamland) at Conf42 Python 2021 on building belonging in remote teams, stage by stage, with activities chosen for a goal
@@ -3498,19 +3517,59 @@
 - [A PaaS that has isolated customers with plain cgroups for 15 years](https://www.conf42.com/blog/cloud2021/paas-isolation-with-cgroups-no-containers.md) (Conf42 Cloud Native 2021): M4dz (alwaysdata) at Conf42 Cloud Native 2021 on running a PaaS on POSIX permissions and Linux cgroups instead of Docker or Kubernetes
 - [Multi-cloud is a data problem first, and outages make the case](https://www.conf42.com/blog/cloud2021/multicloud-data-is-the-bottleneck.md) (Conf42 Cloud Native 2021): Adrienne Tacke (MongoDB) at Conf42 Cloud Native 2021 on real multi-cloud cluster use cases, from Canadian data residency to cross-cloud migrations
 - [Grow a monolith until it hurts, then build a Stonehenge](https://www.conf42.com/blog/cloud2021/galls-law-stonehenge-self-sufficient-apps.md) (Conf42 Cloud Native 2021): Fabricio Buzeto (bxblue) at Conf42 Cloud Native 2021 on Gall's law, stretching simple systems, and splitting a Rails monolith into self-sufficient apps
-- [Chaos engineering takes quarters, not sprints, to reach production](https://www.conf42.com/blog/cloud2021/chaos-engineering-staging-to-production-quarters.md) (Conf42 Cloud Native 2021): Uma Mukkara (Chaos Native) at Conf42 Cloud Native 2021 on why cloud native needs chaos engineering, a staged rollout for SREs, and LitmusChaos
-- [Microservices broke the dotted metric name; labels fixed it](https://www.conf42.com/blog/cloud2021/microservices-monitoring-labels-not-dots.md) (Conf42 Cloud Native 2021): Dotan Horovits (Logz.io) at Conf42 Cloud Native 2021 on why StatsD and Graphite stop scaling with microservices, and what to require instead
-- [Kubernetes has five layers to watch; serverless leaves you one](https://www.conf42.com/blog/cloud2021/kubernetes-vs-serverless-monitoring-layers.md) (Conf42 Cloud Native 2021): Erez Berkner (Lumigo) at Conf42 Cloud Native 2021 comparing Kubernetes and serverless monitoring, from five Kubernetes layers to agentless tracing
-- [Kubernetes won't fix a problem you framed wrong](https://www.conf42.com/blog/cloud2021/kubernetes-helm-chart-on-a-usb-drive.md) (Conf42 Cloud Native 2021): Lian Li (Container Solutions) at Conf42 Cloud Native 2021 on why cloud native transformations fail on culture and problem framing, not on Kubernetes
-- [In AWS, IAM is the network attackers actually move through](https://www.conf42.com/blog/cloud2021/iam-is-the-network-hackers-use.md) (Conf42 Cloud Native 2021): Josh Stella (Fugue) at Conf42 Cloud Native 2021 on a mental model for AWS IAM, why wildcards age badly, and where tags and bucket policies help
-- [Six places to put a cache in Kubernetes, and how to pick one](https://www.conf42.com/blog/cloud2021/caching-patterns-kubernetes-decision-tree.md) (Conf42 Cloud Native 2021): Rafal Leszko (Hazelcast) at Conf42 Cloud Native 2021 on embedded, client-server, cloud, sidecar and reverse proxy caching, with a decision tree
-- [docker build is a compiler, and BuildKit's LLB is its LLVM IR](https://www.conf42.com/blog/cloud2021/buildkit-is-a-compiler-llb-ir.md) (Conf42 Cloud Native 2021): Adam Gordon Bell (Earthly) at Conf42 Cloud Native 2021 on BuildKit as a compiler with front ends, an IR called LLB and back ends, with live demos
-- [30,000 artifacts, one Mongo document, and every builder waiting on a lock](https://www.conf42.com/blog/cloud2021/addtoset-30000-artifacts-mongo-lock.md) (Conf42 Cloud Native 2021): Rob Zuber (CircleCI) at Conf42 Cloud Native 2021 on three CircleCI incidents where the tools worked as built, just not for CircleCI's case
 
-## April 2021
-- [Explore the endless opportunities of the Cloud-Native!](https://www.conf42.com/blog/2021-04-29-cloud-native.md): It came from the Cloud!
+## December 2026
+- [Conf42 Cloud Native 2021: Kubernetes won't save you, but 45 talks might help](https://www.conf42.com/blog/cloud2021/conf42-cloud-native-2021-roundup.md) (Conf42 Cloud Native 2021): Conf42 Cloud Native 2021 roundup - 45 talks on resilient design, cloud security and drift, observability, faster builds, multi-cloud and cloud spend
 
 ## November 2026
+- [Chaos engineering takes quarters, not sprints, to reach production](https://www.conf42.com/blog/cloud2021/chaos-engineering-staging-to-production-quarters.md) (Conf42 Cloud Native 2021): Uma Mukkara (Chaos Native) at Conf42 Cloud Native 2021 on why cloud native needs chaos engineering, a staged rollout for SREs, and LitmusChaos
+
+## December 2026
+- [Terraform can't see the drift it doesn't manage](https://www.conf42.com/blog/cloud2021/terraform-cannot-see-drift.md) (Conf42 Cloud Native 2021): Stephane Jourdan (CloudSkiff) at Conf42 Cloud Native 2021 on infrastructure drift, three AWS stories Terraform missed, and IaC coverage with driftctl
+- [Static stability means the capacity is already there when a zone dies](https://www.conf42.com/blog/cloud2021/static-stability-overprovision-before-failure.md) (Conf42 Cloud Native 2021): Eduardo Janicas (AWS) at Conf42 Cloud Native 2021 on static stability, why EC2 avoids control plane dependencies in recovery, and zonal services
+- [Security teams can't be gatekeepers in a pipeline that ships hourly](https://www.conf42.com/blog/cloud2021/security-teams-are-toolsmiths-now.md) (Conf42 Cloud Native 2021): Matt Jarvis (Snyk) at Conf42 Cloud Native 2021 on building security into every pipeline stage, from IDE to admission control, for code, containers and IaC
+- [Global active-active serverless works best as read local, write global](https://www.conf42.com/blog/cloud2021/read-local-write-global-serverless.md) (Conf42 Cloud Native 2021): Jorge Fonseca (AWS) at Conf42 Cloud Native 2021 on a multi-region serverless reference architecture with CQRS, the saga pattern and async replication
+- [Java goes cloud native in one sitting, with no slides to hide behind](https://www.conf42.com/blog/cloud2021/quarkus-live-coding-java-cloud-native.md) (Conf42 Cloud Native 2021): Elder Moraes (Red Hat) at Conf42 Cloud Native 2021 on making Java cloud-native live with Quarkus, Kubernetes, health checks, metrics and Kafka
+
+## November 2026
+- [Microservices broke the dotted metric name; labels fixed it](https://www.conf42.com/blog/cloud2021/microservices-monitoring-labels-not-dots.md) (Conf42 Cloud Native 2021): Dotan Horovits (Logz.io) at Conf42 Cloud Native 2021 on why StatsD and Graphite stop scaling with microservices, and what to require instead
+
+## December 2026
+- [A cost-only utility function says deploy nothing. Melodic does better](https://www.conf42.com/blog/cloud2021/melodic-autonomous-multicloud-deployment.md) (Conf42 Cloud Native 2021): Paweł Skrzypek and Alicja Reniewicz (7bulls.com) at Conf42 Cloud Native 2021 on Melodic, open source autonomous multi-cloud deployment and optimisation
+
+## November 2026
+- [Kubernetes has five layers to watch; serverless leaves you one](https://www.conf42.com/blog/cloud2021/kubernetes-vs-serverless-monitoring-layers.md) (Conf42 Cloud Native 2021): Erez Berkner (Lumigo) at Conf42 Cloud Native 2021 comparing Kubernetes and serverless monitoring, from five Kubernetes layers to agentless tracing
+
+## December 2026
+- [Kubernetes security is more locks on the bike, never a safe bike](https://www.conf42.com/blog/cloud2021/kubernetes-security-is-a-spectrum.md) (Conf42 Cloud Native 2021): Mofizur Rahman (IBM) at Conf42 Cloud Native 2021 on a Kubernetes security starter map, from base images and RBAC to admission webhooks and scanners
+
+## November 2026
+- [Kubernetes won't fix a problem you framed wrong](https://www.conf42.com/blog/cloud2021/kubernetes-helm-chart-on-a-usb-drive.md) (Conf42 Cloud Native 2021): Lian Li (Container Solutions) at Conf42 Cloud Native 2021 on why cloud native transformations fail on culture and problem framing, not on Kubernetes
+
+## December 2026
+- [Cloud native will cost you more, and Jevons says that is good news](https://www.conf42.com/blog/cloud2021/jevons-paradox-cloud-native-spend.md) (Conf42 Cloud Native 2021): Marco Coulter (Tech-Whisperer.com) at Conf42 Cloud Native 2021 on why Jevons paradox makes microservice spend grow, and how to keep the sprawl useful
+
+## November 2026
+- [In AWS, IAM is the network attackers actually move through](https://www.conf42.com/blog/cloud2021/iam-is-the-network-hackers-use.md) (Conf42 Cloud Native 2021): Josh Stella (Fugue) at Conf42 Cloud Native 2021 on a mental model for AWS IAM, why wildcards age badly, and where tags and bucket policies help
+
+## December 2026
+- [How Honeycomb moved to Graviton2 by testing on its dogfood first](https://www.conf42.com/blog/cloud2021/honeycomb-graviton2-dogfood-first.md) (Conf42 Cloud Native 2021): Shelby Spees (Honeycomb.io) at Conf42 Cloud Native 2021 on how SLOs and a dogfood environment made Honeycomb's Graviton2 migration safe and 40% cheaper
+- [Moving HBase to Kubernetes meant fixing upgrades, leaders and DNS](https://www.conf42.com/blog/cloud2021/hbase-on-kubernetes-statefulsets.md) (Conf42 Cloud Native 2021): Dhiraj Hegde (Salesforce) at Conf42 Cloud Native 2021 on running HBase and HDFS on Kubernetes in public cloud, with a custom StatefulSet controller
+- [The bug that owns your container is usually in code you didn't write](https://www.conf42.com/blog/cloud2021/hacking-docker-images-imagemagick-spring.md) (Conf42 Cloud Native 2021): Brian Vermeer (Snyk) at Conf42 Cloud Native 2021 on Docker image security, shown by hacking an outdated ImageMagick and a vulnerable Spring Data REST
+- [RBAC can't enforce your trusted-registry rule. Gatekeeper can](https://www.conf42.com/blog/cloud2021/gatekeeper-policy-as-code-kubernetes.md) (Conf42 Cloud Native 2021): Ara Pulido (Datadog) at Conf42 Cloud Native 2021 on policy-as-code for Kubernetes with OPA, Gatekeeper and its reusable policy library
+- [Deep health checks need a fail-open escape hatch](https://www.conf42.com/blog/cloud2021/deep-health-checks-fail-open.md) (Conf42 Cloud Native 2021): Andrew Robinson (AWS) at Conf42 Cloud Native 2021 on deep health checks, soft dependencies with static fallbacks, and when a load balancer should fail open
+- [A passed cloud audit means you convinced an auditor, not that you're secure](https://www.conf42.com/blog/cloud2021/compliance-certificate-is-not-security.md) (Conf42 Cloud Native 2021): Ashish Rajan (Cloud Security Podcast) at Conf42 Cloud Native 2021 on how real cloud security assessments differ from the docs, and why CSPM alone falls short
+- [Your biggest cloud threat depends on how new you are to cloud](https://www.conf42.com/blog/cloud2021/cloud-threats-depend-on-maturity.md) (Conf42 Cloud Native 2021): Stuart Green (Check Point Software Technologies) at Conf42 Cloud Native 2021 on how cloud maturity decides which threats bite, and why visibility comes first
+
+## November 2026
+- [Six places to put a cache in Kubernetes, and how to pick one](https://www.conf42.com/blog/cloud2021/caching-patterns-kubernetes-decision-tree.md) (Conf42 Cloud Native 2021): Rafal Leszko (Hazelcast) at Conf42 Cloud Native 2021 on embedded, client-server, cloud, sidecar and reverse proxy caching, with a decision tree
+- [docker build is a compiler, and BuildKit's LLB is its LLVM IR](https://www.conf42.com/blog/cloud2021/buildkit-is-a-compiler-llb-ir.md) (Conf42 Cloud Native 2021): Adam Gordon Bell (Earthly) at Conf42 Cloud Native 2021 on BuildKit as a compiler with front ends, an IR called LLB and back ends, with live demos
+
+## December 2026
+- [Before you move to the cloud, assume your network is hostile](https://www.conf42.com/blog/cloud2021/assume-your-network-is-hostile.md) (Conf42 Cloud Native 2021): Vandana Verma (IBM) at Conf42 Cloud Native 2021 on secure architecture reviews, threat modelling and shared responsibility before a cloud move
+
+## November 2026
+- [30,000 artifacts, one Mongo document, and every builder waiting on a lock](https://www.conf42.com/blog/cloud2021/addtoset-30000-artifacts-mongo-lock.md) (Conf42 Cloud Native 2021): Rob Zuber (CircleCI) at Conf42 Cloud Native 2021 on three CircleCI incidents where the tools worked as built, just not for CircleCI's case
 - [Merge at midnight, ship on Sunday morning - Flagger gates at StackPulse](https://www.conf42.com/blog/cloud2021/puerta-flagger-gates-release-trains.md) (Conf42 Cloud Native 2021): Or Elimelech and Eldad Rudich (StackPulse) at Conf42 Cloud Native 2021 on Puerta, a gating service that extends Flagger with release windows and E2E gates
 - [Skip both lift-and-shift and the rewrite, recompile your Java instead](https://www.conf42.com/blog/cloud2021/middle-path-java-cloud-migration-quarkus.md) (Conf42 Cloud Native 2021): Nicolas Frankel (Hazelcast) at Conf42 Cloud Native 2021 on migrating a legacy JAX-RS app to the cloud with Quarkus and a GraalVM native image
 - [Nobody deletes microservices, so read your traces like a database](https://www.conf42.com/blog/cloud2021/microservices-grow-tracing-data-mocks.md) (Conf42 Cloud Native 2021): Michael Haberman (Aspecto) at Conf42 Cloud Native 2021 on why microservice risk grows with the diagram, and how OpenTelemetry traces can feed docs and mocks
