@@ -39,3 +39,5 @@ Engineers new to Terraform or CloudFormation who want the security mental model 
 ## Watch the talk
 
 [Infrastructure as Code (IaC) Security Best Practices and Strategies](https://www.conf42.com/DevSecOps_2023_Joshua_Arvin_Lat_iac_security_best_practices) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

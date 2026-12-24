@@ -47,3 +47,5 @@ ML engineers who use LLMs every day and want a mental model of what the activati
 ## Watch the talk
 
 [Superposition in LLM Feature Representations](https://www.conf42.com/Large_Language_Models_LLMs_2024_Boluwatife_BenAdeola_superposition_feature_representations) at Conf42 Large Language Models (LLMs) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

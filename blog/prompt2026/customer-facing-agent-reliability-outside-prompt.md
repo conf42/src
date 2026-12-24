@@ -51,3 +51,5 @@ Anyone running an agent that talks to customers or writes to a CRM. It's long an
 ## Watch the talk
 
 [What Running a front facing AI Agent Taught Us About Prompt Engineering](https://www.conf42.com/Prompt_Engineering_2026_Ahmed_Gaber_Ahmed_Morsi_agent_front_facing) at Conf42 Prompt Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

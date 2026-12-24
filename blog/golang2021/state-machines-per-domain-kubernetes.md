@@ -58,3 +58,5 @@ Backend engineers running long, failure-prone workflows: provisioning, payments,
 ## Watch the talk
 
 [DDD and FSM: tackling complexity with state machines](https://www.conf42.com/Golang_2021_Ilya_Kaznacheev_ddd_fsm_state_machine) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

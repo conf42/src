@@ -49,3 +49,5 @@ Architects, BIM managers and computational designers wondering where to start wi
 ## Watch the talk
 
 [Programming your way up a Skyscraper - Coding in the Architecture Profession](https://www.conf42.com/Python_2021_Tadeh_Hakopian_Skyscraper_coding_architecture_blender_pythonweb_data_analysis__machine_l) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

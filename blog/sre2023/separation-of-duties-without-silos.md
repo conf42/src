@@ -50,3 +50,5 @@ Engineers and managers in regulated enterprises where compliance dictates the or
 ## Watch the talk
 
 [Divided by responsibilities united by the DevOps and SRE cultures!](https://www.conf42.com/Site_Reliability_Engineering_2023_Saurabh_Bangad_divided_responsibilities_united_devops__cultures) at Conf42 Site Reliability Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

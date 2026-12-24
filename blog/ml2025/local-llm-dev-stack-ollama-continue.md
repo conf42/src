@@ -47,3 +47,5 @@ Developers who've only used hosted assistants and want to try a self-hosted setu
 ## Watch the talk
 
 [AI-powered Productivity: Boosting Productivity for Software Engineers using Open-Source LLMs](https://www.conf42.com/Machine_Learning_2025_Ayodele_Samuel_Adebayo_productivity_entrepreneurs_solo) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

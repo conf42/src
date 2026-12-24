@@ -51,3 +51,5 @@ Security people who sell, advise or audit, and anyone who has to explain cloud r
 ## Watch the talk
 
 [Cloud Threat Landscape - 2021](https://www.conf42.com/Cloud_Native_2021_Stuart_Green_loud_thread_landscape_2021) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -45,3 +45,5 @@ Data and ML engineers moving into industrial settings, and anyone handed a predi
 ## Watch the talk
 
 [Transforming Manufacturing Through AI-Driven Predictive Maintenance: From Reactive Crisis to Proactive Excellence](https://www.conf42.com/MLOps_2025_Muruga_Angamuthu_transforming_manufacturing_ai) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

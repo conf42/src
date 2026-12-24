@@ -52,3 +52,5 @@ ML platform engineers in banking, trading and fintech who need to explain to the
 ## Watch the talk
 
 [Scaling AI in Finance: MLOps Strategies Behind $78.6 Billion Market Transformation](https://www.conf42.com/MLOps_2025_Parul_Purwar_scaling_ai_finance) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Security leads and platform owners building a risk register, and architects who 
 ## Watch the talk
 
 [Building Unbreakable Systems: Risk-Driven DevSecOps in Action](https://www.conf42.com/DevSecOps_2025_Nishanth_Sirikonda_risk_secure_system) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

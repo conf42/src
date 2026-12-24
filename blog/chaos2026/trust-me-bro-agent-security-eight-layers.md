@@ -50,3 +50,5 @@ Teams about to take an internal assistant from demo to production, and anyone wh
 ## Watch the talk
 
 [Trust me, bro? Is not a security stratergy in an agentic ai framework.](https://www.conf42.com/Chaos_Engineering_2026_Bongani_Mhlanga_security_agentic_ai) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

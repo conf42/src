@@ -53,3 +53,5 @@ Engineers running recommendation or ranking systems in production, and ML teams 
 ## Watch the talk
 
 [Scaling Observability for Real-Time Personalization Engines](https://www.conf42.com/Observability_2025_Sai_Kumar_Bitra_scaling_engines_personalization) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

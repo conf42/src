@@ -55,3 +55,5 @@ Related Conf42 talks: [Surviving a 300% Flash Crowd: State-Safe Autoscaling With
 ## Watch the talk
 
 [A Timeout Is Not a Failed Action: Chaos Testing AI Agent Tool Calls](https://www.conf42.com/Chaos_Engineering_2026_Arjun_Garg_timeout_agent_tool) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

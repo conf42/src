@@ -55,3 +55,5 @@ Product managers, growth teams and developers who build the web side of a connec
 ## Watch the talk
 
 [Maximising IoT Product Adoption Through Targeted Web Experiences](https://www.conf42.com/Internet_of_Things_IoT_2024_Amanda_Hunter_product_web) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

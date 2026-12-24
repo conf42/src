@@ -52,3 +52,5 @@ Architects and leads running a central data platform for several teams, especial
 ## Watch the talk
 
 [Platform Engineering for Modern Data Infrastructure](https://www.conf42.com/Platform_Engineering_2025_Rahul_Joshi_modern_data_infrastructure) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

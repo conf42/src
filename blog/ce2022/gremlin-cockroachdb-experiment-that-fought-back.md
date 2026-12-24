@@ -50,3 +50,5 @@ People starting out with chaos engineering who want reassurance that tooling fri
 ## Watch the talk
 
 [When Gremlins Play with Cockroaches: A Chaos Experiment](https://www.conf42.com/Chaos_Engineering_2022_Rain_Leander_when_gremlins_play_with_cockroaches_a_chaos_experiment) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

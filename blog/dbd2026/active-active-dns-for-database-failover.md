@@ -57,3 +57,5 @@ SREs and database engineers who have tested failover end to end except for the p
 ## Watch the talk
 
 [Keeping Databases Always Available: Active-Active DNS Strategies for DevOps and Failover](https://www.conf42.com/Database_DevOps_2026_Surya_Lankalapalli_telemetry_analytics_delivery) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Anyone at a company building a product on top of an open source project, especia
 ## Watch the talk
 
 [OpenTelemetry and Epsagon - A Love Story In Three Acts](https://www.conf42.com/Cloud_Native_2022_Yosef_Arbiv_opentelemetry_epsagon) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

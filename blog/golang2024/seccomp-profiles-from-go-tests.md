@@ -49,3 +49,5 @@ Go developers running workloads on Kubernetes who keep meaning to tighten seccom
 ## Watch the talk
 
 [How we almost secured our project by writing more tests](https://www.conf42.com/Golang_2024_Alessio_Greggi_secured_project_tests) at Conf42 Golang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

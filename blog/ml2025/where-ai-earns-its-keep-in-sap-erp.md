@@ -52,3 +52,5 @@ SAP project managers, ERP owners and business stakeholders who need a map of whe
 ## Watch the talk
 
 [Transforming Business Efficiency: The Role of AI in SAP and ERP Systems](https://www.conf42.com/Machine_Learning_2025_Venkata_Kalyan_Chakravarthy_Mandavilli_business_sap_erp) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

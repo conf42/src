@@ -51,3 +51,5 @@ Platform teams being asked to host RAG and agents next to everything else, and a
 ## Watch the talk
 
 [Building AI-Native DevSecOps Platforms with Governed Platform Engineering](https://www.conf42.com/DevSecOps_2026_Sonu_Kumar_platformengineering_governance_ai) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

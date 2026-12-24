@@ -75,3 +75,5 @@ ML engineers about to start a project with people in the data, especially in hea
 ## Watch the talk
 
 [Responsible AI in Health: From Principles to Practice](https://www.conf42.com/Machine_Learning_2021_Tempest_van_Schaik_Responsible_AI_in_Health) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ SREs and platform engineers in regulated industries, especially anyone running i
 ## Watch the talk
 
 [Event-Driven Validation for Cloud-Native Resilience](https://www.conf42.com/Cloud_Native_2026_Mohiadeen_Ameer_ai_agents_automation) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -58,3 +58,5 @@ Developers new to secure coding and teams choosing a first SAST tool. If you alr
 ## Watch the talk
 
 [The Art of Defensive Programming](https://www.conf42.com/DevSecOps_2022_Joylynn_Kirui_defensive_programming) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

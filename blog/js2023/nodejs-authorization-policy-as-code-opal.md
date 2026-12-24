@@ -49,3 +49,5 @@ Backend developers whose Express routes are sprouting permission middleware, and
 ## Watch the talk
 
 [Building Authorization with Node.js: Dos and Don’ts](https://www.conf42.com/JavaScript_2023_Gabriel_Liechtman_Manor_building_auth_nodejs) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

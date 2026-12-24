@@ -51,3 +51,5 @@ Engineers building teleoperation or digital-twin dashboards who want to see one 
 ## Watch the talk
 
 [Implementing a Virtual-Physical Environment Manipulation System based on ROS using Python and Three.js](https://www.conf42.com/Python_2024_Ivan_Chiou_virtualphysical_ros_python_threejs) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

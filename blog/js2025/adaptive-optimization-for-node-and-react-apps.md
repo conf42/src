@@ -56,3 +56,5 @@ Engineering leads planning a performance push across a full JavaScript stack, an
 ## Watch the talk
 
 [Revolutionizing JavaScript Performance: How Intelligent Optimization Delivers 2.29X Throughput Gains in Modern Web Applications](https://www.conf42.com/JavaScript_2025_Deepika_Annam_revolutionizing_performance_intelligent) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

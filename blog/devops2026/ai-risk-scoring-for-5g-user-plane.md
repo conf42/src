@@ -49,3 +49,5 @@ Telecom engineers, network security teams and SREs running a 5G core on Kubernet
 ## Watch the talk
 
 [AI-Driven Threat Screening for 5G UPF with Automated Risk Mitigation](https://www.conf42.com/DevOps_2026_Binu_Govindan_network_screening_mitigation) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

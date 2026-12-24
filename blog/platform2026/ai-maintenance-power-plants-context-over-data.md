@@ -55,3 +55,5 @@ Platform and reliability engineers working with industrial or energy customers, 
 ## Watch the talk
 
 [AI Maintenance Platforms for Reliable Power Plant Operations](https://www.conf42.com/Platform_Engineering_2026_Mohan_Kumar_Dalai_maintenance_power_plant) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

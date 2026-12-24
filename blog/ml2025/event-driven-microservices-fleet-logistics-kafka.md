@@ -49,3 +49,5 @@ Engineers modernising a logistics or fleet platform, and anyone pitching Kafka-p
 ## Watch the talk
 
 [Transforming Supply Chain: Smart Logistics & Fleet Management through Event-Driven Microservices](https://www.conf42.com/Machine_Learning_2025_Venkata_Anil_Kumar_Nilisetty_logistics_chain_services) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

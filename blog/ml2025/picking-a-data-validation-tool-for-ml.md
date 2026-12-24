@@ -43,3 +43,5 @@ Data and ML engineers adding validation to a pipeline for the first time, and le
 ## Watch the talk
 
 [Data Quality and Validation in ML Pipelines](https://www.conf42.com/Machine_Learning_2025_Sunil_Kumar_Mudusu_data_quality_validation) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

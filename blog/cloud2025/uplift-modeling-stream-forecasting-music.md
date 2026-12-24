@@ -47,3 +47,5 @@ Data scientists in media, marketing or any business with ad spend, and engineers
 ## Watch the talk
 
 [Cloud-Native AI in Entertainment: Revolutionizing the Music Industry with Data Science](https://www.conf42.com/Cloud_Native_2025_Maksim_Kariagin_technology_media_analysis) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

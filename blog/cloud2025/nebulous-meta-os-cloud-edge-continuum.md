@@ -49,3 +49,5 @@ Platform engineers juggling clusters in more than one place, researchers in edge
 ## Watch the talk
 
 [Have your head in the clouds while keeping your feet firmly on the ground](https://www.conf42.com/Cloud_Native_2025_Pawel_Skrzypek_thinking_vision_groundedness) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

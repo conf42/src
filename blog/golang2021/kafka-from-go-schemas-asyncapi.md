@@ -51,3 +51,5 @@ Go developers about to touch their first Kafka topic, and anyone whose team argu
 ## Watch the talk
 
 [Go Big with Apache Kafka](https://www.conf42.com/Golang_2021_Lorna_Mitchell_go_big_apache_kafka_open_source) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

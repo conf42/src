@@ -46,3 +46,5 @@ QA leads and SDETs drowning in flaky suites, and DevSecOps engineers looking for
 ## Watch the talk
 
 [AI-Driven DevSecOps: Redefining Quality, Security, and Speed with Generative AI & ML](https://www.conf42.com/DevSecOps_2025_Baradwaj_Bandi_Sudakara_ai_ml_secure) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

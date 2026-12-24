@@ -60,3 +60,5 @@ Engineers stepping into product, tech lead or engineering manager roles, and tea
 ## Watch the talk
 
 [Leadership 2.0: Adapting to Tech-Driven Paradigms](https://www.conf42.com/Cloud_Native_2024_Tanvi_Mishra_leadership_techdriven_paradigms) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

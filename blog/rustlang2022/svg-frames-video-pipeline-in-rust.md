@@ -49,3 +49,5 @@ Rust developers curious about multimedia, and anyone generating video from data 
 ## Watch the talk
 
 [The art of programmatic videos with rust](https://www.conf42.com/Rustlang_2022_Dmitriy_Kovalenko_programmatic_videos) at Conf42 Rustlang 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

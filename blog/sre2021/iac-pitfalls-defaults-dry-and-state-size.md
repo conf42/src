@@ -57,3 +57,5 @@ env0 is an infrastructure as code automation startup, focused on running IaC dep
 ## Watch the talk
 
 [Pitfalls of Infrastructure as Code (And how to avoid them!)](https://www.conf42.com/Site_Reliability_Engineering_2021_Tim_Davis_pitfalls_Infrastructure_as_Code) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

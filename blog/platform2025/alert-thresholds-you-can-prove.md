@@ -43,3 +43,5 @@ SREs tuning noisy alerts, platform engineers building autoscaling policies, and 
 ## Watch the talk
 
 [Exploring the math of thresholds](https://www.conf42.com/Platform_Engineering_2025_Emmanuel_Bakare_math_exploring_thresholds) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Filipi introduces himself as a security researcher at Senhasegura, a global Priv
 ## Watch the talk
 
 [Improve the identification of vulnerabilities in your project with just few commands](https://www.conf42.com/DevSecOps_2021_Filipi_Pires_identification_of_vulnerabilities_in_your_project) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

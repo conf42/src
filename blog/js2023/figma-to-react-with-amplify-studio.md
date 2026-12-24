@@ -54,3 +54,5 @@ Frontend developers who want a full-stack app on AWS without hand-wiring AppSync
 ## Watch the talk
 
 [Turn on easy mode for full-stack development with Figma and AWS Amplify](https://www.conf42.com/JavaScript_2023_Arundeep_Nagaraj_easy_mode_fullstack_figma_aws_amplify) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Java developers and SREs who want a mental model of what their GC flags trade of
 ## Watch the talk
 
 [Demystifying Garbage Collection in Java](https://www.conf42.com/Enterprise_Software_2021_Igor_Braga_garbarge_collection) at Conf42 Enterprise Software 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

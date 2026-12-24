@@ -56,3 +56,5 @@ To experiment, he recommends Meta's CrypTen library, as a playground rather than
 ## Watch the talk
 
 [Next-Generation PeT: Exploring the Future of Multi-Party Computation Software](https://www.conf42.com/Python_2024_Petr_Emelianov_nextgeneration_multiparty_computation) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

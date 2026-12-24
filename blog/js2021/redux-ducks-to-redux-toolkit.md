@@ -55,3 +55,5 @@ Absio sponsored Conf42 JavaScript 2021 and sent one of its engineering leads to 
 ## Watch the talk
 
 [Ducks, Re-ducks, Redux-tools - modular approaches for structuring React/Redux apps](https://www.conf42.com/JavaScript_2021_Sergii_Zhuravel_Reduxtools_ReactRedux_apps) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

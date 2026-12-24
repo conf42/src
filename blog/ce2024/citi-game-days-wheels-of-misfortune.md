@@ -50,3 +50,5 @@ SRE leads in financial services or any regulated shop looking for a realistic ch
 ## Watch the talk
 
 [Chaos Engineering at Citi Bank](https://www.conf42.com/Chaos_Engineering_2024_Charles_Akl_citi_bank) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

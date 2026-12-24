@@ -50,3 +50,5 @@ JavaScript developers and team leads trying to get colleagues to trust AI coding
 ## Watch the talk
 
 [Making Docs and AI Work Together: Improving Context, Accuracy, and Agentic Coding in the IDE](https://www.conf42.com/JavaScript_2025_Sharon_Yelenik_ai_docs_accuracy) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

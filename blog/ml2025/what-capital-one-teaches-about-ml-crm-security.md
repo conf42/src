@@ -45,3 +45,5 @@ Security and CRM platform teams, especially anyone running Salesforce or a multi
 ## Watch the talk
 
 [AI-Powered Cloud Security: Lessons from Enterprise CRM Implementations](https://www.conf42.com/Machine_Learning_2025_Nagasruthi_Kattula_security_crm_cloud) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

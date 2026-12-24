@@ -53,3 +53,5 @@ Platform and SRE teams who own a Bedrock account and need the operating checklis
 ## Watch the talk
 
 [Operational excellence for your LLMs using Amazon Bedrock](https://www.conf42.com/Large_Language_Models_LLMs_2024_Suraj_Muraleedharan_amazon_bedrock_operational) at Conf42 Large Language Models (LLMs) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

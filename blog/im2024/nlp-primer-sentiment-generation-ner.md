@@ -47,3 +47,5 @@ Incident managers and SREs who keep hearing NLP terms in vendor pitches and want
 ## Watch the talk
 
 [Leveraging NLP for Enhanced Incident Management: Sentiment Analysis and Language Generation](https://www.conf42.com/Incident_Management_2024_Vishal_Khadake_49_nlp_sentiment_language) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

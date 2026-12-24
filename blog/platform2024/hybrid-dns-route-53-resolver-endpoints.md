@@ -54,3 +54,5 @@ Cloud network and platform engineers setting up a landing zone with an on-prem d
 ## Watch the talk
 
 [Conquering Hybrid DNS with Route 53 Resolver](https://www.conf42.com/Platform_Engineering_2024_Atif_Siddiqui_hybrid_dns_route_53) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

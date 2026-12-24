@@ -45,3 +45,5 @@ ML engineers and data teams weighing synthetic data for regulated domains, and S
 ## Watch the talk
 
 [Synthetic Data in AI: Enhancing Privacy, Efficiency, and Accuracy for Future-Ready Solutions](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Pradeep_Kumar_Vattumilli_synthetic_data_ai) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

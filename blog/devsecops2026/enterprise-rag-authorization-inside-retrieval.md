@@ -55,3 +55,5 @@ Architects and platform teams building an internal knowledge assistant for engin
 ## Watch the talk
 
 [Secure Enterprise RAG: Building Trusted Vectorized Knowledge Systems for DevSecOps](https://www.conf42.com/DevSecOps_2026_Ananda_Kumar_Dey_rag_vectors_trust) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

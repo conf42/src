@@ -53,3 +53,5 @@ Anyone building monitoring for physical systems: IoT, manufacturing, energy. The
 ## Watch the talk
 
 [Aircraft Observability Revolution: How Digital Twins Transform Flight Data into Predictive Maintenance Insights](https://www.conf42.com/Observability_2025_Divakar_Duraiyan_aircraft_digital_twins) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

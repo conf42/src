@@ -57,3 +57,5 @@ Teams that use Copilot as autocomplete and want to see it in code review and doc
 ## Watch the talk
 
 [Improving DevOps workflows with GenAI](https://www.conf42.com/DevSecOps_2024_Julio_Arruda_devops_workflows_genai) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

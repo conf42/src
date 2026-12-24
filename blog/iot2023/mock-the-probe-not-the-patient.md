@@ -53,3 +53,5 @@ QA leads and test engineers moving from web or mobile into connected devices, an
 ## Watch the talk
 
 [End-to-end testing strategy for IoT systems](https://www.conf42.com/Internet_of_Things_IoT_2023_Vipin_Jain_endtoend_testing_strategy) at Conf42 Internet of Things (IoT) 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Network and telecom engineers curious about Rust, and systems programmers who wa
 ## Watch the talk
 
 [Building Ultra-Low Latency 5G Systems in Rust: Memory Safety Meets Performance](https://www.conf42.com/Rustlang_2025_Riddhi_Patel_memory_safety_zero) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Embedded and ML engineers shipping vision on battery-powered or bandwidth-starve
 ## Watch the talk
 
 [Edge AI for Smart Camera IoT Devices: Real-Time Image Processing Without Cloud Dependencies](https://www.conf42.com/Internet_of_Things_IoT_2025_Madhu_Niranjan_Reddy_Puduru_vision_edge_processing) at Conf42 Internet of Things (IoT) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

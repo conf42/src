@@ -47,3 +47,5 @@ Terraform users who copy whole directories per environment, or who comment out r
 ## Watch the talk
 
 [Feature flags in terraform](https://www.conf42.com/DevOps_2023_Prabesh_Thapa_feature_flags_terraform) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

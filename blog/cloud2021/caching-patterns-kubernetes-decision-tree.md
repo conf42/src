@@ -69,3 +69,5 @@ Hazelcast makes distributed software: at the time of the talk, the Hazelcast in-
 ## Watch the talk
 
 [Architectural Caching Patterns for Kubernetes](https://www.conf42.com/Cloud_Native_2021_Rafal_Leszko_architectural_caching_patterns_kubernetes) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

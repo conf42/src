@@ -57,3 +57,5 @@ SRE leads, engineering managers and transformation people trying to spread SRE b
 ## Watch the talk
 
 [Building more reliable product through SRE community of practices](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Jorge_Luis_Castro_Toribio_building_reliable_community) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

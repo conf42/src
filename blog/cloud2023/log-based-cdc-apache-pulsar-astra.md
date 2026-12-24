@@ -59,3 +59,5 @@ Engineers who still move data around with batch jobs and want a clear mental mod
 ## Watch the talk
 
 [Event-Driven Change Data Capture pattern using Apache Pulsar](https://www.conf42.com/Cloud_Native_2023_Mary_Grygleski_eventdriven_data_capture_pattern_apache_pulsar) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

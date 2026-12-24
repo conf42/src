@@ -45,3 +45,5 @@ Engineers building any real-time decisioning system where an outage costs money 
 ## Watch the talk
 
 [Building Resilient AI Pricing Platforms: Engineering Real-Time Decision Systems at Scale](https://www.conf42.com/Platform_Engineering_2025_Amaresh_Sahoo_pricing_decision_time) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Anyone running multi-step agents with side effects who has ever fixed a bug by r
 ## Watch the talk
 
 [Your Agent Failed Mid-Run. Logs Won't Replay It.](https://www.conf42.com/MLOps_2026_Reza_Amini_agent_replay_logs) at Conf42 MLOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Node.js developers who have never instrumented a service, and anyone who wants t
 ## Watch the talk
 
 [OpenTelemetry 101: A Beginner's Guide to Tracing, Metrics, and Logs on Observability](https://www.conf42.com/Observability_2024_Zameer_Fouzan_opentelemetry_beginners_tracing) at Conf42 Observability 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

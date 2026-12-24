@@ -62,3 +62,5 @@ MeteorOps is a DevOps services company; the full handbook, with more when-to-do-
 ## Watch the talk
 
 [The CTO DevOps Handbook: Simple Principles and Examples](https://www.conf42.com/DevOps_2024_Michael_Zion_cto_handbook_principles_examples) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

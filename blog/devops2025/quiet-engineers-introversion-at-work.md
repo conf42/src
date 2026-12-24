@@ -43,3 +43,5 @@ Engineers who recognise themselves in the title, and every manager running a tea
 ## Watch the talk
 
 [The power of quiet engineers](https://www.conf42.com/DevOps_2025_Tomasz_Manugiewicz_engineers_power_quiet) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

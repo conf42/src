@@ -61,3 +61,5 @@ PagerDuty makes an incident response platform and publishes the guides Gunderson
 ## Watch the talk
 
 [Postmortems, Continuous Learning and Enabling Blameless Culture](https://www.conf42.com/Chaos_Engineering_2021_Julie_Gunderson_postmortem_continuous_learning_blameless_culture) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

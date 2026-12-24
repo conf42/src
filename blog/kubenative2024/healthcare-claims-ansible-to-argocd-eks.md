@@ -53,3 +53,5 @@ Engineers new to healthcare who need the claims pipeline explained in ten minute
 ## Watch the talk
 
 [Revolutionizing Healthcare Data Processing with Kubernetes: Enhancing Reliability and Efficiency](https://www.conf42.com/Kube_Native_2024_Shiva_Kumar_Chinnam_healthcare_kubernetes_data_processing) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -66,3 +66,5 @@ Aval Digital Labs provides technology and innovation services in Colombia; the s
 ## Watch the talk
 
 [Securing the Cloud: Empowering Developers to practice Security Chaos Engineering](https://www.conf42.com/Chaos_Engineering_2021_Yury_Nino_Jhonnatan_Gil_Chaves_cloud_security_chaos_engineering) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

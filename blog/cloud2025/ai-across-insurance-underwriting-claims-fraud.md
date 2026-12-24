@@ -47,3 +47,5 @@ Engineers and architects new to insurance who want a tour of where AI shows up, 
 ## Watch the talk
 
 [Transforming Insurance Through AI: Advanced Applications, Data-Driven Insights, and Technical Challenges](https://www.conf42.com/Cloud_Native_2025_Bhaskara_Beeraka_insurance_innovation_insights) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

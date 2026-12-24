@@ -47,3 +47,5 @@ Related Conf42 talks: [Surviving a 300% Flash Crowd: State-Safe Autoscaling With
 ## Watch the talk
 
 [Chaos Engineering Is Not Just Killing Pods: Testing Resilience in .NET Services](https://www.conf42.com/Chaos_Engineering_2026_Akbar_Dizaji_net_pods_resilience) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

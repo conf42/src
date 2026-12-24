@@ -51,3 +51,5 @@ Engineers new to on-call, and team leads looking for a memorable way to talk abo
 ## Watch the talk
 
 [Combat sports principles that apply to Site Reliability Engineering](https://www.conf42.com/Site_Reliability_Engineering_2022_Paul_Marsicovetere_combat_sports_principles_sre) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

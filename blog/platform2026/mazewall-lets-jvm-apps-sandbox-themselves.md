@@ -41,3 +41,5 @@ JVM engineers who parse untrusted input (documents, images, archives) and securi
 ## Watch the talk
 
 [Make your app its own sandbox](https://www.conf42.com/Platform_Engineering_2026_Leanid_Piliptsevich_sandbox_app_make) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

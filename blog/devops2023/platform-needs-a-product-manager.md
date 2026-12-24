@@ -58,3 +58,5 @@ Platform team leads and engineering managers about to staff an IDP effort, and a
 ## Watch the talk
 
 [Platform Engineering is all about product](https://www.conf42.com/DevOps_2023_Gal_Bashan_platform_engineering_product) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

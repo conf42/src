@@ -47,3 +47,5 @@ JavaScript developers curious about WebAssembly who want a concrete Emscripten w
 ## Watch the talk
 
 [Interactive command-line tutorials with WebAssembly](https://www.conf42.com/JavaScript_2022_Robert_Aboukhalil_interactive_commandline_tutorials_webassembly) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

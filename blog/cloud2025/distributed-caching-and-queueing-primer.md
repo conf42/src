@@ -43,3 +43,5 @@ Backend developers who have used Redis as a single box and are about to need mor
 ## Watch the talk
 
 [Distributed Caching & Queueing in the Cloud](https://www.conf42.com/Cloud_Native_2025_Wisdom_Matthew_distributed_caching_queueing) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

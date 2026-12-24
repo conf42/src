@@ -45,3 +45,5 @@ SRE leads and engineering managers thinking about where AI belongs in reliabilit
 ## Watch the talk
 
 [How AI is redefining SRE and Customer Experience](https://www.conf42.com/DevOps_2026_Spiros_Economakis_sre_experience_ai) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

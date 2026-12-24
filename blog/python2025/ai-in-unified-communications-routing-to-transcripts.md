@@ -49,3 +49,5 @@ IT and operations leads who own a UC or contact-centre platform and need a quick
 ## Watch the talk
 
 [Unified Communications with AI: Python's Role in Intelligent Automation](https://www.conf42.com/Python_2025_Naga_Praneeth_Yerram_Vaishnav_Yerram_communications_ai_automation) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Anyone who has copy-pasted a Collector config and hoped. If you are about to run
 ## Watch the talk
 
 [Mastering OpenTelemetry Collector Configuration](https://www.conf42.com/Observability_2024_Steve_Flanders_Curtis_Robert_mastering_collector_configuration) at Conf42 Observability 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

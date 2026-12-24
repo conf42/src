@@ -50,3 +50,5 @@ Platform teams turning ad-hoc LLM usage into a shared service, and anyone who ha
 ## Watch the talk
 
 [Building the Internal Developer Platform (IDP) for Generative AI: From Foundation Models to Self-Service APIs](https://www.conf42.com/Platform_Engineering_2026_Brindal_Patel_idp_generative_apis) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

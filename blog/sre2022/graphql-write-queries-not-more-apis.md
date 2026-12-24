@@ -52,3 +52,5 @@ Anypoint DataGraph, shown in the talk, is part of MuleSoft's Anypoint Platform. 
 ## Watch the talk
 
 [Build the next evolution of composable architecture using GraphQL](https://www.conf42.com/Site_Reliability_Engineering_2022_Priya_Singh_evolution_of_composable_architecture_graphql) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

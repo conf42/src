@@ -53,3 +53,5 @@ Data and platform leads making the case for investing in data CI, lineage and mo
 ## Watch the talk
 
 [From Data Pipelines to AI Products: Operationalizing Machine Learning and Generative AI in Enterprise Decision Platforms](https://www.conf42.com/Database_DevOps_2026_Bharat_Kumar_Reddy_Karumuri_models_training_telemetry) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

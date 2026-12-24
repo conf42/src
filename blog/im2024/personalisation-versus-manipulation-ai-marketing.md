@@ -47,3 +47,5 @@ Engineers and product owners working on CRM, recommendation or ad-targeting syst
 ## Watch the talk
 
 [Ethical AI in Marketing: Balancing Innovation and Integrity in Incident Management](https://www.conf42.com/Incident_Management_2024_Sravan_Yella_45_ethical_marketing_innovation) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

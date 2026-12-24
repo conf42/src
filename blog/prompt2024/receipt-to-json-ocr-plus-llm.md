@@ -52,3 +52,5 @@ Backend and full-stack developers who have been handed a document-extraction fea
 ## Watch the talk
 
 [Turning AI into API: Extracting Structured Data from Images with OCR and LLM](https://www.conf42.com/Prompt_Engineering_2024_Vladimir_Pesterev_ocr_llm_data) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

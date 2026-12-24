@@ -49,3 +49,5 @@ TypeScript developers curious how codegen from a foreign language actually works
 ## Watch the talk
 
 [Typesafe Client for Smart Contracts](https://www.conf42.com/JavaScript_2023_Albert_Groothedde_javascript_client_smart_contracts) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

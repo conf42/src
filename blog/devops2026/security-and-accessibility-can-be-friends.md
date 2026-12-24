@@ -52,3 +52,5 @@ Security engineers who own login and signup flows, and anyone who has added a CA
 ## Watch the talk
 
 [Security and Accessibility can be friends!](https://www.conf42.com/DevOps_2026_Gian_Wild_accessibility_security_inclusion) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

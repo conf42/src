@@ -60,3 +60,5 @@ Platform and ML engineers in healthcare, and anyone running models where a late 
 ## Watch the talk
 
 [DevOps Pipelines for Clinical AI: Deploying Real-Time Sepsis Detection at Scale](https://www.conf42.com/DevOps_2026_Swapna_Chimanchodkar_clinical_healthcare_ai) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

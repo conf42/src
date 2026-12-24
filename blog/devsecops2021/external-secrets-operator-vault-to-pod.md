@@ -56,3 +56,5 @@ Platform and DevOps engineers new to Kubernetes secrets who want to see the Exte
 ## Watch the talk
 
 [Manage secrets across cloud on Kubernetes](https://www.conf42.com/DevSecOps_2021_Jhonnatan_Gil_Chaves_secrets_cloud_kuberentes) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

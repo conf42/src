@@ -53,3 +53,5 @@ Owners of any platform with rules attached (payments, privacy, security, accessi
 ## Watch the talk
 
 [The Paved Road Had a Compliance Gate](https://www.conf42.com/Platform_Engineering_2026_Sumeet_L_Ram_compliance_gate_paved) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

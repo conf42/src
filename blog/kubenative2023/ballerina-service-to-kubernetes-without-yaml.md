@@ -51,3 +51,5 @@ Integration developers stuck between an ESB and a pile of Spring config, and Kub
 ## Watch the talk
 
 [Simplify Network Services for Real-World, Cloud Native Applications with Ballerina](https://www.conf42.com/Kube_Native_2023_Anuruddha_Liyanarachchi_network_services_realworld_ballerina) at Conf42 Kube Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

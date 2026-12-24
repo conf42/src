@@ -57,3 +57,5 @@ In the talk, SingleStoreDB is a real-time distributed SQL database with one engi
 ## Watch the talk
 
 [Using WebAssembly for in-database Machine Learning](https://www.conf42.com/Machine_Learning_2023_Akmal_Chaudhri_webassembly_indatabase_ml) at Conf42 Machine Learning 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

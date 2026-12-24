@@ -56,3 +56,5 @@ Engineers and product leads who want a structured mental model of agent architec
 ## Watch the talk
 
 [Beyond Text Generation: The Rise of Agentic AI and Its Transformative Potential](https://www.conf42.com/Machine_Learning_2025_Naman_Goyal_generation_text_agentic) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

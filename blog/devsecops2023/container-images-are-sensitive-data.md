@@ -63,3 +63,5 @@ Teams moving workloads into containers who want a structured checklist, and secu
 ## Watch the talk
 
 [Cracking the Code of Cloud Security: Protecting Containers Infrastructure and Workloads](https://www.conf42.com/DevSecOps_2023_Fouad_Mulla_cloud_security_containers_infra_workloads) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

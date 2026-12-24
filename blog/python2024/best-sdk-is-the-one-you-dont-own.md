@@ -58,3 +58,5 @@ Anyone maintaining a client library in more than one language, or about to start
 ## Watch the talk
 
 [Lessons Learned From Maintaining SDK in Python for Three Years](https://www.conf42.com/Python_2024_Adam_Furmanek_lessons_learned_maintaining_sdk_in_python) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

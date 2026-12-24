@@ -51,3 +51,5 @@ Analysts and data scientists who want to specialise, engineers building experime
 ## Watch the talk
 
 [Designing Data Science Careers Through A/B Testing and Experimentation Mastery](https://www.conf42.com/Prompt_Engineering_2025_Bhavana_Reddy_Chadagonda_science_testing_experimentation) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ New incident managers and team leads who have the data but no reporting routine,
 ## Watch the talk
 
 [Unlocking Insights through Incident Management Reports](https://www.conf42.com/Incident_Management_2023_Andre_Carvalho_insights_through_reports) at Conf42 Incident Management 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

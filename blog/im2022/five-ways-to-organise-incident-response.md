@@ -57,3 +57,5 @@ Blameless builds an SRE platform covering incident response, communication and r
 ## Watch the talk
 
 [Varieties of Incident Response](https://www.conf42.com/Incident_Management_2022_Kurt_Andersen_varieties_incident_response) at Conf42 Incident Management 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

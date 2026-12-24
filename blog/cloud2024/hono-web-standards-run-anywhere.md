@@ -47,3 +47,5 @@ TypeScript developers building APIs on serverless or edge platforms, and anyone 
 ## Watch the talk
 
 [Hono: Multi-Runtime Web Framework for the Edges](https://www.conf42.com/Cloud_Native_2024_Nikolay_Pryanishnikov_hono_multiruntime_framework) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

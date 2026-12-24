@@ -49,3 +49,5 @@ Engineers modernising heavy enterprise systems, especially in manufacturing, and
 ## Watch the talk
 
 [Scaling PLM Systems with Go: Building High-Performance AI Pipelines for 40% Faster Product Launches](https://www.conf42.com/Golang_2025_Krishna_Baride_plm_ai_scaling) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

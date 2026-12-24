@@ -45,3 +45,5 @@ Platform and security engineers tired of running five scanners with five query l
 ## Watch the talk
 
 [Cloud Native Posture Management for All](https://www.conf42.com/Cloud_Native_2023_Ben_Rockwood_posture_management) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

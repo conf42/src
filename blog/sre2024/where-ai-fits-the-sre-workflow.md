@@ -55,3 +55,5 @@ SRE leads who need a structured overview to plan an AI roadmap, or to sanity-che
 ## Watch the talk
 
 [Future-Proofing SRE: Integrating AI for Resilience and Efficiency](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Asutosh_Mourya_futureproofing_integrating_resilience) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

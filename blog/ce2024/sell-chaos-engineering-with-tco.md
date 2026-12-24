@@ -53,3 +53,5 @@ Engineers who already believe in chaos engineering and keep losing the argument 
 ## Watch the talk
 
 [Implementing Chaos Engineering in a Risk Averse Culture](https://www.conf42.com/Chaos_Engineering_2024_Kyle_Shelton_risk_averse_culture) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

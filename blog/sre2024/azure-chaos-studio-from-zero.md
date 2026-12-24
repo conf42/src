@@ -59,3 +59,5 @@ Azure engineers and SREs who want to get from zero to a running chaos experiment
 ## Watch the talk
 
 [Stress-testing Azure Resources using Chaos Studio](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Peter_De_Tender_stresstesting_azure_chaos) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

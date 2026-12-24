@@ -60,3 +60,5 @@ Data engineers and analysts building their first dashboards over large tables, a
 ## Watch the talk
 
 [Advanced Visualization Techniques for Complex Data Sets](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Serter_Kazim_Solak_visualization_techniques_datasets) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

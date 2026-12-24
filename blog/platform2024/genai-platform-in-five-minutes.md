@@ -50,3 +50,5 @@ Platform teams asked to give everyone GenAI safely, particularly in regulated or
 ## Watch the talk
 
 [Building a Serverless GenAI Platform](https://www.conf42.com/Platform_Engineering_2024_Murali_Mallina_serverless_genai_platform) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

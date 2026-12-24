@@ -50,3 +50,5 @@ Data engineers running Spark, Glue or Databricks pipelines who spend more time o
 ## Watch the talk
 
 [Beyond ETL: How AI Is Revolutionizing Data Engineering Workflows](https://www.conf42.com/Machine_Learning_2025_Janardhan_Reddy_Kasireddy_engineering_workflows_revolutionizing) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

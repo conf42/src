@@ -54,3 +54,5 @@ Telecom and network operations engineers, SREs at large infrastructure providers
 ## Watch the talk
 
 [Building Rust-Powered AI for Telecom: From Reactive to Predictive Systems](https://www.conf42.com/Rustlang_2025_Venu_Madhav_Nadella_memory_safety_zero) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

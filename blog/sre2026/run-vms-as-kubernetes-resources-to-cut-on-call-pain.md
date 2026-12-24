@@ -52,3 +52,5 @@ Platform and SRE teams on VMware or VCF who run mixed VM and container estates a
 ## Watch the talk
 
 [Reducing On-Call Pain in Hybrid Platforms: Operating VMs and Containers Reliably on Kubernetes](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Shruthi_Rajashekar_reducing_call_pain) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

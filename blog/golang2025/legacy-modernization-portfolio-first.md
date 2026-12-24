@@ -53,3 +53,5 @@ Engineering managers and architects building a modernization business case, and 
 ## Watch the talk
 
 [Modernizing Legacy Applications: Cutting-Edge Strategies, Trends, and Practical Insights for the Future](https://www.conf42.com/Golang_2025_Rajkumar_Chindanuru_legacy_modernization_strategies) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

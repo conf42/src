@@ -53,3 +53,5 @@ PLM architects, manufacturing IT leads and supply-chain planners who want a quan
 ## Watch the talk
 
 [Plugging Quantum Power into PLM, Teamcenter: Faster Product Choices, Safer Supply Chains](https://www.conf42.com/Quantum_Computing_2025_Pradeep_Karanam_plm_teamcenter) at Conf42 Quantum Computing 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

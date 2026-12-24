@@ -53,3 +53,5 @@ Heads of platform or DevOps in large organisations where one team owns hundreds 
 ## Watch the talk
 
 [Platforms MUST Be Small, Regardless of Their Size](https://www.conf42.com/Platform_Engineering_2024_Robert_Kelly_size_small_platforms) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

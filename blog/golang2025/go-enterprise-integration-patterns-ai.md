@@ -60,3 +60,5 @@ Integration architects living with MuleSoft, SAP CPI or Camel who are curious ab
 ## Watch the talk
 
 [Golang-Powered AI for Cloud-Native Integration: Enterprise Application Integration Reimagined](https://www.conf42.com/Golang_2025_Umamaheswarareddy_Chintam_ai_integration_cloud) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

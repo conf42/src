@@ -55,3 +55,5 @@ Data architects, AI platform owners and risk or compliance leads in banking, plu
 ## Watch the talk
 
 [Kube-Native AI Data Governance for Scalable Compliance in Modern Banking](https://www.conf42.com/Kube_Native_2025_Ashish_Dibouliya_banking_compliance_governance) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

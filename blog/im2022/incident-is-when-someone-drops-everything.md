@@ -66,3 +66,5 @@ Nishant's team runs the services behind Pinterest's ads business, and Pinterest 
 ## Watch the talk
 
 [Running an effective incident management process](https://www.conf42.com/Incident_Management_2022_Nishant_Roy_incident_management) at Conf42 Incident Management 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

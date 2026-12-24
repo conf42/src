@@ -58,3 +58,5 @@ Backend and platform engineers running more than one cache layer, and anyone who
 ## Watch the talk
 
 [What’s next in the HTTP caching world](https://www.conf42.com/Cloud_Native_2023_Sylvain_Combraque_http_caching_world) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

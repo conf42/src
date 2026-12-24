@@ -50,3 +50,5 @@ Platform and DevOps engineers who want a quick pattern for adding a policy-drive
 ## Watch the talk
 
 [Building Secure CI/CD Pipelines with Go-Based Automation](https://www.conf42.com/Golang_2026_Emmanuela_Opurum_building_secure_pipelines) at Conf42 Golang 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

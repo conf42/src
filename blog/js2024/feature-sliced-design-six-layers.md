@@ -54,3 +54,5 @@ Front-end developers and leads on a growing React or similar codebase who want a
 ## Watch the talk
 
 [Preventing architectural debt with Feature-Sliced Design: a case for clean code](https://www.conf42.com/JavaScript_2024_Aleksandr_Guzenko_3_architecturaldebt_featuresliceddesign_cleancode) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

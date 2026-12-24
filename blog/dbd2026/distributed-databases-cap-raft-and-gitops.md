@@ -53,3 +53,5 @@ Engineers new to running distributed databases, or DBAs moving from a single rel
 ## Watch the talk
 
 [Modern Distributed Databases: Architecture, DevOps, and Operational Trade-offs](https://www.conf42.com/Database_DevOps_2026_Srikanth_Uddanti_distributed_systems_delivery) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

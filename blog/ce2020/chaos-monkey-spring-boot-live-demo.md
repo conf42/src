@@ -60,3 +60,5 @@ Java and Spring developers who have Resilience4j or Hystrix-style fallbacks in p
 ## Watch the talk
 
 [Chaos Monkey for Spring Boot](https://www.conf42.com/Chaos_Engineering_2020_John_Fletcher_Manuel_Wessner_chaos_monkey_for_spring_boot) at Conf42 Chaos Engineering 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

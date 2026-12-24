@@ -43,3 +43,5 @@ Platform and DevOps engineers who own environment variables and secrets across m
 ## Watch the talk
 
 [Configurations: The Weak Link in the Security Chain](https://www.conf42.com/DevSecOps_2023_Peleg_Porat_configurations_weak_link_chain) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

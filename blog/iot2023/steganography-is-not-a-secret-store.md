@@ -55,3 +55,5 @@ Developers and IoT engineers who've never seen an attacker's workflow end to end
 ## Watch the talk
 
 [Steganography and Hackers](https://www.conf42.com/Internet_of_Things_IoT_2023_Raed_Ahsan_steganography_hackers) at Conf42 Internet of Things (IoT) 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

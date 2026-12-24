@@ -49,3 +49,5 @@ Platform and MLOps engineers tired of maintaining a parallel toolchain for model
 ## Watch the talk
 
 [Bringing Container-Native Simplicity to AI/ML](https://www.conf42.com/Cloud_Native_2025_Shivay_Lamba_container_ecosystem_automation) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

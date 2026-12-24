@@ -47,3 +47,5 @@ Teams on AWS choosing between pgvector, OpenSearch and the rest, and anyone who 
 ## Watch the talk
 
 [Vectoring Into The Future: AWS Empowered RAG Systems for LLMs](https://www.conf42.com/Large_Language_Models_LLMs_2024_Samuel_Baruffi_aws_empowered_rag) at Conf42 Large Language Models (LLMs) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ Developers new to JVM internals who want a worked example of JMH, and anyone cho
 ## Watch the talk
 
 [Benchmarking the Warm-Up Performance of HotSpot VM, GraalVM and OpenJ9 -- A Learner's Journey](https://www.conf42.com/Enterprise_Software_2021_Frank_Kriegl_hotspot_vm_graalvm_openj9) at Conf42 Enterprise Software 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

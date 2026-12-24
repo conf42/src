@@ -51,3 +51,5 @@ Engineers building health, wearable or edge-AI systems who want to see one Rust 
 ## Watch the talk
 
 [Building High-Performance Healthcare AI Systems in Rust: A Senior Travel Safety Platform](https://www.conf42.com/Rustlang_2025_Raphael_Shobi_Thomas_memory_safety_code) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

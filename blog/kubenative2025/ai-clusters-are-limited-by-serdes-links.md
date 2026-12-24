@@ -53,3 +53,5 @@ Infrastructure and platform engineers who buy, rack or schedule AI hardware and 
 ## Watch the talk
 
 [Reimagining SerDes for Scalable AI: Architectures, Bottlenecks, and Breakthroughs](https://www.conf42.com/Kube_Native_2025_Phani_Paladugu_serdes_ai_architectures) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

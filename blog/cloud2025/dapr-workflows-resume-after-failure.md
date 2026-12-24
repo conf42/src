@@ -49,3 +49,5 @@ Backend engineers writing batch or ETL jobs that take hours, and anyone about to
 ## Watch the talk
 
 [Enhancing Workflow Reliability with Dapr: Techniques to Minimize Failure Costs](https://www.conf42.com/Cloud_Native_2025_Siri_Varma_Vegiraju_workflow_dapr_failure) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

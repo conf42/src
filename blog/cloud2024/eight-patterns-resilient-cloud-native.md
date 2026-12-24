@@ -49,3 +49,5 @@ Developers moving into their first distributed system, and teams picking a rollo
 ## Watch the talk
 
 [Architecting Resilient Cloud Native Applications: A Practical Guide to Deployment and Runtime Patterns](https://www.conf42.com/Cloud_Native_2024_Ricardo_Castro_architecting_resilient_cloud) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

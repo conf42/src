@@ -52,3 +52,5 @@ Teams who ship big, coupled releases and dread rollbacks, product managers curio
 ## Watch the talk
 
 [Revolutionizing Software Development: Integrating Chaos Engineering and Feature Flags for Enhanced Reliability and Agile Response](https://www.conf42.com/Chaos_Engineering_2024_Matthew_Schillerstrom_feature_flags_reliability_agile_response) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

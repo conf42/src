@@ -49,3 +49,5 @@ Go engineers and architects in insurance or any regulated, monolith-heavy domain
 ## Watch the talk
 
 [Building Cloud-Native Insurance Core Systems with Go](https://www.conf42.com/Golang_2026_Sulabh_Jain_building_cloud_native) at Conf42 Golang 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

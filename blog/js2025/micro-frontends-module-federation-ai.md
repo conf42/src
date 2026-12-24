@@ -46,3 +46,5 @@ Front-end leads with a large single-page app and a queue of AI feature requests,
 ## Watch the talk
 
 [JavaScript Micro Frontends: Fast-Track AI Integration for Modern Web Apps](https://www.conf42.com/JavaScript_2025_Linga_Annela_micro_frontends_fast) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

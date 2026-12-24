@@ -50,3 +50,5 @@ Data scientists and engineers running experiments on marketplaces or any shared-
 ## Watch the talk
 
 [System-Level Experimentation at Scale: Pricing, Supply, A/B and Switchback Testing in FoodTech](https://www.conf42.com/Machine_Learning_2026_Sergei_Nasibian_knowledge_graphs_reasoning) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

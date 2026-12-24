@@ -49,3 +49,5 @@ Architects and tech leads planning to break up a transactional monolith, payment
 ## Watch the talk
 
 [Feature Flags as a Migration Engine: De-risking Domain-Driven Decomposition of Monolithic Payment Platforms](https://www.conf42.com/Feature_Flags_2026_Jaya_Chand_Bandi_migration_payment_platforms) at Conf42 Feature Flags 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

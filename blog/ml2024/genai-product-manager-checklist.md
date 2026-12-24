@@ -57,3 +57,5 @@ PMs and engineering leads writing their first GenAI product spec, and anyone sel
 ## Watch the talk
 
 [Unleashing Innovation: Mastering AI Product Management for Enterprises](https://www.conf42.com/Machine_Learning_2024_Pramod_Nammi_unleashing_innovation_mastering) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

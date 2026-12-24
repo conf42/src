@@ -49,3 +49,5 @@ Platform and API teams who own gateway configuration, and anyone who has had to 
 ## Watch the talk
 
 [AI-Driven Rate Limiting for Resilient and Cost-Efficient Cloud API Protection](https://www.conf42.com/Incident_Management_2025_Rehana_Sultana_Khan_ratelimiting_api_protection) at Conf42 Incident Management 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Engineers who keep hearing about RAG and want the fundamentals in one sitting, a
 ## Watch the talk
 
 [A gentle introduction to Vector Databases](https://www.conf42.com/Machine_Learning_2023_Zain_Hasan_vector_databases) at Conf42 Machine Learning 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

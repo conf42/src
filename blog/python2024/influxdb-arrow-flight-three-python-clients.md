@@ -55,3 +55,5 @@ Python developers moving to InfluxDB 3 who want to know which client to install,
 ## Watch the talk
 
 [Leveraging the Apache Flight Python Client and InfluxDB](https://www.conf42.com/Python_2024_Anais_DotisGeorgiou_apache_flight_influxdb) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

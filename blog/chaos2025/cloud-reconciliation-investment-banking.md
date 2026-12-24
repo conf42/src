@@ -48,3 +48,5 @@ Engineers and architects joining a fintech or banking data team, and operations 
 ## Watch the talk
 
 [Revolutionizing Investment Banking: Cloud-Driven Reconciliation for Financial Accuracy and Efficiency](https://www.conf42.com/Chaos_Engineering_2025_Jaya_Krishna_Vemuri_investment_banking_accuracy) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -52,3 +52,5 @@ Platform and SRE teams that inherited a second or third cloud through an acquisi
 ## Watch the talk
 
 [Unified Multi-Cloud Monitoring: Achieving Seamless Observability Across Cloud Providers](https://www.conf42.com/Cloud_Native_2025_Arun_Pandiyan_Perumal_monitoring_multicloud_observability) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

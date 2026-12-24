@@ -49,3 +49,5 @@ Students, hackathon folks and anyone outside engineering who keeps hearing the w
 ## Watch the talk
 
 [Observability 101 using Generative art and Rising Wave](https://www.conf42.com/Observability_2023_Ritvi_Mishra_generative_art_rising_wave) at Conf42 Observability 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

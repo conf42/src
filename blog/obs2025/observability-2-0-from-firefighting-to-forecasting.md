@@ -46,3 +46,5 @@ Engineers and leads who want a quick map of where observability tooling is headi
 ## Watch the talk
 
 [Observability 2.0 - Much more than just logs,metrics and traces](https://www.conf42.com/Observability_2025_Neel_Shah_logs_metrics_traces) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Developers and platform engineers about to introduce SAST, or stuck with a scann
 ## Watch the talk
 
 [Understanding SAST Foundations with Open-Source Semgrep](https://www.conf42.com/DevSecOps_2025_Safeer_C_M_sast_open_source_semgrep) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

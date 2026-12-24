@@ -55,3 +55,5 @@ For the other end of the AI stack, [Karan Khanna's talk on Gen-AI and Rust](http
 ## Watch the talk
 
 [Importance of a Common Data Layer for BI and AI](https://www.conf42.com/Rustlang_2024_Metin_Sarikaya_common_business_layer_importance) at Conf42 Rustlang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

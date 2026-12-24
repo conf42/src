@@ -49,3 +49,5 @@ Developers and ops engineers moving into an SRE role who want a map of the terri
 ## Watch the talk
 
 [Shaping the Future of System Resilience: A DevOps Journey into Advanced Site Reliability Engineering](https://www.conf42.com/DevOps_2025_Nagarjuna_Malladi_devops_resilience_engineering) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

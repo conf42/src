@@ -61,3 +61,5 @@ Architects, delivery leads and managers who need a clean vocabulary for cloud pr
 ## Watch the talk
 
 [Demystifying Modernisation: True Potential of Cloud Technology](https://www.conf42.com/DevOps_2024_Anupam_Phoghat_demystifying_modernisation_cloud) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Anyone running GitOps on layered config, and anyone writing their first incident
 ## Watch the talk
 
 [There's No Place Like Production](https://www.conf42.com/Incident_Management_2023_Paige_Cruz_no_place_like_production) at Conf42 Incident Management 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

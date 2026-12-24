@@ -51,3 +51,5 @@ Managers and architects who need a quick framing of AI and quantum in network op
 ## Watch the talk
 
 [Quantum Computing: Revolutionizing Network Management with AI](https://www.conf42.com/Quantum_Computing_2024_Chaitanya_Kadiyala_Sadha_Chilukoori_quantum_network_management) at Conf42 Quantum Computing 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

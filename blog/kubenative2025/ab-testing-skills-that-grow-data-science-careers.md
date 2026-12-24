@@ -48,3 +48,5 @@ Analysts and early-career data scientists planning their next step, engineers bu
 ## Watch the talk
 
 [Data Science Careers via A/B Testing: Scalable Experimentation in Cloud-Native Era](https://www.conf42.com/Kube_Native_2025_Bhavana_Reddy_Chadagonda_abtesting_experimentation_careers) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

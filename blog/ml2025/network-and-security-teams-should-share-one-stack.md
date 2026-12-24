@@ -48,3 +48,5 @@ Security and network leads making the case for SASE or a platform consolidation,
 ## Watch the talk
 
 [Converging Networking and Security: A Comprehensive Approach for a Resilient Digital Future](https://www.conf42.com/Machine_Learning_2025_Sharanya_Prasad_networking_security_digital) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

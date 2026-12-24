@@ -47,3 +47,5 @@ Engineering managers putting their first LLM feature into production, and data s
 ## Watch the talk
 
 [AI Model Monitoring: Building Reliable Alert Systems](https://www.conf42.com/Chaos_Engineering_2025_Muddassar_Sharif_ai_model_systems) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

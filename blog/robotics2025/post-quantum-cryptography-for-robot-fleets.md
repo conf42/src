@@ -53,3 +53,5 @@ Robotics and IoT platform engineers, security architects who own device fleets, 
 ## Watch the talk
 
 [Securing Robot Networks for the Quantum Era](https://www.conf42.com/Robotics_2025_Nehal_Singh_robotics_quantum_security) at Conf42 Robotics 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

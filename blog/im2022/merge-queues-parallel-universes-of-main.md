@@ -64,3 +64,5 @@ At the end of the talk Ankit shows what Aviator adds on top of the queue: Change
 ## Watch the talk
 
 [Automate merging to keep builds healthy at scale](https://www.conf42.com/Incident_Management_2022_Ankit_Jain_automate_merging_keep_builds_healthy) at Conf42 Incident Management 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

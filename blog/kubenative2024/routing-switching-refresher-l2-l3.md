@@ -47,3 +47,5 @@ Cloud and platform engineers who want the vocabulary to talk to their network te
 ## Watch the talk
 
 [Foundations of Routing and Switching: Designing Resilient and Scalable Network Infrastructures for the Digital Age](https://www.conf42.com/Kube_Native_2024_Ravi_Theja_Kambhampati_routing_switching_network_infrastructures) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

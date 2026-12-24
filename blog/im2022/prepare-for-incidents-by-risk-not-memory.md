@@ -56,3 +56,5 @@ Jeff closes with Gremlin's then-new Reliability Management product, built around
 ## Watch the talk
 
 [Get Ready to Recover with Reliability Management](https://www.conf42.com/Incident_Management_2022_Jeff_Nickoloff_reliability_management) at Conf42 Incident Management 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

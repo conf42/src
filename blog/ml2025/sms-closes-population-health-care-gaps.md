@@ -52,3 +52,5 @@ Engineers and product people building patient engagement, care management or hea
 ## Watch the talk
 
 [Revolutionizing Healthcare Population Management: Using SMS Tech to Boost Engagement & Outcomes](https://www.conf42.com/Machine_Learning_2025_Roja_Perumandla_population_management) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

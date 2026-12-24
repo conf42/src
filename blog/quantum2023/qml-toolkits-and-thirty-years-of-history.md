@@ -54,3 +54,5 @@ Data scientists and ML engineers who keep hearing about QML and want the vocabul
 ## Watch the talk
 
 [QML - The next big thing](https://www.conf42.com/Quantum_Computing_2023_Karthiganesh_Durai_qml_next_big_thing) at Conf42 Quantum Computing 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

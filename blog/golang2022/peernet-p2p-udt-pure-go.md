@@ -56,3 +56,5 @@ Networking-curious Go developers, anyone who has fought NAT, and people looking 
 ## Watch the talk
 
 [Peernet - an open p2p network standard/implementation](https://www.conf42.com/Golang_2022_Akilan_Selvacoumar_peernet_open_p2p) at Conf42 Golang 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

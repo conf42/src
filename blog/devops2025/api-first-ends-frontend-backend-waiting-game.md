@@ -45,3 +45,5 @@ Tech leads whose teams keep blocking each other across the frontend-backend line
 ## Watch the talk
 
 [API-First Development: Supercharging Your Software's Potential](https://www.conf42.com/DevOps_2025_Tiago_Barbosa_api_development_software) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

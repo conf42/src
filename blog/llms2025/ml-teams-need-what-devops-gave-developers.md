@@ -45,3 +45,5 @@ Platform and DevOps engineers who have been asked to support the data science te
 ## Watch the talk
 
 [Challenges and takeaways of managing AI workloads on cloud environments](https://www.conf42.com/Large_Language_Models_LLMs_2025_Graziano_Casto_workloads_cloud_environments) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

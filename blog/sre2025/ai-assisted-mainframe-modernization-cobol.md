@@ -49,3 +49,5 @@ Architects and SREs facing a mainframe or other legacy-core migration, especiall
 ## Watch the talk
 
 [AI-Powered Mainframe Modernization: Enhancing Reliability in Legacy System Transformation](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sanath_Chilakala_ai_powered_mainframe) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

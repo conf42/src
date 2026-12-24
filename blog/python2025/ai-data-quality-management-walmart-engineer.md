@@ -55,3 +55,5 @@ Engineering managers and data leads building a case for investment in data quali
 ## Watch the talk
 
 [AI-Driven Data Quality Management: Boosting Accuracy and Speed with Python](https://www.conf42.com/Python_2025_Shashank_Reddy_Beeravelly_data_quality_management) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

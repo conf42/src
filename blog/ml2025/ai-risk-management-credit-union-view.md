@@ -43,3 +43,5 @@ Engineers and product people new to financial ML who want a tour of use cases be
 ## Watch the talk
 
 [AI at the Financial Frontier: Reimagining Risk Management for Modern FinTech](https://www.conf42.com/Machine_Learning_2025_Deepu_Komati_financial_management_fintech) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

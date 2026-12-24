@@ -48,3 +48,5 @@ Frontend developers and leads who have heard the term and want the map before ch
 ## Watch the talk
 
 [Micro Frontends - foundations](https://www.conf42.com/JavaScript_2021_Tomasz_Krajewski_Micro_Frontends_foundations) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

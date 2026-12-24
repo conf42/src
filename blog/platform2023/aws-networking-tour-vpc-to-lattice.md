@@ -53,3 +53,5 @@ Platform engineers who inherited an AWS account and want the whole map in one si
 ## Watch the talk
 
 [AWS Networking Simplified: A Comprehensive Tour of Key Features](https://www.conf42.com/Platform_Engineering_2023_Samuel_Baruffi_aws_networking_simplified_a_comprehensive_tour_of_key_featu) at Conf42 Platform Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

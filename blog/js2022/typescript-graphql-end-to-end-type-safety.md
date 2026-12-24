@@ -57,3 +57,5 @@ Roy describes StepZen as a company that makes it easy to build GraphQL APIs, wit
 ## Watch the talk
 
 [Web applications of the future with TypeScript and GraphQL](https://www.conf42.com/JavaScript_2022_Roy_Derks_web_apps_future_typescript_graphql) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Developers who have been handed infrastructure work and dread the YAML, and team
 ## Watch the talk
 
 [Stop configuring infrastructure, start coding it!](https://www.conf42.com/Cloud_Native_2022_Robert_Hoffmann_configuring_infrastructure_coding) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

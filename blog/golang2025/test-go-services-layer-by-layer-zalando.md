@@ -48,3 +48,5 @@ Any Go developer whose test suite is either all mocks or all end-to-end. It is o
 ## Watch the talk
 
 [Practical guide to testing Go services](https://www.conf42.com/Golang_2025_Nikolay_Kuznetsov_testing_go_services) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

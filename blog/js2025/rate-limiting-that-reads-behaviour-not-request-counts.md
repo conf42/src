@@ -56,3 +56,5 @@ API platform and security teams tired of tuning one number per endpoint, and any
 ## Watch the talk
 
 [AI-Driven Rate Limiting for Scalable, Secure, and Cost-Efficient APIs](https://www.conf42.com/JavaScript_2025_Rehana_Sultana_Khan_rate_limiting_cost) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

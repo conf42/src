@@ -53,3 +53,5 @@ Engineers or architects about to plan their first Azure migration, particularly 
 ## Watch the talk
 
 [Designing a Robust Architecture for Seamless and Efficient Migration from On-Premises Infrastructure to Azure Cloud](https://www.conf42.com/Python_2025_Harikrishna_Madathala_migration_onpremises_azure) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

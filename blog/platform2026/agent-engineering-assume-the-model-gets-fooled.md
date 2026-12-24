@@ -53,3 +53,5 @@ Engineers moving from chatbots to agents with tools, and security architects rev
 ## Watch the talk
 
 [From Prompt Engineering to Agent Engineering: When LLMs Can Take Action](https://www.conf42.com/Platform_Engineering_2026_Cynthia_Akiotu_agent_llms_prompt) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

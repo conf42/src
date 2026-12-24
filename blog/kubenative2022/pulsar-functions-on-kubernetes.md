@@ -47,3 +47,5 @@ Platform engineers weighing Pulsar against Kafka on Kubernetes, and developers w
 ## Watch the talk
 
 [Building Real-time Pulsar Apps on K8](https://www.conf42.com/Kube_Native_2022_Tim_Spann_realtime_pulsar_apps_k8) at Conf42 Kube Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

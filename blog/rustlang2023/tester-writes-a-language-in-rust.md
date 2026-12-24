@@ -55,3 +55,5 @@ Testers and QA engineers who script their way out of repetitive work, and anyone
 ## Watch the talk
 
 [A journey of Journey Programming Language written in Rust by Tester](https://www.conf42.com/Rustlang_2023_Atmaram_Naik_journey_programming_tester) at Conf42 Rustlang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

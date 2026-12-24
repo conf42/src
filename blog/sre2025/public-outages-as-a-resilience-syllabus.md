@@ -53,3 +53,5 @@ Engineers building their first resilience programme who want a structured vocabu
 ## Watch the talk
 
 [Engineering Failure-Resilient Systems: Proactive Strategies for Distributed Network Reliability](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Onyebuchi_Mark_Irozuru_engineering_failure_resilient) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

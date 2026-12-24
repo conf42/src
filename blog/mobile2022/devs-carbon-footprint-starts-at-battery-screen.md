@@ -51,3 +51,5 @@ Mobile developers who want a concrete energy checklist, and engineering leads wh
 ## Watch the talk
 
 [How Devs can save the future generations](https://www.conf42.com/Mobile_2022_Manuel_Carrasco_Molina_how_devs_can_save_future_generations) at Conf42 Mobile 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

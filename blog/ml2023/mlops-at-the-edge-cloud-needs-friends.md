@@ -51,3 +51,5 @@ In the talk, Barbara's platform has Barbara OS and a node manager agent on each 
 ## Watch the talk
 
 [Introduction to MLOps at the Edge](https://www.conf42.com/Machine_Learning_2023_Alejandro_Cantos_introduction_mlops_edge) at Conf42 Machine Learning 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

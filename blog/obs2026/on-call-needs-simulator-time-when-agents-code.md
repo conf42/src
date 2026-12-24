@@ -43,3 +43,5 @@ On-call engineers and engineering managers whose teams are adopting coding or SR
 ## Watch the talk
 
 [AI Coded It, AI Shipped It, Who Owns It?](https://www.conf42.com/Observability_2026_Ralph_Bird_sre_agents_incidentresponse) at Conf42 Observability 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

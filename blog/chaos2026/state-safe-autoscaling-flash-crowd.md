@@ -54,3 +54,5 @@ Related Conf42 talks: [A Timeout Is Not a Failed Action: Chaos Testing AI Agent 
 ## Watch the talk
 
 [Surviving a 300% Flash Crowd: State-Safe Autoscaling With Zero Split-Brain Events](https://www.conf42.com/Chaos_Engineering_2026_Amit_Singh_Negi_autoscaling_crowd_brain) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

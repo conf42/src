@@ -53,3 +53,5 @@ Alejandro introduced himself as a web and mobile developer from Mexico with DevO
 ## Watch the talk
 
 [Back to the Future! From C++ to JS](https://www.conf42.com/JavaScript_2020_Alejandro_Mercado_back_to_the_future_c) at Conf42 JavaScript 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

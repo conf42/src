@@ -55,3 +55,5 @@ Teams with hardware-in-the-loop testing, licensed toolchains or oversized artifa
 ## Watch the talk
 
 [Secure Integration of Private Testing Infrastructure with Public GitHub Repositories](https://www.conf42.com/DevOps_2025_Bianca_Popu_github_infrastructure_testing) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

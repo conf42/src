@@ -45,3 +45,5 @@ JavaScript and full-stack developers whose apps run on Kubernetes and who want t
 ## Watch the talk
 
 [Kubernetes security for JavaScript applications](https://www.conf42.com/JavaScript_2024_Manpreet_Singh_Sachdeva_37_kubernetes_bestpractices_security) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

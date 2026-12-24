@@ -55,3 +55,5 @@ Pair it with two other talks from the same conference: [Cristina Buenahora Busta
 ## Watch the talk
 
 [Enterprise SRE adoption framework](https://www.conf42.com/Site_Reliability_Engineering_2021_Vishnu_Vardhan_Chikoti_enterprise_SRE_adoption_framework) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

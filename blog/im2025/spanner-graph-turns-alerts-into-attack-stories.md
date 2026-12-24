@@ -48,3 +48,5 @@ Security engineers and incident responders who spend investigations stitching lo
 ## Watch the talk
 
 [Accelerating Incident Response with Distributed Graph Technology: Leveraging Google Spanner Graph for Complex Security Incident Investigation](https://www.conf42.com/Incident_Management_2025_Pushap_Goyal_graph_spanner_security) at Conf42 Incident Management 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

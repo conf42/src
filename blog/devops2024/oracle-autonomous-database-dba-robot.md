@@ -54,3 +54,5 @@ Oracle DBAs and DevOps engineers running Oracle who want a quick picture of what
 ## Watch the talk
 
 [Player Piano - The World of ADW & ATP](https://www.conf42.com/DevOps_2024_Rich_Niemiec_player_piano_adw_atp) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

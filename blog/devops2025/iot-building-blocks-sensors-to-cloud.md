@@ -55,3 +55,5 @@ People new to IoT, product managers and business stakeholders who need the vocab
 ## Watch the talk
 
 [Intelligent Connectivity: Unlocking the True Potential of IoT in Transforming Industries](https://www.conf42.com/DevOps_2025_Abdul_Hameed_Mohammed_iot_connectivity_industries) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

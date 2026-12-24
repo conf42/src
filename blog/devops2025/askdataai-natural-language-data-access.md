@@ -53,3 +53,5 @@ Data platform teams building a "chat with your warehouse" tool, and security eng
 ## Watch the talk
 
 [AskDataAI: Democratizing Enterprise Data Access Through Context-Aware AI Agents](https://www.conf42.com/DevOps_2025_Praveen_Payili_ai_data_enterprise) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

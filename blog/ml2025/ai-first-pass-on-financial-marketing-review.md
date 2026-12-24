@@ -56,3 +56,5 @@ Architects and product owners in financial services who are pitching AI-assisted
 ## Watch the talk
 
 [Leveraging AI in Financial Marketing Compliance: Boosting Content Creation and Risk Management](https://www.conf42.com/Machine_Learning_2025_Vijayakumar_Jayaseelan_marketing_compliance_financial) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

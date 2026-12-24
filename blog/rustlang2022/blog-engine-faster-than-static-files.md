@@ -49,3 +49,5 @@ Anyone running a content site who reaches for a CDN or a static generator by ref
 ## Watch the talk
 
 [My Blog is Hilariously Overengineered to the Point People Think it's a Static Site](https://www.conf42.com/Rustlang_2022_Xe_Iaso_blog_hilariously_overengineered) at Conf42 Rustlang 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Data scientists and product engineers who own customer-experience metrics and ar
 ## Watch the talk
 
 [Beyond Surveys: Real-Time User Satisfaction Prediction with LLMs and Telemetry](https://www.conf42.com/Machine_Learning_2026_Abhinay_Kumar_Reddy_Seella_satisfaction_prediction_telemetry) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

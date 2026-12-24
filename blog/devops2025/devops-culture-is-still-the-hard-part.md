@@ -49,3 +49,5 @@ Engineers and team leads who suspect their DevOps problem is not a tooling probl
 ## Watch the talk
 
 [Culture is Still a Challenge](https://www.conf42.com/DevOps_2025_Mandi_Walls_culture_challenges_devops) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

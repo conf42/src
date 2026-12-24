@@ -53,3 +53,5 @@ Teams early in an OpenTelemetry rollout, and managers who need a plain-language 
 ## Watch the talk
 
 [OpenTelemetry Is Not a Silver Bullet: Lessons from the Field](https://www.conf42.com/Observability_2025_Meletius_Mgbeodichimma_Igbokwe_lessons_field_bullet) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

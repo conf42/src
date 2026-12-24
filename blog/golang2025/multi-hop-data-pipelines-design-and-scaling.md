@@ -52,3 +52,5 @@ Engineers designing or inheriting a streaming pipeline who want a clear vocabula
 ## Watch the talk
 
 [Designing High-Performance Multi-Hop Data Pipelines for Real-Time Analytics with Golang](https://www.conf42.com/Golang_2025_Hardik_R_Patel_data_pipelines_analytics) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

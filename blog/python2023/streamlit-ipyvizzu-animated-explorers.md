@@ -49,3 +49,5 @@ Data scientists and analysts who build Streamlit apps for business stakeholders 
 ## Watch the talk
 
 [Let them explore! Building interactive, animated reports in Streamlit with ipyvizzu & a few lines of Python](https://www.conf42.com/Python_2023_Peter_Vidos_reports_streamlit_ipyvizzu) at Conf42 Python 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

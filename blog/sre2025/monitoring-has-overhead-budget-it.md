@@ -51,3 +51,5 @@ Teams choosing between Prometheus, Datadog and New Relic, and anyone who has to 
 ## Watch the talk
 
 [Ensuring IT Infrastructure Reliability Through Robust Monitoring and Actionable Alerting](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sanjeev_Kumar_monitoring_alerting) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Backend and platform engineers running MQTT brokers, device gateways or event pi
 ## Watch the talk
 
 [Optimizing IoT Messaging at Scale: Data-Driven Strategies for Low Latency, High Throughput, and Resilience](https://www.conf42.com/Internet_of_Things_IoT_2025_Ketul_Dusane_messaging_latency_throughput) at Conf42 Internet of Things (IoT) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

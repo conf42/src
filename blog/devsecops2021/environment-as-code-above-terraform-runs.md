@@ -58,3 +58,5 @@ CompuZest, founded by Adarsh Shah, helps companies adopt infrastructure as code;
 ## Watch the talk
 
 [From Infrastructure as Code to Environment as Code: Challenges scaling IaC and how to resolve them](https://www.conf42.com/DevSecOps_2021_Adarsh_Shah_From_IaC_to_Environment_as_Code) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

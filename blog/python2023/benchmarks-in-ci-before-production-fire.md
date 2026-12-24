@@ -51,3 +51,5 @@ Python developers who've lost an afternoon hunting for whatever got slow, and te
 ## Watch the talk
 
 [Run Fast! Catch Performance Regressions in Python](https://www.conf42.com/Python_2023_Everett_Pompeii_catch_performance_regressions) at Conf42 Python 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

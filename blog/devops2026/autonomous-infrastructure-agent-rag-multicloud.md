@@ -49,3 +49,5 @@ Platform and cloud networking teams drowning in multi-cloud glue, and anyone pit
 ## Watch the talk
 
 [From Reactive IaC to Autonomous Cloud Engineering: LLM-Driven Multi-Cloud Infrastructure for 2026 and Beyond](https://www.conf42.com/DevOps_2026_Praneeth_Patil_autonomous_infrastructure_cloud) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

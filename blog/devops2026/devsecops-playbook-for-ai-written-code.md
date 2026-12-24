@@ -45,3 +45,5 @@ Platform and CI/CD owners whose repositories now take a steady stream of AI-gene
 ## Watch the talk
 
 [Shift Left, Shield Right: A DevSecOps Playbook for AI-Era CI/CD Pipelines](https://www.conf42.com/DevOps_2026_Bhaskar_Sawant_security_automation_pipelines) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

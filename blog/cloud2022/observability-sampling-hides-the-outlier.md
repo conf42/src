@@ -60,3 +60,5 @@ SREs tuning trace sampling or alert windows, and anyone who has trusted a p95 pa
 ## Watch the talk
 
 [Rules of Observability: The Data Edition](https://www.conf42.com/Cloud_Native_2022_Dave_McAllister_observability_data_edition) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

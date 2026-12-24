@@ -47,3 +47,5 @@ QA leads, release managers and SAP or Salesforce platform owners who own the reg
 ## Watch the talk
 
 [AI-Powered Testing: Preventing SAP & Salesforce Incidents Before They Happen](https://www.conf42.com/Incident_Management_2025_Vijay_Kumar_Kola_sap_salesforce_testing) at Conf42 Incident Management 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Engineers who want a single, structured checklist of resilience patterns, and le
 ## Watch the talk
 
 [Designing for Failure: Strategies to Build Resilient, Always-On Services](https://www.conf42.com/DevSecOps_2024_Abhishek_Vajarekar_resilient_alwayson_services) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

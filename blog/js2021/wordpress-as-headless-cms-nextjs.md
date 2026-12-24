@@ -53,3 +53,5 @@ Front-end developers inheriting a WordPress client, agencies whose editors won't
 ## Watch the talk
 
 [Scaling WordPress with Next.js](https://www.conf42.com/JavaScript_2021_Colby_Fayock_Scaling_WordPress_Nextjs) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

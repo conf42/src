@@ -50,3 +50,5 @@ Anyone about to commission, run or survive a cloud audit, and CSPM owners starin
 ## Watch the talk
 
 [Truth about running Cloud Security Assessments in 2021](https://www.conf42.com/Cloud_Native_2021_Ashish_Rajan_Cloud_Security_Assessments_in_2021) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

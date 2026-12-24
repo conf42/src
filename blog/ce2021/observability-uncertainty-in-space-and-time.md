@@ -51,3 +51,5 @@ SREs and observability leads drowning in dashboards who want a vocabulary for wh
 ## Watch the talk
 
 [Taming the spatio-temporal-causal uncertainty in Chaos Engineering and Observability](https://www.conf42.com/Chaos_Engineering_2021_Mahesh_Venkataraman_spatio_temporal_causal_uncertainty_observability) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

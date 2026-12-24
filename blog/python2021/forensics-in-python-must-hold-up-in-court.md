@@ -51,3 +51,5 @@ Python developers curious about digital forensics, and students who want a readi
 ## Watch the talk
 
 [Build Your First Cyber Forensic Application using Python](https://www.conf42.com/Python_2021_Gajendra_Deshpande_Cyber_Forensic_Application) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -50,3 +50,5 @@ Frontend and data engineers whose dashboards stall on client-side computation, a
 ## Watch the talk
 
 [Rust-Powered Business Intelligence: Building High-Performance User-Centric Dashboard](https://www.conf42.com/Rustlang_2025_Shahzeb_Akhtar_memory_security_rust) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

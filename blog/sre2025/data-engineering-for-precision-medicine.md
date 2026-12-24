@@ -46,3 +46,5 @@ Data engineers moving into healthcare who want a map of the sources and constrai
 ## Watch the talk
 
 [Ensuring Reliability in Healthcare Data Engineering: Building Scalable and Resilient Systems for Precision Medicine](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Santhosh_Kumar_Rai_ensuring_reliability_healthcare) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

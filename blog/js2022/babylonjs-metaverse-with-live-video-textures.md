@@ -58,3 +58,5 @@ Web developers who have never touched 3D and want a gentle, code-on-screen start
 ## Watch the talk
 
 [Learn BabylonJS to Create Your Own 3D Metaverse Environments](https://www.conf42.com/JavaScript_2022_Griffin_SolotKehl_babylonjs_create_3d_metaverse_environments) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

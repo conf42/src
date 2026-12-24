@@ -59,3 +59,5 @@ Embedded and robotics engineers adding ML to control systems, and ML engineers a
 ## Watch the talk
 
 [Real-Time Embedded AI for Deterministic, Adaptive, and Sustainable Robotics](https://www.conf42.com/DevOps_2026_Rasmi_Ranjan_Nayak_embedded_robotics_ai) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

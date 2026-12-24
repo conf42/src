@@ -56,3 +56,5 @@ Anyone running NGINX as a web server, reverse proxy or load balancer without a c
 ## Watch the talk
 
 [15 NGINX Metrics to Monitor](https://www.conf42.com/DevOps_2025_Dave_McAllister_nginx_metrics_monitor) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Platform and data-platform engineers in multi-cloud, multi-tenant setups, and an
 ## Watch the talk
 
 [Observability at Scale: Optimizing Multi-Cloud Data Platforms with AI Ops and FinOps](https://www.conf42.com/Observability_2025_Ganeshkumar_Palanisamy_platforms_scale_finops) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

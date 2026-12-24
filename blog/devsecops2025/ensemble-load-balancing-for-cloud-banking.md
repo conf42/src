@@ -51,3 +51,5 @@ Engineers who own traffic management for payment or core banking platforms, and 
 ## Watch the talk
 
 [Ensemble Load Balancing in Cloud Banking: Secure, Scalable, and Reliable Transactions](https://www.conf42.com/DevSecOps_2025_Raghunadha_Dornala_banking_load_cloud) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

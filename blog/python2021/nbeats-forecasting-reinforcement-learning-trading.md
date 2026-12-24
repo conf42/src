@@ -49,3 +49,5 @@ Python developers moving into time series, quants curious which ML forecasters a
 ## Watch the talk
 
 [Complex AI Forecasting Methods for Investments Portfolio Optimization](https://www.conf42.com/Python_2021_Pawe_Skrzypek_Anna_Warno_ai_forecasting_methods_investments_portfolio_optimization) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

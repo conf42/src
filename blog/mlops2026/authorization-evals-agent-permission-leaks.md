@@ -49,3 +49,5 @@ Teams shipping agents over CRM, warehouse or document data in regulated business
 ## Watch the talk
 
 [Testing Agents for Permission Leaks: Authorization Evals in the Delivery Pipeline](https://www.conf42.com/MLOps_2026_Ajay_Munjuluru_permission_authorization_evals) at Conf42 MLOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

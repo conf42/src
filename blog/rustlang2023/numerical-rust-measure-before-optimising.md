@@ -59,3 +59,5 @@ Scientists, quants and engineers moving numerical code from Python, Fortran or C
 ## Watch the talk
 
 [Using Rust for Numerical Applications](https://www.conf42.com/Rustlang_2023_Felipe_Zapata_numerical_applications) at Conf42 Rustlang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

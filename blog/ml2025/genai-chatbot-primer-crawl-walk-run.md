@@ -51,3 +51,5 @@ Analysts, data engineers and managers getting their first bearings on GenAI appl
 ## Watch the talk
 
 [Harnessing the Power of Generative AI for Intelligent Applications](https://www.conf42.com/Machine_Learning_2025_Shivali_Naik_intelligent_generative_applications) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

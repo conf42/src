@@ -54,3 +54,5 @@ Product managers and engineering leads curious how far ChatGPT gets in PM work t
 ## Watch the talk
 
 [AI-Powered Digital Product Management: The Smart Shortcut from Idea to Market-Ready Solution](https://www.conf42.com/Prompt_Engineering_2024_Sabarinath_Viji_Selvam_productmanagement_ai_solutions) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

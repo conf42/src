@@ -45,3 +45,5 @@ Architects and backend engineers building onboarding, KYC or any consent-heavy f
 ## Watch the talk
 
 [Designing Compliant Digital Onboarding: Cloud-Native Architectures for Trustworthy, Audit-Ready Financial Services](https://www.conf42.com/Cloud_Native_2026_Manasa_Uppula_data_streaming_realtime) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

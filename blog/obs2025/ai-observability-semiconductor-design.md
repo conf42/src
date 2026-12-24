@@ -47,3 +47,5 @@ Engineers in or near hardware (EDA, verification, test, product engineering) who
 ## Watch the talk
 
 [AI-Powered Observability in Semiconductor Design: Achieving Real-Time Insights and 40% Faster Design Cycles Through Advanced Monitoring and Analytics](https://www.conf42.com/Observability_2025_Naveen_Desai_design_semiconductor_40) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

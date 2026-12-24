@@ -57,3 +57,5 @@ Related Conf42 talks:
 ## Watch the talk
 
 [Infrastructure As Code for JS applications on AWS with TypeScript](https://www.conf42.com/JavaScript_2021_Denis_Artyuhovich_IAC_AWS_TypeScript) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

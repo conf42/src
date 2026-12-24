@@ -51,3 +51,5 @@ Engineers and architects in HR, payroll or other regulated enterprise systems wh
 ## Watch the talk
 
 [Building the Future of HR Tech with Rust: Revolutionizing Employee Experience](https://www.conf42.com/Rustlang_2025_Swetha_Priya_Sathiyam_systems_memory_code) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

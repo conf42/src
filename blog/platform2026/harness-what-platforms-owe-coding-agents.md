@@ -60,3 +60,5 @@ In the talk, Jimmy describes how Harness covers these pillars: a knowledge graph
 ## Watch the talk
 
 [Agentic Engineering Platforms](https://www.conf42.com/Platform_Engineering_2026_Jimmy_Caputo_agentic_engineering_platforms) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

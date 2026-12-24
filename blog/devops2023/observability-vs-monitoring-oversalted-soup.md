@@ -53,3 +53,5 @@ Engineers and managers who hear observability and monitoring used interchangeabl
 ## Watch the talk
 
 [Observability vs. Performance Monitoring: What's the difference and why should I care?](https://www.conf42.com/DevOps_2023_Sarah_Morgan_observability_vs_performance_monitoring) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -43,3 +43,5 @@ Anyone moving checkout, payments or fulfilment from synchronous calls to events,
 ## Watch the talk
 
 [Building Resilient Asynchronous Commerce Systems: Observability Lessons from Event-Driven Architectures](https://www.conf42.com/Observability_2025_Anup_Raja_Sarabu_asynchronous_eventdriven_commerce) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

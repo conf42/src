@@ -52,3 +52,5 @@ Maintainers of a young project who want more than drive-by users, and developer 
 ## Watch the talk
 
 [N tips for growing a healthy and active community around your open source project](https://www.conf42.com/DevOps_2023_Trista_Pan_n_tips_growing_healthy_community_open_source_project) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

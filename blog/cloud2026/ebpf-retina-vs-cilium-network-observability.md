@@ -47,3 +47,5 @@ Platform engineers and on-call SREs running Kubernetes who have lost an evening 
 ## Watch the talk
 
 [Beyond Dashboards: Deep-Dive Network Observability with eBPF](https://www.conf42.com/Cloud_Native_2026_Uudit_Misra_distributed_systems_reliability) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

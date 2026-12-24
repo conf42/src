@@ -57,3 +57,5 @@ Platform and data engineers who own both a Kafka cluster and a warehouse and kee
 ## Watch the talk
 
 [The Streaming Plane](https://www.conf42.com/Platform_Engineering_2024_Hubert_Dulay_streaming_plane) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

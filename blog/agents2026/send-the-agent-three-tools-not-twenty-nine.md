@@ -43,3 +43,5 @@ Anyone whose agent has grown past a dozen tools, or whose token bill grows with 
 ## Watch the talk
 
 [Reduce AI Agents Costs and Mistakes with Semantic tool Selection](https://www.conf42.com/AI_Agents_2026_Elizabeth_Fuentes_Leone_tools_semantic_cost) at Conf42 AI Agents 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

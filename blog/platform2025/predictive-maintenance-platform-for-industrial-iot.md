@@ -52,3 +52,5 @@ Platform and data engineers in manufacturing, energy or any asset-heavy business
 ## Watch the talk
 
 [Building Scalable AI/ML Platforms for Industrial IoT: A Cloud-Native Approach to Predictive Maintenance Infrastructure](https://www.conf42.com/Platform_Engineering_2025_Muruga_Angamuthu_industrial_iot_maintenance) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

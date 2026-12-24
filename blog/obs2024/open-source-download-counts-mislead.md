@@ -57,3 +57,5 @@ Open source maintainers, DevRel and product people at commercial open source com
 ## Watch the talk
 
 [Open Source Success: Learnings from 1 Billion Downloads](https://www.conf42.com/Observability_2024_Avi_Press_billion_downloads_learnings) at Conf42 Observability 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

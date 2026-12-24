@@ -61,3 +61,5 @@ Engineers deciding between a cloud API and a local model, and anyone curious how
 ## Watch the talk
 
 [The Disruptive Potential of On-Device Large Language Models](https://www.conf42.com/Prompt_Engineering_2024_Rishab_Mehra_ondevice_models_ai) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

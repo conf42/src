@@ -47,3 +47,5 @@ Web developers curious about games, game developers wondering whether the browse
 ## Watch the talk
 
 [Level Up: Why TypeScript/JavaScript for game development?](https://www.conf42.com/JavaScript_2025_Annie_Tsai_Adam_Ringhede_level_why_typescript) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

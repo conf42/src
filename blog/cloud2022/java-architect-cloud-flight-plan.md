@@ -51,3 +51,5 @@ Java architects and tech leads planning a migration who want a framework for seq
 ## Watch the talk
 
 [Survival Guide for Java Architect in the Cloud Era](https://www.conf42.com/Cloud_Native_2022_Otavio_Santana_responsible_security_disaster) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

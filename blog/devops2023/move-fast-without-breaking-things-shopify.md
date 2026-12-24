@@ -56,3 +56,5 @@ Tech leads planning a new service inside an existing large system. Much of it is
 ## Watch the talk
 
 [How to move fast without breaking things!](https://www.conf42.com/DevOps_2023_Sinan_Kucukkoseler_move_fast_without_breaking_things) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

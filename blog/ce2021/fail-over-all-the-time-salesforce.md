@@ -57,3 +57,5 @@ Architects and on-call engineers designing multi-region or multi-cloud services,
 ## Watch the talk
 
 [Normalizing Chaos: A Cloud Architecture for Embracing Failover](https://www.conf42.com/Chaos_Engineering_2021_Ryan_Guest_cloud_architecture_embracing_failover) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

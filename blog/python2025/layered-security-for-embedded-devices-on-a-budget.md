@@ -48,3 +48,5 @@ Firmware and IoT engineers who need a checklist to argue for in a design review,
 ## Watch the talk
 
 [Enhancing Embedded Device Security: Mitigating Attack Risks Cost-Effectively](https://www.conf42.com/Python_2025_Mounika_Ponugoti_device_security_attack) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -61,3 +61,5 @@ Engineers who use ChatGPT daily but have not built an agent, and anyone who need
 ## Watch the talk
 
 [The Rise of AI Agents](https://www.conf42.com/Machine_Learning_2024_Jonathan_Harel_rise_ai_agents) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

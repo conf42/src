@@ -58,3 +58,5 @@ Anyone planning a Kafka cluster migration, self-hosted to managed or just splitt
 ## Watch the talk
 
 [Migrating to Multi Cluster Managed Kafka with 0 Downtime](https://www.conf42.com/Cloud_Native_2022_Natan_Silnitsky_migrating_multi_cluster_managed_kafka_0_downtime) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

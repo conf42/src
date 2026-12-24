@@ -61,3 +61,5 @@ Developers starting their first event-driven service, and teams whose event bus 
 ## Watch the talk
 
 [So You Want To Build An Event Driven System?](https://www.conf42.com/Cloud_Native_2024_James_Eastham_event_driven_system) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

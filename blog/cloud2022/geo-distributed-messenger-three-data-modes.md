@@ -49,3 +49,5 @@ Architects of apps that will outgrow one region, and anyone who needs GDPR resid
 ## Watch the talk
 
 [How Geo-Distributed Apps Use Global Cloud Infra for Speed and Compliance](https://www.conf42.com/Cloud_Native_2022_Denis_Magda_geodistributed_apps_global_cloud_infra_speed_compliance) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

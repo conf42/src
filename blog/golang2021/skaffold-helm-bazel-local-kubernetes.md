@@ -51,3 +51,5 @@ Go developers on Kubernetes teams whose local setup is docker-compose plus hope,
 ## Watch the talk
 
 [Go development on local k8s with Skaffold](https://www.conf42.com/Golang_2021_Matan_Cohen_skaffold_helm_kubernetes_local_development) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

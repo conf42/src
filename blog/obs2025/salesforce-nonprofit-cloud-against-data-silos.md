@@ -43,3 +43,5 @@ Nonprofit operations leads evaluating a CRM, and Salesforce practitioners who wa
 ## Watch the talk
 
 [Unlocking Operational Efficiency & Collaboration in Nonprofits with Salesforce Nonprofit Cloud](https://www.conf42.com/Observability_2025_Sekhar_Midathana_salesforce_nonprofits_efficiency) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

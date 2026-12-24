@@ -60,3 +60,5 @@ Backend engineers building anything with money, inventory or bookings, where two
 ## Watch the talk
 
 [Effortless Concurrency: Leveraging the Actor Model in Financial Transaction Systems](https://www.conf42.com/Platform_Engineering_2024_Nikita_Melnikov_concurrency_actor_financial) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

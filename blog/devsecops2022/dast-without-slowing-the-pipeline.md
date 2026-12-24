@@ -53,3 +53,5 @@ Security engineers about to ask a DevOps team for pipeline time, and DevOps engi
 ## Watch the talk
 
 [Adding DAST to CI/CD, Without Any Losing Friends](https://www.conf42.com/DevSecOps_2022_Tanya_Janca_dast_cicd) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

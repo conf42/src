@@ -47,3 +47,5 @@ Python data engineers and data scientists who need a real-time proof of concept 
 ## Watch the talk
 
 [No JVM, no Kafka: Shape the future of streaming data pipelines](https://www.conf42.com/Kube_Native_2024_Bobur_Umurzokov_jvm_kafka_streaming_data) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

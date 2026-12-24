@@ -51,3 +51,5 @@ Related Conf42 talks:
 ## Watch the talk
 
 [The Road Ahead: OpenTelemetry's Path to Observability's Future](https://www.conf42.com/DevSecOps_2023_Siddhartha_Khare_opentelemetry_path_observability) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

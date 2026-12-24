@@ -54,3 +54,5 @@ Developers and architects new to API security, and platform teams writing their 
 ## Watch the talk
 
 [Enhancing API Security in Modern Enterprise Platforms: Strategies, Challenges, and Future Trends](https://www.conf42.com/Incident_Management_2024_Pavan_Vovveti_32_api_security_enterprise) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

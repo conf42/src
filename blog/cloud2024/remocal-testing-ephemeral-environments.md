@@ -70,3 +70,5 @@ Lumigo is an observability and troubleshooting platform built for serverless and
 ## Watch the talk
 
 [Patterns for efficient serverless development](https://www.conf42.com/Cloud_Native_2024_Yan_Cui_patterns_efficient_serverless) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

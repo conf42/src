@@ -45,3 +45,5 @@ Data and ML engineers deciding whether a use case needs streaming at all will ge
 ## Watch the talk
 
 [Real-Time ML in Motion: Architecting Sub-Second Analytics Pipelines for Predictive Business Value](https://www.conf42.com/Machine_Learning_2025_Sai_Kaushik_Ponnekanti_motion_analytics_realtime) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

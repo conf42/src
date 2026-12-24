@@ -51,3 +51,5 @@ Teams running containers on ECS and Fargate who want to start chaos engineering 
 ## Watch the talk
 
 [Testing Network Resilience in Amazon ECS: Fault Injection Experiments on Fargate](https://www.conf42.com/Chaos_Engineering_2025_Sunil_Govindankutty_network_resilience_experiments) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

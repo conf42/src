@@ -53,3 +53,5 @@ Java developers already sold on Reactor or RxJava who still have a blocking JDBC
 ## Watch the talk
 
 [Getting Reactive with Relational Databases and R2DBC](https://www.conf42.com/Enterprise_Software_2021_Rob_Hedgpeth_relational_databases_r2dbc) at Conf42 Enterprise Software 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

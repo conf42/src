@@ -52,3 +52,5 @@ Teams shipping chat or voice assistants who still rely on hand-written test case
 ## Watch the talk
 
 [AI-Driven Testing for Conversational AI: LLM-as-Judge, Generative QA, and Scalable Automation](https://www.conf42.com/Prompt_Engineering_2025_Yash_Panjari_testing_conversational_automation) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

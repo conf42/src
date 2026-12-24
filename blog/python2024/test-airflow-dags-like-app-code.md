@@ -56,3 +56,5 @@ Data engineers who already write DAGs but test them by clicking the trigger butt
 ## Watch the talk
 
 [How to use common Python frameworks to test Apache Airflow data pipelines](https://www.conf42.com/Python_2024_Tamara_Janina_Fingerlin_frameworks_apache_airflow_pipelines) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

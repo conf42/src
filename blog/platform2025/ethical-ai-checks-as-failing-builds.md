@@ -45,3 +45,5 @@ Platform and MLOps engineers who've been asked to make the AI responsible and wa
 ## Watch the talk
 
 [Platform-Native Ethical AI: 286% DevOps Efficiency Through Integrated Pipelines](https://www.conf42.com/Platform_Engineering_2025_Dharmendra_Ahuja_efficiency_devops_integrated) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

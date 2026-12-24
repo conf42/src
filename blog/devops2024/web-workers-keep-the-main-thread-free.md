@@ -57,3 +57,5 @@ iFood is a Brazilian food delivery company; its logistics engineers build the ma
 ## Watch the talk
 
 [Web Workers: Handling Heavy Processing on the Client Side](https://www.conf42.com/DevOps_2024_Kevin_Uehara_webworkers_heavy_processing) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

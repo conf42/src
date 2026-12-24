@@ -51,3 +51,5 @@ Backend engineers about to split a service that touches money, stock or anything
 ## Watch the talk
 
 [An Introduction to Saga Pattern for Distributed Transactions](https://www.conf42.com/Cloud_Native_2023_Dmitry_Khorev_saga_pattern_distributed_transactions) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

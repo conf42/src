@@ -58,3 +58,5 @@ Engineers on public-safety, healthcare or other life-critical systems, and anyon
 ## Watch the talk
 
 [Building Mission-Critical Emergency Response Systems in Rust: Memory Safety Meets Life-Critical Performance](https://www.conf42.com/Rustlang_2025_Lakshmi_Vara_Prasad_Adusumilli_memory_safety_systems) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

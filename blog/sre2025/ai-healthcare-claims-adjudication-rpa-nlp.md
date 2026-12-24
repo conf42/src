@@ -52,3 +52,5 @@ Engineers and product people at payers, TPAs and health-tech vendors who need th
 ## Watch the talk
 
 [AI-Driven Claims Adjudication: Revolutionizing Healthcare Efficiency and Fraud Prevention](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Uday_Bag_ai_driven_claims) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

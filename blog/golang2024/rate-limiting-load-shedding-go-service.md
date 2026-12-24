@@ -51,3 +51,5 @@ Backend developers who have a vague sense that they should rate limit but have n
 ## Watch the talk
 
 [How to make your service more resilient in case of traffic spikes](https://www.conf42.com/Golang_2024_Ivan_Lemeshev_resilient_traffic_spikes) at Conf42 Golang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

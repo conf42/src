@@ -48,3 +48,5 @@ SREs and platform teams trying to get business stakeholders to care about teleme
 ## Watch the talk
 
 [To observe or Not, is not the question](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Swapnil_Kulkarni_observe_or_not) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

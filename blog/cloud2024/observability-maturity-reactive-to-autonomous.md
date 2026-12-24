@@ -61,3 +61,5 @@ Engineering managers and SREs who need a vocabulary for where their observabilit
 ## Watch the talk
 
 [Observability Maturity Model for AWS – From Reactive to Autonomous](https://www.conf42.com/Cloud_Native_2024_Indika_Wimalasuriya_observability_maturity_model) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

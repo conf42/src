@@ -49,3 +49,5 @@ Students and early-career engineers weighing a move into quantum, and anyone cur
 ## Watch the talk
 
 [Quantum Computing career: start and grow in the Quantum Market](https://www.conf42.com/Quantum_Computing_2023_Alberto_Garcia_Garcia_start_grow_market) at Conf42 Quantum Computing 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

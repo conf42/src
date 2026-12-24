@@ -49,3 +49,5 @@ Engineers building ledgers, payment flows, trading or logistics systems under re
 ## Watch the talk
 
 [Demystifying Compliance-by-Design: Architecting Regulatory-Resilient Robotics and Financial Systems](https://www.conf42.com/Robotics_2025_Sneha_Nallapu_compliance_design_finance) at Conf42 Robotics 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

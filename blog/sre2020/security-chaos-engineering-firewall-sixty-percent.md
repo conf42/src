@@ -59,3 +59,5 @@ Security engineers who want something more empirical than threat models, and SRE
 ## Watch the talk
 
 [Applied Security: Crafting Secure and Resilient Distributed Systems using Chaos Engineering](https://www.conf42.com/Site_Reliability_Engineering_2020_Aaron_Rinehart_Jamie_Dicken_applied_security_resilient_distributed) at Conf42 Site Reliability Engineering 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

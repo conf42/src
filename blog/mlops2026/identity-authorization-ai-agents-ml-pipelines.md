@@ -51,3 +51,5 @@ ML platform engineers, security engineers and anyone putting an MCP server in fr
 ## Watch the talk
 
 [Who Is Calling Your Model? Identity and Authorization for AI Agents and ML Pipelines](https://www.conf42.com/MLOps_2026_Bhavik_Thakkar_identity_authorization_agents) at Conf42 MLOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

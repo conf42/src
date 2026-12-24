@@ -53,3 +53,5 @@ Platform and SRE teams who just got the observability invoice and need a structu
 ## Watch the talk
 
 [Logging in the Age of Cost-Cutting: Smart Strategies to Reduce Bills](https://www.conf42.com/Observability_2025_Venkata_Madhu_Prateek_Reddy_Kambala_logging_cost_cutting) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

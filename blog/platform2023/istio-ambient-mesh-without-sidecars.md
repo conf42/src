@@ -43,3 +43,5 @@ Platform engineers weighing a mesh for the first time, or teams already on sidec
 ## Watch the talk
 
 [Sidecar-less Service mesh, Is it a dream or a reality ?](https://www.conf42.com/Platform_Engineering_2023_Rohit_Ghumare_sidecarless_service_mesh__is_it_a_dream_or_a_reality_) at Conf42 Platform Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

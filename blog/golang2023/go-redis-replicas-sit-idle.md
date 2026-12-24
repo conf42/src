@@ -56,3 +56,5 @@ Go developers starting with Redis, and teams that already run it and want a chec
 ## Watch the talk
 
 [Go and Redis, better together!](https://www.conf42.com/Golang_2023_Abhishek_Gupta_go_redis_better_together) at Conf42 Golang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

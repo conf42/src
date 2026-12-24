@@ -45,3 +45,5 @@ SREs and platform engineers sketching the case for automated remediation, and te
 ## Watch the talk
 
 [Autonomous Cloud Infrastructure with Go: Building Self-Healing Systems](https://www.conf42.com/Golang_2026_Sudhakar_Pallaprolu_autonomous_cloud_infrastructure) at Conf42 Golang 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

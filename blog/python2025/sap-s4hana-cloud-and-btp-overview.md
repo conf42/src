@@ -47,3 +47,5 @@ Developers and architects about to work near an SAP estate, or Python teams aske
 ## Watch the talk
 
 [Shaping Enterprise Transformation: Innovations with SAP S/4HANA Cloud, SAP BTP, and SAP AI](https://www.conf42.com/Python_2025_Sravan_Kumar_Nendrambaka_transformation_enterprise_sap) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

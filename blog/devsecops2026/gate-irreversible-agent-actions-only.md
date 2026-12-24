@@ -53,3 +53,5 @@ Anyone whose agents already have write access to something they care about, and 
 ## Watch the talk
 
 [Gate the Action, Not the Alert: Checking an Agent Before It Runs](https://www.conf42.com/DevSecOps_2026_Artemis_Leonardou_agents_guardrails_policy) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

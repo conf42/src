@@ -55,3 +55,5 @@ Related Conf42 talks:
 ## Watch the talk
 
 [Vue.js form validation with vee-validate v4](https://www.conf42.com/JavaScript_2021_Abdelrahman_Awad_Vuejs_form_validation_veevalidate_v4) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

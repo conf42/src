@@ -55,3 +55,5 @@ Engineers who know Vault exists but have never read past the quick start, and te
 ## Watch the talk
 
 [Managing Secrets with Confidence: A Comprehensive Guide to Using Hashicorp Vault in Kubernetes Clusters](https://www.conf42.com/Cloud_Native_2023_Alain_Lompo_managing_secrets_hashicorp_vault_kubernetes_clusters) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

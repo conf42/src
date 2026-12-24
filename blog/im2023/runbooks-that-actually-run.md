@@ -49,3 +49,5 @@ SREs and incident managers whose runbook wiki is out of date, and anyone weighin
 ## Watch the talk
 
 [How to use generative AI to finally fix out-dated runbooks](https://www.conf42.com/Incident_Management_2023_Anurag_Gupta_generative_ai_fix_runbooks) at Conf42 Incident Management 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

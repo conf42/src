@@ -55,3 +55,5 @@ Platform engineers and architects who own an availability target and want a chec
 ## Watch the talk
 
 [Many Layers of Availability](https://www.conf42.com/Platform_Engineering_2024_Ilya_Kaznacheev_availability_layers) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

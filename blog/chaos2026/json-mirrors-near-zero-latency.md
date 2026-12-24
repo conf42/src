@@ -46,3 +46,5 @@ Related Conf42 talks: [Surviving a 300% Flash Crowd: State-Safe Autoscaling With
 ## Watch the talk
 
 [Zero-Latency UX with JSON Mirrors: Rethinking Data Access Beyond the Backend](https://www.conf42.com/Chaos_Engineering_2026_Haim_Michael_json_latency_ux) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

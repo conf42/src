@@ -55,3 +55,5 @@ Platform teams weighing a managed ML service against Kubernetes, and data teams 
 ## Watch the talk
 
 [E2E ML Platform on Kubernetes with just a few clicks](https://www.conf42.com/Machine_Learning_2021_Mofizur_Rahman_E2E_ML_Platform_Kubernetes) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

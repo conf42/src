@@ -48,3 +48,5 @@ Data and ML engineers who already run Airflow and want a working GenAI reference
 ## Watch the talk
 
 [A GenAI Pipeline for Content Generation with Apache Airflow](https://www.conf42.com/Machine_Learning_2024_Tamara_Janina_Fingerlin_a_genai_pipeline) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Teams with a growing number of services that still handle auth and rate limiting
 ## Watch the talk
 
 [SRE Best Practices for API Design](https://www.conf42.com/Site_Reliability_Engineering_2022_Navendu_Pottekkat_sre_best_practices_api_design) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

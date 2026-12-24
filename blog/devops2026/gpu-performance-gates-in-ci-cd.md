@@ -57,3 +57,5 @@ Platform and MLOps engineers who own shared GPU clusters, and anyone who has bee
 ## Watch the talk
 
 [Building Robust GPU Performance Validation into CI/CD Pipelines for AI Infrastructure](https://www.conf42.com/DevOps_2026_Mohit_Gupta_gpu_ci_validation) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -58,3 +58,5 @@ Developers and data people who keep hearing about vector databases and want a qu
 ## Watch the talk
 
 [Search through your data with Weaviate and out-of-the-box machine learning models](https://www.conf42.com/Machine_Learning_2021_Laura_Ham_Weaviate_outofthebox_machine_learning_models) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

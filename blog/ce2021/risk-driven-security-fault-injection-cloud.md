@@ -53,3 +53,5 @@ Cloud security engineers who own a CSPM and want to know whether it works, and c
 ## Watch the talk
 
 [Risk-Driven Fault Injection: Security Chaos Engineering for the Fast & Furious](https://www.conf42.com/Chaos_Engineering_2021_Kennedy_Torkura_fault_injection) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

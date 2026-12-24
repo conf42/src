@@ -58,3 +58,5 @@ Container Solutions is the Amsterdam consultancy, focused on programmable infras
 ## Watch the talk
 
 [Kubernetes won't save you](https://www.conf42.com/Cloud_Native_2021_Lian_Li_kubernetes_wont_save_you) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

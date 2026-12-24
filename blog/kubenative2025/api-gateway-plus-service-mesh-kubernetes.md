@@ -49,3 +49,5 @@ Engineers and architects who own an ingress or gateway layer and are weighing wh
 ## Watch the talk
 
 [Kubernetes API Gateway: Cloud-Native Service Mesh Strategies for Scalable Solutions](https://www.conf42.com/Kube_Native_2025_Niharika_Jha_gateway_servicemesh_scalable) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

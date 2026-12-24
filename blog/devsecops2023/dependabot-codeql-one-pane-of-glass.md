@@ -47,3 +47,5 @@ Platform and developer experience engineers on GitHub deciding what to switch on
 ## Watch the talk
 
 [Fortifying Your Codebase with GitHub](https://www.conf42.com/DevSecOps_2023_Travis_Gosselin_fortifying_codebase_github) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

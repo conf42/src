@@ -54,3 +54,5 @@ Architects and engineering leads designing human-in-the-loop systems in manufact
 ## Watch the talk
 
 [Optimizing Collaborative Workflows with AI and Golang: A Scalable Framework for Automation-Heavy Industries](https://www.conf42.com/Golang_2025_Rajarshi_Tarafdar_ai_automation_workflows) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

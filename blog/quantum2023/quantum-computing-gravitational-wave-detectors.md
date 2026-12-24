@@ -54,3 +54,5 @@ Physics-curious engineers who want a clear explanation of interferometric detect
 ## Watch the talk
 
 [In Ignotis : An introduction to Quantum Computing & Astrophysics](https://www.conf42.com/Quantum_Computing_2023_Archit_Srivastava_in_Ignotis_introduction_astrophysics) at Conf42 Quantum Computing 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

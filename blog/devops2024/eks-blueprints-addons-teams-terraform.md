@@ -50,3 +50,5 @@ Platform teams standing up more than a couple of EKS clusters, and anyone who ha
 ## Watch the talk
 
 [Bootstrapping Clusters with EKS Blueprints](https://www.conf42.com/DevOps_2024_Samuel_Baruffi_bootstrapping_clusters_eks_blueprints) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

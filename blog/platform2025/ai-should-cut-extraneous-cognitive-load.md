@@ -46,3 +46,5 @@ Platform leads making the case for their roadmap, and anyone told to "add AI" to
 ## Watch the talk
 
 [AI for Platform Engineering: Practical Strategies to Elevate Developer Experience](https://www.conf42.com/Platform_Engineering_2025_Michel_Murabito_practical_elevate_strategies) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

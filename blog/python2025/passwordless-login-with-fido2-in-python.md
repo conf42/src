@@ -45,3 +45,5 @@ Python web developers and security engineers planning a passwordless rollout who
 ## Watch the talk
 
 [Python for Passwordless Authentication: Implementing FIDO2 and WebAuthn for a Secure Future](https://www.conf42.com/Python_2025_Sairam_Durgaraju_fido2_webauthn) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

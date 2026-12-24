@@ -56,3 +56,5 @@ Teams that have a DR document and a vague feeling it might work. The talk is sho
 ## Watch the talk
 
 [Disaster Recovery preparedness using Chaos Engineering](https://www.conf42.com/Chaos_Engineering_2022_Kyle_Shelton_disaster_recovery_preparedness) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

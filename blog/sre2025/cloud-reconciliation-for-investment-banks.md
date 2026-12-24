@@ -47,3 +47,5 @@ Engineers and architects in banking, custody or fund administration who own reco
 ## Watch the talk
 
 [Optimizing Financial Accuracy: Cloud-Driven Reconciliation for Scalable and Resilient Investment Banking](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Jaya_Krishna_Vemuri_optimizing_financial_accuracy) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

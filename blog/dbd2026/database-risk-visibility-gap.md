@@ -51,3 +51,5 @@ Team leads, incident commanders and the engineer who always notices the slow que
 ## Watch the talk
 
 [When Database Risk Stays Hidden: Closing the Visibility Gap in Data Operations](https://www.conf42.com/Database_DevOps_2026_Sheena_Yap_Chan_incident_reliability_platform) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Engineers inheriting an untested system, and leads trying to stop a codebase fro
 ## Watch the talk
 
 [Fixing Broken Windows: Dealing with Legacy Systems, Poor Quality and Gaps](https://www.conf42.com/Site_Reliability_Engineering_2021_Dmitry_Vinnik_broken_windows_legacy_systems__poor_quality_gaps) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Anyone asked to start game days or war games with no budget and a sceptical audi
 ## Watch the talk
 
 [Chaos engineering war games – prepare for the unexpected](https://www.conf42.com/Chaos_Engineering_2024_Gabor_Gerencser_war_games) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

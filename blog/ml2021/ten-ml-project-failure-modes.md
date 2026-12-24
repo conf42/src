@@ -53,3 +53,5 @@ Team leads and engineers starting their first production ML project, especially 
 ## Watch the talk
 
 [10 Things That Can Go Wrong with ML Projects (and what you can do about it)](https://www.conf42.com/Machine_Learning_2021_Karl_Weinmeister_10_Things_That_Go_Wrong_with_ML_Projects) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

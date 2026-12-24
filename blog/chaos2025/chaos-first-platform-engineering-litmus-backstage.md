@@ -48,3 +48,5 @@ Platform teams running Backstage who want resilience testing in the golden path,
 ## Watch the talk
 
 [Cultural Shifts: Fostering a Chaos First Mindset in Platform Engineering](https://www.conf42.com/Chaos_Engineering_2025_Sayan_Mondal_cultural_mindset_platform) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

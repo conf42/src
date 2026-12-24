@@ -52,3 +52,5 @@ People who prompt chat models daily and never formalised it: front-end developer
 ## Watch the talk
 
 [A Large Language Model Took Me on Vacation](https://www.conf42.com/Prompt_Engineering_2024_Jorrik_Klijnsma_models_vacation_ai) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

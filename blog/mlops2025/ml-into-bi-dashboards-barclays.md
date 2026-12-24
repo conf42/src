@@ -51,3 +51,5 @@ BI developers and analytics engineers in finance who want to bring ML into their
 ## Watch the talk
 
 [Operationalizing AI in Finance: MLOps for Scalable BI and Real-Time Analytics](https://www.conf42.com/MLOps_2025_Mallikarjun_Ramasani_operationalizing_ai_finance) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

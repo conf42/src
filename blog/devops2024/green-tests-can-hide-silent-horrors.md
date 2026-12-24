@@ -56,3 +56,5 @@ QA engineers and SDETs making the case for test-code quality, and DevOps enginee
 ## Watch the talk
 
 [Quality Assurance as a DevOps Touchstone](https://www.conf42.com/DevOps_2024_Mesut_Durukal_quality_assurance_touchstone) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

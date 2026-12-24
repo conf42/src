@@ -51,3 +51,5 @@ Related talks: [Mandi Walls on game days and chaos engineering](https://www.conf
 ## Watch the talk
 
 [On Call Like a King - How we utilize Chaos Engineering to improve incident response](https://www.conf42.com/Incident_Management_2022_Eran_Levy_chaos_engineering_cloud_native) at Conf42 Incident Management 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

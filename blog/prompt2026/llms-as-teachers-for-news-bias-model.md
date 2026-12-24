@@ -53,3 +53,5 @@ Teams paying per-call LLM bills for a narrow classification task, anyone designi
 ## Watch the talk
 
 [Detecting 70 Kinds of Bias with a Model You Own: Replacing LLM API Calls in a Real-Time News Pipeline](https://www.conf42.com/Prompt_Engineering_2026_Aleem_Khan_bias_news_llm) at Conf42 Prompt Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

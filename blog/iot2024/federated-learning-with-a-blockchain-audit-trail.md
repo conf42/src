@@ -53,3 +53,5 @@ Architects in regulated industries looking at cross-organisation ML, and IoT tea
 ## Watch the talk
 
 [Enhancing IoT Security and Privacy in Cloud Environments: Integrating Blockchain and Federated Learning for Cross-Cloud Trust and Compliance](https://www.conf42.com/Internet_of_Things_IoT_2024_Neetu_Gangwani_security_blockchain) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

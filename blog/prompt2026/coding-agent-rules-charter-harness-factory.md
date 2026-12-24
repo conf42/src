@@ -51,3 +51,5 @@ Platform engineers building internal agent tooling, and tech leads tired of the 
 ## Watch the talk
 
 [Whose gate is it?](https://www.conf42.com/Prompt_Engineering_2026_Ian_Johnson_gate_whose_it) at Conf42 Prompt Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

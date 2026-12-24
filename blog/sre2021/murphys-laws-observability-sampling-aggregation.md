@@ -53,3 +53,5 @@ Anyone deciding how much telemetry to sample or how to set alert windows. It is 
 ## Watch the talk
 
 [The Murphy's Laws of Observability](https://www.conf42.com/Site_Reliability_Engineering_2021_Dave_McAllister_murphys_law_observability) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

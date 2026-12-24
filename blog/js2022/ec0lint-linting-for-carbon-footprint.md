@@ -54,3 +54,5 @@ Frontend developers who want a concrete, numbers-first case for performance budg
 ## Watch the talk
 
 [Digital ecology - Can you mitigate the carbon footprint of websites?](https://www.conf42.com/JavaScript_2022_Katarzyna_Wojdalska_digital_ecology_mitigate_carbon_footprint_websites) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Anyone building RAG, semantic search or recommendations, especially in medical, 
 ## Watch the talk
 
 [Hallucination by Design: How Embedding Models Misunderstand Language](https://www.conf42.com/Machine_Learning_2025_Ritesh_Modi_embedding_models_language) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

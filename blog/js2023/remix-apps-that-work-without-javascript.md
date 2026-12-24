@@ -47,3 +47,5 @@ React developers who have only built SPAs, and anyone tired of a dependency per 
 ## Watch the talk
 
 [The Remix Philosophy is not Just for Remix](https://www.conf42.com/JavaScript_2023_Ken_Snyder_remix_philosophy) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

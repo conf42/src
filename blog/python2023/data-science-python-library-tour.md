@@ -52,3 +52,5 @@ Python developers moving into data science who want one tour of the tools and th
 ## Watch the talk
 
 [Tips and tricks for data science projects with Python](https://www.conf42.com/Python_2023_Jose_Manuel_Ortega_tips_tricks_data_science_projects) at Conf42 Python 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

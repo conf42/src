@@ -55,3 +55,5 @@ SREs and platform security leads running Kafka- or Flink-style stateful pipeline
 ## Watch the talk
 
 [Recovery Without Reintroducing Risk: A Security-First Approach to RTO/RPO in Event-Driven Systems](https://www.conf42.com/DevSecOps_2026_Sanjay_Iyer_recovery_eventdriven_rto) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

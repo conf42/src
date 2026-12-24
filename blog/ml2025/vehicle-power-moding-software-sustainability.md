@@ -49,3 +49,5 @@ Embedded and automotive software engineers, and anyone in IoT who has to keep a 
 ## Watch the talk
 
 [Driving Sustainability: Environmental Benefits of Efficient Power Moding in Vehicle Software](https://www.conf42.com/Machine_Learning_2025_Ravinder_Katla_sustainability_vehicle_software) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

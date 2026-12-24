@@ -50,3 +50,5 @@ Network and security engineers moving into platform roles, and platform teams wh
 ## Watch the talk
 
 [Bridging the Layers: Platform Engineering in the Modern Network Stack](https://www.conf42.com/Platform_Engineering_2025_Sunil_Jorepalli_stack_layers_bridging) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

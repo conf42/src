@@ -47,3 +47,5 @@ Developers on AWS who want to see the Bedrock building blocks in one coherent st
 ## Watch the talk
 
 [LamRAG : From Data to Constructive Insights using Amazon Bedrock](https://www.conf42.com/Large_Language_Models_LLMs_2025_Sandeep_Kumar_P_data_insights_amazon) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

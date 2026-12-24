@@ -56,3 +56,5 @@ Teams that have run a few experiments and wonder what to do with the results, an
 ## Watch the talk
 
 [Learnings from Chaos experiments](https://www.conf42.com/Chaos_Engineering_2022_Vishnu_Vardhan_Chikoti_utilising_results_from_chaos_experiments) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

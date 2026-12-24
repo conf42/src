@@ -49,3 +49,5 @@ This is an architecture talk, not a product demo or a code walkthrough. Watch it
 ## Watch the talk
 
 [Human-Governed Automation Loops for Reliable AI at Planet Scale](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Suganya_Nagarajan_human_governed_automation) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

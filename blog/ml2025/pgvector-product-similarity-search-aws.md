@@ -47,3 +47,5 @@ Developers and architects on AWS who are adding semantic or similarity search to
 ## Watch the talk
 
 [Machine Learning for Advanced AI Search](https://www.conf42.com/Machine_Learning_2025_Sowjanya_Pandruju_search_learning_advanced) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -50,3 +50,5 @@ Data engineers and platform leads at companies where the central data team is th
 ## Watch the talk
 
 [Data Mesh Unleashed: Scalable Architectures for AI-Driven Enterprise Intelligence](https://www.conf42.com/Golang_2025_Arun_Vivek_Supramanian_data_mesh_ai) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

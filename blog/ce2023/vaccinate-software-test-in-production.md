@@ -54,3 +54,5 @@ QA engineers and test leads who need the vocabulary to pitch chaos testing to ma
 ## Watch the talk
 
 [Vaccinate your Software, Build its Immunity](https://www.conf42.com/Chaos_Engineering_2023_Vipin_Jain_vaccinate_your_software_immunity) at Conf42 Chaos Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

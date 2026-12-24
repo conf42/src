@@ -55,3 +55,5 @@ Anyone running LLM-as-judge in CI or production, and platform teams pricing a sh
 ## Watch the talk
 
 [How Many Judgments Can One LLM Make Before It Fails?](https://www.conf42.com/Platform_Engineering_2026_Scarlett_Attensil_llm_judgments_fails) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

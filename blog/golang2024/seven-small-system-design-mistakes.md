@@ -53,3 +53,5 @@ Engineers early in their backend careers, and anyone preparing for a system desi
 ## Watch the talk
 
 [System Design: Simple But Common Mistakes](https://www.conf42.com/Golang_2024_Kirill_Parasotchenko_system_design_mistakes) at Conf42 Golang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

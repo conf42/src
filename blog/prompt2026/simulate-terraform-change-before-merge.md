@@ -49,3 +49,5 @@ Platform and infrastructure teams letting agents (or juniors, or tired seniors) 
 ## Watch the talk
 
 [Your Agent Can Write Terraform. It Can't Feel What It Breaks.](https://www.conf42.com/Prompt_Engineering_2026_Kevin_Brown_agent_terraform_break) at Conf42 Prompt Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

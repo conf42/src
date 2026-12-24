@@ -57,3 +57,5 @@ Security and platform engineers who have been told to "add AI" to an existing pr
 ## Watch the talk
 
 [LLM SecOps](https://www.conf42.com/Platform_Engineering_2024_Omer_Farooq_llm_secops) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ In the talk, Uptime Labs is a London-based startup building an immersive, gamifi
 ## Watch the talk
 
 [IT incident management training and assessment using generative AI](https://www.conf42.com/Incident_Management_2023_Mahdi_Jelodari_it_training_generative_ai) at Conf42 Incident Management 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

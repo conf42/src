@@ -47,3 +47,5 @@ Architects and technical product managers evaluating a language for connected-ve
 ## Watch the talk
 
 [Building Robust V2X Communication Networks in Go: Scaling Connected Vehicle Systems for Urban Mobility](https://www.conf42.com/Golang_2025_Utham_Kumar_v2x_communication_vehicles) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

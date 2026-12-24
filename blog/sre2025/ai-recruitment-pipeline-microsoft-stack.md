@@ -49,3 +49,5 @@ HR tech teams and engineers building internal tooling on Microsoft 365 and Azure
 ## Watch the talk
 
 [Revolutionizing Recruitment: Leveraging AI and Microsoft Ecosystem for Enhanced Talent Acquisition](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sudeep_Shanubhog_revolutionizing_recruitment_leveraging) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

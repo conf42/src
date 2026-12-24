@@ -57,3 +57,5 @@ Backend engineers on payments, wallets, credits, coupons or inventory, and anyon
 ## Watch the talk
 
 [The Race You Don't Want to Win - The Hidden Danger in Financial Transactions](https://www.conf42.com/DevSecOps_2024_Paul_Edward_race_financial_transactions) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

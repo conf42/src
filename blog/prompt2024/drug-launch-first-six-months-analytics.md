@@ -58,3 +58,5 @@ Analysts and data engineers in life sciences, and anyone building forecasting or
 ## Watch the talk
 
 [Enhancing Drug Launch Success Through Prompt-Driven Sales Data Analytics in the Pharmaceutical Industry](https://www.conf42.com/Prompt_Engineering_2024_Harpreet_Singh_druglaunch_promotions_pharmaceutical) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

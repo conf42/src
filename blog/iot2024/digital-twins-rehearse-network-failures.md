@@ -58,3 +58,5 @@ Network and IoT engineers new to digital twins who want the vocabulary and a men
 ## Watch the talk
 
 [Digital Twins for Network Resiliency and Fault Tolerance in IoT systems](https://www.conf42.com/Internet_of_Things_IoT_2024_Dileesh_Chandra_Bikkasani_twin_network) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Python developers about to deploy their first containerised service, and anyone 
 ## Watch the talk
 
 [Debugging Schrodinger's App](https://www.conf42.com/DevSecOps_2022_DeveloperSteve_Coochin_debugging_schrodingers_app) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

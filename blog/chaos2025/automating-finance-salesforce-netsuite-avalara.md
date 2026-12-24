@@ -43,3 +43,5 @@ Data and integration engineers who support finance, and engineering leaders aske
 ## Watch the talk
 
 [Transforming Financial Workflows: Harnessing Automation in Multi-Cloud Ecosystems](https://www.conf42.com/Chaos_Engineering_2025_Naveen_Gowda_financial_automation_ecosystems) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

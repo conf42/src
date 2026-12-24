@@ -54,3 +54,5 @@ Support and operations leaders deciding how far to automate a contact centre, an
 ## Watch the talk
 
 [LLM-Models: Revolutionizing Customer Support or Ringing its Death Knell?](https://www.conf42.com/Large_Language_Models_LLMs_2024_Dmitry_Kindrya_customer_support_revolutionizing) at Conf42 Large Language Models (LLMs) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

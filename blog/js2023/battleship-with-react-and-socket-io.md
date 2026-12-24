@@ -51,3 +51,5 @@ JavaScript developers who want a small, complete Socket.IO project to learn from
 ## Watch the talk
 
 [Battleship game](https://www.conf42.com/JavaScript_2023_Andrey_Makarov_battleship_game) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

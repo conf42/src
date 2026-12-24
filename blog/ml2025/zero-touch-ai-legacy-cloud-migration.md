@@ -49,3 +49,5 @@ Architects and engineering managers planning a large modernisation who want a st
 ## Watch the talk
 
 [AI-Powered Zero-Touch Integration: Revolutionizing Legacy System Migration to Cloud Architectures](https://www.conf42.com/Machine_Learning_2025_Narendra_Chennupati_migration_legacy_integration) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

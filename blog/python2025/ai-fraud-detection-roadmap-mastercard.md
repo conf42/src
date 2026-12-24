@@ -50,3 +50,5 @@ Engineers and product people new to payments fraud who want the shape of the pro
 ## Watch the talk
 
 [Python-Powered Fraud Detection: High-Performance ML Systems with NumPy, PyTorch, and Ray](https://www.conf42.com/Python_2025_Vinod_Upputuri_fraud_ml_numpy) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

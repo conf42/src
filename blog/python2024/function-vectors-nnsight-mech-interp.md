@@ -49,3 +49,5 @@ Python developers who have heard of mechanistic interpretability and want to see
 ## Watch the talk
 
 [Use of Python for Cutting edge Language Model research](https://www.conf42.com/Python_2024_Boluwatife_BenAdeola_python_cutting_edge_language_model_research) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

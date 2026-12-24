@@ -53,3 +53,5 @@ Architects, DevOps leads and engineering managers about to standardise delivery 
 ## Watch the talk
 
 [Plan CI/CD on the Enterprise level!](https://www.conf42.com/DevOps_2023_Pawel_Piwosz_cicd_enterprise_level) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

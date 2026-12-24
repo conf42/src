@@ -53,3 +53,5 @@ Related Conf42 talks: [Leonardo Murillo on multi-cloud GitOps with Crossplane an
 ## Watch the talk
 
 [GitOps: yea or nay?](https://www.conf42.com/Site_Reliability_Engineering_2021_Ricardo_Castro_GitOps) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

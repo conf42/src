@@ -58,3 +58,5 @@ Identity and security architects thinking about cross-organisation SSO, and IoT 
 ## Watch the talk
 
 [Identity Federation in IoT: Securing Seamless Digital Identities Across Connected Ecosystems](https://www.conf42.com/Internet_of_Things_IoT_2024_Mahesh_Vankayala_identity_federation) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

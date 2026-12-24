@@ -51,3 +51,5 @@ Data engineers who keep hearing about RAG from the ML side and want to know wher
 ## Watch the talk
 
 [RAG for Data Engineers: What It Is, Where It Fits, and Why Your Metadata Is the Missing Piece](https://www.conf42.com/Large_Language_Models_LLMs_2026_Varun_Joshi_rag_metadata) at Conf42 Large Language Models (LLMs) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

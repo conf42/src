@@ -60,3 +60,5 @@ Developers who own services on Kubernetes but do not live in it, and platform te
 ## Watch the talk
 
 [Debugging at Scale in Production - Deep into your Containers with kubectl debug, KoolKits and Continuous Observability](https://www.conf42.com/Cloud_Native_2022_Shai_Almog_debugging_containers_kubectl_debug_koolkits) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

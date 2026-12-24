@@ -55,3 +55,5 @@ Engineering managers and tech leads stuck in a low-maturity org who need an orde
 ## Watch the talk
 
 [Going from Quarterly to Weekly Releases in a Small Startup Company](https://www.conf42.com/DevOps_2024_Daniel_Paulus_releases_weekly_small_startup) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

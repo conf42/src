@@ -48,3 +48,5 @@ Security engineers who end up handing evidence to legal or law enforcement, DFIR
 ## Watch the talk
 
 [How AI can enhance digital forensic analysis and evidence collection](https://www.conf42.com/DevSecOps_2025_Victor_Agboola_forensic_ai_analysis) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

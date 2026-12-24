@@ -47,3 +47,5 @@ Physical design and power engineers working on battery-operated silicon, and pla
 ## Watch the talk
 
 [Adaptive Power Optimization: Enhancing Efficiency and Reliability in Battery-Operated Chip Design](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Puneet_Gupta_adaptive_power_optimization) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

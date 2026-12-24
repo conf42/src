@@ -58,3 +58,5 @@ Data scientists and analysts building forecasting pipelines who want reusable pr
 ## Watch the talk
 
 [Optimizing Retail Forecasting Through Advanced AI Models: The Role of Prompt Engineering](https://www.conf42.com/Prompt_Engineering_2024_Sijo_Valayakkad_Manikandan_retail_forecasting_ai) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

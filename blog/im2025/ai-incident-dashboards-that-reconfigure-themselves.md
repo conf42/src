@@ -49,3 +49,5 @@ Engineers building internal incident tooling, observability product teams, and a
 ## Watch the talk
 
 [Reimagining Incident Response with AI-Powered Visual Interfaces: From Static Dashboards to Real-Time Intelligence](https://www.conf42.com/Incident_Management_2025_Priyanshi_Deshwal_visual_interfaces_intelligence) at Conf42 Incident Management 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

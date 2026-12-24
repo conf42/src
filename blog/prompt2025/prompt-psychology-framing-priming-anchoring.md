@@ -47,3 +47,5 @@ Prompt writers who want a shared language for techniques, and anyone designing e
 ## Watch the talk
 
 [The Secret Language of Models: Prompt Psychology & Behavior](https://www.conf42.com/Prompt_Engineering_2025_Shashank_Shivam_models_psychology_behavior) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

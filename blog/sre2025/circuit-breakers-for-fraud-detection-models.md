@@ -54,3 +54,5 @@ SREs and platform engineers who are about to put an ML model on a latency-critic
 ## Watch the talk
 
 [Building Financial Fortresses: Scaling Cloud-Native AI for Real-Time Fraud Detection](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Prakash_Vanga_building_financial_fortresses) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

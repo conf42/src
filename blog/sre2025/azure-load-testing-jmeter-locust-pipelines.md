@@ -56,3 +56,5 @@ Teams on Azure that run load tests by hand today, and anyone who wants to see ho
 ## Watch the talk
 
 [Azure Load Testing in action](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Peter_De_Tender_azure_load_testing) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

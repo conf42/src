@@ -55,3 +55,5 @@ Developers and DBAs who want the vocabulary of ML before their first project, an
 ## Watch the talk
 
 [Understand & Where to use AI & Machine Learning 101](https://www.conf42.com/DevSecOps_2023_Rich_Niemiec_ai_machine_learning_101) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

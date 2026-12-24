@@ -52,3 +52,5 @@ Product managers and engineering leads in fintech or any regulated industry, esp
 ## Watch the talk
 
 [Strategies for incorporating compliance into the product development process](https://www.conf42.com/Incident_Management_2024_Kira_Balabanova_21_compliance_development_process) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

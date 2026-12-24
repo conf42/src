@@ -57,3 +57,5 @@ SREs and network engineers, and incident commanders who have never had to run an
 ## Watch the talk
 
 [Network Incidents: What to Know Before the Chaos Strikes!](https://www.conf42.com/Incident_Management_2024_Maksim_Kupriianov_solving_network_incidents) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

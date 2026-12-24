@@ -50,3 +50,5 @@ Data engineers and part-time database admins on Snowflake who want to see what a
 ## Watch the talk
 
 [Automating Database Operations with Cortex Code](https://www.conf42.com/Large_Language_Models_LLMs_2026_Tim_Spann_sql_automation_operations) at Conf42 Large Language Models (LLMs) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

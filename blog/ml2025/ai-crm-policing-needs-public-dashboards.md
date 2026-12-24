@@ -45,3 +45,5 @@ Engineers and product managers building analytics or CRM tools for government, a
 ## Watch the talk
 
 [AI-Powered CRM in Policing: Innovation and Surveillance](https://www.conf42.com/Machine_Learning_2025_Chiranjeevi_Dubaguntla_crm_policing) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

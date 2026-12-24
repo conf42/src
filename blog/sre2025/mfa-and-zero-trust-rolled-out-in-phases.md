@@ -51,3 +51,5 @@ Engineers and leads who need to explain MFA and zero trust to stakeholders, or w
 ## Watch the talk
 
 [Enhancing Cybersecurity with Multi-Factor Authentication and Zero-Trust Security Models: A Data-Driven Approach to Modern Defense Strategies](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sandeep_Jarugula_enhancing_cybersecurity_multi) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

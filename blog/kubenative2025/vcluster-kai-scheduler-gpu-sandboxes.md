@@ -45,3 +45,5 @@ Platform engineers and SREs running shared GPU clusters for ML, research and inf
 ## Watch the talk
 
 [Instant KAI Sandboxes with vCluster: Multi-Tenant, Multi-Scheduler GPU Sharing](https://www.conf42.com/Kube_Native_2025_Piotr_Zaniewski_sandboxes_gpu_multitenant) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

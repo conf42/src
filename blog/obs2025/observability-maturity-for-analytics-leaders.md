@@ -47,3 +47,5 @@ Analytics and engineering leaders who need a framework to explain observability 
 ## Watch the talk
 
 [Mastering Observability in Distributed Systems: Tools, Techniques, and Lessons Learned](https://www.conf42.com/Observability_2025_Raghavender_Puchhakayala_tools_mastering_techniques) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

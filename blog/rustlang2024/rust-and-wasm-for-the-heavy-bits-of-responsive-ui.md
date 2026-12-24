@@ -46,3 +46,5 @@ Front-end developers who write mostly JavaScript and want a map of where Rust an
 ## Watch the talk
 
 [Building Adaptive Web Components with Rust: Responsive Design for Multi-Device Environments](https://www.conf42.com/Rustlang_2024_Nitish_Mehrotra_web_adaptive_components_design) at Conf42 Rustlang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

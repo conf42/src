@@ -56,3 +56,5 @@ Data engineers and architects at payers or health-tech vendors, and anyone asked
 ## Watch the talk
 
 [Generative AI for Claims and Fraud: Reshaping Healthcare Insurance Workflows](https://www.conf42.com/JavaScript_2025_Amala_Arul_Malar_Umakanth_clamis_fraud_healthcare) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

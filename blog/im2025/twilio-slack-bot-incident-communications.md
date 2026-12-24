@@ -47,3 +47,5 @@ Incident commanders, support leads and anyone who has typed "any update?" into a
 ## Watch the talk
 
 [AI for Incident Management](https://www.conf42.com/Incident_Management_2025_Gandhi_Mathi_Nathan_Kumar_ai_automation_resilience) at Conf42 Incident Management 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

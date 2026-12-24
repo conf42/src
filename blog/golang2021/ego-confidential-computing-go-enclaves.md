@@ -56,3 +56,5 @@ Go developers handling sensitive data in the cloud, and platform engineers wonde
 ## Watch the talk
 
 [Confidential computing with Go](https://www.conf42.com/Golang_2021_Moritz_Eckert_confidential_computing_Intel_SGX_security_cloud_native) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

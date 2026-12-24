@@ -47,3 +47,5 @@ Bootcamp graduates and anyone in their first months on a team, plus the leads wh
 ## Watch the talk
 
 [Five Tips for Success: How To Thrive At Your First Dev Job](https://www.conf42.com/JavaScript_2021_Riaz_Virani_Five_Tips_for_Success) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

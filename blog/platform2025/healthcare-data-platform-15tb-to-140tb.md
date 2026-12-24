@@ -56,3 +56,5 @@ Data platform engineers in regulated industries, and platform teams whose custom
 ## Watch the talk
 
 [Platform Engineering at Scale: Building Cloud-Native Data Infrastructure for 140TB Monthly Healthcare Analytics](https://www.conf42.com/Platform_Engineering_2025_Ritesh_Kumar_Sinha_monthly_analytics_healthcare) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

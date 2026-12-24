@@ -51,3 +51,5 @@ Engineering managers, team leads and platform teams who suspect their real bottl
 ## Watch the talk
 
 [Flow Engineering - Boost velocity, quality and happiness through your entire value stream](https://www.conf42.com/DevSecOps_2022_Steve_Pereira_flow_engineering_boost_velocity_quality_happiness_value_stream) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

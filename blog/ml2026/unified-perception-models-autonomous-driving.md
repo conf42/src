@@ -47,3 +47,5 @@ ML engineers in robotics, autonomy or any multi-sensor system who are weighing a
 ## Watch the talk
 
 [Towards Unified Perception: End-to-End Scene Understanding Models for Autonomous Driving](https://www.conf42.com/Machine_Learning_2026_Sowmiya_Narayanan_Govindaraj_risk_modeling_assessment) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

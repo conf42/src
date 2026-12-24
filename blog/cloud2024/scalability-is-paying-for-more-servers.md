@@ -57,3 +57,5 @@ Developers and new architects on AWS who want a clear vocabulary for scaling con
 ## Watch the talk
 
 [Scalability and Cloud Native Architecture on AWS](https://www.conf42.com/Cloud_Native_2024_Gaurav_Raje_scalability_cloud_native) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

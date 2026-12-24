@@ -55,3 +55,5 @@ Teams starting to roll out Copilot-style tools who want a checklist of benefits,
 ## Watch the talk
 
 [Enhancing IoT Development with AI-Powered Tools: Revolutionizing Productivity and Innovation](https://www.conf42.com/Internet_of_Things_IoT_2024_Kartheek_Medhavi_Penagamuri_Shriram_ai_development) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

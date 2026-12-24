@@ -61,3 +61,5 @@ Platform and infrastructure engineers who just inherited "the AI knowledge base"
 ## Watch the talk
 
 [Building Production-Ready RAG Systems: Platform Engineering Strategies for Enterprise Knowledge Infrastructure](https://www.conf42.com/Platform_Engineering_2025_Srinivas_Chennupati_knowledge_rag_strategies) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

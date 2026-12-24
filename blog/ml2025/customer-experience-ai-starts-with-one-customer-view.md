@@ -53,3 +53,5 @@ Analytics and CX leaders planning an AI programme, and data engineers who need t
 ## Watch the talk
 
 [From Insights to Impact: Revolutionizing Customer Experience Through AI & Data Analytics](https://www.conf42.com/Machine_Learning_2025_Mohan_Krishna_Mannava_insights_impact_ux) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

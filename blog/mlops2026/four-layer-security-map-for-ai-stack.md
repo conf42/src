@@ -51,3 +51,5 @@ ML engineers and platform teams taking an LLM feature from notebook to customers
 ## Watch the talk
 
 [Securing the AI Stack: From Models to Agents to Infrastructure](https://www.conf42.com/MLOps_2026_Kriti_Faujdar_securing_agents_infrastructure) at Conf42 MLOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

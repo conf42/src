@@ -49,3 +49,5 @@ Engineering managers whose dashboards show more PRs and the same releases, and p
 ## Watch the talk
 
 [Beyond AI Coding: The New Bottlenecks of Software Delivery](https://www.conf42.com/Platform_Engineering_2026_Lucas_Mateus_Mazei_Sobrinho_delivery_bottlenecks_coding) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

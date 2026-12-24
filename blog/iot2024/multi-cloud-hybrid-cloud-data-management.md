@@ -59,3 +59,5 @@ Engineers and managers about to move from a single cloud to a multi-cloud or hyb
 ## Watch the talk
 
 [Optimizing IoT Data Management: Harnessing Cloud Database Systems for Scalability, Cost-Efficiency, and Security](https://www.conf42.com/Internet_of_Things_IoT_2024_Prashanth_Reddy_Kora_cloud_database) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

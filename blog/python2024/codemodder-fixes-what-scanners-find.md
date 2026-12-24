@@ -55,3 +55,5 @@ Python developers with a pile of unresolved scanner findings, AppSec engineers t
 ## Watch the talk
 
 [Writing Python Codemods for Fun and Profit](https://www.conf42.com/Python_2024_Dan_DAvella_writing_python_codemods_fun_profit) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

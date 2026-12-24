@@ -51,3 +51,5 @@ Team leads and engineering managers who want a starting plan for DevSecOps witho
 ## Watch the talk
 
 [Why Put Sec in DevOps – and How](https://www.conf42.com/DevOps_2023_Greta_Jocyte_put_sec_in_devops) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

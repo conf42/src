@@ -47,3 +47,5 @@ Frontend leads who keep getting burned by unannounced backend changes, and teams
 ## Watch the talk
 
 [The changing API problem](https://www.conf42.com/JavaScript_2022_Julio_Cesar_Abalde_Reyes_changing_api_problem) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

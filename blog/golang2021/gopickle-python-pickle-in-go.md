@@ -53,3 +53,5 @@ Go developers who inherit pickle files from a data science team, anyone serving 
 ## Watch the talk
 
 [Deserializing Python objects in Go with GoPickle](https://www.conf42.com/Golang_2021_Marco_Nicola_deserializing_python_objects_with_GoPickle) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

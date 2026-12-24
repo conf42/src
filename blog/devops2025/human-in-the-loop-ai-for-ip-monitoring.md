@@ -53,3 +53,5 @@ Anyone running ML classification where mistakes are expensive: trust and safety,
 ## Watch the talk
 
 [Optimizing Real-Time IP Monitoring with Human-Assisted AI: Transforming DevOps for Precision and Scalability](https://www.conf42.com/DevOps_2025_Hemang_Shah_ai_monitoring_devops) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Front-end and full-stack developers who have never written a load test and would
 ## Watch the talk
 
 [Maximise optimisation with load testing via Gatling](https://www.conf42.com/JavaScript_2024_Samir_Akarioh_61_loadtesting_optimization_gatling) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

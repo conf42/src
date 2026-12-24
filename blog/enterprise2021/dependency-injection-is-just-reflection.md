@@ -57,3 +57,5 @@ Java developers who use Spring or CDI daily and want to know what happens under 
 ## Watch the talk
 
 [Let's build our own Dependency Injection framework!](https://www.conf42.com/Enterprise_Software_2021_Mark_Hendriks_dependency_injection_framework) at Conf42 Enterprise Software 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

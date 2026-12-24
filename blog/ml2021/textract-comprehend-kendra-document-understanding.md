@@ -76,3 +76,5 @@ Developers handed a pile of PDFs and a deadline, and architects in healthcare or
 ## Watch the talk
 
 [Empower your business use cases by getting insights from text](https://www.conf42.com/Machine_Learning_2021_Matteo_Gabrielli_Empower_business_insights_text) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

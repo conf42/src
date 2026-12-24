@@ -49,3 +49,5 @@ Platform engineers who have been asked to move Kafka off VMs and onto a shared c
 ## Watch the talk
 
 [Scaling Kafka on Kubernetes: Cloud-Native Streaming for 100,000+ Messages Per Second](https://www.conf42.com/Kube_Native_2025_Shalini_Katyayani_Koney_kafka_streaming_scalable) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -52,3 +52,5 @@ ML engineers who build datasets or evaluation suites, product teams shipping cap
 ## Watch the talk
 
 [AI and Disability: Inclusion or Exclusion?](https://www.conf42.com/Machine_Learning_2024_Emmanuelle_Aboaf_Thanh_Lan_Doublier_ai_inclusion_exclusion) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

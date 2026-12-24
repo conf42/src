@@ -55,3 +55,5 @@ Go developers who have found a real hot path and want a disciplined way to work 
 ## Watch the talk
 
 [Squeezing a go function](https://www.conf42.com/Golang_2023_Jesus_Espino_squeezing_function) at Conf42 Golang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

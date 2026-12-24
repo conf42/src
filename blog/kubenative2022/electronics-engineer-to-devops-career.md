@@ -53,3 +53,5 @@ People in another engineering discipline, or fresh graduates, wondering whether 
 ## Watch the talk
 
 [How Did I Become Devops Engineer!](https://www.conf42.com/Kube_Native_2022_Megha_Kadur_become_devops_engineer) at Conf42 Kube Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

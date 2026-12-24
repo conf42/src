@@ -65,3 +65,5 @@ Go developers maintaining a fleet of services that always ship together, and any
 ## Watch the talk
 
 [Modern Development of Distributed Applications With Service Weaver](https://www.conf42.com/Cloud_Native_2023_Robert_Grandl_modern_development_distributed_service_weaver) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -62,3 +62,5 @@ Anyone building internal tools that depend on voluntary participation, from inci
 ## Watch the talk
 
 [Integrating Gamification Into Daily Plant Practices](https://www.conf42.com/Cloud_Native_2024_Ruslan_Zaripov_integrating_gamification_practices) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

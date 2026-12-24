@@ -54,3 +54,5 @@ Teams running Ingress with a pile of annotations and wondering what a migration 
 ## Watch the talk
 
 [Bye Kubernetes Ingress, Long Life to Gateway API](https://www.conf42.com/DevOps_2024_Yuri_Bacciarini_kubernetes_ingress_gateway_api) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

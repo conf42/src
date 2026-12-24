@@ -59,3 +59,5 @@ Backend developers who own their schema and ORM code, and platform engineers dec
 ## Watch the talk
 
 [Effective Observability in PostgreSQL, MySQL, and Other SQL Databases](https://www.conf42.com/DevOps_2024_Adam_Furmanek_observability_postgresql_mysql) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -60,3 +60,5 @@ Kong makes Kong Gateway, an open-source API gateway with plugins for authenticat
 ## Watch the talk
 
 [Elevating Excellence of Kong Gateway: Performance Enhancement and Best Practices](https://www.conf42.com/DevOps_2024_Wenchao_Xiang_kong_gateway_performance_enhancement) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

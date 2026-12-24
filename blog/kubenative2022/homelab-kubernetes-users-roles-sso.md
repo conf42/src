@@ -53,3 +53,5 @@ Anyone with a home or team cluster where every kubeconfig is cluster-admin. The 
 ## Watch the talk
 
 [It's My Homelab, Why Would I Want SSO?](https://www.conf42.com/Kube_Native_2022_Matt_Williams_homelab_sso) at Conf42 Kube Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

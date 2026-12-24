@@ -48,3 +48,5 @@ Related Conf42 talks: [How to build your own green observability pipeline](https
 ## Watch the talk
 
 [Building Real-Time Data Visibility Across Salesforce Integrations](https://www.conf42.com/Observability_2026_Ravi_Chandra_Chinta_salesforce_integrations_realtime) at Conf42 Observability 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

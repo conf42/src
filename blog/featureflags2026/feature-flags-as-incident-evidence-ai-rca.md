@@ -63,3 +63,5 @@ SREs and platform engineers wiring AI assistants into incident response, and tea
 ## Watch the talk
 
 [Feature Flags as Incident Evidence: Safer AI-Assisted RCA Workflows](https://www.conf42.com/Feature_Flags_2026_Ishan_Shah_flags_incident_rca) at Conf42 Feature Flags 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

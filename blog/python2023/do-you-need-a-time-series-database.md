@@ -59,3 +59,5 @@ InfluxData, founded in 2013 by CTO Paul Dix, makes InfluxDB and the open-source 
 ## Watch the talk
 
 [Time series database: Should I use one in my application architecture?](https://www.conf42.com/Python_2023_Anais_DotisGeorgiou_time_series_database_application_architecture) at Conf42 Python 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

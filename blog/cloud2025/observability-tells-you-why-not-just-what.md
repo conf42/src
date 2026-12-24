@@ -55,3 +55,5 @@ Developers and new SREs who want the vocabulary and a sensible order of operatio
 ## Watch the talk
 
 [Building Observability into Cloud-Native Applications](https://www.conf42.com/Cloud_Native_2025_Muhammad_Ahmad_Saeed_observability_application_visibility) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

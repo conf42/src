@@ -45,3 +45,5 @@ People teaching Go, or onboarding a team onto it, and anyone who learned Rust th
 ## Watch the talk
 
 [golings - a tool for beginners learning golang](https://www.conf42.com/Golang_2023_Mauricio_Antunes_golings_tool_beginners_learning) at Conf42 Golang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

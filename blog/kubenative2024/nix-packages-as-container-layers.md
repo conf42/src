@@ -55,3 +55,5 @@ Platform and Kubernetes engineers tired of "works on my machine", and anyone cur
 ## Watch the talk
 
 [Cloud Native Nix!](https://www.conf42.com/Kube_Native_2024_Leigh_Capili_cloud_native_nix_development) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

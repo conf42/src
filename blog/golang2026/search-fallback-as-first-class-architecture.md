@@ -52,3 +52,5 @@ Engineers who own search, recommendations or any fan-out read path in Go will ge
 ## Watch the talk
 
 [Designing Resilient Self-Service Search in Go: From Failure Modes to Intelligent Fallback Architectures](https://www.conf42.com/Golang_2026_Hima_Bindu_Yanala_designing_resilient_self) at Conf42 Golang 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Related Conf42 talks:
 ## Watch the talk
 
 [CyberSecurity is too general: Why we need Security Domains](https://www.conf42.com/DevSecOps_2023_Michal_Davidson_cybersecurity_security_domains) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

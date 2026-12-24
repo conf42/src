@@ -51,3 +51,5 @@ Architects dealing with data that can't or shouldn't all go to one public cloud:
 ## Watch the talk
 
 [Have your head in the clouds while keeping your feet firmly on the ground](https://www.conf42.com/DevOps_2023_Radoslaw_Piliszek_head_in_the_clouds_feet_firmly_on_the_ground) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

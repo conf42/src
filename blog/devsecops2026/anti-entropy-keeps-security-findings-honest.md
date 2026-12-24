@@ -49,3 +49,5 @@ Platform architects and security engineers who own a findings pipeline, and anyo
 ## Watch the talk
 
 [Anti-Entropy Mechanisms for Single-Digit Minute Latency in Cloud-Scale Security Platforms](https://www.conf42.com/DevSecOps_2026_Rahul_Kizhakkepachilamakol_distributedsystems_vulnerabilities_latency) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

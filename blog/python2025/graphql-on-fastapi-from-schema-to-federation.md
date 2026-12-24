@@ -47,3 +47,5 @@ Python backend developers weighing GraphQL for a new service, and REST teams tir
 ## Watch the talk
 
 [Building GraphQL Microservices Using FastAPI](https://www.conf42.com/Python_2025_Aby_M_Joseph_Jayalekshmi_K_S_graphql_microservices_fastapi) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

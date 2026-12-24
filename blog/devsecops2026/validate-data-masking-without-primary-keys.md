@@ -55,3 +55,5 @@ This is a hands-on talk with SQL-level examples. Test data managers, QA leads an
 ## Watch the talk
 
 [Trust but Verify: Catching Data Masking Failures Before Test Data Ships  Talk Type or Format:](https://www.conf42.com/DevSecOps_2026_Siyuan_Feng_datamasking_testdata_validation) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

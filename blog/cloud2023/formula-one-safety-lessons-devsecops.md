@@ -57,3 +57,5 @@ Engineers making the case for DevSecOps to a team that thinks security slows the
 ## Watch the talk
 
 [Move fast, build things… Safely!](https://www.conf42.com/Cloud_Native_2023_Mohammed_Aboullaite_move_fast_build_things) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

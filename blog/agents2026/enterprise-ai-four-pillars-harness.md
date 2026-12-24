@@ -70,3 +70,5 @@ Harness covers the delivery side of software, from CI and CD pipelines to testin
 ## Watch the talk
 
 [AI Demos Are Easy. Enterprise AI Is Not](https://www.conf42.com/AI_Agents_2026_Shubham_Jindal_ai_demo_enterprise) at Conf42 AI Agents 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

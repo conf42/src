@@ -53,3 +53,5 @@ Architects deciding whether to adopt OpenTelemetry, and teams halfway through an
 ## Watch the talk
 
 [OpenTelemetry or OpenTeleMessy? Solving Observability Problems While Creating New Ones](https://www.conf42.com/Observability_2025_Narendra_Reddy_Sanikommu_opentelemetry_messy_problems) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

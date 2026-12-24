@@ -49,3 +49,5 @@ Anyone with an AWS bill that has a serverless line on it. It is dense, practical
 ## Watch the talk
 
 [Money-saving tips for the frugal serverless developer](https://www.conf42.com/DevOps_2025_Yan_Cui_serverless_saving_tips) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

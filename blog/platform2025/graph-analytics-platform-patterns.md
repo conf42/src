@@ -55,3 +55,5 @@ Data and platform engineers evaluating graph databases for fraud, identity, reco
 ## Watch the talk
 
 [Building Real-Time Graph Analytics Platforms: Architectural Patterns for High-Performance Relationship Processing](https://www.conf42.com/Platform_Engineering_2025_Muthuselvam_Chandramohan_relationship_architectural_graph) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

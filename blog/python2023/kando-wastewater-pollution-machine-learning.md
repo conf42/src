@@ -59,3 +59,5 @@ Data scientists working on sensor or IoT time series, especially with scarce lab
 ## Watch the talk
 
 [Data science and machine learning in wastewater intelligence](https://www.conf42.com/Python_2023_Alex_Smolyak_data_science_machine_learning_wastewater_intelligence) at Conf42 Python 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

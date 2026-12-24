@@ -53,3 +53,5 @@ Backend and platform engineers designing tenant placement or planning for zone f
 ## Watch the talk
 
 [Kube-Native Sharding: Multi-Zone Service Architecture for 99.99% Uptime](https://www.conf42.com/Kube_Native_2025_Rahul_Singh_Thakur_sharding_uptime_architecture) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

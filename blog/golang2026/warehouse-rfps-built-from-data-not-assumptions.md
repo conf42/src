@@ -46,3 +46,5 @@ Solution engineers and operations leads at 3PLs are the obvious audience. Softwa
 ## Watch the talk
 
 [Data-Driven Warehouse Design for Scalable, Risk-Resilient 3PL RFPs](https://www.conf42.com/Golang_2026_Vivek_Sander_data_driven_warehouse) at Conf42 Golang 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

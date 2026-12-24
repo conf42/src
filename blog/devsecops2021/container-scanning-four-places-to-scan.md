@@ -56,3 +56,5 @@ Developers and platform engineers adding scanning to an existing Docker and Kube
 ## Watch the talk
 
 [Container Scanning: Run Fast and Stay Safe](https://www.conf42.com/DevSecOps_2021_Rob_Richardson_container_scanning_run_fast_stay_safe) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

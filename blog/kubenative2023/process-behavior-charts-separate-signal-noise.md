@@ -58,3 +58,5 @@ Engineering managers, platform leads and anyone who has been asked to prove a to
 ## Watch the talk
 
 [Metrics that Matter - Moving from Easy to Impactful](https://www.conf42.com/Kube_Native_2023_Joel_Tosi_metrics_matter_easy_impactful) at Conf42 Kube Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

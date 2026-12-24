@@ -53,3 +53,5 @@ Platform leads and engineering managers building a case for investing in AIOps, 
 ## Watch the talk
 
 [Building Autonomous MLOps: Self-Healing Infrastructure and AI-Driven Code Evolution](https://www.conf42.com/MLOps_2025_Mohan_Singh_building_autonomous_mlops) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -54,3 +54,5 @@ Platform and data teams facing an OMS, CRM, claims or similar replacement, and a
 ## Watch the talk
 
 [Platform Migrations Without the Downtime: An Engineering Playbook](https://www.conf42.com/Platform_Engineering_2026_Saikrishna_Ala_migrations_downtime_playbook) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

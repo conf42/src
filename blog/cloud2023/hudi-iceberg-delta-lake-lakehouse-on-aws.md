@@ -61,3 +61,5 @@ Data engineers on AWS deciding on a table format, and anyone who has been asked 
 ## Watch the talk
 
 [Build cloud native open format data lakehouse](https://www.conf42.com/Cloud_Native_2023_Satish_Mane_Rajeev_Jaiiswal_build_open_format_data_lakehouse) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

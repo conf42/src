@@ -49,3 +49,5 @@ Developers and QA engineers who own a service but not the chaos tooling, and SRE
 ## Watch the talk
 
 [Shifting left chaos testing](https://www.conf42.com/Chaos_Engineering_2023_Pablo_Chacin_shifting_left_chaos_testing) at Conf42 Chaos Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

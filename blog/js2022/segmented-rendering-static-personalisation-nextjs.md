@@ -49,3 +49,5 @@ Front-end and full-stack developers on Next.js or any Jamstack setup who run A/B
 ## Watch the talk
 
 [Treat your users right with segmented rendering](https://www.conf42.com/JavaScript_2022_Eric_Burel_segmented_rendering) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

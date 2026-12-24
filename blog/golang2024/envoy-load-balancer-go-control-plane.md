@@ -55,3 +55,5 @@ Platform engineers who need the same edge on several clouds or on-prem, and Go d
 ## Watch the talk
 
 [Developing custom Load Balancer using Envoy](https://www.conf42.com/Golang_2024_Sandeep_Bhat_custom_load_balancer_envoy) at Conf42 Golang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

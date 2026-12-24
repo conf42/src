@@ -44,3 +44,5 @@ Ranking and recommendation engineers, data scientists who own engagement dashboa
 ## Watch the talk
 
 [Precision Metrics Framework: Context-Aware Evaluation for Search and Recommendation Systems](https://www.conf42.com/Python_2025_Aditya_Singh_precision_metrics_framework) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

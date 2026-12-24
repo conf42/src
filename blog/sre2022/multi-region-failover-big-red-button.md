@@ -47,3 +47,5 @@ Cloud and SRE teams running, or about to run, active/active or active/standby on
 ## Watch the talk
 
 [Optimize end user connectivity for multi-region architectures](https://www.conf42.com/Site_Reliability_Engineering_2022_Christian_Elsen_Lerna_Ekmekcioglu_reliable_multiregion_arch) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

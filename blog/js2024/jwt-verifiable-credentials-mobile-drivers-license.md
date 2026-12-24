@@ -51,3 +51,5 @@ Web developers who know JWTs from auth and want the identity-wallet side of the 
 ## Watch the talk
 
 [No Wallet, No Problem: How JSON Web Tokens Define the Future of Mobile Driver's License](https://www.conf42.com/JavaScript_2024_Rizel_Scarlett_56_jsonwebtokens_mobile_security) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

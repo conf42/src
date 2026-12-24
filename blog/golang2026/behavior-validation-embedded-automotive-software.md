@@ -43,3 +43,5 @@ Test and validation engineers in automotive, aerospace, medical or industrial co
 ## Watch the talk
 
 [From Code Correctness to Behavior Validation: Detecting Defects Early in Embedded Automotive Software](https://www.conf42.com/Golang_2026_Sana_Fatima_from_code_correctness) at Conf42 Golang 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -58,3 +58,5 @@ Node.js and data engineers handling user data in regulated sectors, and anyone w
 ## Watch the talk
 
 [Privacy by Design for JavaScript Data Systems: Building Secure and Compliant Architectures](https://www.conf42.com/JavaScript_2025_Vivekananda_Chittireddy_privacy_design_building) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

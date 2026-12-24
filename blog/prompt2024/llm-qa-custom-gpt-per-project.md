@@ -50,3 +50,5 @@ QA and test automation engineers who use ChatGPT ad hoc and want a more repeatab
 ## Watch the talk
 
 [Prompt Engineering for Test Automation: Enhancing AI-Driven Quality Assurance](https://www.conf42.com/Prompt_Engineering_2024_Ludovico_Besana_promptengineering_automation_quality) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -52,3 +52,5 @@ Analysts and BI developers who present to executives, and teams evaluating Oracl
 ## Watch the talk
 
 [The Art of Data Story Telling, Powered by Oracle Analytics](https://www.conf42.com/Machine_Learning_2024_Ambili_T_art_data_story) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

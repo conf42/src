@@ -57,3 +57,5 @@ Engineers who have just landed on an Oracle EBS team and need the vocabulary, or
 ## Watch the talk
 
 [Unveiling Oracle RICE: A Comprehensive Guide to Optimizing Reports, Interfaces, Conversions, and Extensions](https://www.conf42.com/Platform_Engineering_2024_Harikrishna_Reddy_oracle_rice_optimization) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

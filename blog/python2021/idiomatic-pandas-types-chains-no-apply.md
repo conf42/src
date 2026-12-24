@@ -63,3 +63,5 @@ MetaSnake, Matt's company, does corporate training and consulting in Python and 
 ## Watch the talk
 
 [Idiomatic Pandas](https://www.conf42.com/Python_2021_Matt_Harrison_Idiomatic_Pandas) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

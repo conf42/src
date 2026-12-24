@@ -57,3 +57,5 @@ Kubernetes operators who installed Istio for traffic management and never turned
 ## Watch the talk
 
 [Securing Kubernetes Workloads with Istio Service Mesh](https://www.conf42.com/DevSecOps_2023_Gufran_Mirza_securing_kubernetes_istio_service_mesh) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

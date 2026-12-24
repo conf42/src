@@ -47,3 +47,5 @@ Windows developers and consultants who need containers without a licence convers
 ## Watch the talk
 
 [Docker and Devcontainers on Windows Without Docker Desktop](https://www.conf42.com/Python_2025_Justin_Dearing_docker_windows_devcontainers) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

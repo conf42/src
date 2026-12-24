@@ -57,3 +57,5 @@ Engineers moving from a first Terraform project to a shared one, and team leads 
 ## Watch the talk
 
 [Lessons Learned from Writing Thousands of Lines of IaC](https://www.conf42.com/DevSecOps_2021_Eran_Bibi_Writing_Thousands_of_Lines_of_IaC) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

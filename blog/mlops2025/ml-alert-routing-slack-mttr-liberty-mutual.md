@@ -56,3 +56,5 @@ SRE and platform teams drowning in alerts, and ML engineers looking for an appli
 ## Watch the talk
 
 [Intelligent Error Response: How ML-Driven Slack Integration Cut MTTR by 88.5% Across 17 Enterprise Systems](https://www.conf42.com/MLOps_2025_Sreelatha_Pasuparthi_intelligent_error_response) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

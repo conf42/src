@@ -64,3 +64,5 @@ HUMAN works on defending against bots and threat actors, the moving-target world
 ## Watch the talk
 
 [Create a learning culture](https://www.conf42.com/Incident_Management_2022_Amir_Shaked_create_learning_culture) at Conf42 Incident Management 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

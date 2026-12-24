@@ -55,3 +55,5 @@ Frontend engineers and product teams in e-commerce, and anyone who has to argue 
 ## Watch the talk
 
 [Leveraging Modern Web APIs for Secure and Transparent UI/UX Enhancements](https://www.conf42.com/DevSecOps_2024_Karthik_Vallamsetla_web_api_uiux) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Anyone who wants the entanglement story told with history and humour, and leader
 ## Watch the talk
 
 [Entanglement and a Quantum Computing Future](https://www.conf42.com/Quantum_Computing_2024_Rich_Niemiec_quantum_entanglement_future) at Conf42 Quantum Computing 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

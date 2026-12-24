@@ -46,3 +46,5 @@ Product people and engineers in edtech or internal training platforms who want a
 ## Watch the talk
 
 [Prompt Engineering in Reinforcement Learning: AI-Driven Assessments for Continuous Learning and Skill Development](https://www.conf42.com/Prompt_Engineering_2024_Vijay_Valaboju_learning_promptengineering_ai) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

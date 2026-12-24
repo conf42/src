@@ -49,3 +49,5 @@ Engineers moving into payments or banking infrastructure, and teams preparing fo
 ## Watch the talk
 
 [Zero Downtime, Zero Excuses: Scaling Fintech Infrastructure That Never Blinks](https://www.conf42.com/Golang_2025_Srinivas_Reddy_Mosali_fintech_infrastructure_scaling) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

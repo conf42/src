@@ -49,3 +49,5 @@ Architects and FinOps practitioners who need to add a sustainability dimension t
 ## Watch the talk
 
 [Energy-Efficient and Cost-Optimized Serverless Computing: Strategies, Challenges, and Future Directions](https://www.conf42.com/Cloud_Native_2025_Neetu_Gangwani_costoptimized_serverless) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

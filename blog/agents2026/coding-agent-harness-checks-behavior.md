@@ -53,3 +53,5 @@ Anyone merging agent-written code at volume, and especially anyone whose quality
 ## Watch the talk
 
 [The Harness Decides What to Trust: Running AI Coding Loops Without Shipping Fiction](https://www.conf42.com/AI_Agents_2026_Ruben_Marcus_Luz_Paschoarelli_coding_harness_evidence) at Conf42 AI Agents 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

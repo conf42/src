@@ -54,3 +54,5 @@ Tech leads and architects about to start a new system, and teams arguing about w
 ## Watch the talk
 
 [Choosing the Right Architecture: Microservices vs. Monolith for Scalability and Efficiency](https://www.conf42.com/Machine_Learning_2025_Asif_Mehboob_monolith_architecture_scalability) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

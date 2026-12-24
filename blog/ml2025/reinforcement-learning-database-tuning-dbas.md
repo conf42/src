@@ -47,3 +47,5 @@ DBAs who wonder whether AI tuning is a threat or a tool (it's pitched as a tool)
 ## Watch the talk
 
 [Leveraging AI-Powered Predictive Analytics to Optimize Enterprise Database Performance](https://www.conf42.com/Machine_Learning_2025_Solomon_Chigurupati_analytics_database_performance) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

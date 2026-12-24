@@ -50,3 +50,5 @@ Infrastructure and storage engineers planning a hybrid estate, and anyone who ha
 ## Watch the talk
 
 [Optimizing Hybrid Object Storage for Scalability, Performance, and Cost Across Environments](https://www.conf42.com/Golang_2025_Venkatachala_Nivas_Chainuru_storage_scalability_performance) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

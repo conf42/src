@@ -57,3 +57,5 @@ Go developers who have written a `main.go` with two flags and want to know what 
 ## Watch the talk
 
 [Building CLI apps using Go](https://www.conf42.com/Golang_2023_Abhisek_Pattnaik_building_cli_apps) at Conf42 Golang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

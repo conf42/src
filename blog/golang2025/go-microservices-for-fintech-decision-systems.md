@@ -44,3 +44,5 @@ Engineers new to FinTech who want a checklist of what a financial platform has t
 ## Watch the talk
 
 [Scaling Financial Decision Systems with Go: Building High-Performance FinTech Infrastructure in the Cloud](https://www.conf42.com/Golang_2025_Deepu_Komati_fintech_cloud_infrastructure) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

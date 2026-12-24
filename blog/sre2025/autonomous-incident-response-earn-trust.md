@@ -51,3 +51,5 @@ SRE leads being pitched an AIOps product and wanting a sane adoption plan, and p
 ## Watch the talk
 
 [From Alerts to Action: Building SRE-Focused AI-Powered Autonomous Incident Response Systems at Scale](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Smita_Verma_alerts_action_building) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

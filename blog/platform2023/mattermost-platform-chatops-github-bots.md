@@ -53,3 +53,5 @@ Platform teams designing self-service before they buy a portal, and anyone with 
 ## Watch the talk
 
 [Building a Platform with self-serve powers using ChatOps and Github Bots](https://www.conf42.com/Platform_Engineering_2023_Spiros_Economakis_building_a_platform_with_selfserve_powers_using_chatops_) at Conf42 Platform Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

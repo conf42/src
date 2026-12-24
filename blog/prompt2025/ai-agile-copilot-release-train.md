@@ -49,3 +49,5 @@ Release train engineers, Scrum Masters and delivery leads who want a structured 
 ## Watch the talk
 
 [AI as Your Agile Copilot: Predictable, Risk-Aware, and Human-Centric Delivery in the Age of Prompt Engineering](https://www.conf42.com/Prompt_Engineering_2025_Hema_Yalamancheli_agile_delivery_prompt) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

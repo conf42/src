@@ -50,3 +50,5 @@ Anyone who lives in a terminal and has copy-pasted an instance id from one comma
 ## Watch the talk
 
 [Unix shell - We can do better now](https://www.conf42.com/Chaos_Engineering_2024_Ilya_Sher_unix_shell) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

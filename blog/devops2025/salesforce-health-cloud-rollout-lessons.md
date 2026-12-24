@@ -45,3 +45,5 @@ Engineers and leads at healthcare organisations evaluating or running a CRM roll
 ## Watch the talk
 
 [DevOps Excellence in Healthcare: Orchestrating a Large-Scale CRM Implementation that Slashed Response Times by 83%](https://www.conf42.com/DevOps_2025_Anirudh_Peri_healthcare_crm_devops) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

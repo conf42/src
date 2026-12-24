@@ -55,3 +55,5 @@ Builders and aspiring founders using AI app builders who want a repeatable proce
 ## Watch the talk
 
 [From Prompt to Product: How I Used AI to Design, Build, Integrate, and Launch Real Apps](https://www.conf42.com/Prompt_Engineering_2026_LaShawnda_Rodgers_product_apps_launch) at Conf42 Prompt Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

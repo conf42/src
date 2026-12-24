@@ -50,3 +50,5 @@ Platform and development team leads who want a one-stop checklist to compare aga
 ## Watch the talk
 
 [Beyond the Code: Building Cyber-Awareness in Platform Development Teams](https://www.conf42.com/Platform_Engineering_2024_Victor_Onyenagubom_cyberawareness_development_teams) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

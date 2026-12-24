@@ -47,3 +47,5 @@ Builders interested in agents that act on real-world feedback, quantified-self t
 ## Watch the talk
 
 [From Health Data to Action: Building AI Agents That Observe, Reason, and Intervene](https://www.conf42.com/AI_Agents_2026_Nick_Rezaee_health_wearables_intervene) at Conf42 AI Agents 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

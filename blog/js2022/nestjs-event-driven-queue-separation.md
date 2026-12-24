@@ -47,3 +47,5 @@ Node.js developers new to NestJS who want to see queues and brokers wired up in 
 ## Watch the talk
 
 [Scalable event-driven applications with NestJS](https://www.conf42.com/JavaScript_2022_Dmitry_Khorev_scalable_eventdriven_applications_nestjs) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

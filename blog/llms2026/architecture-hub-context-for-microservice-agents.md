@@ -55,3 +55,5 @@ Teams with dozens or hundreds of services who want agents to help beyond a singl
 ## Watch the talk
 
 [Beyond the Context Window: Building a "Mental Model" for Your AI Agents](https://www.conf42.com/Large_Language_Models_LLMs_2026_Lior_Schejter_context_agents_reasoning) at Conf42 Large Language Models (LLMs) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

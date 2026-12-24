@@ -59,3 +59,5 @@ Another Rust talk with the same adopt-it-piece-by-piece spirit is [Karan Khanna'
 ## Watch the talk
 
 [Go Containerless on Kubernetes with WebAssembly and Rust](https://www.conf42.com/Rustlang_2024_Deepu_K_Sasidharan_kubernetes_containerless_webassembly) at Conf42 Rustlang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

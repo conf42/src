@@ -51,3 +51,5 @@ Engineers and architects new to streaming who are about to feed live data to mod
 ## Watch the talk
 
 [Optimizing AI Workflows with Kafka, Secure Proxies, and Modern Architectures in Prompt Engineering](https://www.conf42.com/Prompt_Engineering_2024_SreenivasaRao_Jagarlamudi_ai_workflows_kafka) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

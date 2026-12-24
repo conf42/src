@@ -54,3 +54,5 @@ Small platform teams adopting Argo CD and Kustomize on a deadline, and nonprofit
 ## Watch the talk
 
 [Utilizing ArgoCD & Kubernetes to provide and expand Suicide Prevention and Crisis Intervention Services for LGBTQ+ Youth](https://www.conf42.com/Kube_Native_2024_Paul_Pham_Jesus_Alfredo_Pizana_Espinosa_argocd_kubernetes_crisis_intervention) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -48,3 +48,5 @@ Engineers and data scientists supporting logistics, retail or manufacturing oper
 ## Watch the talk
 
 [AI-Powered Incident Prevention: Supply Chain Monitoring & Automated Response](https://www.conf42.com/Incident_Management_2025_Krishna_Chaitanya_Yarlagadda_supplychain_automation_prevention) at Conf42 Incident Management 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ Python developers in their first couple of years, and reviewers who want numbers
 ## Watch the talk
 
 [Python - best practices](https://www.conf42.com/Python_2021_Ranjan_Mohan_performance_best_practices_pep) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

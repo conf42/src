@@ -49,3 +49,5 @@ Platform and SRE teams onboarding juniors to on-call, anyone running managed Kub
 ## Watch the talk
 
 [Give Your managed kubernetes Troubleshooting Skills a Superpower with AI and K8sGPT](https://www.conf42.com/DevOps_2025_Kosseila_Haddalene_kubernetes_ai_troubleshooting) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

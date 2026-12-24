@@ -54,3 +54,5 @@ Product owners and managers building a personalisation roadmap, and engineers wh
 ## Watch the talk
 
 [AI-Powered Personalization: Crafting Hyper-Relevant User Experiences](https://www.conf42.com/Prompt_Engineering_2024_Olanrewaju_Oyedele_personalization_ai_userexperience) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

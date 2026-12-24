@@ -51,3 +51,5 @@ Teams on AWS new to chaos engineering, architects who want the Well-Architected 
 ## Watch the talk
 
 [Building Resilience through Chaos Engineering](https://www.conf42.com/Chaos_Engineering_2023_Shirisha_Vivekanand_building_resilience) at Conf42 Chaos Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

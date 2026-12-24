@@ -45,3 +45,5 @@ Engineers new to chaos engineering on AWS, or anyone who needs a short internal 
 ## Watch the talk
 
 [Resilient and well-architected apps with chaos engineering](https://www.conf42.com/Chaos_Engineering_2024_Kiranpreet_Chawla_resilient_apps) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

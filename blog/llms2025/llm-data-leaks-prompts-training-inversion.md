@@ -51,3 +51,5 @@ Security, platform and compliance people writing their company's first LLM usage
 ## Watch the talk
 
 [LLMs Without Leaks: Keep Your Code, Data & IP Where They Belong](https://www.conf42.com/Large_Language_Models_LLMs_2025_Balaji_Thadagam_Kandavel_code_data_security) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

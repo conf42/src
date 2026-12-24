@@ -57,3 +57,5 @@ Software engineers starting on hardware, product people who need to read an IoT 
 ## Watch the talk
 
 [Communication Protocols for IoT Systems](https://www.conf42.com/Internet_of_Things_IoT_2023_Samarth_Gupta_communication_protocols) at Conf42 Internet of Things (IoT) 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -62,3 +62,5 @@ Platform and database engineers with a growing Postgres or MySQL fleet who want 
 ## Watch the talk
 
 [Create the distributed database on Kubernetes leveraging your existing monolithic database](https://www.conf42.com/Golang_2023_Trista_Pan_distributed_database_kubernetes_leveraging_monolithic_database) at Conf42 Golang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

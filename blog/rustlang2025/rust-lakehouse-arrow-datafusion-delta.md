@@ -54,3 +54,5 @@ Data platform engineers and architects deciding where Rust belongs in their stac
 ## Watch the talk
 
 [Rust-Powered Data Lakes: Building High-Performance Infrastructure for the Modern Lakehouse Era](https://www.conf42.com/Rustlang_2025_Rahul_Joshi_memory_rust_tech) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

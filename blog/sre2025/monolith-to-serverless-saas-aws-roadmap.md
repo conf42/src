@@ -51,3 +51,5 @@ Teams scoping a serverless migration for a SaaS product on AWS, and engineers wh
 ## Watch the talk
 
 [Transforming SaaS with Serverless Architectures: A Data-Driven Approach to Migrating from Monoliths to AWS Cloud Microservices](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srikar_Kompella_transforming_saas_serverless) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

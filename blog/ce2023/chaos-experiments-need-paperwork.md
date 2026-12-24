@@ -50,3 +50,5 @@ Teams about to run their first game day in production, SRE leads who want a chec
 ## Watch the talk
 
 [Why Chaos Engineering Documents Matter?](https://www.conf42.com/Chaos_Engineering_2023_Yury_Nino_documents_matter) at Conf42 Chaos Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

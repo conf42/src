@@ -47,3 +47,5 @@ Anyone who has ever copied dotfiles between machines by hand, or who keeps a dot
 ## Watch the talk
 
 [chezmoi: Manage your dotfiles across multiple machines, securely](https://www.conf42.com/Open_Source_Showcase_2020_Tom_Payne_chezmoi_dotfiles_manager) at Conf42 Open Source Showcase 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

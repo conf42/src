@@ -59,3 +59,5 @@ Data scientists shipping their first customer-facing model, and engineers inheri
 ## Watch the talk
 
 [Balancing speed and accuracy in model development](https://www.conf42.com/Python_2024_Ivan_Popov_speed_accuracy_model_development) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

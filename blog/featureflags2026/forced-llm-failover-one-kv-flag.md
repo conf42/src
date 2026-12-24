@@ -44,3 +44,5 @@ Anyone running an LLM feature with a single provider, and every solo or small-te
 ## Watch the talk
 
 [One flag, no deploy: switching diagnostics and providers at runtime in a one-person production app](https://www.conf42.com/Feature_Flags_2026_Fuad_Laguda_flag_diagnostics_runtime) at Conf42 Feature Flags 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Anyone shipping LLM features to real users at volume, especially if your whole p
 ## Watch the talk
 
 [Scaling AI: Fault-Tolerant GenAI Solutions for Millions](https://www.conf42.com/MLOps_2025_Dennis_Nerush_scaling_ai_fault) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

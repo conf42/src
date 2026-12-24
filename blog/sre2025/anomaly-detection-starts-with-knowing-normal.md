@@ -49,3 +49,5 @@ SREs who keep hearing "AIOps" and want a clear map of the terms before talking t
 ## Watch the talk
 
 [Beyond SLOs: Proactive Failure Prediction Through Anomaly Detection](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Gaurav_Mittal_slos_failute_prediction) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

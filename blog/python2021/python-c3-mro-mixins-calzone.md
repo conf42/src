@@ -63,3 +63,5 @@ MousePaw Media is the company Jason C. McDonald leads as CEO.
 ## Watch the talk
 
 [Whose Method Is It Anyway?](https://www.conf42.com/Python_2021_Jason_C_McDonald_Whose_Method_Is_It_Anyway) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

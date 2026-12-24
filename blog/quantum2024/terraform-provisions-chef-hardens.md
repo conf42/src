@@ -53,3 +53,5 @@ Teams running both cloud and on-prem fleets who are deciding where provisioning 
 ## Watch the talk
 
 [Mastering Cloud Security Automation: A Comprehensive Guide to Terraform and Chef Integration](https://www.conf42.com/Quantum_Computing_2024_Karthik_Jataprole_cloud_security_automation) at Conf42 Quantum Computing 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

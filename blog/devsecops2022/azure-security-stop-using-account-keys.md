@@ -55,3 +55,5 @@ Teams running production on Azure who suspect their basics have gaps, and archit
 ## Watch the talk
 
 [Top 13 best security practices for Azure](https://www.conf42.com/DevSecOps_2022_Radu_Vunvulea_top_13_security_practices_azure) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

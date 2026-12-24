@@ -55,3 +55,5 @@ Product engineers and designers starting on personalisation who want a structure
 ## Watch the talk
 
 [Empowering User Experience with Adaptive User Interfaces in JavaScript: A Data-Driven Transformation](https://www.conf42.com/JavaScript_2024_Abhinav_Chunchu_2_adaptiveinterfaces_datadrivenux) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

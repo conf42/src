@@ -50,3 +50,5 @@ Anyone running ML on a teaching lab machine, a startup's spare workstations or a
 ## Watch the talk
 
 [Affordable ML Platform](https://www.conf42.com/Machine_Learning_2024_Zhiya_Zang_affordable_platform) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

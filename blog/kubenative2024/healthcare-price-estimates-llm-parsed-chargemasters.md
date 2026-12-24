@@ -51,3 +51,5 @@ Engineers working on healthcare data, anyone building LLM-based document extract
 ## Watch the talk
 
 [Revolutionizing U.S. Healthcare with AI-Driven Platforms: A Kube-Native Approach to Cost Transparency and Affordability](https://www.conf42.com/Kube_Native_2024_Deepak_Talasila_ai_platforms_cost_transparency) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

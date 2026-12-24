@@ -55,3 +55,5 @@ Teams with two or more clusters who still deploy by pushing from CI, and OpenShi
 ## Watch the talk
 
 [Taking a step back and leveraging GitOps to wrangle your clusters and projects](https://www.conf42.com/Cloud_Native_2022_JJ_Asghar_leveraging_gitops_wrangle_clusters_projects) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

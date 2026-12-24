@@ -46,3 +46,5 @@ Engineers in media and streaming who want a structured overview of where AI fits
 ## Watch the talk
 
 [AI, Hollywood, and the Metaverse: A Synergistic Future](https://www.conf42.com/Large_Language_Models_LLMs_2025_Rahul_Basu_hollywood_metaverse_future) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

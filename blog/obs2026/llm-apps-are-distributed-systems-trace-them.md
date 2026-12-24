@@ -47,3 +47,5 @@ Backend and platform engineers inheriting an LLM feature who already know OpenTe
 ## Watch the talk
 
 [AI Systems Are Distributed Systems Now](https://www.conf42.com/Observability_2026_Princewill_Kalio_llms_rag_distributedsystems) at Conf42 Observability 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

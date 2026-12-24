@@ -49,3 +49,5 @@ Anyone running a university club, a meetup or an internal guild and looking for 
 ## Watch the talk
 
 [Using Qiskit to create Quantum Games](https://www.conf42.com/Quantum_Computing_2023_Myron_Giannakis_qiskit_to_create_games) at Conf42 Quantum Computing 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

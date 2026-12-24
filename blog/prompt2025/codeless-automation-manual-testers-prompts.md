@@ -52,3 +52,5 @@ QA leads with strong manual testers and a mandate to automate, and engineering m
 ## Watch the talk
 
 [From Manual Testing to Prompt Mastery: How Codeless Automation and AI Prompts Empower Testers in Agile Transformation](https://www.conf42.com/Prompt_Engineering_2025_Balraj_Govindaraj_testing_automation_agile) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

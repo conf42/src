@@ -53,3 +53,5 @@ Platform and SRE engineers running GPU workloads on Kubernetes, especially in sh
 ## Watch the talk
 
 [Beyond Uptime: Revolutionizing Fintech Reliability Through SRE Innovation](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srinivas_Reddy_Mosali_beyond_uptime_revolutionizing) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

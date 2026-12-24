@@ -57,3 +57,5 @@ Platform and backend engineers designing authorization for polyglot microservice
 ## Watch the talk
 
 [Distributed application level RBAC with OPA](https://www.conf42.com/Cloud_Native_2022_Federico_Maggi_distributed_application_rbac_opa) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

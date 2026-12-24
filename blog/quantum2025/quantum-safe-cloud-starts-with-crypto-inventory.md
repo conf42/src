@@ -51,3 +51,5 @@ Security architects and platform leads who need a vocabulary and a plan to bring
 ## Watch the talk
 
 [Preparing for the Impact of Quantum Computing on Cloud Security](https://www.conf42.com/Quantum_Computing_2025_Pavan_Nutalapati_quantum_cloud_security) at Conf42 Quantum Computing 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

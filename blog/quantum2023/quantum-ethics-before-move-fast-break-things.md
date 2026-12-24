@@ -52,3 +52,5 @@ Security architects starting a post-quantum migration plan, engineering leaders 
 ## Watch the talk
 
 [Ethics for Quantum Computing and Artificial Intelligence](https://www.conf42.com/Quantum_Computing_2023_Roberto_Magnani_ethics_artificial_intelligence) at Conf42 Quantum Computing 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

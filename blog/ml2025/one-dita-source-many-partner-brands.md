@@ -45,3 +45,5 @@ Technical writers, docs engineers and anyone building documentation pipelines fo
 ## Watch the talk
 
 [Dynamic Rebranding in DITA: Scaling Content for Co-Branded Experiences](https://www.conf42.com/Machine_Learning_2025_Rakesh_Konda_dynamic_rebranding_dita) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

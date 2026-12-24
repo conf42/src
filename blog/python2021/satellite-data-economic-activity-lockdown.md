@@ -52,3 +52,5 @@ Data scientists curious about geospatial work, economists and analysts looking f
 ## Watch the talk
 
 [Using Open Earth Observations for measuring economic indicators](https://www.conf42.com/Python_2021_Aakash_Gupta_Abha_Porwal__Apsal_K_earth_observations_measuring_economic_indicators) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -54,3 +54,5 @@ Teams early in an event-driven migration, or platform engineers deciding what be
 ## Watch the talk
 
 [Platform Engineering for Resilient Retail Supply Chains with Event-Driven Design](https://www.conf42.com/Platform_Engineering_2026_Nidhin_Jose_retail_supply_event) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

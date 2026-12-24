@@ -49,3 +49,5 @@ AppSec engineers triaging scanner output, Java teams shipping on-premise softwar
 ## Watch the talk
 
 [Open-source vulnerability management? Use the source, Luke!](https://www.conf42.com/DevSecOps_2022_Henrik_Plate_opensource_vulnerability_management_source) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -52,3 +52,5 @@ JavaScript developers asked to build an internal Slack integration, and anyone w
 ## Watch the talk
 
 [Building Slack Applications with Bolt.js](https://www.conf42.com/JavaScript_2022_Alba_Rivas_slack_applications_boltjs) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

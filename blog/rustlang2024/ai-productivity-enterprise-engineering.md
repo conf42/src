@@ -52,3 +52,5 @@ Related Conf42 talks at the same event: [Enhancing Gen-AI with Rust: Leveraging 
 ## Watch the talk
 
 [AI-Driven Productivity Enhancements in Enterprise Engineering: Transformative Impacts and Future Outlook](https://www.conf42.com/Rustlang_2024_Vinay_Puri_ai_enhancements_productivity_enterprise) at Conf42 Rustlang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

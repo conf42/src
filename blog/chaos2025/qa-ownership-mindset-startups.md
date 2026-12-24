@@ -51,3 +51,5 @@ QA engineers at startups who want to move upstream into requirements, and founde
 ## Watch the talk
 
 [The QA Ownership Mindset: Driving Startup Success](https://www.conf42.com/Chaos_Engineering_2025_Vitali_Shchur_qa_mindset_startup) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

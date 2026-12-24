@@ -53,3 +53,5 @@ Developers and analysts who've moved from occasional chats to relying on an agen
 ## Watch the talk
 
 [Beyond Better Prompts: Designing Reliable Prompt Engineering Workflows for Production AI](https://www.conf42.com/Prompt_Engineering_2026_Emmanuela_Opurum_workflows_production_reliable) at Conf42 Prompt Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Engineers new to platform work, or managers building the case for telemetry spen
 ## Watch the talk
 
 [Importance of Observability in Platform Engineering](https://www.conf42.com/Platform_Engineering_2024_Neel_Shah_observability_platform_engineering) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

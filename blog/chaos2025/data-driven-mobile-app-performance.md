@@ -50,3 +50,5 @@ Mobile developers and engineering managers who need a structured checklist for p
 ## Watch the talk
 
 [Chaos Engineering in Mobile Apps: Building Resilient Systems Through Controlled Failure](https://www.conf42.com/Chaos_Engineering_2025_Jaspreet_Kumar_mobile_apps) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

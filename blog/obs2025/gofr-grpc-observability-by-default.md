@@ -45,3 +45,5 @@ Go developers building gRPC microservices who are tired of copy-pasting intercep
 ## Watch the talk
 
 [Bringing Clarity to gRPC through GoFr : The Role of Observability](https://www.conf42.com/Observability_2025_Divya_Darshana_clarity_gofr_grpc) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

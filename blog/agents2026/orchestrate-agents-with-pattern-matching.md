@@ -51,3 +51,5 @@ Backend engineers wiring their first multi-agent flow, especially on the JVM, an
 ## Watch the talk
 
 [Orchestrating AI Agents with Pattern Matching](https://www.conf42.com/AI_Agents_2026_Michael_Haim_orchestration_patterns_determinism) at Conf42 AI Agents 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

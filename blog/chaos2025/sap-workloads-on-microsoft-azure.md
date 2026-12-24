@@ -47,3 +47,5 @@ SAP Basis teams, enterprise architects and IT leaders drafting the case for movi
 ## Watch the talk
 
 [Transforming Enterprise Operations: Optimizing Mission-Critical SAP Workloads on Microsoft Azure for Scalability and Efficiency](https://www.conf42.com/Chaos_Engineering_2025_Lurduma_Reddy_Thirumala_Reddy_operations_workloads_scalability) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

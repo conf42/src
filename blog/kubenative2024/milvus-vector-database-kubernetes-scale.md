@@ -47,3 +47,5 @@ Platform engineers asked to run a vector database for an AI team, and developers
 ## Watch the talk
 
 [Unleashing the Potential of Cloud Native Open Source Vector Databases](https://www.conf42.com/Kube_Native_2024_Tim_Spann_cloud_native_open_source_vector_databases) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

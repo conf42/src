@@ -49,3 +49,5 @@ Engineers and managers who need a one-page mental model of cloud defense in dept
 ## Watch the talk
 
 [Empowering Cloud Security: AI-Driven Multi-Layer Defense for Scalable and Proactive Threat Mitigation](https://www.conf42.com/Cloud_Native_2025_Chakradhar_Sunkesula_security_multilayer_mitigation) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

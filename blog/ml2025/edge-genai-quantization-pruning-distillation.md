@@ -45,3 +45,5 @@ ML engineers and embedded developers moving models onto devices. His closing che
 ## Watch the talk
 
 [Edge-Ready GenAI: Engineering Low-Latency Solutions for Resource-Constrained Environments](https://www.conf42.com/Machine_Learning_2025_Sai_KR_Pentaparthi_latency_solutions_genai) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

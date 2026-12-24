@@ -58,3 +58,5 @@ Anyone running a self-hosted Prometheus-style stack who has never asked what pag
 ## Watch the talk
 
 [How to Monitor your Monitoring](https://www.conf42.com/Incident_Management_2024_Mathias_Palmersheim_27_monitoring_monitoring_how) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

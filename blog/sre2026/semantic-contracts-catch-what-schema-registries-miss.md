@@ -53,3 +53,5 @@ Data platform engineers and SREs who run streaming ingestion and are tired of be
 ## Watch the talk
 
 [AI-Governed Lakehouse Ingestion with Flink on Kubernetes for Reliable DataOps](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Jyothish_Sreedharan_governed_lakehouse_ingestion) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

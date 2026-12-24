@@ -60,3 +60,5 @@ Engineers who keep hearing about vector databases and want the plain explanation
 ## Watch the talk
 
 [Build your own search application with vector search engine Weaviate](https://www.conf42.com/Machine_Learning_2022_Laura_Ham_build_search_application_vector_search_engine_weaviate) at Conf42 Machine Learning 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

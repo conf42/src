@@ -55,3 +55,5 @@ Mitigant describes itself as a continuous security verification platform, applyi
 ## Watch the talk
 
 [Defeating Ransomware Attacks with Security Chaos Engineering](https://www.conf42.com/Chaos_Engineering_2022_Kennedy_Torkura_defeating_ransomware_attacks) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

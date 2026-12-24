@@ -50,3 +50,5 @@ Engineers newly promoted to lead, anyone who has rewritten working code out of d
 ## Watch the talk
 
 [Fighting the Imposter Syndrome](https://www.conf42.com/Python_2022_Mihailo_Joksimovic_fighting_imposter_syndrome) at Conf42 Python 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

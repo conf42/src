@@ -53,3 +53,5 @@ SREs and platform engineers who've been handed an agent in production, and anyon
 ## Watch the talk
 
 [Observing AWS AgentCore with Datadog: End-to-End Observability for Autonomous AI](https://www.conf42.com/Prompt_Engineering_2026_Indika_Wimalasuriya_agentcore_datadog_observability) at Conf42 Prompt Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

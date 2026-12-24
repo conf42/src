@@ -50,3 +50,5 @@ Data platform architects in healthcare, finance or supply chains who need tamper
 ## Watch the talk
 
 [Building Resilient Data Platforms: Implementing Blockchain-Based Master Data Management at Enterprise Scale](https://www.conf42.com/Platform_Engineering_2025_Chandra_Adapa_data_master_management) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Security engineers and SOC leads evaluating AI triage tools, and anyone writing 
 ## Watch the talk
 
 [Algorithmic Transparency in Action: Strengthening AI-Driven Incident Management](https://www.conf42.com/Incident_Management_2025_Vasanth_Mudavatu_transparency_algorithms_ai) at Conf42 Incident Management 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

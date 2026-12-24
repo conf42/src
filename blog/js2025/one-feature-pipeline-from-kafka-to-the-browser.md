@@ -50,3 +50,5 @@ Full-stack JavaScript developers working with data teams on personalisation, and
 ## Watch the talk
 
 [Building Real-Time Feature Pipelines: JavaScript's Role in Modern Data-Driven Applications](https://www.conf42.com/JavaScript_2025_Venkata_Chandra_Sekhar_Sastry_Chilkuri_building_real_time) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

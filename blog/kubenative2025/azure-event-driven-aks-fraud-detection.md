@@ -45,3 +45,5 @@ Engineers building on Azure who are choosing between Event Grid, Service Bus and
 ## Watch the talk
 
 [Scaling Kubernetes-Native Systems with Event-Driven Patterns on Azure](https://www.conf42.com/Kube_Native_2025_Ashif_Anwar_azure_eventdriven_patterns) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

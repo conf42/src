@@ -55,3 +55,5 @@ The talk uses StreamNative's open-source Pulsar-Flink connector to join Flink jo
 ## Watch the talk
 
 [Hail Hydrate! From Stream to Lake](https://www.conf42.com/Machine_Learning_2021_Tim_Spann_From_Stream_to_Lake) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

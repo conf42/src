@@ -51,3 +51,5 @@ Platform and SRE teams with Terraform estates that predate strict IaC discipline
 ## Watch the talk
 
 [From Ghost Assets to Infrastructure Drift - Don't Get Spooked](https://www.conf42.com/Cloud_Native_2022_Naor_Paz_ghost_assets_infrastructure_drift) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

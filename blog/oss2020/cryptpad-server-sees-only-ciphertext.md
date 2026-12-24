@@ -55,3 +55,5 @@ Anyone building collaborative software who wants to see what end-to-end encrypti
 ## Watch the talk
 
 [CryptPad: The Encrypted Collaboration Suite](https://www.conf42.com/Open_Source_Showcase_2020_Ludovic_Dubost_cloud_security_hacker) at Conf42 Open Source Showcase 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

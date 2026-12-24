@@ -57,3 +57,5 @@ The talk uses Amazon SageMaker Studio, SageMaker JumpStart, managed spot trainin
 ## Watch the talk
 
 [History meets AI: Unveiling the secrets of ancient coins](https://www.conf42.com/Machine_Learning_2021_Nicolas_Metallo_History_meets_AI_ancient_coins) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

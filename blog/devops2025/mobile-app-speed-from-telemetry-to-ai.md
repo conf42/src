@@ -57,3 +57,5 @@ Mobile engineers and product-minded leads who need a prioritised checklist to br
 ## Watch the talk
 
 [AI-Powered Mobile App Performance: From Data to Delightful User Experiences](https://www.conf42.com/DevOps_2025_Jaspreet_Kumar_ai_mobile_performance) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

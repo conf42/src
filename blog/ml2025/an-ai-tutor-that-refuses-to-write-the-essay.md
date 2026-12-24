@@ -39,3 +39,5 @@ Engineers building LLM features for education or training, product teams thinkin
 ## Watch the talk
 
 [Artificial Intelligence: Empowering Students, Not Replacing Universities](https://www.conf42.com/Machine_Learning_2025_Vahid_Mohammadi_universities_students_intelligence) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

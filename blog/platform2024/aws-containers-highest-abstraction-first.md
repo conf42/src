@@ -51,3 +51,5 @@ Developers and small platform teams deploying their first containers on AWS, and
 ## Watch the talk
 
 [Want to Run Containers on AWS? Here’s How!](https://www.conf42.com/Platform_Engineering_2024_Chakkree_Tipsupa_containers_aws_run) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

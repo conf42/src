@@ -49,3 +49,5 @@ Data engineers who keep filing tickets with an infrastructure team, and DevOps e
 ## Watch the talk
 
 [DevOps best practices for DataOps Mesh](https://www.conf42.com/DevOps_2023_Agita_Jaunzeme_best_practices_dataops_mesh) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

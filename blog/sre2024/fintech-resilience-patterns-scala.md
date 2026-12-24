@@ -53,3 +53,5 @@ Backend engineers on high-availability services, Scala or not, who want a practi
 ## Watch the talk
 
 [Resilience in Fintech: Scala-Powered Strategies for Building Fault-Tolerant Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Dmitrii_Pakhomov_resilience_fintech_strategies) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

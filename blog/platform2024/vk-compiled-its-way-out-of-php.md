@@ -53,3 +53,5 @@ Backend and platform engineers whose systems are starting to outgrow their datab
 ## Watch the talk
 
 [High-Load Systems: Overcoming Challenges in Social Network Development](https://www.conf42.com/Platform_Engineering_2024_Alexandr_Kolobov_highload_systems_development) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

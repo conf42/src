@@ -63,3 +63,5 @@ Security analysts and SOC leads writing their first playbooks, and SRE teams who
 ## Watch the talk
 
 [Master Incident Response: Elevate Efficiency with Playbooks](https://www.conf42.com/Incident_Management_2024_Chinyere_Chinekezi_12_incident_playbooks_response) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

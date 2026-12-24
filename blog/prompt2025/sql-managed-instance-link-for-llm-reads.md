@@ -55,3 +55,5 @@ SQL Server DBAs and data platform engineers being asked to feed an LLM app from 
 ## Watch the talk
 
 [Prompt-Ready Data: Optimizing SQL Infrastructure for LLM Workloads in Hybrid Environments](https://www.conf42.com/Prompt_Engineering_2025_Siva_Kumar_Raju_Bhupathiraju_sql_infrastructure_hybrid) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

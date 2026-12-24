@@ -48,3 +48,5 @@ Tech leads and senior engineers who review a lot, and anyone who has ever opened
 ## Watch the talk
 
 [Code Review: Best Practices, Tips or How To Not Drive Your Colleagues Into Depression With Your Comments](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_German_Urikh_code_review_tips) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

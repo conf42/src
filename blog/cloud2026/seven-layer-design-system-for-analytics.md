@@ -51,3 +51,5 @@ Front-end platform teams, design system maintainers and data product leads on da
 ## Watch the talk
 
 [Design Systems for Scalable Cloud-Native Analytics Platforms](https://www.conf42.com/Cloud_Native_2026_Sonali_Priya_data_pipelines_processing) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Engineers moving to GitHub Actions from Azure Pipelines, Jenkins or GitLab, and 
 ## Watch the talk
 
 [CI/CD with Github Actions](https://www.conf42.com/DevSecOps_2022_Chris_Ayers_cicd_github_actions) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

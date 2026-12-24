@@ -49,3 +49,5 @@ Engineering managers who need language to defend reliability work during a budge
 ## Watch the talk
 
 [Why SRE is the best way to improve efficiency in crises time like these?](https://www.conf42.com/Site_Reliability_Engineering_2023_Fabio_Alves_improve_efficiency_crises_time) at Conf42 Site Reliability Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

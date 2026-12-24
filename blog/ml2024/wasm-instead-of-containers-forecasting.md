@@ -51,3 +51,5 @@ MLOps engineers running many small models where orchestration costs more than in
 ## Watch the talk
 
 [Forecasting time-series with Polars and Deno](https://www.conf42.com/Machine_Learning_2024_Piotr_Stepinski_forecasting_timeseries) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Engineers and architects starting on healthcare data platforms who want a map of
 ## Watch the talk
 
 [From Data to Decision: How Multimodal AI Is Transforming Patient-Centered Healthcare](https://www.conf42.com/Machine_Learning_2025_Hari_Suresh_Babu_Gummadi_healthcare_decision_patient) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

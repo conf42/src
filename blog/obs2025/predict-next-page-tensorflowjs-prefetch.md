@@ -52,3 +52,5 @@ Frontend and full-stack engineers who have never trained a model and want a firs
 ## Watch the talk
 
 [Using the activity logs to predict user behaviour and improve experience](https://www.conf42.com/Observability_2025_Alexandru_Hang_logs_behaviour_experience) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

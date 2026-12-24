@@ -45,3 +45,5 @@ ML platform engineers and architects formalising a multi-cloud setup, or anyone 
 ## Watch the talk
 
 [Building Resilient ML Cloud Integrations: A Practical Guide to Secure, Scalable, and Cross-Platform Architectures](https://www.conf42.com/Machine_Learning_2025_Naga_Swetha_Kattula_integrations_resilient_cloud) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

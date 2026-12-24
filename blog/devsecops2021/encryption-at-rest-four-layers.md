@@ -47,3 +47,5 @@ Platform and application engineers deciding where encryption at rest belongs in 
 ## Watch the talk
 
 [Patterns for Encrypting Data at Rest in Cloud-native Applications](https://www.conf42.com/DevSecOps_2021_Senthil_Raja_Chermapandian_Encrypting_Data_Rest_cloudnative_apps) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

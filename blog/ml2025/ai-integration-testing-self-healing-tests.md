@@ -49,3 +49,5 @@ QA managers and test architects building a case for AI tooling, and engineering 
 ## Watch the talk
 
 [AI-Powered Integration Testing: Transforming Enterprise Reliability Through Adaptive Automation](https://www.conf42.com/Machine_Learning_2025_Siva_Yachamaneni_testing_integration_automation) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

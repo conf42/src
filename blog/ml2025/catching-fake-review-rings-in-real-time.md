@@ -53,3 +53,5 @@ Trust and safety engineers, anyone building streaming ML with Flink, and teams w
 ## Watch the talk
 
 [Real-Time Fraud Detection at Scale: An Advanced Architecture for Combating E-Commerce Review Manipulation](https://www.conf42.com/Machine_Learning_2025_Satyanandam_Kotha_fraud_architecture_detection) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

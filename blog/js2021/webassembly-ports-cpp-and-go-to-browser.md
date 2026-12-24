@@ -55,3 +55,5 @@ Cloudinary is a media platform for images and video; the automatic quality and a
 ## Watch the talk
 
 [Supercharge your JavaScript with Web Assembly](https://www.conf42.com/JavaScript_2021_Tamas_Piros_Supercharge_Web_Assembly) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

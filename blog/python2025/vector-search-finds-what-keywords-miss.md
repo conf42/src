@@ -43,3 +43,5 @@ Backend and data engineers about to add semantic search to a product, and produc
 ## Watch the talk
 
 [Transforming Search: Vector-Based Semantic Search for Enhanced Information Retrieval](https://www.conf42.com/Python_2025_Siddharth_Pratap_Singh_search_vector_semantic) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

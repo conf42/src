@@ -47,3 +47,5 @@ Engineers putting agents in front of customers or production systems, especially
 ## Watch the talk
 
 [Make Agents Observable: Tracing Decisions, Tool Calls and Recovery](https://www.conf42.com/Observability_2026_Emerson_Braun_agents_llms_observability) at Conf42 Observability 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

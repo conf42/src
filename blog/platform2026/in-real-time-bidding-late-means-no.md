@@ -47,3 +47,5 @@ Anyone running payments, search, recommendations or anything else with a hard la
 ## Watch the talk
 
 [Platform Engineering for Real-Time Bidding Under Strict Latency Constraints](https://www.conf42.com/Platform_Engineering_2026_Sujan_Challa_bidding_latency_constraints) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -41,3 +41,5 @@ Data engineering leads looking for a way to explain to stakeholders where ML bel
 ## Watch the talk
 
 [Smart Data Pipelines: Revolutionizing Data Engineering with AI Automation](https://www.conf42.com/DevOps_2025_Srinivas_Murri_smart_data_pipelines) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

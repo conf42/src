@@ -54,3 +54,5 @@ Anyone running or evaluating Loki at scale, and platform teams who need to repla
 ## Watch the talk
 
 [From Fragmented Logs to Unified Insights: A Personal Journey in Scaling Observability](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Alok_Ranjan_fragmented_logs_unified) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

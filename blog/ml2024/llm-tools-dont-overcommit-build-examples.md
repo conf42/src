@@ -51,3 +51,5 @@ Platform, SRE and IT teams asked to provide LLM tooling for the rest of the comp
 ## Watch the talk
 
 [Maximizing Efficiency with AI Tools as Catalysts](https://www.conf42.com/Machine_Learning_2024_Richard_Finlay_Tweed_maximizing_efficiency_tools) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

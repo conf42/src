@@ -47,3 +47,5 @@ HRIS and people-tech engineers putting chatbots or classifiers in front of emplo
 ## Watch the talk
 
 [MLOps at Scale: Production-Ready AI Systems for HR Transformation in Enterprise Shared Service Centers](https://www.conf42.com/MLOps_2025_Ramprasad_Reddy_Mittana_mlops_scale_production) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

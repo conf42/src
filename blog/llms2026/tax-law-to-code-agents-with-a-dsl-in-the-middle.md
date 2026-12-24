@@ -50,3 +50,5 @@ Engineers building LLM systems for any regulated domain (tax, finance, insurance
 ## Watch the talk
 
 [Agentic AI for Autonomous Compliance in Enterprise Tax Systems Using LLM-Driven Tax-to-Code Pipelines](https://www.conf42.com/Large_Language_Models_LLMs_2026_Abdul_Basit_Iqbal_compliance_agents_tax) at Conf42 Large Language Models (LLMs) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

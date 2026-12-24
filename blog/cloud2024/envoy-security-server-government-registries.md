@@ -54,3 +54,5 @@ Architects weighing a mesh for a mixed estate of VMs and Kubernetes, especially 
 ## Watch the talk
 
 [Architecting Resilient Microservices: A Deep Dive into Building a Service Mesh with Envoy](https://www.conf42.com/Cloud_Native_2024_Manik_Kashikar_architecting_resilient_microservices) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

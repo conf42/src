@@ -49,3 +49,5 @@ Developers and DevSecOps engineers who want automated security regression tests 
 ## Watch the talk
 
 [Purple Teaming with OWASP PurpleTeam](https://www.conf42.com/Chaos_Engineering_2022_Kim_Carter_owasp_purpleteam) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

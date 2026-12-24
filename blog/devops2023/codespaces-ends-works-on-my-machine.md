@@ -74,3 +74,5 @@ GitHub hosts code and the tooling around it, from Actions and Codespaces to secu
 ## Watch the talk
 
 [Why are people developing inside containers? How Codespaces takes containerization to the next level](https://www.conf42.com/DevOps_2023_Rizel_Scarlett_developing_inside_containers_codespaces_containerization) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

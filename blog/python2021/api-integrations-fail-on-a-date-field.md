@@ -49,3 +49,5 @@ Backend and frontend developers who have lived through an integration that broke
 ## Watch the talk
 
 [Delivering successful API integrations with Python](https://www.conf42.com/Python_2021_Jose_Haro_Peralta_successful_API_integrations) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

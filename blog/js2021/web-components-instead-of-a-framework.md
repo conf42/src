@@ -58,3 +58,5 @@ Related Conf42 talks:
 ## Watch the talk
 
 [Build your next app with web components!](https://www.conf42.com/JavaScript_2021_Andrew_Desmarais_app_web_components) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

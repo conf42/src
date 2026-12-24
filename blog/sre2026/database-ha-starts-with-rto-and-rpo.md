@@ -47,3 +47,5 @@ This is a broad, methodical overview rather than a close look at one engine. It 
 ## Watch the talk
 
 [Building Highly Available Databases with Cloud Native Reliability Practices](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Rajesh_Kumar_Balusu_building_highly_available) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ Anyone shipping prompts to production who wants evidence instead of folklore, es
 ## Watch the talk
 
 [Prompt Engineering Simplified](https://www.conf42.com/Prompt_Engineering_2024_Dan_Cleary_promptengineering_ai_simplified) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

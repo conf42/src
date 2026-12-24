@@ -52,3 +52,5 @@ Teams with a large PostgreSQL or MySQL estate who are being asked to scale out w
 ## Watch the talk
 
 [Automatically shard and scale-out your traditional databases on Kubernetes for true digital transformation](https://www.conf42.com/Cloud_Native_2023_Trista_Pan_automatically_shard_scaleout_databases_kubernetes) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

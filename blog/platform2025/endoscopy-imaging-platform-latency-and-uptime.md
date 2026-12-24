@@ -54,3 +54,5 @@ Engineers on real-time video, medical devices or any platform where latency is a
 ## Watch the talk
 
 [Platform Engineering for Advanced Flexible Endoscopy: Scaling Medical Imaging Infrastructure](https://www.conf42.com/Platform_Engineering_2025_Santosh_Suresh_flexible_advanced_imaging) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

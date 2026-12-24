@@ -57,3 +57,5 @@ JavaScript developers who have used Lambda a bit and still develop against a pil
 ## Watch the talk
 
 [How Serverless Is Changing the World for Developers](https://www.conf42.com/JavaScript_2022_Gareth_McCumskey_serverless_changing_world) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

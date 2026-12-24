@@ -48,3 +48,5 @@ Data engineers and SREs starting on healthcare platforms who want the map before
 ## Watch the talk
 
 [Revolutionizing Healthcare with Big Data and Machine Learning: Transforming Patient Care](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Arun_Vivek_Supramanian_revolutionizing_healthcare_big) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

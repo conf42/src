@@ -57,3 +57,5 @@ Anyone building internal tooling for researchers or data scientists, quantum or 
 ## Watch the talk
 
 [Schema-Driven Experiment Portals: Low-Code UI & Pipeline Generation for Quantum R&D](https://www.conf42.com/Quantum_Computing_2025_Vamsi_Praveen_Karanam_low_code_experimentation) at Conf42 Quantum Computing 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

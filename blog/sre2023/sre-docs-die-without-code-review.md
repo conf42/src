@@ -58,3 +58,5 @@ SRE leads setting up a new team or taking over services, and anyone who has open
 ## Watch the talk
 
 [Avoiding the death of SRE documents that matter](https://www.conf42.com/Site_Reliability_Engineering_2023_Yury_Nino_avoiding_dead_documents) at Conf42 Site Reliability Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

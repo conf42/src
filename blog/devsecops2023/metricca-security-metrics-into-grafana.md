@@ -45,3 +45,5 @@ AppSec and security champions leads who already use DSOMM or a similar model and
 ## Watch the talk
 
 [MetricCA: Revolutionizing Software Security Metrics Collection & Analysis](https://www.conf42.com/DevSecOps_2023_Timo_Pagel_metricca_software_metrics_collection_analysis) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

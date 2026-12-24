@@ -52,3 +52,5 @@ Anyone building a multi-model media pipeline, especially speech in and speech ou
 ## Watch the talk
 
 [From Podcast to Podcast: Automated Content Localization Using OpenAI API Stack](https://www.conf42.com/Large_Language_Models_LLMs_2025_Rustam_Musin_automated_content_localization) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

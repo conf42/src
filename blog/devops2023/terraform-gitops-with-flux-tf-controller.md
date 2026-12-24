@@ -56,3 +56,5 @@ Platform engineers who already run Flux and want Terraform under the same reconc
 ## Watch the talk
 
 [How to achieve (actual) GitOps with Terraform and Kubernetes](https://www.conf42.com/DevOps_2023_Roberth_Strand_achieve_gitops_terraform_kubernetes) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

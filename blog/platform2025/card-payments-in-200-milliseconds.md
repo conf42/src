@@ -45,3 +45,5 @@ Engineers building anything where correctness and latency both matter, payments 
 ## Watch the talk
 
 [Building Planet-Scale Payment Platforms: Engineering Resilience in Global Card Processing Infrastructure](https://www.conf42.com/Platform_Engineering_2025_Tapan_Vijay_card_planet_resilience) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

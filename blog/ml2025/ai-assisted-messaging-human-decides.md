@@ -47,3 +47,5 @@ Product managers and designers adding AI features to any communication product, 
 ## Watch the talk
 
 [The AI-Human Partnership: Transforming Professional Messaging Platforms for the Future](https://www.conf42.com/Machine_Learning_2025_Gagan_Shah_messaging_partnership_platforms) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

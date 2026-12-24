@@ -55,3 +55,5 @@ Anyone running an agent with real side effects (posting, merging, sending, delet
 ## Watch the talk
 
 [Prompting Is Not the System: Engineering Context, Contracts and Reliable Agent Behavior](https://www.conf42.com/Prompt_Engineering_2026_Emerson_Braun_contracts_context_agent) at Conf42 Prompt Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

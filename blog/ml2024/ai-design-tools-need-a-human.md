@@ -52,3 +52,5 @@ Product and UI designers deciding which AI tools to try first, and engineering l
 ## Watch the talk
 
 [The Influence of Artificial Intelligence on Creative Thought in Design: Exploring the Intersection of AI and Creativity in Shaping the Future](https://www.conf42.com/Machine_Learning_2024_Kirill_Sidorets_artificial_creative_future) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ Pair it with [Vishnu Chilukoori and Srikanth Gangarapu on Rust in data engineeri
 ## Watch the talk
 
 [Boosting System Resilience with Exponential Backoff in Distributed Computing](https://www.conf42.com/Rustlang_2024_Suraj_Modi_system_resilience_backoff_computing) at Conf42 Rustlang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -45,3 +45,5 @@ Engineering managers and platform teams in regulated SaaS who want a map of wher
 ## Watch the talk
 
 [Stop Failures Before They Happen: Gradient Boosting for Perfect Flows](https://www.conf42.com/Machine_Learning_2026_Pooja_Ranjan_finetuning_foundation_models) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

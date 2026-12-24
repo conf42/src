@@ -53,3 +53,5 @@ Architects of IoT, retail or industrial systems deciding what runs where, and Ru
 ## Watch the talk
 
 [Bridging the Edge-Cloud Divide: Orchestration Patterns for Real-Time Enterprise Systems](https://www.conf42.com/Rustlang_2025_Karthik_Mohan_Muralidharan_edge_cloud_divide) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Anyone planning an ARM or edge Kubernetes cluster, Postgres-on-Kubernetes users 
 ## Watch the talk
 
 [Building the Largest Raspberry Pi Kubernetes PostgreSQL Cluster](https://www.conf42.com/Internet_of_Things_IoT_2024_Guillermo_Ruiz_raspberrypi_kubernetes_postgresql) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

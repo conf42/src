@@ -44,3 +44,5 @@ ML engineers who ship models where labels arrive late or never, and C++ develope
 ## Watch the talk
 
 [Fast Confidence Estimation for Classification and Regression models](https://www.conf42.com/Machine_Learning_2025_Andrei_Stroganov_Andrei_Visochan_estimation_regression_confidence) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

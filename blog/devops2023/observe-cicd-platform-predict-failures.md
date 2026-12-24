@@ -54,3 +54,5 @@ Platform teams who own Jenkins or another shared CI system and get blamed when i
 ## Watch the talk
 
 [AI-driven DevOps CI/CD pipelines](https://www.conf42.com/DevOps_2023_Michele_Dodic_Francesco_Sbaraglia_aidriven_devops_cicd_pipelines) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -46,3 +46,5 @@ Marketing data scientists and analytics engineers asked to prove ROI across onli
 ## Watch the talk
 
 [Unifying Online and Offline Worlds: A Machine-Learning Framework for Cross-Channel Attribution and Marketing ROI](https://www.conf42.com/Machine_Learning_2026_Ashutosh_Verma_scalability_architecture_distributed) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

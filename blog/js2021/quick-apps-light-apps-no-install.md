@@ -51,3 +51,5 @@ Related Conf42 talks:
 ## Watch the talk
 
 [Quick Apps: easy coding, frictionless UX](https://www.conf42.com/JavaScript_2021_Martin_AlvarezEspinar_Quick_Apps_frictionless_UX) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Platform teams that have outgrown a pipeline per cluster, and anyone managing Ku
 ## Watch the talk
 
 [Scaling production grade Kubernetes Multi-Cluster environments using GitOps](https://www.conf42.com/Kube_Native_2024_Yuriy_Bezsonov_multicluster_kubernetes_gitops) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

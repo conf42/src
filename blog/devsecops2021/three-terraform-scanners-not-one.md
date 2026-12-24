@@ -59,3 +59,5 @@ Teams that already ship Terraform through CI and want a quick comparison of the 
 ## Watch the talk
 
 [Security testing for Terraform templates](https://www.conf42.com/DevSecOps_2021_Pawel_Piwosz_security_testing_terraform_templates) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -56,3 +56,5 @@ Engineering managers who own a product's front end, SREs whose pipelines could c
 ## Watch the talk
 
 [The Disability Inclusion Revolution - It’s a Smart Business Conversation](https://www.conf42.com/Site_Reliability_Engineering_2023_Cam_Beaudoin_disability_inclusion_revolution) at Conf42 Site Reliability Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

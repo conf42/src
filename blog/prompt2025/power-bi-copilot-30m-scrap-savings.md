@@ -58,3 +58,5 @@ Analytics leads and data engineers in manufacturing, retail or procurement who a
 ## Watch the talk
 
 [Power BI & Prompt Engineering: Driving $30M in Supply Chain Savings at Kellogg’s](https://www.conf42.com/Prompt_Engineering_2025_Victor_Gabriel_supplychain_savings_bi) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

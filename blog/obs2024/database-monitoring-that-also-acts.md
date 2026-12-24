@@ -54,3 +54,5 @@ Teams running several open-source database engines who are tired of stitching mo
 ## Watch the talk
 
 [From Metrics Tsunami to Actionable Insights: Simplifying Database Troubleshooting](https://www.conf42.com/Observability_2024_Divine_Odazie_metrics_tsunami_troubleshooting) at Conf42 Observability 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Support and CX leads who are being asked for an AI strategy and want a first pro
 ## Watch the talk
 
 [AI-Driven Customer Experience: How to Start, Scale, and Succeed in the Enterprise](https://www.conf42.com/DevSecOps_2025_Rajanikant_Vellaturi_start_scale_succeed) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

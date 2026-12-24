@@ -47,3 +47,5 @@ Python developers who want project ideas, early-career engineers wondering wheth
 ## Watch the talk
 
 [The Limits of Imagination : An Open Source journey](https://www.conf42.com/Machine_Learning_2025_Aroma_Rodrigues_imagination_source_journey) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

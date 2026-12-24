@@ -61,3 +61,5 @@ Fairwinds makes Fairwinds Insights, a Kubernetes governance platform with config
 ## Watch the talk
 
 [The 2024 Kubernetes Benchmark Report](https://www.conf42.com/DevOps_2024_Joe_Pelletier_kubernetes_benchmark_report) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

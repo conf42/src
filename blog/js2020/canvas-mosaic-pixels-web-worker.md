@@ -49,3 +49,5 @@ Victor introduced himself as a lead developer at Theodo's Paris office, and the 
 ## Watch the talk
 
 [Canvas pixels transformation: beauty comes slowly](https://www.conf42.com/JavaScript_2020_Victor_Lebrun_canvas_pixel_transformation) at Conf42 JavaScript 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Small teams building a domain-specific RAG chatbot on a mobile client, especiall
 ## Watch the talk
 
 [Intelligent Conversational System for Personalized EB-1A Guidance and Self-Discovery Using AI](https://www.conf42.com/Platform_Engineering_2024_Ankit_Virmani_Namaswi_Chandarana__Tina_Gada_conversational_personalized_ai) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

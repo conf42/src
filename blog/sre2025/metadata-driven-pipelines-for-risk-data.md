@@ -54,3 +54,5 @@ Data engineers building on Azure for regulated industries, and SREs who own data
 ## Watch the talk
 
 [AI-Powered Risk Management: Leveraging Predictive Models for Financial Stability Amid Market Uncertainty](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Lokeshkumar_Madabathula_ai_powered_risk) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

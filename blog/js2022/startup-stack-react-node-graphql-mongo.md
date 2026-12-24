@@ -51,3 +51,5 @@ Developers about to build their first full-stack JavaScript product who want a r
 ## Watch the talk
 
 [Translator Words App on Javascript](https://www.conf42.com/JavaScript_2022_Anton_Kalik_words_translation_multilanguages) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

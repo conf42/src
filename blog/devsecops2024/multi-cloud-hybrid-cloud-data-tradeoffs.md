@@ -54,3 +54,5 @@ Architects and data engineers who need a vocabulary and a set of numbers for a m
 ## Watch the talk
 
 [Transforming Data Security and Efficiency: The Strategic Shift to Cloud Database Systems](https://www.conf42.com/DevSecOps_2024_Prashanth_Reddy_Kora_data_security_cloud) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

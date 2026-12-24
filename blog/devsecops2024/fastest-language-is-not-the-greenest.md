@@ -53,3 +53,5 @@ Engineers and managers who want a starting point on green software that goes bey
 ## Watch the talk
 
 [Green Code: Transforming DevOps for a Sustainable Future](https://www.conf42.com/DevSecOps_2024_Clifton_Reddy_green_code_sustainable) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

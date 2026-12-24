@@ -50,3 +50,5 @@ Embedded engineers, hardware product managers and CTOs of connected-device start
 ## Watch the talk
 
 [Overcoming IoT Security Threats from the Start](https://www.conf42.com/DevSecOps_2021_Jonathan_Williams_IoT_Security_Threats) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

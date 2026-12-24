@@ -43,3 +43,5 @@ Engineering managers, program leads and senior SREs who negotiate reliability ta
 ## Watch the talk
 
 [Program Leadership in AI-Enabled Platform Systems: Reliability Signals from Complex Organizations](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Sonali_Galhotra_profitability_reliability_signal) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

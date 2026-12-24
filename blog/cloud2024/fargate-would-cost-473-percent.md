@@ -49,3 +49,5 @@ Cloud engineers handed someone else's working AWS account, and anyone about to p
 ## Watch the talk
 
 [Journey Beyond: AWS Quest for Excellence](https://www.conf42.com/Cloud_Native_2024_Dmytro_Hlotenko_aws_quest_excellence) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

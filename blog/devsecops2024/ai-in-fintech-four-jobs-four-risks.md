@@ -58,3 +58,5 @@ Engineers moving into fintech, or security and compliance people who want a quic
 ## Watch the talk
 
 [Leveraging AI in Fintech: Revolutionizing Security, Compliance, and Automation in DevSecOps](https://www.conf42.com/DevSecOps_2024_Sudeep_Meduri_ai_fintech_security) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

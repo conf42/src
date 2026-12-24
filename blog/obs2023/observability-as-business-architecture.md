@@ -49,3 +49,5 @@ Enterprise architects and observability leads who have to sell observability to 
 ## Watch the talk
 
 [Setting up Intelligent Observability: A Business Architecture approach](https://www.conf42.com/Observability_2023_Aswin_Kumar_intelligent_business_architecture_approach) at Conf42 Observability 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

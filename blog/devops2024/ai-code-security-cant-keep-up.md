@@ -55,3 +55,5 @@ Pixee builds an automated fixer for security tool findings and maintains the ope
 ## Watch the talk
 
 [Who Secures Our Code When an Army of Robots Is Writing It?](https://www.conf42.com/DevOps_2024_Arshan_Dabirsiaghi_army_of_robots) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

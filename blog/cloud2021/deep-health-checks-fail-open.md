@@ -53,3 +53,5 @@ Anyone who owns a load balancer config or has written a health endpoint and wond
 ## Watch the talk
 
 [Improving reliability using health checks and dependency management](https://www.conf42.com/Cloud_Native_2021_Andrew_Robinson_improving_reliability_health_check_dependency_management) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -56,3 +56,5 @@ Platform and DevOps engineers who have never run a threat model and want one wor
 ## Watch the talk
 
 [Threat Modelling in CI/CD environments](https://www.conf42.com/DevSecOps_2022_Darren_Richardson_threat_modelling_cicd_environments) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

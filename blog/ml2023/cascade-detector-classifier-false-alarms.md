@@ -47,3 +47,5 @@ Engineers shipping object detection on video where alerts reach a human: securit
 ## Watch the talk
 
 [Cascade models in computer vision to boost accuracy and performance](https://www.conf42.com/Machine_Learning_2023_Argo_Saakyan_cascade_models_computer_vision_accuracy_performance) at Conf42 Machine Learning 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

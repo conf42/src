@@ -55,3 +55,5 @@ Engineering managers, product leads and anyone whose team ships fast and still h
 ## Watch the talk
 
 [Looking for Flow in All the Wrong Places](https://www.conf42.com/Kube_Native_2024_Chris_Gallivan_flow_process_optimization) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

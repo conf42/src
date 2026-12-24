@@ -43,3 +43,5 @@ Teams adding LLM features on top of an existing ML platform, and leaders decidin
 ## Watch the talk
 
 [MLOps at Scale](https://www.conf42.com/MLOps_2025_Naveen_Edapurath_Vijayan_mlops_scale) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

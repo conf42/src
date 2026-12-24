@@ -60,3 +60,5 @@ Teams that have just gone from one cloud to two, and leads writing the case for 
 ## Watch the talk
 
 [Managing Multi-Cloud Complexity: How Effective SRE Can Reduce Operational Overhead and Improve Performance](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Arun_Pandiyan_Perumal_managing_multi_cloud) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

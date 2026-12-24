@@ -50,3 +50,5 @@ SREs who have just been handed an LLM-backed service, and ML engineers who have 
 ## Watch the talk
 
 [Observability for Large Language Models](https://www.conf42.com/Large_Language_Models_LLMs_2025_Ankush_Sharma_observability_models_predictions) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

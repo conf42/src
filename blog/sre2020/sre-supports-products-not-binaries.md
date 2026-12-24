@@ -55,3 +55,5 @@ SRE leads whose team has scaled by automation and now supports more services tha
 ## Watch the talk
 
 [From application to product ownership: an SRE team's journey](https://www.conf42.com/Site_Reliability_Engineering_2020_Nikolaus_Rath_application_product_ownership) at Conf42 Site Reliability Engineering 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

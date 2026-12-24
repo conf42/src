@@ -58,3 +58,5 @@ Developers about to put an LLM call into production, and anyone whose AI bill is
 ## Watch the talk
 
 [Prompt Engineering: An Art, a Science, or Your Next Job Title?](https://www.conf42.com/Prompt_Engineering_2024_Maxim_Salnikov_promptengineering_ai_job) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

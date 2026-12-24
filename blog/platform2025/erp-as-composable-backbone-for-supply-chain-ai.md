@@ -45,3 +45,5 @@ Engineers and IT leaders in manufacturing or life sciences who are being asked f
 ## Watch the talk
 
 [Modern ERP as the Platform Backbone for Scalable, AI-Driven Supply Chains](https://www.conf42.com/Platform_Engineering_2025_Vinod_Nagarahalli_chains_backbone_supply) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

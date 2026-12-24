@@ -57,3 +57,5 @@ Architects weighing multi-cloud against the convenience of one provider's manage
 ## Watch the talk
 
 [The Power of Freedom & Flexibility: 4 Keys To Going Cloud Agnostic](https://www.conf42.com/Cloud_Native_2022_Handoyo_Sutanto_freedom_flexibility_going_cloud_agnostic) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

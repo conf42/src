@@ -48,3 +48,5 @@ Anyone mentoring a career changer, running a meetup study group, or wondering wh
 ## Watch the talk
 
 [Go from Zero to Hero: Learning Go when you don't know how to code](https://www.conf42.com/Golang_2021_Miriah_Peterson_from_zero_to_hero_learning_go) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -61,3 +61,5 @@ Zeti is the pay-per-mile financing platform for zero emission vehicles where Dan
 ## Watch the talk
 
 [Building a Serverless FinTech Startup on Azure](https://www.conf42.com/Cloud_Native_2021_Daniel_Bass_serverless_fintech_startup_azure) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

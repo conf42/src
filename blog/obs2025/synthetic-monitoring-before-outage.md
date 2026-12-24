@@ -49,3 +49,5 @@ Developers and junior SREs who own uptime but don't yet have synthetic checks, a
 ## Watch the talk
 
 [Observability Starts Before the Outage: Synthetic Monitoring for Modern Systems](https://www.conf42.com/Observability_2025_Palak_Bhawsar_synthetic_monitoring_outage) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

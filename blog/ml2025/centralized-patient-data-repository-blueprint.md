@@ -58,3 +58,5 @@ Data architects and platform engineers in healthcare who are scoping a central r
 ## Watch the talk
 
 [AI and ML for Centralized Patient Data Repositories: Architecture, Security, and Optimization](https://www.conf42.com/Machine_Learning_2025_Vishal_Kumar_Jaiswal_repositories_architecture_patient) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

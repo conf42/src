@@ -50,3 +50,5 @@ Architects and engineering leads being asked to "add agents" to back-office oper
 ## Watch the talk
 
 [Agentic Automation - How it will change the world of business process operations?](https://www.conf42.com/Large_Language_Models_LLMs_2025_Manish_Ballal_automation_process_operations) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

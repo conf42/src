@@ -58,3 +58,5 @@ Data platform engineers in regulated industries, and anyone autoscaling batch wo
 ## Watch the talk
 
 [Building a business-critical data platform to process over £34bn in card transactions](https://www.conf42.com/Kube_Native_2023_Sandeep_Mehta_businesscritical_data_platform_process_card_transactions) at Conf42 Kube Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

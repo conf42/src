@@ -55,3 +55,5 @@ Anyone running LLM agents for paying customers, particularly on Bedrock with pro
 ## Watch the talk
 
 [Running 50+ AI agents in production: the patterns that held up](https://www.conf42.com/MLOps_2026_Muhammad_Haris_Farooq_agents_patterns_production) at Conf42 MLOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

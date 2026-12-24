@@ -50,3 +50,5 @@ Engineers new to NLP who want the vocabulary in one pass, and architects decidin
 ## Watch the talk
 
 [Revolutionizing Cloud-Native Applications with NLP: The Future of Text Analytics and AI-Driven Language Generation](https://www.conf42.com/Cloud_Native_2025_Mohit_Mittal_nlp_text_processing_analytics) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

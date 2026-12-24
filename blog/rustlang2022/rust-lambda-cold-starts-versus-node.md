@@ -54,3 +54,5 @@ Developers already on Lambda with Node or Python who want a quick, practical arg
 ## Watch the talk
 
 [Blazing fast serverless with Rust](https://www.conf42.com/Rustlang_2022_Luca_Bianchi_blazing_fast_serverless) at Conf42 Rustlang 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

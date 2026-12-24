@@ -43,3 +43,5 @@ Teams whose infrastructure has grown faster than their monitoring, and anyone bu
 ## Watch the talk
 
 [Reliability at Scale: SRE Principles for High-Speed Infrastructure Monitoring and Incident Prevention](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Jena_Abraham_reliability_scale_sre) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

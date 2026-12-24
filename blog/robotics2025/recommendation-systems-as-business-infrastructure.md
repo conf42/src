@@ -47,3 +47,5 @@ Product managers and ML engineers who own a recommender and want to argue for it
 ## Watch the talk
 
 [Strategic Role of AI-Powered Recommendation Systems in Shaping Industries](https://www.conf42.com/Robotics_2025_Ankita_Saxena_ai_insights_industry) at Conf42 Robotics 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

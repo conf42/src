@@ -43,3 +43,5 @@ React developers who spend their days mapping DOM nodes back to components, and 
 ## Watch the talk
 
 [Why don’t browser dev tools understand your code?](https://www.conf42.com/JavaScript_2023_Steven_Schkolne_browser_dev_tools_code) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

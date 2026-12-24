@@ -49,3 +49,5 @@ Developers and SREs who keep hearing about embeddings and vector search and want
 ## Watch the talk
 
 [Contextual understanding and response generation with high-dimensional embeddings using Generative Artificial Intelligence](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Pushpalatha_KR_contextual_understanding_response) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

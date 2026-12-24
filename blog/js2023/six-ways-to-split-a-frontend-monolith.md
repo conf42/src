@@ -54,3 +54,5 @@ Frontend leads arguing about micro-frontends who need a shared vocabulary, and t
 ## Watch the talk
 
 [Breaking the Monolith: A Comprehensive Guide to Code Splitting Techniques](https://www.conf42.com/JavaScript_2023_Aleksandr_Guzenko_breaking_monolith_code_splitting_techniques) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

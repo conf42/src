@@ -55,3 +55,5 @@ Teachers running TDD or object-oriented courses in JavaScript, and anyone who wa
 ## Watch the talk
 
 [Testy: a minimal testing tool designed for teaching](https://www.conf42.com/JavaScript_2021_Nahuel_Garbezza_Testy_testing_tool_teaching) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Anyone running a bootcamp, an intro workshop, or onboarding non-engineers onto a
 ## Watch the talk
 
 [Teaching JavaScript to the uninterested](https://www.conf42.com/JavaScript_2022_Marcell_Endrey_teaching_the_uninterested) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

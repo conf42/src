@@ -43,3 +43,5 @@ Related Conf42 talks: [A Timeout Is Not a Failed Action: Chaos Testing AI Agent 
 ## Watch the talk
 
 [Your Backup Is Not Your Recovery: Rebuilding API Trust Without Rebuilding the Breach](https://www.conf42.com/Chaos_Engineering_2026_Praveen_Kumar_Gopalakrishnan_backup_api_recovery) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

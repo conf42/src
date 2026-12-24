@@ -53,3 +53,5 @@ Teams on AWS who suspect they have the tools but not the results, and anyone who
 ## Watch the talk
 
 [AWS: Your Ally Against Observability Anti-Patterns](https://www.conf42.com/Observability_2024_Indika_Wimalasuriya_ally_antipatterns_aws) at Conf42 Observability 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

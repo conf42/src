@@ -53,3 +53,5 @@ SREs and DevSecOps engineers who own both reliability and the audit, and platfor
 ## Watch the talk
 
 [Deterministic Kubernetes Diagnostics with OpenTelemetry for Secure DevSecOps Operations](https://www.conf42.com/DevSecOps_2026_Mridula_Chilakamarri_kubernetes_opentelemetry_diagnostics) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -59,3 +59,5 @@ Analytics engineers, data platform teams and anyone whose stakeholders have stop
 ## Watch the talk
 
 [Data QA Nightmares: A Journey from Broken Dashboards to Observability Maturity](https://www.conf42.com/Observability_2025_Chaitanya_Reddy_Krishnama_dashboards_qa_nightmares) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Developers who use image models without knowing what a kernel or a stride is, an
 ## Watch the talk
 
 [Convolutional Neural Networks in Action](https://www.conf42.com/Machine_Learning_2021_Milecia_McGregor_Convolutional_Neural_Networks) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

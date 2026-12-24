@@ -49,3 +49,5 @@ Data engineers and ML engineers asked to "do personalization" who want a layer-b
 ## Watch the talk
 
 [Hyper-Personalization: Using AI & Analytics to Fuel Digital Transformation & Growth](https://www.conf42.com/Machine_Learning_2025_Lakshmi_Narayana_Gupta_Koralla_hyper_personalization) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

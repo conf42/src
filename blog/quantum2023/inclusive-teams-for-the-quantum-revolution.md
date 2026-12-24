@@ -48,3 +48,5 @@ Team leads, community organisers and anyone hiring into quantum or AI who wants 
 ## Watch the talk
 
 [Quantum computing: a technological and social revolution](https://www.conf42.com/Quantum_Computing_2023_Sara_Marzella_technological_social_revolution) at Conf42 Quantum Computing 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

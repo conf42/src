@@ -53,3 +53,5 @@ Engineers, architects and programme managers about to work on an HCM or ERP migr
 ## Watch the talk
 
 [Leveraging Global HCM Systems for HR Digital Transformation: A Strategic Implementation Approach](https://www.conf42.com/Machine_Learning_2025_Swetha_Priya_Sathiyam_hcm_transformation_implementation) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

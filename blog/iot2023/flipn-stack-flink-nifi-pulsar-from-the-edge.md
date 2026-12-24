@@ -45,3 +45,5 @@ Data engineers building IoT ingestion who want a working reference pipeline, and
 ## Watch the talk
 
 [Using the FLiPN Stack for Edge AI (Flink, NiFi, Pulsar)](https://www.conf42.com/Internet_of_Things_IoT_2023_Tim_Spann_David_Kjerrumgaard_flipn_stack_edge_ai_flink_nifi_pulsar) at Conf42 Internet of Things (IoT) 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

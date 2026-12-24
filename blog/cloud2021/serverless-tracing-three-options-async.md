@@ -57,3 +57,5 @@ Lumigo is a serverless observability platform, and its own back end runs on serv
 ## Watch the talk
 
 [Observability across serverless asynchronous managed services](https://www.conf42.com/Cloud_Native_2021_Aviad_Mor_observability_serverless_asynchronous_managed_services) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -52,3 +52,5 @@ ML engineers and architects taking a vision model out of a notebook and into an 
 ## Watch the talk
 
 [Building a Production Computer Vision Verification System for Warehouse Receiving](https://www.conf42.com/Cloud_Native_2026_Anton_Solomonov_computer_vision_verification) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

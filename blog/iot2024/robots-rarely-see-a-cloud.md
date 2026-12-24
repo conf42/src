@@ -55,3 +55,5 @@ Engineers working on industrial IoT who need to explain to an OT team why the cl
 ## Watch the talk
 
 [At the Edge of Robotic Applications](https://www.conf42.com/Internet_of_Things_IoT_2024_Chiara_Civardi_Petr_Aubrecht_robotics_applications_edge) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

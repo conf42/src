@@ -51,3 +51,5 @@ SREs and platform engineers who own monitoring and suspect their dashboards are 
 ## Watch the talk
 
 [Beyond Static Dashboards: How Rust-Powered Dynamic UIs Transform Cloud Infrastructure Management](https://www.conf42.com/Rustlang_2025_Tashi_Garg_cloud_ai_rust) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

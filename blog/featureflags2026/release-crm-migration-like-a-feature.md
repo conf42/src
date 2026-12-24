@@ -49,3 +49,5 @@ Anyone planning an enterprise platform migration, especially with personal or he
 ## Watch the talk
 
 [De-Risking a Legacy CRM Migration in Life Sciences: Feature-Flag-Driven Rollout Strategy for a Governed Salesforce Patient Engagement Platform](https://www.conf42.com/Feature_Flags_2026_Jaymin_Sutarwala_crm_migration_salesforce) at Conf42 Feature Flags 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Developers and product people new to generative AI who want the vocabulary and o
 ## Watch the talk
 
 [Unleashing the Power of Retrieval Augmented Generation to enhance AI-powered Applications](https://www.conf42.com/Python_2024_Joshua_Arvin_Lat_Sophie_Soliven_power_augmented_generation_ai) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Engineers and architects at retailers planning for peak season, or partway throu
 ## Watch the talk
 
 [Cloud-Native Retail at Scale: Agility, Resilience, and Cost Efficiency](https://www.conf42.com/Incident_Management_2025_Maruti_Pradeep_Pakalapati_retail_cloudnative_scalability) at Conf42 Incident Management 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -45,3 +45,5 @@ Teams running RAG over documents that change or must be removable on request: le
 ## Watch the talk
 
 [Make your LLM app sane again: Forgetting incorrect data in real time](https://www.conf42.com/Large_Language_Models_LLMs_2024_Olivier_Ruas_llm_app_forgetting) at Conf42 Large Language Models (LLMs) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

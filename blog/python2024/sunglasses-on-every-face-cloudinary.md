@@ -54,3 +54,5 @@ Python and web developers building catalogues, marketplaces or anything with use
 ## Watch the talk
 
 [Personalizing Your Images with AI-Powered Features](https://www.conf42.com/Python_2024_Sharon_Yelenik_personalizing_images_aipowered_features) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

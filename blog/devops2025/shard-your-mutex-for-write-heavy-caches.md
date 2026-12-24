@@ -45,3 +45,5 @@ Backend and systems engineers working on multi-threaded services, especially in 
 ## Watch the talk
 
 [Unlocking Efficiency: Sharded Synchronization in High-Frequency Write-Heavy Systems](https://www.conf42.com/DevOps_2025_Aleksander_Iskhakov_sharded_synchronization) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

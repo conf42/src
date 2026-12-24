@@ -58,3 +58,5 @@ Developers new to writing manifests, and DevOps teams who keep debugging deploy-
 ## Watch the talk
 
 [Edit, Debug, and Secure K8s Manifests: Why is it important and how can you get it right?](https://www.conf42.com/Kube_Native_2022_Ole_Lensmar_edit_debug__secure_k8s_anifests) at Conf42 Kube Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

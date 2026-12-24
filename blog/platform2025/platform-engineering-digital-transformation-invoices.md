@@ -53,3 +53,5 @@ Architects and platform leads who have to sell platform work to business stakeho
 ## Watch the talk
 
 [Platform Engineering and Digital Transformation: Bridging the Gap](https://www.conf42.com/Platform_Engineering_2025_Manik_Kashikar_Prachita_Kashikar_gap_bridging_digital) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

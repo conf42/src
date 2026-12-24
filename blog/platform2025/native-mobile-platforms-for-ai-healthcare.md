@@ -53,3 +53,5 @@ Mobile engineers moving into health tech, and platform teams who need a checklis
 ## Watch the talk
 
 [Platform Engineering for AI-Powered Healthcare: Native Mobile Architecture](https://www.conf42.com/Platform_Engineering_2025_Srikanth_Puram_mobile_healthcare_powered) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

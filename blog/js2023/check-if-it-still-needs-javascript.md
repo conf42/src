@@ -60,3 +60,5 @@ Frontend developers who learned their patterns before 2020 and haven't revisited
 ## Watch the talk
 
 [Stop using JavaScript for that: moving features from JS to CSS and HTML](https://www.conf42.com/JavaScript_2023_Kilian_Valkhof_moving_features_css_html) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

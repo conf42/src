@@ -50,3 +50,5 @@ Application developers and security reviewers adding an LLM feature to an existi
 ## Watch the talk
 
 [Security Threats in Modern LLM Applications: Risks & Defenses](https://www.conf42.com/Large_Language_Models_LLMs_2025_Kartheek_Medhavi_Penagamuri_Shriram_threats_risks_defenses) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

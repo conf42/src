@@ -57,3 +57,5 @@ Teams shipping RAG features into products who still review accuracy by eyeballin
 ## Watch the talk
 
 [Building Trust in Generative AI: Accuracy Evaluation and Automation](https://www.conf42.com/DevOps_2025_Nirhoshan_Sivaroopan_ai_accuracy_trust) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

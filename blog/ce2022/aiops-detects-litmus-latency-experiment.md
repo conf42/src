@@ -54,3 +54,5 @@ SREs evaluating or running an AIOps platform who want a repeatable way to check 
 ## Watch the talk
 
 [Chaos Experiments under the lens of AIOps](https://www.conf42.com/Chaos_Engineering_2022_Michele_Dodic_chaos_experiments_under_the_lens_of_aiops) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

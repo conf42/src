@@ -47,3 +47,5 @@ Mobile architects on any app with more than two teams in one codebase, and backe
 ## Watch the talk
 
 [Mobile as a Platform: How Five Autonomous Teams Ship into One 53-Million-User App](https://www.conf42.com/Platform_Engineering_2026_RanjithKumar_Ragavan_mobile_teams_app) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

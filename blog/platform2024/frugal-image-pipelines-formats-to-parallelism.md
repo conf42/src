@@ -49,3 +49,5 @@ Engineers starting out on a large image dataset, or inheriting a pipeline whose 
 ## Watch the talk
 
 [Building Efficient and Frugal Image Data Processing Pipelines](https://www.conf42.com/Platform_Engineering_2024_Anna_Heng_Chi_image_data_processing) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Platform engineers and SREs designing agent-driven remediation, and leaders deci
 ## Watch the talk
 
 [From Self-Service to Safe Autonomy: The Authority Shift](https://www.conf42.com/Platform_Engineering_2026_Ruby_Agarwal_autonomy_service_authority) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

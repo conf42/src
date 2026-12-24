@@ -52,3 +52,5 @@ Engineers and product people in fintech who own fraud rules and are curious what
 ## Watch the talk
 
 [Behavioral Analytics for Real-Time Fraud Prevention](https://www.conf42.com/Cloud_Native_2026_Sharath_Reddy_Polu_cloudarchitecture_backend_infra) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

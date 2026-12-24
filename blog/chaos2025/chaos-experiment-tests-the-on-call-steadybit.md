@@ -59,3 +59,5 @@ Steadybit is a chaos engineering platform for running controlled experiments on 
 ## Watch the talk
 
 [How to Build a Reliable System Under Unpredictable Conditions](https://www.conf42.com/Chaos_Engineering_2025_Benjamin_Wilms_reliable_system_unpredictable) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

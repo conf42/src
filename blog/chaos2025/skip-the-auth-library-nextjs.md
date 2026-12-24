@@ -45,3 +45,5 @@ Front-end and full-stack engineers, especially on Next.js, and tech leads who re
 ## Watch the talk
 
 [Why You Don’t Need That New Library: Sticking to Fundamentals](https://www.conf42.com/Chaos_Engineering_2025_Denis_Ermakov_library_fundamentals_need) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

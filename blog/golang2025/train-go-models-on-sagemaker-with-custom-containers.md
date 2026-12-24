@@ -47,3 +47,5 @@ Engineers evaluating SageMaker for regulated workloads, and Go developers who've
 ## Watch the talk
 
 [Accelerating Fintech Innovation with AWS SageMaker: Unlocking the Power of Predictive Analytics and Machine Learning](https://www.conf42.com/Golang_2025_Likhit_Mada_fintech_aws_sagemaker) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

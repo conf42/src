@@ -59,3 +59,5 @@ Platform and DevOps engineers who own clusters and want a checklist to audit aga
 ## Watch the talk
 
 [Securing Kubernetes: Best Practices and Strategies for the Modern Era](https://www.conf42.com/Incident_Management_2024_Manpreet_Singh_Sachdeva_26_kubernetes_security_practices) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

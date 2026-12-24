@@ -56,3 +56,5 @@ QA engineers and test leads who never get asked for an estimate, or get theirs c
 ## Watch the talk
 
 [Test estimation - how did I become a fortune-teller](https://www.conf42.com/Chaos_Engineering_2023_Grzegorz_Niczyporuk_test_estimation_fortuneteller) at Conf42 Chaos Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

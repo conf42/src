@@ -66,3 +66,5 @@ Chaos Native provides enterprise support for teams running LitmusChaos in produc
 ## Watch the talk
 
 [Chaos Engineering for Cloud Native](https://www.conf42.com/Cloud_Native_2021_Uma_Mukkara_reliability_cloud_native_systems) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

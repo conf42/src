@@ -52,3 +52,5 @@ Teams running sidecar Istio who wince at every upgrade, and anyone choosing a me
 ## Watch the talk
 
 [Ambient Mesh: The new sidecar less & faster Istio for zero trust](https://www.conf42.com/Kube_Native_2023_Md_Azmal_ambient_mesh_sidecar_zero_trust) at Conf42 Kube Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

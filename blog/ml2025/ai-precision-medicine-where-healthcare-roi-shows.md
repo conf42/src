@@ -47,3 +47,5 @@ Healthcare IT leads and ML engineers picking a first AI project, and anyone who 
 ## Watch the talk
 
 [AI in Precision Medicine: Transforming Healthcare Through Data-Driven Intelligence](https://www.conf42.com/Machine_Learning_2025_Peeyush_Khandelwal_medicine_healthcare_precision) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

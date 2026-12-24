@@ -51,3 +51,5 @@ Engineers moving toward security leadership, and Python developers who want to s
 ## Watch the talk
 
 [Scalable, Sustainable Cybersecurity for Any Size Organization](https://www.conf42.com/Python_2021_Gordon_Rudd_cybersecurity_scalability_sustainability_ciso) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

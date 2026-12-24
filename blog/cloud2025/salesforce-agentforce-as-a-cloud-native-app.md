@@ -42,3 +42,5 @@ Salesforce architects and admins who want to explain the platform's internals to
 ## Watch the talk
 
 [Salesforce Platform & AI Agentforce as a CloudNative App](https://www.conf42.com/Cloud_Native_2025_Pradeep_Reddy_Guttha_salesforce_ecosystem_development) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

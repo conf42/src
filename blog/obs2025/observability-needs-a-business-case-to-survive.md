@@ -45,3 +45,5 @@ Engineering managers building the case for observability investment, and teams e
 ## Watch the talk
 
 [Beyond Metrics: AI-Powered Observability in Microservices Architectures](https://www.conf42.com/Observability_2025_Srinivas_Sriram_Mantrala_microservices_metrics_architectures) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ Engineers building RAG or search who picked HNSW because a tutorial did. It's a 
 ## Watch the talk
 
 [Vector Databases 101 - How do they work?](https://www.conf42.com/Machine_Learning_2024_Stephen_Batifol_vector_databases_work) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

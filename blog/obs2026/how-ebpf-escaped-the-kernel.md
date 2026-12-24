@@ -51,3 +51,5 @@ Engineers who've heard eBPF mentioned in every observability pitch and want to k
 ## Watch the talk
 
 [How Kernel Programming Escaped the Kernel](https://www.conf42.com/Observability_2026_Anais_Dotis_ebpf_linux_networking) at Conf42 Observability 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Platform and network engineers curious about infrastructure as code beyond the u
 ## Watch the talk
 
 [5G Infrastructure Automation: Building the Foundation for Data-Driven Smart Cities](https://www.conf42.com/Machine_Learning_2025_Anil_Thimmapuram_automation_infrastructure_smart) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

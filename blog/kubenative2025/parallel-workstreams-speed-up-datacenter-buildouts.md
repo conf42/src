@@ -53,3 +53,5 @@ Infrastructure and network engineers, capacity planners and anyone running large
 ## Watch the talk
 
 [Accelerating Cloud Datacenter Buildouts: Strategies for Faster Deployment](https://www.conf42.com/Kube_Native_2025_Vamsi_Gadireddy_datacenter_deployment_acceleration) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

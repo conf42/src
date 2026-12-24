@@ -50,3 +50,5 @@ Small teams and startups on VMs deciding whether to containerise, and engineers 
 ## Watch the talk
 
 [Hosting Applications on VPS vs Docker: Key Differences and Best Practices](https://www.conf42.com/Chaos_Engineering_2025_Vivek_Kumar_apps_vps_docker) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

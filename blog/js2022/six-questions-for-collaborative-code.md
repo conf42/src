@@ -49,3 +49,5 @@ Juniors, bootcamp grads, and the seniors who pair with them. It is a conversatio
 ## Watch the talk
 
 [Clean, Concise, Collaborative Code](https://www.conf42.com/JavaScript_2022_Chris_Miller_Liz_Kaufman_clean_concise_collaborative_code) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

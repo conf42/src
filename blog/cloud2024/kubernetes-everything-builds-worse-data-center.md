@@ -56,3 +56,5 @@ Engineers and leads designing a SaaS product that must run on more than one clou
 ## Watch the talk
 
 [Cloud agnostic & multi tenant application challenges and solutions](https://www.conf42.com/Cloud_Native_2024_Abhay_Dutt_Paroha_cloud_agnostic_application) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

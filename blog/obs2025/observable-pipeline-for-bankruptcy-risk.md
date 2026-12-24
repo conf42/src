@@ -53,3 +53,5 @@ Data engineers running Spark or Airflow pipelines in regulated industries, and a
 ## Watch the talk
 
 [Observing the Invisible: Cloud-Native Observability for Real-Time Financial Risk Detection](https://www.conf42.com/Observability_2025_Diliprao_Boinapally_financial_risk_cloudnative) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

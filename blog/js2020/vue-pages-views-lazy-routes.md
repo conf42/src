@@ -47,3 +47,5 @@ Developers starting with Vue who want sensible defaults for structure and a map 
 ## Watch the talk
 
 [Building Awesome UI Applications With Vue](https://www.conf42.com/JavaScript_2020_Ahmed_Bankole_ui_applications_vue) at Conf42 JavaScript 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

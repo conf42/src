@@ -53,3 +53,5 @@ Platform teams figuring out what their platform's API should be, and anyone stil
 ## Watch the talk
 
 [The Only Thing That Matters In DevOps Is...](https://www.conf42.com/Cloud_Native_2022_Viktor_Farcic_only_thing_that_matters_in_devops) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

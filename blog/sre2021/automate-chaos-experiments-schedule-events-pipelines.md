@@ -52,3 +52,5 @@ Teams that already run chaos experiments on AWS and want them to keep up with th
 ## Watch the talk
 
 [Improve Resilience with automated chaos engineering](https://www.conf42.com/Site_Reliability_Engineering_2021_Gunnar_Grosch_resiliency_performance_automated_chaos_engineering) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

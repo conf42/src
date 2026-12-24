@@ -62,3 +62,5 @@ SRE managers building a GenAI roadmap who want a long list of candidate use case
 ## Watch the talk
 
 [SRE 2.0: Amplifying Reliability with GenAI](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Indika_Wimalasuriya_amplifying_genai_reliability) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

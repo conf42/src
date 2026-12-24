@@ -63,3 +63,5 @@ Luciano introduces fourTheorem as a service company focused on cloud and AWS, do
 ## Watch the talk
 
 [Let's build a 0-cost invite-only website with Next.js and Airtable!](https://www.conf42.com/JavaScript_2022_Luciano_Mammino_0cost_website_nextjs_airtable) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

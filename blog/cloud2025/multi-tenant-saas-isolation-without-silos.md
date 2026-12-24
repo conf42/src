@@ -53,3 +53,5 @@ Engineers designing a new SaaS product, and teams deciding whether their shared-
 ## Watch the talk
 
 [Optimizing Multi-Tenant SaaS: Scalable Architectures for Performance, Security, and Cost Efficiency](https://www.conf42.com/Cloud_Native_2025_Shinu_Pushpan_saas_multitenancy_security) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

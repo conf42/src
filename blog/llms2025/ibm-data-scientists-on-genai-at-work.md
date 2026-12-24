@@ -43,3 +43,5 @@ Data scientists and team leads wondering what the job looks like with a model in
 ## Watch the talk
 
 [Beyond Hype: The Practical Evolution of Data Science with Generative AI](https://www.conf42.com/Large_Language_Models_LLMs_2025_Omer_Ali_Omer_Syeda_Narmeen_science_evolution_practical) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

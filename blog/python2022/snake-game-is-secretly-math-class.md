@@ -58,3 +58,5 @@ Teachers and teacher trainers looking for free, Linux-friendly ways to bring pro
 ## Watch the talk
 
 [How to use Python to create better math lessons](https://www.conf42.com/Python_2022_Jeronimo_Medina_Madruga_create_better_math_lessons) at Conf42 Python 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

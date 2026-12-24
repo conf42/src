@@ -53,3 +53,5 @@ Developers and product people who need a clear mental model of multimodal AI bef
 ## Watch the talk
 
 [Inside Multimodal Models](https://www.conf42.com/Prompt_Engineering_2024_Bethany_Jepchumba_multimodal_models_data) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

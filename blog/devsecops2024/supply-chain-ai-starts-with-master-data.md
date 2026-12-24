@@ -54,3 +54,5 @@ Engineers and architects joining a supply chain or ERP team who want a practitio
 ## Watch the talk
 
 [Leveraging AI for Resilient Supply Chains: Navigating Complexity and Disruptions with DevSecOps](https://www.conf42.com/DevSecOps_2024_Madhusudan_S_Vadigicherla_ai_supply_chains) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

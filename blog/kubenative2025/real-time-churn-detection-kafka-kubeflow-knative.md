@@ -47,3 +47,5 @@ ML and data platform engineers at marketplaces, subscription businesses or anyon
 ## Watch the talk
 
 [Building Intelligent Retention Engines: Real-Time Churn Detection with AI on Kubernetes](https://www.conf42.com/Kube_Native_2025_Gaurav_Sunkar_retention_churn_ai) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

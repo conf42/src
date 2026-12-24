@@ -54,3 +54,5 @@ Harness builds the software delivery platform used in both demos, including Harn
 ## Watch the talk
 
 [Continuous Resilience with Chaos Engineering](https://www.conf42.com/Chaos_Engineering_2023_Uma_Mukkara_continuous_resilience) at Conf42 Chaos Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

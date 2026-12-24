@@ -52,3 +52,5 @@ Students and developers learning quantum algorithms who want to see what a circu
 ## Watch the talk
 
 [Uranium - a visual quantum computing platform](https://www.conf42.com/Quantum_Computing_2022_Radu_Marginean_uranium_visual_platform) at Conf42 Quantum Computing 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -43,3 +43,5 @@ Related talks from the same event: [Chaos Engineering for Multi-Region Kafka](ht
 ## Watch the talk
 
 [Predicting the Blast Radius, Then Spending Your One Experiment](https://www.conf42.com/Chaos_Engineering_2026_Kevin_Brown_blast_radius_experiment) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

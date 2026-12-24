@@ -44,3 +44,5 @@ Architects and Go engineers adding LLM features to retail or marketplace backend
 ## Watch the talk
 
 [Building Cognitive Commerce Platforms in Go: Architecting LLM-Driven Intelligence for Grocery Retail and E-Commerce](https://www.conf42.com/Golang_2026_Sanjay_Basu_building_cognitive_commerce) at Conf42 Golang 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

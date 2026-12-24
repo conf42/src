@@ -56,3 +56,5 @@ Backend developers who suspect a memory leak and don't yet have a routine for pr
 ## Watch the talk
 
 [Taming Memory Leaks in Node.js: A Deep Dive into Diagnostics and Solutions](https://www.conf42.com/JavaScript_2024_Muhammad_Yasir_Rafique_42_memoryleaks_nodejs_diagnostics) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

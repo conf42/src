@@ -67,3 +67,5 @@ In the talk, Simon walks through the Hugging Face Hub (models, datasets, Spaces)
 ## Watch the talk
 
 [Machine Learning 2.0 with Hugging Face](https://www.conf42.com/Machine_Learning_2022_Julien_Simon_hugging_face) at Conf42 Machine Learning 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

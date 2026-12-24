@@ -53,3 +53,5 @@ Data scientists and platform engineers building ML for industrial or IoT setting
 ## Watch the talk
 
 [AI-Powered Digital Twins: Revolutionary Patterns for Smart Manufacturing](https://www.conf42.com/Cloud_Native_2025_Vinoth_Manamala_digital_twins_manufacturing) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ ML engineers and MLOps teams responsible for models in production, and SREs who'
 ## Watch the talk
 
 [Chaos Engineering: At the age of AI and ML](https://www.conf42.com/Chaos_Engineering_2022_Soumen_Chatterjee_Nathalie_Rauschmayr_at_the_age_of_ai_and_ml) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

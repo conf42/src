@@ -47,3 +47,5 @@ Engineering managers and team leads whose bug backlog keeps losing to the roadma
 ## Watch the talk
 
 [Debugging debugging; why we must approach debugging differently](https://www.conf42.com/Cloud_Native_2023_Elinor_Sapir_debugging_debugging_differently) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

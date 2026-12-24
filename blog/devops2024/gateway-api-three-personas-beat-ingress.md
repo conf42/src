@@ -57,3 +57,5 @@ Anyone still running Ingress with a drawer full of controller-specific annotatio
 ## Watch the talk
 
 [K8s Gateway API 101](https://www.conf42.com/DevOps_2024_Gregorio_Palama_k8s_gateway_api) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

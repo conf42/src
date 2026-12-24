@@ -52,3 +52,5 @@ Engineers building integrations between HR, payroll and financial products, and 
 ## Watch the talk
 
 [Architecting Scalable Platforms for Financial Wellness Through HCM–FinTech Integration](https://www.conf42.com/Platform_Engineering_2025_Hitesh_Pahuja_wellness_hcm_fintech) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

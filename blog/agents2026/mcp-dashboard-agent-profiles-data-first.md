@@ -50,3 +50,5 @@ Teams building natural-language analytics over enterprise systems, and anyone fi
 ## Watch the talk
 
 [From Prompt to Production Dashboard: Agentic AI with MCP Servers and Live Data](https://www.conf42.com/AI_Agents_2026_Rohit_Deshpande_Scott_Young_mcp_dashboards_live) at Conf42 AI Agents 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

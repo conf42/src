@@ -53,3 +53,5 @@ Design verification engineers and EDA tool builders, plus ML engineers looking f
 ## Watch the talk
 
 [Machine Learning Innovations in Hardware Verification for High-Speed Protocol Testing](https://www.conf42.com/Machine_Learning_2025_Jena_Abraham_hardware_verification_innovations) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -61,3 +61,5 @@ Engineers and architects in financial services who need to explain to a security
 ## Watch the talk
 
 [Observability in the Cloud: Enhancing Security and Trust in Modern Banking](https://www.conf42.com/Observability_2025_Subrahmanyam_Mamidi_security_trust_banking) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

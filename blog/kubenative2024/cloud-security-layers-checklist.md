@@ -53,3 +53,5 @@ Engineers moving into cloud security, developers who want to see how their part 
 ## Watch the talk
 
 [Securing the Cloud: Multi-Layered Protection and Advanced Threat Detection for Modern Enterprises](https://www.conf42.com/Kube_Native_2024_Venukumar_Chirlawar_cloud_security_threat_detection_multilayered) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

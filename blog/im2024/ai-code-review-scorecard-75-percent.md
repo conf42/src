@@ -61,3 +61,5 @@ Engineering managers and tech leads building the case for AI review or test tool
 ## Watch the talk
 
 [AI-Driven Code Review and Quality Assurance: Transforming Software Development with Intelligent Automation](https://www.conf42.com/Incident_Management_2024_Prakash_Raj_Ojha_33_code_review_automation) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

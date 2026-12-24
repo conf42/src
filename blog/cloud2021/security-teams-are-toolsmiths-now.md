@@ -50,3 +50,5 @@ Platform and security engineers designing a DevSecOps pipeline, and developers w
 ## Watch the talk
 
 [Continuous Security - Building Security into your Pipelines](https://www.conf42.com/Cloud_Native_2021_Matt_Jarvis_conunuous_security_pipelines) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

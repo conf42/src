@@ -51,3 +51,5 @@ Data and platform engineers who enjoy a good analogy, anyone working on edge or 
 ## Watch the talk
 
 [Unlocking the Cosmos: Revolutionizing Data Engineering for Space Exploration](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Siddhartha_Parimi_unlocking_cosmos_revolutionizing) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

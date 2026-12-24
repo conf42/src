@@ -63,3 +63,5 @@ Anyone still running Ingress with a page of annotations, platform teams choosing
 ## Watch the talk
 
 [Beyond Kubernetes Ingress (with Gateway API)](https://www.conf42.com/Cloud_Native_2023_Shane_Utt_beyondkubernetes_ingress_gateway_api) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

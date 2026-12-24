@@ -52,3 +52,5 @@ Engineers building AI features into regulated workflows, and anyone curious how 
 ## Watch the talk
 
 [Dragon Copilot: AI-Powered Clinical Assistant Transforming Healthcare Workflows and Patient Care](https://www.conf42.com/Kube_Native_2025_Tharun_Nallamothu_copilot_clinical_workflows) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

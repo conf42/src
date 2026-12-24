@@ -52,3 +52,5 @@ Infrastructure engineers and SREs who now run GPU clusters for training or simul
 ## Watch the talk
 
 [Overcoming Interconnect Bottlenecks in GPU-Accelerated HPC Clusters for Scalable Exascale Performance](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Murali_Krishna_Reddy_Mandalapu_overcoming_interconnect_bottlen) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

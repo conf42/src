@@ -47,3 +47,5 @@ ML platform engineers asked to run RLHF or fine-tuning on Kubernetes, and infra 
 ## Watch the talk
 
 [Scaling Reinforcement Learning with Human Feedback in Distributed Cloud Systems](https://www.conf42.com/Kube_Native_2025_Jyotirmoy_Sundi_reinforcement_learning_distributed) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

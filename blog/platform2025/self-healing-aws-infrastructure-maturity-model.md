@@ -52,3 +52,5 @@ AWS platform and SRE teams with a pile of runbooks and an appetite to automate t
 ## Watch the talk
 
 [Platform Engineering with AI-Driven Self-Healing AWS Infrastructure](https://www.conf42.com/Platform_Engineering_2025_Sreeja_Reddy_Challa_aws_healing_self) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

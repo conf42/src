@@ -47,3 +47,5 @@ Engineers and managers starting a FinOps practice, or anyone who has to explain 
 ## Watch the talk
 
 [Mastering Cloud Cost Efficiency: Strategic Optimization for Cloud-Native Success](https://www.conf42.com/Chaos_Engineering_2025_Hari_Yerramsetty_cost_optimization_success) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

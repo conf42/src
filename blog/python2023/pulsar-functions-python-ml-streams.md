@@ -49,3 +49,5 @@ Python developers who need to get events in and out of a broker without writing 
 ## Watch the talk
 
 [Build ML Enhanced Event Streaming Apps with Python Microservices](https://www.conf42.com/Python_2023_Tim_Spann_David_Kjerrumgaard_ml_enhanced_event_streaming_apps_microservices) at Conf42 Python 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

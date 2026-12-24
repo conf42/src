@@ -49,3 +49,5 @@ Incident commanders and SRE leads in healthcare, fintech or any EU-facing platfo
 ## Watch the talk
 
 [When Compliance Meets Crisis: Managing Regulatory Incidents in HIPAA, GDPR, and DMA Environments](https://www.conf42.com/Incident_Management_2025_Nisheedh_Raveendran_compliance_hipaa_gdpr) at Conf42 Incident Management 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

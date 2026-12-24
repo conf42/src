@@ -54,3 +54,5 @@ Platform and SRE engineers who have just been handed an IoT or industrial fleet 
 ## Watch the talk
 
 [Edge Intelligence: Optimizing Distributed Systems with Real-Time Analytics at the Source](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srinivas_Vallabhaneni_edge_intelligence_optimizing) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

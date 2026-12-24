@@ -53,3 +53,5 @@ The code is in her article on implementing hexagonal architecture for serverless
 ## Watch the talk
 
 [Building resilient applications - Implementing Hexagonal Architecture in Serverless Applications with Python](https://www.conf42.com/Python_2024_Hazel_Andrea_Saenz_Giron_resilient_applications_serverless) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

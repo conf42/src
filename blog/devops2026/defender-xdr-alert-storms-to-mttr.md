@@ -57,3 +57,5 @@ SOC leads and security engineers on Microsoft Defender and Sentinel, and SREs wh
 ## Watch the talk
 
 [Defender XDR in the Real World: From Alert Fatigue to Measurable Risk Reduction](https://www.conf42.com/DevOps_2026_Nikolay_Milyaev_xdr_security_analytics) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

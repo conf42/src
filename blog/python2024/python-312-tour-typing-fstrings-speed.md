@@ -56,3 +56,5 @@ Anyone still on 3.11 or older planning an upgrade, and library authors who want 
 ## Watch the talk
 
 [Exploring the Latest Features of Python 3.12](https://www.conf42.com/Python_2024_Dmitrii_Ivashchenko_latest_features_python_312) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

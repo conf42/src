@@ -49,3 +49,5 @@ Teams already on Argo CD who are copy-pasting Application manifests per cluster,
 ## Watch the talk
 
 [Deploy N applications to N clusters using Argo CD ApplicationSet](https://www.conf42.com/Site_Reliability_Engineering_2021_Dewan_Ahmed_deploy_applications_clusters_appset) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -56,3 +56,5 @@ Juniors and bootcamp graduates heading into front-end interviews, and framework-
 ## Watch the talk
 
 [Put Down Javascript - How Building Fundamentals Will Help You Level Up](https://www.conf42.com/JavaScript_2020_Colby_Fayock_building_fundamentals) at Conf42 JavaScript 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

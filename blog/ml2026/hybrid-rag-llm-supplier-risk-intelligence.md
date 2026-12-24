@@ -51,3 +51,5 @@ Procurement, compliance and risk engineering teams evaluating LLMs, and anyone b
 ## Watch the talk
 
 [Explainable Hybrid RAG–LLM Framework for Dynamic Supplier Risk Intelligence](https://www.conf42.com/Machine_Learning_2026_Sujith_Vadakkepati_deployment_containers_kubernetes) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -48,3 +48,5 @@ Data engineers and architects weighing a move from a classic warehouse or a spra
 ## Watch the talk
 
 [Breaking Data Silos: How Lakehouse Architectures Are Transforming Exabyte-Scale Enterprise Data Management](https://www.conf42.com/Cloud_Native_2025_Siddhartha_Parimi_data_silos_unification) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

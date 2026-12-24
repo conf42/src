@@ -47,3 +47,5 @@ Tech leads tired of the onboarding wiki, maintainers who want contributors to ge
 ## Watch the talk
 
 [Using development containers for instant developer onboarding](https://www.conf42.com/Python_2022_Yshay_Yaacobi_instant_selfcontained_development_environments) at Conf42 Python 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

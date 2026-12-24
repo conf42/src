@@ -52,3 +52,5 @@ Teams running batch or scientific workloads with deadlines across more than one 
 ## Watch the talk
 
 [Autonomous Multi-Cloud Serverless Deployment and Optimized Management](https://www.conf42.com/DevOps_2023_Maciej_Riedl_autonomous_multicloud_serverless_deployment_optimized_management) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

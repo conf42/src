@@ -56,3 +56,5 @@ Supply chain and AppSec engineers who own the scanner dashboard, and anyone sign
 ## Watch the talk
 
 [Your SBOM Stops at the model](https://www.conf42.com/DevSecOps_2026_Emmy_Eide_sbom_models_supplychain) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

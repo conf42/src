@@ -54,3 +54,5 @@ Certus Cybersecurity is the security consulting firm Swapnil co-founded; the sto
 ## Watch the talk
 
 [Shift up: Continous Security and feedback loop in production](https://www.conf42.com/Chaos_Engineering_2021_Swapnil_Deshmukh_shift_up_security_feedback_loop) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

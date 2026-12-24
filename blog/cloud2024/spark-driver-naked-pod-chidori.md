@@ -53,3 +53,5 @@ Data platform engineers running Spark on Kubernetes, especially the ones who hav
 ## Watch the talk
 
 [Chidori - AI/ML Cluster Management Platform](https://www.conf42.com/Cloud_Native_2024_Ahmed_Gaber_Nadine_Khaled_chidori_ai_ml_cluster) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

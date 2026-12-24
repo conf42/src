@@ -45,3 +45,5 @@ Data engineers juggling Pandas or PyArrow across local and cloud storage should 
 ## Watch the talk
 
 [Distributed File Systems Made Easy with Python's fsspec](https://www.conf42.com/Python_2025_Guy_Hardonag_file_systems_python) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

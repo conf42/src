@@ -51,3 +51,5 @@ Platform engineers running shared clusters for many teams or customers, especial
 ## Watch the talk
 
 [Cell-Based Isolation for Multi-Tenant Platforms on Kubernetes](https://www.conf42.com/DevSecOps_2026_Lahiru_De_Silva_kubernetes_multitenancy_isolation) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

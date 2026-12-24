@@ -47,3 +47,5 @@ Developers and students who want the whole microservices vocabulary in one pass,
 ## Watch the talk
 
 [Building Scalable E-Commerce Backend with Microservices (Node.js, Express, MongoDB, AMQP)](https://www.conf42.com/JavaScript_2024_Jubin_Thomas_30_scalablebackend_microservices_ecommerce) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

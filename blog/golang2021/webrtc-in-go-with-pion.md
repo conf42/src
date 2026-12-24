@@ -58,3 +58,5 @@ Go developers building anything real-time or peer-to-peer, and anyone who has st
 ## Watch the talk
 
 [WebRTC: The secret power you didn't know Go has](https://www.conf42.com/Golang_2021_Sean_Dubois_WebRTC_secret_power) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

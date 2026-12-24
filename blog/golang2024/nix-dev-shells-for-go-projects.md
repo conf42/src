@@ -55,3 +55,5 @@ Go developers who have lost a morning to a CI-only linter failure, and anyone wh
 ## Watch the talk
 
 [Using Nix to create reproducible Golang development environments](https://www.conf42.com/Golang_2024_Haseeb_Majid_using_nix_reproducible) at Conf42 Golang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

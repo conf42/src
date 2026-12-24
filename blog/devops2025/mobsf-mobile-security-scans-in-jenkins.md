@@ -55,3 +55,5 @@ Mobile and DevOps engineers who own a Jenkins pipeline and have no mobile securi
 ## Watch the talk
 
 [Mobile Application Security Assessments Automation with MobSF and Jenkins pipeline](https://www.conf42.com/DevOps_2025_Sheshananda_Reddy_Kandula_mobile_security_automation) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

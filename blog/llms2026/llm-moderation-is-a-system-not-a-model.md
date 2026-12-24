@@ -53,3 +53,5 @@ Trust and safety engineers, ML engineers working on rare-class problems and anyo
 ## Watch the talk
 
 [Building an ML Automoderation System for LLM-Augmented Online Platforms](https://www.conf42.com/Large_Language_Models_LLMs_2026_Andrei_Shcherbinin_moderation_safety_platforms) at Conf42 Large Language Models (LLMs) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

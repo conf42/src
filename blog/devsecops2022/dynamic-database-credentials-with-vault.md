@@ -53,3 +53,5 @@ Teams that still keep one shared PostgreSQL password in CI variables, and anyone
 ## Watch the talk
 
 [Who's managing the credential for your data infrastructure?](https://www.conf42.com/DevSecOps_2022_Dewan_Ahmed_managing_credential_managed_database) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

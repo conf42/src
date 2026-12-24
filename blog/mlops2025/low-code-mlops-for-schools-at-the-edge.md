@@ -43,3 +43,5 @@ Engineers and architects in edtech, public sector or nonprofit settings, and any
 ## Watch the talk
 
 [Scaling Educational AI at the Edge: MLOps Strategies for Low-Code Platforms in Resource-Constrained Environments](https://www.conf42.com/MLOps_2025_Lalitha_Potharalanka_scaling_educational_ai) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

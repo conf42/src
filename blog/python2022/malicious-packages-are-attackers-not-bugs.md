@@ -51,3 +51,5 @@ Security engineers and platform teams who own a package mirror or an artifact se
 ## Watch the talk
 
 [Why attackers in Code packages are getting a Pass](https://www.conf42.com/Python_2022_Tzachi_Zornstain_attackers_code_packages) at Conf42 Python 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Marketing and growth leads looking for a starting list of LLM-assisted workflows
 ## Watch the talk
 
 [Unleashing the Power of LLMs: Revolutionizing Marketing Strategies](https://www.conf42.com/Large_Language_Models_LLMs_2024_Venkata_Sai_Chaitanya_Gatreddi_revolutionizing_marketing_strategies) at Conf42 Large Language Models (LLMs) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

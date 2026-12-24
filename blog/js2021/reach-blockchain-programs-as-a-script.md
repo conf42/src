@@ -57,3 +57,5 @@ Reach Platform makes Reach, a blockchain-agnostic language with JavaScript synta
 ## Watch the talk
 
 [Breaking Into Blockchain Development with JavaScript](https://www.conf42.com/JavaScript_2021_Jay_McCarthy_Blockchain_Development) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

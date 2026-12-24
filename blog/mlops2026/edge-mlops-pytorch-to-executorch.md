@@ -47,3 +47,5 @@ Android and mobile engineers who want a small, complete ExecuTorch example, and 
 ## Watch the talk
 
 [Edge MLOps: Building a Pipeline from PyTorch Training to On-Device Inference with ExecuTorch](https://www.conf42.com/MLOps_2026_RanjithKumar_Ragavan_executorch_pytorch_edge) at Conf42 MLOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

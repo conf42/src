@@ -57,3 +57,5 @@ Platform engineers building data pipelines that start outside the data centre, a
 ## Watch the talk
 
 [Edge-to-Core Machine Learning and Data Pipeline on Kubernetes for Smart City use case](https://www.conf42.com/Machine_Learning_2022_Karan_Singh_edgetocore_data_pipeline_kubernetes_smart_city) at Conf42 Machine Learning 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Every developer, sysadmin and help desk engineer who might be first to notice so
 ## Watch the talk
 
 [Incident Response, for Developers](https://www.conf42.com/Incident_Management_2023_Tanya_Janca_incident_response_developers) at Conf42 Incident Management 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

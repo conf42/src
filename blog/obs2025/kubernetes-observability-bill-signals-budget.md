@@ -59,3 +59,5 @@ Kubernetes platform teams and engineering managers who own the monitoring line i
 ## Watch the talk
 
 [Shrinking the Observability Bill: Smart Strategies for Cost-Effective Kubernetes Monitoring](https://www.conf42.com/Observability_2025_Aritra_Ghosh_shrinking_kubernetes_cost) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

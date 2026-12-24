@@ -49,3 +49,5 @@ Network and platform engineers at cable and broadband operators, and anyone buil
 ## Watch the talk
 
 [Building a Unified DOCSIS Platform with Go: Simplifying Multi-Vendor Deployment and Network Performance](https://www.conf42.com/Golang_2026_Harsha_Vardhani_Talluri_building_unified_docsis) at Conf42 Golang 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

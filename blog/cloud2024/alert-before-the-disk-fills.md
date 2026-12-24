@@ -50,3 +50,5 @@ Developers who own a service in production for the first time, and teams whose d
 ## Watch the talk
 
 [How to set up reliable monitoring and alerts for cloud applications](https://www.conf42.com/Cloud_Native_2024_Israel_Heringer_reliable_monitoring_alerts) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

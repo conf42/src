@@ -49,3 +49,5 @@ SREs and platform engineers who already use flags for releases and want to exten
 ## Watch the talk
 
 [Building Self-Healing Cloud Infrastructure with Feature Flags](https://www.conf42.com/Feature_Flags_2026_Prateek_Jindal_cloud_infrastructure_flags) at Conf42 Feature Flags 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

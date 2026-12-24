@@ -54,3 +54,5 @@ Anyone classifying short, messy text at volume, and anyone about to propose a tr
 ## Watch the talk
 
 [Coding Noisy Product Names for Consumer Price Statistics: Trie Rules, Bag-of-Words and Reliability-Weighted Labeling](https://www.conf42.com/MLOps_2026_Vladimir_Beskorovainyi_noisy_trie_labeling) at Conf42 MLOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

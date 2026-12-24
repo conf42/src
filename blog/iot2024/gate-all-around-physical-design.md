@@ -51,3 +51,5 @@ Physical design and backend engineers who want a compact checklist of what GAA c
 ## Watch the talk
 
 [Revolutionizing Physical Design: Unlocking the Potential of FinFET to Gate-All-Around Technologies for Next-Gen Chips](https://www.conf42.com/Internet_of_Things_IoT_2024_Ramalinga_Reddy_Kotapati_chip_technology) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

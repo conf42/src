@@ -49,3 +49,5 @@ Teams that want product analytics without standing up a streaming platform, and 
 ## Watch the talk
 
 [Building Near Real-time Fully Managed Analytics Solution with Minimum to No Coding on AWS](https://www.conf42.com/Site_Reliability_Engineering_2021_Shubhankar_Sumar_ecommerce_data_analytics_solution_no_coding) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

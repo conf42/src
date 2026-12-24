@@ -50,3 +50,5 @@ Platform and security engineers running Azure or GCP who rely on pipeline scanni
 ## Watch the talk
 
 [A Comprehensive Approach to Cloud Security Posture Management: Integrating Infrastructure as Code, AI-Driven Monitoring, and Reactive Security](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Santosh_Bompally_comprehensive_approach_cloud) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

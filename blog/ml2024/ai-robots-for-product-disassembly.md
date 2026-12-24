@@ -48,3 +48,5 @@ Engineers curious about where ML meets physical manufacturing, sustainability te
 ## Watch the talk
 
 [Revolutionizing Sustainability: AI-Driven Disassembly for a Circular Economy](https://www.conf42.com/Machine_Learning_2024_Lav_Kumar_revolutionizing_sustainability_circular) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

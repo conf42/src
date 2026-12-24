@@ -54,3 +54,5 @@ Engineering managers and SREs deciding where to start with AIOps, especially if 
 ## Watch the talk
 
 [AI-Powered Reliability: Stop Fighting Fires, Start Preventing Them](https://www.conf42.com/DevOps_2026_Aravind_Sekar_reliability_prevention_ai) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -45,3 +45,5 @@ Engineers working in regulated industries (pharma, medical devices, anything wit
 ## Watch the talk
 
 [SRE-Driven Automation of FLEX2 Analytics in AMBR250 Upstream Biologics Workflows](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Amogha_Tenneti_driven_automation_flex) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -65,3 +65,5 @@ Platform and security engineers who have to prove compliance (SOC 2, FedRAMP) fo
 ## Watch the talk
 
 [Kubernetes audit log best practices](https://www.conf42.com/Cloud_Native_2023_Kenneth_DuMez_kubernetes_audit_log) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -66,3 +66,5 @@ Smartnumbers is a telecom software company covering fraud prevention, call manag
 ## Watch the talk
 
 [Successful Go for microservices architecture](https://www.conf42.com/Golang_2022_Herve_AhLeung_successful_microservices_architecture) at Conf42 Golang 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

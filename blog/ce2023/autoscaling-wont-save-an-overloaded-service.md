@@ -57,3 +57,5 @@ SREs and backend engineers whose overload plan is to add replicas, and anyone wh
 ## Watch the talk
 
 [Graceful Degradation: Keeping The Lights On When Everything Goes Wrong](https://www.conf42.com/Chaos_Engineering_2023_Tanveer_Gill_graceful_degradation_everything_goes_wrong) at Conf42 Chaos Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

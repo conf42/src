@@ -39,3 +39,5 @@ Engineers who own login for latency-sensitive products (gaming, betting, trading
 ## Watch the talk
 
 [Zero to Fifty: Engineering Sub-50ms IAM Architecture for High-Stakes Gaming Platforms](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Aditi_Mallesh_zero_fifty_engineering) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

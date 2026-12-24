@@ -50,3 +50,5 @@ DevOps and platform engineers who own an internal tool or product that the secur
 ## Watch the talk
 
 [From Zero to a DevSecOps Hero: Extending Microsoft Sentinel](https://www.conf42.com/DevOps_2026_Gareth_Emslie_sentinel_security_automation) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

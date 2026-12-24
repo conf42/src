@@ -55,3 +55,5 @@ Python developers who touch MySQL and still alt-tab to a separate client, DBAs w
 ## Watch the talk
 
 [Python and the New MySQL Shell](https://www.conf42.com/Python_2021_Dave_Stokes_MySQL_shell_sql_nosql_JSON) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

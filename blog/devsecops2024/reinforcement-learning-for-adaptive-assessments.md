@@ -58,3 +58,5 @@ People building internal training or certification programmes, including securit
 ## Watch the talk
 
 [Leveraging Reinforcement Learning for Adaptive, AI-Driven Security Assessments in DevSecOps](https://www.conf42.com/DevSecOps_2024_Vijay_Kumar_Valaboju_reinforcement_learning_assessments) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

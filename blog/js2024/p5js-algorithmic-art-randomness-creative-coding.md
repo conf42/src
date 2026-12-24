@@ -57,3 +57,5 @@ Front-end developers who miss making things for fun, designers curious about cod
 ## Watch the talk
 
 [Infinite Patterns in the Digital Canvas: Unleashing Creativity with JavaScript in Algorithmic Art](https://www.conf42.com/JavaScript_2024_Francisca_Beatriz_Medina_Concha_24_algorithmicart_creativity) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

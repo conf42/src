@@ -57,3 +57,5 @@ Teams already shipping with CDK, especially in Python, and platform engineers bu
 ## Watch the talk
 
 [AWS CDK - Best Practices From The Trenches](https://www.conf42.com/Cloud_Native_2023_Ran_Isenberg_aws_cdk_best_practices) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

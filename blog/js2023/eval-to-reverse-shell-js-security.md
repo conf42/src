@@ -55,3 +55,5 @@ JavaScript developers who have never seen an exploit run, and teams moving Node.
 ## Watch the talk
 
 [Beyond the Basics: Securing JavaScript Applications](https://www.conf42.com/JavaScript_2023_Joshua_Arvin_Lat_securing_applications) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

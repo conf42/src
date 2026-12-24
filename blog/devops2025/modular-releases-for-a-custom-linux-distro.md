@@ -45,3 +45,5 @@ Anyone releasing embedded Linux, board support packages or any product that bund
 ## Watch the talk
 
 [Refining the Release Strategy of a Custom Linux Distro](https://www.conf42.com/DevOps_2025_Andreea_Andrisan_linux_distro_release) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

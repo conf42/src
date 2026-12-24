@@ -62,3 +62,5 @@ Form3 runs a cloud payment processing platform; the name comes from third-genera
 ## Watch the talk
 
 [Building our own custom Code Insight tool at Form3](https://www.conf42.com/DevSecOps_2021_Adelina_Simion_Ross_McFarlane_custom_Code_Insight_tool_Form3) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

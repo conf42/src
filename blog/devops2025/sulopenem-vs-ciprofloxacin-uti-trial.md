@@ -47,3 +47,5 @@ Engineers building software for clinical research or healthcare data, and anyone
 ## Watch the talk
 
 [Combatting Antibiotic Resistance in UTI Treatment: Phase 3 Insights on Sulopenem vs. Ciprofloxacin](https://www.conf42.com/DevOps_2025_Karthik_Akinapelli_antibiotic_treatment_resistance) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

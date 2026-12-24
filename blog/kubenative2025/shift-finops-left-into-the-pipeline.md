@@ -53,3 +53,5 @@ Platform and SRE teams who get pulled into cost reviews, and FinOps practitioner
 ## Watch the talk
 
 [Autonomous FinOps for Cloud-Native Financial Services: Engineering Cost Governance at Scale](https://www.conf42.com/Kube_Native_2025_Manoj_Kalakoti_finops_costgovernance_autonomous) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

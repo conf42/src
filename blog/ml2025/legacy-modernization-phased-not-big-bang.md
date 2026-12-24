@@ -56,3 +56,5 @@ Architects and engineering managers about to pitch, scope or rescue a modernizat
 ## Watch the talk
 
 [Modernizing Legacy Systems: Achieving Innovation and Stability for Future-Ready Enterprises](https://www.conf42.com/Machine_Learning_2025_Sasidhar_Reddy_Somula_systems_legacy_modernizing) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

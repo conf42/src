@@ -59,3 +59,5 @@ AppSec engineers inheriting a serverless estate, and Lambda developers who copy 
 ## Watch the talk
 
 [Automatic serverless security testing: Delivering secure apps continuously](https://www.conf42.com/DevSecOps_2021_Tal_Melamed_serverless_security_testing_secure_apps) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

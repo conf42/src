@@ -53,3 +53,5 @@ Platform product owners and leads in large or regulated companies, especially ea
 ## Watch the talk
 
 [Building an engineering platform from the trenches](https://www.conf42.com/DevSecOps_2022_GeertHinke_Addink_Hylke_Stapersma_building_engineering_platform_trenches) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

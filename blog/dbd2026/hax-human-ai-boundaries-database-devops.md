@@ -49,3 +49,5 @@ Engineering leads whose teams adopted AI assistants for database work bottom-up 
 ## Watch the talk
 
 [Intentional Delivery in AI-Driven Database DevOps](https://www.conf42.com/Database_DevOps_2026_Muthu_Saravanan_alerts_telemetry_platform) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

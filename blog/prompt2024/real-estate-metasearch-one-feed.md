@@ -54,3 +54,5 @@ Engineers and product managers starting on marketplace or listings search, in pr
 ## Watch the talk
 
 [Meta-Search in Real Estate: Streamlining Property Search Across Multiple Platforms with Machine Learning](https://www.conf42.com/Prompt_Engineering_2024_Kirill_Mozheykin_metasearch_realestate_property) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Backend and platform engineers adding an LLM call to an existing API, and AppSec
 ## Watch the talk
 
 [When AI Joins the Request Path: Securing API-Backed AI Systems](https://www.conf42.com/DevSecOps_2026_Jayakumar_Ramalingam_apis_inference_guardrails) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

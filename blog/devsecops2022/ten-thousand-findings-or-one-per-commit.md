@@ -49,3 +49,5 @@ Engineering managers and AppSec leads making the case for scanning in merge requ
 ## Watch the talk
 
 [Implementing True DevSecOps with People, Processes, and Technologies](https://www.conf42.com/DevSecOps_2022_Stefania_Chaplin_people_processes_technologies) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

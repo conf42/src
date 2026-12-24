@@ -56,3 +56,5 @@ DevOps engineers and platform teams who have heard GitOps pitched as a deploymen
 ## Watch the talk
 
 [Observability: the Key to Unlocking GitOps](https://www.conf42.com/Observability_2023_Alejandro_Mercado_unlocking_gitops) at Conf42 Observability 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

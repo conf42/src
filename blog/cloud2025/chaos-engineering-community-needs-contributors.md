@@ -48,3 +48,5 @@ Chaos engineering practitioners deciding which open source tools to bet on, and 
 ## Watch the talk
 
 [Chaos Engineering Community Tales and Future](https://www.conf42.com/Cloud_Native_2025_Prithvi_Raj_community_tales_future) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -54,3 +54,5 @@ Platform leads who need to explain to leadership why shared components, governan
 ## Watch the talk
 
 [Platform Engineering Principles in Complex Systems: Lessons from Automotive Manufacturing Transformation](https://www.conf42.com/Platform_Engineering_2025_Nikunj_Karoliya_complex_automotive_manufacturing) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

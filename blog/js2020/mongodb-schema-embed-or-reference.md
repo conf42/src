@@ -57,3 +57,5 @@ Developers moving from relational databases to MongoDB, and anyone who has inher
 ## Watch the talk
 
 [MongoDB Schema Design: Best Practices](https://www.conf42.com/JavaScript_2020_Joe_Karlsson_mongodb_schema_design) at Conf42 JavaScript 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

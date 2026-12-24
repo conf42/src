@@ -53,3 +53,5 @@ Front-end and platform engineers shipping embeddable SDKs or widgets, and securi
 ## Watch the talk
 
 [When Working JavaScript Breaks: Browser Security Policies in Practice](https://www.conf42.com/DevSecOps_2026_Elena_Darevskaya_csp_browser_javascript) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

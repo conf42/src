@@ -47,3 +47,5 @@ Engineers and project managers new to digital twins, especially in buildings and
 ## Watch the talk
 
 [The Next Phase of IoT - Information and Visualization with Digital Twins](https://www.conf42.com/Internet_of_Things_IoT_2023_Tadeh_Hakopian_information_visualization_digital_twins) at Conf42 Internet of Things (IoT) 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

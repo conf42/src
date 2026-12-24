@@ -53,3 +53,5 @@ Security and platform engineers responsible for factories, retail sites, vehicle
 ## Watch the talk
 
 [Real-Time Edge Observability: The New Frontier of Security Monitoring and Threat Detection](https://www.conf42.com/Observability_2025_Chintan_Udeshi_edge_realtime_security) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -54,3 +54,5 @@ Michael's talk points to web.dev, the Google site he works on, for the PWA and W
 ## Watch the talk
 
 [Building (Progressive) Web Apps](https://www.conf42.com/JavaScript_2020_Michael_Solati_progressive_web_app) at Conf42 JavaScript 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

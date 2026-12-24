@@ -51,3 +51,5 @@ SRE leads and on-call engineers planning where an LLM should sit in their incide
 ## Watch the talk
 
 [LLM Copilots for SRE: Transforming Incident Response and Auto-Remediation](https://www.conf42.com/Large_Language_Models_LLMs_2026_Susanta_Kumar_Sahoo_copilots_sre_remediation) at Conf42 Large Language Models (LLMs) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

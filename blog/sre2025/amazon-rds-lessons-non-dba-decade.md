@@ -56,3 +56,5 @@ Anyone running RDS or Aurora in production, especially without a dedicated DBA. 
 ## Watch the talk
 
 [Things Fall Apart: Navigating Managed Databases for Over a Decade as a Non-DBA](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Renato_Losio_things_fall_apart) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

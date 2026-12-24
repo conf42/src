@@ -51,3 +51,5 @@ Engineers designing payment or metering backends for connected devices, and fint
 ## Watch the talk
 
 [IoT Payment Systems: Microservices Architecture for Connected Devices](https://www.conf42.com/Internet_of_Things_IoT_2025_Silpa_Potluri_payments_microservices_architecture) at Conf42 Internet of Things (IoT) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

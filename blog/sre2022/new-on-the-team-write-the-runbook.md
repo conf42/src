@@ -49,3 +49,5 @@ Engineers in their first months on a team with on-call, and leads planning onboa
 ## Watch the talk
 
 [A guide to join operational works in your new DevOps team](https://www.conf42.com/Site_Reliability_Engineering_2022_Kazuki_Higashiguchi_join_operational_works_devops_team) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Python developers who use with every day but have never written their own, and a
 ## Watch the talk
 
 [The Enters and Exits of Context Managers](https://www.conf42.com/Python_2021_Mason_Egger_context_managers) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

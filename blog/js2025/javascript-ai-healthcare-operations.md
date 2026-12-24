@@ -48,3 +48,5 @@ Developers and IT leads in hospitals, clinics or medical colleges planning a fir
 ## Watch the talk
 
 [JavaScript AI Integration: Transforming Healthcare Operations with Measurable Gains](https://www.conf42.com/JavaScript_2025_Rakesh_Kumar_Yadav_integration_transforming_healthcare) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

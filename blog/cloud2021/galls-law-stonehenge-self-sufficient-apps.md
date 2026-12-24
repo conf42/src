@@ -57,3 +57,5 @@ bxblue is the Brazilian loans startup where Fabricio Buzeto is CTO, and the comp
 ## Watch the talk
 
 [Building the Stonehenge using Gall’s law](https://www.conf42.com/Cloud_Native_2021_Fabricio_Buzeto_stonehenge_galls_law) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

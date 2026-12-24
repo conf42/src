@@ -44,3 +44,5 @@ Anyone who owns the control plane that other teams rely on for recovery: schedul
 ## Watch the talk
 
 [Orchestrating Under Fire: Chaos Experiments and Mesh Partition Survival with Dimensigon](https://www.conf42.com/Chaos_Engineering_2026_Daniel_Moya_mesh_dimensigon_partition) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

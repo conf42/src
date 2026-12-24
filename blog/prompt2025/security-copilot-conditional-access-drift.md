@@ -47,3 +47,5 @@ Security analysts and identity admins in Microsoft 365 shops who want to see wha
 ## Watch the talk
 
 [From Prompts to Protection: How Security Copilot Reinvents Cyber Defense](https://www.conf42.com/Prompt_Engineering_2025_Cynthia_Akiotu_security_defense_cyber) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

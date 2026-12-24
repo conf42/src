@@ -55,3 +55,5 @@ Data engineers new to Rust who want a quick tour of Tokio, Arrow and DataFusion,
 ## Watch the talk
 
 [Rust-Powered Data Engineering: Building Performance-Critical Systems for Global Impact](https://www.conf42.com/Rustlang_2025_Ritesh_Kumar_Sinha_memory_safety_zero) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

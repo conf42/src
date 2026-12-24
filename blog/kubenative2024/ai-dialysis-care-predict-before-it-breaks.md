@@ -51,3 +51,5 @@ Engineers moving into healthtech, product people scoping AI features for clinica
 ## Watch the talk
 
 [The Role of Artificial Intelligence in Transforming Dialysis Healthcare: Advancements, Applications, and Future Directions](https://www.conf42.com/Kube_Native_2024_Ram_Meka_artificial_intelligence_dialysis_healthcare) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

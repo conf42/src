@@ -63,3 +63,5 @@ Envato is where Dana built the quality process behind this talk; one of its core
 ## Watch the talk
 
 [Choose Your Own (QA) Adventure](https://www.conf42.com/Golang_2021_Dana_Scheider_testing_qa_quality_process) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

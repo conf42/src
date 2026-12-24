@@ -53,3 +53,5 @@ Product managers and engineering leads in payments, banking or fintech who need 
 ## Watch the talk
 
 [A Product Manager’s Take on the “AI-fication” in the World of Fintech](https://www.conf42.com/Machine_Learning_2024_Adhikar_Babu_product_manager_aification) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Teams running many small services behind a gateway who want baseline API telemet
 ## Watch the talk
 
 [Observe your API with API Gateway Plugins](https://www.conf42.com/Observability_2023_Bobur_Umurzokov_api_gateway_plugins) at Conf42 Observability 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

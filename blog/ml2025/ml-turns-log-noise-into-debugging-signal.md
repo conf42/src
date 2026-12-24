@@ -46,3 +46,5 @@ On-call engineers drowning in alerts, and SRE leads who've been sold an AIOps pr
 ## Watch the talk
 
 [ML-based Log Analysis for Faster Debugging – AI techniques for log pattern recognition and anomaly detection](https://www.conf42.com/Machine_Learning_2025_Vijaybhasker_Pagidoju_debugging_analysis_pattern) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

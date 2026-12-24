@@ -57,3 +57,5 @@ Platform and security engineers consolidating authentication across clouds, and 
 ## Watch the talk
 
 [Go-Powered Identity Orchestration: Building High-Performance Security Microservices for Multi-Cloud Environments](https://www.conf42.com/Golang_2025_Aditi_Mallesh_identity_security_microservices) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

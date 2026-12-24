@@ -61,3 +61,5 @@ Engineering managers, platform leads and SREs who own the path from prototype to
 ## Watch the talk
 
 [Building Reliable LLM Systems: Managing Decision Latency and Cognitive Load in the AI Era](https://www.conf42.com/Large_Language_Models_LLMs_2026_Lakshmi_Priya_Gopalsamy_latency_reasoning_reliability) at Conf42 Large Language Models (LLMs) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

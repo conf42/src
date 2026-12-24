@@ -60,3 +60,5 @@ Hazelcast makes an in-memory data grid (distributed data structures, replicated 
 ## Watch the talk
 
 [Migrating from Imperative to Reactive](https://www.conf42.com/Enterprise_Software_2021_Nicolas_Frankel_imperative_reactive) at Conf42 Enterprise Software 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

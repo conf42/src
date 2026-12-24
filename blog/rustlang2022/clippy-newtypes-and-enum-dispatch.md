@@ -61,3 +61,5 @@ Rust developers past the borrow-checker stage who want their code to read like t
 ## Watch the talk
 
 [Get maximum benefit from zero-cost abstractions](https://www.conf42.com/Rustlang_2022_Tim_McNamara_maximum_benefit_zerocost_abstractions) at Conf42 Rustlang 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -43,3 +43,5 @@ Anyone building on LLMs who wants an intuitive feel for failure modes before rea
 ## Watch the talk
 
 [I talk to ChatGPT about things](https://www.conf42.com/Prompt_Engineering_2025_Aroma_Rodrigues_chatgpt_talk_conversation) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

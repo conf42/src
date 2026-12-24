@@ -52,3 +52,5 @@ Developers about to add live presence and co-editing to a Node.js app and wonder
 ## Watch the talk
 
 [Every Node.js app should have real-time collaboration features](https://www.conf42.com/JavaScript_2023_Vladi_Stevanovic_nodejs_app_realtime_collaboration) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

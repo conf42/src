@@ -55,3 +55,5 @@ Platform and security engineers being asked to host or share internal models, wh
 ## Watch the talk
 
 [Transforming Cybersecurity Governance with GenAI: New Paradigms in Risk and Compliance](https://www.conf42.com/Platform_Engineering_2024_Akshay_Sekar_Chandrasekaran_cybersecurity_governance_genai) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

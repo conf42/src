@@ -49,3 +49,5 @@ Architects and SREs who owe someone an SLA, and Go teams choosing resilience lib
 ## Watch the talk
 
 [Surviving the Real-World: Building Resilient Cloud-Native Platforms for Intermittent Networks](https://www.conf42.com/Golang_2025_Brian_Loomis_cloud_platforms_resilience) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

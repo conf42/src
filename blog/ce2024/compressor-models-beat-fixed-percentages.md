@@ -53,3 +53,5 @@ Engineers who build software for industrial operators, anyone curious how digita
 ## Watch the talk
 
 [Shaping Tomorrow: Exploring the Advancements and Persistent Effects of Industrial Equipment Modeling](https://www.conf42.com/Chaos_Engineering_2024_Eugene_Lykov_shaping_tomorrow_advancements) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

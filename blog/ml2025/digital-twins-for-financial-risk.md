@@ -58,3 +58,5 @@ Engineers and data scientists building risk monitoring, treasury or fraud system
 ## Watch the talk
 
 [From Data to Decisions: Leveraging AI & Digital Twins for Financial Risk & Asset Optimization](https://www.conf42.com/Machine_Learning_2025_Nikhil_Kassetty_optimization_twins_decisions) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

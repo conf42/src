@@ -51,3 +51,5 @@ Developers who own their Dockerfiles, and platform engineers who want a short ta
 ## Watch the talk
 
 [Optimizing Cache Usage in Docker Builds](https://www.conf42.com/Cloud_Native_2025_Eti_Ijeoma_docker_cache_efficiency) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

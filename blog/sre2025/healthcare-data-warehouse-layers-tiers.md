@@ -53,3 +53,5 @@ Data engineers and architects building analytics platforms in healthcare or anot
 ## Watch the talk
 
 [Building Scalable, Resilient Predictive Analytics Data Warehouses in Healthcare: SRE Focus](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vishal_Jaiswal_building_scalable_resilient) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -43,3 +43,5 @@ Teams that run some chaos experiments and wonder what ML could add, and anyone w
 ## Watch the talk
 
 [AI and Chaos Engineering: Smarter Failure Testing for Resilient Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Rahul_Amte_smarter_failure_testing) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

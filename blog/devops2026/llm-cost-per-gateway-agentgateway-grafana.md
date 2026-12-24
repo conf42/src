@@ -53,3 +53,5 @@ Platform engineers who have been asked to put guardrails on agent spend and want
 ## Watch the talk
 
 [Observing Agentic/MCP Traffic & Keeping Costs Low](https://www.conf42.com/DevOps_2026_Michael_Levan_agents_telemetry_costs) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

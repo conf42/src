@@ -49,3 +49,5 @@ Engineers building logistics or operations platforms, and technical leads who ne
 ## Watch the talk
 
 [Transforming Supply Chain Performance Through Digital Twin Technology, Advanced Route Optimization & Rust-Powered Infrastructure](https://www.conf42.com/Rustlang_2025_Shikha_Duttyal_ml_ai_rust) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

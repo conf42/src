@@ -45,3 +45,5 @@ MLOps and platform engineers working with geospatial or agricultural data, and c
 ## Watch the talk
 
 [Generative AI Workflows for Climate Risk Modeling in Food Systems](https://www.conf42.com/DevOps_2026_Poshan_Kumar_climate_modeling_food) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

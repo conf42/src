@@ -55,3 +55,5 @@ Front-end developers who reach for a form library by reflex, anyone building des
 ## Watch the talk
 
 [Building Super Powered HTML Forms with JavaScript](https://www.conf42.com/JavaScript_2021_Austin_Gil_Super_Powered_HTML_Forms) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -52,3 +52,5 @@ Platform engineers who want a vocabulary for the IfC tools pitching them, and de
 ## Watch the talk
 
 [The State of Infrastructure-From-Code 2023](https://www.conf42.com/Cloud_Native_2023_Ala_Shiban_infrastructurefromcode) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

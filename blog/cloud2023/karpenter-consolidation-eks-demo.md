@@ -50,3 +50,5 @@ EKS operators who want to see Karpenter's behaviour before trusting it with prod
 ## Watch the talk
 
 [Just-in-time Nodes for Any AWS EKS Cluster - Auto Scaling with Karpenter](https://www.conf42.com/Cloud_Native_2023_Samuel_Baruffi_aws_eks_cluster_karpenter) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

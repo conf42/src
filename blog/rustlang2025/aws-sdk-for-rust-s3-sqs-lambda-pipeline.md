@@ -50,3 +50,5 @@ Backend engineers on AWS weighing Rust for Lambda or ECS workloads, and Rust dev
 ## Watch the talk
 
 [Rust in the Cloud: Building AWS Applications That Scale](https://www.conf42.com/Rustlang_2025_Vamsi_Praveen_Karanam_aws_cloud_scale) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

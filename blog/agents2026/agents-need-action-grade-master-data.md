@@ -52,3 +52,5 @@ Data architects, platform teams and anyone whose agents write to systems of reco
 ## Watch the talk
 
 [From Analytics to Action: Re-Architecting MDM for Agentic Enterprise AI](https://www.conf42.com/AI_Agents_2026_Vishwak_Thatikonda_mdm_data_retail) at Conf42 AI Agents 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

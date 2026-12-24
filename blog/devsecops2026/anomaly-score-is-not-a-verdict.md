@@ -53,3 +53,5 @@ Engineers building any detection system that points at people, whether insider r
 ## Watch the talk
 
 [Building ML-Based Compliance Monitoring for Automated Risk Detection](https://www.conf42.com/DevSecOps_2026_Vinay_Puri_ml_compliance_monitoring) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

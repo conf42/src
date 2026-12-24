@@ -54,3 +54,5 @@ unSkript builds runbook automation on Jupyter notebooks, open source with a clou
 ## Watch the talk
 
 [Pairing with a ChatBot: Building DevOps Automations with a little help](https://www.conf42.com/Cloud_Native_2023_Doug_Sillars_pairing_chatbot_building_devops_automations) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

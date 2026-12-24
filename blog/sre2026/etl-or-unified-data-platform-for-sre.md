@@ -55,3 +55,5 @@ SRE leads and engineering managers about to argue for (or against) a data platfo
 ## Watch the talk
 
 [Reliable Data at Scale: ETL vs. Unified Platforms in Modern SRE](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Venkata_Kundavaram_reliable_data_scale) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

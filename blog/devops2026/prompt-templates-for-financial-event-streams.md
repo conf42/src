@@ -51,3 +51,5 @@ SREs and platform engineers building LLM-assisted triage for any high-volume sys
 ## Watch the talk
 
 [Real-Time FinOps Intelligence: Template-Driven Prompt Engineering for Streaming Financial Events](https://www.conf42.com/DevOps_2026_Tina_Kanth_finops_streaming_prompts) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

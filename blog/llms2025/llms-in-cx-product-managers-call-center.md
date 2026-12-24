@@ -46,3 +46,5 @@ Product managers and support leaders planning an LLM rollout, and engineers buil
 ## Watch the talk
 
 [Harnessing Large Language Models for Enhanced Customer Experience: A Product Management Perspective](https://www.conf42.com/Large_Language_Models_LLMs_2025_Ed_Fullman_customer_experience_product) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

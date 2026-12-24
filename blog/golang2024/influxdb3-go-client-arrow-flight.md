@@ -49,3 +49,5 @@ Go developers starting with InfluxDB 3.0, and anyone curious how Arrow, DataFusi
 ## Watch the talk
 
 [Leveraging the Apache Flight Go Client and InfluxDB](https://www.conf42.com/Golang_2024_Anais_DotisGeorgiou_leveraging_apache_flight) at Conf42 Golang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

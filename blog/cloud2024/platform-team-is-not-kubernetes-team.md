@@ -58,3 +58,5 @@ Platform leads deciding what to build next, and anyone who suspects their intern
 ## Watch the talk
 
 [Forget Developer Platforms, Think Developer Productivity!](https://www.conf42.com/Cloud_Native_2024_Christian_Denich_Robert_Hoffmann_developer_productivity_platforms) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

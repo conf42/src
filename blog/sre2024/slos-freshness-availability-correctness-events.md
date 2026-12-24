@@ -47,3 +47,5 @@ Engineers running Kafka-style pipelines or event-driven microservices who have S
 ## Watch the talk
 
 [SLOs for Event-Based Systems: Navigating the Triad of Availability, Freshness, and Correctness](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Ricardo_Castro_slos_eventbased_navigating) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Next, try [Vishnu Chilukoori and Srikanth Gangarapu on Rust for data engineering
 ## Watch the talk
 
 [Using Rust and WASM](https://www.conf42.com/Rustlang_2024_Andrey_Makarov_wasm_assembly_code_web) at Conf42 Rustlang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

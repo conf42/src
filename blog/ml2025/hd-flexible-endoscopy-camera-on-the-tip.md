@@ -58,3 +58,5 @@ ML engineers working on medical imaging who want to understand the hardware behi
 ## Watch the talk
 
 [High-Definition Flexible Endoscopy: Revolutionary Advances in Minimally Invasive Diagnostics and Treatment across Medical Specialties](https://www.conf42.com/Machine_Learning_2025_Santosh_Suresh_flexible_endoscopy) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

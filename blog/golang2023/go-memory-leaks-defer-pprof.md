@@ -55,3 +55,5 @@ Go developers early in their journey, or anyone coming from Java or Python who w
 ## Watch the talk
 
 [Memory Management in Go: The good, the bad and the ugly](https://www.conf42.com/Golang_2023_Liam_Conroy_Hampton_memory_management) at Conf42 Golang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

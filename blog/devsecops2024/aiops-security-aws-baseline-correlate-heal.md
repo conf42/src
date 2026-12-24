@@ -57,3 +57,5 @@ Cloud security and SRE teams on AWS deciding which managed AI features to switch
 ## Watch the talk
 
 [Securing the Future: How AIOps Drives Operational Resilience on AWS](https://www.conf42.com/DevSecOps_2024_Indika_Wimalasuriya_aiops_resilience_aws) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

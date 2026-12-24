@@ -57,3 +57,5 @@ Backend engineers building service layers in Go who have felt `tx` creep through
 ## Watch the talk
 
 [Transaction Management and Repository Pattern](https://www.conf42.com/Golang_2023_Ilia_Sergunin_transaction_management_repository_pattern) at Conf42 Golang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

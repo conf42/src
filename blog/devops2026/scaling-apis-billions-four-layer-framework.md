@@ -47,3 +47,5 @@ Backend and platform engineers whose traffic is growing faster than their archit
 ## Watch the talk
 
 [Scaling APIs to Billions: Architectures and Algorithms for Extreme-Scale Reliability](https://www.conf42.com/DevOps_2026_Nikhil_Kokal_apis_scalability_reliability) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

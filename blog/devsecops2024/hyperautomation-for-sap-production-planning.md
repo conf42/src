@@ -54,3 +54,5 @@ SAP PP consultants, manufacturing IT leads and supply chain engineers who need a
 ## Watch the talk
 
 [Revolutionizing SAP Production Planning with Hyperautomation: Secure, Efficient, and Insight-Driven Operations](https://www.conf42.com/DevSecOps_2024_Karthiksai_Chenna_hyperautomation_sap_operations) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

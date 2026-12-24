@@ -64,3 +64,5 @@ Mandi closes with PagerDuty's public incident response guide and its podcast.
 ## Watch the talk
 
 [Plan for Unplanned Work: Game Days and Chaos Engineering](https://www.conf42.com/Incident_Management_2022_Mandi_Walls_game_days_chaos_engineering) at Conf42 Incident Management 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

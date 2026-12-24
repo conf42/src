@@ -57,3 +57,5 @@ Embedded and IoT engineers responsible for OTA pipelines, and security folks cur
 ## Watch the talk
 
 [Leveraging Blockchain for Secure and Immutable Firmware Updates](https://www.conf42.com/Internet_of_Things_IoT_2023_Swapnil_Shinde_blockchain_immutable_firmware) at Conf42 Internet of Things (IoT) 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

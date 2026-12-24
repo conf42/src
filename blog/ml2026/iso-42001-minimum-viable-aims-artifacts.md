@@ -49,3 +49,5 @@ Watch it if you run ML platforms or security and someone has just said the word 
 ## Watch the talk
 
 [Minimum Viable AIMS: ISO 42001 Required Documentation Artifacts for Beginners](https://www.conf42.com/Machine_Learning_2026_Aleksandra_Drobnjak_documentation_artifacts_beginners) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

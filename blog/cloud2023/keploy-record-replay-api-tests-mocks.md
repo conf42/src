@@ -53,3 +53,5 @@ Backend developers who have no API regression suite and no time to write one, an
 ## Watch the talk
 
 [API Testing Made Easy](https://www.conf42.com/Cloud_Native_2023_Barkatul_Mujauddin_api_testing) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

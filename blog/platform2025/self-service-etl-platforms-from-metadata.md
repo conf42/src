@@ -47,3 +47,5 @@ Engineers moving an ETL team from hand-built jobs to a platform model, especiall
 ## Watch the talk
 
 [Building Self-Service Data Platforms: Engineering Scalable ETL Infrastructure for Developer Experience](https://www.conf42.com/Platform_Engineering_2025_Batchu_Krishna_etl_service_experience) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

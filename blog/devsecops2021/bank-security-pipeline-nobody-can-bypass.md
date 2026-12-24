@@ -51,3 +51,5 @@ Platform and DevSecOps leads in banks, insurers and other regulated shops who ne
 ## Watch the talk
 
 [Controlled Software as a Transversal Matter: Every Software Released Automatically Complies with Control Standards](https://www.conf42.com/DevSecOps_2021_Manuel_Schuller_controlled_software_as_a_Transversal_Matter) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

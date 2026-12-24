@@ -47,3 +47,5 @@ Engineering managers, security leads and compliance teams setting up AI governan
 ## Watch the talk
 
 [Building Resilient AI: A Framework for Enterprise Security and Governance](https://www.conf42.com/Kube_Native_2025_Maurya_Priyadarshi_enterprise_security_governance) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

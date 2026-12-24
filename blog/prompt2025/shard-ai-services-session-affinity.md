@@ -56,3 +56,5 @@ Backend and platform engineers who own an LLM-backed service that has outgrown o
 ## Watch the talk
 
 [Prompt-Driven Infrastructure: Sharding AI Services for Scale & Resilience](https://www.conf42.com/Prompt_Engineering_2025_Rahul_Thakur_infrastructure_resilience_scale) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

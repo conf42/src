@@ -51,3 +51,5 @@ Engineers and managers who want a map of where AI tooling plugs into each DevOps
 ## Watch the talk
 
 [Leveraging AI in DevOps: Next-Generation Strategies for Enhanced Efficiency and Innovation](https://www.conf42.com/DevOps_2025_Alejandro_Mercado_ai_devops_efficiency) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

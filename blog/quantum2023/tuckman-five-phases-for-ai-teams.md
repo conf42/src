@@ -51,3 +51,5 @@ Engineering managers, tech leads, Scrum Masters and anyone forming a new AI or M
 ## Watch the talk
 
 [What Successful AI Teams Have in Common](https://www.conf42.com/Quantum_Computing_2023_Scott_M_Graffius_successful_ai_teams) at Conf42 Quantum Computing 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

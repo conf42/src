@@ -43,3 +43,5 @@ Observability owners planning the next platform choice, and SREs wondering which
 ## Watch the talk
 
 [The future of Observability - the next 10 years](https://www.conf42.com/DevOps_2025_Shyam_Sreevalsan_observability_future_years) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

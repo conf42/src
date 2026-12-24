@@ -51,3 +51,5 @@ Platform and DevSecOps engineers running IaC scanning who are drowning in findin
 ## Watch the talk
 
 [Kick Your Security Up a Notch with Custom Queries](https://www.conf42.com/DevSecOps_2022_Gabriel_ManorLiechtman_security_custom_queries) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

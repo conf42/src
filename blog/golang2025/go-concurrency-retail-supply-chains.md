@@ -50,3 +50,5 @@ Retail and logistics engineering leads weighing Go for a modernization, and anyo
 ## Watch the talk
 
 [Golang-Powered Retail Distribution: Transforming Supply Chains Through Cloud-Native Innovation](https://www.conf42.com/Golang_2025_Srinivas_Ankam_retail_distribution_supply) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

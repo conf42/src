@@ -49,3 +49,5 @@ Developers and architects weighing how much distributed-systems plumbing to writ
 ## Watch the talk
 
 [Shaping next generations of architectures with Dapr](https://www.conf42.com/Kube_Native_2025_Christophe_Gigax_dapr_architectures_cloudnative) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

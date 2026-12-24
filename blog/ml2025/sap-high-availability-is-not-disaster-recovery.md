@@ -56,3 +56,5 @@ SAP Basis administrators, infrastructure architects moving SAP to the cloud, and
 ## Watch the talk
 
 [Optimizing High Availability & Disaster Recovery for Cloud SAP Systems: Strategies for Continuity](https://www.conf42.com/Machine_Learning_2025_Naveen_Karuturi_recovery_strategies_availability) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

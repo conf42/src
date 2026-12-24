@@ -47,3 +47,5 @@ IIoT and data engineers building their first streaming ML pipeline, and data sci
 ## Watch the talk
 
 [Using Quix, Hugging Face, and InfluxDB for Anomaly Detection and Forecasting](https://www.conf42.com/Machine_Learning_2024_Anais_DotisGeorgiou_quix_hugging_face) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Python developers who've heard of Kafka but never built anything with it, and an
 ## Watch the talk
 
 [Practical Pipelines: A Houseplant Soil Alerting System with ksqlDB](https://www.conf42.com/Python_2023_Danica_Fine_practical_pipelines_alerting_system_ksqldb) at Conf42 Python 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

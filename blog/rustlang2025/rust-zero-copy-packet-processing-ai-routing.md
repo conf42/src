@@ -51,3 +51,5 @@ Network engineers and platform teams who own packet-heavy C or C++ code and need
 ## Watch the talk
 
 [Building Next-Generation Network Infrastructure in Rust: From Zero-Copy Packet Processing to AI-Driven Routing at Scale](https://www.conf42.com/Rustlang_2025_Rahul_Tavva_memory_code_zero) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

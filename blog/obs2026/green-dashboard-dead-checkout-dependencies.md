@@ -51,3 +51,5 @@ Anyone who owns an on-call rotation and has watched a dashboard stay green throu
 ## Watch the talk
 
 [Your App Is Up. Your Business Is Down.](https://www.conf42.com/Observability_2026_Eleftheria_Batsou_healthchecks_outages_dependencies) at Conf42 Observability 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

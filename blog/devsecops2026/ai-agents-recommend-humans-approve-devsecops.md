@@ -49,3 +49,5 @@ Team leads drafting an agent roadmap for a DevSecOps group, and anyone who needs
 ## Watch the talk
 
 [AI Agents for DevSecOps: Automating Secure Infrastructure, Delivery, and Incident Response](https://www.conf42.com/DevSecOps_2026_Deepanshu_Kukreja_agents_automation_incidentresponse) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

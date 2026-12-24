@@ -46,3 +46,5 @@ Students, junior engineers and managers who want the vocabulary in five minutes.
 ## Watch the talk
 
 [DevOps Meets AI: Automating Cloud-Native Infrastructure with Intelligent Tools](https://www.conf42.com/Cloud_Native_2025_Lakshmi_Supriya_Namana_devops_automation_efficiency) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

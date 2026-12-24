@@ -66,3 +66,5 @@ Lumigo is a SaaS platform for AWS monitoring and observability focused on server
 ## Watch the talk
 
 [CI/CD in the serverless era](https://www.conf42.com/Cloud_Native_2021_Efi_MerdlerKravitz_cicd_serverless) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

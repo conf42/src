@@ -44,3 +44,5 @@ Builders of security products for SMBs, and engineers who look after a friend's 
 ## Watch the talk
 
 [Security in Your Pocket: AI Risk Assessment for Cloud-Native SMBs](https://www.conf42.com/Cloud_Native_2026_Vaishali_Mahavratayajula_distributed_systems_performance) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

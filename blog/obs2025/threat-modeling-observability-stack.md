@@ -56,3 +56,5 @@ Anyone who runs Grafana, Prometheus or an OpenTelemetry collector fleet, and sec
 ## Watch the talk
 
 [Threat Modeling for Observability: From Blind Spots to Actionable Insight](https://www.conf42.com/Observability_2025_Srikanth_Potla_modeling_insight_spots) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

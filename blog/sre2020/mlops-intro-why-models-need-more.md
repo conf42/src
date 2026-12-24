@@ -54,3 +54,5 @@ SREs and platform engineers about to inherit their first model in production. Da
 ## Watch the talk
 
 [Machine Learning in Production: An Intro to MLOps](https://www.conf42.com/Site_Reliability_Engineering_2020_Ryan_Dawson_machine_learning_in_production) at Conf42 Site Reliability Engineering 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

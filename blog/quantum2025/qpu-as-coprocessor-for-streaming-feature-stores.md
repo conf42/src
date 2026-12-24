@@ -56,3 +56,5 @@ Data and ML platform engineers in finance who own streaming pipelines or feature
 ## Watch the talk
 
 [Quantum-Enhanced Real-Time Data Streaming and Feature Stores for Ultra-Low-Latency Financial Applications](https://www.conf42.com/Quantum_Computing_2025_Siva_Prakash_quantum_data_streaming) at Conf42 Quantum Computing 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

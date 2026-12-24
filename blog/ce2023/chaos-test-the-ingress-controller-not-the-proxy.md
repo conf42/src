@@ -53,3 +53,5 @@ Maintainers of Kubernetes controllers and operators, platform teams running an i
 ## Watch the talk
 
 [Building a more robust Apache APISIX Ingress controller with Litmus Chaos](https://www.conf42.com/Chaos_Engineering_2023_Jintao_Zhang_building_robust_apache_apisix_ingress_controller_litmus_chaos) at Conf42 Chaos Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

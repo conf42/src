@@ -54,3 +54,5 @@ SREs inheriting an AI-powered product, especially chat or voice, and ML engineer
 ## Watch the talk
 
 [Scaling Conversational AI: SRE Challenges and Solutions for High-Availability CCAI Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Raghu_Chukkala_scaling_conversational_ai) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

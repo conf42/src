@@ -55,3 +55,5 @@ Node.js developers who debug production errors from stack traces alone, and anyo
 ## Watch the talk
 
 [Supercharged production stacktraces with local variables](https://www.conf42.com/JavaScript_2024_Abhijeet_Prasad_1_superchargedproduction_stacktraces_localvariables) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

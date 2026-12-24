@@ -45,3 +45,5 @@ Developers who want a gentle way into generative art, teachers looking for a can
 ## Watch the talk
 
 [Algorithmically Generated Visual Designs](https://www.conf42.com/JavaScript_2022_Michael_Wehar_algorithmically_generated_visual_designs) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

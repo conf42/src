@@ -57,3 +57,5 @@ Datadog is a monitoring and observability platform for metrics, logs and traces,
 ## Watch the talk
 
 [Sustainable Incident Management for happy SRE teams](https://www.conf42.com/Site_Reliability_Engineering_2021_Ajuna_Kyaruzi_sustainable_incident_management_happy_SRE_teams) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

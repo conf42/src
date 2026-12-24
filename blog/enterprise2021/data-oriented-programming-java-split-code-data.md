@@ -49,3 +49,5 @@ Java developers who suspect their class diagrams are working against them, and a
 ## Watch the talk
 
 [Data-Oriented programming](https://www.conf42.com/Enterprise_Software_2021_Yehonathan_Sharvit_data_oriented_programming) at Conf42 Enterprise Software 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

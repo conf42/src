@@ -48,3 +48,5 @@ Engineers and leads working on public-interest, health or education projects who
 ## Watch the talk
 
 [Leveraging Golang Expertise to Drive Transformative Social Impact in Healthcare, Education, and Sustainability](https://www.conf42.com/Golang_2025_Satish_Puram_healthcare_sustainability_impact) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ Android developers who need video editing as a feature, not as their core produc
 ## Watch the talk
 
 [Develop a Video Editing app in 5 simple steps](https://www.conf42.com/Mobile_2022_Giovanni_Laquidara_develop_video_editing_app_in_5_steps) at Conf42 Mobile 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -46,3 +46,5 @@ Platform and SRE leads who need to sell chaos engineering to many teams at once,
 ## Watch the talk
 
 [How Microsoft Shift left using Chaos Engineering practices to prevent outages and improve services quality?](https://www.conf42.com/Chaos_Engineering_2023_Ravi_Bellam_Chris_Ashton__Rohith_Gundreddy_certificate_outages_resilient_dist) at Conf42 Chaos Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

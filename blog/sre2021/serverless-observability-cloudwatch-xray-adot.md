@@ -55,3 +55,5 @@ Developers starting their first production serverless app on AWS, and SREs inher
 ## Watch the talk
 
 [Observability in Serverless Application](https://www.conf42.com/Site_Reliability_Engineering_2021_Ozioma_Uzoegwu_observability_serverless_application) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

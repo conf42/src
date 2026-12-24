@@ -47,3 +47,5 @@ Platform and security engineers deciding how to bring policy checks to cloud acc
 ## Watch the talk
 
 [Addressing Cloud Security with Open Policy Agent (OPA)](https://www.conf42.com/Open_Source_Showcase_2020_Josh_Stella_cloud_security__open_policy_agent_opa) at Conf42 Open Source Showcase 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

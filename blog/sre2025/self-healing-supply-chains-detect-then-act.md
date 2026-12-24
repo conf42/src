@@ -49,3 +49,5 @@ Data and platform engineers in logistics, retail or manufacturing, and SREs curi
 ## Watch the talk
 
 [AI-Powered Anomaly Detection and Self-Healing Systems for Resilient and Efficient Supply Chains](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Venkata_Anil_Kumar_Nilisetty_ai_powered_anomaly) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

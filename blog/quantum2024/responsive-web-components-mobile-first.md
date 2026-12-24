@@ -52,3 +52,5 @@ Frontend engineers and designers who want a well-organised refresher, or a check
 ## Watch the talk
 
 [Quantum Computing: Building Responsive and Adaptive Systems for the Future](https://www.conf42.com/Quantum_Computing_2024_Nitish_Mehrotra_quantum_systems_future) at Conf42 Quantum Computing 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

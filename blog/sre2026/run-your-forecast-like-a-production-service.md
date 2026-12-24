@@ -47,3 +47,5 @@ Data and analytics teams who ship models and then hand them over to "production"
 ## Watch the talk
 
 [Operating Predictive Analytics at Scale: Reliability Engineering for Data-Driven Education Finance](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Prajakta_Talathi_operating_predictive_analytics) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Managers and leads making the case for a platform team, or teams in their first 
 ## Watch the talk
 
 [Building Scalable Developer Platforms: Engineering Excellence Through Integrated Tooling and Infrastructure](https://www.conf42.com/Platform_Engineering_2025_Kommireddy_Veera_Venkata_Subrahmanyam_tooling_integrated_excellence) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

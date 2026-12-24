@@ -55,3 +55,5 @@ Backend developers who debug production through other people's dashboards, and S
 ## Watch the talk
 
 [Developer Observability - the Forth Pillar](https://www.conf42.com/Observability_2023_Shai_Almog_developer_forth_pillar) at Conf42 Observability 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

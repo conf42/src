@@ -53,3 +53,5 @@ Anyone sending transactional or campaign email through SES who has been asked wh
 ## Watch the talk
 
 [Discover the Unseen: Tracking SES with CDK and TypeScript](https://www.conf42.com/Cloud_Native_2024_Marcos_Henrique_unseen_tracking_cdk) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

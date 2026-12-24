@@ -53,3 +53,5 @@ Developers and DevOps engineers who have inherited cloud accounts and need a pri
 ## Watch the talk
 
 [Securing the Sky: Strategies for Protecting Against Cloud Hacking](https://www.conf42.com/Cloud_Native_2024_Sena_Yakut_securing_sky_cloud) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

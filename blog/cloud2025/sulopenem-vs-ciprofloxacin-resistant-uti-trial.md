@@ -51,3 +51,5 @@ Engineers and data people working in healthcare and life sciences who want to se
 ## Watch the talk
 
 [Harnessing Cloud-Native AI for Real-Time Surveillance of Antibiotic Resistance: Insights from a Phase 3 UTI Treatment Trial](https://www.conf42.com/Cloud_Native_2025_Karthik_Akinapelli_intelligence_computation_monitoring) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

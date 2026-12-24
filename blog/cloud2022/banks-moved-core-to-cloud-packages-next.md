@@ -67,3 +67,5 @@ Cloudsmith is a cloud-native, fully managed artifact repository for 28+ package 
 ## Watch the talk
 
 [The Future is Cloud-native and Your Organization Should Be Too](https://www.conf42.com/Cloud_Native_2022_Ciara_Carey_future_is_cloudnative_your_organization) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

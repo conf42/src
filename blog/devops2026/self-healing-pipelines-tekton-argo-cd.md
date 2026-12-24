@@ -58,3 +58,5 @@ Teams running Argo CD who have not yet wired health-based rollback into it, and 
 ## Watch the talk
 
 [Building Self-Healing CI/CD Pipelines with Tekton and ArgoCD: A GitOps-native Approach to Resilience](https://www.conf42.com/DevOps_2026_Srinivas_Pagadala_Sekar_gitops_resilience_automation) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

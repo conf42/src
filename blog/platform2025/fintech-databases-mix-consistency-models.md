@@ -51,3 +51,5 @@ Backend and platform engineers designing or reviewing storage for anything that 
 ## Watch the talk
 
 [Platform Engineering for FinTech: Database Sharding, Replication & Scale](https://www.conf42.com/Platform_Engineering_2025_Karthickram_Vailraj_sharding_replication_database) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

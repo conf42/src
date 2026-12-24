@@ -51,3 +51,5 @@ Engineering managers starting a platform team, and platform leads whose adoption
 ## Watch the talk
 
 [3 Practices to ensure a smooth Platform Engineering adoption](https://www.conf42.com/Platform_Engineering_2023_Caio_Medeiros_Pinto_3_practices_to_ensure_a_smooth_platform_engineering_ad) at Conf42 Platform Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

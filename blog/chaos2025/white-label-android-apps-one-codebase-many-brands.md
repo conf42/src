@@ -49,3 +49,5 @@ Android leads and mobile platform teams running multi-brand or multi-product app
 ## Watch the talk
 
 [Development, Customization, and Maintenance of White-Label Android Applications](https://www.conf42.com/Chaos_Engineering_2025_Dmitrii_Nikitin_development_maintenance_applications) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Teams running OpenTelemetry Collectors at a scale where a single customer can fl
 ## Watch the talk
 
 [Scaling Opentelemetry Collectors using Kafka](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pranay_Prateek_scaling_opentelemetry_kafka) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

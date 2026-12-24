@@ -45,3 +45,5 @@ API product teams and developer experience engineers who maintain SDKs for publi
 ## Watch the talk
 
 [Building, Deploying and Observing SDKs as a Service](https://www.conf42.com/DevOps_2023_DeveloperSteve_Coochin_building__deploying_observing_sdks_aas) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

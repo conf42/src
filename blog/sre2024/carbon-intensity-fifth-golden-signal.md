@@ -47,3 +47,5 @@ SREs and platform engineers who will be asked for carbon numbers before long, an
 ## Watch the talk
 
 [From Error Budgets to Carbon Budgets: Empowering SREs for Eco-Efficiency](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Pini_Reznik_error_carbon_empowering) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -72,3 +72,5 @@ Fermyon builds Spin, the open-source framework for serverless WebAssembly apps, 
 ## Watch the talk
 
 [The Future of the Cloud is WebAssembly](https://www.conf42.com/Cloud_Native_2024_Sohan_Maheshwar_future_cloud_webassembly) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

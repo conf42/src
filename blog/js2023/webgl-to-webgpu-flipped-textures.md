@@ -66,3 +66,5 @@ Graphics and game developers with a WebGL codebase deciding when to migrate, and
 ## Watch the talk
 
 [Migration from WebGL to WebGPU](https://www.conf42.com/JavaScript_2023_Dmitrii_Ivashchenko_webgl_to_webgpu) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

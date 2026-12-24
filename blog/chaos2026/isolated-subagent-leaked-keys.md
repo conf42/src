@@ -47,3 +47,5 @@ Anyone running coding agents with subagents, MCP servers or shell tools on a lap
 ## Watch the talk
 
 [Break Your Own Agent: A Blast-Radius Experiment on 'Isolated' AI Subagents](https://www.conf42.com/Chaos_Engineering_2026_Nishant_Kumar_Thakur_Aishwarya_Mathuria_agent_subagents_radius) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

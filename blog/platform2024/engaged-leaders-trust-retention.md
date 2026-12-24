@@ -53,3 +53,5 @@ New engineering managers and tech leads, and senior ICs who need to raise a risk
 ## Watch the talk
 
 [The Future of Work: Engaged Leaders and Empowered Teams](https://www.conf42.com/Platform_Engineering_2024_Leslie_Martinich_future_work_teams) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

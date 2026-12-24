@@ -45,3 +45,5 @@ Managers, product people and developers new to prompting who want a quick mental
 ## Watch the talk
 
 [Prompt Engineering: Mastering the Art and Science of AI Communication](https://www.conf42.com/Prompt_Engineering_2024_Charlie_Reynolds_promptengineering_science_art) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

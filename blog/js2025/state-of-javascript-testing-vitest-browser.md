@@ -45,3 +45,5 @@ Front-end teams still on Jest with jsdom, anyone deciding between Cypress and Pl
 ## Watch the talk
 
 [The 2025 State of JavaScript Testing](https://www.conf42.com/JavaScript_2025_Daniel_Afonso_state_testing_tech) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

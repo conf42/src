@@ -53,3 +53,5 @@ SREs and platform engineers who set requests and limits by copying the last serv
 ## Watch the talk
 
 [Cheap or Fast? How we got both by leveraging ML to automatically tune K8s apps](https://www.conf42.com/Cloud_Native_2022_Giovanni_Paolo_Gibilisco_ml_automatically_tune_k8s_apps) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -52,3 +52,5 @@ Network engineers being asked about AIOps, and platform teams that will end up h
 ## Watch the talk
 
 [Building Production-Ready ML-Based Network Routing: Lessons from Real-World Platform Engineering Deployments](https://www.conf42.com/Platform_Engineering_2025_Rahul_Tavva_routing_world_deployments) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

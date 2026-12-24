@@ -59,3 +59,5 @@ Andela is the talent marketplace Muthoni describes in the talk, connecting vette
 ## Watch the talk
 
 [Andela: Bringing the future of work to life](https://www.conf42.com/Golang_2022_Agnes_Muthoni_future_of_work_andela) at Conf42 Golang 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

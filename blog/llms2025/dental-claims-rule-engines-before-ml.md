@@ -53,3 +53,5 @@ Engineers and analysts working on claims, payments or any policy-heavy workflow,
 ## Watch the talk
 
 [AI-Powered Dental Claims Processing: Automating Efficiency, Compliance, and Fraud Detection](https://www.conf42.com/Large_Language_Models_LLMs_2025_Pravesh_Nikhare_dental_claims_fraud) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -61,3 +61,5 @@ Gremlin builds a chaos engineering platform; Medina pointed viewers to it to try
 ## Watch the talk
 
 [In the kitchen: A sprinkle of fire and chaos](https://www.conf42.com/Chaos_Engineering_2021_Ana_Margarita_Medina_fire_chaos) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

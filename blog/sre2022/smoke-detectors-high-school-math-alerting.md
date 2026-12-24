@@ -49,3 +49,5 @@ Anyone whose on-call rotation is drowning in threshold alerts, and teams about t
 ## Watch the talk
 
 [Smoke detectors in large scale production systems](https://www.conf42.com/Site_Reliability_Engineering_2022_Abhijeet_Mishra_smoke_detectors_large_scale_production_systems) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ Engineers new to observability who keep hearing OTel and want the moving parts n
 ## Watch the talk
 
 [Journeying through the Tales of Telemetry - A Dive into the OpenTelemetry Framework](https://www.conf42.com/Cloud_Native_2024_Siddhant_Khisty_journeying_tales_telemetry) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -62,3 +62,5 @@ Architects and engineering leaders building a case for AI-assisted operations in
 ## Watch the talk
 
 [AI-Powered Cloud Architectures: Redefining Cost Optimization and Operational Excellence in DevOps](https://www.conf42.com/DevOps_2025_Babita_Kumari_ai_cloud_devops) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Engineers who own evals or release gates for tool-using agents, especially where
 ## Watch the talk
 
 [Agent Evals That Check What Actually Happened](https://www.conf42.com/MLOps_2026_Sajal_Garg_agent_evals_happened) at Conf42 MLOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

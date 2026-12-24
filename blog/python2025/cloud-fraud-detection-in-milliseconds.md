@@ -45,3 +45,5 @@ Engineers and product people new to payments fraud who want the problem framed e
 ## Watch the talk
 
 [High-Performance Fraud Detection with Python: Architecting a Cloud-Native Solution for 1.5M Transactions per Second](https://www.conf42.com/Python_2025_Narendra_Bhargav_Boggarapu_fraud_python_transactions) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

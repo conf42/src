@@ -53,3 +53,5 @@ Tech leads worried about AI-generated duplication rotting a large code base, pla
 ## Watch the talk
 
 [Speaking the Same Language: How Components Let AI (Finally) Understand You](https://www.conf42.com/Machine_Learning_2025_Laly_BarIlan_language_components_understand) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ IT and enterprise-systems leaders sizing a self-service programme, and SREs who 
 ## Watch the talk
 
 [Zero Service Desk: Applying Machine Learning for Autonomous IT Support](https://www.conf42.com/Machine_Learning_2026_Anu_Arora_personalization_recommendation_platforms) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

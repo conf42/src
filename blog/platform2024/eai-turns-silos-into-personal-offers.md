@@ -48,3 +48,5 @@ Engineers and architects in retail, telecom or any business with a loyalty progr
 ## Watch the talk
 
 [Optimizing Offer Management Through Enterprise Application Integration (EAI): A Data-Driven Approach](https://www.conf42.com/Platform_Engineering_2024_Vamsi_Srivangipuram_management_integration_datadriven) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

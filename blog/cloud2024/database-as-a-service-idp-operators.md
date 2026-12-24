@@ -58,3 +58,5 @@ MongoDB Atlas is MongoDB's developer data platform, and the Atlas Kubernetes Ope
 ## Watch the talk
 
 [Building Internal Developer Platforms with Kubernetes Operators](https://www.conf42.com/Cloud_Native_2024_George_Hantzaras_Dan_Mckean_internal_developer_kubernetes) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

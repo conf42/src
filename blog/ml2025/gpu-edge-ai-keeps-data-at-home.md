@@ -43,3 +43,5 @@ Architects weighing edge versus cloud for an industrial, retail or telecom use c
 ## Watch the talk
 
 [Edge Intelligence Revolution: Unlocking Enterprise Value with GPU-Accelerated AI at the Edge](https://www.conf42.com/Machine_Learning_2025_Sai_Prasad_Mukala_intelligence_edge_gpu) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

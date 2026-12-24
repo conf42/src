@@ -57,3 +57,5 @@ Intermediate practitioners whose chaos experiments produce more confusion than i
 ## Watch the talk
 
 [Confidence in Chaos - How properly applied observability practices can take the ‘chaos’ out of chaos testing](https://www.conf42.com/Chaos_Engineering_2022_Narmatha_Bala_observability_confidence_observability_practices) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Developers and DevOps engineers on AWS who own security by default and want a ma
 ## Watch the talk
 
 [Pragmatic Security Automation and DevSecOps in the Cloud](https://www.conf42.com/DevSecOps_2022_Joshua_Arvin_Lat_pragmatic_security_automation_cloud) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

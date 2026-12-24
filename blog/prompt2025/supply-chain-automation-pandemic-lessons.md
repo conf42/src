@@ -47,3 +47,5 @@ Delivery and operations leaders in hardware or partner-driven businesses, and ar
 ## Watch the talk
 
 [Supply Chain Resilience with Partner & Field Automation: Post-COVID Lessons](https://www.conf42.com/Prompt_Engineering_2025_Kunal_Dixit_supplychain_automation_resilience) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

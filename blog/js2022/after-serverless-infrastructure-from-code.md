@@ -51,3 +51,5 @@ Developers who feel that writing YAML for every Lambda is a tax, and platform en
 ## Watch the talk
 
 [Development productivity in a post serverless world](https://www.conf42.com/JavaScript_2022_Domenico_Musto_development_productivity_post_serverless_world) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

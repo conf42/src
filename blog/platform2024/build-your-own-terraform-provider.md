@@ -56,3 +56,5 @@ Platform engineers with a homegrown tool, a SaaS database or an internal service
 ## Watch the talk
 
 [When Infrastructure as Code Ends: The Practical Guide to Creating Terraform Providers](https://www.conf42.com/Platform_Engineering_2024_Harel_Safra_terraform_providers_guide) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

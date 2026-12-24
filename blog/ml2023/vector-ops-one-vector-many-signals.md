@@ -61,3 +61,5 @@ Engineers moving an embeddings prototype towards a real search or recommendation
 ## Watch the talk
 
 [Vector Ops: How to run vector embedding-powered apps in production](https://www.conf42.com/Machine_Learning_2023_Daniel_Svonava_vector_ops_embeddingpowered_apps) at Conf42 Machine Learning 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

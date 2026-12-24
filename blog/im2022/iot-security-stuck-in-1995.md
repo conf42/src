@@ -64,3 +64,5 @@ Related talks: [Jonathan Williams on IoT security threats](https://www.conf42.co
 ## Watch the talk
 
 [Cameras, CACs & Clocks: Enterprise IoT Security Sucks - A Story of Two Million Interrogated Devices](https://www.conf42.com/Incident_Management_2022_Brian_Contos_cameras_cacs_clocks_enterprise_iot) at Conf42 Incident Management 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

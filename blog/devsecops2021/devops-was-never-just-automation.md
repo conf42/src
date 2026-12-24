@@ -49,3 +49,5 @@ Anyone tired of arguing about what DevOps means, team leads trying to explain wh
 ## Watch the talk
 
 [The Journey From DevOps to Cloud Engineering](https://www.conf42.com/DevSecOps_2021_Matty_Stratton_From_DevOps_to_Cloud_Engineering) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

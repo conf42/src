@@ -43,3 +43,5 @@ Engineers moving from application development into ML platforms, and leads who n
 ## Watch the talk
 
 [Bridging the MLOps Gap: From AI Research to Production-Ready Systems](https://www.conf42.com/MLOps_2025_Bharath_Reddy_Baddam_bridging_mlops_gap) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -54,3 +54,5 @@ Mobile and firmware engineers building companion apps for wearables or any BLE p
 ## Watch the talk
 
 [Attacking Bluetooth LE design and implementation in mobile + wearables ecosystems](https://www.conf42.com/Web_30_2022_Meghana_Rao_Ananya_M_Gowda_bluetooth_mobile_wearables_ecosystems) at Conf42 Web 3.0 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Engineering managers and SRE leads with a rotation to look after, especially any
 ## Watch the talk
 
 [Health Checks for Systems. What About Your Team?](https://www.conf42.com/Observability_2026_Sylvain_Kalache_burnout_oncall_sre) at Conf42 Observability 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

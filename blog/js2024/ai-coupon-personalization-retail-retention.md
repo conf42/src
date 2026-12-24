@@ -54,3 +54,5 @@ Product managers and marketing engineers who want a plain-language map of coupon
 ## Watch the talk
 
 [Revolutionizing Promotional Strategies with AI-Driven Personalization in JavaScript Ecosystems: A Case Study on Customer Retention](https://www.conf42.com/JavaScript_2024_Anandakumar_Kumaravelu_6_aipersonalization_customerretention) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Robotics and supply chain engineers, and any MLOps team deploying models into th
 ## Watch the talk
 
 [When AI Automation Goes Wrong: Real-World MLOps Lessons from Warehouse Deployment Disasters](https://www.conf42.com/MLOps_2025_Shubham_Beldar_when_ai_automation) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

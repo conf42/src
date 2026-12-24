@@ -56,3 +56,5 @@ Architects weighing agents for multi-party processes, and blockchain engineers w
 ## Watch the talk
 
 [Agentic AI & Blockchain: Autonomous Systems for Next-Generation Innovations](https://www.conf42.com/Cloud_Native_2025_Shubham_Gupta_agentic_ai_blockchain) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

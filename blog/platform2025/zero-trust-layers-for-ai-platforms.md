@@ -49,3 +49,5 @@ Platform engineers who just inherited a GPU cluster and a security review, and s
 ## Watch the talk
 
 [Building Secure AI Platform Infrastructure: A Zero Trust Framework for Reducing Security Incidents by 73% in Cloud-Native Environments](https://www.conf42.com/Platform_Engineering_2025_Sudheer_Obbu_incidents_reducing_environments) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

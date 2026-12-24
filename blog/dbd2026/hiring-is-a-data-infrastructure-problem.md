@@ -55,3 +55,5 @@ HRIS and people-analytics engineers planning what to build after the ATS, and da
 ## Watch the talk
 
 [AI in Hiring: How Data Infrastructure Powers Smarter Talent Decisions](https://www.conf42.com/Database_DevOps_2026_Zeeshan_Khan_vectors_recruiting_semantic) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

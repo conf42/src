@@ -51,3 +51,5 @@ SREs inheriting ML workloads, and anyone paying for GPUs that sit mostly idle. H
 ## Watch the talk
 
 [From DevOps to MLOps: Scaling Machine Learning Models to 2 Million+ Requests per Day](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Chinmay_Naik_devops_mlops_scaling) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

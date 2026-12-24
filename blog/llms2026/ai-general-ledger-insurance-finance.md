@@ -47,3 +47,5 @@ Engineers and architects in insurance and fintech, especially anyone who owns a 
 ## Watch the talk
 
 [LLM-Driven Financial Ledgers: Building Intelligent, Real-Time Accounting Systems at Scale](https://www.conf42.com/Large_Language_Models_LLMs_2026_Rakesh_Jha_ledgers_finance_accounting) at Conf42 Large Language Models (LLMs) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Anyone instrumenting Kafka, Pulsar, Solace or any queue-based system who has sta
 ## Watch the talk
 
 [The Art of Event Driven Observability with OpenTelemetry](https://www.conf42.com/Observability_2023_Henrik_Rexed_event_driven_observability_opentelemetry) at Conf42 Observability 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

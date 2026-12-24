@@ -47,3 +47,5 @@ ML platform teams fighting GPU scarcity or single-cloud bills, and SREs asked to
 ## Watch the talk
 
 [Embracing Sky Computing: Charting a New Course in AI Cloud Infrastructure](https://www.conf42.com/MLOps_2025_Brian_Irish_embracing_sky_computing) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

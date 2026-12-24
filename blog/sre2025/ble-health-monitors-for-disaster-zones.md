@@ -53,3 +53,5 @@ Embedded and IoT engineers working on devices that must work offline, and SREs c
 ## Watch the talk
 
 [Resilient Health Monitoring: Engineering BLE Systems for Disaster Zone Reliability](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Bhushan_Gopala_Reddy_resilient_health_monitoring) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

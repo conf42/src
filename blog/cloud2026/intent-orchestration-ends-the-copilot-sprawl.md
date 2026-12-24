@@ -58,3 +58,5 @@ Architects and platform teams inheriting a zoo of departmental bots, and anyone 
 ## Watch the talk
 
 [Cloud-Native Intent Orchestration for Enterprise AI Ecosystems](https://www.conf42.com/Cloud_Native_2026_Dhivya_Dhayakar_ai_llm_prompts) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

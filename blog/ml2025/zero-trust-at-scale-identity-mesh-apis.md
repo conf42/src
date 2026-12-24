@@ -51,3 +51,5 @@ Security architects and platform engineers past the zero trust 101 stage who are
 ## Watch the talk
 
 [Beyond Perimeters: Implementing Zero Trust at Enterprise Scale](https://www.conf42.com/Machine_Learning_2025_Naveen_Kumar_Birru_zero_trust_enterprise) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

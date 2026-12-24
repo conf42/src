@@ -47,3 +47,5 @@ Architects and tech leads on young systems who already sense that today's server
 ## Watch the talk
 
 [Focus on Core Value and Keep Cloud Infrastructure Flexible with Ports & Adapters](https://www.conf42.com/Cloud_Native_2025_Asher_Sterkin_cloud_flexibility_ports__adapters) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

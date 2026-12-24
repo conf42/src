@@ -66,3 +66,5 @@ JavaScript and React Native developers who have never opened a dependency's sour
 ## Watch the talk
 
 [How the magic of open source helps our project](https://www.conf42.com/JavaScript_2023_Daniel_Espino_Garcia_magic_oss_project) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

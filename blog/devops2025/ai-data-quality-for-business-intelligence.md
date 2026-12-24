@@ -57,3 +57,5 @@ BI and analytics leads building the case for investing in data quality, and data
 ## Watch the talk
 
 [Revolutionizing Business Intelligence with AI-Powered Data Quality: Metrics, Case Studies, and Strategies for Success](https://www.conf42.com/DevOps_2025_Shashank_Reddy_Beeravelly_ai_data_strategies) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

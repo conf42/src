@@ -55,3 +55,5 @@ Related Conf42 talks:
 ## Watch the talk
 
 [Generate pages on demand: Incremental Static Generation (ISG) With Layer0 and Nuxt.js](https://www.conf42.com/JavaScript_2021_Rishi_Raj_Jain_Incremental_Static_Regeneration_ISG_and_ISR_Layer0_Nuxtjs) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

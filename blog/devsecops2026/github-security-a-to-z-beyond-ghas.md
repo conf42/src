@@ -57,3 +57,5 @@ GitHub org admins and DevSecOps engineers who switched on GHAS and stopped there
 ## Watch the talk
 
 [DevSecOps beyond GitHub Advanced Security](https://www.conf42.com/DevSecOps_2026_Peter_De_Tender_github_codescanning_sast) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

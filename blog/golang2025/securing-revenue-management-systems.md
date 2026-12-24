@@ -50,3 +50,5 @@ Program managers, ERP consultants and engineers who own billing or subscription 
 ## Watch the talk
 
 [Advancing Security and Compliance in Revenue Management Systems with AI and Cloud Solutions](https://www.conf42.com/Golang_2025_Vikas_Vallakonda__security_compliance_revenue) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

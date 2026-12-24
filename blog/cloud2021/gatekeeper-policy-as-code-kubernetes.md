@@ -51,3 +51,5 @@ Platform teams that have outgrown RBAC and want guardrails without building admi
 ## Watch the talk
 
 [Embracing change: Policy-as-code for Kubernetes with OPA and Gatekeeper](https://www.conf42.com/Cloud_Native_2021_Ara_Pulido_poilcyascode_kubernetes_opa_gatekeeper) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Engineers and architects at carriers or insurance software vendors who need a ma
 ## Watch the talk
 
 [AI-Driven Insurance Operations: MLOps Strategies Delivering 65% Efficiency Gains and 99% Processing Time Reduction](https://www.conf42.com/MLOps_2025_Sameer_Joshi_ai_driven_insurance) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

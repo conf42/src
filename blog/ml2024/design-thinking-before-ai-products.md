@@ -49,3 +49,5 @@ Product managers and tech leads about to start an AI product, and engineers who 
 ## Watch the talk
 
 [Design Think before you create your next AI product](https://www.conf42.com/Machine_Learning_2024_Arushi_Srivastava_design_think_create) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

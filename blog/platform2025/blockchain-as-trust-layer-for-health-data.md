@@ -43,3 +43,5 @@ Engineers in health IT weighing distributed ledgers, and platform teams in any r
 ## Watch the talk
 
 [Secure Distributed Healthcare Platforms: Blockchain-Powered Infrastructure for Next-Generation Medical System](https://www.conf42.com/Platform_Engineering_2025_Brahmanand_Reddy_Bhavanam_distributed_generation_medical) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

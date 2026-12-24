@@ -60,3 +60,5 @@ Security leads who need to win budget, and SREs who share an on-call rota with a
 ## Watch the talk
 
 [The Financial Impact of Cybersecurity: How We Reduced Costs by Millions with Strategic Security Initiatives](https://www.conf42.com/Incident_Management_2024_Mikhail_Baranov_29_cybersecurity_costs_initiatives) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

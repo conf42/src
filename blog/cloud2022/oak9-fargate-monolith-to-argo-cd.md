@@ -52,3 +52,5 @@ Small teams on ECS or Fargate wondering when Kubernetes starts paying for itself
 ## Watch the talk
 
 [Argo CD and Kubernetes from event based to microservices](https://www.conf42.com/Cloud_Native_2022_Ramesh_Patel_argo_cd_kubernetes_event_based_microservices) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Salesforce developers and architects, and the SREs and platform engineers who ge
 ## Watch the talk
 
 [Optimizing Salesforce Integration for Scalable, Real-Time Performance: APIs, Middleware, & Event-Driven Architectures](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Balaji_Bodicherla_optimizing_salesforce_integration) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ QA leads and test managers building or defending a strategy in a DevOps shop, an
 ## Watch the talk
 
 [DevOps Test Management Strategies](https://www.conf42.com/DevOps_2025_Clara_Ramos_Gonzalez_test_management_strategies) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

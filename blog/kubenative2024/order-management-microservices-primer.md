@@ -49,3 +49,5 @@ Developers and architects in retail or e-commerce who are about to break up an o
 ## Watch the talk
 
 [Architecting Scalable Order Management Systems with Microservices](https://www.conf42.com/Kube_Native_2024_Jubin_Thomas_order_management_scalable_microservices) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Related Conf42 talks:
 ## Watch the talk
 
 [How to architect for continuous delivery?](https://www.conf42.com/DevSecOps_2023_Romano_Roth_architect_continuous_delivery) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

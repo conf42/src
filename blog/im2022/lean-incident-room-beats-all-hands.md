@@ -61,3 +61,5 @@ Blameless builds an SRE platform covering incident response, communication and r
 ## Watch the talk
 
 [Too many people in the room?](https://www.conf42.com/Incident_Management_2022_Nick_Mason_Emily_Arnott_too_many_people) at Conf42 Incident Management 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Anyone writing SLOs for more than a handful of teams, and anyone whose latency S
 ## Watch the talk
 
 [Techniques for SLOs and Error Budgets at Scale](https://www.conf42.com/Observability_2023_Fred_Moyer_slos_error_budgets_scale) at Conf42 Observability 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

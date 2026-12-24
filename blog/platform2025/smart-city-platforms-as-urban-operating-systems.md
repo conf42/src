@@ -49,3 +49,5 @@ Engineers working on IoT platforms, public-sector systems, or any domain where "
 ## Watch the talk
 
 [Building Resilient Smart City Platforms: Engineering Distributed Systems at Urban Scale](https://www.conf42.com/Platform_Engineering_2025_Mayur_Bhandari_smart_city_urban) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

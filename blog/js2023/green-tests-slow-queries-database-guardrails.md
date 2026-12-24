@@ -55,3 +55,5 @@ Backend and full-stack JavaScript developers who lean on an ORM and have never r
 ## Watch the talk
 
 [Database Guardrails - new age for developers and databases](https://www.conf42.com/JavaScript_2023_Adam_Furmanek_database_guardrails) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

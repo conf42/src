@@ -47,3 +47,5 @@ Team leads and engineering managers curious about what their repos say beyond DO
 ## Watch the talk
 
 [From Code to Insight: Using NLP and Pattern Analysis in Git History](https://www.conf42.com/Machine_Learning_2024_Pavel_Perfilov_code_insight_pattern) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

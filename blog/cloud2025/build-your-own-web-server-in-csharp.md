@@ -47,3 +47,5 @@ Backend engineers who use Kestrel, Nginx or Apache daily and want to know what t
 ## Watch the talk
 
 [Why and how build your own web server in C#](https://www.conf42.com/Cloud_Native_2025_Lucas_Girardin_c_web_servers) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

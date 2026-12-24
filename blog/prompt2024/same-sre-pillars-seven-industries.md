@@ -57,3 +57,5 @@ Engineers moving into SRE, or moving between industries, who want a one-page vie
 ## Watch the talk
 
 [Optimizing Reliability Across Domains: SRE Practices in Various Industries](https://www.conf42.com/Prompt_Engineering_2024_Nagarjuna_Malladi_reliability_engineering_promptengineering) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

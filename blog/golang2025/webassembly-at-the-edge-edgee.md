@@ -59,3 +59,5 @@ Edgee sponsored Conf42 Golang 2025.
 ## Watch the talk
 
 [From Cloud to Edge computing - Unleashing the power of WebAssembly at the edge](https://www.conf42.com/Golang_2025_Alex_Casalboni_cloud_edge_webassembly) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

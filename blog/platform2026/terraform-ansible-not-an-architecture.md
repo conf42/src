@@ -47,3 +47,5 @@ Platform and infrastructure engineers who own Terraform and Ansible estates acro
 ## Watch the talk
 
 [Terraform and Ansible Are Not an Architecture](https://www.conf42.com/Platform_Engineering_2026_Jeleel_Muibi_terraform_ansible_architecture) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

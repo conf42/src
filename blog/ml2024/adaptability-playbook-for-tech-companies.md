@@ -50,3 +50,5 @@ Engineering managers, staff engineers moving toward strategy, and anyone making 
 ## Watch the talk
 
 [Adapting to Change: Navigating Market Shifts in the Tech Industry](https://www.conf42.com/Machine_Learning_2024_Shishir_Jayant_adapting_change_market) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

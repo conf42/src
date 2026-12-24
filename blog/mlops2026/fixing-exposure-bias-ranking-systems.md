@@ -55,3 +55,5 @@ ML engineers and data engineers who own a recommender or search ranking pipeline
 ## Watch the talk
 
 [Fixing Exposure Bias in Production Ranking Systems Through Reliable MLOps Pipelines](https://www.conf42.com/MLOps_2026_Devavrat_Khanolkar_containers_vulnerability_inference) at Conf42 MLOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

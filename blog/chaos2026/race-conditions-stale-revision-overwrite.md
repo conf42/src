@@ -43,3 +43,5 @@ Anyone running event-driven sync between systems of record, especially where a m
 ## Watch the talk
 
 [Engineering Race-Condition Resilience in Distributed Systems](https://www.conf42.com/Chaos_Engineering_2026_Shanmukha_Rao_Nadella_race_distributed_resilience) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

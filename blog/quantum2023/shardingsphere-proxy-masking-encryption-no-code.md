@@ -52,3 +52,5 @@ Platform and database engineers facing a compliance requirement across many serv
 ## Watch the talk
 
 [Dynamic data masking & encryption for MySQL/PostgreSQL with no code changes](https://www.conf42.com/Quantum_Computing_2023_Trista_Pan_dynamic_data_masking_encryption_mysql_postgresql) at Conf42 Quantum Computing 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -59,3 +59,5 @@ Marketers and growth engineers experimenting with LLMs, and the platform or secu
 ## Watch the talk
 
 [ML & GenAI for Vibe Marketing: Designing the Future of Audience Connection](https://www.conf42.com/Machine_Learning_2025_Udipta_Basumatari_vibe_marketing_genai) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

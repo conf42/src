@@ -45,3 +45,5 @@ Junior developers who want the mistakes without paying for them, first-time foun
 ## Watch the talk
 
 [Don't put your server in a nuclear silo](https://www.conf42.com/Python_2021_Bojan_Miletic_server_nuclear_silo) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

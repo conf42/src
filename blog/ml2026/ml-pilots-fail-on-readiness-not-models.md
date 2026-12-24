@@ -53,3 +53,5 @@ Engineering managers, platform leads and staff engineers who keep getting asked 
 ## Watch the talk
 
 [From ML Pilots to Production: An AI Readiness Blueprint for Enterprises](https://www.conf42.com/Machine_Learning_2026_Kiran_Ramanna_retraining_lifecycle_models) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

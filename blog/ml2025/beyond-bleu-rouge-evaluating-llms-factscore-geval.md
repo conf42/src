@@ -49,3 +49,5 @@ Anyone shipping an LLM feature who still reports BLEU to their manager, and team
 ## Watch the talk
 
 [Beyond BLEU and ROUGE — Modern Approaches to Evaluating LLMs and AI Systems](https://www.conf42.com/Machine_Learning_2025_Alok_Ranjan_Saurabh_Suman_modern_approaches_bleu) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

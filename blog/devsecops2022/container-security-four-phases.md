@@ -61,3 +61,5 @@ Developers and DevOps engineers shipping Docker images, especially on Azure. The
 ## Watch the talk
 
 [How to Contain Security in your Containers](https://www.conf42.com/DevSecOps_2022_Adrian_Gonzalez_contain_security_containers) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Network and infrastructure engineers moving into AI clusters, and SREs who want 
 ## Watch the talk
 
 [Invisible Highways: Observability in the Evolution of AI-Era Networking Infrastructure](https://www.conf42.com/Observability_2025_Bhaskararao_Vakamullu_networking_era_highways) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

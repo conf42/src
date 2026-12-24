@@ -62,3 +62,5 @@ Engineers who just inherited an Istio mesh and want to know what it can already 
 ## Watch the talk
 
 [The Road Ahead: Istio Observability](https://www.conf42.com/Platform_Engineering_2024_Siddhartha_Khare_istio_observability_road) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

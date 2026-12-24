@@ -58,3 +58,5 @@ Developers coming from TypeScript, Java or C# who keep hearing about the borrow 
 ## Watch the talk
 
 [Unlocking the Power of Rust: Building Safe and Fast Software for the Future](https://www.conf42.com/Rustlang_2023_David_Oyinbo_building_safe_fast_software_future) at Conf42 Rustlang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

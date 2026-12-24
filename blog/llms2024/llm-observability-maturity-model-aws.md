@@ -53,3 +53,5 @@ SREs and platform engineers who have been handed a Bedrock-backed feature and ne
 ## Watch the talk
 
 [LLMs in AWS: Observability Maturity from Foundation to AIOps](https://www.conf42.com/Large_Language_Models_LLMs_2024_Indika_Wimalasuriya_aws_observability_maturity) at Conf42 Large Language Models (LLMs) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

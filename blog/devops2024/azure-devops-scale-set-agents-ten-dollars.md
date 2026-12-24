@@ -51,3 +51,5 @@ Azure DevOps admins who need agents inside a private network, and anyone tired o
 ## Watch the talk
 
 [Azure DevOps - Easy to Build Private Agents at Scale](https://www.conf42.com/DevOps_2024_Karol_Pieciukiewicz_azure_devops_private_agents) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

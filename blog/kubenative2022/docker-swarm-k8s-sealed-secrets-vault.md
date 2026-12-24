@@ -63,3 +63,5 @@ Developers moving from docker run to an orchestrator who have not yet decided wh
 ## Watch the talk
 
 [Sharing secret keys in Docker containers and K8s](https://www.conf42.com/Kube_Native_2022_Jose_Manuel_Ortega_sharing_secret_keys_docker_containers_k8s) at Conf42 Kube Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

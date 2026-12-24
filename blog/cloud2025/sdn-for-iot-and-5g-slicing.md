@@ -48,3 +48,5 @@ Cloud and platform engineers whose workloads are moving to the edge or onto telc
 ## Watch the talk
 
 [Empowering Cloud-Native Solutions with Software-Defined Networking for IoT and 5G](https://www.conf42.com/Cloud_Native_2025_Sai_Charan_Madugula_networking_iot_5g) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

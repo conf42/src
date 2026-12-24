@@ -47,3 +47,5 @@ DBAs and platform teams being asked to "add AI" to database operations, and anyo
 ## Watch the talk
 
 [AI-Driven Database Tuning in DevOps: Real-World Lessons from Self-Optimizing Systems](https://www.conf42.com/Database_DevOps_2026_Naga_Bellamkonda_alerts_incident_platform) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

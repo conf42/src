@@ -47,3 +47,5 @@ Engineers new to reliability work, managers trying to decide whether they need a
 ## Watch the talk
 
 [SRE vs DevOps: What’s the Difference and Why It Matters](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Tajudeen_Oyindamola_Tajudeen_sre_vs_devops) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

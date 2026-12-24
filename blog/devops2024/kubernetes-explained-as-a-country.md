@@ -57,3 +57,5 @@ Students, career switchers, and anyone writing a Kubernetes onboarding session w
 ## Watch the talk
 
 [Kube-Nation: Exploring the Land of Kubernetes](https://www.conf42.com/DevOps_2024_Siddhant_Khisty_Aakansha_Priya_kubenation_exploring_k8s) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

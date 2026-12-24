@@ -49,3 +49,5 @@ Engineers who've joined a health insurer or a healthtech vendor and need the dom
 ## Watch the talk
 
 [AI-Driven Contract Rate Optimization: Enhancing Provider Negotiations and Reducing Payment Discrepancies](https://www.conf42.com/Machine_Learning_2025_Uday_Bag_negotiations_optimization_contract) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

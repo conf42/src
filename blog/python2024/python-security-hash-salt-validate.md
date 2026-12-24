@@ -55,3 +55,5 @@ Junior and mid-level Python web developers who want one talk that names every ar
 ## Watch the talk
 
 [Python Security Best Practices: Protecting Against Common Vulnerabilities](https://www.conf42.com/Python_2024_Ukanah_Dean_python_security_best_practices_protecting_common_vulnerabilities) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

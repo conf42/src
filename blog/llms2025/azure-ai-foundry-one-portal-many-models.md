@@ -47,3 +47,5 @@ Azure developers and cloud admins setting up an AI platform for several teams, e
 ## Watch the talk
 
 [Using Azure AI Foundry to manage all your Large Language Models](https://www.conf42.com/Large_Language_Models_LLMs_2025_Peter_De_Tender_azure_models_management) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

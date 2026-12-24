@@ -56,3 +56,5 @@ Engineers designing anything fan-out shaped: notifications, alerts, webhooks, ac
 ## Watch the talk
 
 [Engineering Golang-Powered Notification Systems: Scaling to Millions While Preserving Millisecond Latency](https://www.conf42.com/Golang_2025_Ankita_Kamat_notification_latency_scaling) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Platform, security and MLOps leads in banks, insurers and healthcare who have to
 ## Watch the talk
 
 [Shipping Agentic AI to Production: What a Regulated Enterprise Learned the Hard Way](https://www.conf42.com/MLOps_2026_Shanker_Valipireddy_agentic_regulated_enterprise) at Conf42 MLOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

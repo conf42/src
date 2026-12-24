@@ -55,3 +55,5 @@ Anyone who runs more than one Git platform, or one Git platform for thousands of
 ## Watch the talk
 
 [Platform Engineering Meets SCM: Unified Policies, Access, and Automation Across Git Systems](https://www.conf42.com/Platform_Engineering_2025_Vasdev_Gullapalli_scm_git_policies) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

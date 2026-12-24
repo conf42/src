@@ -53,3 +53,5 @@ Backend engineers whose service has outgrown one instance, and ML engineers putt
 ## Watch the talk
 
 [Efficiency through Stateless Microservices: Streamlining Request Handling](https://www.conf42.com/Machine_Learning_2024_Mike_Malyi_efficiency_microservices_request) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

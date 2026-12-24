@@ -49,3 +49,5 @@ Ops engineers and Azure admins who write PowerShell to manage their platform and
 ## Watch the talk
 
 [Secure your cloud automation](https://www.conf42.com/Cloud_Native_2026_Leo_Visser_cloudarchitecture_infra_design) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

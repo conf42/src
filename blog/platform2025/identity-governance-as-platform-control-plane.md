@@ -47,3 +47,5 @@ Platform and security engineers who own access requests and audits, and anyone a
 ## Watch the talk
 
 [Engineering Secure Cloud Platforms: Data-Driven Identity Governance for Modern Infrastructure](https://www.conf42.com/Platform_Engineering_2025_Anjan_Kaleru_governance_identity_secure) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

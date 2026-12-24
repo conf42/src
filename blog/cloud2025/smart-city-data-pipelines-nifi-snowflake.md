@@ -43,3 +43,5 @@ Data engineers who have to integrate many public feeds, anyone considering NiFi 
 ## Watch the talk
 
 [Smart Cities Unleashed](https://www.conf42.com/Cloud_Native_2025_Tim_Spann_smart_cities_datadriven_automation) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

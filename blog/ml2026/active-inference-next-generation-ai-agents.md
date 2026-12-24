@@ -47,3 +47,5 @@ Engineers who suspect LLM-in-a-loop agents are not the end state and want a seri
 ## Watch the talk
 
 [Next-Generation AI Agents: Orchestrating Technological Evolution](https://www.conf42.com/Machine_Learning_2026_Alex_Vyatkin_orchestrating_technological_generation) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

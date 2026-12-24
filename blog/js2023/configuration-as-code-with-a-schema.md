@@ -54,3 +54,5 @@ Teams juggling `.env` files across environments and customers, and anyone who ha
 ## Watch the talk
 
 [Everything-as-Code: It's time to fix configurations](https://www.conf42.com/JavaScript_2023_Peleg_Porat_everythingascode) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

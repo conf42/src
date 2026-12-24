@@ -44,3 +44,5 @@ SREs and platform engineers who have been handed an inference service and a page
 ## Watch the talk
 
 [Zero Downtime ML Deployments: SRE Techniques for Seamless Reliability](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Payal_Godhani_zero_downtime_ml) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -43,3 +43,5 @@ Platform engineers who already run a portal and want a reference for what "produ
 ## Watch the talk
 
 [Building Resilient Emergency Response Platforms: A Cloud-Native Platform Engineering Approach](https://www.conf42.com/Platform_Engineering_2025_Lakshmi_Vara_Prasad_Adusumilli_response_emergency_approach) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Backend developers who own their migrations, platform teams wiring databases int
 ## Watch the talk
 
 [Strategies for Reliable Database Schema Migrations](https://www.conf42.com/Kube_Native_2024_Rotem_Tamir_database_schema_reliable_migrations) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

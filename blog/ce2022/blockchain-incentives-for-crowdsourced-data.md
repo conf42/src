@@ -55,3 +55,5 @@ Engineers curious about where crowdsourcing and blockchain actually fit together
 ## Watch the talk
 
 [Application for Blockchain in Crowdsourcing Data](https://www.conf42.com/Chaos_Engineering_2022_Ignas_Galvelis_application_for_blockchain_in_crowdsourcing_data) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -43,3 +43,5 @@ Anyone early in their career, anyone who just switched roles, and every team lea
 ## Watch the talk
 
 [Impostor syndrome in Tech](https://www.conf42.com/DevOps_2025_Pawel_Zajaczkowski_tech_impostor_syndrome) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

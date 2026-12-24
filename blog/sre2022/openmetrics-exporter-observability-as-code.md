@@ -47,3 +47,5 @@ SREs whose Prometheus bill or dashboard load times are growing faster than their
 ## Watch the talk
 
 [Building Openmetrics Exporter](https://www.conf42.com/Site_Reliability_Engineering_2022_Piyush_Verma_openmetrics_exporter) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

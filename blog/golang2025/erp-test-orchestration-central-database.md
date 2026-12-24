@@ -57,3 +57,5 @@ QA leads and platform engineers on large ERP programmes, especially where severa
 ## Watch the talk
 
 [Optimizing Test Orchestration in ERP Systems with Golang, AI, and Cloud-Native Architectures](https://www.conf42.com/Golang_2025_Sridhar_Dachepelly_testing_erp_orchestration) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

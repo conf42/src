@@ -47,3 +47,5 @@ Engineers starting on Kubernetes observability who want the shape of an OpenTele
 ## Watch the talk
 
 [Observability Ecosystem in Kubernetes: Metrics, Logs, and Traces with open source tools](https://www.conf42.com/Kube_Native_2023_Jhonnatan_Gil_Chaves_observability_metrics_open_source_tools) at Conf42 Kube Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

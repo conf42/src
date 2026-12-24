@@ -56,3 +56,5 @@ Platform and product engineers in large organisations deciding where agents shou
 ## Watch the talk
 
 [Integrating Agentic Workflows: Scaling Engineering Productivity for Uber's Driver Onboarding Team](https://www.conf42.com/AI_Agents_2026_Kemet_Dugue_workflows_productivity_onboarding) at Conf42 AI Agents 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

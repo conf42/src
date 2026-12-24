@@ -49,3 +49,5 @@ Engineering and security leaders who have to report on pipeline health upward, a
 ## Watch the talk
 
 [DevSecOps Health Framework: 4-Dimension Assessment Cutting Incidents by 42%](https://www.conf42.com/DevSecOps_2025_Sanjeevani_Bhardwaj_health_secure_cloud) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

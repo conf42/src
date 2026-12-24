@@ -51,3 +51,5 @@ Developers and product managers building for schools or universities, and anyone
 ## Watch the talk
 
 [Ethical Dimensions of AI in Educational Technology: Navigating Innovation with Accountability, Privacy, and Equity](https://www.conf42.com/Prompt_Engineering_2024_SantoshKumar_Pulijala_ethical_challenges_privacy) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

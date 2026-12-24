@@ -57,3 +57,5 @@ Data and ML engineers moving into industrial settings who have never had to thin
 ## Watch the talk
 
 [Real-Time Analytics in IIoT: Transforming Data Into Decisions](https://www.conf42.com/Internet_of_Things_IoT_2024_Akshat_Kapoor_analytics_iiot) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

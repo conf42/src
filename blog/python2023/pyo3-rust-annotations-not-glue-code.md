@@ -54,3 +54,5 @@ Python developers who have a hot loop, a parser, or a Rust crate they would like
 ## Watch the talk
 
 [PyO3: Rust <3 Python](https://www.conf42.com/Python_2023_Moshe_Zadka_pyo3_rust) at Conf42 Python 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

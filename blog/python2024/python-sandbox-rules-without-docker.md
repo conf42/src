@@ -52,3 +52,5 @@ Engineers building rule engines, plugin systems or any feature that runs user-su
 ## Watch the talk
 
 [A Python Sandbox for Dynamic Rule Execution](https://www.conf42.com/Python_2024_Zhiya_Zang_sandbox_dynamic_rule_execution) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

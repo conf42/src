@@ -54,3 +54,5 @@ SREs and platform engineers who are being asked about sustainability targets and
 ## Watch the talk
 
 [Rust-Based AI-Driven Carbon-Aware Kubernetes Scheduling for Sustainable Cloud Infrastructure](https://www.conf42.com/Rustlang_2025_Bandhavi_Sakhamuri_cloud_ai_rust) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

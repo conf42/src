@@ -53,3 +53,5 @@ Kusho AI builds an AI agent for API testing; per the talk's abstract, it is used
 ## Watch the talk
 
 [Practical tips for building AI applications using LLMs - Best practices and trade-offs](https://www.conf42.com/Large_Language_Models_LLMs_2025_Sourabh_Gawande_applications_practices_tradeoffs) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

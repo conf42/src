@@ -51,3 +51,5 @@ Java and Spring Boot developers who own an API that got slower as it grew, and a
 ## Watch the talk
 
 [Optimizing Backend API Performance](https://www.conf42.com/Cloud_Native_2025_Garima_Agarwal_backend_api_performance) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

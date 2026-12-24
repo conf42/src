@@ -57,3 +57,5 @@ Engineers building search or question answering over large, fast-moving document
 ## Watch the talk
 
 [Building High-Performance AI Literature Processing Platforms: Architecture Patterns for Large-Scale RAG Systems](https://www.conf42.com/Platform_Engineering_2025_Nishanth_Joseph_Paulraj_literature_large_rag) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

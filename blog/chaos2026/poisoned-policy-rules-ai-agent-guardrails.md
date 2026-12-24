@@ -61,3 +61,5 @@ Platform and security engineers who let agents propose or ingest policy. Skip it
 ## Watch the talk
 
 [Chaos Engineering for Policy: Injecting Poisoned Rules Into AI-Agent Guardrails](https://www.conf42.com/Chaos_Engineering_2026_Vamshidher_Reddy_Jannapu_Reddy_policy_guardrails_agent) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

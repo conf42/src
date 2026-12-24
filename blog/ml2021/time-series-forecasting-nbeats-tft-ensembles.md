@@ -58,3 +58,5 @@ Anyone forecasting with ARIMA and wondering what the neural methods add, and ML 
 ## Watch the talk
 
 [Advanced machine learning time series forecasting methods review](https://www.conf42.com/Machine_Learning_2021_Pawel_Skrzypek_Anna_Warno_Time_Series_Forecasting_Methods) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

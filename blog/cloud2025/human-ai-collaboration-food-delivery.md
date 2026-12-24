@@ -49,3 +49,5 @@ Engineers working on marketplace or logistics platforms, and anyone designing a 
 ## Watch the talk
 
 [Leveraging AI-Driven Innovation for Enhanced Food Delivery Operations](https://www.conf42.com/Cloud_Native_2025_Praveen_Payili_food_delivery_operations) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

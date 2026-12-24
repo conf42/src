@@ -62,3 +62,5 @@ SREs who are the approval queue for other people's access, and platform or secur
 ## Watch the talk
 
 [Replacing Privileged Users With Automated Just-in-Time Access Requests](https://www.conf42.com/Site_Reliability_Engineering_2023_Travis_Rodgers_automated_justintime_access_requests) at Conf42 Site Reliability Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

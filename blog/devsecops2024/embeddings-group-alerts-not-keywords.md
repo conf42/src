@@ -50,3 +50,5 @@ On-call engineers drowning in duplicate pages, and anyone building alert routing
 ## Watch the talk
 
 [AIOps: New Approaches to Reduce Alert Noise](https://www.conf42.com/DevSecOps_2024_Birol_Yildiz_aiops_alert_noise) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

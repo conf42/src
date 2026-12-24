@@ -45,3 +45,5 @@ Python developers already on MongoDB who want semantic search without adding a s
 ## Watch the talk
 
 [Hybrid Image Search in Python with Motor, MongoDB, and OpenAI](https://www.conf42.com/Python_2025_Shannon_Lal_image_search_python) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

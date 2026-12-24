@@ -58,3 +58,5 @@ Engineers and managers new to chaos engineering, and anyone who has to explain t
 ## Watch the talk
 
 [Chaos Engineering in Action: Practical Techniques for Building Fault-Tolerant Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Hareesh_Iyer_chaos_engineering_practical) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

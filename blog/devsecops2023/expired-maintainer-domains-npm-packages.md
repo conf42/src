@@ -56,3 +56,5 @@ Related Conf42 talks:
 ## Watch the talk
 
 [Supply Chain Attacks: Focused on NPM attacks](https://www.conf42.com/DevSecOps_2023_Danish_Tariq_Hassan_Khan_Yusufzai_supply_chain_npm_attacks) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

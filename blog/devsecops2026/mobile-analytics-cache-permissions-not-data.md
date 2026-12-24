@@ -53,3 +53,5 @@ Anyone building internal analytics or RAG features that reach phones, and identi
 ## Watch the talk
 
 [Securing Real Time Mobile Analytics: Identity Binding and Low Latency Authorization for Distributed Enterprise Data](https://www.conf42.com/DevSecOps_2026_Ashwin_Kumar_mobile_authorization_identity) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

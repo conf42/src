@@ -49,3 +49,5 @@ Backend and performance engineers, SREs who own latency SLOs, and anyone about t
 ## Watch the talk
 
 [Beyond Optimization: Engineering Resilient Cloud Microservices with SRE Principles at Scale](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sudhakar_Reddy_Narra_beyond_optimization_engineering) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

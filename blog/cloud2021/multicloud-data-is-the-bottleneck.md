@@ -59,3 +59,5 @@ MongoDB Atlas is MongoDB's cloud database service, the one the talk's multi-clou
 ## Watch the talk
 
 [Multi-Cloud Magic: Leveraging Multi-Cloud Clusters in Real-World Scenarios](https://www.conf42.com/Cloud_Native_2021_Adrienne_Tacke_multicloud_magic_clusters) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

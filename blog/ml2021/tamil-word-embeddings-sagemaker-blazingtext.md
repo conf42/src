@@ -60,3 +60,5 @@ Developers new to NLP who want word embeddings explained without equations, and 
 ## Watch the talk
 
 [Natural language modelling with Amazon SageMaker BlazingText algorithm](https://www.conf42.com/Machine_Learning_2021_Dinesh_Subramani_Natural_language_modelling_Amazon_SageMaker_BlazingText_algor) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

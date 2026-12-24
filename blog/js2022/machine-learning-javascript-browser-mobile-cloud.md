@@ -49,3 +49,5 @@ JavaScript and Node.js teams handed their first ML feature, and architects decid
 ## Watch the talk
 
 [Building Machine Learning-powered Applications with JavaScript](https://www.conf42.com/JavaScript_2022_Joshua_Arvin_Lat_mlpowered_applications) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

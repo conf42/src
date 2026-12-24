@@ -51,3 +51,5 @@ Backend engineers and DBAs moving workloads to managed or distributed databases,
 ## Watch the talk
 
 [Database Evolution: Partitioning and Indexing for Cloud-Native Systems](https://www.conf42.com/Cloud_Native_2026_Purushotham_Jinka_ai_llm_optimization) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

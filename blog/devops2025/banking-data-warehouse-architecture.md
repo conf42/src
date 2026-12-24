@@ -43,3 +43,5 @@ Engineers joining a financial services data team, platform people asked to suppo
 ## Watch the talk
 
 [Modern Data Warehousing in Banking: How Smart Architecture Drives 60% Faster Analytics](https://www.conf42.com/DevOps_2025_Bharath_Gaddam_data_banking_analytics) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

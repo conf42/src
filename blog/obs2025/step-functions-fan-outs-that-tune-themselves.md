@@ -45,3 +45,5 @@ Teams running data enrichment, ETL or compliance jobs on Step Functions distribu
 ## Watch the talk
 
 [AI-Driven Observability for Massive AWS Serverless Workflows](https://www.conf42.com/Observability_2025_Vamsi_Praveen_Karanam_aws_serverless_workflows) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

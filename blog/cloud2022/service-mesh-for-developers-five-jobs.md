@@ -44,3 +44,5 @@ Developers who have been handed a mesh and told to use it, and platform engineer
 ## Watch the talk
 
 [A Developer’s Introduction to Service Mesh](https://www.conf42.com/Cloud_Native_2022_Rosemary_Wang_introduction_service_mesh) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

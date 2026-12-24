@@ -48,3 +48,5 @@ Team leads, managers and small business owners who need to turn security awarene
 ## Watch the talk
 
 [React and Respond: Enhancing Incident Management with Cyber-Awareness](https://www.conf42.com/Incident_Management_2024_Victor_Onyenagubom_47_incident_cyber_awareness) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Teams on Microsoft 365 deciding what Copilot is worth, developers new to GitHub 
 ## Watch the talk
 
 [Exploring Copilot Capabilities](https://www.conf42.com/Prompt_Engineering_2024_Peter_De_Tender_copilot_capabilities_microsoft) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

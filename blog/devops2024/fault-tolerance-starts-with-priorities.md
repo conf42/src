@@ -58,3 +58,5 @@ Engineers moving into system design or on-call ownership who want a structured c
 ## Watch the talk
 
 [Architecting for Resilience: Strategies for Fault-Tolerant Systems](https://www.conf42.com/DevOps_2024_Maria_Rogova_faulttolerant_systems) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

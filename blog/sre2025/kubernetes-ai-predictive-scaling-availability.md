@@ -52,3 +52,5 @@ Platform teams curious about predictive autoscaling and ML-driven anomaly detect
 ## Watch the talk
 
 [Ensuring High Availability and Low Latency in Distributed Systems Using Kubernetes](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Nikhil_Kassetty_ensuring_high_availability) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

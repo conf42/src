@@ -51,3 +51,5 @@ Platform engineers about to write their first operator, and anyone who installs 
 ## Watch the talk
 
 [Deep Dive into Kubernetes Operators: Learning the "Why", "How" & "What" of DevOps's Best Friend](https://www.conf42.com/DevOps_2024_Rohit_Mishra_deepdive_kubernetes_operators) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

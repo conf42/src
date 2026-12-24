@@ -53,3 +53,5 @@ For the data side that feeds those pipelines, see [Metin Sarikaya's talk on a co
 ## Watch the talk
 
 [Enhancing Gen-AI with Rust: Leveraging Safety and Performance for Scalable AI Systems](https://www.conf42.com/Rustlang_2024_Karan_Khanna_genai_scalable_systems_ai) at Conf42 Rustlang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

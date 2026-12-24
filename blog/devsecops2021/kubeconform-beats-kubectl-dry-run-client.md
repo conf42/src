@@ -70,3 +70,5 @@ Datree is an open source CLI that runs in CI/CD and checks every Kubernetes mani
 ## Watch the talk
 
 [A Deep Dive Into Kubernetes Schema Validation](https://www.conf42.com/DevSecOps_2021_Eyar_Zilberman_kubernetes_schema_validation) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

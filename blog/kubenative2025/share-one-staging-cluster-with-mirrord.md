@@ -54,3 +54,5 @@ Platform teams staring at a growing pile of dev and preview environments, and de
 ## Watch the talk
 
 [Mirror Mirror on the Wall, How Many Kubernetes Environments Are Enough After All?](https://www.conf42.com/Kube_Native_2025_Arsh_Sharma_kubernetes_environments_scalability) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Data engineers and administrators already on Informatica, or evaluating IDMC, wh
 ## Watch the talk
 
 [AI-Driven Data Integration at Scale: Real-Time, Compliant, and Cloud-Native](https://www.conf42.com/Kube_Native_2025_Sathish_Kuppan_Pandurangan_integration_compliance_realtime) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Platform leads under pressure to add AI to the SDLC who want a method instead of
 ## Watch the talk
 
 [AI-Augmented DevOps with Platform Engineering](https://www.conf42.com/Platform_Engineering_2024_Romano_Roth_aiaugmented_devops_engineering) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -78,3 +78,5 @@ Cloudsmith is a cloud-native artifact repository: 28+ package formats in one pla
 ## Watch the talk
 
 [Making Software Bill of Materials (SBOMs) Actionable](https://www.conf42.com/DevSecOps_2022_Ciara_Carey_software_bill_of_materials_sboms_actionable) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

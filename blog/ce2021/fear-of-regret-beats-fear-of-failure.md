@@ -53,3 +53,5 @@ Locelle is a mentorship platform for women in the workplace, matching them one t
 ## Watch the talk
 
 [Embracing the Fear of Failure](https://www.conf42.com/Chaos_Engineering_2021_Humaira_Ahmed_fear_failure) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

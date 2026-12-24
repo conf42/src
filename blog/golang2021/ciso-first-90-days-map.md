@@ -56,3 +56,5 @@ Senior engineers eyeing a security leadership role, and new CISOs who want a che
 ## Watch the talk
 
 [Every CISO’s First 90 Days on the Job](https://www.conf42.com/Golang_2021_Gordon_Rudd_306090dayplan_careerdevelopment_ciso_career_mapping_ciocareermapping_cyberse) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

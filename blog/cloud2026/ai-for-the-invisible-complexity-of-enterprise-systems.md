@@ -49,3 +49,5 @@ Engineering managers and platform leads deciding where AI investment pays off fi
 ## Watch the talk
 
 [AI as a Force Multiplier for Cloud Native Enterprise Development](https://www.conf42.com/Cloud_Native_2026_Dreema_Patel_ai_llm_inference) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Teams moving LLM features from prototype to a regulated production system, espec
 ## Watch the talk
 
 [Revolutionizing Prompt Engineering: Scalable Frameworks for Safer, Smarter LLMs](https://www.conf42.com/Prompt_Engineering_2025_Preetham_Sunilkumar_frameworks_llms_scalable) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

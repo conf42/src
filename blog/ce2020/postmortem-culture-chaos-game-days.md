@@ -54,3 +54,5 @@ Engineering leads in organisations where postmortems are rare or punitive, and a
 ## Watch the talk
 
 [Postmortem Culture: Learning from Failure](https://www.conf42.com/Chaos_Engineering_2020_Yury_Nino_postmortem_culture) at Conf42 Chaos Engineering 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

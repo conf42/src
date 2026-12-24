@@ -55,3 +55,5 @@ JavaScript developers curious about WebVR or browser-side ML who want a first pr
 ## Watch the talk
 
 [Making VR More interesting with JavaScript and Brain.js](https://www.conf42.com/JavaScript_2020_Milecia_McGregor_vr_brainjs) at Conf42 JavaScript 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

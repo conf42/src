@@ -49,3 +49,5 @@ QA engineers and developers shipping their first RAG or chatbot feature who need
 ## Watch the talk
 
 [AI vs. AI: How to Test AI Systems Using AI](https://www.conf42.com/Large_Language_Models_LLMs_2025_Robin_Gupta_test_systems_process) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -45,3 +45,5 @@ Product managers and engineers scoping a first AI-based verification flow who wa
 ## Watch the talk
 
 [Transforming Digital Identity with AI: Enabling Secure, Inclusive, Scalable Verification](https://www.conf42.com/Machine_Learning_2025_Venkata_Krishna_Ramesh_Kumar_Koppireddy_identity_verification_scalable) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -59,3 +59,5 @@ FireHydrant is an incident management platform that automates the process around
 ## Watch the talk
 
 [Incident Ready: How to Chaos Engineer Your Incident Response Process](https://www.conf42.com/Chaos_Engineering_2021_Robert_Ross_incident_response_process) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

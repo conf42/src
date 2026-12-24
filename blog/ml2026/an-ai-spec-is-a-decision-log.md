@@ -47,3 +47,5 @@ Product managers on AI features, and engineers who keep receiving specs that jus
 ## Watch the talk
 
 [The AI Product Spec: A Hands-On Tutorial for Defining and Scoping Recommendation Systems](https://www.conf42.com/Machine_Learning_2026_Rohan_Mitra_experimentation_reproducibility_science) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

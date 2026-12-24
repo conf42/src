@@ -53,3 +53,5 @@ Skai is the company where Einat Mahat leads an R&D group and where the productio
 ## Watch the talk
 
 [The Legend of the Arsonist Firefighter](https://www.conf42.com/Cloud_Native_2023_Einat_Mahat_legend_arsonist_firefighter) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

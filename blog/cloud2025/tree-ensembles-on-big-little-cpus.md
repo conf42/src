@@ -47,3 +47,5 @@ ML engineers serving tree models on CPU, anyone deploying to ARM servers with mi
 ## Watch the talk
 
 [Tree Ensemble Classifiers on heterogeneous platforms: Performance & Scalability Challenges](https://www.conf42.com/Cloud_Native_2025_Andrei_Stroganov_ml_ensemble_performance) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

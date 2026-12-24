@@ -55,3 +55,5 @@ Security and platform engineers working on AI in regulated domains, anyone prepa
 ## Watch the talk
 
 [RuntimeGuard-AI: Cryptographic Compliance for High-Risk AI Pipelines](https://www.conf42.com/Large_Language_Models_LLMs_2026_Neeraj_Kumar_Singh_Beshane_cryptography_compliance_pipelines) at Conf42 Large Language Models (LLMs) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

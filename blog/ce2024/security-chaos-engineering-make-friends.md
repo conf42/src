@@ -56,3 +56,5 @@ Security engineers, detection engineers and SREs who keep getting asked whether 
 ## Watch the talk
 
 [Security Chaos Engineering: How to Fix Things (you didn't know were broken) and Make Friends While Doing It](https://www.conf42.com/Chaos_Engineering_2024_David_Lavezzo_security_fix_things) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

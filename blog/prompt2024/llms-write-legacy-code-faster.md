@@ -55,3 +55,5 @@ Engineering leads deciding where to spend AI tooling budget, and developers who 
 ## Watch the talk
 
 [GepAI in Development Processes and Dev Tools](https://www.conf42.com/Prompt_Engineering_2024_Bohdan_Snisar_gepai_development_tools) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

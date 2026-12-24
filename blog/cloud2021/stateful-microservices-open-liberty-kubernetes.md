@@ -48,3 +48,5 @@ Java developers moving session-heavy applications into Kubernetes, and anyone wh
 ## Watch the talk
 
 [Exploring Stateful Microservices built with Open Liberty in Kubernetes](https://www.conf42.com/Cloud_Native_2021_Mary_Grygleski_stateful_microservices_open_liberty_kubernetes) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

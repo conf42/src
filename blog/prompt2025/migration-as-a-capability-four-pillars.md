@@ -51,3 +51,5 @@ Programme and delivery managers planning a portfolio of migrations, and architec
 ## Watch the talk
 
 [Driving Enterprise Migrations with Process Automation and AI Innovation](https://www.conf42.com/Prompt_Engineering_2025_Meenu_Venkataarangam_migrations_automation_innovation) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

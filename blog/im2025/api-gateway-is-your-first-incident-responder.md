@@ -49,3 +49,5 @@ Platform and SRE teams who own the edge of a microservices estate and want a com
 ## Watch the talk
 
 [Modern API Gateways: Data-Driven Reliability for Microservices & Serverless](https://www.conf42.com/Incident_Management_2025_Vijaykumar_Pasunoori_apigateways_microservices_serverless) at Conf42 Incident Management 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

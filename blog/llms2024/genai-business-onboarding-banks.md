@@ -52,3 +52,5 @@ Founders and product managers selling LLM features to banks or other regulated b
 ## Watch the talk
 
 [Implementing GenAI in a banking context: A hands-on approach](https://www.conf42.com/Large_Language_Models_LLMs_2024_Denis_Skokov_genai_banking_implementing) at Conf42 Large Language Models (LLMs) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

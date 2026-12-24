@@ -55,3 +55,5 @@ ML engineers and data scientists in payments, trading or gaming who are tempted 
 ## Watch the talk
 
 [Leveraging Machine Learning to Create a Reliable Anti-Fraud System](https://www.conf42.com/Prompt_Engineering_2024_Pavel_Zapolskii_machinelearning_antifraud_systems) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

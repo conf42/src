@@ -51,3 +51,5 @@ Network and platform engineers at broadband operators, and anyone running a mixe
 ## Watch the talk
 
 [Unified DOCSIS Chipset Development: Simplifying Multi-Vendor Deployment, Interoperability, and Network Performance](https://www.conf42.com/Database_DevOps_2026_Harsha_Vardhani_Talluri_metrics_telemetry_unified) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

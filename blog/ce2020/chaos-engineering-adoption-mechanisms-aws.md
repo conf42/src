@@ -61,3 +61,5 @@ Engineers and managers whose chaos programme has a tool but no momentum.
 ## Watch the talk
 
 [Chaos Engineering: Getting out of the Starting Blocks](https://www.conf42.com/Chaos_Engineering_2020_Adrian_Hornsby_getting_out_of_the_starting_blocks) at Conf42 Chaos Engineering 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

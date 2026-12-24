@@ -52,3 +52,5 @@ Engineers and managers in logistics, mobility or field-service companies who wan
 ## Watch the talk
 
 [Transforming Fleet Management with AI, IoT, and Kubernetes: Scalable, Smart, and Sustainable Solutions](https://www.conf42.com/Cloud_Native_2025_Vamsi_Anumolu_fleet_iot_optimization) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

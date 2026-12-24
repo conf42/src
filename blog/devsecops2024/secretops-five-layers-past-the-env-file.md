@@ -49,3 +49,5 @@ Platform and security engineers whose secrets live in three stores and a Slack t
 ## Watch the talk
 
 [The Power of SecretOps: Automating Secrets Workflows](https://www.conf42.com/DevSecOps_2024_Nic_Manoogian_secretops_automation_workflows) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

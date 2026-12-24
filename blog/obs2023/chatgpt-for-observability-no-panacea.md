@@ -49,3 +49,5 @@ SREs and observability leads who were handed an LLM project and want a sober fra
 ## Watch the talk
 
 [Exploring ChatGPT for Improved Observability](https://www.conf42.com/Observability_2023_Gareth_Emslie_exploring_chatgpt) at Conf42 Observability 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

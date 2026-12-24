@@ -49,3 +49,5 @@ Early and mid-career SREs and DevOps engineers, and anyone writing a production-
 ## Watch the talk
 
 [Deployments, Downtime, and Unexpected Fires: An SRE Survival Story](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Pradeep_Gaddamidi_deployments_downtime_unexpected) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

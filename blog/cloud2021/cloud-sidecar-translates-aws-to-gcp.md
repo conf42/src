@@ -53,3 +53,5 @@ Teams with heavy AWS SDK usage across many services facing a second-cloud requir
 ## Watch the talk
 
 [Enabling multi-cloud and breaking vendor lock-in with Cloud Sidecar](https://www.conf42.com/Cloud_Native_2021_Lawrence_Finn_multicloud_breaking_cloud_sidecar) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

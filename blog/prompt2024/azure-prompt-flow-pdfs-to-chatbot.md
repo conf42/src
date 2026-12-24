@@ -49,3 +49,5 @@ Developers and cloud engineers new to RAG who want to see the whole Azure path o
 ## Watch the talk
 
 [Azure AI Prompt Flow, Vectors & Embeddings: End-to-End Chatbot Web App with Your Own Data](https://www.conf42.com/Prompt_Engineering_2024_Konstantinos_Passadis_azure_promptflow_chatbot) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

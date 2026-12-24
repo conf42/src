@@ -43,3 +43,5 @@ Engineers building payments, mobile money or any transactional system for users 
 ## Watch the talk
 
 [Scaling Financial Inclusion: SRE Practices for High-Performance Payment Systems in Emerging Markets](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Utham_Kumar_scaling_financial_inclusion) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

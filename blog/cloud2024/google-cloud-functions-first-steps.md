@@ -55,3 +55,5 @@ Students and developers who have never deployed a function and want the vocabula
 ## Watch the talk
 
 [Unlock the Power of Serverless Computing with Cloud Functions](https://www.conf42.com/Cloud_Native_2024_Neel_Shah_unlock_power_serverless) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

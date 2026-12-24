@@ -53,3 +53,5 @@ Data engineers and BI teams in healthcare payers and claims processing, and ML e
 ## Watch the talk
 
 [AI-Ready Healthcare Data: Revolutionizing Fraud Detection with Scalable, Data-Centric Intelligence](https://www.conf42.com/Kube_Native_2025_Triveni_Kolla_healthcare_fraud_data) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

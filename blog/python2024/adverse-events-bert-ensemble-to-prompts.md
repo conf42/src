@@ -51,3 +51,5 @@ Data scientists in regulated industries, and anyone building a classifier where 
 ## Watch the talk
 
 [The Evolution of Natural Language Processing: Leveraging Generative AI and Transformers in Healthcare](https://www.conf42.com/Python_2024_Deepak_Karunanidhi_neural_language_processingi_healthcare) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -48,3 +48,5 @@ Developers taking their first container to Kubernetes through GitHub Actions, an
 ## Watch the talk
 
 [Level-up Your DevOps with GitHub Actions and Kubernetes](https://www.conf42.com/Site_Reliability_Engineering_2021_Rob_Richardson_levelup_DevOps_GitHub_Actions_Kubernetes) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

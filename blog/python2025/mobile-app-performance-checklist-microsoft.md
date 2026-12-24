@@ -45,3 +45,5 @@ Mobile engineers and leads who want a complete checklist to audit an app against
 ## Watch the talk
 
 [Python-Powered Performance: Mobile App Optimization at Scale](https://www.conf42.com/Python_2025_Jaspreet_Kumar_python_performance_optimization) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

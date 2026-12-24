@@ -45,3 +45,5 @@ People early in a DevOps role who want the agile-to-CI/CD story in one sitting, 
 ## Watch the talk
 
 [Unlocking Agile Efficiency: DevOps Speedup with GIT](https://www.conf42.com/DevOps_2024_Jhonnatan_Gil_Chaves_agile_efficiency_git) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

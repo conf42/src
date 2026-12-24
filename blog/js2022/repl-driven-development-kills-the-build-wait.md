@@ -61,3 +61,5 @@ James introduces Equimaps as his family's company, which makes apps for horse ri
 ## Watch the talk
 
 [Feedback and the REPL](https://www.conf42.com/JavaScript_2022_James_Diacono_feedback_repl) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Backend and platform engineers curious about how decentralised storage and compu
 ## Watch the talk
 
 [Decetralized P2P networks](https://www.conf42.com/Cloud_Native_2025_Akim_Mamedov_p2p_networks_decentralization) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

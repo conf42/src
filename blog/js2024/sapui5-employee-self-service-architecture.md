@@ -49,3 +49,5 @@ SAP functional and ABAP developers who need a quick orientation in how a SAPUI5 
 ## Watch the talk
 
 [Enhancing Employee Self-Service (ESS) in SAP HR Using SAPUI5 & JavaScript](https://www.conf42.com/JavaScript_2024_Lakshmi_Gogula_ess_sap_hr_sapui5) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

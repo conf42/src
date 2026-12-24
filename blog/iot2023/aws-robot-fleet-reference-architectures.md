@@ -57,3 +57,5 @@ Robotics teams starting to think about fleets rather than single robots, and IoT
 ## Watch the talk
 
 [Build your Smart Robot with AWS IOT](https://www.conf42.com/Internet_of_Things_IoT_2023_Youhana_Hana_build_smart_robot_aws) at Conf42 Internet of Things (IoT) 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

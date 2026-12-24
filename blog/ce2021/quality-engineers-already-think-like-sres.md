@@ -49,3 +49,5 @@ It is a short talk, closer to a career map than a tutorial: no demo and no code.
 ## Watch the talk
 
 [Role of Quality Engineers in SRE](https://www.conf42.com/Chaos_Engineering_2021_Reuben_Rajan_George_sre_quality_engineers) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

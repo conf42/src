@@ -50,3 +50,5 @@ Executives, investors and policymakers who want a jargon-free 25 minutes on wher
 ## Watch the talk
 
 [Empowering Executives to Embrace Quantum Computing](https://www.conf42.com/Quantum_Computing_2023_Vardaan_Sahgal_empowering_executives) at Conf42 Quantum Computing 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

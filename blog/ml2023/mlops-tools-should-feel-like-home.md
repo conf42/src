@@ -49,3 +49,5 @@ Platform and MLOps teams building internal tooling, and anyone choosing an ML pl
 ## Watch the talk
 
 [A Hitchhiker's Guide to the MLOps Experience](https://www.conf42.com/Machine_Learning_2023_Noa_Goldman_hitchhiker_guide_mlops_experience) at Conf42 Machine Learning 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

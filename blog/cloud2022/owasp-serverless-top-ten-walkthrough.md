@@ -53,3 +53,5 @@ Anyone shipping Lambdas who has never asked what their functions are allowed to 
 ## Watch the talk
 
 [Serverless Security Top 10](https://www.conf42.com/Cloud_Native_2022_Tal_Melamed_serverless_security) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

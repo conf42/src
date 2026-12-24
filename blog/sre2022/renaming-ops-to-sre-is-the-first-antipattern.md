@@ -55,3 +55,5 @@ Managers and team leads starting an SRE practice, or anyone who suspects their S
 ## Watch the talk
 
 [SRE Anti-patterns](https://www.conf42.com/Site_Reliability_Engineering_2022_Niladri_Choudhuri_sre_antipatterns) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

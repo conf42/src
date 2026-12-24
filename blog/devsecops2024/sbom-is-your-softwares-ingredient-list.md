@@ -50,3 +50,5 @@ Learn them, document the use cases, evaluate tools, then generate SBOMs automati
 ## Watch the talk
 
 [A Primer on Software Bill of Materials for DevSecOps](https://www.conf42.com/DevSecOps_2024_Safeer_C_M_software_bill_materials) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

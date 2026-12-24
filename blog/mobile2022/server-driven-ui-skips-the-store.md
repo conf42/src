@@ -58,3 +58,5 @@ Mobile teams whose product people want weekly experiments that the release train
 ## Watch the talk
 
 [How to update apps and perform rollouts without going through stores from a single code?](https://www.conf42.com/Mobile_2022_Lucas_Cesar_Nogueira_Fonseca_update_apps_perform_rollouts_no_going_through_stores__singl) at Conf42 Mobile 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

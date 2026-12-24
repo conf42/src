@@ -53,3 +53,5 @@ Gremlin builds a chaos engineering platform for running fault-injection experime
 ## Watch the talk
 
 [The Road to Reliability](https://www.conf42.com/Chaos_Engineering_2022_Julie_Gunderson_the_road_to_reliability) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

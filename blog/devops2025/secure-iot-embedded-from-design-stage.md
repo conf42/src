@@ -55,3 +55,5 @@ Designers, systems engineers and DevOps engineers starting on connected hardware
 ## Watch the talk
 
 [Securing Embedded Systems in IoT: A Practical DevOps Approach](https://www.conf42.com/DevOps_2025_Victor_Oriakhi_iot_embedded_devops) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

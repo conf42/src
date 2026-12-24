@@ -50,3 +50,5 @@ Platform and FinOps engineers who have tried VPA, found it too slow or too disru
 ## Watch the talk
 
 [Unlocking Just-in-Time CPU Optimization with In-Place Pod Resize](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Raman_Tehlan_Shubham_Rai_unlocking_just_time) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

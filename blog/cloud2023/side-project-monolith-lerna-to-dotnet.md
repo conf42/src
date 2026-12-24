@@ -53,3 +53,5 @@ Anyone with a half-finished side project and an over-engineered architecture dia
 ## Watch the talk
 
 [Why I'm moving Lerna projects to .NET projects?](https://www.conf42.com/Cloud_Native_2023_Bervianto_Leo_Pratama_lerna_net_projects) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

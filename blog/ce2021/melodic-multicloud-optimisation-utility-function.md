@@ -53,3 +53,5 @@ Teams with batch or ML training jobs that have deadlines and budgets, and anyone
 ## Watch the talk
 
 [Forecasting based proactive optimization of cloud resources](https://www.conf42.com/Chaos_Engineering_2021_Pawe_Skrzypek_Alicja_Reniewicz_proactive_optimization_cloud_resources) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Teams building on Bedrock or SageMaker who want a checklist that lowers cost and
 ## Watch the talk
 
 [Building GenAI That Doesn't Cost the Earth](https://www.conf42.com/Machine_Learning_2026_Mohamed_Najaaf_recommendation_ranking_systems) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

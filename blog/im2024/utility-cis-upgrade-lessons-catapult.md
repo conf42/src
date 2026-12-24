@@ -57,3 +57,5 @@ Engineers and IT leaders in utilities or other regulated industries planning a c
 ## Watch the talk
 
 [AI-Driven Innovations in Utility Operations: Enhancing Incident Management and Operational Efficiency](https://www.conf42.com/Incident_Management_2024_Rajesh_Kolli_36_ai_utility_operations) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

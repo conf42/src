@@ -67,3 +67,5 @@ Platform engineers and FinOps people asked to report cloud emissions, and anyone
 ## Watch the talk
 
 [Your cloud emits CO2](https://www.conf42.com/Internet_of_Things_IoT_2023_Olivier_Bierlaire_your_cloud_emits_co2) at Conf42 Internet of Things (IoT) 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -39,3 +39,5 @@ Related Conf42 talks: [Your Backup Is Not Your Recovery](https://www.conf42.com/
 ## Watch the talk
 
 [Why Database Migrations Fail Silently](https://www.conf42.com/Chaos_Engineering_2026_Saumya_Tyagi_database_migration_fail) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

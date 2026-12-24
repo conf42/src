@@ -51,3 +51,5 @@ Platform and security engineers running Kubernetes who have build-time controls 
 ## Watch the talk
 
 [Use Falco and eBPF to protect your applications](https://www.conf42.com/Observability_2023_Thomas_Labarussias_falco_ebpf_protect_applications) at Conf42 Observability 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

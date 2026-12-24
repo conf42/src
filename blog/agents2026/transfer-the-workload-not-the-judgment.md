@@ -50,3 +50,5 @@ Fullstack and product engineers who use AI assistants daily but feel the review 
 ## Watch the talk
 
 [Riding the AI wave as a fullstack engineer](https://www.conf42.com/AI_Agents_2026_Kabir_Ibraheem_fullstack_tooling_productivity) at Conf42 AI Agents 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

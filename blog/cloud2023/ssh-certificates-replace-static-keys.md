@@ -51,3 +51,5 @@ Anyone still distributing public keys by hand or Ansible, and anyone who has eve
 ## Watch the talk
 
 [A better way to SSH: Introducing SSH certificates](https://www.conf42.com/Cloud_Native_2023_Linda_Ikechukwu_introducing_ssh_certificates) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

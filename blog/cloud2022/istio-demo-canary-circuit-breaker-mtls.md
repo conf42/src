@@ -47,3 +47,5 @@ Developers and architects who have heard the term service mesh and want to see w
 ## Watch the talk
 
 [An Introduction to Service Mesh in Action](https://www.conf42.com/Cloud_Native_2022_Jason_Dudash_service_mesh_in_action) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

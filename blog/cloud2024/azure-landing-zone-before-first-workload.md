@@ -58,3 +58,5 @@ Cloud platform teams and architects starting an Azure program in a regulated or 
 ## Watch the talk
 
 [Enterprise flight off Azure Landing Zone](https://www.conf42.com/Cloud_Native_2024_Atif_Siddiqui_enterprise_flight_azure) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

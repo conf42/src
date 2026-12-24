@@ -57,3 +57,5 @@ Python developers who've only built REST and want to know whether gRPC is worth 
 ## Watch the talk
 
 [gRPC in Python. Build fast scalable APIs for your services](https://www.conf42.com/Python_2023_Aditya_Mattos_grpc_fast_scalable_apis) at Conf42 Python 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

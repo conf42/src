@@ -45,3 +45,5 @@ Engineers and leads preparing a modernisation pitch who want the vocabulary in o
 ## Watch the talk
 
 [Maximizing Performance: Convergence of Cloud Architecture and API Integration in Modern Enterprises](https://www.conf42.com/Python_2025_Himaja_Sabbineni_performance_cloud_architecture) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

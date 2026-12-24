@@ -60,3 +60,5 @@ Node.js developers with a hot function they would like to make faster, and Rust 
 ## Watch the talk
 
 [🚀 Supercharge your Node.JS with Rust](https://www.conf42.com/Rustlang_2022_Dmitry_Kudryavtsev_supercharge_nodejs) at Conf42 Rustlang 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

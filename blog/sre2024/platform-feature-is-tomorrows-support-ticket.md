@@ -51,3 +51,5 @@ Anyone about to start a platform team, or running one that keeps growing feature
 ## Watch the talk
 
 [The reality of Platform Engineering at Enterprise Scale](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Adam_Gardner_reality_platform_engineering) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

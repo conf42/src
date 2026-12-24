@@ -47,3 +47,5 @@ Oracle DBAs and platform teams running Oracle Cloud who want to move from alerts
 ## Watch the talk
 
 [ML-Powered Database Resilience: Predictive Analytics for 99.98% Oracle Cloud Availability](https://www.conf42.com/Machine_Learning_2025_Sunil_Yadav_analytics_resilience_database) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

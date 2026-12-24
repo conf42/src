@@ -55,3 +55,5 @@ Tech leads and CTOs scoping their first LLM product and needing a reality check 
 ## Watch the talk
 
 [Unveiling Tomorrow: Exploring the Frontiers of Generative AI](https://www.conf42.com/Machine_Learning_2024_Michal_Mikolajczak_unveiling_tomorrow_generative) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

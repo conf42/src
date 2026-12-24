@@ -59,3 +59,5 @@ Anyone wiring agents to production databases in regulated domains, and security 
 ## Watch the talk
 
 [Securing Agentic AI Data Flows: Confidential MCP for Privacy-Safe Tooling in Database-Driven Systems](https://www.conf42.com/Database_DevOps_2026_Ankur_Aggarwal_llm_inference_models) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

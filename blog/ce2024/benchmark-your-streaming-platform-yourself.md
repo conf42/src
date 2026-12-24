@@ -54,3 +54,5 @@ Platform and data engineers who own a Kafka, Pulsar or RabbitMQ cluster and plan
 ## Watch the talk
 
 [Pushing Your Streaming Platform to the Limit](https://www.conf42.com/Chaos_Engineering_2024_Elad_Leev_pushing_streaming_platform) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

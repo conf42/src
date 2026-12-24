@@ -57,3 +57,5 @@ Engineering leaders and platform or DevOps enablement teams in large organisatio
 ## Watch the talk
 
 [Automated DevSecOps maturity Assessment using Next-gen Technologies](https://www.conf42.com/DevOps_2023_Sandeep_Panghal_Juan_Antonio_Conde_automated_devsecops_maturity_assessment_nextgen) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Anyone stuck with a black-box application in the middle of an otherwise traced s
 ## Watch the talk
 
 [Hacking OpenTelemetry: manipulating the observability pillars](https://www.conf42.com/Observability_2023_Alberto_Gastaldello_Andrea_Caretta_hacking_opentelemetry_manipulating_pillars) at Conf42 Observability 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Teams that already run chaos experiments and suspect they are testing whatever w
 ## Watch the talk
 
 [Enhancing Hypothesis Development Through Resilience Modeling](https://www.conf42.com/Chaos_Engineering_2024_Gunnar_Grosch_hypothesis_development_resilience_modeling) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

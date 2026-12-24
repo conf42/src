@@ -58,3 +58,5 @@ Engineers and product owners starting on health-tech chatbots or remote monitori
 ## Watch the talk
 
 [Empowering Healthcare with AI-Driven IoT: Enhancing Accessibility, Personalization, and Data Integrity](https://www.conf42.com/Internet_of_Things_IoT_2024_Abhishek_Vajpayee_Rathish_Mohan_ai_healthcare) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

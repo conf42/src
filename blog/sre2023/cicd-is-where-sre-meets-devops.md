@@ -51,3 +51,5 @@ Platform and SRE leads deciding what belongs in the pipeline versus in a runbook
 ## Watch the talk
 
 [CICD - The SRE-DevOps Overlay](https://www.conf42.com/Site_Reliability_Engineering_2023_Safeer_CM_Garima_Bajpai_cicd_sre_devops_overlay) at Conf42 Site Reliability Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Engineers who build or secure systems for logistics, retail or manufacturing and
 ## Watch the talk
 
 [The Impact of Internet of Things on Supply Chain Cyber security](https://www.conf42.com/DevOps_2025_Nathalie_Takpah_iot_supply_chain_security) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

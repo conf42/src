@@ -47,3 +47,5 @@ Front-end and full-stack developers who have never touched a model and want a wo
 ## Watch the talk
 
 [AI with JS: The Future is on the Browser](https://www.conf42.com/JavaScript_2024_Danielle_Maxwell_19_ai_browser) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

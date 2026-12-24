@@ -51,3 +51,5 @@ SRE leads and platform teams being asked to take on security, and security teams
 ## Watch the talk
 
 [Role of SRE in DevSecOps](https://www.conf42.com/DevSecOps_2022_Kalyan_Dhokte_role_of_sre) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

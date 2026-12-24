@@ -49,3 +49,5 @@ Security engineers responsible for CI/CD, third-party risk teams who want the en
 ## Watch the talk
 
 [DevSecOps Supply Chain Defense: Proactive Strategies Against Modern Cyber Threats](https://www.conf42.com/DevSecOps_2025_Gresshma_Atluri_supply_chain_threats) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -46,3 +46,5 @@ Platform engineers who have inherited the data science team as customers, and da
 ## Watch the talk
 
 [Platform Engineering for Data Science at Scale: How Agile Infrastructure Unlocks 68% Faster ML Pipeline Delivery](https://www.conf42.com/Platform_Engineering_2025_Aishwarya_Pai_unlocks_agile_science) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

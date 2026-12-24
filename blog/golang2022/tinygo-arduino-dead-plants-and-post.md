@@ -61,3 +61,5 @@ Liam is a Microsoft Regional Cloud Advocate based in the UK. For the cloud end o
 ## Watch the talk
 
 [Go to the Edge](https://www.conf42.com/Golang_2022_Liam_Hampton_to_the_edge) at Conf42 Golang 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -58,3 +58,5 @@ Developers whose serverless app has outgrown one Lambda calling the next, and ar
 ## Watch the talk
 
 [One Step Ahead: Modern Application Architecture with AWS Step Functions](https://www.conf42.com/Cloud_Native_2023_Oskar_Neumann_modern_application_architecture_aws_step_functions) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

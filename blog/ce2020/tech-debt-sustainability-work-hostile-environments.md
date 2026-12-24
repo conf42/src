@@ -59,3 +59,5 @@ Engineers at startups who recognise more than three items on that list, and the 
 ## Watch the talk
 
 [Shipping Quality Software in Hostile Environments](https://www.conf42.com/Chaos_Engineering_2020_Luka_Kladaric_quality_software_hostile_environments) at Conf42 Chaos Engineering 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -69,3 +69,5 @@ Blameless builds an SRE platform covering incident response, SLOs and retrospect
 ## Watch the talk
 
 [Pushing Code: Don't Forget to Flag Your Canaries?](https://www.conf42.com/Cloud_Native_2022_Hammad_Mushtaq_pushing_code_flag_your_canaries) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

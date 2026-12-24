@@ -57,3 +57,5 @@ Mid-level engineers who want SOLID explained with examples they can repeat in a 
 ## Watch the talk
 
 [Implementing SOLID Principles for Effective Code Architecture](https://www.conf42.com/Incident_Management_2024_Arpit_Gaur_6_solid_principles_architecture) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

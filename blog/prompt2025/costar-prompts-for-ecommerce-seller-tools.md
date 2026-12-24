@@ -51,3 +51,5 @@ Product managers and engineers building seller-facing or shopper-facing AI featu
 ## Watch the talk
 
 [Prompt Engineering for E-commerce AI: Transforming Seller Tools by 2030](https://www.conf42.com/Prompt_Engineering_2025_Sureshkumar_Karuppuchamy_ecommerce_tools_ai) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

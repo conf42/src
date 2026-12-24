@@ -47,3 +47,5 @@ Platform and DevOps engineers who want a concrete picture of what self-service c
 ## Watch the talk
 
 [Platform Engineering with GitHub Actions: A Prometheus Deployment Example](https://www.conf42.com/DevOps_2024_Karamveer_Kaur_Sangha_platform_engineering_github_actions_prometheus) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

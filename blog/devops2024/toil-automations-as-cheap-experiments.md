@@ -52,3 +52,5 @@ Engineering managers and platform folks who keep hearing "devex" and want a conc
 ## Watch the talk
 
 [Developers, don't toil, Automate!](https://www.conf42.com/DevOps_2024_Dylan_Etkin_dont_toil_automate) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

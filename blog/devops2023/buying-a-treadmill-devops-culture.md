@@ -63,3 +63,5 @@ GitHub hosts code and the collaboration around it, from pull requests and code r
 ## Watch the talk
 
 [How to change culture, not just tools](https://www.conf42.com/DevOps_2023_Christopher_Harrison_change_culture__not_just_tools) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ SREs and platform leads staring at an APM invoice, and anyone who wants a quick 
 ## Watch the talk
 
 [True Kubernetes Observability with eBPF](https://www.conf42.com/Cloud_Native_2023_Shahar_Azulay_kubernetes_observability_ebpf) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

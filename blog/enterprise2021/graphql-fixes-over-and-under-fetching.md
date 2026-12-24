@@ -68,3 +68,5 @@ Phillip works on the GraphQL support in Quarkus, the framework the whole demo ru
 ## Watch the talk
 
 [Writing queryable APIs with MicroProfile GraphQL](https://www.conf42.com/Enterprise_Software_2021_Phillip_Krger_queryable_apis_microprofile_graphql) at Conf42 Enterprise Software 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

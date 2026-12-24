@@ -50,3 +50,5 @@ Engineers preparing for system design interviews or their first data-heavy archi
 ## Watch the talk
 
 [Architectural Best Practices for Large-Scale Data Systems](https://www.conf42.com/Cloud_Native_2024_Santosh_Nikhil_Kumar_architectural_largescale_data) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

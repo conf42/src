@@ -46,3 +46,5 @@ Architects designing agent systems who worry about what happens at scale, and te
 ## Watch the talk
 
 [Building High-Performance Multi-Agentic AI Systems in Rust: 40% Faster Enterprise Transformation with Memory Safety Guarantees](https://www.conf42.com/Rustlang_2025_Sidhanta_Panigrahy_memory_safety_zero) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

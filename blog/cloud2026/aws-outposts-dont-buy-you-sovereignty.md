@@ -49,3 +49,5 @@ Platform and cloud ops engineers in the EU who keep getting forwarded articles a
 ## Watch the talk
 
 [Keep Calm and Run on AWS: Engineering Compliance Without Abandoning Your Stack](https://www.conf42.com/Cloud_Native_2026_Dmytro_Hlotenko_distributed_systems_resilience) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

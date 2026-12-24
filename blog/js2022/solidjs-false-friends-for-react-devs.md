@@ -59,3 +59,5 @@ React developers curious about signals, or about to touch a Solid codebase. It's
 ## Watch the talk
 
 [Intro to Solid.js for React Developers (or anyone else)](https://www.conf42.com/JavaScript_2022_Travis_WaithMair_solidjs_react) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

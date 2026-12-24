@@ -52,3 +52,5 @@ The last ingredient is shared ownership. Decisions should be made by the whole t
 ## Watch the talk
 
 [How to improve application and code quality without overengineering](https://www.conf42.com/Python_2024_Alex_Sharypov_improve_application_code_quality) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

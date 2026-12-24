@@ -55,3 +55,5 @@ Engineers a few years in who are wondering what the architect track actually req
 ## Watch the talk
 
 [Architecting Cloud Success: Data-Driven Strategies for the AI Age](https://www.conf42.com/Golang_2025_Amlan_Ghosh_cloud_ai_data) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

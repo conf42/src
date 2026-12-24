@@ -48,3 +48,5 @@ Pair it with [Lisa Karlin Curtis on using incidents to level up your teams](http
 ## Watch the talk
 
 [One more step in Learning from Incidents: Sharing incident findings effectively](https://www.conf42.com/Incident_Management_2022_Vanessa_Huerta_Granda_sharing_Incident_findings_effectively) at Conf42 Incident Management 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

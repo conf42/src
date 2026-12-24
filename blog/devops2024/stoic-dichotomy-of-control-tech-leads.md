@@ -57,3 +57,5 @@ New and accidental managers, especially engineers promoted for being good at cod
 ## Watch the talk
 
 [Athens to Algorithms: Zeno as a Tech Leader](https://www.conf42.com/DevOps_2024_Andrew_Murphy_athens__algorithms__zeno__tech_leader) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

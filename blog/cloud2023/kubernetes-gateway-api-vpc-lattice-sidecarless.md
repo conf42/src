@@ -51,3 +51,5 @@ Platform engineers on EKS weighing a mesh against Gateway API, and anyone who ne
 ## Watch the talk
 
 [Application Networking on Kubernetes, where are we now?](https://www.conf42.com/Cloud_Native_2023_Federica_Ciuffo_application_networking_kubernetes) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

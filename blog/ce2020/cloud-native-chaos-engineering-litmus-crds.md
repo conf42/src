@@ -58,3 +58,5 @@ Platform and SRE teams on Kubernetes who have run a few `kubectl delete pod` exp
 ## Watch the talk
 
 [Cloud Native Chaos Engineering](https://www.conf42.com/Chaos_Engineering_2020_Uma_Mukkara_cloud_native) at Conf42 Chaos Engineering 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

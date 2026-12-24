@@ -49,3 +49,5 @@ Infrastructure and facilities engineers building a business case for AI in their
 ## Watch the talk
 
 [AI in the Machine Room: How Smart Algorithms Transformed Our Data Center Operations](https://www.conf42.com/DevOps_2025_Ashok_Jonnalagadda_ai_datacenter_operations) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

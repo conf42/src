@@ -58,3 +58,5 @@ Junior and mid-level front-end developers, designers who hand off component spec
 ## Watch the talk
 
 [Introduction to ARIA: A Developer's Guide](https://www.conf42.com/JavaScript_2025_Anisat_Ahmed_introduction_aria_guide) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

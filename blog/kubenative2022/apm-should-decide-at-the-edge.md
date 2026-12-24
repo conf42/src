@@ -62,3 +62,5 @@ In the talk, Shahar describes groundcover as a Kubernetes application monitoring
 ## Watch the talk
 
 [Cloud-Native Observability at Scale: Why Distributed Architectures are Here to Stay](https://www.conf42.com/Kube_Native_2022_Shahar_Azulay_cloudnative_observability_distributed_architectures) at Conf42 Kube Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

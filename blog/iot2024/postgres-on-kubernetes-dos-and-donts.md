@@ -56,3 +56,5 @@ Anyone running, or being told to run, Postgres on Kubernetes. Bring a notebook.
 ## Watch the talk
 
 [PostgreSQL on Kubernetes: Dos and Don'ts](https://www.conf42.com/Internet_of_Things_IoT_2024_Chris_Engelbert_kubernetes_postgresql_cluster) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

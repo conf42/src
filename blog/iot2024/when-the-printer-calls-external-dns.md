@@ -53,3 +53,5 @@ Network and security engineers bringing IoT devices onto enterprise networks, an
 ## Watch the talk
 
 [Enhancing IoT Cybersecurity: Leveraging Network Segmentation and Zero Trust Architecture for Robust Threat Protection](https://www.conf42.com/Internet_of_Things_IoT_2024_Amod_Darshane_cybersecurity_network) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

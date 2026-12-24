@@ -57,3 +57,5 @@ The talk demos Solace PubSub+ as the protocol-translating broker and the PubSub+
 ## Watch the talk
 
 [Gopher in an Event-Driven playground](https://www.conf42.com/Golang_2022_Tamimi_eventdriven_playground) at Conf42 Golang 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

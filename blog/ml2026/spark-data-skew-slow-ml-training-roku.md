@@ -51,3 +51,5 @@ Data and ML engineers who own Spark feature pipelines and keep seeing one task b
 ## Watch the talk
 
 [Taming Data Skew in Production ML Pipelines: Practical Apache Spark Optimization Techniques](https://www.conf42.com/Machine_Learning_2026_Srihari_Godleti_fairness_bias_mitigation) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

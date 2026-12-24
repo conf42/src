@@ -47,3 +47,5 @@ Front-end developers in microservice teams tired of mocks drifting from reality,
 ## Watch the talk
 
 [Stop mocking - develop frontends with real K8s setups](https://www.conf42.com/Cloud_Native_2022_Robert_Stein_develop_frontends_k8s) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

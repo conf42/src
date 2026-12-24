@@ -57,3 +57,5 @@ Security architects, IAM teams and platform leads about to give agents real cred
 ## Watch the talk
 
 [Identity-Centric Security for AI Systems: IAM as Cybersecurity Infrastructure](https://www.conf42.com/Large_Language_Models_LLMs_2026_Arunkumar_Muthuramalingam_identity_security_iam) at Conf42 Large Language Models (LLMs) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

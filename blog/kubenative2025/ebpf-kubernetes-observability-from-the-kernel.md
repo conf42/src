@@ -45,3 +45,5 @@ Platform and SRE folks who run Cilium or Falco without quite knowing what's unde
 ## Watch the talk
 
 [Observability in Kubernetes: Unlocking the Power of eBPF](https://www.conf42.com/Kube_Native_2025_Alejandro_Mercado_observability_kubernetes_ebpf) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

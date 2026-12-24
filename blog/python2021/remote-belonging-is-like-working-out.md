@@ -56,3 +56,5 @@ Teamland runs team-building activities for remote teams, and its site has a gene
 ## Watch the talk
 
 [Creating Belonging in Remote Teams](https://www.conf42.com/Python_2021_Najeeb_Khan_remote_belonging_diversity) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

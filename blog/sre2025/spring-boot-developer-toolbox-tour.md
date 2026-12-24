@@ -50,3 +50,5 @@ Java developers new to Spring Boot, or engineers moving from a monolith to their
 ## Watch the talk
 
 [Spring Boot Observability: Building Self-Healing Microservices for Modern SRE Practices](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Krishna_Rao_Vemula_spring_boot_observability) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

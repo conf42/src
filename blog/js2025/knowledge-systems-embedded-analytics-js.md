@@ -45,3 +45,5 @@ Engineers and product owners stuck with an intranet or SharePoint estate that no
 ## Watch the talk
 
 [Transforming Knowledge Systems with Embedded Analytics and JavaScript Insights](https://www.conf42.com/JavaScript_2025_Harshita_Dubey_transforming_knowledge_embedded) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

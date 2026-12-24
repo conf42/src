@@ -57,3 +57,5 @@ Engineers and managers starting an observability programme, or teams that have m
 ## Watch the talk
 
 [Optimizing System Performance: The Power of Observability in Distributed Environments](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Hardik_Patel_optimizing_system_performance) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -57,3 +57,5 @@ Data and back-end engineers in trading, custody or payments who own a pipeline w
 ## Watch the talk
 
 [Building High-Performance Financial Data Pipelines: Architecture for the Modern Market](https://www.conf42.com/Machine_Learning_2025_Anandan_Dhanaraj_financial_architecture_market) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

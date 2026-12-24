@@ -52,3 +52,5 @@ Engineers curious about where AI meets physical-world sustainability, and anyone
 ## Watch the talk
 
 [AI Disassembly for a Sustainable Circular Economy](https://www.conf42.com/Platform_Engineering_2024_Lav_Kumar_revolutionizing_sustainability_economy) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

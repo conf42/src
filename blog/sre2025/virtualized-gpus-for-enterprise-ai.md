@@ -49,3 +49,5 @@ Infrastructure and platform engineers in VMware-heavy enterprises weighing vGPU 
 ## Watch the talk
 
 [Streamlining AI Infrastructure for Enterprises: Virtualized GPUs for Scalable, Cost-Efficient AI Solutions](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Venkatachala_Nivas_Chainuru_streamlining_ai_infrastructure) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

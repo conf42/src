@@ -47,3 +47,5 @@ Teams that run batch or bursty workloads with a business deadline and want to se
 ## Watch the talk
 
 [Autonomous Multi-Cloud serverless deployment and optimized management](https://www.conf42.com/Cloud_Native_2021_Pawe_Skrzypek_Alicja_Reniewicz_autonomous_multicloud_serverless_deployment) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Engineers building for retail who want the business context behind the tickets t
 ## Watch the talk
 
 [Cloud-Powered Retail: Serving Future Needs Today](https://www.conf42.com/Cloud_Native_2025_Rustam_Orudzhev_retail_services_optimization) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

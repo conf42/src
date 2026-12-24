@@ -52,3 +52,5 @@ Her closing line is worth stealing for the runbook: "Don't just hope it survives
 ## Watch the talk
 
 [When a Region Fails: Chaos Engineering for Multi-Region Kafka](https://www.conf42.com/Chaos_Engineering_2026_Harini_Rajendran_kafka_region_chaos) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ Platform and DevSecOps leads writing the business case or the guardrails for an 
 ## Watch the talk
 
 [Securing Enterprise AI: Governance, Risk, and Economics of LLM Adoption](https://www.conf42.com/DevSecOps_2025_Murali_Koney_ai_risk_llm) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

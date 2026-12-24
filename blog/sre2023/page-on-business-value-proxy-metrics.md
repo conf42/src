@@ -51,3 +51,5 @@ On-call engineers tired of being woken by alerts that don't matter, and platform
 ## Watch the talk
 
 [Bridging the Gap: Leveraging Incidents to Align Platform and Product Engineering](https://www.conf42.com/Site_Reliability_Engineering_2023_Gonzalo_Maldonado_incidents_align_platform_product_engineering) at Conf42 Site Reliability Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

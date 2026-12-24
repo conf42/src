@@ -58,3 +58,5 @@ New on-call engineers before their first big incident, and teams whose incidents
 ## Watch the talk
 
 [Why repair a burning house? A guide to incident management](https://www.conf42.com/Cloud_Native_2024_Richard_Finlay_Tweed_repair_burning_house) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

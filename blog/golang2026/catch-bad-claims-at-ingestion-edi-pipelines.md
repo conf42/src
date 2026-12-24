@@ -43,3 +43,5 @@ Engineers and testers joining a payer or health-tech team who want the map of 83
 ## Watch the talk
 
 [Building High-Performance Claims Systems with AI and EDI Pipelines](https://www.conf42.com/Golang_2026_Devi_Manoharan_building_high_performance) at Conf42 Golang 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

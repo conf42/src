@@ -47,3 +47,5 @@ Platform leads writing the case for AI-assisted operations, and teams still on r
 ## Watch the talk
 
 [AI-Driven Platform Engineering: Automating Infrastructure at Scale for Enhanced Developer Experience](https://www.conf42.com/Platform_Engineering_2025_Anbarasu_Aladiyan_automating_enhanced_experience) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

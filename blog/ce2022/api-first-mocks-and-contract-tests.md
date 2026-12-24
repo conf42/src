@@ -55,3 +55,5 @@ Postman is an API collaboration platform for designing, mocking, documenting and
 ## Watch the talk
 
 [How to Win Friends and Influence People with API First](https://www.conf42.com/Chaos_Engineering_2022_Arlemi_Turpault_how_to_win_friends_and_influence_people_with_api_first) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

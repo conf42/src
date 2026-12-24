@@ -45,3 +45,5 @@ Security architects and platform leads who want a checklist of layers to compare
 ## Watch the talk
 
 [Revolutionizing Cloud Security with Python: AI-Driven Threat Detection and Multi-Layered Defense](https://www.conf42.com/Python_2025_Chakradhar_Sunkesula_cloud_security_defense) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

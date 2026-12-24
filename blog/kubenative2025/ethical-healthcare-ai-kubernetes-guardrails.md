@@ -47,3 +47,5 @@ ML platform engineers in healthcare or any regulated field who need a concrete p
 ## Watch the talk
 
 [Ethical AI in Healthcare: Bias, Privacy, and Trust in Kube-Native Systems](https://www.conf42.com/Kube_Native_2025_Venus_Garg_ethical_ai_trust) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

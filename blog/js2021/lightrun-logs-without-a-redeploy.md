@@ -55,3 +55,5 @@ Lightrun makes the production debugging tool shown in the talk: logs, snapshots 
 ## Watch the talk
 
 [Debug NodeJS Applications in Production with Lightrun](https://www.conf42.com/JavaScript_2021_Shai_Almog_Debug_NodeJS_Lightrun) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

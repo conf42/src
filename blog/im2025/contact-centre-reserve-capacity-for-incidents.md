@@ -48,3 +48,5 @@ Engineering leaders who own customer support platforms, and SREs who have never 
 ## Watch the talk
 
 [Incident-Ready Contact Centers: AI, Automation, and Resilience at Scale](https://www.conf42.com/Incident_Management_2025_Sujit_Kumar_contactcenters_automation_scale) at Conf42 Incident Management 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

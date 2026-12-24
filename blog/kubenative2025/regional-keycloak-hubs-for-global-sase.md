@@ -49,3 +49,5 @@ Identity and platform engineers running Keycloak for users on more than one cont
 ## Watch the talk
 
 [Scaling Identity for Global SASE with Keycloak: The Regional Hub Deployment Model](https://www.conf42.com/Kube_Native_2025_Vivek_Koodakkara_Shanmughan_identity_keycloak_deployment) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

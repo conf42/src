@@ -63,3 +63,5 @@ Founders, CTOs and engineering managers at small and mid-sized teams deciding wh
 ## Watch the talk
 
 [Resilient Systems, Resilient Teams: A CTO’s Blueprint for SRE Excellence](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Evgenii_Korneev_resilient_teams_blueprint) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

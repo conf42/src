@@ -47,3 +47,5 @@ Engineers and product owners building support bots, agent-assist tools or voice 
 ## Watch the talk
 
 [Scaling Conversational AI in Production: MLOps Strategies for Contact Center Transformation and Operational Excellence](https://www.conf42.com/MLOps_2025_Manoj_Kumar_Vunnava_scaling_conversational_ai) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

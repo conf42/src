@@ -47,3 +47,5 @@ Anyone running fraud, moderation or anomaly detection with a review queue, and p
 ## Watch the talk
 
 [Human-in-the-Loop MLOps: Production Patterns That Boost Model Performance 40% While Maintaining Human Control](https://www.conf42.com/MLOps_2025_Tejasvi_Nuthalapati_human_loop_mlops) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

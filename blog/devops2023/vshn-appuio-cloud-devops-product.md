@@ -55,3 +55,5 @@ Engineering leaders curious about async, consensus-run teams, and platform teams
 ## Watch the talk
 
 [Creating Products through DevOps: The Story of VSHN](https://www.conf42.com/DevOps_2023_Adrian_Kosmaczewski_creating_products_vshn) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Security architects, platform engineers and cloud teams who have just been told 
 ## Watch the talk
 
 [Securing Generative AI Workloads: A Framework for Safe and Scalable Enterprise Implementation](https://www.conf42.com/Machine_Learning_2025_Kalyan_Madicharla_securing_genai) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

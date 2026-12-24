@@ -49,3 +49,5 @@ Architects and engineering managers who have promised that the move to microserv
 ## Watch the talk
 
 [Get ready to spend more on Cloud Native than you expect and be happy about it](https://www.conf42.com/Cloud_Native_2021_Marco_Coulter_spend_more_on_cloud_native) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

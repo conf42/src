@@ -51,3 +51,5 @@ TypeScript developers tired of `any` in their catch blocks, and React developers
 ## Watch the talk
 
 [Are promises our only choice?](https://www.conf42.com/JavaScript_2022_Naty_Rocha_promises_our_only_choice) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

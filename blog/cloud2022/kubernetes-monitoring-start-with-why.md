@@ -55,3 +55,5 @@ Ops leads and engineers early in a Kubernetes migration who want adoption number
 ## Watch the talk
 
 [Optimizing operations and container lifecycle management](https://www.conf42.com/Cloud_Native_2022_Rajalakshmi_Srinivasan_operations_container_lifecycle) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

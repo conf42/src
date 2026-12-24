@@ -52,3 +52,5 @@ Small front-end teams running several similar apps that need independent release
 ## Watch the talk
 
 [Git submodules: we have monorepo at home](https://www.conf42.com/JavaScript_2023_Vadim_Tsaregorodtsev_git_submodules_monorepo) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

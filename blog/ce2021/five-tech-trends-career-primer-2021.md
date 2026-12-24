@@ -45,3 +45,5 @@ Students, career changers and early-career engineers looking for a broad overvie
 ## Watch the talk
 
 [5-Technology Trends and Opportunities for Start-ups & Fortune 500 Companies](https://www.conf42.com/Chaos_Engineering_2021_Derris_Boomer_technology_trends_startups_fortune_500_companies) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Python developers hitting a CPU wall, and teams where C++ and Python code have t
 ## Watch the talk
 
 [C++ and Python: Building Robust Applications by Offloading Compute-Heavy Workloads](https://www.conf42.com/Python_2025_Hariharan_Ragothaman_cpp_python_workloads) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

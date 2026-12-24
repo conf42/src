@@ -51,3 +51,5 @@ Frontend developers with one expensive operation that makes the page stutter (pa
 ## Watch the talk
 
 [Multi-Thread demystified](https://www.conf42.com/JavaScript_2021_Atila_Fassina_MultiThread_demystified) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

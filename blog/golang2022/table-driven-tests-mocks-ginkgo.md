@@ -53,3 +53,5 @@ Go newcomers, and teams where testing is still the thing that happens when there
 ## Watch the talk
 
 [Testing in Go: 101](https://www.conf42.com/Golang_2022_Francisco_Daines_testing_101) at Conf42 Golang 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

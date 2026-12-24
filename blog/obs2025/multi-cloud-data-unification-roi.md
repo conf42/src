@@ -53,3 +53,5 @@ Architects and engineering leads building the business case for a data integrati
 ## Watch the talk
 
 [Observability-Driven ROI: Unifying Multi-Cloud Data for Actionable Intelligence](https://www.conf42.com/Observability_2025_Ravi_Kumar_Amaresam_unifying_roi_intelligence) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

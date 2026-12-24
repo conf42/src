@@ -56,3 +56,5 @@ Platform engineers still stacking Ingress annotations, and API product owners wo
 ## Watch the talk
 
 [Streamlining API Governance: Kubernetes Native API Management](https://www.conf42.com/Kube_Native_2024_Pubudu_Gunatilaka_api_governance_kubernetes_api_management) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -45,3 +45,5 @@ Azure operators and SRE teams weighing AI-assisted tooling, and anyone building 
 ## Watch the talk
 
 [AI-Augmented Azure Ops: Copilot for Intelligent Cloud Resource Management](https://www.conf42.com/Cloud_Native_2026_Sampath_Rao_Madarapu_distributed_systems_scaling) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

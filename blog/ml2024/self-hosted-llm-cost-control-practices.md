@@ -47,3 +47,5 @@ Teams deciding whether to move off a paid LLM API, and ML engineers on AWS plann
 ## Watch the talk
 
 [Self-Hosted Open Source LLMs: Best Practices and Strategies](https://www.conf42.com/Machine_Learning_2024_Joshua_Arvin_Lat_Sophie_Soliven_selfhosted_open_source) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -48,3 +48,5 @@ DevOps and platform engineers running Jenkins who need to add security without a
 ## Watch the talk
 
 [AI-Driven Security as Code in Jenkins: Pioneering DevSecOps for 2025](https://www.conf42.com/Machine_Learning_2025_Sarathe_Krisshnan_Jutoo_Vijayaraghavan_security_jenkins) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

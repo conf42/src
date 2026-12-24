@@ -57,3 +57,5 @@ Xebia is the consultancy behind this talk; Jeroen Willemsen works there as a Pri
 ## Watch the talk
 
 [Secrets-management: challenges from code to cloud](https://www.conf42.com/DevSecOps_2021_Jeroen_Willemsen_secretsmanagement) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ SREs and ML engineers who want a readable introduction to HQCNNs and a first lis
 ## Watch the talk
 
 [Site Reliability at the Quantum Frontier: Ensuring Robustness in Hybrid Quantum-Classical Neural Networks](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Karthikeyan_Rajamani_site_reliability_quantum) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

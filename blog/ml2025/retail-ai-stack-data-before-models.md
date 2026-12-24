@@ -45,3 +45,5 @@ Data engineers moving into retail and retail teams scoping their first ML projec
 ## Watch the talk
 
 [Artificial Intelligence for Store Assistance: Exploring the Integration of AI and ML in Retail Environments](https://www.conf42.com/Machine_Learning_2025_Hari_Prasad_Bomma_retail_intelligence_assistance) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

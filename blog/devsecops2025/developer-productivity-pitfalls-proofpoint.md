@@ -54,3 +54,5 @@ Engineering managers and directors who have just been handed a productivity dash
 ## Watch the talk
 
 [Sustainable Developer Productivity: Avoiding Pitfalls in DevSecOps Culture](https://www.conf42.com/DevSecOps_2025_Kuldeep_Deshwal_culture_teams_secure) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Data science and ML platform teams at enterprises still running segmentation or 
 ## Watch the talk
 
 [Container-Native ML: Scaling Predictive Customer Segmentation on Kubernetes](https://www.conf42.com/Kube_Native_2025_Ujjwala_Modepalli_ml_segmentation_customers) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

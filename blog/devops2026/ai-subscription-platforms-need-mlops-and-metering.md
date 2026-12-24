@@ -51,3 +51,5 @@ Engineering managers and platform leads planning or inheriting an AI feature sol
 ## Watch the talk
 
 [AI Subscription Platforms in DevOps: Transforming Delivery Models & Operations](https://www.conf42.com/DevOps_2026_Chandan_Kumar_subscriptions_platforms_operations) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

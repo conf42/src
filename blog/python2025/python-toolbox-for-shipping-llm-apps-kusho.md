@@ -49,3 +49,5 @@ Python developers shipping a first LLM feature into an existing product, who wan
 ## Watch the talk
 
 [Building AI Applications with LLMs: Practical Tips and Best Practices](https://www.conf42.com/Python_2025_Sourabh_Gawande_ai_applications_practical) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

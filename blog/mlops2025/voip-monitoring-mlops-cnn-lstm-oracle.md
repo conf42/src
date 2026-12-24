@@ -49,3 +49,5 @@ Telecom and network engineers thinking about ML for service assurance, and any M
 ## Watch the talk
 
 [Production-Ready MLOps for Telecommunications: Neural Network-Based VoIP Monitoring with 88% Accuracy and Automated Deployment Pipelines](https://www.conf42.com/MLOps_2025_Krishna_Munnaluru_production_ready_mlops) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

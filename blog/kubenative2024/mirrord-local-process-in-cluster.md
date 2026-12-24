@@ -53,3 +53,5 @@ Developers on microservice teams whose inner loop runs through a CI pipeline, pl
 ## Watch the talk
 
 [Mirror Mirror on My local machine](https://www.conf42.com/Kube_Native_2024_Anita_Ihuman_local_machine_mirror_dev_environment) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

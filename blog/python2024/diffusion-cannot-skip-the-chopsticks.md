@@ -54,3 +54,5 @@ Developers who use image models but never looked under the hood, and anyone who 
 ## Watch the talk
 
 [Decoding Algorithmic Artistry: Navigating the Technical Landscape of Visual Generative AI](https://www.conf42.com/Python_2024_Jayram_Palamadai_visual_generative_AI) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

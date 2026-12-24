@@ -67,3 +67,5 @@ CrowdSec is the open-source security engine and crowd-sourced IP reputation netw
 ## Watch the talk
 
 [Leveraging the crowd power to regain faith in Internet’s zero trust architecture](https://www.conf42.com/Chaos_Engineering_2021_Thibault_Koechlin_crowd_power_internets_zero_trust_architecture) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

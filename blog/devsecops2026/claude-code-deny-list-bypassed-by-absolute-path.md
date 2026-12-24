@@ -49,3 +49,5 @@ Anyone rolling Claude Code out to a team, and especially anyone already running 
 ## Watch the talk
 
 [When AI Ignores the Deny List](https://www.conf42.com/DevSecOps_2026_Oleksandr_Kryvchenko_claude_cicd_pretooluse) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

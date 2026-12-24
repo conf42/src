@@ -43,3 +43,5 @@ SREs and on-call leads deciding how much autonomy to hand an investigation agent
 ## Watch the talk
 
 [AI Agents for Incident Response: The Good, the Bad, and the Ugly](https://www.conf42.com/DevOps_2026_Vladyslav_Budichenko_incidents_agents_security) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

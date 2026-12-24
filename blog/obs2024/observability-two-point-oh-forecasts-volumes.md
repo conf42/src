@@ -49,3 +49,5 @@ Engineers and managers new to the monitoring versus observability debate, or any
 ## Watch the talk
 
 [Observability, what it is & what it can be!](https://www.conf42.com/Observability_2024_Swapnil_Kulkarni_observability_what_be) at Conf42 Observability 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

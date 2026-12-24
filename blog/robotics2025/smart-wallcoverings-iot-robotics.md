@@ -49,3 +49,5 @@ Facilities and smart-building engineers, robotics teams working on indoor naviga
 ## Watch the talk
 
 [Smart Non-Woven Surfaces: IoT-Enabled Materials Engineering for Sustainable, Connected Environments](https://www.conf42.com/Robotics_2025_Rahul_Pingale_iot_materials_smart) at Conf42 Robotics 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Platform engineers running stateful services on Kubernetes, anyone with database
 ## Watch the talk
 
 [Using cloud native approach to organize data protection](https://www.conf42.com/Kube_Native_2024_Daniil_Fedotov_cloud_native_data_protection_organization) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

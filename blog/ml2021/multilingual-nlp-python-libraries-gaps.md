@@ -59,3 +59,5 @@ Engineers starting a project that must handle Indian languages or code-mixed tex
 ## Watch the talk
 
 [Multilingual Natural Language Processing using Python](https://www.conf42.com/Machine_Learning_2021_Gajendra_Deshpande_Multilingual_Natural_Language_Processing) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

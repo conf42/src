@@ -49,3 +49,5 @@ QA engineers, SDETs and developers who own test suites in a CI/CD pipeline, plus
 ## Watch the talk
 
 [Isn't Test Automation a Silver Bullet? The most common pitfalls](https://www.conf42.com/DevOps_2025_Mesut_Durukal_agile_automation_test) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -61,3 +61,5 @@ Related Conf42 talks: [Andrew Pruski on chaos engineering for SQL Server](https:
 ## Watch the talk
 
 [Microsoft SQL Server HA/DR on AWS](https://www.conf42.com/Site_Reliability_Engineering_2021_Asif_Mujawar_Microsoft_SQL_server_HADR) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

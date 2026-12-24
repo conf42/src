@@ -60,3 +60,5 @@ Application developers who keep receiving models in frameworks their stack does 
 ## Watch the talk
 
 [Leverage Power of Machine Learning with ONNX](https://www.conf42.com/Machine_Learning_2021_Ron_Lyle_Dagdag_Leverage_Power_ONNX) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

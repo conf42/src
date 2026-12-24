@@ -50,3 +50,5 @@ Go developers who want a small, end-to-end gRPC example with server streaming an
 ## Watch the talk
 
 [Building Blockchains on the Go](https://www.conf42.com/Golang_2021_Luis_Cardoza_Bird_building_blockchains) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -65,3 +65,5 @@ Platform teams asked to provide a sanctioned internal AI assistant, and anyone w
 ## Watch the talk
 
 [Crafting a Secure and Scalable Generative AI Solution with AWS Serverless and Amazon Bedrock](https://www.conf42.com/Platform_Engineering_2024_Samuel_Baruffi_aws_serverless_amazon_bedrock) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

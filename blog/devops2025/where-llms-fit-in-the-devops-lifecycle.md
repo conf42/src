@@ -49,3 +49,5 @@ Engineering leads drafting an AI adoption plan who want a complete list of candi
 ## Watch the talk
 
 [Leveraging LLMs in DevOps](https://www.conf42.com/DevOps_2025_Ajay_Krishnan_Prabhakaran_llms_devops_strategies) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

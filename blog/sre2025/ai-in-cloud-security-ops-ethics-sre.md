@@ -47,3 +47,5 @@ SREs and platform leads about to take on an AI workload, and engineering manager
 ## Watch the talk
 
 [AI-Driven Cloud Solutions: Overcoming Challenges and Ensuring Ethical Deployment in Site Reliability Engineering](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sanjeev_Pellikoduku_ai_driven_cloud) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

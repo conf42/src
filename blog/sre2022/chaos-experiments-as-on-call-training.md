@@ -51,3 +51,5 @@ Engineering managers and SRE leads who own on-call onboarding, and teams with ch
 ## Watch the talk
 
 [On Call Like a King - How do we utilize Chaos Engineering to become better cloud native engineers?](https://www.conf42.com/Site_Reliability_Engineering_2022_Eran_Levy_chaos_engineering_enhance_cloud_native_practices) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -56,3 +56,5 @@ Technical writers, developer advocates and anyone who owns docs and has been ask
 ## Watch the talk
 
 [Technical writing in the age of AI. Is still a worthy career path?](https://www.conf42.com/DevSecOps_2023_Tomas_Fernandez_technical_writing_ai_career_path) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

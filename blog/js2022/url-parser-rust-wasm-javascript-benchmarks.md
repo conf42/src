@@ -56,3 +56,5 @@ Node.js developers who care about hot-path performance, and anyone about to prop
 ## Watch the talk
 
 [Implementing a performant URL parser from scratch](https://www.conf42.com/JavaScript_2022_Yagiz_Nizipli_performant_url_parser) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

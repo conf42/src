@@ -54,3 +54,5 @@ Anyone running a React and Redux app with live updates (chat, dashboards, collab
 ## Watch the talk
 
 [Mission: Performance Impossible – Real time chat webapp’s performance with 100k active users](https://www.conf42.com/JavaScript_2024_Mohammed_Zubair_Ahmed_41_realtimechat_performance_100kusers) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

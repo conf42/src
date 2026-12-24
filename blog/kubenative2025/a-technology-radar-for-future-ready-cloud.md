@@ -51,3 +51,5 @@ Architects and tech leads who must explain these trade-offs to stakeholders, and
 ## Watch the talk
 
 [Future-Ready Cloud: Microservices, Edge, and Emerging Tech at Scale](https://www.conf42.com/Kube_Native_2025_Surya_Prabha_Busi_microservices_edge_future) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

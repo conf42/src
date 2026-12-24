@@ -51,3 +51,5 @@ SAP Basis administrators, HANA DBAs and infrastructure engineers building or aud
 ## Watch the talk
 
 [Achieving Zero-Downtime SAP HANA: High Availability with Python and Pacemaker Clusters](https://www.conf42.com/Python_2025_Lurduma_Reddy_Thirumala_Reddy_hana_availability_pacemaker) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Designers and founders at early-stage companies who need marketing and product v
 ## Watch the talk
 
 [AI-Powered Startup Toolkit for a Product Designer](https://www.conf42.com/Machine_Learning_2025_Nikita_Poloznikov_toolkit_startup_designer) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

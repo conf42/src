@@ -60,3 +60,5 @@ Developers and architects meeting edge AI for the first time, or IoT teams decid
 ## Watch the talk
 
 [Revolutionizing AI Deployment: Harnessing Edge Computing & TinyML for Autonomous IoT Solutions](https://www.conf42.com/Golang_2025_Pradeep_Kumar_Vattumilli_edge_tinyml_ai) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

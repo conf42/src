@@ -61,3 +61,5 @@ TypeScript developers who got handed a Kubernetes cluster, and platform teams ti
 ## Watch the talk
 
 [Stop being a YAML engineer, be a software engineer with CDK8s](https://www.conf42.com/JavaScript_2022_Robert_Hoffman_stop_being_yaml_engineer_cdk8s) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

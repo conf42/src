@@ -60,3 +60,5 @@ Embedded and robotics engineers bringing ML onto devices, and Rust developers wh
 ## Watch the talk
 
 [Building the Edge AI Revolution with Rust: Zero-Cost Abstractions Meet Real-World Performance](https://www.conf42.com/Rustlang_2025_Anushree_Nagvekar_edge_memory_safety) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

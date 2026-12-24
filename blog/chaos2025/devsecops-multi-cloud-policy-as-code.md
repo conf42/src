@@ -51,3 +51,5 @@ Platform and DevOps engineers starting DevSecOps on more than one cloud, and man
 ## Watch the talk
 
 [Transforming Multi-Cloud Security: DevSecOps Strategies for Resilient and Compliant Operations](https://www.conf42.com/Chaos_Engineering_2025_Vamsi_Anumolu_security_devsecops_operations) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

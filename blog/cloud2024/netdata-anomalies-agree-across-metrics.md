@@ -49,3 +49,5 @@ SREs burned by anomaly alerts that page on noise, and anyone deciding where ML b
 ## Watch the talk
 
 [Practical AI with Machine Learning for Observability in Netdata](https://www.conf42.com/Cloud_Native_2024_Costa_Tsaousis_practical_ai_machine) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

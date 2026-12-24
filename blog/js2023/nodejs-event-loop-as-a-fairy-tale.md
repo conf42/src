@@ -54,3 +54,5 @@ Juniors who have been told not to block the event loop and would like to know wh
 ## Watch the talk
 
 [The Node.js Eventloop Fairytale](https://www.conf42.com/JavaScript_2023_Lorenzo_Pieri_nodejs_eventloop_fairytale) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

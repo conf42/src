@@ -57,3 +57,5 @@ Platform teams running Kubernetes for others, especially on OpenStack, and anyon
 ## Watch the talk
 
 [Managing k8s: moving from the Openstack Magnum to the Cluster API](https://www.conf42.com/Cloud_Native_2023_Andrei_Novoselov_managing_k8s_openstack_magnum_cluster_api) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

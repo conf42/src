@@ -49,3 +49,5 @@ Platform teams already running Debezium on Kafka Connect who have become the CDC
 ## Watch the talk
 
 [Beyond the First Pipeline: Scaling Data Pipelines Across Teams](https://www.conf42.com/Platform_Engineering_2026_Vincenzo_Santonastaso_pipelines_data_teams) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

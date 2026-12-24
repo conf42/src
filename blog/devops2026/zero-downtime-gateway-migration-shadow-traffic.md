@@ -49,3 +49,5 @@ Anyone facing a project to replace the thing everything goes through: gateways, 
 ## Watch the talk
 
 [Zero-Downtime by Design: High-Availability Migration Patterns for Modern Gateway & Platform Engineering](https://www.conf42.com/DevOps_2026_Kalyan_Inturi_availability_migration_gateways) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

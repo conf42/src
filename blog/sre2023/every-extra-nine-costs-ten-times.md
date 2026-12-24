@@ -49,3 +49,5 @@ Teams writing their first SLO, and anyone who needs a clean five-step process (j
 ## Watch the talk
 
 [Measuring Reliability in Production](https://www.conf42.com/Site_Reliability_Engineering_2023_Ramon_Medrano_Llamas_reliability_production) at Conf42 Site Reliability Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

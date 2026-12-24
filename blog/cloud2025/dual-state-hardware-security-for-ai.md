@@ -49,3 +49,5 @@ Platform and security engineers deploying AI on shared or edge hardware, and any
 ## Watch the talk
 
 [Securing Tomorrow’s Hardware: Dual-State Models in the AI Era](https://www.conf42.com/Cloud_Native_2025_FNU_Parshant_securing_hardware) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

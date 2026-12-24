@@ -64,3 +64,5 @@ Anyone who writes Dockerfiles for production, especially Python teams that picke
 ## Watch the talk
 
 [5 Security Best Practices For Production Ready Containers](https://www.conf42.com/Site_Reliability_Engineering_2022_Martin_Wimpress_security_best_practices_production_ready_container) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

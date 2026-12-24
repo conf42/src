@@ -45,3 +45,5 @@ Network engineers who already script with Netmiko or Ansible and want scheduling
 ## Watch the talk
 
 [Optimizing Network Performance and Automation Using Apache Airflow, Python, and Data Science](https://www.conf42.com/Python_2025_Dileesh_Chandra_Bikkasani_network_performance_automation) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

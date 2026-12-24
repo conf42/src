@@ -48,3 +48,5 @@ Teams drowning in alert noise, SREs whose dashboards are green while customers c
 ## Watch the talk
 
 [Building Bulletproof Error Detection: A Middleware-First Approach to Reducing MTTR by 88.5%](https://www.conf42.com/Platform_Engineering_2025_Sreelatha_Pasuparthi_middleware_mttr_error) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

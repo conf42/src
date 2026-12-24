@@ -42,3 +42,5 @@ Engineering managers and staff engineers making the case for a platform team, an
 ## Watch the talk
 
 [From Ops to Impact: Scaling Engineering Velocity with Internal Developer Platforms](https://www.conf42.com/Platform_Engineering_2025_Anil_Kumar_Veldurthi_internal_ops_impact) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

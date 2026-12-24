@@ -45,3 +45,5 @@ Engineers with a day job and a folder of half-finished ideas, and platform peopl
 ## Watch the talk
 
 [A Platform Team of One, With AI](https://www.conf42.com/Platform_Engineering_2026_Shem_Magnezi_team_one_ai) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

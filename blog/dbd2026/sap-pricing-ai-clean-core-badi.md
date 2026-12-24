@@ -47,3 +47,5 @@ SAP architects under pressure to make pricing responsive without breaking clean 
 ## Watch the talk
 
 [AI Meets SAP: Building Real Time Pricing Optimization Pipelines Beyond Rule Based Systems](https://www.conf42.com/Database_DevOps_2026_Sirisha_Ayyagari_telemetry_tracing_platform) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

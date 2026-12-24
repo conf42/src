@@ -50,3 +50,5 @@ Architects and engineering managers in SAP shops weighing a move to S/4HANA Clou
 ## Watch the talk
 
 [The Next Generation of SAP Cloud ERP with AI (SAP S/4 HANA Cloud Public and Private editions)](https://www.conf42.com/Cloud_Native_2025_Sravan_Kumar_Nendrambaka_sap_enterprise_optimization) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

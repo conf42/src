@@ -47,3 +47,5 @@ Developers and architects working on CTMS, CRM or data platforms in pharma and l
 ## Watch the talk
 
 [Generative Artificial Intelligence for Life Sciences](https://www.conf42.com/Golang_2025_Harsha_Vardhan_Reddy_Yeddula_life_sciences) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

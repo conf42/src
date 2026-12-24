@@ -51,3 +51,5 @@ Platform engineers designing the contract between app teams and the platform, an
 ## Watch the talk
 
 [Internal Developer Platform and Kusion: Optimize the software development process](https://www.conf42.com/DevSecOps_2024_Hoang_Dinh_Nguyen_developer_platform_kusion) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -52,3 +52,5 @@ Platform security teams, anyone running a service mesh, and compliance-minded or
 ## Watch the talk
 
 [Quantum-Resistant Kubernetes: Securing Cloud Native Infrastructure for the Post-Quantum Era](https://www.conf42.com/Kube_Native_2025_Derek_Asir_Muthurajan_Caleb_quantum_security_infrastructure) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

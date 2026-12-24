@@ -50,3 +50,5 @@ Related Conf42 talks: [A Timeout Is Not a Failed Action](https://www.conf42.com/
 ## Watch the talk
 
 [Your AI Agent Passed Every Eval. What Happens When a Tool Call Times Out?](https://www.conf42.com/Chaos_Engineering_2026_Moeez_Khan_agent_eval_tool) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

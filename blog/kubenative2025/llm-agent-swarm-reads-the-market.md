@@ -47,3 +47,5 @@ Architects designing multi-agent LLM systems who want a reference shape (special
 ## Watch the talk
 
 [Swarming LLM Agents for Real-Time Market Insight in Cloud-Native Trading Systems](https://www.conf42.com/Kube_Native_2025_Kiran_Purushotham_trading_llm_insight) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

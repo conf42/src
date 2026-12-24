@@ -50,3 +50,5 @@ Python developers who keep running into Haskell or Scala vocabulary and want the
 ## Watch the talk
 
 [Functor Zoo](https://www.conf42.com/Python_2024_Chaur_Wu_functor_zoo) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

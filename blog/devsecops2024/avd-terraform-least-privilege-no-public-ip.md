@@ -55,3 +55,5 @@ Azure administrators meeting AVD or Terraform for the first time, and anyone who
 ## Watch the talk
 
 [Azure Virtual Desktop with Terraform: Infrastructure as Code for a Secure Experience](https://www.conf42.com/DevSecOps_2024_Carlos_Solis_Salazar_azure_management_security) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

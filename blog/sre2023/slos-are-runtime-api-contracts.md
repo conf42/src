@@ -57,3 +57,5 @@ Engineering managers and product leaders who need a vocabulary for reliability t
 ## Watch the talk
 
 [Policies and Contracts in Distributed Systems](https://www.conf42.com/Site_Reliability_Engineering_2023_Prathamesh_Sonpatki_policies_contracts_distributed_systems) at Conf42 Site Reliability Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

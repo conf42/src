@@ -47,3 +47,5 @@ PLM owners, engineering IT leaders and product owners in manufacturing who need 
 ## Watch the talk
 
 [LLM-Driven PLM Transformation: Architecting Intelligent Product Development Workflows with Large Language Models](https://www.conf42.com/Large_Language_Models_LLMs_2025_Krishna_Baride_transformation_development_workflows) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

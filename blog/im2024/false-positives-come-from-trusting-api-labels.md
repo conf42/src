@@ -57,3 +57,5 @@ Security engineers and incident responders drowning in alerts, and anyone buildi
 ## Watch the talk
 
 [A New Architecture to Free Incident Responders from False Positives](https://www.conf42.com/Incident_Management_2024_Rob_Quiros_39_architecture_false_positives) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

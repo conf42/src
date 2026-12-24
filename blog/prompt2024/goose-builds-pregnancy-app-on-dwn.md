@@ -51,3 +51,5 @@ Developers curious about agentic coding tools who want to see the plan and hints
 ## Watch the talk
 
 [How I Prompted AI to Build a Pregnancy App I Could Trust](https://www.conf42.com/Prompt_Engineering_2024_Rizel_Scarlett_pregnancy_ai_privacy) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

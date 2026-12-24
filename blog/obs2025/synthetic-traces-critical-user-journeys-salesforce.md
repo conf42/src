@@ -51,3 +51,5 @@ SREs and observability platform engineers who run synthetic checks and tracing a
 ## Watch the talk
 
 [Turning Synthetic Traces into Gold: Scalable Monitoring for Critical User Journeys](https://www.conf42.com/Observability_2025_Sudeep_Kumar_traces_user_synthetic) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

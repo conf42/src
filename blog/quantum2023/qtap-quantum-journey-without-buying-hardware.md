@@ -61,3 +61,5 @@ Managers and architects being asked whether quantum is worth a budget line, and 
 ## Watch the talk
 
 [Journey into Quantum: How do I get started on the journey to realise business benefits from quantum computing?](https://www.conf42.com/Quantum_Computing_2023_Daniel_Goldsmith_Pippa_Spencer_Williams_business_benefits) at Conf42 Quantum Computing 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

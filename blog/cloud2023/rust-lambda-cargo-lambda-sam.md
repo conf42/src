@@ -55,3 +55,5 @@ Serverless developers with a hot, expensive function, and Rust developers curiou
 ## Watch the talk
 
 [Your Lambdas, In Rust!](https://www.conf42.com/Cloud_Native_2023_Luciano_Mammino_lambdas_rust) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

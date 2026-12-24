@@ -49,3 +49,5 @@ Engineers moving into automotive or connected-vehicle work who want the big pict
 ## Watch the talk
 
 [IT Revolution in the automotive business](https://www.conf42.com/Internet_of_Things_IoT_2024_Maksim_Lykov_it_automotive_business) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

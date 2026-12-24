@@ -49,3 +49,5 @@ Go developers who write Kubernetes manifests and resent it, and platform teams t
 ## Watch the talk
 
 [Building Kubernetes apps? How about removing YAML and writing Go code instead!](https://www.conf42.com/Kube_Native_2022_Abhishek_Gupta_building_apps_removing_yaml_writing_go_code) at Conf42 Kube Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

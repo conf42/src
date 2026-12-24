@@ -51,3 +51,5 @@ Every on-call engineer and incident commander, especially on teams where inciden
 ## Watch the talk
 
 [Clinical troubleshooting: diagnose production issues with scientific precision](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Dan_Slimmon_clinical_troubleshooting_diagnose) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Analysts and engineers fluent in SQL who keep hitting memory limits with pandas,
 ## Watch the talk
 
 [Mastering Data Refinement: Unleashing the Power of SQL in Python using Polars](https://www.conf42.com/Python_2024_Tom_Levy_data_refinement_sql_csv) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -50,3 +50,5 @@ Platform and data engineers building recommendation or personalisation backends,
 ## Watch the talk
 
 [The hidden infra behind "For You" pages: Real-time AI personalization](https://www.conf42.com/Platform_Engineering_2026_Attila_Toth_personalization_infra_pages) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

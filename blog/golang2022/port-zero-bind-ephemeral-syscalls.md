@@ -63,3 +63,5 @@ Kazuki introduces Autify as a no-code, AI-powered test automation platform: it r
 ## Watch the talk
 
 [HTTP Server on random available port in Go](https://www.conf42.com/Golang_2022_Kazuki_Higashiguchi_http_server_on_random_available_port) at Conf42 Golang 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

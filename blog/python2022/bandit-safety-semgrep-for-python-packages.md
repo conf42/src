@@ -53,3 +53,5 @@ Python developers and team leads who want a scanner in CI by the end of the week
 ## Watch the talk
 
 [Security considerations in Python Packaging](https://www.conf42.com/Python_2022_Gajendra_Deshpande_security_considerations_packaging) at Conf42 Python 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

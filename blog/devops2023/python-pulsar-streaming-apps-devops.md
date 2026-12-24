@@ -56,3 +56,5 @@ Python developers new to streaming, and anyone choosing between Pulsar and Kafka
 ## Watch the talk
 
 [Building Modern Data Streaming Apps with Python](https://www.conf42.com/DevOps_2023_Tim_Spann_modern_data_streaming_apps) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

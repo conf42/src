@@ -49,3 +49,5 @@ SREs whose dashboards are green while customers report stuck orders, and teams t
 ## Watch the talk
 
 [Predictive Workflow Integrity for SRE: Autonomous Triage at Global Scale](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Rohit_Wadhwa_predictive_workflow_integrity) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

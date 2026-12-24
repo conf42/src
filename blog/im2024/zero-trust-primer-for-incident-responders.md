@@ -56,3 +56,5 @@ Engineers and incident responders new to zero trust, and teams about to start an
 ## Watch the talk
 
 [Revolutionizing Incident Management with Zero Trust Architecture: A Data-Driven Approach to Mitigating Cyber Threats](https://www.conf42.com/Incident_Management_2024_Samikya_Reddy_Balguri_41_zero_trust_cyber) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

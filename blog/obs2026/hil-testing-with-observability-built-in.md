@@ -53,3 +53,5 @@ Automotive and embedded validation engineers, obviously. Backend engineers who o
 ## Watch the talk
 
 [Scalable HIL Architecture: Observability-Driven Validation in Software-Defined Vehicles](https://www.conf42.com/Observability_2026_Sumaiyya_Fatima_automotive_embedded_simulation) at Conf42 Observability 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -45,3 +45,5 @@ Computer vision and ML engineers curious about learned compression, and media or
 ## Watch the talk
 
 [Optimal Video Compression Using Pixel Shift Tracking](https://www.conf42.com/Machine_Learning_2025_Hitesh_Saai_Mananchery_compression_pixel_video) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

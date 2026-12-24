@@ -52,3 +52,5 @@ Engineering managers and SREs building a business case for AIOps, or looking for
 ## Watch the talk
 
 [Intelligent Incident Management: AI, ML, and the Future of Resilient Cloud Operations](https://www.conf42.com/Incident_Management_2025_Mallikarjun_Ramasani_intelligence_cloud_future) at Conf42 Incident Management 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

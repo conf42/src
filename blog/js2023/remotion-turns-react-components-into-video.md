@@ -43,3 +43,5 @@ React and Node.js developers who have ever been asked to produce the same video 
 ## Watch the talk
 
 [Creating videos... with React!](https://www.conf42.com/JavaScript_2023_Alfonso_Graziano_videos_react) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

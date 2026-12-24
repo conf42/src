@@ -58,3 +58,5 @@ Infrastructure engineers who own physical fleets or edge devices and want provis
 ## Watch the talk
 
 [Tinkerbell: An Automated Bare Metal Provisioning Engine](https://www.conf42.com/Site_Reliability_Engineering_2020_Aman_Parauliya_tinkerbell_provisionning_engine) at Conf42 Site Reliability Engineering 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

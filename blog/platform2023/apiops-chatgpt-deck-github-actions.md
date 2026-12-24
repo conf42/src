@@ -52,3 +52,5 @@ The talk used decK (Kong's declarative configuration tool), Kong Gateway as the 
 ## Watch the talk
 
 [APIOps Amplified: Harnessing AI for Rapid API Delivery](https://www.conf42.com/Platform_Engineering_2023_Rick_Spurgeon_apiops_amplified_ai_rapid_api_delivery) at Conf42 Platform Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

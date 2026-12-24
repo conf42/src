@@ -43,3 +43,5 @@ Developers and architects new to Salesforce who need the map before the code, an
 ## Watch the talk
 
 [Catalyzing Innovation and Partnership: How Salesforce’s Ecosystem Drives Collaborative Success](https://www.conf42.com/Machine_Learning_2025_Sekhar_Midathana_partnership_success_salesforce) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

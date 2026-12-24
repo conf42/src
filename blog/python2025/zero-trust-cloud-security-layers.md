@@ -47,3 +47,5 @@ Engineers and architects new to cloud security who want one map of the main defe
 ## Watch the talk
 
 [Secure by Design: Resilient Cloud Applications with Python](https://www.conf42.com/Python_2025_Sandeep_Batchu_secure_cloud_applications) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -61,3 +61,5 @@ Product engineers and managers shipping chatbots into regulated or high-stakes d
 ## Watch the talk
 
 [Building Trust in Conversational AI: The Role of Explainable AI in Enhancing Chatbot Transparency](https://www.conf42.com/DevSecOps_2024_Shradha_Kohli_conversational_ai_trust) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

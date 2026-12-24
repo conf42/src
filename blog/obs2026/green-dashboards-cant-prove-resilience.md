@@ -72,3 +72,5 @@ Harness was the Diamond sponsor of Conf42 Observability 2026. The product shown 
 ## Watch the talk
 
 [Green Dashboards, Broken Systems: Why Observability Alone Can't Prove Resilience](https://www.conf42.com/Observability_2026_Uma_Mukkara_resilience_testing_enterprise) at Conf42 Observability 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

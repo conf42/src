@@ -61,3 +61,5 @@ Globant is a digitally native technology services company; Schroeder works there
 ## Watch the talk
 
 [Go with Workflows](https://www.conf42.com/Golang_2022_Walter_Demian_Schroeder_workflows) at Conf42 Golang 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

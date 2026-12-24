@@ -47,3 +47,5 @@ Go engineers who are asked to put ML into a regulated product and want to see wh
 ## Watch the talk
 
 [Building High-Performance Healthcare ML Systems with Go: A Journey from Development to Deployment](https://www.conf42.com/Golang_2025_Kamal_Gupta_healthcare_ml) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

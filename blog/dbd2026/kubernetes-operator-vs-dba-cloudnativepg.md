@@ -49,3 +49,5 @@ Platform teams deciding whether to run Postgres on Kubernetes with an operator, 
 ## Watch the talk
 
 [Can a Kubernetes Operator Replace a DBA? A 30-Day Experiment](https://www.conf42.com/Database_DevOps_2026_Amarachi_Iheanacho_postgres_k8s_tuning) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

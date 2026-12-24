@@ -56,3 +56,5 @@ Junior web developers, and anyone who wants to see what an attacker's workflow w
 ## Watch the talk
 
 [The Importance of Integrating Security Measures Throughout Development](https://www.conf42.com/DevSecOps_2022_Francesco_Vecchi_integrating_security_measures_development) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -64,3 +64,5 @@ DBAs and backend engineers whose MySQL or MariaDB tables have crossed into hundr
 ## Watch the talk
 
 [Billions of Records in MySQL: Lessons Learned](https://www.conf42.com/Platform_Engineering_2024_Lukas_Vileikis_mysql_records_lessons) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

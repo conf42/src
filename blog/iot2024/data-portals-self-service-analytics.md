@@ -54,3 +54,5 @@ Analytics leads trying to sell a data portal or self-service BI initiative to le
 ## Watch the talk
 
 [Empowering Organizations with Data Portals: Unlocking Self-Service Analytics for Smarter Decisions](https://www.conf42.com/Internet_of_Things_IoT_2024_Robin_Sarkar_data_analytics_portal) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

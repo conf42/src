@@ -45,3 +45,5 @@ Engineering and delivery leaders weighing how far to let automation act during r
 ## Watch the talk
 
 [Self-Optimizing Infrastructure: Putting AI Inside the SDLC at 200K Requests per Second](https://www.conf42.com/Feature_Flags_2026_Naveen_Goel_infrastructure_ai_sdlc) at Conf42 Feature Flags 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

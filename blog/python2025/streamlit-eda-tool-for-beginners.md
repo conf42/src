@@ -49,3 +49,5 @@ Mentors and teachers looking for a free, login-free tool for students, and Pytho
 ## Watch the talk
 
 [Data Analysis with Streamlit](https://www.conf42.com/Python_2025_Daniel_Emakporuena_data_analysis_streamlit) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -58,3 +58,5 @@ Engineers and architects building government or NGO services, and anyone designi
 ## Watch the talk
 
 [Driving Digital Transformation: Using Oracle Tech for E-Governance & Digital Inclusion in Rural Areas](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vasipally_Nagireddy_driving_digital_transformation) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

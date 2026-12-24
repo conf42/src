@@ -53,3 +53,5 @@ Platform teams carrying a VM estate next to a Kubernetes one, and anyone plannin
 ## Watch the talk
 
 [KubeVirt Alchemy: Transforming VMs into Kubernetes Workloads](https://www.conf42.com/Kube_Native_2024_Koray_Oksay_Batuhan_Apaydin_kubevirt_vms_kubernetes_workloads) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Front-end developers with a form that has outgrown inline validation, and anyone
 ## Watch the talk
 
 [It can't be this easy. Form validations with Vest](https://www.conf42.com/JavaScript_2020_Alush_Evyatar_form_validations_vest) at Conf42 JavaScript 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

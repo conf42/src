@@ -49,3 +49,5 @@ ML engineers and product people building tools for domain experts, anyone runnin
 ## Watch the talk
 
 [AI’s Hidden History: Unpacking Bias, Power, and the Builders Who Shaped It](https://www.conf42.com/Machine_Learning_2025_Lianne_Potter_bias_builders_history) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

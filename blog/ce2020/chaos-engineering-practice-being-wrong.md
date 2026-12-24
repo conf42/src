@@ -60,3 +60,5 @@ Russ named two tools at the end: the Chaos Toolkit, the open-source experiment t
 ## Watch the talk
 
 [How to be WRONG](https://www.conf42.com/Chaos_Engineering_2020_Russ_Miles_how_to_be_wrong) at Conf42 Chaos Engineering 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

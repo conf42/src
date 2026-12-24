@@ -50,3 +50,5 @@ Engineering managers and architects responsible for BPM or approval-heavy system
 ## Watch the talk
 
 [Transforming Workflow Automation: Leveraging AI and ML for Intelligent Decision-Making](https://www.conf42.com/Python_2025_Kowsick_Venkatachalapathi_workflow_automation_ml) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

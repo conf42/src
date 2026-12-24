@@ -48,3 +48,5 @@ SAP functional leads, solution architects and project managers who need a vocabu
 ## Watch the talk
 
 [SAP AI's Transformative Power: Technical Insights & Industry-Specific Applications](https://www.conf42.com/Quantum_Computing_2025_Venkata_Kalyan_Chakravarthy_Mandavilli_sap_ai_transformation) at Conf42 Quantum Computing 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -52,3 +52,5 @@ Cost tips close the technical part: batch non-critical events instead of process
 ## Watch the talk
 
 [Mastering Event-Driven Architecture for Resilient and Fault-Tolerant Systems](https://www.conf42.com/Chaos_Engineering_2025_Muhammad_Rizwan_architecture_systems_event) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

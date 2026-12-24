@@ -45,3 +45,5 @@ Security engineers and SREs who want a one-session overview of deep learning arc
 ## Watch the talk
 
 [Chaos Engineering Meets AI: Exploring Resilience, Generative Models, and Security in a Rapidly Evolving Landscape](https://www.conf42.com/Chaos_Engineering_2025_Chirag_Gajiwala_resilience_models_security) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

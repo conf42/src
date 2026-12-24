@@ -56,3 +56,5 @@ AWS platform and security engineers who already write SCPs and have felt the who
 ## Watch the talk
 
 [The Power of AWS Tags (Advanced IAM Session)](https://www.conf42.com/DevSecOps_2022_Yoav_Yanilov_Itamar_Bareket_aws_tags_advanced_iam) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

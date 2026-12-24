@@ -49,3 +49,5 @@ Engineers who need a single map of the LLM stack on AWS, from playground to self
 ## Watch the talk
 
 [Leveraging Large Language Models for Advanced AI Applications: A Comprehensive Guide](https://www.conf42.com/Observability_2024_Satyanand_Kale_Gayathri_Shivaraj_leveraging_large_language) at Conf42 Observability 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

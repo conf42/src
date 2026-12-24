@@ -55,3 +55,5 @@ Platform and security engineers designing zero trust for cloud backends, includi
 ## Watch the talk
 
 [Securing IoT Ecosystems: AI-Driven Multi-Layered Defense Framework for Threat Detection and Prevention](https://www.conf42.com/Internet_of_Things_IoT_2024_Chakradhar_Sunkesula_security_ai) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

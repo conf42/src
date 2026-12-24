@@ -47,3 +47,5 @@ Go developers about to write their first Kubernetes tool, CLI or operator, and p
 ## Watch the talk
 
 [Go for Kubernetes](https://www.conf42.com/Golang_2024_Mohamed_Abdelrhman_kubernetes) at Conf42 Golang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

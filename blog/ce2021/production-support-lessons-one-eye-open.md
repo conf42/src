@@ -49,3 +49,5 @@ Anyone about to join their first on-call rota, and team leads writing one. It is
 ## Watch the talk
 
 [Sleeping with one eye open: Experiences with production support](https://www.conf42.com/Chaos_Engineering_2021_Quintin_Balsdon_production_support_experiences) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

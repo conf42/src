@@ -66,3 +66,5 @@ Engineers whose PyTorch or TensorFlow model works and is too slow, especially on
 ## Watch the talk
 
 [Deploying ML solutions with low latency in Python](https://www.conf42.com/Machine_Learning_2021_Aditya_Lohia_Deploying_ML_solutions_low_latency) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

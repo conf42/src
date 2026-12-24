@@ -55,3 +55,5 @@ Data engineers running multi-stage Spark jobs where someone, sooner or later, wi
 ## Watch the talk
 
 [Enriching the data vs Filtering in Spark](https://www.conf42.com/Cloud_Native_2024_Gokul_Prabagaren_enriching_datasets_apache) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

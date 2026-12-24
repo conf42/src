@@ -55,3 +55,5 @@ Team leads and seniors who do a lot of reviewing, and anyone whose reviews have 
 ## Watch the talk
 
 [The Perfect Code Review](https://www.conf42.com/Enterprise_Software_2021_Victor_Rentea_code_review) at Conf42 Enterprise Software 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

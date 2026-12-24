@@ -57,3 +57,5 @@ Developers and product people who find security overwhelming, and tech leads who
 ## Watch the talk
 
 [Great Security Is One Question Away](https://www.conf42.com/Python_2023_Wiktoria_Dalach_great_security_one_question_away) at Conf42 Python 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Security engineers and platform teams who own CI, repos or Vault and want a chea
 ## Watch the talk
 
 [Who Goes There? Actively Detecting Intruders With Honeytokens](https://www.conf42.com/DevSecOps_2023_Dwayne_McDaniel_detecting_honeytokens) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

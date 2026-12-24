@@ -54,3 +54,5 @@ MLOps and platform engineers in any regulated industry, and the compliance peopl
 ## Watch the talk
 
 [Kubernetes-Native AI Microservices: Scaling Compliant ML Workloads in Regulated Industries](https://www.conf42.com/Kube_Native_2025_Manisha_Ponugoti_microservices_regulated_scalable) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

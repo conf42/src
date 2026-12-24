@@ -55,3 +55,5 @@ Engineers who know Kafka and want a clear picture of what Pulsar does differentl
 ## Watch the talk
 
 [Event Streaming and Processing with Apache Pulsar](https://www.conf42.com/Cloud_Native_2022_Mary_Grygleski_event_streaming_processing_apache_pulsar) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

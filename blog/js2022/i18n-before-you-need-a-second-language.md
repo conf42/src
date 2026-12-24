@@ -62,3 +62,5 @@ Frontend developers about to add a second language, and anyone inheriting an app
 ## Watch the talk
 
 [Internationalisation(i18n) & Localisation(l10n)](https://www.conf42.com/JavaScript_2022_Mayank_Kumar_Internationalisation_i18n_localisation_l10n) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

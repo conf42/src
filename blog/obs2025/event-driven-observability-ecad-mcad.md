@@ -50,3 +50,5 @@ Hardware and PLM engineers, and software engineers who like seeing event-driven 
 ## Watch the talk
 
 [Lighting Up Design Blind Spots: Event‑Driven Observability for ECAD–MCAD Collaboration](https://www.conf42.com/Observability_2025_Pradeep_Karanam_ecad_mcad) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

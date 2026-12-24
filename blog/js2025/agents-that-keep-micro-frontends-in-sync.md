@@ -50,3 +50,5 @@ Platform and frontend architects running micro-frontends at scale, especially if
 ## Watch the talk
 
 [Agentic AI for Autonomous Micro-Frontend User Interfaces and Microservices Evolution in Cloud Platforms](https://www.conf42.com/JavaScript_2025_Jyoti_Kunal_Shah_agentic_autonomous_micro) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ Anyone with a guardrail in front of an LLM app or agent, and anyone who has writ
 ## Watch the talk
 
 [Why Single-Layer LLM Guardrails Fail: Lessons from Testing 390 Prompt Injection Attacks on AWS Bedrock](https://www.conf42.com/Prompt_Engineering_2026_Manvitha_Potluri_injection_guardrails_bedrock) at Conf42 Prompt Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ SDETs and QA engineers moving from web or mobile testing into cloud-native work,
 ## Watch the talk
 
 [Mastering Cloud and Serverless Automation: The SDET’s Guide to Success](https://www.conf42.com/DevOps_2025_Saili_Maliye_serverless_automation_success) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

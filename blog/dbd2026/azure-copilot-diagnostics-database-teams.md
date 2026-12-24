@@ -47,3 +47,5 @@ Azure database and DevOps teams evaluating Copilot in Azure, and anyone designin
 ## Watch the talk
 
 [AI Assisted Azure Ops with Copilot for Diagnostics and Resource Control](https://www.conf42.com/Database_DevOps_2026_Sampath_Rao_Madarapu_azure_cloud_monitoring) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Chaos engineers looking beyond pod-killing toward kernel-level, evidence-based f
 ## Watch the talk
 
 [Maximizing Error Injection Realism for Chaos Engineering with System Calls](https://www.conf42.com/Chaos_Engineering_2021_Long_Zhang_error_injection_system_calls) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

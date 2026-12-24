@@ -59,3 +59,5 @@ People new to prompt engineering, and leads who want a structure their team can 
 ## Watch the talk
 
 [Prompt Engineering: Challenges, Considerations, and Best Practices](https://www.conf42.com/Prompt_Engineering_2024_Aditi_Godbole_promptengineering_challenges_bestpractices) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

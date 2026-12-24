@@ -45,3 +45,5 @@ Security engineers and SOC leads who suspect some of their alerts are decorative
 ## Watch the talk
 
 [Cyber Chaos Engineering: How to Implement Security without a Blindfold](https://www.conf42.com/Chaos_Engineering_2021_Aaron_Rinehart_David_Lavezzo_cyber_chaos_engineering) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

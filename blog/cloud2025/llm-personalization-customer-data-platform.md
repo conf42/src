@@ -49,3 +49,5 @@ Engineers building customer-facing assistants who have RAG working and still get
 ## Watch the talk
 
 [Beyond Pre-training: Scaling Cloud-Native LLMs with Contextual Data for Real-Time AI](https://www.conf42.com/Cloud_Native_2025_Ankit_Awasthi_llm_data_performance) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

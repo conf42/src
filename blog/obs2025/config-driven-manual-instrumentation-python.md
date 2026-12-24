@@ -49,3 +49,5 @@ Python teams with good auto-instrumentation and poor answers to the question of 
 ## Watch the talk
 
 [Instrumenting at 10 years per second](https://www.conf42.com/Observability_2025_JeanMark_Wright_instrumenting_second_months) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

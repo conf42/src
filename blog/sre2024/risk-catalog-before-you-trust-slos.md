@@ -58,3 +58,5 @@ SREs and service owners setting their first SLOs, or inheriting ones nobody can 
 ## Watch the talk
 
 [Manage service reliability by managing risk](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Jaiprakash_Pherwani_manage_service_risk) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

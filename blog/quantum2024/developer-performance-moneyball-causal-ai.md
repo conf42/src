@@ -51,3 +51,5 @@ Engineering managers who suspect their retros run on vibes, and developers who w
 ## Watch the talk
 
 [Strokes vs Keystrokes: Using Causal AI to help uncover the similarities between athletic and developer performance](https://www.conf42.com/Quantum_Computing_2024_Alex_Harris_strokes_keystrokes) at Conf42 Quantum Computing 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

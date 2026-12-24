@@ -55,3 +55,5 @@ Dor's talk draws on his team experience as an engineer at Similarweb, which supp
 ## Watch the talk
 
 [A Team That Rises From Crisis: Leveraging Incidents for Growth and Improvement](https://www.conf42.com/Incident_Management_2023_Dor_Amram_rise_crisis_growth_improvement) at Conf42 Incident Management 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

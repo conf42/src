@@ -47,3 +47,5 @@ Engineers and architects working in or selling into pharma, and platform teams c
 ## Watch the talk
 
 [Engineering Velocity in Life Sciences: Scaling Global Access with Intelligent Content Platforms](https://www.conf42.com/Platform_Engineering_2025_Satish_Babu_Golla_life_sciences_content) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

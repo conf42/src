@@ -56,3 +56,5 @@ Engineers picking a database for a new service, and SREs who want a shared vocab
 ## Watch the talk
 
 [Modern Database Architectures: From SQL to NoSQL and Distributed SQL](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Andrei_Manakov_tradeoffs_distributed_nosql) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

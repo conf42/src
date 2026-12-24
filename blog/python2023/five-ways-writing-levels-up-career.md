@@ -49,3 +49,5 @@ Engineers who want the next level and suspect that shipping code alone won't get
 ## Watch the talk
 
 [Level Up Your Technical Career by Writing](https://www.conf42.com/Python_2023_Lauren_Hayward_Schaefer_level_up_technical_career_writing) at Conf42 Python 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -54,3 +54,5 @@ Platform engineers with more than a handful of clusters and more than one team a
 ## Watch the talk
 
 [A Centralised Solution for Access Management Across Multitude of Clusters and Tenants](https://www.conf42.com/DevOps_2024_Gianluca_Mardente_centralised_access_management) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

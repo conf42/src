@@ -45,3 +45,5 @@ Data engineers and platform teams building a DataOps practice from scratch, and 
 ## Watch the talk
 
 [DataOps: Accelerating Digital Transformation Through Data-Centric Methodologies](https://www.conf42.com/Observability_2025_Lakshmi_Narayana_Gupta_Koralla_dataops_transformation_datacentric) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

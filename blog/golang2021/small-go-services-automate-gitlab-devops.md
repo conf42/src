@@ -61,3 +61,5 @@ Restorepoint builds network automation and device backup and restore software, w
 ## Watch the talk
 
 [DevOps automation with Go](https://www.conf42.com/Golang_2021_Oliver_Fuerst_devops_automation) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

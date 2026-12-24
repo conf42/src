@@ -49,3 +49,5 @@ Developers and product people new to payments security who want a map of what th
 ## Watch the talk
 
 [AI-Powered Fraud Detection in Cloud-Native Digital Payments: Real-Time Security and Future Innovations](https://www.conf42.com/Cloud_Native_2025_Sandeep_Katuri_fraud_detection_digital_payments_security) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Engineers trying to bring Rust into conservative, regulated organisations, and d
 ## Watch the talk
 
 [Nuclear Rust](https://www.conf42.com/Rustlang_2023_John_Darrington_nuclear_rust) at Conf42 Rustlang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

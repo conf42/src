@@ -57,3 +57,5 @@ Architects and tech leads planning a monolith breakup, and developers who've bee
 ## Watch the talk
 
 [Enhancing System Resilience and Efficiency with Microservices: Practical Applications and Real-World Impact](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Suresh_Kumar_Gundala_enhancing_system_resilience) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -52,3 +52,5 @@ QA leads and Go teams in finance, insurance or healthcare evaluating AI test age
 ## Watch the talk
 
 [AI-Assisted Test Execution for Scalable Go Quality Engineering](https://www.conf42.com/Golang_2026_Rejenish_Kiran_assisted_test_execution) at Conf42 Golang 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

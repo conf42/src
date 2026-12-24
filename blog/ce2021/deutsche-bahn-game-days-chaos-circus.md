@@ -61,3 +61,5 @@ Anyone bringing chaos engineering into a large organisation with a Dev/Ops split
 ## Watch the talk
 
 [Clear the ring for Chaos Engineering at Vertrieb Deutsche Bahn! One year sensations and attractions!](https://www.conf42.com/Chaos_Engineering_2021_Maik_Figura_Oliver_Kracht_clear_the_ring_deutsche_bahn) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Data and ML engineers working with physical infrastructure, utilities or telecom
 ## Watch the talk
 
 [Data-Driven Structural Intelligence for Telecom Towers in the 5G Era](https://www.conf42.com/Machine_Learning_2026_Sudarshan_Kasera_monitoring_drift_models) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

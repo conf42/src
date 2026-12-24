@@ -59,3 +59,5 @@ NuWorks Interactive Labs is the company Joshua Arvin Lat leads as CTO.
 ## Watch the talk
 
 [Pragmatic Site Reliability Engineering for Kubernetes in the Cloud](https://www.conf42.com/Site_Reliability_Engineering_2021_Joshua_Arvin_Lat_Pragmatic_Site_Reliability_Engineering_Kubernetes) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

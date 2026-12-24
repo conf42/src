@@ -55,3 +55,5 @@ Anyone maintaining a large Webpack setup who wants faster builds without a rewri
 ## Watch the talk
 
 [The Next Generation of Web Bundling with Rspack](https://www.conf42.com/JavaScript_2024_Konstantinos_Leimonis_34_rspack_bundling_webdevelopment) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ For more on uncertainty, try [Andrei Stroganov and Andrei Visochan on fast confi
 ## Watch the talk
 
 [Probabilistic Programming in Python](https://www.conf42.com/Python_2024_Salman_Saeed_Khan_probabilistic_programming) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -59,3 +59,5 @@ Phil Wilkins's team at Capgemini UK works with Oracle Cloud, Oracle middleware a
 ## Watch the talk
 
 [Making Logs Work for you with Fluentd](https://www.conf42.com/Cloud_Native_2021_Phil_Wilkins_logs_fluentd) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

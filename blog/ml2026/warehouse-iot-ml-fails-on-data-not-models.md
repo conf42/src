@@ -47,3 +47,5 @@ Supply chain and manufacturing IT teams trying to get a first model live, and da
 ## Watch the talk
 
 [ML-Powered IoT: From Warehouse Data to Production Intelligence in Real Time](https://www.conf42.com/Machine_Learning_2026_Dinesh_Garg_evaluation_benchmarks_metrics) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

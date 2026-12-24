@@ -51,3 +51,5 @@ Engineering managers setting up a first on-call process, SREs who keep ending up
 ## Watch the talk
 
 [Don't Panic! Effective Incident Response](https://www.conf42.com/DevOps_2025_Daniel_Afonso_incident_response_effective) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

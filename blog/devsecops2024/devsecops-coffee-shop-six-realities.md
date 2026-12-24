@@ -53,3 +53,5 @@ Team leads and engineering managers starting a DevSecOps rollout, and developers
 ## Watch the talk
 
 [Breaking Down Silos: A DevSecOps Roadmap for Scalable Security Integration](https://www.conf42.com/DevSecOps_2024_Joshua_Arvin_Lat_Raphael_Joseph_Rosario_devsecops_roadmap_integration) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

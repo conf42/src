@@ -50,3 +50,5 @@ Engineers and team leads starting Kubernetes cost work who want the reasoning be
 ## Watch the talk
 
 [Cost and Resource Optimization In Kubernetes](https://www.conf42.com/Kube_Native_2023_Michael_Levan_cost_resource_optimization) at Conf42 Kube Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

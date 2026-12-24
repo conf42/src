@@ -59,3 +59,5 @@ Engineering managers and tech leads building a case for an AI review pilot, who 
 ## Watch the talk
 
 [AI-Enhanced Code Review and Quality Assurance in JavaScript: Accelerating Development with Intelligent Automation](https://www.conf42.com/JavaScript_2024_Prakash_Ojha_49_aicodereview_automation) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

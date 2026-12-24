@@ -47,3 +47,5 @@ Engineers and managers new to the idea of applying ML to operations who want the
 ## Watch the talk
 
 [SRE and Healthcare Data Compliance: Balancing Security and Reliability](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sidhartha_Velishala_sre_healthcare_data) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

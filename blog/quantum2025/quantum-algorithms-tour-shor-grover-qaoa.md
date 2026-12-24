@@ -52,3 +52,5 @@ Engineers and architects who need one talk that maps the vocabulary (qubits, int
 ## Watch the talk
 
 [Quantum Algorithms in Action: Revolutionizing Problem Solving](https://www.conf42.com/Quantum_Computing_2025_Sarah_Choudhary_quantum_algorithms_problem) at Conf42 Quantum Computing 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

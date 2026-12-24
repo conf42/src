@@ -49,3 +49,5 @@ Data engineers and analytics leads who want a structured way to think about AI a
 ## Watch the talk
 
 [Leveraging AI to Optimize ETL Pipelines](https://www.conf42.com/Large_Language_Models_LLMs_2025_Gaurav_Mittal_etl_pieplines) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

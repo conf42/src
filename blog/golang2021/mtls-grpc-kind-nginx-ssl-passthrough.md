@@ -50,3 +50,5 @@ Go developers who need mTLS between services and want a local, reproducible envi
 ## Watch the talk
 
 [Play with KinD, nGinx Ingress Controller and Secured gRPC server](https://www.conf42.com/Golang_2021_Mahendra_Bagul_KinD_nGinx_Ingress_Controller_Secured_gRPC_server) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

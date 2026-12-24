@@ -49,3 +49,5 @@ Team leads rolling out AI coding assistants across more than a handful of develo
 ## Watch the talk
 
 [Context-Aware AI Development: Unlocking the Next Wave of Engineering Productivity](https://www.conf42.com/Cloud_Native_2026_Gaurav_Kumar_cloudarchitecture_microservices_backend) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

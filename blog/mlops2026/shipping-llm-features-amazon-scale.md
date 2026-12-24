@@ -65,3 +65,5 @@ Backend and full-stack engineers adding generative features to pages that alread
 ## Watch the talk
 
 [From Prototype to Millions of Daily Renders: Shipping LLM-Powered Features Reliably at E-commerce Scale](https://www.conf42.com/MLOps_2026_Artem_Zamarajev_llm_commerce_renders) at Conf42 MLOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -45,3 +45,5 @@ Anyone running Terraform on an account humans can also log into, which is everyo
 ## Watch the talk
 
 [Why you should take care of infrastructure drift](https://www.conf42.com/Cloud_Native_2021_Stephane_Jourdan_infrastructure_drift) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

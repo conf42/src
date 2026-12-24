@@ -53,3 +53,5 @@ vSphere admins being asked to support Kubernetes, and platform engineers who nee
 ## Watch the talk
 
 [Kubernetes for the Virtualization Admin](https://www.conf42.com/Kube_Native_2023_Julia_Furst_Morgado_kubernetes_virtualization_admin) at Conf42 Kube Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

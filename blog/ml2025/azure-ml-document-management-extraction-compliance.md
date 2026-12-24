@@ -47,3 +47,5 @@ Architects and developers running document-heavy processes on Microsoft 365 and 
 ## Watch the talk
 
 [Leveraging Azure Machine Learning for Advanced Document Management: Revolutionizing Efficiency, Compliance, and Automation](https://www.conf42.com/Machine_Learning_2025_Harsha_Vardhan_Reddy_Yeddula_azure_document_management) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Junior developers and anyone who needs the CMS-to-Jamstack story in one sitting.
 ## Watch the talk
 
 [CMS and JAMstack: A Tale of Innovation in Web Development](https://www.conf42.com/JavaScript_2023_Juan_Felipe_Gomez_cms_jamstack_innovation_web_dev) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -61,3 +61,5 @@ Mattermost is an open-source communication platform with a Go backend and a Type
 ## Watch the talk
 
 [Struct Embedding, Instrumentation and Code Generation](https://www.conf42.com/Golang_2021_Jesus_Espino_struct_embedding_instrumentation_code_generation) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

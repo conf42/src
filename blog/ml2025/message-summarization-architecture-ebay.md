@@ -57,3 +57,5 @@ Engineers building summarisation or agent-assist features for support teams, and
 ## Watch the talk
 
 [Architectural Challenges & Solutions for AI-Based Message Summarization in Enterprises](https://www.conf42.com/Machine_Learning_2025_Swapnil_Hemant_Thorat_message_summarization) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

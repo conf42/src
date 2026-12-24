@@ -57,3 +57,5 @@ Kulkul Technology is the software company Abdu founded and the team behind this 
 ## Watch the talk
 
 [Enjoy Typesafe Web Development with Eta](https://www.conf42.com/Enterprise_Software_2021_Abdu_Cdigos_typesafe_web_development_eta) at Conf42 Enterprise Software 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Anyone running multi-tenant SaaS with usage-based pricing, and platform teams ar
 ## Watch the talk
 
 [Unlocking Business Insights with OpenTelemetry: Beyond Logging for Cloud-Native Applications like Chef360™](https://www.conf42.com/Cloud_Native_2025_Brian_Loomis_observability_insights_telemetry) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

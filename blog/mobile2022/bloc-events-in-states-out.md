@@ -58,3 +58,5 @@ Flutter developers who are past their first app and want a mental model of state
 ## Watch the talk
 
 [Manage the blocks of your app with BLoC - Flutter](https://www.conf42.com/Mobile_2022_Abhishek_Doshi_Manage_blocks_of_your_app_bloc__flutter) at Conf42 Mobile 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

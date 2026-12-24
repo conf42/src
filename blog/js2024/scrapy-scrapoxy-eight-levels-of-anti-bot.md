@@ -55,3 +55,5 @@ Anyone building scrapers, and anyone defending a site against them, since the ta
 ## Watch the talk
 
 [Live-Coding: Master Anti-Ban & Web Scraping Techniques with Scrapoxy](https://www.conf42.com/JavaScript_2024_Fabien_Vauchelles_23_livecoding_antiban_webscraping) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

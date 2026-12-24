@@ -42,3 +42,5 @@ Product managers and engineering leads deciding whether, or when, to go multi-te
 ## Watch the talk
 
 [Optimizing Product Management with Multi-Tenancy Architecture: Strategies and Insights](https://www.conf42.com/Cloud_Native_2025_Waqas_Khan_multitenancy_optimization_strategy) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

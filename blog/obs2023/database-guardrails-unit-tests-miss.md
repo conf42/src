@@ -57,3 +57,5 @@ In the talk, Metis covers three stages: query and execution-plan insight during 
 ## Watch the talk
 
 [The missing chapter in your CI playbook: database guardrails](https://www.conf42.com/Observability_2023_Adam_Furmanek_missing_chapter_ci_playbook_database) at Conf42 Observability 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

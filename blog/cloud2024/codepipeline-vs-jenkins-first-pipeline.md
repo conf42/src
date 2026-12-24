@@ -52,3 +52,5 @@ Engineers on AWS who have only used Jenkins or GitHub Actions and want to see Co
 ## Watch the talk
 
 [Scalable and Secure Deployments with Cloud-Native AWS CodePipeline](https://www.conf42.com/Cloud_Native_2024_Prithvish_Kovelamudi_scalable_secure_deployments) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

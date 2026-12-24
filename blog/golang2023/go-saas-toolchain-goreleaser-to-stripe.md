@@ -56,3 +56,5 @@ Go developers about to launch a side project or a first SaaS product, and anyone
 ## Watch the talk
 
 [Swiss Army Knife for SaaS Products Build with Go](https://www.conf42.com/Golang_2023_Huseyin_Babal_swiss_army_knife_saas_products) at Conf42 Golang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

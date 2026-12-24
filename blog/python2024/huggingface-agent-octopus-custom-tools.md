@@ -60,3 +60,5 @@ Python developers who want a gentle, practical first look at tool-using agents, 
 ## Watch the talk
 
 [Unlock the Power of LLM: Build a HuggingFace Agent](https://www.conf42.com/Python_2024_Darya_Petrashka_unlock_power_llm_build_huggingface_agent) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

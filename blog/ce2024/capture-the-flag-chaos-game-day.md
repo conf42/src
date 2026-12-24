@@ -51,3 +51,5 @@ SRE and platform teams who have bought an observability tool nobody uses well, a
 ## Watch the talk
 
 [Bring Chaos Engineering to Your Organization in a Fun and Continuous Way](https://www.conf42.com/Chaos_Engineering_2024_Long_Zhang_Kristina_Kondrashevich_organization_fun_continuous) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

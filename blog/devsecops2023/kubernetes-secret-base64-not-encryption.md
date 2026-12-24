@@ -52,3 +52,5 @@ Related Conf42 talks:
 ## Watch the talk
 
 [Keeping Kubernetes secrets secret](https://www.conf42.com/DevSecOps_2023_Alex_Soto_kubernetes_secrets_secret) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

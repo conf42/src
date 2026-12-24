@@ -52,3 +52,5 @@ Data engineers moving into healthcare, and ML teams whose models work in noteboo
 ## Watch the talk
 
 [From Data to Diagnosis: Engineering AI-Powered Predictive Healthcare Systems](https://www.conf42.com/Machine_Learning_2025_Darshan_Patel_diagnosis_predictive_healthcare) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

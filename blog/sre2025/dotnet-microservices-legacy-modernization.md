@@ -56,3 +56,5 @@ Engineering managers and architects planning a .NET modernisation, especially if
 ## Watch the talk
 
 [Revolutionizing Legacy Systems with .NET and Microservices: Enhancing Scalability and Agility](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Asif_Mehboob_revolutionizing_legacy_systems) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

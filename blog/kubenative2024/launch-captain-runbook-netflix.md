@@ -51,3 +51,5 @@ Senior engineers about to own their first big rollout, tech leads who keep endin
 ## Watch the talk
 
 [Leading High-Impact Engineering Launches](https://www.conf42.com/Kube_Native_2024_Ramneet_Bhatia_engineering_launches_highimpact_leadership) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

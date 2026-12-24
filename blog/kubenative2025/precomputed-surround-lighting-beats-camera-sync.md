@@ -48,3 +48,5 @@ Smart-home and IoT engineers, game and media developers, and anyone who likes a 
 ## Watch the talk
 
 [Beyond Ambilight: Pre-Computed Surround Lighting for Sub-100ms Reactive Immersion](https://www.conf42.com/Kube_Native_2025_Chandan_Kumar_lighting_immersion_responsive) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

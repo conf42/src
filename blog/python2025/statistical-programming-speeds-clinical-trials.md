@@ -43,3 +43,5 @@ Data engineers and Python developers thinking about moving into life sciences, a
 ## Watch the talk
 
 [Revolutionizing Clinical Drug Development with Python: Challenges and Compliance](https://www.conf42.com/Python_2025_Vamsi_Upputuri_drug_development_python) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

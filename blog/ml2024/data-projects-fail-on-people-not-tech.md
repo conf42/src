@@ -59,3 +59,5 @@ Data team leads, engineering managers and anyone writing a data strategy slide. 
 ## Watch the talk
 
 [Why Most Data Projects Fail and How to Avoid It](https://www.conf42.com/Machine_Learning_2024_Jesse_Anderson_data_projects_failure) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

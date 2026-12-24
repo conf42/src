@@ -51,3 +51,5 @@ Engineers and architects in financial services sketching where LLMs go in a trad
 ## Watch the talk
 
 [RAG Agents in Finance: Prompt Engineering for 40% Efficiency Gains](https://www.conf42.com/Prompt_Engineering_2025_Swamy_Biru_finance_efficiency_agents) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

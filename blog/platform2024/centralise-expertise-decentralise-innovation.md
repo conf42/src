@@ -63,3 +63,5 @@ Platform leads whose team has become a ticket queue, and architects deciding how
 ## Watch the talk
 
 [The Future of Platform Engineering](https://www.conf42.com/Platform_Engineering_2024_Marina_Burkhardt_Martin_Sakowski_future_platform_engineering) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

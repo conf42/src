@@ -54,3 +54,5 @@ Performance engineers, SREs and anyone who has sat in a peak-planning meeting an
 ## Watch the talk
 
 [Automating peak readiness: turning observability signals into workload engineering insights](https://www.conf42.com/Observability_2026_Vasuki_Uday_Kiran_Vudathala_loadtesting_performance_capacityplanning) at Conf42 Observability 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

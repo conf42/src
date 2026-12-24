@@ -50,3 +50,5 @@ Salesforce and CRM architects starting to ship AI features, and engineers who ne
 ## Watch the talk
 
 [Building Ethical AI in Rust: A Framework for Trust and Performance](https://www.conf42.com/Rustlang_2025_Ketankumar_Patel_memory_safety_zero) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ Architects and engineering managers planning a CRM or Salesforce-adjacent modern
 ## Watch the talk
 
 [Architecting CRM Resilience: How TSAs Enable Scalable, Secure K8s-Native Systems](https://www.conf42.com/Kube_Native_2025_Chakra_Gadige_crm_resilience_secure) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

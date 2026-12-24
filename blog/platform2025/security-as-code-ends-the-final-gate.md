@@ -49,3 +49,5 @@ Platform and DevSecOps engineers who own a CI/CD system in a regulated shop (PCI
 ## Watch the talk
 
 [Building Bulletproof Pipelines: How Security as Code Transforms Platform Engineering at Scale](https://www.conf42.com/Platform_Engineering_2025_Naresh_Yelkoti_transforms_code_bulletproof) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

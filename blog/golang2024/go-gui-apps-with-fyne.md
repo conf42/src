@@ -53,3 +53,5 @@ Go developers who have only ever shipped servers and CLIs and wondered what a de
 ## Watch the talk
 
 [How Go taught me to love building apps again](https://www.conf42.com/Golang_2024_Andrew_Williams_love_building_apps) at Conf42 Golang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

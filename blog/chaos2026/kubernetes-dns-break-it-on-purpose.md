@@ -43,3 +43,5 @@ Related Conf42 talks: [Beyond Killing Pods: Chaos Engineering for Kubernetes and
 ## Watch the talk
 
 [What Happens When DNS Stops Working? Breaking Kubernetes on Purpose.](https://www.conf42.com/Chaos_Engineering_2026_Mostafa_Aboelnaga_dns_kubernetes_breaking) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

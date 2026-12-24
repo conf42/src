@@ -58,3 +58,5 @@ Netdata is open source; the agent includes the machine learning features describ
 ## Watch the talk
 
 [Observability Standardization: the elephant is still in the room!](https://www.conf42.com/DevOps_2024_Costa_Tsaousis_observability_standardization) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

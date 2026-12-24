@@ -59,3 +59,5 @@ Anyone with a large Go codebase arguing about microservices versus just cleaning
 ## Watch the talk
 
 [Modularizing a 10-Year Monolith: The Architecture, The People, and the Pain](https://www.conf42.com/Golang_2026_Victor_Lyuboslavsky_modularizing_year_monolith) at Conf42 Golang 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -61,3 +61,5 @@ SAP and Oracle ERP architects being asked to "add AI", and data engineers who wi
 ## Watch the talk
 
 [Beyond Prediction: How Generative AI is Revolutionizing Business Intelligence in Cloud ERP Ecosystems](https://www.conf42.com/Machine_Learning_2025_Pavan_Kumar_Bollineni_cloud_erp) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

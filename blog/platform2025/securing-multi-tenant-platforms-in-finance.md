@@ -47,3 +47,5 @@ Platform and security engineers in regulated industries, especially anyone writi
 ## Watch the talk
 
 [Platform Engineering Security: Building Resilient Multi-Tenant Infrastructure for Financial Services](https://www.conf42.com/Platform_Engineering_2025_Nageswara_Rao_Nelloru_tenant_services_multi) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

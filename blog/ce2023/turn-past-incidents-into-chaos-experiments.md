@@ -57,3 +57,5 @@ Steadybit builds the chaos engineering platform used to design and run the exper
 ## Watch the talk
 
 [Reliability in the Face of Uncertainty](https://www.conf42.com/Chaos_Engineering_2023_Benjamin_Wilms_reliability_uncertainty) at Conf42 Chaos Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

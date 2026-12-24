@@ -57,3 +57,5 @@ Content and learning teams already using one model to draft, and anyone curious 
 ## Watch the talk
 
 [Transforming Content Creation with Collaborative AI: A Groundbreaking Approach](https://www.conf42.com/Large_Language_Models_LLMs_2024_Chris_Lele_collaborative_content_approach) at Conf42 Large Language Models (LLMs) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

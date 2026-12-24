@@ -62,3 +62,5 @@ Platform engineers choosing between a portal-first and an API-first design, and 
 ## Watch the talk
 
 [How to Build Cloud-Native Platforms with Kubernetes](https://www.conf42.com/Platform_Engineering_2024_Piotr_Zaniewski_cloudnative_kubernetes_platforms) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

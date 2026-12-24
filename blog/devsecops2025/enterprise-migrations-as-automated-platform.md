@@ -50,3 +50,5 @@ Programme managers and platform leads facing a multi-platform modernisation, and
 ## Watch the talk
 
 [Accelerating Enterprise Migrations with Secure and Scalable Automation](https://www.conf42.com/DevSecOps_2025_Meenu_Venkataarangam_migration_cloud_auto) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

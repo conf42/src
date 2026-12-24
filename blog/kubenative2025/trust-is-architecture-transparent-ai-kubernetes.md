@@ -47,3 +47,5 @@ Engineers building AI features into enterprise products who keep hearing that us
 ## Watch the talk
 
 [Kube-Native Trust: Architecting Transparent AI Systems for Cloud-Native Environments](https://www.conf42.com/Kube_Native_2025_Raj_Kommera_trust_transparency_cloudnative) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

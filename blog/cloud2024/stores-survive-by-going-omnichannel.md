@@ -55,3 +55,5 @@ Product and business people in retail and delivery, and engineers on e-commerce 
 ## Watch the talk
 
 [E-commerce: is there any future for traditional shopping?](https://www.conf42.com/Cloud_Native_2024_Dmitry_Bardysh_ecommerce_future_shopping) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

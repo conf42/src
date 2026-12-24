@@ -58,3 +58,5 @@ Product managers and founders building two-sided platforms, and engineers on mar
 ## Watch the talk
 
 [Supply and demand in social marketplaces: how to solve cold-start problem?](https://www.conf42.com/Cloud_Native_2024_Igor_Sedachev_supply_demand_marketplaces) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

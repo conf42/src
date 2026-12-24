@@ -55,3 +55,5 @@ Engineers and leads facing a legacy core banking migration, especially on IBM i,
 ## Watch the talk
 
 [Transforming Legacy Banking Systems through Machine Learning - A Real-World Platform Modernization Story](https://www.conf42.com/Machine_Learning_2025_Srinivas_Allam_transforming_banking) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

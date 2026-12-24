@@ -54,3 +54,5 @@ Harness was the Diamond sponsor of Conf42 Prompt Engineering 2026. The talk show
 ## Watch the talk
 
 [Your Agent Passed the Prompt Test. Will It Survive Production?](https://www.conf42.com/Prompt_Engineering_2026_Nicolas_Zelaya_prompt_survive_production) at Conf42 Prompt Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -43,3 +43,5 @@ Python developers curious about IoT who want to know which libraries to look up 
 ## Watch the talk
 
 [Revolutionizing IoT Data Management: Scalable, Secure, and Intelligent Architectures](https://www.conf42.com/Python_2025_Gokul_Balaguruswamy_Naidu_iot_data_architectures) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

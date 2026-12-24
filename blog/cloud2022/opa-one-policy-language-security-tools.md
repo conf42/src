@@ -51,3 +51,5 @@ Teams already running several scanners who are tired of tuning each tool's pass 
 ## Watch the talk
 
 [Open Policy Agent as a Control Engine](https://www.conf42.com/Cloud_Native_2022_David_Melamed_open_policy_agent_control_engine) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

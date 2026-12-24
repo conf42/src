@@ -57,3 +57,5 @@ Go developers on AWS who maintain CloudFormation or Terraform by hand and want t
 ## Watch the talk
 
 [Building applications in the Cloud using Go and the AWS CDK](https://www.conf42.com/Golang_2021_Vincent_Lesierse_building_applications_cloud_AWS_CDK) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -57,3 +57,5 @@ Teams running device fleets on AWS IoT, and anyone writing a zero trust policy t
 ## Watch the talk
 
 [Zero Trust Security with IoT](https://www.conf42.com/Web_30_2022_Syed_Rehan_zero_trust_security_iot) at Conf42 Web 3.0 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

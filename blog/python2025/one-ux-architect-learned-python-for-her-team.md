@@ -47,3 +47,5 @@ Designers and researchers who suspect a little Python would help, and engineers 
 ## Watch the talk
 
 [Python + UX Teams: Supporting Research and Innovation Smartly](https://www.conf42.com/Python_2025_Liv_McFarlin_python_ux_innovation) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

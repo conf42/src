@@ -57,3 +57,5 @@ Developers who need cryptography or multi-chain signing in places where a full c
 ## Watch the talk
 
 [Zenroom: cryptographic VM for blockchain interop](https://www.conf42.com/Web_30_2022_Andrea_DIntino_zenroom_cryptographic_vm_blockchain_interop) at Conf42 Web 3.0 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

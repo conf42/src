@@ -53,3 +53,5 @@ PagerDuty makes the incident response and on-call platform that sits at the end 
 ## Watch the talk
 
 [Sensory Friendly Monitoring: Keeping the Noise Down](https://www.conf42.com/Chaos_Engineering_2021_Quintessence_Anx_monitoring_sensory_friendly) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

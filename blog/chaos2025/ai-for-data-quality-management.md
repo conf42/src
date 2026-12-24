@@ -51,3 +51,5 @@ Data and analytics leads building a case for investment in data quality, and eng
 ## Watch the talk
 
 [Harnessing AI for Chaos-Resilient Data Quality: Ensuring Accuracy, Speed, and Real-World Impact](https://www.conf42.com/Chaos_Engineering_2025_Shashank_Reddy_Beeravelly_ai_data_quality) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

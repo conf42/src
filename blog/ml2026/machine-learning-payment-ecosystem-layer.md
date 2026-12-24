@@ -50,3 +50,5 @@ Engineers and product owners new to payments who want a map of where ML fits end
 ## Watch the talk
 
 [The Role of Machine Learning in Today’s Payment Ecosystems](https://www.conf42.com/Machine_Learning_2026_Balakumaran_Sugumar_anomaly_detection_signals) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

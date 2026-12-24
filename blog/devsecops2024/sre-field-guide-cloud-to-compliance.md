@@ -51,3 +51,5 @@ Developers and ops engineers moving into SRE who want the whole territory and a 
 ## Watch the talk
 
 [Enhancing System Reliability with Secure SRE Practices: An Expertise-Driven Approach to DevSecOps](https://www.conf42.com/DevSecOps_2024_Nagarjuna_Malladi_reliability_sre_practices) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

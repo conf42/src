@@ -47,3 +47,5 @@ ML platform engineers moving vision models from notebooks to production, and SRE
 ## Watch the talk
 
 [Building Resilient AI Platforms at Scale: Engineering Infrastructure for Real-Time Computer Vision Deployments](https://www.conf42.com/Platform_Engineering_2025_Manoj_Sai_Jayakannan_vision_computer_deployments) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

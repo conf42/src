@@ -49,3 +49,5 @@ Related Conf42 talks: [Go Containerless on Kubernetes with WebAssembly and Rust]
 ## Watch the talk
 
 [Rust Unlinked - A Journey Through Rustc, Symbols, and Static Libraries](https://www.conf42.com/Rustlang_2024_Shriram_Balaji_unlinked_rustc_symbols) at Conf42 Rustlang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

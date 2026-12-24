@@ -45,3 +45,5 @@ Platform teams running a vector database next to a relational one and tired of s
 ## Watch the talk
 
 [One Platform, Many Workloads: Powering AI Applications with OceanBase on Kubernetes](https://www.conf42.com/Platform_Engineering_2025_Peng_Wang_workloads_oceanbase_powering) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

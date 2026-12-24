@@ -51,3 +51,5 @@ Avionics and safety-critical embedded engineers, anyone building drones or auton
 ## Watch the talk
 
 [DO-178C in Multicore Avionics: Certification Paths for Electric Aircraft](https://www.conf42.com/Robotics_2025_Charles_Antony_Raj_avionics_certify_flight) at Conf42 Robotics 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

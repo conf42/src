@@ -53,3 +53,5 @@ Native mobile developers who are sure cross-platform is a toy, and engineering m
 ## Watch the talk
 
 [I am only dreaming. Right?](https://www.conf42.com/Mobile_2022_Nicola_Zaghini_dreaming_reactnative_crossplatform) at Conf42 Mobile 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

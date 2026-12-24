@@ -54,3 +54,5 @@ Anyone whose agent prototype is about to meet real traffic, and SREs asked to ru
 ## Watch the talk
 
 [Engineering Production-Grade Multi-Agent Systems in the Cloud](https://www.conf42.com/Cloud_Native_2026_Sandeep_Mannapur_ai_agents_workflows) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Teams building customer-facing assistants on Bedrock, or anyone who wants a clea
 ## Watch the talk
 
 [Responsible AI with Amazon Bedrock Guardrails](https://www.conf42.com/Machine_Learning_2025_Mohamed_Najaaf_guardrails_responsible_bedrock) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

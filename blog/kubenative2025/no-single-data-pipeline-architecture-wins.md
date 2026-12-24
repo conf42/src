@@ -53,3 +53,5 @@ Data engineers and architects planning a move off batch ETL, and platform engine
 ## Watch the talk
 
 [Demystifying Modern Data Pipeline Architecture: From Legacy ETL to Cloud-Native Streaming at Scale](https://www.conf42.com/Kube_Native_2025_Vamsi_Pulusu_datapipeline_streaming_modern) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

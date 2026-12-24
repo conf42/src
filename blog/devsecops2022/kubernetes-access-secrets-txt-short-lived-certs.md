@@ -67,3 +67,5 @@ Teleport unifies access for SSH servers, Kubernetes clusters, web applications a
 ## Watch the talk
 
 [Say Goodbye to Manual Kubernetes User Access Onboarding](https://www.conf42.com/DevSecOps_2022_Kenneth_DuMez_goodbye_manual_kubernetes_user_access_onboarding) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

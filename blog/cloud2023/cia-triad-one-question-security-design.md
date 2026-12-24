@@ -54,3 +54,5 @@ Product managers, designers and engineers who only meet security at review time,
 ## Watch the talk
 
 [Security Doesn't Have To Be a Nightmare](https://www.conf42.com/Cloud_Native_2023_Wiktoria_Dalach_security_nightmare) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

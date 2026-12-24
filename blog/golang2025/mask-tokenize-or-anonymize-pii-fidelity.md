@@ -53,3 +53,5 @@ Architects and data engineers designing storage for regulated data, and anyone w
 ## Watch the talk
 
 [Advanced Security Strategies for Protecting PII in Cloud Environments: Best Practices and Implementation Guidelines](https://www.conf42.com/Golang_2025_Sharath_Chandra_Adupa_security_pii_cloud) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

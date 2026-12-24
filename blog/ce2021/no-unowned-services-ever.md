@@ -59,3 +59,5 @@ effx builds a platform to help engineering teams operate microservices, includin
 ## Watch the talk
 
 [Organizational Chaos and recipes for Service Ownership](https://www.conf42.com/Chaos_Engineering_2021_Joey_Parsons_service_ownership_organizational_chaos) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

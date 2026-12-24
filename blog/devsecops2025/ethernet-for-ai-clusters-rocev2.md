@@ -49,3 +49,5 @@ Platform, SRE and security engineers who are suddenly responsible for GPU cluste
 ## Watch the talk
 
 [AI Infrastructure over Ethernet: Secure, Scalable, High-Performance Design](https://www.conf42.com/DevSecOps_2025_Nazim_Khan_ethernet_ai_infra) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

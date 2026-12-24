@@ -45,3 +45,5 @@ Security leads building an awareness programme, engineers moving into roles wher
 ## Watch the talk
 
 [People-Powered Security: The Role of Soft Skills in a DevSecOps Culture](https://www.conf42.com/DevSecOps_2024_Victor_Onyenagubom_security_soft_skills) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Anyone who has to make the case for chaos engineering to a sceptical manager, an
 ## Watch the talk
 
 [Chaos Engineering in 2021](https://www.conf42.com/Chaos_Engineering_2021_Mikolaj_Pawlikowski_chaos_engineering_2021) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

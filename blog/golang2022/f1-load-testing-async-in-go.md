@@ -68,3 +68,5 @@ Form3 is a payments technology provider with an all-Go codebase; at the time of 
 ## Watch the talk
 
 [Load testing with F1](https://www.conf42.com/Golang_2022_Adelina_Simion_Andy_Kuszyk_load_testing_f1) at Conf42 Golang 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

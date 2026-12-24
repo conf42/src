@@ -52,3 +52,5 @@ Data leaders and architects in the public sector or any regulated organisation a
 ## Watch the talk
 
 [Blueprint for the Cloud: Building a Future-Ready Data Strategy](https://www.conf42.com/Machine_Learning_2025_Raman_Kapoor_cloud_data_strategy) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

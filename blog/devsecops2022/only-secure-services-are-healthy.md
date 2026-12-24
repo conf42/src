@@ -54,3 +54,5 @@ SREs and platform engineers on Kubernetes who own Prometheus and Grafana and hav
 ## Watch the talk
 
 [Integrating Cloud Native Security into the SRE culture](https://www.conf42.com/DevSecOps_2022_Anais_Urlichs_cloud_native_security_sre_culture) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

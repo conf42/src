@@ -55,3 +55,5 @@ Data and BI architects trying to turn a dashboard estate into something that act
 ## Watch the talk
 
 [AI-Driven Enterprise Intelligence: Enabling Real Time Decision Making in MLOps](https://www.conf42.com/MLOps_2025_Terance_Joseph_Paulraj_code_configuration_building) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Data leads at nonprofits or small organisations starting their first warehouse, 
 ## Watch the talk
 
 [Enterprise Data Warehouses for Nonprofits: Driving Impact with Data Strategies](https://www.conf42.com/Python_2025_Rao_Marapatla_data_warehouses_nonprofits) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

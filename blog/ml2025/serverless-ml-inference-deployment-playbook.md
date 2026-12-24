@@ -53,3 +53,5 @@ ML engineers and platform teams who run inference on always-on clusters and susp
 ## Watch the talk
 
 [Serverless AI: How Modern Architecture Slashed Costs and Doubled ML Model Deployment Speed](https://www.conf42.com/Machine_Learning_2025_Tarun_Kumar_Chatterjee_serverless_architecture_deployment) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

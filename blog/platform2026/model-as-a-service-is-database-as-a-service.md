@@ -49,3 +49,5 @@ Platform engineers who just inherited the LLM ticket, especially anyone who has 
 ## Watch the talk
 
 [Kubernetes, LLM and Platform Engineer walk into a bar](https://www.conf42.com/Platform_Engineering_2026_Sergey_Pronin_kubernetes_llm_engineer) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

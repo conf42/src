@@ -50,3 +50,5 @@ Engineers building AI-assisted business automation that must talk to legacy syst
 ## Watch the talk
 
 [Building Rust-Powered Copilot Automation: Cross-Industry AI Process Systems](https://www.conf42.com/Rustlang_2025_Sarat_Piridi_agents_zero_systems) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

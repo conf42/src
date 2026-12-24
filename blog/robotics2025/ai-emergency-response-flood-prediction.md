@@ -55,3 +55,5 @@ Public-sector technologists, civic and smart-city engineers, and SREs curious ho
 ## Watch the talk
 
 [AI-Driven Emergency Response: Cloud, Robotics, and Predictive Analytics](https://www.conf42.com/Robotics_2025_Vivek_Karnam_cloud_response_robots) at Conf42 Robotics 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

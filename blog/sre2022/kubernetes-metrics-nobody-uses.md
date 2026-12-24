@@ -49,3 +49,5 @@ Anyone paying for a Prometheus-compatible backend by the series, and platform te
 ## Watch the talk
 
 [Kubernetes monitoring - why it is difficult and how to improve it](https://www.conf42.com/Site_Reliability_Engineering_2022_Aliaksandr_Valialkin_kubernetes_monitoring) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

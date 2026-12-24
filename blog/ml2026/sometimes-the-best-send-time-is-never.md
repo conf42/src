@@ -42,3 +42,5 @@ Marketing-tech engineers and product managers running engagement models who susp
 ## Watch the talk
 
 [Beyond Send-Time Optimization: From Prediction to AI-Driven Decisioning in B2C Marketing](https://www.conf42.com/Machine_Learning_2026_Murthy_Chandrapaty_Chakravarthy_Kalva_decisioning_b2c_marketing) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

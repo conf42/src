@@ -47,3 +47,5 @@ Finance leaders and the engineers who build tools for them. If you are pitching 
 ## Watch the talk
 
 [Optimizing Financial Operations with Large Language Models: A CFO’s Perspective](https://www.conf42.com/Large_Language_Models_LLMs_2025_Andriy_Bagryantsev_financial_operations_cfo) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

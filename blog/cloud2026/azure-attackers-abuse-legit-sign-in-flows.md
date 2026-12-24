@@ -49,3 +49,5 @@ Anyone who owns an Entra ID tenant or responds to Microsoft 365 incidents. Even 
 ## Watch the talk
 
 [Azure Attacks Unpacked: Real-World Threats and Lessons Learned](https://www.conf42.com/Cloud_Native_2026_Aleksandra_Drobnjak_security_zerotrust_encryption) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

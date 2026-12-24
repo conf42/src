@@ -63,3 +63,5 @@ Azure Chaos Studio is the managed chaos engineering service the talk is built ar
 ## Watch the talk
 
 [Chaos engineering at Microsoft with Azure Chaos Studio](https://www.conf42.com/Chaos_Engineering_2022_John_EngelKemnetz_azure_chaos_studio) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

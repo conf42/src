@@ -65,3 +65,5 @@ Engineers building inspection or anomaly pipelines in manufacturing, and anyone 
 ## Watch the talk
 
 [Serverless Architecture for Product Defect Detection Using Computer Vision](https://www.conf42.com/Machine_Learning_2022_Mohsin_Khan_product_defect_detection_computer_vision) at Conf42 Machine Learning 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

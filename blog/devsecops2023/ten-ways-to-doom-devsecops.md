@@ -55,3 +55,5 @@ Engineering managers, transformation leads and the engineers who keep explaining
 ## Watch the talk
 
 [Ten Ways to Doom Your DevSecOps](https://www.conf42.com/DevSecOps_2023_Gene_Gotimer_doom_devsecops) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

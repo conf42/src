@@ -57,3 +57,5 @@ The pipeline in the talk is on GitHub at [TJaniF/airflow-ml-pipeline-image-class
 ## Watch the talk
 
 [Orchestrating data and ML workflows with Apache Airflow](https://www.conf42.com/Machine_Learning_2023_Tamara_Janina_Fingerlin_orchestrating_workflows_apache_airflow) at Conf42 Machine Learning 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

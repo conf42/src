@@ -47,3 +47,5 @@ Architects in supply chain, logistics or procurement weighing a permissioned led
 ## Watch the talk
 
 [Transforming Multi-Enterprise Supply Chains with Blockchain-Powered Order Reconciliation](https://www.conf42.com/Golang_2025_Venkata_Anil_Kumar_Nilisetty_blockchain_supply_order) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

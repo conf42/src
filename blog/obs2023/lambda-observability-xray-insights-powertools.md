@@ -51,3 +51,5 @@ Engineers running Lambda behind API Gateway with only the default metrics, and a
 ## Watch the talk
 
 [Use the Observability, Luke!](https://www.conf42.com/Observability_2023_Pawel_Piwosz_use_the_observability__luke) at Conf42 Observability 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

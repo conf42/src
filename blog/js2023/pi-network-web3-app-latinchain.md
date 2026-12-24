@@ -47,3 +47,5 @@ JavaScript developers curious about Pi Network specifically, who want a working 
 ## Watch the talk
 
 [How to develop a Web3 webapp in Blockchain, with JavaScript (Frontend) and Python (Backend)](https://www.conf42.com/JavaScript_2023_Cesar_Cordero_Rodriguez_develop_web3_webapp_python) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

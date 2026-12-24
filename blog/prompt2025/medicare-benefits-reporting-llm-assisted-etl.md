@@ -59,3 +59,5 @@ Data engineering leads and architects in healthcare payers, or any regulated org
 ## Watch the talk
 
 [Prompt Engineering Healthcare Compliance: Automating 102 Benefits for 2M+ Members](https://www.conf42.com/Prompt_Engineering_2025_Bandanawaz_Mulla_healthcare_cloud_solutions) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

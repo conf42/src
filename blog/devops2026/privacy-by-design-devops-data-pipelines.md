@@ -54,3 +54,5 @@ Data and platform engineers who build pipelines touching personal data and want 
 ## Watch the talk
 
 [Privacy by Design for DevOps: Building Scalable, Secure, Regulation-Ready Data Systems](https://www.conf42.com/DevOps_2026_Vivek_Chittireddy_privacy_regulation_security) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

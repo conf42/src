@@ -49,3 +49,5 @@ Engineers moving from push pipelines to GitOps, and anyone who has to explain to
 ## Watch the talk
 
 [GitOps Dynamics: Navigating the new era of DevOps](https://www.conf42.com/DevSecOps_2024_Megha_Kadur_gitops_devops_navigation) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

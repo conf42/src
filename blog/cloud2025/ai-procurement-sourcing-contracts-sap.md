@@ -46,3 +46,5 @@ Engineers and data people heading into procurement or supply chain projects who 
 ## Watch the talk
 
 [Cloud-Native AI in Procurement: Automating Sourcing, Reducing Costs, and Enhancing Supply Chain Resilience](https://www.conf42.com/Cloud_Native_2025_Parameswara_Rao_Tatini_procurement_automation_resilience) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

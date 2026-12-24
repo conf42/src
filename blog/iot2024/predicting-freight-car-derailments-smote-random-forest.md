@@ -49,3 +49,5 @@ Data scientists working on rare-event prediction (fraud, outages, failures), and
 ## Watch the talk
 
 [Predicting and Mitigating Emergency Situations on the Roads: A Data-Driven Approach](https://www.conf42.com/Internet_of_Things_IoT_2024_Maksim_Kariagin_data_road_emergency) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

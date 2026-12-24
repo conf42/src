@@ -49,3 +49,5 @@ Related talks: [Lisa Karlin Curtis on using incidents to level up your teams](ht
 ## Watch the talk
 
 [Incident Management - Talk the Talk, Walk the Walk](https://www.conf42.com/Incident_Management_2022_Hila_Fish_talk_the_talk__walk_the_walk) at Conf42 Incident Management 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

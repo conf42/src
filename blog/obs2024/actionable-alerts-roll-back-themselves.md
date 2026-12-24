@@ -55,3 +55,5 @@ On-call engineers drowning in pages, and platform teams deciding which alerts co
 ## Watch the talk
 
 [Praemonitus praemunitus: use actionable alerts to fix problems quickly](https://www.conf42.com/Observability_2024_Leonid_Yankulin_actionable_alerts_fix) at Conf42 Observability 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

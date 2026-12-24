@@ -58,3 +58,5 @@ In the demo, PerfectScale analyses every replica of a workload and recommends re
 ## Watch the talk
 
 [Let your Kubernetes environment flourish with just the right amount of resources](https://www.conf42.com/DevSecOps_2022_Eli_Birger_Amir_Banet_kubernetes_environment_flourish_resources) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -63,3 +63,5 @@ Teleport unifies access to SSH servers, Kubernetes clusters, web applications an
 ## Watch the talk
 
 [Using Infra-as-code, not Jira tickets to pass security and compliance audits](https://www.conf42.com/DevSecOps_2021_Travis_Gary_Infraascode_Jira_tickets) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

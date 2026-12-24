@@ -53,3 +53,5 @@ Go developers who own anything with TLS, SSH, signatures or VPN tunnels and want
 ## Watch the talk
 
 [Quantum-Resistant Native Go Programs: Taking the (Quantum) Leap](https://www.conf42.com/Golang_2021_Mathilde_Raynal_quantumresistant_native_go_programs) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -52,3 +52,5 @@ E-commerce and payments engineers who get asked whether the shop can take crypto
 ## Watch the talk
 
 [Accepting cryptocurrency with confidence today](https://www.conf42.com/Web_30_2022_Filipe_Castro_cryptocurrency_confidence) at Conf42 Web 3.0 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

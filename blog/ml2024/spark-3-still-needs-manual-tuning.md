@@ -53,3 +53,5 @@ Data engineers who own Spark jobs, and data scientists who run them and want to 
 ## Watch the talk
 
 [Optimising Apache Spark and SQL for improved performance](https://www.conf42.com/Machine_Learning_2024_Marcin_Szymaniuk_apache_spark_sql) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ SRE leads trying to justify reliability work against feature work, and anyone wh
 ## Watch the talk
 
 [Introducing a New Reliability](https://www.conf42.com/Site_Reliability_Engineering_2023_Emily_Arnott_new_reliability) at Conf42 Site Reliability Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

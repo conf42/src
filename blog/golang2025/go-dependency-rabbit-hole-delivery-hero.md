@@ -57,3 +57,5 @@ Delivery Hero sponsored Conf42 Golang 2025, and Andrii closed by saying the team
 ## Watch the talk
 
 [The "Rabbit Hole" of Dependencies in Golang](https://www.conf42.com/Golang_2025_Andrii_Raikov_dependencies_code_management) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

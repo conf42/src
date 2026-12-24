@@ -37,3 +37,5 @@ Platform and SRE teams about to give an agent write access. It is a framework ta
 ## Watch the talk
 
 [When the Fixer Breaks: Failure-Mode Thinking for Autonomous IT Operations Agents](https://www.conf42.com/Chaos_Engineering_2026_Madhu_Chenna_agents_autonomous_operations) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -59,3 +59,5 @@ Django developers who have a map on the backlog and assumed it meant a paid API.
 ## Watch the talk
 
 [Maps with Django](https://www.conf42.com/Python_2021_Paolo_Melchiorre_Django_Web_Development_Rest_APIs_Map_GeoDjango_SpatiaLite_SQLite_PostGI) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

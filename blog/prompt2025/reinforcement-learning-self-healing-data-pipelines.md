@@ -51,3 +51,5 @@ Data engineers on AWS tired of brittle runbooks, and ML-curious platform enginee
 ## Watch the talk
 
 [Prompt-Driven Self-Healing Data Pipelines with Reinforcement Learning for Resilient Systems](https://www.conf42.com/Prompt_Engineering_2025_Annapurneswar_Putrevu_pipelines_learning_systems) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -58,3 +58,5 @@ Platform teams and security leads in large organisations, especially public sect
 ## Watch the talk
 
 [How HMRC Digital secures services at scale](https://www.conf42.com/DevSecOps_2022_Ben_Conrad_Gerald_Benischke_securing_digital_services_hmrc_digital) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

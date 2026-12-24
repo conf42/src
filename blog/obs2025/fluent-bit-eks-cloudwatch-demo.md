@@ -54,3 +54,5 @@ Engineers about to put logging on their first EKS cluster, or anyone who has cop
 ## Watch the talk
 
 [Unveiling the Power of Observability using FLUENT BIT in AWS EKS environment](https://www.conf42.com/Observability_2025_Dharmendra_Ahuja_fluent_eks_aws) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

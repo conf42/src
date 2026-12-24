@@ -49,3 +49,5 @@ Data engineers and architects moving marketing or product analytics from nightly
 ## Watch the talk
 
 [Cloud-Native Data Architectures for Real-Time Marketing Analytics in Database DevOps](https://www.conf42.com/Database_DevOps_2026_Kamini_Murugaboopathy_agents_pipelines_o11y) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

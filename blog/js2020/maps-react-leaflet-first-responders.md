@@ -51,3 +51,5 @@ React and JavaScript developers who have never touched a map and assume they nee
 ## Watch the talk
 
 [Building Maps with Impact on React and the JAMstack](https://www.conf42.com/JavaScript_2020_Colby_Fayock_maps_impact_react_jamstack) at Conf42 JavaScript 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

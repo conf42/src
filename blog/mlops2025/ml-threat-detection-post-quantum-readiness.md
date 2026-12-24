@@ -45,3 +45,5 @@ Security engineers evaluating ML-based detection, and ML teams asked to work wit
 ## Watch the talk
 
 [AI-Driven Cybersecurity: Intelligent Threat Detection and Privacy in the Post-Quantum Era](https://www.conf42.com/MLOps_2025_Arfi_Siddik_Mollashaik_ai_driven_cybersecurity) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -65,3 +65,5 @@ Engineers in IoT, embedded and industrial settings who need a checklist for AI r
 ## Watch the talk
 
 [The Transformation of DevOps and InfoSec in AIoT](https://www.conf42.com/DevSecOps_2023_Susie_Su_revolution_iot_workforce) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

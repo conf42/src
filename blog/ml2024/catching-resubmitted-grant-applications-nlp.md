@@ -52,3 +52,5 @@ Engineers facing a pile of long, similar documents (grants, tenders, claims, sup
 ## Watch the talk
 
 [Topic modelling for text documents using NLP techniques](https://www.conf42.com/Machine_Learning_2024_Akshay_Jain_topic_modelling_text) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

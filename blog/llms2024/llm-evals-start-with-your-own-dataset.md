@@ -57,3 +57,5 @@ Engineers about to choose or replace a model for a RAG app, and teams who have s
 ## Watch the talk
 
 [You get an LLM, you get an LLM, everyone gets an LLM, but does it work?](https://www.conf42.com/Large_Language_Models_LLMs_2024_Ashwin_Phadke_llm_work_everyone) at Conf42 Large Language Models (LLMs) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

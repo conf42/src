@@ -49,3 +49,5 @@ Anyone instrumenting more than one runtime with OpenTelemetry, especially teams 
 ## Watch the talk
 
 [Using OpenTelemetry in a polyglot environment](https://www.conf42.com/Cloud_Native_2021_Michael_Sickles_telemetry_polyglot_environment) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

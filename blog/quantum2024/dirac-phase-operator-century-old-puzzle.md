@@ -48,3 +48,5 @@ Physics students, quantum optics people and quantum software engineers who like 
 ## Watch the talk
 
 [The Elusive Phase Operator: Unraveling Quantum Mysteries](https://www.conf42.com/Quantum_Computing_2024_Pranav_Srikanth_quantum_phase_operator) at Conf42 Quantum Computing 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

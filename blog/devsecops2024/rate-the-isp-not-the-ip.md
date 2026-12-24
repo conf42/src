@@ -51,3 +51,5 @@ Security architects and SOC leads interested in threat intelligence beyond per-I
 ## Watch the talk
 
 [Introducing the power of Rating in Cybersecurity](https://www.conf42.com/DevSecOps_2024_Ramon_Izaguirre_Bilbao_rating_cybersecurity_power) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

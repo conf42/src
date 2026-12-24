@@ -51,3 +51,5 @@ SREs and platform engineers buried in alert noise, and anyone pitching AIOps int
 ## Watch the talk
 
 [Building Intelligent Platform Infrastructure: AI-Driven Observability and Self-Healing Systems at Scale](https://www.conf42.com/Platform_Engineering_2025_Ajay_Averineni_observability_healing_intelligent) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

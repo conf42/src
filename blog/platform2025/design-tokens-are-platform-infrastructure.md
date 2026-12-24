@@ -49,3 +49,5 @@ Frontend platform teams, design system owners, and anyone running a multi-brand 
 ## Watch the talk
 
 [Design Tokens as Platform Infrastructure: Architecting Scalable Multi-Platform Design Systems](https://www.conf42.com/Platform_Engineering_2025_Pallav_Laskar_design_tokens_multi) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

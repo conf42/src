@@ -44,3 +44,5 @@ Related talks from the same event: [Your AI Agent Passed Every Eval. What Happen
 ## Watch the talk
 
 [Behavioral Regression Testing for LLM Systems: Chaos Engineering for a Dependency You Do Not Control](https://www.conf42.com/Chaos_Engineering_2026_Anwar_Khan_llm_regression_testing) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

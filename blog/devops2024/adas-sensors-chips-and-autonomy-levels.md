@@ -72,3 +72,5 @@ ECARX builds automotive computing platforms and software for car makers.
 ## Watch the talk
 
 [Introduction to ADAS and Autonomous Driving](https://www.conf42.com/DevOps_2024_Rajesh_Reddy_computing_software_vehicles) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

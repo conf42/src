@@ -54,3 +54,5 @@ Developers who've been told to "shift left" and want to know what that means on 
 ## Watch the talk
 
 [Threat Modeling in DevOps: A Practical Guide for Developers](https://www.conf42.com/DevOps_2025_Krishna_Chaitanya_Rudraraju_threat_modeling_developers) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

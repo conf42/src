@@ -53,3 +53,5 @@ Engineers moving into SRE, and team leads who want a vocabulary for why their te
 ## Watch the talk
 
 [The Curious SRE: Cultivating a Mindset for System Resilience](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Saurabh_Phaltane_curious_sre_cultivating) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

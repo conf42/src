@@ -55,3 +55,5 @@ At the time of the talk Kern.ai was open-sourcing toolkits for data-centric AI t
 ## Watch the talk
 
 [Greenfield vs. Brownfield Data Labeling to improve AI performance](https://www.conf42.com/Machine_Learning_2022_Johannes_Hotter_greenfield_brownfield_data_labeling) at Conf42 Machine Learning 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

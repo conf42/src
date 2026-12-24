@@ -49,3 +49,5 @@ Security and platform engineers looking for ideas on where ML fits in a DevSecOp
 ## Watch the talk
 
 [Forging a Secure and Observable DevOps Frontier with AI/ML](https://www.conf42.com/Observability_2024_Pratik_Thantharate_secure_observable_devops) at Conf42 Observability 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -59,3 +59,5 @@ AppSec engineers drowning in Dependabot alerts and developers asked to fix them,
 ## Watch the talk
 
 [Mapping the Minefield of Open Source Software Risks](https://www.conf42.com/DevOps_2024_Kyle_Kelly_minefield_opensource_software) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

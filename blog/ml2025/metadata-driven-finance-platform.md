@@ -56,3 +56,5 @@ Engineers and leads in finance IT, FP&A platforms or any internal data platform 
 ## Watch the talk
 
 [Revolutionizing Financial Systems: Using Cloud, AI, and Metadata for Scalable Cost Reduction](https://www.conf42.com/Machine_Learning_2025_Srinivasa_Rao_Akyana_metadata_financial_reduction) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

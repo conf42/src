@@ -54,3 +54,5 @@ Engineers who have just inherited an AWS bill, and teams starting a FinOps pract
 ## Watch the talk
 
 [Optimizing Cloud Efficiency with AI-Powered Prompt Engineering: Cost-Effective Strategies for Cloud-Native Platforms](https://www.conf42.com/Prompt_Engineering_2024_Hari_Yerramsetty_cloud_efficiency_promptengineering) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Frontend developers who keep writing the same thin Express-plus-Mongo layer for 
 ## Watch the talk
 
 [Frontend unchained: how to develop your APIs without a backend](https://www.conf42.com/JavaScript_2023_Daniele_Fontani_Daniele_Ciulli_frontend_unchained_develop_apis) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

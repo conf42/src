@@ -60,3 +60,5 @@ Platform and DevOps engineers at startups whose microservices are outgrowing lap
 ## Watch the talk
 
 [Local Microservice Development with Remote Kubernetes Assist](https://www.conf42.com/Cloud_Native_2022_Zachary_Conger_local_microservice_development_remote_kubernetes_assist) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

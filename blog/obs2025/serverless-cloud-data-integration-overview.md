@@ -56,3 +56,5 @@ Data engineers and ETL developers planning or justifying a move off on-premises 
 ## Watch the talk
 
 [Serverless Revolution: How Cloud-Based Data Integration is Transforming Enterprise Data Management](https://www.conf42.com/Observability_2025_Sudhakar_Guduri_enterprise_management_serverless) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ Front-end developers tired of chasing undefined in production, teams with comple
 ## Watch the talk
 
 [Highway to Elm, a safer and funnier front-end world!](https://www.conf42.com/JavaScript_2021_Jordane_Grenat_Elm_frontend) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

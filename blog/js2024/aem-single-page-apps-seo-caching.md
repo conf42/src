@@ -51,3 +51,5 @@ Teams running AEM who are weighing an SPA, and developers new to the SPA versus 
 ## Watch the talk
 
 [Optimizing AEM Performance and User Experience with Single Page Applications in JavaScript](https://www.conf42.com/JavaScript_2024_Bhanu_Gogula_aem_performance_single_page_app) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ SRE leads drafting an AI roadmap who want a broad catalogue of use cases and a s
 ## Watch the talk
 
 [Enhancing SRE Practices with AI: Building More Resilient Cloud-Native Platforms](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Umamaheswarareddy_Chintam_enhancing_sre_practices) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

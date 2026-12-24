@@ -47,3 +47,5 @@ Python developers looking for a small, real dataset to build a language tool, bo
 ## Watch the talk
 
 [Using Python to Build Applications for Language Learning](https://www.conf42.com/Python_2023_Michael_Wehar_build_applications_language_learning) at Conf42 Python 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

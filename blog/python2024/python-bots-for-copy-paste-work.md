@@ -49,3 +49,5 @@ People in finance, operations or back-office teams who know a little Python and 
 ## Watch the talk
 
 [Don't work harder anymore; work smarter! How Python can handle and help you with repetitive tasks!](https://www.conf42.com/Python_2024_Andre_Santos_work_smarter_python_repetitive_tasks) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

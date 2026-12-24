@@ -47,3 +47,5 @@ Engineering managers and team leads building a shared vocabulary before rolling 
 ## Watch the talk
 
 [Unlocking Developer Efficiency: AI-Enhanced Tools for the Future of DevOps](https://www.conf42.com/DevOps_2025_Kartheek_Medhavi_Penagamuri_Shriram_devops_efficiency_tools) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

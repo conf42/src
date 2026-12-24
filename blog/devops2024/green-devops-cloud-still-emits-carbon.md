@@ -54,3 +54,5 @@ Engineers and managers new to sustainable software who want the vocabulary and t
 ## Watch the talk
 
 [Green DevOps: Building Sustainable Software](https://www.conf42.com/DevOps_2024_Neel_Shah_green_sustainable_software) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

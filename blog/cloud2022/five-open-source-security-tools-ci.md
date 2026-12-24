@@ -53,3 +53,5 @@ Small teams setting up their first security checks in CI and wanting a defensibl
 ## Watch the talk
 
 [5 Open Source Cloud Native Security Tools All Devs Should Know About](https://www.conf42.com/Cloud_Native_2022_Aviram_Shmueli_5_open_source_security_tools) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Engineers with nasty combinatorial or simulation-driven optimisation problems wh
 ## Watch the talk
 
 [Quantum inspired Algorithms - As a means of getting Quantum benefit in the NISQ era of quantum computing](https://www.conf42.com/Quantum_Computing_2023_Abhigyan_Mishra_algorithms_quantum_benefit_nisq_era) at Conf42 Quantum Computing 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

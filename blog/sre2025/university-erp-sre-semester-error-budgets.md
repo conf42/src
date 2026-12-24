@@ -57,3 +57,5 @@ Anyone running systems with predictable, brutal peaks, which covers far more tha
 ## Watch the talk
 
 [SRE at Scale: Building Resilient Cloud Infrastructure for Higher Education ERPs](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sanjiv_Bhagat_sre_scale_building) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

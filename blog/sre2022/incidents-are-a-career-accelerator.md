@@ -50,3 +50,5 @@ Engineering leads deciding whether incident channels should be public, and junio
 ## Watch the talk
 
 [Using incidents to level-up your teams](https://www.conf42.com/Site_Reliability_Engineering_2022_Lisa_Karlin_Curtis_incidents_levelup_teams) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

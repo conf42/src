@@ -45,3 +45,5 @@ Students and developers who want to see a complete, small supervised learning pr
 ## Watch the talk
 
 [Utilizing The Power of Machine Learning in Healthcare](https://www.conf42.com/Machine_Learning_2023_Yogesh_Seenichamy_ml_healthcare) at Conf42 Machine Learning 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

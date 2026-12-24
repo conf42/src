@@ -40,3 +40,5 @@ Platform, SRE and security leads who are about to inherit a pilot, and the engin
 ## Watch the talk
 
 [Solving the Run Phase: The Next Bottleneck for AI Agents](https://www.conf42.com/Chaos_Engineering_2026_Jaroslav_Pantsjoha_agents_ai_run) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

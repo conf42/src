@@ -62,3 +62,5 @@ Platform engineers running EKS (or any multi-cluster Kubernetes) with ExternalDN
 ## Watch the talk
 
 [When Clusters Collide: The Misadventures of Disaster Recovery in Kubernetes](https://www.conf42.com/Platform_Engineering_2024_Lev_Andelman_clusters_disaster_kubernetes) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Engineering and risk leaders in banks and asset managers who need a framework fo
 ## Watch the talk
 
 [MLOps in FinTech: Architecting Responsible AI at Scale in Regulated Environments](https://www.conf42.com/MLOps_2025_Narasimha_Rao_Vanaparthi_mlops_fintech_architecting) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

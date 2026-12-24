@@ -47,3 +47,5 @@ Platform and security engineers running regulated workloads on managed Kubernete
 ## Watch the talk
 
 [Cloud-Native Defense-in-Depth Security for Mission-Critical Services in Managed Kubernetes](https://www.conf42.com/Kube_Native_2025_Karthikeyan_Thirumalaisamy_security_missioncritical_kubernetes) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

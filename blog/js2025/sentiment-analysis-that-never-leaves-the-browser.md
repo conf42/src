@@ -55,3 +55,5 @@ Frontend and product engineers who want sentiment or intent signals without buil
 ## Watch the talk
 
 [Client-Side NLP: JavaScript Text Analytics for User Behavior Intelligence](https://www.conf42.com/JavaScript_2025_Ujjwala_Modepalli_client_side_nlp) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

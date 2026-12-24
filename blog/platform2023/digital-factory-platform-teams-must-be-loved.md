@@ -49,3 +49,5 @@ Leaders who have to explain to a board why a platform team is worth funding, and
 ## Watch the talk
 
 [The Digital Factory](https://www.conf42.com/Platform_Engineering_2023_Romano_Roth_the_digital_factory) at Conf42 Platform Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -62,3 +62,5 @@ Ana closes by pointing to Gremlin's chaos engineering certification, offered at 
 ## Watch the talk
 
 [Continuous Reliability. How?](https://www.conf42.com/Chaos_Engineering_2022_Ana_Margarita_Medina_continuous_reliability) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -39,3 +39,5 @@ Engineers who arrived in NLP via ChatGPT and want the backstory in one sitting, 
 ## Watch the talk
 
 [Data-Driven NLP: Quantifying the Revolution from Statistics to Generative AI](https://www.conf42.com/Machine_Learning_2025_Shahzeb_Akhtar_nlp_generative_revolution) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

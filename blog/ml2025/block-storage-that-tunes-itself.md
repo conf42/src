@@ -49,3 +49,5 @@ Storage and infrastructure engineers, and SREs who own capacity planning, who wa
 ## Watch the talk
 
 [Revolutionizing Data Management: The Role of AI-Optimized Block Storage in Exponential Growth](https://www.conf42.com/Machine_Learning_2025_Venkatachala_Nivas_Chainuru_storage_block_management) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

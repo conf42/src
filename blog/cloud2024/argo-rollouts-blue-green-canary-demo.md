@@ -56,3 +56,5 @@ Engineers whose Kubernetes deployments are still plain RollingUpdate and who wan
 ## Watch the talk
 
 [The Art of Complex Deployments in Kubernetes Using Argo Rollouts](https://www.conf42.com/Cloud_Native_2024_Karan_Jagtiani_complex_deployments_kubernetes) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

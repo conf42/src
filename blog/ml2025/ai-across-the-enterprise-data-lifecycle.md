@@ -47,3 +47,5 @@ Engineering managers and architects who want a map of where AI applies across a 
 ## Watch the talk
 
 [Beyond Automation: How AI is Transforming Enterprise Data Pipelines with 85% Gains](https://www.conf42.com/Machine_Learning_2025_Gopinath_Govindarajan_pipelines_data_enterprise) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

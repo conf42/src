@@ -52,3 +52,5 @@ Engineering managers building a combined DevOps and support team, especially wit
 ## Watch the talk
 
 [DevOpsSup - Extended DevOps approach within one, competency-diverse team](https://www.conf42.com/DevSecOps_2023_Grzegorz_Sztandera_devopssup_extended_devops_one_team) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

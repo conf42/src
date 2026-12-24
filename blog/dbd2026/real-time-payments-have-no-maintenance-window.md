@@ -47,3 +47,5 @@ Engineers moving a payments or ledger platform from batch to streaming, and data
 ## Watch the talk
 
 [Real-Time Payments for Database DevOps: Scalable, Secure Systems](https://www.conf42.com/Database_DevOps_2026_Priyatham_Nagaiya_Seenu_Naidu_kafka_pipelines_clusters) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

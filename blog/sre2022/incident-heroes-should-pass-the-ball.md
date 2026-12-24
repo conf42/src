@@ -54,3 +54,5 @@ The talk closes on FireHydrant's view of incident management, covering an incide
 ## Watch the talk
 
 [We can’t all be Shaq: why it’s time for the SRE hero to pass the ball and how to make it happen](https://www.conf42.com/Site_Reliability_Engineering_2022_Malcolm_Preston_We_cant_all_be_shaq_pass_the_ball_make_it_happen) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

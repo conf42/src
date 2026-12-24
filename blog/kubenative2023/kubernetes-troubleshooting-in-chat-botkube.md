@@ -53,3 +53,5 @@ Platform teams supporting developers who don't want to learn kubectl, and on-cal
 ## Watch the talk
 
 [K8s Troubleshooting Demystified: Five Best Practices to level up your troubleshooting workflow](https://www.conf42.com/Kube_Native_2023_Maria_Ashby_troubleshooting_demystified_workflow) at Conf42 Kube Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

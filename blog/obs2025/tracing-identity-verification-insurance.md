@@ -49,3 +49,5 @@ Engineers building onboarding or KYC flows in insurance, banking or anywhere fra
 ## Watch the talk
 
 [From Blind Spots to Insights: How Observable Identity Systems Transform Security and Performance](https://www.conf42.com/Observability_2025_Shikha_Gurjar_security_insights_identity) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -61,3 +61,5 @@ Test and QA leads in pharma, healthcare or financial services who own audit evid
 ## Watch the talk
 
 [Leveraging Blockchain for Test Data Integrity and Regulatory Compliance in Healthcare, Finance, and Pharmaceuticals](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sridhar_Dachepelly_leveraging_blockchain_test) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

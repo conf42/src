@@ -60,3 +60,5 @@ Platform and cloud teams running Terraform on AWS across several accounts and re
 ## Watch the talk
 
 [Multi Region Terraform Deployments with Terraform Built CI/CD on AWS](https://www.conf42.com/Chaos_Engineering_2022_Lerna_Ekmekcioglu_Jack_Iu_multi_region_terraform_deployments_with_terraform_b) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

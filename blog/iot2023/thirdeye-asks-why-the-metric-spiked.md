@@ -51,3 +51,5 @@ Data and platform engineers who already have metrics in a real-time store and ar
 ## Watch the talk
 
 [Troubleshooting real-time business metrics with StarTree ThirdEye](https://www.conf42.com/Internet_of_Things_IoT_2023_Madhumita_Mantri_Suvodeep_Pyne_business_metrics_startree_thirdeye) at Conf42 Internet of Things (IoT) 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Platform engineers who have tuned HPA thresholds one too many times, and ML engi
 ## Watch the talk
 
 [Intelligent Kubernetes Workload Optimization: Applying Deep Reinforcement Learning for Cloud-Native Performance](https://www.conf42.com/Kube_Native_2025_Deepika_Annam_optimization_reinforcement_performance) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

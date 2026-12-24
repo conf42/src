@@ -50,3 +50,5 @@ Engineers working on industrial IoT, predictive maintenance or any telemetry pip
 ## Watch the talk
 
 [AI Driven Vectorized Motor Health Monitoring for Reliable Industrial Operations](https://www.conf42.com/DevOps_2026_Avinash_Sista_maintenance_industrial_ai) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

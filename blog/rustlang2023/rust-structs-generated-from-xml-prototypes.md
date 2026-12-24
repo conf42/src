@@ -47,3 +47,5 @@ Rust learners curious about code generation and macros, and engineers who mainta
 ## Watch the talk
 
 [Rust Code Prototyping using XML](https://www.conf42.com/Rustlang_2023_John_Rexes_Murro_code_prototyping_xml) at Conf42 Rustlang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

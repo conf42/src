@@ -45,3 +45,5 @@ Developers moving into a lead or architect role who want one session that names 
 ## Watch the talk
 
 [Building the Future: Microservices, Edge & Cloud Innovation at Scale](https://www.conf42.com/JavaScript_2025_Surya_Prabha_Busi_building_microservices_edge) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

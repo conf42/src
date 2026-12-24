@@ -63,3 +63,5 @@ Spoons described Lightstep as simple observability for deep systems, based on di
 ## Watch the talk
 
 [Driving Service Ownership with Distributed Tracing](https://www.conf42.com/Site_Reliability_Engineering_2020_Daniel_Spoons_Spoonhower_service_ownership_distributed_tracing) at Conf42 Site Reliability Engineering 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

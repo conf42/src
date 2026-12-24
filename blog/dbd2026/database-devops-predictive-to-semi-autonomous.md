@@ -46,3 +46,5 @@ DBAs and database platform leads looking for a vocabulary and a sequence for int
 ## Watch the talk
 
 [AI-Driven Database DevOps: From Predictive Tuning to Autonomous Operations in Production](https://www.conf42.com/Database_DevOps_2026_Ellavarasan_Asokan_monitoring_reliability_platform) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

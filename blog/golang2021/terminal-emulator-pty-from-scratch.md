@@ -55,3 +55,5 @@ Go developers who use terminals all day and have never looked under the hood, an
 ## Watch the talk
 
 [Terminal Emulator Basics in Golang](https://www.conf42.com/Golang_2021_Ishuah_Kariuki_tty_linux_terminal_emulator_basics) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

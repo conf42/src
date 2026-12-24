@@ -53,3 +53,5 @@ Platform leads who were handed a mandate and a headcount, and managers deciding 
 ## Watch the talk
 
 [Principles of Team Topologies Applied to Platform Engineering](https://www.conf42.com/Platform_Engineering_2024_Cansu_Kavili_Ornek_Val_Yonchev_topologies_principles_engineering) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

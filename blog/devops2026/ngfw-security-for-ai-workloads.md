@@ -55,3 +55,5 @@ Platform and security engineers putting LLM or model-serving endpoints into prod
 ## Watch the talk
 
 [Building Security Into Your DevOps Pipeline: How NGFWs Protect AI Workloads Without Slowing You Down](https://www.conf42.com/DevOps_2026_Gurdeep_Gill_firewalls_ai_protection) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

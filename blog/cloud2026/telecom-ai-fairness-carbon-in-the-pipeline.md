@@ -49,3 +49,5 @@ Engineers and architects working on network automation, RL-driven resource alloc
 ## Watch the talk
 
 [Responsible Agentic AI for Equitable and Sustainable Cloud Native Telecom](https://www.conf42.com/Cloud_Native_2026_Bhavika_Reddy_Jalli_ai_agents_decisioning) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

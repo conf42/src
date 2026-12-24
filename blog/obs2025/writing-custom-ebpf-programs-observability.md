@@ -47,3 +47,5 @@ This is an intro, and a good first talk on eBPF if you know what a syscall is bu
 ## Watch the talk
 
 [Writing Custom eBPF Programs for Observability: What You Need to Know](https://www.conf42.com/Observability_2025_Sooter_Saalu_writing_programs_ebpf) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ Developers new to Go or new to TDD who want a guided tour of the standard toolin
 ## Watch the talk
 
 [Test Driven Development & Golang](https://www.conf42.com/Golang_2023_Mohammad_Quanit_test_driven_development) at Conf42 Golang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

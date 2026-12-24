@@ -55,3 +55,5 @@ Detection engineers, SOC leads and anyone wiring alerts to automated response wi
 ## Watch the talk
 
 [Would Your Alert Have Fired in Time? Grading Detection Rules Against 46 Real Exploits](https://www.conf42.com/DevSecOps_2026_Aleksander_Kryukov_detection_exploits_simulation) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

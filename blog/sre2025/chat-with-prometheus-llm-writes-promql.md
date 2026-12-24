@@ -50,3 +50,5 @@ SREs curious about LLM copilots for observability, and anyone who maintains Prom
 ## Watch the talk
 
 [AI in SRE: Unlocking Prometheus Insights with Natural Language](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_David_Asamu_ai_sre_prometheus_nl) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

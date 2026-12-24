@@ -53,3 +53,5 @@ On-call SREs and incident leads at small teams where one person plays every role
 ## Watch the talk
 
 [Empowering SRE teams and incident management with AI](https://www.conf42.com/Incident_Management_2024_Spiros_Economakis_44_sre_ai_empowering) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

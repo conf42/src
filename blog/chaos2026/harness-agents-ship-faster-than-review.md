@@ -48,3 +48,5 @@ Uma closes by pointing at Harness resilience testing, built around the same pred
 ## Watch the talk
 
 [The Agent Ships Faster Than You Can Review: Chaos Engineering Best Practices for Agentic Developers](https://www.conf42.com/Chaos_Engineering_2026_Uma_Mukkara_chaos_shipping_agents) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

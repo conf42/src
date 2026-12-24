@@ -53,3 +53,5 @@ Mid-level developers wondering what growing into architecture actually means, an
 ## Watch the talk
 
 [The (too) Many Faces Of Architecture](https://www.conf42.com/JavaScript_2021_MihaelaRoxana_Ghidersa_many_faces_architecture) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

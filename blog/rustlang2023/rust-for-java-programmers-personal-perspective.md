@@ -46,3 +46,5 @@ Java and Kotlin developers who keep hearing that they should learn Rust and want
 ## Watch the talk
 
 [Rust for Java Programmers - a Personal Perspective](https://www.conf42.com/Rustlang_2023_Ovidiu_Ionescu_java_programmers_personal_perspective) at Conf42 Rustlang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

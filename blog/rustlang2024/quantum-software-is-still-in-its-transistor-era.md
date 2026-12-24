@@ -49,3 +49,5 @@ Watch if you want a vocabulary-level briefing on quantum for your next post-quan
 ## Watch the talk
 
 [Quantum Leap: Revolutionizing Rust Software Development with Quantum Computing](https://www.conf42.com/Rustlang_2024_Abhinav_Chunchu_quantum_software_development_computing) at Conf42 Rustlang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -65,3 +65,5 @@ Students and engineers new to sustainable computing who want the whole field in 
 ## Watch the talk
 
 [Green IoT: Transforming the World for Sustainability and Smart Living](https://www.conf42.com/Internet_of_Things_IoT_2023_Dr_Anubha_Jain_green_sustainability_smart_living) at Conf42 Internet of Things (IoT) 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

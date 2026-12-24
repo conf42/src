@@ -68,3 +68,5 @@ The performance estimation and multivariate drift detection shown in the talk sh
 ## Watch the talk
 
 [How to detect silent failures in ML models](https://www.conf42.com/Machine_Learning_2022_Wojtek_Kuberski_detect_silent_failures_ml_models) at Conf42 Machine Learning 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

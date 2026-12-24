@@ -53,3 +53,5 @@ Security engineers whose findings keep bouncing off platform teams, and platform
 ## Watch the talk
 
 [How to implement Security as Code?](https://www.conf42.com/Cloud_Native_2023_Christoph_Hartmann_security_as_code) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

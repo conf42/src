@@ -56,3 +56,5 @@ Data scientists and engineers new to retail forecasting, and SREs who want to se
 ## Watch the talk
 
 [Proactive Incident Management: Leveraging Forecasting Models to Enhance Retail Operational Resilience](https://www.conf42.com/Incident_Management_2024_Sijo_Valayakkad_Manikandan_43_forecasting_retail_resilience) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Anyone running a distributed SQL database behind a random load balancer, and any
 ## Watch the talk
 
 [Database DevOps at Scale: Deterministic Routing, Data Locality, and Performance Gains](https://www.conf42.com/Database_DevOps_2026_Ritvik_Pandya_monitoring_telemetry_reliability) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -56,3 +56,5 @@ Anyone planning a migration of trading, telecom or media systems to AWS, Azure o
 ## Watch the talk
 
 [Platform Engineering's Hidden Network Challenge: Why Cloud Platforms Ditched Multicast and How It Impacts Your Infrastructure Automation](https://www.conf42.com/Platform_Engineering_2025_Srinivas_Shamkura_ditched_multicast_challenge) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

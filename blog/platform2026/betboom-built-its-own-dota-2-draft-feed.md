@@ -49,3 +49,5 @@ Anyone building a real-time pipeline from a source that only gives you snapshots
 ## Watch the talk
 
 [Building an In-House Real-Time Telemetry Platform: From Raw Game State Integration to 31% Conversion Gains](https://www.conf42.com/Platform_Engineering_2026_Egor_Kolovertnykh_telemetry_game_conversion) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Engineering and operations leaders evaluating an automation programme, platform 
 ## Watch the talk
 
 [Accelerating Operational Excellence: Integrating Automation, BPM, and SRE for Digital Enterprise](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Mohit_Sachdeva_accelerating_operational_excellence) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

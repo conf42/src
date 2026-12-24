@@ -61,3 +61,5 @@ Engineers at insurers, healthcare providers or any business that emails document
 ## Watch the talk
 
 [Implementing Email Attachment Security](https://www.conf42.com/Platform_Engineering_2024_Gaurav_Mittal_email_attachment_security) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

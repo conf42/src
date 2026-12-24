@@ -51,3 +51,5 @@ Teams with a RAG demo that works and a production date that worries them. It's a
 ## Watch the talk
 
 [From Proof of Concept to Production: Practical Strategies for Implementing Domain-Specific LLMs](https://www.conf42.com/Prompt_Engineering_2024_Chaitanya_Pathak_largemodels_proof_production) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Engineers and architects working on or near government and defence programmes wh
 ## Watch the talk
 
 [Military Digital Transformation: Accelerating Strategic Advantage through Cloud-AI Integration and Smart Workflow Orchestration](https://www.conf42.com/DevOps_2025_Sushil_Prabhu_Prabhakaran_military_cloud_transformation) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -54,3 +54,5 @@ Her closing map of Azure options: Container Registry for private images, Docker 
 ## Watch the talk
 
 [Architecting .NET Microservices in a Docker Ecosystem](https://www.conf42.com/DevOps_2023_Hamida_Rebai_net_microservices_docker_ecosystem) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -63,3 +63,5 @@ Engineering managers and platform or SRE leads trying to take chaos engineering 
 ## Watch the talk
 
 [Journey To Resilience: Building the Ramp to accelerate The Adoption of Chaos Engineering Practices](https://www.conf42.com/Chaos_Engineering_2020_Vilas_Veeraraghavan_resilience_adoption) at Conf42 Chaos Engineering 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

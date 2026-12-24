@@ -53,3 +53,5 @@ Data scientists whose models live in notebooks and who want the shortest credibl
 ## Watch the talk
 
 [MLOps: From Jupyter to Production](https://www.conf42.com/Machine_Learning_2024_Tomas_Fernandez_mlops_jupyter_production) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

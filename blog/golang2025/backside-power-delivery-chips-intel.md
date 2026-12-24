@@ -46,3 +46,5 @@ Hardware-curious software engineers who want to know why the next generation of 
 ## Watch the talk
 
 [Unlocking the Future of Power Efficiency in Semiconductor Design with Backside Power Delivery](https://www.conf42.com/Golang_2025_Ramalinga_Reddy_Kotapati_semiconductor_power_efficiency) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

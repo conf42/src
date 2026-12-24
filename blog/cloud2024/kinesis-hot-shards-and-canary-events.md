@@ -54,3 +54,5 @@ Data engineers running Kinesis, or about to, especially anyone whose load arrive
 ## Watch the talk
 
 [Best practices to manage AWS streaming data pipeline at scale](https://www.conf42.com/Cloud_Native_2024_Akshay_Jain_aws_streaming_pipeline) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -48,3 +48,5 @@ Platform teams sketching an AIOps layer for their delivery pipeline and wanting 
 ## Watch the talk
 
 [AI-Driven Workflow Orchestration: Automating DevOps at Enterprise Scale](https://www.conf42.com/DevOps_2026_Pallab_Haldar_orchestration_workflows_ai) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

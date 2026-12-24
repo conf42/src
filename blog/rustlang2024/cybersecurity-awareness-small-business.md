@@ -49,3 +49,5 @@ Related Conf42 talks at the same event: [Navigating Generative AI and Its Risks:
 ## Watch the talk
 
 [Cybersecurity Awareness for Small and Medium Enterprises (SMEs)](https://www.conf42.com/Rustlang_2024_Nkorom_Ezekiel_cyber_awareness_small_enterprises) at Conf42 Rustlang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

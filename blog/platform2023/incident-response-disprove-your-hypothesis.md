@@ -56,3 +56,5 @@ Anyone on call, incident commanders and people who run postmortems. No tooling p
 ## Watch the talk
 
 [Incident Response? Let's do science instead](https://www.conf42.com/Platform_Engineering_2023_Ivan_Merrill_incident_response_lets_do_science_instead) at Conf42 Platform Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

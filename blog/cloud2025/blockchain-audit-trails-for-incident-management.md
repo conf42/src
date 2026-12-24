@@ -47,3 +47,5 @@ Incident and compliance folks in regulated industries who are tired of arguing a
 ## Watch the talk
 
 [Blockchain-Powered Incident Management: Immutable Security in Cloud-Native Environments](https://www.conf42.com/Cloud_Native_2025_Jugnu_Misal_incident_management_blockchain) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

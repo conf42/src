@@ -56,3 +56,5 @@ Platform and SRE teams in large organisations moving from a central chaos team t
 ## Watch the talk
 
 [Chaos Engineering and Service Ownership at Enterprise Scale](https://www.conf42.com/Chaos_Engineering_2024_Jay_Hankins_service_ownership_enterprise) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

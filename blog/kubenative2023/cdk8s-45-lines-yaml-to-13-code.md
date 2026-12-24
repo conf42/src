@@ -52,3 +52,5 @@ Platform engineers drowning in Helm templates and Kustomize overlays, and develo
 ## Watch the talk
 
 [Go from Kubernetes YAML engineer to software engineer with CDK8s](https://www.conf42.com/Kube_Native_2023_Robert_Hoffmann_yaml_software_cdk8s) at Conf42 Kube Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

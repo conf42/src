@@ -51,3 +51,5 @@ ML engineers in lending, insurance, banking or any field where a model decision 
 ## Watch the talk
 
 [From Paperwork to Pipeline: Building MLOps for Autonomous Mortgage AI](https://www.conf42.com/MLOps_2025_Naganarendar_Chitturi_paperwork_pipeline_building) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

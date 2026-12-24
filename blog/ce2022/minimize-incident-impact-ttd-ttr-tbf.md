@@ -54,3 +54,5 @@ On-call engineers and team leads who want a structured way to argue for investme
 ## Watch the talk
 
 [Maintaining Reliable systems: How to minimize Incident's impact?](https://www.conf42.com/Chaos_Engineering_2022_Ayelet_Sachto_reliable_systems_minimize_incidents_impact) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -56,3 +56,5 @@ Rust developers picking a place to host a side project or small service, and any
 ## Watch the talk
 
 [Deta.Space and Shuttle.rs](https://www.conf42.com/Rustlang_2023_Peter_Kehl_detaspace_shuttlers) at Conf42 Rustlang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

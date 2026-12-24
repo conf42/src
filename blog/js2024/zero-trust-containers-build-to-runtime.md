@@ -52,3 +52,5 @@ Developers and DevOps engineers who ship containers and want a vocabulary and a 
 ## Watch the talk
 
 [Real Zero Trust Security for Containerized Environments](https://www.conf42.com/JavaScript_2024_Ammar_Khan_zero_trust_security) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

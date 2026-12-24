@@ -58,3 +58,5 @@ Developers and students who want a structured overview before picking a directio
 ## Watch the talk
 
 [Unleashing the Power of Quantum Computing: From Theory to Practical Applications](https://www.conf42.com/Quantum_Computing_2023_Emmanuel_Samir_Harris_unleashing_power_theory_practical_applications) at Conf42 Quantum Computing 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

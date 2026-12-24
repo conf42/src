@@ -45,3 +45,5 @@ Platform and SRE engineers who have been handed an "AI feature" with a hard late
 ## Watch the talk
 
 [Engineering Real-Time Translation Platforms: Building Scalable AI Infrastructure for Global Communication](https://www.conf42.com/Platform_Engineering_2025_Amit_Arora_translation_communication_global) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

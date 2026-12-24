@@ -47,3 +47,5 @@ Developers with a side project they suspect could help people, students thinking
 ## Watch the talk
 
 [JavaScript for Social Impact](https://www.conf42.com/JavaScript_2024_Crystal_Yang_16_socialimpact_programming) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

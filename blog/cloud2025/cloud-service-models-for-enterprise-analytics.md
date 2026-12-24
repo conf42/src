@@ -47,3 +47,5 @@ Engineers moving an SAP or BI estate toward managed cloud services, managers who
 ## Watch the talk
 
 [Mastering Cloud Native Technologies: Enabling Scalable Data Analytics for Enterprise Success](https://www.conf42.com/Cloud_Native_2025_Prithvi_Raju_Rudraraju_technologies_enterprise_adoption) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

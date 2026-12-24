@@ -53,3 +53,5 @@ Engineers building agents over a structured action space (file operations, deplo
 ## Watch the talk
 
 [Your Agent Doesn't Need an LLM to Plan](https://www.conf42.com/AI_Agents_2026_Maureese_Williams_planning_search_graph) at Conf42 AI Agents 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

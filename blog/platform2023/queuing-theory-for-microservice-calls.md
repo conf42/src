@@ -54,3 +54,5 @@ Backend and platform engineers who own service-to-service traffic, or whoever is
 ## Watch the talk
 
 [Aspects of Microservice Interactions](https://www.conf42.com/Platform_Engineering_2023_Oresztesz_Margaritisz_aspects_of_microservice_interactions) at Conf42 Platform Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

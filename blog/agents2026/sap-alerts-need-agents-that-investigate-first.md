@@ -47,3 +47,5 @@ SAP Basis and integration teams, SREs running ServiceNow-heavy operations, and a
 ## Watch the talk
 
 [Building Event-Driven AI Agents for Proactive SAP Incident Management](https://www.conf42.com/AI_Agents_2026_Pon_Murugesh_Devendren_sap_incidents_events) at Conf42 AI Agents 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -48,3 +48,5 @@ Platform and ML engineers who have just been told the next model must serve EU a
 ## Watch the talk
 
 [Governing Data Sovereignty in Distributed Multi-Cloud Machine Learning Systems](https://www.conf42.com/Machine_Learning_2026_Sapna_Pillai_search_semantic_retrieval) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ SME founders and consultants deciding whether connected products can earn their 
 ## Watch the talk
 
 [The Future of IoT and CRM Integration: Enabling Proactive Customer Service for SMEs](https://www.conf42.com/Internet_of_Things_IoT_2024_Elena_Budnik_crm_service) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -50,3 +50,5 @@ Data and platform engineers at payers, ACOs or health systems moving into value-
 ## Watch the talk
 
 [Overcoming Key Challenges in Value-Based Care through Cloud Solutions](https://www.conf42.com/Machine_Learning_2025_Bandanawaz_Mulla_value_based_care) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

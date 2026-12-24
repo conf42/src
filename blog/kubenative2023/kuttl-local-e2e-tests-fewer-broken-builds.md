@@ -49,3 +49,5 @@ Teams shipping Helm charts or operators whose PRs keep failing in CI on things a
 ## Watch the talk
 
 [Who broke the build? — Using Kuttl to improve E2E testing and release faster](https://www.conf42.com/Kube_Native_2023_Ram_Mohan_Rao_Chukka_kuttl_improve_e2e_testing) at Conf42 Kube Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ People early in an SRE, ops or incident management career, or anyone choosing be
 ## Watch the talk
 
 [Mastering Automation and Monitoring for Optimized IT Operations](https://www.conf42.com/Golang_2025_Jugnu_Misal_automation_monitoring_operations) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

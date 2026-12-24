@@ -54,3 +54,5 @@ Product owners and CX teams in banking or retail who already run sentiment analy
 ## Watch the talk
 
 [From Data to Decisions: Bridging AI and IoT for Smarter System](https://www.conf42.com/Internet_of_Things_IoT_2024_Natalia_Drazhnik_sata_decisions_smarter_system) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Developers with a side-project graveyard, and anyone who thinks the infrastructu
 ## Watch the talk
 
 [How I built a serverless first SaaS startup in 30 days](https://www.conf42.com/Cloud_Native_2023_Sam_Williams_serverless_first_saas_startup_in_30_days) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -60,3 +60,5 @@ Security and platform leads planning a first game day, and anyone whose incident
 ## Watch the talk
 
 [Red Teaming AWS: Practice What You Preach](https://www.conf42.com/DevSecOps_2022_Josh_Armitage_red_teaming_aws_practice_preach) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

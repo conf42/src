@@ -49,3 +49,5 @@ Anyone wiring an LLM client into a production API, especially Go teams. It is on
 ## Watch the talk
 
 [Building an MCP Server in Go for a Real B2B Workflow](https://www.conf42.com/Golang_2026_Shadi_Elyafi_mcp_b2b_workflow) at Conf42 Golang 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

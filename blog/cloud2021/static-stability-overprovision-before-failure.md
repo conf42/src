@@ -51,3 +51,5 @@ Architects running multi-AZ workloads who have never written down what happens i
 ## Watch the talk
 
 [Static stability using availability zones](https://www.conf42.com/Cloud_Native_2021_Eduardo_Janicas_stability_availability) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

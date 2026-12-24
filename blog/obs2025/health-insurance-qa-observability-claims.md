@@ -51,3 +51,5 @@ QA leads and test architects in healthcare or any regulated domain who want to m
 ## Watch the talk
 
 [Observability-Driven Quality Assurance for Health Insurance Platforms](https://www.conf42.com/Observability_2025_Subash_Lekshmi_Velayudhan_insurance_platforms_quality) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

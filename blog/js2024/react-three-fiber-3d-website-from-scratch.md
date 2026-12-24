@@ -53,3 +53,5 @@ React developers who want a first 3D scene on a page, and anyone who bounced off
 ## Watch the talk
 
 [3D-fying Your Website Using R3F](https://www.conf42.com/JavaScript_2024_Alok_Kumar_5_3dwebsite_r3f_webdevelopment) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

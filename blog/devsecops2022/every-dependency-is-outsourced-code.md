@@ -64,3 +64,5 @@ In the talk, Ixchel shows JFrog Artifactory as the repository for whatever packa
 ## Watch the talk
 
 [A journey of the thousand binaries](https://www.conf42.com/DevSecOps_2022_Ixchel_Ruiz_journey_thousand_binaries) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

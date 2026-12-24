@@ -65,3 +65,5 @@ Lumigo connects metrics, traces and logs from serverless and cloud native enviro
 ## Watch the talk
 
 [Monitoring Kubernetes VS Serverless-based applications](https://www.conf42.com/Cloud_Native_2021_Erez_Berkner_monitoring_kubernetes_serverless_based_applications) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -59,3 +59,5 @@ Teams that have SLOs on a dashboard but still page on CPU. Experienced SLO pract
 ## Watch the talk
 
 [Alerting on SLOs and Error Budget Policies](https://www.conf42.com/Site_Reliability_Engineering_2022_Ricardo_Castro_alerting_slos_error_budget_policies) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

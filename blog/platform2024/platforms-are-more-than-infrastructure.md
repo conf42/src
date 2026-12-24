@@ -55,3 +55,5 @@ Platform teams whose roadmap is all clusters and pipelines, and data or API team
 ## Watch the talk
 
 [Platform Engineering Untold Truths: Is It Just an Infrastructure Matter?](https://www.conf42.com/Platform_Engineering_2024_Graziano_Casto_infrastructure_engineering_truths) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Developers starting work for a utility, or building dashboards and customer apps
 ## Watch the talk
 
 [AI and Human Expertise: Transforming Utility Operations with JavaScript-Driven Innovations](https://www.conf42.com/JavaScript_2024_Rajesh_Kolli_53_ai_utilityoperations) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

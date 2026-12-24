@@ -51,3 +51,5 @@ Data engineers and architects being asked to do a data mesh, and developers who 
 ## Watch the talk
 
 [What is a Data mesh for god's sake !?](https://www.conf42.com/Cloud_Native_2023_Ismael_Hommani_CharlesAlban_Benezech_data_mesh) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

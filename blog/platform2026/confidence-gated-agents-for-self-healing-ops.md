@@ -47,3 +47,5 @@ IT operations and internal platform leaders sketching an AIOps roadmap who want 
 ## Watch the talk
 
 [Designing a Self-Healing Ops Platform: Telemetry, RAG, and Confidence-Gated AI Agents](https://www.conf42.com/Platform_Engineering_2026_Madhu_Chenna_healing_rag_telemetry) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

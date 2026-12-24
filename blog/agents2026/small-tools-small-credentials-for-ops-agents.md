@@ -49,3 +49,5 @@ Platform and DevOps engineers wiring agents into AWS, Azure or GCP. His rollout 
 ## Watch the talk
 
 [Don't Give the Agent a Shell: Tool and Identity Boundaries for AI Agents in Cloud Operations](https://www.conf42.com/AI_Agents_2026_Ahmed_Tariq_identity_permissions_cloud) at Conf42 AI Agents 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

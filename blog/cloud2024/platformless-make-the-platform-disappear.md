@@ -56,3 +56,5 @@ CTOs, architects and platform leads who suspect their platform team has become t
 ## Watch the talk
 
 [Embracing Platformless: A Revolutionary Approach to Enterprise Software Engineering](https://www.conf42.com/Cloud_Native_2024_Asanka_Abeysinghe_embracing_platformless_engineering) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Engineers at companies with a pile of operational data and no data science team,
 ## Watch the talk
 
 [Don't Waste Data](https://www.conf42.com/Machine_Learning_2022_Aditi_Ramaswamy_Anisha_Biswaray_dont_waste_data) at Conf42 Machine Learning 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

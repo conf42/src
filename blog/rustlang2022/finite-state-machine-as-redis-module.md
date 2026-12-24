@@ -56,3 +56,5 @@ Rust developers who use Redis and have wondered what server-side logic would loo
 ## Watch the talk
 
 [Extending Redis with Rust](https://www.conf42.com/Rustlang_2022_Brian_SamBodden_extending_redis) at Conf42 Rustlang 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

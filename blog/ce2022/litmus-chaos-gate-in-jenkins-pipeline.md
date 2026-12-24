@@ -55,3 +55,5 @@ Teams already on Kubernetes and Jenkins who want a concrete template for chaos a
 ## Watch the talk
 
 [Chaos Engineering alongside Litmus and Jenkins](https://www.conf42.com/Chaos_Engineering_2022_Akram_Riahi_chaos_engineering_alongside_litmus_and_jenkins) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

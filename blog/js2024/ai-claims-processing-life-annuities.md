@@ -58,3 +58,5 @@ Engineers and architects new to insurance who need the vocabulary and a sense of
 ## Watch the talk
 
 [Leveraging AI and ML with JavaScript: Transforming Claims Processing and Consumer Insights in Life and Annuities](https://www.conf42.com/JavaScript_2024_Praveen_Kumar_50_ai_claimsprocessing) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

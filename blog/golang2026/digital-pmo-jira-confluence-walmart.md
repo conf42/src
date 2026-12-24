@@ -48,3 +48,5 @@ TPMs, PMO leads and engineering managers running multi-team portfolios on Jira a
 ## Watch the talk
 
 [Digital PMOs in Retail with Jira and Confluence: Governance Through Transparency](https://www.conf42.com/Golang_2026_George_Job_digital_pmos_retail) at Conf42 Golang 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

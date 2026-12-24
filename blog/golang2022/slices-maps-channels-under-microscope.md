@@ -47,3 +47,5 @@ Go developers who want a mental model of the runtime that holds up under debuggi
 ## Watch the talk
 
 [Dissecting Slices, Maps and Channels in Go](https://www.conf42.com/Golang_2022_Jesus_Espino_dissecting_slices_maps_channels) at Conf42 Golang 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

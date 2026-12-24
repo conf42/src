@@ -52,3 +52,5 @@ Python engineers chasing CPU in production, and anyone who has stared at a py-sp
 ## Watch the talk
 
 [Low Overhead Python Application Profiling using eBPF](https://www.conf42.com/Python_2022_Yonatan_Goldschmidt_low_overhead_application_profiling_using_ebpf) at Conf42 Python 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

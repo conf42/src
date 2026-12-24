@@ -49,3 +49,5 @@ Anyone with a mature Step Functions or Lambda workflow that silently encodes one
 ## Watch the talk
 
 [My Step Functions DAG Was a Lie: Going Agentic on 8,000 Photos](https://www.conf42.com/AI_Agents_2026_Dmytro_Hlotenko_serverless_photos_aws) at Conf42 AI Agents 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

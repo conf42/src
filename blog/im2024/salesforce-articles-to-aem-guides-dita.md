@@ -48,3 +48,5 @@ Teams moving a knowledge base off Salesforce, technical writers evaluating a CCM
 ## Watch the talk
 
 [Data-Driven Incident Management: Streamlining Content Migration from Salesforce to AEM Guides](https://www.conf42.com/Incident_Management_2024_Bhanu_Gogula_11_data_salesforce_aem) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

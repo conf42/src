@@ -56,3 +56,5 @@ Go developers who want speech-to-text in their stack without a per-minute API bi
 ## Watch the talk
 
 [Whispering into the Future: Reinventing Speech-to-Text Transcriptions with Go and Whisper](https://www.conf42.com/Golang_2023_Pratim_Bhosale_speechtotext_transcriptions_whisper) at Conf42 Golang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

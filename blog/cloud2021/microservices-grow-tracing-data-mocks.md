@@ -59,3 +59,5 @@ Aspecto builds tooling on OpenTelemetry data to help developers understand and w
 ## Watch the talk
 
 [Hundreds of Microservices without breaking your APIs](https://www.conf42.com/Cloud_Native_2021_Michael_Haberman_microservice_apis) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

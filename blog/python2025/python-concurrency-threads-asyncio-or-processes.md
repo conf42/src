@@ -52,3 +52,5 @@ Python developers early in their concurrency journey, and anyone onboarding juni
 ## Watch the talk
 
 [Three Python Concurrency Patterns: Choosing the Right One](https://www.conf42.com/Python_2025_Iyanuoluwa_Ajao_python_concurrency_patterns) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

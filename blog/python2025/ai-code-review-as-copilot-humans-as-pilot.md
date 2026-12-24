@@ -50,3 +50,5 @@ Developers and maintainers about to add an AI reviewer to their repositories, an
 ## Watch the talk
 
 [Not Just Syntax: How AI is Changing Code Review](https://www.conf42.com/Python_2025_Shubham_Singh_ai_code_review) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

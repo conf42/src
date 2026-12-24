@@ -50,3 +50,5 @@ SAP consultants and IT teams in oil and gas midstream, and engineers building th
 ## Watch the talk
 
 [Transforming Bulk Oil and Gas Logistics with IoT: Leveraging IS OIL TSW for Digital Innovation and Operational Efficiency](https://www.conf42.com/Internet_of_Things_IoT_2024_Rajesh_Guggilla_oil_logistics) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

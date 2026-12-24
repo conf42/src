@@ -57,3 +57,5 @@ PagerDuty runs incident response and on-call alerting, the piece that pages a hu
 ## Watch the talk
 
 [Reducing Trauma in Production with SLOs and Chaos Engineering](https://www.conf42.com/Site_Reliability_Engineering_2021_Julie_Gunderson_Mandi_Walls_trauma_production_SLOs_chaos_engineeri) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

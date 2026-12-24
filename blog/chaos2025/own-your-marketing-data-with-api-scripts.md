@@ -47,3 +47,5 @@ Data engineers and analysts at nonprofits and small organisations paying for soc
 ## Watch the talk
 
 [Revolutionizing Nonprofit Marketing Analytics with a Unified API Ecosystem for Real-Time Insights](https://www.conf42.com/Chaos_Engineering_2025_Rao_Marapatla_analytics_marketing_insights) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

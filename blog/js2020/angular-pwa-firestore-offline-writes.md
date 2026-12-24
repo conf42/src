@@ -59,3 +59,5 @@ Francesco works as a software engineer and consultant at Trivadis, a consultancy
 ## Watch the talk
 
 [Offline web apps don't exist anymore!](https://www.conf42.com/JavaScript_2020_Francesco_Leardini_offline_web_apps) at Conf42 JavaScript 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -44,3 +44,5 @@ Data and BI teams in government or regulated organisations who are being asked t
 ## Watch the talk
 
 [Transforming Public Sector Observability: Leveraging AI and Business Intelligence for Enhanced Data Visibility](https://www.conf42.com/Observability_2025_Indraneel_Madabhushini_public_visibility_intelligence) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -57,3 +57,5 @@ Engineers running high-fanout read paths in Go or any runtime where serialisatio
 ## Watch the talk
 
 [Designing a Read-Intensive Architecture for Information Systems with High Data Throughput](https://www.conf42.com/DevOps_2026_Ivan_Sinitsin_architecture_throughput_databases) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

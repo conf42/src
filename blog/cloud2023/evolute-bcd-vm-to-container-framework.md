@@ -59,3 +59,5 @@ Teams staring at a backlog of VMs to move into containers, and anyone wanting a 
 ## Watch the talk
 
 [AI-Based Containerization: A Framework For Cloud Portability](https://www.conf42.com/Cloud_Native_2023_Kristopher_Francisco_auto_containerization_cloud_portability) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

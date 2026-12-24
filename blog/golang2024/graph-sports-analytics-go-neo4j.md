@@ -53,3 +53,5 @@ Go developers who want a first look at graph modelling with Neo4j, and anyone wh
 ## Watch the talk
 
 [Graph your Game with Go: Strategic playbooks unveiled](https://www.conf42.com/Golang_2024_Rangarajan_Lakshminarayanachar_strategic_playbooks_mapped_lacrosse) at Conf42 Golang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

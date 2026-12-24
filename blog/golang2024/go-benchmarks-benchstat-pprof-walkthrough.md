@@ -56,3 +56,5 @@ Go developers who know `go test` but have never compared benchmarks properly or 
 ## Watch the talk
 
 [Go Performance Unleashed - Memory Model, Profiling and Optimization for your Go apps](https://www.conf42.com/Golang_2024_Marco_Marino_performance_memory_optimization) at Conf42 Golang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -50,3 +50,5 @@ Engineering managers building on-call culture, especially for remote teams, and 
 ## Watch the talk
 
 [Games We Play to Improve on Incident Response](https://www.conf42.com/Site_Reliability_Engineering_2021_Austin_King_games_improve_incident_response) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ EKS operators still on Cluster Autoscaler, and anyone sizing GPU or mixed-archit
 ## Watch the talk
 
 [Harness the power of Karpenter to scale, optimize & upgrade Kubernetes](https://www.conf42.com/Kube_Native_2024_Chakkree_Tipsupa_karpenter_kubernetes_scaling) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

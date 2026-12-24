@@ -43,3 +43,5 @@ Newcomers to observability, students and cloud architects who want the reasoning
 ## Watch the talk
 
 [Beyond Dashboards: Building Observability into Modern Cloud Architectures](https://www.conf42.com/Observability_2026_Emmanuela_Opurum_cloudnative_architecture_tracing) at Conf42 Observability 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

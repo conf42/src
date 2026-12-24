@@ -57,3 +57,5 @@ Anyone running time series or IoT data who also feeds a data lake or ML pipeline
 ## Watch the talk
 
 [Beyond Traditional Databases: Introducing the Type III Architecture](https://www.conf42.com/Internet_of_Things_IoT_2024_Javier_Ramirez_database_architecture_traditional) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

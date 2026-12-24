@@ -49,3 +49,5 @@ Anyone about to move a relational workload to Aurora Serverless, DSQL or DynamoD
 ## Watch the talk
 
 [Five Hard Lessons from Five Years of So-Called Serverless Databases](https://www.conf42.com/Database_DevOps_2026_Renato_Losio_mistakes_lessons_scaling) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

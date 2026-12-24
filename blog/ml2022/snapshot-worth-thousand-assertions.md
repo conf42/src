@@ -55,3 +55,5 @@ Test automation engineers drowning in locator maintenance, and front-end teams w
 ## Watch the talk
 
 [How Visual AI Makes Testing a Breeze](https://www.conf42.com/Machine_Learning_2022_Andrew_Knight_visual_ai_testing) at Conf42 Machine Learning 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

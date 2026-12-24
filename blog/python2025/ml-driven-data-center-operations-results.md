@@ -53,3 +53,5 @@ Infrastructure and facilities engineers who need a quick inventory of ML use cas
 ## Watch the talk
 
 [AI in Data Centers: Achieving 47% Failure Reduction and 31% Efficiency Gains Through ML-Driven Operations](https://www.conf42.com/Python_2025_Ashok_Jonnalagadda_ai_datacenters_operations) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

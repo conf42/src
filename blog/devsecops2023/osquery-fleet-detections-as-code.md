@@ -45,3 +45,5 @@ Security engineers who still manage detections by clicking around a console, and
 ## Watch the talk
 
 [Securing the endpoint with open software](https://www.conf42.com/DevSecOps_2023_Zach_Wasserman_securing_endpoint_open_software) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

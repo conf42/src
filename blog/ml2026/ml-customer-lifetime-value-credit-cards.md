@@ -51,3 +51,5 @@ Data scientists and engineers in lending, cards or any subscription business whe
 ## Watch the talk
 
 [Maximizing Credit Card Profitability with Machine Learning–Driven CLV](https://www.conf42.com/Machine_Learning_2026_Avaneendra_Kanaparti_experimentation_abtesting_optimization) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

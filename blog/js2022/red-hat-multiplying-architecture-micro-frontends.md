@@ -56,3 +56,5 @@ Front-end architects weighing micro-frontends, and anyone who needs one UI to sh
 ## Watch the talk
 
 [Platform freedom with Micro-frontends](https://www.conf42.com/JavaScript_2022_Saravana_Balaji_Srinivasan_platform_freedom_microfrontends) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

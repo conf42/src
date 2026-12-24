@@ -55,3 +55,5 @@ Platform product owners asked to prove the golden path works, and SREs who want 
 ## Watch the talk
 
 [Platform SLOs Beyond Uptime: Measuring the Journey from Request to Value](https://www.conf42.com/Platform_Engineering_2026_Amith_Reddy_Ravuru_slos_uptime_journey) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

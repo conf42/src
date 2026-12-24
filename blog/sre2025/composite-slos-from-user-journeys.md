@@ -47,3 +47,5 @@ SREs and platform leads whose SLOs exist on paper but don't drive decisions, and
 ## Watch the talk
 
 [Reliability Excellence with SLO Management Products](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Siddharth_Joshi_reliability_excellence_slo) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

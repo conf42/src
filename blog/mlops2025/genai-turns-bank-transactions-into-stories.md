@@ -51,3 +51,5 @@ Product engineers and ML teams in banking thinking about customer-facing generat
 ## Watch the talk
 
 [Generative AI in Fintech: From Transactional Data to Personalized Financial Experiences](https://www.conf42.com/MLOps_2025_Pushpalika_Chatterjee_generative_ai_fintech) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

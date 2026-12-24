@@ -51,3 +51,5 @@ Early and mid-career engineers who want a framework for why performance work kee
 ## Watch the talk
 
 [Optimizing IT Performance in Complex Systems: The Role of AI and Prompt Engineering](https://www.conf42.com/Prompt_Engineering_2024_Ravitej_Veeramachaneni_performance_ai_it) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -52,3 +52,5 @@ Platform and security engineers setting up policy-as-code for Terraform or Bicep
 ## Watch the talk
 
 [Enhancing Cloud Security with IaC and AI-Driven Threat Detection: A Golang Perspective](https://www.conf42.com/Golang_2025_Santosh_Bompally_security_iac_threat) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

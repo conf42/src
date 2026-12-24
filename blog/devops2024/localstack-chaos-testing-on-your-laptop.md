@@ -51,3 +51,5 @@ Developers building on AWS who have never chaos tested because staging is too ex
 ## Watch the talk
 
 [Shift Left Cloud Chaos Testing on Your Local Machine!](https://www.conf42.com/DevOps_2024_Harsh_Mishra_shift_left_chaos_testing) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

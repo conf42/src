@@ -74,3 +74,5 @@ SmartBear builds API and testing tools, including PactFlow for contract testing 
 ## Watch the talk
 
 [Let's Make a Pact - Don't Break my API!](https://www.conf42.com/DevOps_2023_Frank_Kilcommins_dont_break_my_api) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

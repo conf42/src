@@ -59,3 +59,5 @@ Developers and platform engineers running JVM microservices on Kubernetes who ha
 ## Watch the talk
 
 [Don't Trust anyone... Secure your Microservices with ZeroTrust approach](https://www.conf42.com/Kube_Native_2023_Jonathan_Vila_secure_microservices_zerotrust_approach) at Conf42 Kube Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

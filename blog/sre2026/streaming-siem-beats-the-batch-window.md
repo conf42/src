@@ -54,3 +54,5 @@ Engineers building or operating security analytics pipelines, and anyone running
 ## Watch the talk
 
 [Compute-Sharded Stream Processing for Petabyte-Scale Real-Time Cybersecurity Analytics](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Abhishek_Suman_compute_sharded_stream) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

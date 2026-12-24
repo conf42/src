@@ -55,3 +55,5 @@ Architects and platform teams building IoT for healthcare or any regulated equip
 ## Watch the talk
 
 [Secure IoT Edge Architecture: Predictive Maintenance for Medical Diagnostic Systems](https://www.conf42.com/Internet_of_Things_IoT_2025_Ramakrishna_Ambati_maintenance_predictive_medical) at Conf42 Internet of Things (IoT) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Network teams who want to borrow DevOps practice without a big-bang rewrite, and
 ## Watch the talk
 
 [Infrastructure as Code for Enterprise Networks: Automating SD-WAN and Zero Trust](https://www.conf42.com/DevOps_2026_Imran_Abdul_sdwan_networking_automation) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

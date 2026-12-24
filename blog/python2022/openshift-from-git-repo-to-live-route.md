@@ -49,3 +49,5 @@ Python developers new to containers who want the words (pod, namespace, route, b
 ## Watch the talk
 
 [Deploying a simple Python app to Kubernetes/OpenShift](https://www.conf42.com/Python_2022_JJ_Asghar_deploying_simple_app_kubernetes_openshift) at Conf42 Python 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

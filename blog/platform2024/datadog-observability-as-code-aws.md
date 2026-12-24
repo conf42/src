@@ -54,3 +54,5 @@ Platform and SRE teams running Datadog on AWS with many application teams, espec
 ## Watch the talk
 
 [AWS Observability as Code: Leveraging Datadog for Advanced Platform Engineering](https://www.conf42.com/Platform_Engineering_2024_Indika_Wimalasuriya_aws_observability_datadog) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

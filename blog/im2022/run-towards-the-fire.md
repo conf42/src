@@ -48,3 +48,5 @@ Related talks: [Vanessa Huerta Granda on sharing incident findings effectively](
 ## Watch the talk
 
 [Using incidents to level-up your teams](https://www.conf42.com/Incident_Management_2022_Lisa_Karlin_Curtis_incidents_levelup_your_teams) at Conf42 Incident Management 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

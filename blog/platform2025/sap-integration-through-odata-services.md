@@ -52,3 +52,5 @@ Integration architects and platform engineers who own the boundary between SAP a
 ## Watch the talk
 
 [Platform-First SAP Integration: Orchestrating Enterprise Data Pipelines with Cloud-Native Automation](https://www.conf42.com/Platform_Engineering_2025_Venkateswaran_Petchiappan_orchestrating_sap_pipelines) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

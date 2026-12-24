@@ -49,3 +49,5 @@ Engineering managers trying to bring in postmortems against pushback, and anyone
 ## Watch the talk
 
 [Creating a learning culture](https://www.conf42.com/Chaos_Engineering_2021_Amir_Shaked_learning_culture) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

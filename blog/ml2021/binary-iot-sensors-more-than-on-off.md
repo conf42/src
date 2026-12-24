@@ -65,3 +65,5 @@ Data scientists handed IoT or smart-home data for the first time, and engineers 
 ## Watch the talk
 
 [Feature Engineering Techniques for Binary IoT Sensors](https://www.conf42.com/Machine_Learning_2021_Nidal_Albeiruti_Feature_Engineering_Techniques_Binary_IoT_Sensors) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

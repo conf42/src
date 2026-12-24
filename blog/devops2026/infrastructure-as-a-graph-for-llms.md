@@ -61,3 +61,5 @@ Platform and DevOps engineers evaluating AI assistants for infrastructure work, 
 ## Watch the talk
 
 [Context Engineering for DevOps: Turning Your Infrastructure into a Reasoning Graph](https://www.conf42.com/DevOps_2026_Roxane_Fischer_context_reasoning_infrastructure) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

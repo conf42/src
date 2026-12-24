@@ -55,3 +55,5 @@ Data engineers and analytics leads being asked to put a chat box on the warehous
 ## Watch the talk
 
 [Prompt Engineering for Data Engineering Unlocking Natural Language Access to Cloud Data](https://www.conf42.com/Prompt_Engineering_2025_Jimish_Kadakia_data_cloud_access) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

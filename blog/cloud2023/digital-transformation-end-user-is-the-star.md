@@ -55,3 +55,5 @@ Keyhole Software is the consultancy where Zach Gardner works as Chief Architect,
 ## Watch the talk
 
 [4 Reasons why a "Digital Transformation" Fails, and How to Succeed](https://www.conf42.com/Cloud_Native_2023_Zach_Gardner_digital_transformation_fails__how_to_succeed) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

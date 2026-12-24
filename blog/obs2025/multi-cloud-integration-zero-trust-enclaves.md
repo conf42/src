@@ -45,3 +45,5 @@ Architects drawing the first diagram of a multi-cloud integration strategy and w
 ## Watch the talk
 
 [Next-Gen Cloud: Enabling Secure and Seamless Cross-Platform Integration for Enterprise Transformation](https://www.conf42.com/Observability_2025_Naga_Swetha_Kattula_integration_platforms_secure) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

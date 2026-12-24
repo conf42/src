@@ -58,3 +58,5 @@ In the talk Cristina shows two Cortex features: the service catalog, as one plac
 ## Watch the talk
 
 [Is your team any good? 4 key metrics for measuring your team's performance](https://www.conf42.com/Site_Reliability_Engineering_2022_Cristina_Buenahora_4_key_metrics_team_performance) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

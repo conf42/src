@@ -58,3 +58,5 @@ Teams that have just been asked by finance for a cost breakdown they cannot prod
 ## Watch the talk
 
 [Tag! You're it!](https://www.conf42.com/Cloud_Native_2022_Tim_Davis_tag) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

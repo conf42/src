@@ -47,3 +47,5 @@ Product engineers, designers and accessibility advocates who need data to argue 
 ## Watch the talk
 
 [Ensuring Sustainable Digital Inclusion for Elderly Users](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Rinku_Mohan_ensuring_sustainable_digital) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

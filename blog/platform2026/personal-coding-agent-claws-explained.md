@@ -49,3 +49,5 @@ Developers curious about always-on agents who want a fast map of the space, and 
 ## Watch the talk
 
 [Beyond the Claw: Building Your Personal Coding Agent](https://www.conf42.com/Platform_Engineering_2026_Erik_Hanchett_coding_agent_claw) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

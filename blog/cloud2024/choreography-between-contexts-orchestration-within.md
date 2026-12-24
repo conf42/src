@@ -51,3 +51,5 @@ Developers new to EDA on AWS who want the service map and the DDD vocabulary in 
 ## Watch the talk
 
 [Event-Driven Architectures: Orchestrating Cloud Native Workflows](https://www.conf42.com/Cloud_Native_2024_Md_Mostafa_Al_Mahmud_eventdriven_architectures_orchestrating) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

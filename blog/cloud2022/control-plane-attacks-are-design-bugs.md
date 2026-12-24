@@ -54,3 +54,5 @@ Cloud security and platform teams who keep getting asked to fix misconfiguration
 ## Watch the talk
 
 [Understanding Cloud Control Plane Compromise Attacks](https://www.conf42.com/Cloud_Native_2022_Josh_Stella_cloud_control_plane_compromise_attacks) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

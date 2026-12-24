@@ -45,3 +45,5 @@ Data platform engineers planning a lakehouse, and leads who need the vocabulary 
 ## Watch the talk
 
 [Bring your DataOps to the Data Lakehouse: What are the benefits and how to navigate the common challenges](https://www.conf42.com/DevOps_2025_Jorge_LoaicigaRodriguez_dataops_lakehouse_challenges) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

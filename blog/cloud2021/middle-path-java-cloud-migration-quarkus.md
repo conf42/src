@@ -57,3 +57,5 @@ Hazelcast makes the in-memory data grid used as the demo's store, and Jet, its i
 ## Watch the talk
 
 [Pragmatic App Migration to the Cloud: Quarkus, Kotlin, Hazelcast and GraalVM in action](https://www.conf42.com/Cloud_Native_2021_Nicolas_Frankel_app_migration_cloud_quarkus_kotlin_hazelcast_graalvm) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

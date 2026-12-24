@@ -49,3 +49,5 @@ Platform teams who support ERP and warehouse systems, and supply chain engineers
 ## Watch the talk
 
 [SRE for Supply Chain: Building Reliable Human-AI Warehouse Operations at Scale](https://www.conf42.com/DevOps_2026_Vishnu_Prasad_supplychain_reliability_warehouses) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

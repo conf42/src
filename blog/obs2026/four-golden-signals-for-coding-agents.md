@@ -43,3 +43,5 @@ Platform and developer-experience teams paying for coding agents, and SREs who w
 ## Watch the talk
 
 [Beyond Token Counts: Observability for AI Coding-Agent Trajectories](https://www.conf42.com/Observability_2026_Elliot_Gardiner_agents_codegeneration_tracing) at Conf42 Observability 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

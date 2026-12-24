@@ -51,3 +51,5 @@ Data scientists and BI engineers in healthcare analytics, especially anyone buil
 ## Watch the talk
 
 [Transforming Population Health with Predictive BI, Risk Stratification & Geospatial Insights](https://www.conf42.com/Machine_Learning_2025_Satya_Manesh_Veerapaneni_predictive_bi_health) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

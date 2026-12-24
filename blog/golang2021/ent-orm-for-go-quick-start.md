@@ -50,3 +50,5 @@ Go developers who have not picked a data layer yet, or who have only seen ORMs i
 ## Watch the talk
 
 [Ent: Making Data Easy in Go](https://www.conf42.com/Golang_2021_Dmitry_Vinnik_ent_making_data_easy) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ Platform teams building a paved road who want a concrete starting point for defa
 ## Watch the talk
 
 [Observability strategies to not overload engineering teams](https://www.conf42.com/Platform_Engineering_2023_Nicolas_Takashi_observability_strategies_to_not_overload_engineering_teams) at Conf42 Platform Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

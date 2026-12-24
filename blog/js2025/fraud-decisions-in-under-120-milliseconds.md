@@ -54,3 +54,5 @@ JavaScript developers who are about to own a real-time feature and need a map of
 ## Watch the talk
 
 [Real-Time Data Systems: Engineering for Speed, Scale, and Resilience](https://www.conf42.com/JavaScript_2025_Lakshmi_Bhargavi_Mullapudi_real_time_engineering) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

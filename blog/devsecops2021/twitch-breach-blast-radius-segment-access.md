@@ -64,3 +64,5 @@ Fugue is the cloud security software company Josh Stella co-founded; it publishe
 ## Watch the talk
 
 [Minimizing the Blast Radius of a Cloud Breach](https://www.conf42.com/DevSecOps_2021_Josh_Stella_Minimizing_the_Blast_Radius_of_a_Cloud_Breach) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

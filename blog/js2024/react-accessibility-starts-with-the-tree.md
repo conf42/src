@@ -55,3 +55,5 @@ Frontend developers who know accessibility matters but have never opened the acc
 ## Watch the talk
 
 [React Accessibility Essentials For Frontend Developers](https://www.conf42.com/JavaScript_2024_Raihan_Nismara_52_react_accessibility_frontend) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

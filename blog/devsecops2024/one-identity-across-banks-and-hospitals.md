@@ -61,3 +61,5 @@ Identity and security engineers who want a compact model of cross-organisation f
 ## Watch the talk
 
 [Identity Federation: Enhancing Digital Security and Efficiency Through Single Sign-On in DevSecOps](https://www.conf42.com/DevSecOps_2024_Mahesh_Vankayala_identity_federation_security) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

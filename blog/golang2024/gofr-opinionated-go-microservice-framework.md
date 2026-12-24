@@ -47,3 +47,5 @@ Teams starting several Go microservices who want them to look and behave the sam
 ## Watch the talk
 
 [Revolutionize Go Microservices with GoFr: Build Efficient, Scalable, and Observable Applications](https://www.conf42.com/Golang_2024_Aryan_Mehrotra_revolutionize_gofr_observable) at Conf42 Golang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

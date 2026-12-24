@@ -49,3 +49,5 @@ SREs and platform engineers who own Kubernetes networking and are tired of recon
 ## Watch the talk
 
 [Network X-Ray Vision: Harnessing eBPF for Cloud-Native Observability Superpowers](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sai_KR_Pentaparthi_xray_ebpf_o11y) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

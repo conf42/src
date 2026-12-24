@@ -53,3 +53,5 @@ Cloud and backend engineers who own transactional or bulk email on AWS, and anyo
 ## Watch the talk
 
 [Netrunner's Guide to AWS SES: Hacking Communication Barriers](https://www.conf42.com/Cloud_Native_2025_Dmytro_Hlotenko_aws_communications_integration) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

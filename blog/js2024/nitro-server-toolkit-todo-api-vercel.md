@@ -49,3 +49,5 @@ JavaScript developers who want a backend that deploys to more than one host with
 ## Watch the talk
 
 [Supercharging Server side Javascript with NitroJS](https://www.conf42.com/JavaScript_2024_Iniubong_Obonguko_27_serversidejavascript_nitrojs_supercharging) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

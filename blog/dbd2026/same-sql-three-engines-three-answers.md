@@ -57,3 +57,5 @@ Data platform engineers running more than one query engine, and anyone planning 
 ## Watch the talk
 
 [Operationalizing Semantic Consistency: A DevOps Framework for Reliable Cross-Engine Analytics](https://www.conf42.com/Database_DevOps_2026_Muthupalaniappan_Ramanathan_queries_monitoring_sql) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

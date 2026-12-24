@@ -61,3 +61,5 @@ Data and platform engineers choosing a batch orchestrator on Kubernetes, and any
 ## Watch the talk
 
 [Building Scalable Data Pipelines With Argo Workflows](https://www.conf42.com/Kube_Native_2022_David_Joyce_scalable_data_pipelines_argo_workflows) at Conf42 Kube Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

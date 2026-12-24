@@ -51,3 +51,5 @@ Engineers and analysts new to industrial or operations ML who want the big pictu
 ## Watch the talk
 
 [Machine Learning as the Intelligence Layer for Adaptive, Self-Optimizing Systems](https://www.conf42.com/Machine_Learning_2026_Aditi_Namdeo_intelligence_optimizing_adaptive) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

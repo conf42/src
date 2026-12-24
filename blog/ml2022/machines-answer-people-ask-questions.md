@@ -51,3 +51,5 @@ Globant describes itself as a digitally native company; Jesus works in its Data 
 ## Watch the talk
 
 [Machine learning won't put you out of a job (but it will change yours)](https://www.conf42.com/Machine_Learning_2022_Jesus_Saldana_Gonzalez_machine_learning_out_of_job) at Conf42 Machine Learning 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

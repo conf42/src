@@ -47,3 +47,5 @@ Data engineers and architects at payers, providers or insurance tech firms scopi
 ## Watch the talk
 
 [GenAI in Healthcare Claims: Accelerating Processing and Detecting Fraud](https://www.conf42.com/Kube_Native_2025_Amala_Umakanth_genai_healthcare_fraud) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Engineers running Istio who keep hitting partial writes across services, and any
 ## Watch the talk
 
 [Distributed Transactions in Service Mesh](https://www.conf42.com/Chaos_Engineering_2022_Alparslan_Avci_distributed_transactions_in_service_mesh) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

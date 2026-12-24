@@ -51,3 +51,5 @@ Go backend engineers with anything ranked, sorted or "top N" in a hot path, and 
 ## Watch the talk
 
 [Engineering High-Performance Real-Time Leaderboards: From O(N²) to O(log N)](https://www.conf42.com/Golang_2026_Ivan_Balashov_engineering_high_performance) at Conf42 Golang 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

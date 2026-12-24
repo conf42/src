@@ -57,3 +57,5 @@ Frontend and security engineers who own a CSP header, or are about to inherit on
 ## Watch the talk
 
 [CSP is broken, let’s fix it](https://www.conf42.com/JavaScript_2021_Amir_Shaked_CSP_broken) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

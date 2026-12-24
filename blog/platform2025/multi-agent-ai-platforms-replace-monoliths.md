@@ -49,3 +49,5 @@ Architects and platform leads sketching how an AI platform should be decomposed,
 ## Watch the talk
 
 [From Monoliths to Microminds: Building Resilient AI Platforms with Multi-Agentic Architecture](https://www.conf42.com/Platform_Engineering_2025_Sidhanta_Panigrahy_microminds_monoliths_multi) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

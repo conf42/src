@@ -51,3 +51,5 @@ Data engineers and analytics leads in healthcare or any regulated industry, and 
 ## Watch the talk
 
 [LLM-Audited EHR Pipelines: 87% Accuracy with 70% Fewer Resources](https://www.conf42.com/Kube_Native_2025_Manikesh_Iruku_ehr_pipelines_accuracy) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

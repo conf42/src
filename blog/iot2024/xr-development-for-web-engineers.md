@@ -56,3 +56,5 @@ Web, mobile and backend engineers considering a move into AR/VR, and technical l
 ## Watch the talk
 
 [Shaping Tomorrow: Designing Scalable AR-VR Solutions](https://www.conf42.com/Internet_of_Things_IoT_2024_Gunjan_Agarwal_ar_vr_scalable) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

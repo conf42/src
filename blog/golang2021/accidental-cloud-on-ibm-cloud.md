@@ -55,3 +55,5 @@ Developer relations and platform teams who provision environments for other peop
 ## Watch the talk
 
 [How we accidentally created a Cloud on our Cloud](https://www.conf42.com/Golang_2021_Mofizur_Rahman_cloud_cloud_native) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

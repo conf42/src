@@ -51,3 +51,5 @@ Developers who have only seen Kafka and want a quick feel for subject-based mess
 ## Watch the talk
 
 [NATS: The Cloud-Native Challenger to Kafka's Messaging Throne](https://www.conf42.com/Kube_Native_2024_Mohamed_Moussaoui_nats_cloudnative_kafka) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

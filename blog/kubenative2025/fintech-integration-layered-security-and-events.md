@@ -47,3 +47,5 @@ Backend and platform engineers building payment or banking integrations, and arc
 ## Watch the talk
 
 [Architecting Secure and Scalable Integration Platforms for FinTech](https://www.conf42.com/Kube_Native_2025_Satya_Purella_integration_fintech_platforms) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

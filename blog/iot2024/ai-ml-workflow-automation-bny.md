@@ -45,3 +45,5 @@ Engineers and managers who run rule-heavy back-office or support workflows and w
 ## Watch the talk
 
 [Transforming Workflow Automation: Leveraging AI and Machine Learning for Enhanced Efficiency and Intelligent Decision-Making](https://www.conf42.com/Internet_of_Things_IoT_2024_Kowsick_Venkatachalapathi_ai_ml_workflow) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

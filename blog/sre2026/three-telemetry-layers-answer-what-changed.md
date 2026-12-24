@@ -53,3 +53,5 @@ SREs whose incident response still starts with opening five dashboards, and plat
 ## Watch the talk
 
 [Correlation Over Collection: A Layered Observability Framework for SREs](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Khushboo_Nigam_correlation_over_collection) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

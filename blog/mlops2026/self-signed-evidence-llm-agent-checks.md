@@ -55,3 +55,5 @@ Engineers whose agents issue refunds, make bookings or move money, and anyone wh
 ## Watch the talk
 
 [Self-Signed Evidence: Why Your LLM Agent's Green Checks Prove Nothing](https://www.conf42.com/MLOps_2026_Danila_Redikultsev_evidence_agent_checks) at Conf42 MLOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -43,3 +43,5 @@ Go developers who want to see whether they can build LLM features without adding
 ## Watch the talk
 
 [Langchain with Golang](https://www.conf42.com/Golang_2024_Alexandre_Evangelista_de_Souza_langchain) at Conf42 Golang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

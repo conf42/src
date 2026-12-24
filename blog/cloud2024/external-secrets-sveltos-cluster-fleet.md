@@ -58,3 +58,5 @@ Platform engineers running more than a handful of clusters, especially with Clus
 ## Watch the talk
 
 [Scaling Secrets in Kubernetes: A Secure Multi-Cluster Approach](https://www.conf42.com/Cloud_Native_2024_Gianluca_Mardente_scaling_secrets_kubernetes) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

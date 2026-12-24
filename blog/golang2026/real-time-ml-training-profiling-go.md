@@ -49,3 +49,5 @@ ML platform engineers, MLOps teams paying for GPU clusters, and Go developers bu
 ## Watch the talk
 
 [Real-Time ML Training Profiling in Go: Cut Costs by 50%](https://www.conf42.com/Golang_2026_Amol_Lele_real_time_training) at Conf42 Golang 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

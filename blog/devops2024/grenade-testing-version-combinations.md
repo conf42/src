@@ -58,3 +58,5 @@ Platform teams running many clusters with in-house provisioning tools, and anyon
 ## Watch the talk
 
 [Automated ‘Grenade Testing’ for Platform Components](https://www.conf42.com/DevOps_2024_Jonathan_Mounty_automared_grenade_testing_platform) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

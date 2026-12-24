@@ -54,3 +54,5 @@ Engineers on AML, KYC or payments platforms, SREs fighting cross-system investig
 ## Watch the talk
 
 [Log-Centric Intelligence: Enabling Real-Time Compliance Observability with LLM-Ready Architectures](https://www.conf42.com/Large_Language_Models_LLMs_2026_Prem_Anand_observability_logging_compliance) at Conf42 Large Language Models (LLMs) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

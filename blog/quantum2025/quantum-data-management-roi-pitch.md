@@ -49,3 +49,5 @@ Data leaders being pitched quantum for the first time, and architects who want t
 ## Watch the talk
 
 [Quantum Computing's Impact on Enterprise Data: Achieving 198% ROI](https://www.conf42.com/Quantum_Computing_2025_Sampath_Kumar_Varanasi_quantum_enterprise_roi) at Conf42 Quantum Computing 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

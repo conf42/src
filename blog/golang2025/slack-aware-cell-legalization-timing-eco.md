@@ -48,3 +48,5 @@ Physical design and timing closure engineers on advanced nodes, especially anyon
 ## Watch the talk
 
 [Enhancing Timing Closure with Slack-Aware Post-Routing Cell Legalization in ECO](https://www.conf42.com/Golang_2025_Puneet_Gupta_timing_optimization_design) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

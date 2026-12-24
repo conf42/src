@@ -64,3 +64,5 @@ Fleet is the open-core osquery management server shown throughout the talk, with
 ## Watch the talk
 
 [Glitches in the Matrix, or Taming Agent Chaos](https://www.conf42.com/Chaos_Engineering_2022_Zach_Wasserman_glitches_in_the_matrix__or_taming_agent_chaos) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

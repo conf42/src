@@ -61,3 +61,5 @@ Softrams builds and operates software systems for US federal agency customers, a
 ## Watch the talk
 
 [0 to 60 on Day 1: The Promise of Software Factories](https://www.conf42.com/DevOps_2024_Murali_Mallina_060_on_day1) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

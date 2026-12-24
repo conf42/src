@@ -45,3 +45,5 @@ Teams whose QA stage is a weekly queue of surprises, and anyone arguing internal
 ## Watch the talk
 
 [E2E Test Before Merge](https://www.conf42.com/DevOps_2024_Natalie_Lunbeck_e2e_test_merge) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

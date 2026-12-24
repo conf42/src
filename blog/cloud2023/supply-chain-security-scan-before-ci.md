@@ -56,3 +56,5 @@ Developers who want the supply chain vocabulary (SLSA, SBOM, SAST versus DAST) i
 ## Watch the talk
 
 [Supply Chain Security for OpenSource Projects - it's time to prepare!](https://www.conf42.com/Cloud_Native_2023_Sven_Ruppert_supply_chain_security_opensource_projects) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

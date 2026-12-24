@@ -49,3 +49,5 @@ Platform engineers who have looked at Cluster API and winced at the setup, and t
 ## Watch the talk
 
 [Simplifying Cluster Provisioning at Scale: A Cloud-Native Tool for the mass, k0rdent](https://www.conf42.com/Cloud_Native_2025_Bharath_Nallapeta_cluster_provisioning_scale) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

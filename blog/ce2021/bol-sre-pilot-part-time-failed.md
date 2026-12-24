@@ -55,3 +55,5 @@ bol.com is the online retail platform behind the story in this talk, with its ow
 ## Watch the talk
 
 [One year of SRE failures](https://www.conf42.com/Chaos_Engineering_2021_Bart_Enkelaar_sre_failures) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

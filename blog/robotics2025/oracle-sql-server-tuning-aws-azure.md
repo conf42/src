@@ -48,3 +48,5 @@ DBAs and platform engineers mid-migration or newly responsible for managed Oracl
 ## Watch the talk
 
 [Optimizing Oracle & SQL Server in the Cloud: A Practical Framework for High-Performance Database Management on AWS & Azure](https://www.conf42.com/Robotics_2025_Adithya_Sirimalla_oracle_azure_cloud) at Conf42 Robotics 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

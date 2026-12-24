@@ -55,3 +55,5 @@ He came back to Conf42 with [pod security policy](https://www.conf42.com/Chaos_E
 ## Watch the talk
 
 [Policy as [versioned] Code - you're doing it wrong](https://www.conf42.com/Incident_Management_2022_Chris_NesbittSmith_policy_as_versioned_code) at Conf42 Incident Management 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ He closes by listing what he left for another session: pagination, filtering, se
 ## Watch the talk
 
 [Advanced API Design for Scalable and Fault-Tolerant Data-Intensive Distributed Systems](https://www.conf42.com/Python_2024_Santosh_Nikhil_Kumar_api_design_scalable_distributed_systems) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

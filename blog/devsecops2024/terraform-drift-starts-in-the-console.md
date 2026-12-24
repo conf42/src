@@ -47,3 +47,5 @@ Teams moving from console clicks to code, and leads who need a short list to agr
 ## Watch the talk
 
 [Code your Cloud: Infrastructure as a Code Best Practices with Terraform](https://www.conf42.com/DevSecOps_2024_Madhu_Kumar_Yeluri_infrastructure_code_terraform) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

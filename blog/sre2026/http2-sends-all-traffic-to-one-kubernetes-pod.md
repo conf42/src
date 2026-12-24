@@ -51,3 +51,5 @@ Anyone about to enable HTTP/2 or gRPC inside a Kubernetes cluster, and anyone st
 ## Watch the talk
 
 [Why Kubernetes Default Load Balancing Doesn’t Work for HTTP/2 Traffic](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Mariem_Sboui_kubernetes_default_load) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Python developers who need messaging and have only seen Kafka, and anyone compar
 ## Watch the talk
 
 [Cloud Native Apache Pulsar Development 101 with Python](https://www.conf42.com/Cloud_Native_2022_Tim_Spann_apache_pulsar_development_101_python) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

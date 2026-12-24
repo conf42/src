@@ -51,3 +51,5 @@ Inspearit is a consultancy working on agile and business transformation, where F
 ## Watch the talk
 
 [Intelligent Business Agility: Artificial Intelligence at the service of Business Agility](https://www.conf42.com/Machine_Learning_2022_Felice_Pescatore_intelligent_business_agility_ai) at Conf42 Machine Learning 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

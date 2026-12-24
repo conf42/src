@@ -43,3 +43,5 @@ Integration engineers and architects at payors, TPAs or health tech vendors, and
 ## Watch the talk
 
 [Revolutionizing Payor Operations: Leveraging Real-Time Data Integration for Enhanced Claims & Eligibility Processing](https://www.conf42.com/Golang_2025_Suman_Neela_payor_claims_integration) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

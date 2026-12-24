@@ -53,3 +53,5 @@ Engineers early in their distributed systems career, teams writing their first r
 ## Watch the talk
 
 [Designing for Failure using AWS: Resilient System Architectures](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sai_Sahiti_Nemalikanti_designing_failure_using) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

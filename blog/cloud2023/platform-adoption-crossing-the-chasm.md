@@ -49,3 +49,5 @@ Platform and infra engineers with a migration on the roadmap, and engineering ma
 ## Watch the talk
 
 [Patterns of Adoptions and Depreciation](https://www.conf42.com/Cloud_Native_2023_Omer_Kahani_patterns_adoptions_depreciation) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

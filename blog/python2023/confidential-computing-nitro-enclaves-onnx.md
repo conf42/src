@@ -58,3 +58,5 @@ Cape Privacy builds a confidential computing platform on AWS Nitro Enclaves, wit
 ## Watch the talk
 
 [Protecting Sensitive Data and Machine Learning Models](https://www.conf42.com/Python_2023_Justin_Patriquin_sensitive_data_machine_learning_models) at Conf42 Python 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

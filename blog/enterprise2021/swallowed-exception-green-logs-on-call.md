@@ -69,3 +69,5 @@ Lightrun builds what Tom calls a continuous observability toolbox: a way to expl
 ## Watch the talk
 
 [Getting back to sleep as soon as possible for the on-call developer](https://www.conf42.com/Enterprise_Software_2021_Tom_Granot_on_call_developer) at Conf42 Enterprise Software 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

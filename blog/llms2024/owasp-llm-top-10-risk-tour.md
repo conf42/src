@@ -51,3 +51,5 @@ Anyone who needs the LLM threat model in one short sitting: engineering managers
 ## Watch the talk
 
 [Gentle Introduction to LLM Security](https://www.conf42.com/Large_Language_Models_LLMs_2024_Eugene_Neelou_gentle_introduction_llm_security) at Conf42 Large Language Models (LLMs) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

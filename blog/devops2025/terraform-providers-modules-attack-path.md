@@ -53,3 +53,5 @@ Anyone with Terraform in a production pipeline, and security engineers who treat
 ## Watch the talk
 
 [How to hack a cloud production environment with external Terraform manipulation](https://www.conf42.com/DevOps_2025_Uri_Aronovici_cloud_terraform_hack) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

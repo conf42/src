@@ -43,3 +43,5 @@ Product managers early in adopting LLMs who want a checklist of use cases and pi
 ## Watch the talk
 
 [Leveraging LLMs for Data-Driven Decision Making in Product Development](https://www.conf42.com/Large_Language_Models_LLMs_2025_Waqas_Khan_data_decision_development) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

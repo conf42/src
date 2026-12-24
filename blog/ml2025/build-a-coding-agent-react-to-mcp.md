@@ -55,3 +55,5 @@ Developers who use coding assistants but have never looked under the hood, and a
 ## Watch the talk
 
 [AI Coding Agents and how to code them](https://www.conf42.com/Machine_Learning_2025_Alex_Shershebnev_code_agents_coding) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

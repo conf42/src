@@ -57,3 +57,5 @@ SREs and platform engineers who want a vocabulary for where their team sits on t
 ## Watch the talk
 
 [Journey to Next-Gen AIOps Powered by eBPF and GenAI](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Michele_Dodic_Anastasia_Archangelskaya_journey_nextgen_aio) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

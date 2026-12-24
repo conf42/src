@@ -45,3 +45,5 @@ Platform engineers and architects about to inherit ML workloads, and engineering
 ## Watch the talk
 
 [Architecting AI-Native Platforms: Engineering Scalable ML Infrastructure for Modern Applications](https://www.conf42.com/Platform_Engineering_2025_Bharath_Reddy_Baddam_applications_architecting_modern) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

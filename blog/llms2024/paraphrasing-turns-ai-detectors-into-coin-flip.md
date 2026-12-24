@@ -55,3 +55,5 @@ Teachers, trust-and-safety teams and anyone asked to buy an AI detector should w
 ## Watch the talk
 
 [How to use ChatGPT without getting caught](https://www.conf42.com/Large_Language_Models_LLMs_2024_Aldan_Creo_chatgpt_without_caught) at Conf42 Large Language Models (LLMs) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

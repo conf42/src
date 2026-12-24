@@ -53,3 +53,5 @@ Engineers and presales people who need to justify a chaos programme to a busines
 ## Watch the talk
 
 [Chaos multi-domain scenarios and its business impacts](https://www.conf42.com/Chaos_Engineering_2024_Tejendra_Bhandari_multidomain_scenarios) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

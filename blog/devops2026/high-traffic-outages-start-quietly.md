@@ -51,3 +51,5 @@ Backend engineers and SREs running anything with fan-out and a shared database. 
 ## Watch the talk
 
 [Keeping High-Traffic Systems Running When Things Go Wrong](https://www.conf42.com/DevOps_2026_Justice_Eziefule_availability_resilience_operations) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -46,3 +46,5 @@ Go developers who want a weekend project that is not another CRUD service, and c
 ## Watch the talk
 
 [Between Order and Chaos: Creating Immersive Generative Art With Go](https://www.conf42.com/Golang_2021_Preslav_Rachev_order_and_chaos_create_immersive_generative_art) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

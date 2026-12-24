@@ -66,3 +66,5 @@ Globant is a digitally native technology services company; Van Straaten works th
 ## Watch the talk
 
 [Preparing for disaster: going Multi-Region](https://www.conf42.com/Cloud_Native_2022_Ana_Van_Straaten_going_multi_region) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

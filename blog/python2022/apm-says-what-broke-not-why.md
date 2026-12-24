@@ -50,3 +50,5 @@ Python and backend developers who live in the add-a-log-and-redeploy loop, and S
 ## Watch the talk
 
 [The Polyglot Cloud Native Debugger - Going Beyond APM](https://www.conf42.com/Python_2022_Shai_Almog_polyglot_cloudnative_debugger_beyond_apm) at Conf42 Python 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

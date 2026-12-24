@@ -59,3 +59,5 @@ Application developers who think chaos is the SRE team's job, and tech leads loo
 ## Watch the talk
 
 [Chaos Engineering for Developers: Breaking Systems for Resilience](https://www.conf42.com/Chaos_Engineering_2024_Dhiraj_Kumar_Jain_developers_breaking_systems) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

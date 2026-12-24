@@ -52,3 +52,5 @@ Developers who write logs but rarely read them under pressure, and team leads wr
 ## Watch the talk
 
 [Getting the most out of your logs at 3 AM](https://www.conf42.com/Observability_2024_Shyamkumar_Kalariya_logs_3AM) at Conf42 Observability 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Engineers who already serve LLMs with vLLM and are being asked for images, video
 ## Watch the talk
 
 [From Diffusion to Production: How vLLM-Omni Unifies Multimodal Inference](https://www.conf42.com/Large_Language_Models_LLMs_2026_Kosseila_Haddalene_multimodal_inference_vllm) at Conf42 Large Language Models (LLMs) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -59,3 +59,5 @@ StackPulse builds a reliability-as-code platform for SREs: automated playbooks t
 ## Watch the talk
 
 [How we used Open-Source tools to create Puerta, a gating service for Flagger](https://www.conf42.com/Cloud_Native_2021_Or_Elimelech_Eldad_Rudich_open_source_gating_service_flagger) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

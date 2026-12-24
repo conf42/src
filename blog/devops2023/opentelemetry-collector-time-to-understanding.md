@@ -65,3 +65,5 @@ TelemetryHub is an endpoint for OpenTelemetry data: point your services or colle
 ## Watch the talk
 
 [Open Source Observability with OpenTelemetry](https://www.conf42.com/DevOps_2023_Nocnica_Mellifera_open_source_observability_opentelemetry) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

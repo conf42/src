@@ -51,3 +51,5 @@ SREs and platform engineers who are the human bottleneck for Terraform changes, 
 ## Watch the talk
 
 [Self-service PR-based automated Terraform](https://www.conf42.com/Site_Reliability_Engineering_2021_Andrew_Kirkpatrick_selfservice_PRbased_Terraform) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

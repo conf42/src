@@ -66,3 +66,5 @@ Platform and cloud engineering teams in finance, health or any regulated shop wh
 ## Watch the talk
 
 [Building ML environment for regulatory customers](https://www.conf42.com/Machine_Learning_2021_Suraj_Muraleedharan_ML_environment_regulatory_customers) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

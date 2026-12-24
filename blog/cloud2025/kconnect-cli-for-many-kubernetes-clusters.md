@@ -45,3 +45,5 @@ SREs and platform engineers with more clusters than they can name, especially in
 ## Watch the talk
 
 [Simplifying Kubernetes Connectivity With a Powerful CLI for SRE's](https://www.conf42.com/Cloud_Native_2025_Sai_Sandeep_Ogety_kubernetes_connectivity_cli) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

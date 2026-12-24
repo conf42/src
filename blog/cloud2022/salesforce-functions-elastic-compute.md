@@ -60,3 +60,5 @@ Salesforce developers who have hit Apex limits, and platform engineers curious h
 ## Watch the talk
 
 [Elastic Compute with Salesforce Functions](https://www.conf42.com/Cloud_Native_2022_Alba_Rivas_elastic_compute_salesforce_functions) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

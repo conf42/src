@@ -53,3 +53,5 @@ Senior engineers stuck at the same level, and new managers who need a script for
 ## Watch the talk
 
 [The Engineer’s Guide to Business Mastery: Thinking Beyond the Blueprint](https://www.conf42.com/Platform_Engineering_2024_Roman_Shmyhelskyi_business_mastery_guide) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

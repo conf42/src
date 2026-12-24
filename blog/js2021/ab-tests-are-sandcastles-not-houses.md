@@ -53,3 +53,5 @@ Related Conf42 talks:
 ## Watch the talk
 
 [The Art & Science of AB Test Development](https://www.conf42.com/JavaScript_2021_Bill_Coloe_Art_Science_AB_Test_Development) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

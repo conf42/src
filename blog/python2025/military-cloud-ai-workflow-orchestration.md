@@ -51,3 +51,5 @@ Engineers and consultants working on public sector or defence programmes who wan
 ## Watch the talk
 
 [Scaling Python Applications: Cloud-AI Integration and Async Workflow Orchestration](https://www.conf42.com/Python_2025_Sushil_Prabhu_Prabhakaran_python_cloud_scaling) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

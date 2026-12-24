@@ -47,3 +47,5 @@ Engineers running mobile platforms in regulated domains, and anyone shipping ML 
 ## Watch the talk
 
 [Building Reliable AI-Driven Mobile Platforms for Healthcare and Commerce](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Dipta_Rakshit_building_reliable_driven) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

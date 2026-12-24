@@ -60,3 +60,5 @@ Developers and team leads who have not yet used Copilot or ChatGPT seriously and
 ## Watch the talk
 
 [AI Integration for Developers: Leveraging ChatGPT and Copilot in Your Long-Term Projects](https://www.conf42.com/DevOps_2024_MihaelaRoxana_Ghidersa_integration_leveraging_chatgpt) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -57,3 +57,5 @@ Engineering leaders deciding whether to fund a platform team, and the first engi
 ## Watch the talk
 
 [Platform Engineering: Why and How to start](https://www.conf42.com/DevOps_2023_Serg_Hospodarets_platform_engineering) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

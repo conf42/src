@@ -53,3 +53,5 @@ Engineers interested in multi-agent systems, optimization or mobility will like 
 ## Watch the talk
 
 [AI on the Fast Lane: Smart Traffic Systems to Unclog our Cities](https://www.conf42.com/Machine_Learning_2025_Avraam_Tolmidis_traffic_smart_systems) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

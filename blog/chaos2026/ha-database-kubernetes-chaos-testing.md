@@ -46,3 +46,5 @@ Related Conf42 talks: [Beyond Killing Pods: Chaos Engineering for Kubernetes and
 ## Watch the talk
 
 [Surviving Kubernetes Failures: HA Database Design and Chaos Testing](https://www.conf42.com/Chaos_Engineering_2026_Mayank_Gupta_kubernetes_database_ha) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -56,3 +56,5 @@ Enterprise and platform architects, engineering leads and anyone who has been as
 ## Watch the talk
 
 [Bridging Classical and Quantum: Preparing Enterprise Architecture for the Quantum Era](https://www.conf42.com/Quantum_Computing_2025_Laxmikanth_Mukund_Sethu_Kumar_classical_quantum_enterprise) at Conf42 Quantum Computing 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

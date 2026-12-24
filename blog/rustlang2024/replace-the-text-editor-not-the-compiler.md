@@ -50,3 +50,5 @@ Front-end developers who are curious about visual programming or low-code tools 
 ## Watch the talk
 
 [A New Way to Build for the Web](https://www.conf42.com/Rustlang_2024_Andreas_Moller_web_build_design_development) at Conf42 Rustlang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

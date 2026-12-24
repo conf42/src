@@ -49,3 +49,5 @@ Maintainers of open source organisations and anyone who accepts pull requests fr
 ## Watch the talk
 
 [Setting up and managing GitHub actions for multiple projects in an organization](https://www.conf42.com/DevSecOps_2022_Ranjan_Mohan_setting_up_managing_github_actions_multiple_projects) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

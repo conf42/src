@@ -54,3 +54,5 @@ Front-end developers with a single-page app that gets slower the longer it stays
 ## Watch the talk
 
 [Analyze the JS Heap and detect Memory Leaks](https://www.conf42.com/JavaScript_2023_Julian_Jandl_js_heap_memory_leaks) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -56,3 +56,5 @@ Platform teams drowning in Slack requests, and anyone trying to get developers t
 ## Watch the talk
 
 [Beyond Connectivity: Full Life-Cycle Infrastructure Orchestration and Cost Engineering](https://www.conf42.com/Platform_Engineering_2024_Long_Zhang_Vladimir_Shcherbinin_connectivity_infrastructure_engineering) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

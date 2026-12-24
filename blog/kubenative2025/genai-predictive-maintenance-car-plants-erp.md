@@ -45,3 +45,5 @@ Manufacturing IT and ERP teams, maintenance planners and anyone scoping an indus
 ## Watch the talk
 
 [Generative AI for Predictive Maintenance in Kubernetes-Native Manufacturing Ops](https://www.conf42.com/Kube_Native_2025_Abhijit_Joshi_maintenance_predictive_manufacturing) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

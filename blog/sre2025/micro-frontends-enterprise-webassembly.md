@@ -57,3 +57,5 @@ Frontend leads and architects with a large shared UI and several teams fighting 
 ## Watch the talk
 
 [Transforming Enterprise Frontends with Micro-Frontend Architectures: ADP’s Client Engagement Hub Journey](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Nasir_Sayed_transforming_enterprise_frontends) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

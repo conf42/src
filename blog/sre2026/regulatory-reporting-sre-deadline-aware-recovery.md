@@ -47,3 +47,5 @@ Engineers and architects on finance, insurance or government reporting systems, 
 ## Watch the talk
 
 [SRE for National-Scale Regulatory Reporting: HA, DR, and Audit-Ready Design](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Bhargavaram_Potharaju_national_scale_regulatory) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

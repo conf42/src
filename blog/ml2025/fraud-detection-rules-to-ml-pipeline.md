@@ -49,3 +49,5 @@ Data engineers building streaming fraud or risk platforms, and fintech architect
 ## Watch the talk
 
 [AI-Enhanced Fraud Detection: Transforming Financial Services with Real-Time Analytics and Machine Learning](https://www.conf42.com/Machine_Learning_2025_Sudhakar_Kandhikonda_fraud_detection) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -56,3 +56,5 @@ Java developers who write good JUnit tests but find the business never reads the
 ## Watch the talk
 
 [BDD with JUnit 5 and Cucumber](https://www.conf42.com/Enterprise_Software_2021_Catalin_Tudose_bdd_junit_5_cucumber) at Conf42 Enterprise Software 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

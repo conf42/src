@@ -51,3 +51,5 @@ ML engineers shipping their first or fifth model, and SREs who inherited a model
 ## Watch the talk
 
 [Why Good Models Fail After Deployment](https://www.conf42.com/Machine_Learning_2026_Oleksandr_Pyvovar_robustness_reliability_models) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -48,3 +48,5 @@ Engineers joining an insurance or healthcare-payer team who want the business ma
 ## Watch the talk
 
 [Harnessing AI and Human Expertise to Drive Operational Excellence in Insurance](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Balakrishna_Sudabathula_harnessing_ai_human) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

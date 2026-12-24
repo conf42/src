@@ -47,3 +47,5 @@ Engineering leads and architects about to put AI into a regulated or mission-cri
 ## Watch the talk
 
 [Beyond the Hype: Implementing Robust AI Security for Enterprise Innovation](https://www.conf42.com/Machine_Learning_2025_Chintan_Udeshi_security_enterprise_innovation) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

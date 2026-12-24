@@ -66,3 +66,5 @@ iOS developers who store anything sensitive on the device and have never chosen 
 ## Watch the talk
 
 [Secure coding in iOS](https://www.conf42.com/Mobile_2022_Julio_Cesar_Fernandez_Munoz_secure_coding) at Conf42 Mobile 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

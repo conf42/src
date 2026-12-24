@@ -56,3 +56,5 @@ Related Conf42 talks:
 ## Watch the talk
 
 [Coding with the lights ON - OpenTelemetry from code to prod](https://www.conf42.com/DevSecOps_2023_Roni_Dover_opentelemetry_code_prod) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

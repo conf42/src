@@ -47,3 +47,5 @@ SREs and platform engineers who have just been told a model is moving into the r
 ## Watch the talk
 
 [Reliability-First Architectures for AI Analytics in Mission-Critical Platforms](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Ajay_Srinivas_Kiran_Gemidi_reliability_first_architectures) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

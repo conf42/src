@@ -51,3 +51,5 @@ Engineers moving onto Kubernetes who keep hearing GitOps and want the model, the
 ## Watch the talk
 
 [Git Sh*t Done, the GitOps Way](https://www.conf42.com/Kube_Native_2023_Frederic_Harper_git_sht_done) at Conf42 Kube Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

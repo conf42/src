@@ -54,3 +54,5 @@ Data and platform engineers moving Spark from YARN or a managed service onto Kub
 ## Watch the talk
 
 [Cloud-Native ML Infrastructure: Building Resilient Apache Spark Clusters on Kubernetes for AI Workloads](https://www.conf42.com/Cloud_Native_2025_Anant_Kumar_apache_spark_clusters) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

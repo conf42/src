@@ -53,3 +53,5 @@ Platform and database engineers with a system Terraform can't manage, who have b
 ## Watch the talk
 
 [When Infrastructure as Code Ends - The practical guide to creating Terraform Providers](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Harel_Safra_infrastructure_ends_practical) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

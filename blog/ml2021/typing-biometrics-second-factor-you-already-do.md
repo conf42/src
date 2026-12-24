@@ -63,3 +63,5 @@ Developers adding a second factor who are tired of SMS codes, and anyone curious
 ## Watch the talk
 
 [Security at your fingertips: from Theory to Practice!](https://www.conf42.com/Machine_Learning_2021_Madalina_Burci_Security_at_your_fingertips) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Engineers moving into fintech who want a one-sitting map of where AI is used and
 ## Watch the talk
 
 [The Convergence of AI and IoT in Fintech: Revolutionizing Security, Personalization, and Compliance](https://www.conf42.com/Internet_of_Things_IoT_2024_Sudeep_Meduri_ai_fintech) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

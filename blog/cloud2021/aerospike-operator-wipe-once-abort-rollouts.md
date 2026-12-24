@@ -61,3 +61,5 @@ Aerospike builds the distributed NoSQL database the talk is about, with an open-
 ## Watch the talk
 
 [Building a K8s Operator for a Distributed Database](https://www.conf42.com/Cloud_Native_2021_Natalie_Pistunovich_k8s_operator_distributed_database) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

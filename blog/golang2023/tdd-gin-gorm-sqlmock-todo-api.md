@@ -55,3 +55,5 @@ Go developers who know TDD in theory but have only ever applied it to katas, and
 ## Watch the talk
 
 [Build a complex app with TDD](https://www.conf42.com/Golang_2023_Ivan_Pesenti_complex_app_tdd) at Conf42 Golang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -46,3 +46,5 @@ SAP Basis teams and architects planning an SRM or other NetWeaver-era migration,
 ## Watch the talk
 
 [Revolutionizing SAP SRM Performance: A Chaos-Resilient Migration Framework](https://www.conf42.com/Chaos_Engineering_2025_Gopikrishna_Yeturi_performance_migration_framework) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Data engineers and analysts evaluating ADF or inheriting an estate of hand-built
 ## Watch the talk
 
 [Optimizing Data Pipelines with Azure Data Factory: Enhancing Efficiency and Reducing Maintenance Costs](https://www.conf42.com/Machine_Learning_2025_Lokeshkumar_Madabathula_maintenance_azure_efficiency) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

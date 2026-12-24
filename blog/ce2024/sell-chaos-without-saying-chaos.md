@@ -58,3 +58,5 @@ Engineers who have been volunteered to lead a chaos (or any tooling) initiative,
 ## Watch the talk
 
 [Selling your Company on Chaos Engineering](https://www.conf42.com/Chaos_Engineering_2024_Andrew_Benoit_selling_company) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -45,3 +45,5 @@ Engineering leads whose PRs have quietly tripled in size since agents arrived, a
 ## Watch the talk
 
 [Verification Timing: Why Checking AI-Written Code at the Gate Is Already Too Late](https://www.conf42.com/DevSecOps_2026_Yunhao_Jiao_aicoding_verification_gates) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

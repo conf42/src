@@ -50,3 +50,5 @@ Developers new to Go who learn best by watching someone type, and anyone who wan
 ## Watch the talk
 
 [Ultimate Guide to Golang Development for Beginners](https://www.conf42.com/Golang_2021_Huseyin_Babal_development_for_beginners) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

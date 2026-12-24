@@ -55,3 +55,5 @@ Frontend and platform engineers weighing a split of a large web app, or managers
 ## Watch the talk
 
 [Harnessing Microfrontends: Building Scalable, Reliable, and Secure Platforms for Complex Web Applications](https://www.conf42.com/Platform_Engineering_2024_Venkata_Sai_Manoj_Pasupuleti_microfrontends_platforms_applications) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

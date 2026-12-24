@@ -43,3 +43,5 @@ Teams building internal assistants over HR, finance or legal data, and data engi
 ## Watch the talk
 
 [Observability for Enterprise AI: Reducing NLP Hallucinations with HITL](https://www.conf42.com/Observability_2026_Arjun_D_Sureshbabu_llms_hallucinations_nlp) at Conf42 Observability 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

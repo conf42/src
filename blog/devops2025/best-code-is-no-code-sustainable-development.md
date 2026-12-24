@@ -47,3 +47,5 @@ Developers and tech leads drowning in incidental complexity, and anyone who need
 ## Watch the talk
 
 [Practical Coding Principles for Sustainable Development](https://www.conf42.com/DevOps_2025_Denis_Ermakov_coding_sustainable_development) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

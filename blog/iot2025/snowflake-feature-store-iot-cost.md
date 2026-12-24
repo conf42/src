@@ -49,3 +49,5 @@ Data and ML engineers feeding models from device telemetry, especially teams alr
 ## Watch the talk
 
 [IoT Data Warehousing with Snowflake Feature Stores: 40% Cost Reduction Strategy](https://www.conf42.com/Internet_of_Things_IoT_2025_Manmohan_Alla_warehousing_featurestores_optimization) at Conf42 Internet of Things (IoT) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

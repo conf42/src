@@ -61,3 +61,5 @@ Mitigant is a Berlin-based cloud security company; its cloud attack emulation ru
 ## Watch the talk
 
 [Synergizing Threat-Informed Defense: When Cloud Attack Emulation Meets Detection Engineering](https://www.conf42.com/Cloud_Native_2024_Kennedy_Torkura_threat_informed_defense) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

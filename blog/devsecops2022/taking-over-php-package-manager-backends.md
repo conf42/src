@@ -47,3 +47,5 @@ Anyone running a private registry or depending on a public one, AppSec engineers
 ## Watch the talk
 
 [Oops, there's somebody in my package manager!](https://www.conf42.com/DevSecOps_2022_Thomas_Chauchefoin_Paul_Gerste_somebody_in_my_package_manager) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

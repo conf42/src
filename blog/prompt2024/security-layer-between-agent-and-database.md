@@ -45,3 +45,5 @@ Solo builders and small-business owners curious about agents, and anyone who wan
 ## Watch the talk
 
 [AI Orchestration: Getting Super Agents to Complete a Mission](https://www.conf42.com/Prompt_Engineering_2024_Batandwa_Mgutsi_ai_orchestration_superagents) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

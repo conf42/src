@@ -51,3 +51,5 @@ Tech leads, TPMs and SREs who sit in sprint planning and keep losing the argumen
 ## Watch the talk
 
 [How to Avoid Being an Agile Victim](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_David_Argent_avoid_agile_victim) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -61,3 +61,5 @@ React developers past the basics who want rules they can apply in code review to
 ## Watch the talk
 
 [Level up your react hooks](https://www.conf42.com/JavaScript_2024_Daniel_Espino_Garcia_18_reacthooks_improvement_development) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

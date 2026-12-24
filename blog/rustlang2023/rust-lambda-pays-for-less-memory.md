@@ -54,3 +54,5 @@ Teams already on Lambda looking at cost or latency, and Rust developers curious 
 ## Watch the talk
 
 [Why should you use Rust for Serverless workloads?](https://www.conf42.com/Rustlang_2023_Roman_Boiko_serverless_workloads) at Conf42 Rustlang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

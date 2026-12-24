@@ -43,3 +43,5 @@ Engineers and architects building or inheriting healthcare platforms who need a 
 ## Watch the talk
 
 [Beyond Compliance: Architecting Secure Distributed Healthcare Systems with 99.97% Availability](https://www.conf42.com/Machine_Learning_2025_Sachin_Telalwar_compliance_healthcare) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

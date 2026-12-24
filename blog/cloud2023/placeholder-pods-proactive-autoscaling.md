@@ -49,3 +49,5 @@ Anyone whose HPA reacts fine but whose users still wait minutes during spikes, a
 ## Watch the talk
 
 [Proactive cluster autoscaling in Kubernetes](https://www.conf42.com/Cloud_Native_2023_Chris_NesbittSmith_proactive_cluster_autoscaling_kubernetes) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

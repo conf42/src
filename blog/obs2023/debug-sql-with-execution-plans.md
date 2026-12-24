@@ -51,3 +51,5 @@ Eyal spoke as an architect at Bigabid, which supported Conf42 Observability 2023
 ## Watch the talk
 
 [Apparently, you can "debug" your SQL queries](https://www.conf42.com/Observability_2023_Eyal_Trabelsi_debug_sql_queries) at Conf42 Observability 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

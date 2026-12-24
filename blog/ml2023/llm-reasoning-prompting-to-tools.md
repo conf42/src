@@ -47,3 +47,5 @@ Engineers building on LLMs who want the research lineage behind today's agent fr
 ## Watch the talk
 
 [Unlocking reasoning and planning abilities in Large language models](https://www.conf42.com/Machine_Learning_2023_Logesh_Kumar_Umapathi_reasoning_planning_abilities_language_models) at Conf42 Machine Learning 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -50,3 +50,5 @@ Managers, analysts and engineers who are about to roll an AI assistant out to a 
 ## Watch the talk
 
 [Prompt Engineering at Scale: Driving AI-Powered Transformation in Insurance Workflows](https://www.conf42.com/Prompt_Engineering_2025_Chetan_Prakash_Ratnawat_insurance_transformation_workflows) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

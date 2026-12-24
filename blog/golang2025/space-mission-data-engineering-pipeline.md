@@ -46,3 +46,5 @@ Data engineers and SREs curious about an extreme version of their own job, and a
 ## Watch the talk
 
 [Harnessing Data from the Cosmos: Pioneering Engineering Solutions for Space Exploration](https://www.conf42.com/Golang_2025_Siddhartha_Parimi_space_data_exploration) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -45,3 +45,5 @@ Engineers and managers new to healthcare IT who want the problem space in one si
 ## Watch the talk
 
 [Transforming Healthcare Security: A Data-Driven Approach to Zero Trust and Digital Resilience](https://www.conf42.com/Python_2025_Avinash_Mavireddi_healthcare_security_resilience) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

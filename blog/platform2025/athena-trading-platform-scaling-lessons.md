@@ -53,3 +53,5 @@ Engineers on financial, ledger or any heavily audited platform, and anyone whose
 ## Watch the talk
 
 [Engineering Athena: Building a Scalable, Resilient, and Compliant Financial Platform at J.P. Morgan](https://www.conf42.com/Platform_Engineering_2025_Aroma_Rodrigues_morgan_athena_compliant) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

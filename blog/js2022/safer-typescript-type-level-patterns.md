@@ -49,3 +49,5 @@ Library authors and developers who design typed APIs and want concrete patterns,
 ## Watch the talk
 
 [Safer TypeScript](https://www.conf42.com/JavaScript_2022_Serhii_Bilyk_safer_typescript) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

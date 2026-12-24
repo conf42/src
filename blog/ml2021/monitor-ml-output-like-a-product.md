@@ -53,3 +53,5 @@ Teams whose models feed other teams or customers, and SREs asked to put an ML sy
 ## Watch the talk
 
 [Monitoring AI Pipelines Output As Product](https://www.conf42.com/Machine_Learning_2021_Hila_Fox_Monitoring_AI_Pipelines_Output_As_Product) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

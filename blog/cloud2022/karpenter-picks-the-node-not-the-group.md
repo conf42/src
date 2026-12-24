@@ -53,3 +53,5 @@ Platform engineers on EKS weighing Karpenter against Cluster Autoscaler, and any
 ## Watch the talk
 
 [Why should you bother about cluster autoscaling using Karpenter](https://www.conf42.com/Cloud_Native_2022_Raja_Ganesan_cluster_autoscaling_karpenter) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

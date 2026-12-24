@@ -52,3 +52,5 @@ QA engineers moving toward reliability work, and SREs on rule-heavy platforms in
 ## Watch the talk
 
 [From Testing to Reliability: Strengthening Regulated Production Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Shruthi_Sepuri_testing_reliability_strengthening) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

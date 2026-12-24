@@ -50,3 +50,5 @@ Platform teams running Kubernetes across several clouds or on-premises, and anyo
 ## Watch the talk
 
 [Faster, Cheaper, Smarter: Lessons from Building Zero-Instrumentation Observability with Fluent Bit OpenSearch & Prometheus](https://www.conf42.com/Observability_2025_Isala_Piyarisi_Nilushan_Costa_fluent_opensearch_zero) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

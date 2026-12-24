@@ -47,3 +47,5 @@ Security engineers deciding how urgent PQC is, and anyone who wants a status boa
 ## Watch the talk
 
 [Advancements in Quantum Warfare](https://www.conf42.com/Quantum_Computing_2024_Komal_Pandya_quantum_warfare_advancements) at Conf42 Quantum Computing 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

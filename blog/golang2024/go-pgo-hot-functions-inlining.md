@@ -49,3 +49,5 @@ Go developers who have heard of PGO and want the reasoning behind it, not just t
 ## Watch the talk
 
 [From Slow to Go: Boosting your code with Profile-Guided Optimization](https://www.conf42.com/Golang_2024_Yashvardhan_Kukreja_profileguided_optimization) at Conf42 Golang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

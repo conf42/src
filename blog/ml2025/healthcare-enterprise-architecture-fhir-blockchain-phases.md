@@ -49,3 +49,5 @@ Architects and platform engineers in healthcare IT who need a vocabulary for the
 ## Watch the talk
 
 [Revolutionizing Healthcare with Enterprise Architecture: Distributed Systems, Blockchain, and Security](https://www.conf42.com/Machine_Learning_2025_Suresh_Kumar_Gundala_healthcare_blockchain_security) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

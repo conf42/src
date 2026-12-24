@@ -47,3 +47,5 @@ SREs and product engineers at SaaS and media subscription companies, especially 
 ## Watch the talk
 
 [AI-Driven Incident Resilience: Scaling Subscription Systems in a $400B Economy Without Losing Uptime](https://www.conf42.com/Incident_Management_2025_Venkata_Majeti_subscriptions_scale_uptime) at Conf42 Incident Management 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

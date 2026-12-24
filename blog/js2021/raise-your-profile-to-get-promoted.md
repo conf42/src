@@ -66,3 +66,5 @@ MongoDB makes the document database and its cloud service, MongoDB Atlas. In the
 ## Watch the talk
 
 [How to Raise Your Profile as a Developer (And Why You Should Bother!)](https://www.conf42.com/JavaScript_2021_Lauren_Hayward_Schaefer_Raise_Your_Profile) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

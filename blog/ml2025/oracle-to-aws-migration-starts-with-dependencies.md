@@ -51,3 +51,5 @@ DBAs and infrastructure leads planning an Oracle exit or a lift to RDS, and proj
 ## Watch the talk
 
 [Strategic Framework for Successful Oracle Migrations to AWS: Navigating the Future](https://www.conf42.com/Machine_Learning_2025_Krishna_Anumula_oracle_migrations_aws) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

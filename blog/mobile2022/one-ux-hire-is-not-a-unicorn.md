@@ -49,3 +49,5 @@ Engineering managers and product leads on mobile and web teams who are about to 
 ## Watch the talk
 
 [UX Unicorns Do Not Exist: The Myth of the One-Person Usability Team](https://www.conf42.com/Mobile_2022_Jessica_Wirt_ux_unicorns_myth_of_oneperson_usability_team) at Conf42 Mobile 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

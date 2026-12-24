@@ -55,3 +55,5 @@ The lone DevOps or platform engineer at a scaling startup who just inherited sec
 ## Watch the talk
 
 [How to keep your startup’s cloud secure when your security team is just you](https://www.conf42.com/DevSecOps_2021_Ryder_Damen_keep_your_startups_cloud_secure_solo) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

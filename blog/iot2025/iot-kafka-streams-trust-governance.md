@@ -47,3 +47,5 @@ Platform engineers who run Kafka for teams ingesting device data, and data owner
 ## Watch the talk
 
 [Taming IoT Data Streams: Lessons in Managing Scale, Complexity, and Trust](https://www.conf42.com/Internet_of_Things_IoT_2025_Rehmat_Kharal_streaming_scalability_governance) at Conf42 Internet of Things (IoT) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

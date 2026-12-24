@@ -56,3 +56,5 @@ Rapydo.io was a Gold sponsor of Conf42 Cloud Native 2025. The product in the tal
 ## Watch the talk
 
 [Managing Databases in the Cloud is BROKEN!](https://www.conf42.com/Cloud_Native_2025_Matan_Nataf_rapydo_databases_broken) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

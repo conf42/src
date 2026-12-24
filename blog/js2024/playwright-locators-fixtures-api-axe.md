@@ -55,3 +55,5 @@ Developers who want end-to-end tests next to their unit tests, and testers compa
 ## Watch the talk
 
 [Playwright In An Hour](https://www.conf42.com/JavaScript_2024_Gil_Zilberfeld_26_playwright_automation_testing) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ Junior and mid-level developers who know the acronyms but haven't seen them appl
 ## Watch the talk
 
 [The 5 developers’ principles that helped me as a new father](https://www.conf42.com/JavaScript_2022_Ben_Tlusty_architecture_principles_helped_as_father) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

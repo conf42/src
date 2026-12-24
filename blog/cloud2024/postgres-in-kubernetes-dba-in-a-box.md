@@ -51,3 +51,5 @@ CYBERTEC is a pure-play PostgreSQL company that helps organisations adopt Postgr
 ## Watch the talk
 
 [Just don’t do it – Databases in Kubernetes](https://www.conf42.com/Cloud_Native_2024_Jan_Karremans_databases_kubernetes) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

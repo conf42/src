@@ -54,3 +54,5 @@ Data engineers and platform owners sizing an IoT analytics stack, or inheriting 
 ## Watch the talk
 
 [IoT Data Lakehouse: Scalable Architectures for Connected Device Analytics](https://www.conf42.com/Internet_of_Things_IoT_2025_Bhanudeepti_Chinta_lakehouse_analytics_scalable) at Conf42 Internet of Things (IoT) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

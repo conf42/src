@@ -54,3 +54,5 @@ Teams weighing a move from self-managed or commercial databases onto AWS, and ar
 ## Watch the talk
 
 [Save, Grow and Innovate using AWS Databases](https://www.conf42.com/Cloud_Native_2021_Akanksha_Sheoran_save_grow_innovate_databases) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

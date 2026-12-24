@@ -57,3 +57,5 @@ Architects and data platform leads at large organisations who need a vocabulary 
 ## Watch the talk
 
 [Building a Modern Enterprise Data Ecosystem on Cloud: Challenges and Opportunities](https://www.conf42.com/Cloud_Native_2024_Raja_Chattopadhyay_building_modern_enterprise) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

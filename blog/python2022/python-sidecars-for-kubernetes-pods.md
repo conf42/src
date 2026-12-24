@@ -55,3 +55,5 @@ Python developers who deploy to Kubernetes, and SREs who keep being asked to add
 ## Watch the talk
 
 [Python Side-Cars](https://www.conf42.com/Python_2022_Moshe_Zadka_side_cars) at Conf42 Python 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

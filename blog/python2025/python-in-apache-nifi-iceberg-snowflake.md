@@ -47,3 +47,5 @@ Data engineers who know Python but think of NiFi as a Java GUI tool should watch
 ## Watch the talk
 
 [Unlocking Your Data's Potential with Python](https://www.conf42.com/Python_2025_Tim_Spann_vector_databases_python) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -67,3 +67,5 @@ Gcore runs a global edge network with CDN, infrastructure DDoS protection and we
 ## Watch the talk
 
 [Comprehensive protection for Infrastructure and Web Applications: Key Differences and Strategies](https://www.conf42.com/DevSecOps_2024_Lukasz_Karwacki_protection_Infra_web_apps) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

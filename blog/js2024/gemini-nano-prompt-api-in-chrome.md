@@ -49,3 +49,5 @@ Web developers curious about on-device LLMs who want to see the smallest possibl
 ## Watch the talk
 
 [Unlock the future: Built-in AI in browsers](https://www.conf42.com/JavaScript_2024_Mohamad_Shiralizadeh_40_aibrowsers_builtin_future) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

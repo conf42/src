@@ -55,3 +55,5 @@ Developers who write tests out of obligation, and team leads looking for a test 
 ## Watch the talk
 
 [Falling in love with Unit Testing!](https://www.conf42.com/DevOps_2024_Joe_Skeen_love_unit_testing) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Teams running Lambda, Step Functions-style event flows or anything heavy on mana
 ## Watch the talk
 
 [What happens when DynamoDB explodes? A practical guide for developers](https://www.conf42.com/Cloud_Native_2022_Erez_Berkner_dynamodb_explodes_guide) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

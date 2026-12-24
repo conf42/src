@@ -59,3 +59,5 @@ Harness was the diamond sponsor of Conf42 Remix 2026. Uma leads its resilience t
 ## Watch the talk
 
 [Why Is Resilience Testing Non-Negotiable in an Enterprise SDLC?](https://www.conf42.com/Remix_2026_Uma_Mukkara_resilience_testing_enterprise) at Conf42 Remix 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

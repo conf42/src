@@ -54,3 +54,5 @@ Architects and engineering leads in public-sector, healthcare, finance or utilit
 ## Watch the talk
 
 [Resilient by Design: Cloud-Native Architectures for Crisis Response and Recovery](https://www.conf42.com/Kube_Native_2025_Dhruvesh_Talati_resilience_design_recovery) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

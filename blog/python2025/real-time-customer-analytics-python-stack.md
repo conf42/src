@@ -48,3 +48,5 @@ Engineers and leads designing their first event-driven analytics platform, or in
 ## Watch the talk
 
 [Python at Scale: Building Real-Time Customer Analytics Engines for the Digital Age](https://www.conf42.com/Python_2025_Amarnath_Immadisetty_python_analytics_realtime) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

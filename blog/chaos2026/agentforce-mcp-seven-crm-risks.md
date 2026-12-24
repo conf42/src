@@ -60,3 +60,5 @@ Related talks from the same event: [Bongani Mhlanga](https://www.conf42.com/Chao
 ## Watch the talk
 
 [Securing Agentforce MCP Integrations Against Seven CRM Failure Risks](https://www.conf42.com/Chaos_Engineering_2026_Krishna_Istarla_agentforce_mcp_crm) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

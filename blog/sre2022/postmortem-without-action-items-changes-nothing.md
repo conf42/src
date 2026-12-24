@@ -57,3 +57,5 @@ Teams starting a postmortem process, or teams whose postmortems quietly die in a
 ## Watch the talk
 
 [Postmortem Culture at Google: How do we learn from failures and how can you too?](https://www.conf42.com/Site_Reliability_Engineering_2022_Ramon_Medrano_Llamas_postmortem_culture_google) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

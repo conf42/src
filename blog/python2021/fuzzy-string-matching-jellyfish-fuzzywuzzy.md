@@ -63,3 +63,5 @@ Naomi's talk grew out of string-comparison projects at Behalf, and its fraud-det
 ## Watch the talk
 
 [String Comparison In Real Life](https://www.conf42.com/Python_2021_Naomi_Kriger_data_string_matching) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

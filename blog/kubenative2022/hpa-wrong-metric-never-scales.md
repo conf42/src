@@ -60,3 +60,5 @@ Engineers who have an app on Kubernetes and a vague HPA with a 50% CPU target co
 ## Watch the talk
 
 [Horizontal Autoscaling with Kubernetes](https://www.conf42.com/Kube_Native_2022_Rob_Richardson_horizontal_autoscaling) at Conf42 Kube Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

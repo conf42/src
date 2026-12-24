@@ -51,3 +51,5 @@ Teams weighing AI test generation who want to see the rough edges of a general a
 ## Watch the talk
 
 [Who likes unit testing? You code, let GenAI DevTools worry about the test](https://www.conf42.com/JavaScript_2024_Sharon_Barr_63_genaidevtools_unittesting_automation) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

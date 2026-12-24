@@ -53,3 +53,5 @@ Engineers new to observability, or managers who need the user-experience argumen
 ## Watch the talk
 
 [Future of observability in an experience-driven economy](https://www.conf42.com/Site_Reliability_Engineering_2022_Rajalakshmi_Srinivasan_observability_experiencedriven_economy) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -48,3 +48,5 @@ Developers and security engineers who want the vocabulary of LLM and ML attacks 
 ## Watch the talk
 
 [Security and auditing tools in Large Language Models (LLM)](https://www.conf42.com/Large_Language_Models_LLMs_2025_Jose_Manuel_Ortega_security_auditing_tools) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

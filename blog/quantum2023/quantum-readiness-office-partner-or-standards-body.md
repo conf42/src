@@ -51,3 +51,5 @@ Policy people, public-sector technology leaders and anyone drafting an organisat
 ## Watch the talk
 
 [Empowering Sector Readiness with Quantum Solutions](https://www.conf42.com/Quantum_Computing_2023_Abdullah_Alsalman_empowering_sector_readiness) at Conf42 Quantum Computing 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

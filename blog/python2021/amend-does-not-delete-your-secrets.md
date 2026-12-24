@@ -53,3 +53,5 @@ Anyone who uses Git daily and still treats reset, amend and detached HEAD as sup
 ## Watch the talk
 
 [The Definitive Deep Dive into the .git Folder](https://www.conf42.com/Python_2021_Rob_Richardson_Git_tools_development) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Teams with a Selenium suite and a nagging feeling they should move, and QA engin
 ## Watch the talk
 
 [Modern Web Testing: Going Beyond Selenium](https://www.conf42.com/JavaScript_2021_Dmitry_Vinnik_Web_Testing_Selenium) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Teams about to stand up Backstage or evaluating Red Hat Developer Hub, and anyon
 ## Watch the talk
 
 [Breaking Down the Principles of Platform Engineering: How to Empower Developer Experience](https://www.conf42.com/Platform_Engineering_2024_Cedric_Clyburn_Valentina_Rodriguez_Sosa_platform_empower_experience) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

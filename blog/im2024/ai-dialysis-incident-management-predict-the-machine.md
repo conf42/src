@@ -55,3 +55,5 @@ Engineers moving into health tech who want the domain vocabulary, and SREs curio
 ## Watch the talk
 
 [Artificial Intelligence in Incident Management for Dialysis Healthcare: Optimizing Response and Reducing System Failures](https://www.conf42.com/Incident_Management_2024_Ram_Meka_37_ai_dialysis_healthcare) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

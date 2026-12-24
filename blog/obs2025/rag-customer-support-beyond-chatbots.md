@@ -49,3 +49,5 @@ Teams building or buying an AI support assistant who want a clear architecture w
 ## Watch the talk
 
 [RAG Beyond Chatbots: Transforming Customer Support with Observable Intelligence](https://www.conf42.com/Observability_2025_Vaibhav_Fanindra_Mahajan_rag_chatbots) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

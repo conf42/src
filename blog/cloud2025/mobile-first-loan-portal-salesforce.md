@@ -47,3 +47,5 @@ Salesforce developers and architects building Experience Cloud portals, and prod
 ## Watch the talk
 
 [Transforming Borrower Engagement with a Mobile-First Loan Application Platform](https://www.conf42.com/Cloud_Native_2025_Ravi_Chandra_Chinta_loans_engagement_mobilefirst) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

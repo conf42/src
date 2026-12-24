@@ -59,3 +59,5 @@ Architects with a real reason to leave a single region. It is a dense, well-orde
 ## Watch the talk
 
 [Global Active-Active Serverless](https://www.conf42.com/Cloud_Native_2021_Jorge_Fonseca_global_activeactive_serverless) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

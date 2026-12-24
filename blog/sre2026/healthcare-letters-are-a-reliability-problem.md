@@ -50,3 +50,5 @@ Anyone automating documents or workflows in a regulated industry, and teams tryi
 ## Watch the talk
 
 [Reliable AI-Driven UM Letters: Automating Compliance in Healthcare Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Prakash_Easwaran_reliable_driven_letters) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

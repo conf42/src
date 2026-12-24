@@ -49,3 +49,5 @@ Cloud architects at banks, fintechs or treasury teams who are being asked about 
 ## Watch the talk
 
 [Stablecoins as Cloud-Native Payment Infrastructure](https://www.conf42.com/Cloud_Native_2026_Murtuza_J_Merchant_stablecoins_payment) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

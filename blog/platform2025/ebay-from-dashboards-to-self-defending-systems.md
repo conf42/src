@@ -49,3 +49,5 @@ SREs and platform engineers who own an on-call rotation and want a concrete ladd
 ## Watch the talk
 
 [From Dashboard to Defense: Automating Resilience at Large Scale](https://www.conf42.com/Platform_Engineering_2025_Sureshkumar_Karuppuchamy_defense_dashboard_large) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -52,3 +52,5 @@ Platform and developer-experience teams deciding between buying a cloud IDE and 
 ## Watch the talk
 
 [Scaling Enterprise Development with Cloud IDEs: Security and Performance at Scale](https://www.conf42.com/Platform_Engineering_2025_Jayant_Tyagi_development_ides_performance) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

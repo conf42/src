@@ -51,3 +51,5 @@ Developers and new platform engineers who need the whole map before going deep. 
 ## Watch the talk
 
 [Kubernetes Security Jumpstart](https://www.conf42.com/Cloud_Native_2021_Mofizur_Rahman_kubernetes_security_jumpstart) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

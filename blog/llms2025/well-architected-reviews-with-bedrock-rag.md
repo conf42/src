@@ -41,3 +41,5 @@ Cloud architects and platform teams who run Well-Architected reviews at scale, a
 ## Watch the talk
 
 [Accelerate AWS Well-Architected reviews with Generative AI](https://www.conf42.com/Large_Language_Models_LLMs_2025_Shoeb_Bustani_aws_reviews_architecture) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

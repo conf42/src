@@ -54,3 +54,5 @@ New team leads and engineering managers, especially anyone managing people older
 ## Watch the talk
 
 [S, BB, X, Y, Z, a - a plethora of generations in Tech](https://www.conf42.com/Python_2024_Pawel_Zajaczkowski_s_bb_x_y_z_a_generations_tech) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Engineers and leads starting a streaming project who want a vocabulary and a ref
 ## Watch the talk
 
 [Architecting Real-Time Analytics: Building Scalable Data Pipelines for Customer Experience Excellence](https://www.conf42.com/DevOps_2025_Amarnath_Immadisetty_analytics_data_customer) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Embedded, FPGA and silicon teams trying to move beyond a bench of manually flash
 ## Watch the talk
 
 [Advanced Test Harness Infrastructure for Validating ARM and FPGA-based Systems](https://www.conf42.com/DevOps_2025_Stefan_Raus_arm_fpga_testing) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

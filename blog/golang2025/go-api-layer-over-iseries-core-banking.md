@@ -50,3 +50,5 @@ Engineers and architects at banks, insurers or retailers sitting on an iSeries, 
 ## Watch the talk
 
 [Go-Powered Banking: Modernizing iSeries Systems for the FinTech Era](https://www.conf42.com/Golang_2025_Srinivas_Allam_banking_modernization_fintech) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

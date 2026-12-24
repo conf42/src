@@ -56,3 +56,5 @@ Platform engineers who skipped Istio because of the sidecar tax, and existing Is
 ## Watch the talk
 
 [Introduction to Ambient Mesh](https://www.conf42.com/Kube_Native_2023_Abdel_Sghiouar_ambient_mesh) at Conf42 Kube Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

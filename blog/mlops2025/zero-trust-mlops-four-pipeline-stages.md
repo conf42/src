@@ -47,3 +47,5 @@ Platform and security engineers responsible for ML infrastructure in regulated i
 ## Watch the talk
 
 [Zero Trust MLOps: Securing AI Pipelines from Development to Production](https://www.conf42.com/MLOps_2025_Sudheer_Obbu_zero_trust_mlops) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

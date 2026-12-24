@@ -47,3 +47,5 @@ Front-end engineers, PMs and tech leads setting up product analytics for the fir
 ## Watch the talk
 
 [Turning Data into Action: Front-End Analytics for Smarter Products and Engineering Growth](https://www.conf42.com/Machine_Learning_2025_Raju_Dandigam_action_smarter_products) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

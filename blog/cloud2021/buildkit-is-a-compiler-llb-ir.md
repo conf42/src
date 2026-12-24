@@ -61,3 +61,5 @@ Earthly builds on BuildKit features for reproducible builds such as CI pipelines
 ## Watch the talk
 
 [Compiling Containers](https://www.conf42.com/Cloud_Native_2021_Adam_Gordon_Bell_compiling_containers) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

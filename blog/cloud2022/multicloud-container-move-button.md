@@ -57,3 +57,5 @@ Small teams who want multi-provider hosting without running Kubernetes themselve
 ## Watch the talk
 
 [Instant provisioning and hot migration in a multi-cloud environment](https://www.conf42.com/Cloud_Native_2022_Gilbert_Cabillic_instant_provisioning_hot_migration_multicloud_environment) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

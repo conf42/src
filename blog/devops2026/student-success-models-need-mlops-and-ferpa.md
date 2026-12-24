@@ -55,3 +55,5 @@ Data teams in universities and edtech who have models but not a platform, and en
 ## Watch the talk
 
 [Operationalizing Predictive Analytics in Education: MLOps Strategies for Scalable, Ethical Student Success](https://www.conf42.com/DevOps_2026_Venkatesan_Kandavelu_education_mlops_ethics) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ On-call engineers early in their pager career will get the most out of this, and
 ## Watch the talk
 
 [What can possibly go wrong: lessons in building resilient systems at Amazon and Meta](https://www.conf42.com/Incident_Management_2024_Zuodong_Xiang_52_resilient_systems_amazon) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Engineering managers setting up or repairing an on-call rotation, and engineers 
 ## Watch the talk
 
 [Creating On-Call Heroes: Strategies for Effective On-Call Practices](https://www.conf42.com/Incident_Management_2023_Einat_Mahat_oncall_heroes_effective_practices) at Conf42 Incident Management 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

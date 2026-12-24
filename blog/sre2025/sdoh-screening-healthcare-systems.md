@@ -41,3 +41,5 @@ Engineers and product people working on EHR integrations, care management platfo
 ## Watch the talk
 
 [Applying SRE Principles to SDOH: Building Resilient, Equitable Healthcare Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Roja_Perumandla_applying_sre_principles) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

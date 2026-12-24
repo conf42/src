@@ -52,3 +52,5 @@ Data architects and platform leads making the case for Go in a data stack that i
 ## Watch the talk
 
 [Go-Powered Data Architecture: Solving Enterprise Growth Challenges at Scale](https://www.conf42.com/Golang_2025_Sanath_Chilakala_data_architecture_scaling) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

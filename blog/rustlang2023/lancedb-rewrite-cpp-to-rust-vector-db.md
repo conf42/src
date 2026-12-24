@@ -49,3 +49,5 @@ Database and search engineers, anyone weighing a C++ to Rust rewrite, and people
 ## Watch the talk
 
 [LanceDB: A OSS serverless Vector Database in Rust](https://www.conf42.com/Rustlang_2023_Lei_Xu_lancedb_oss_serverless_vector_db) at Conf42 Rustlang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

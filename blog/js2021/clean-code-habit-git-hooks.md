@@ -45,3 +45,5 @@ Developers and leads setting up a new JavaScript or React project who want a che
 ## Watch the talk
 
 [Clean code is no longer a myth](https://www.conf42.com/JavaScript_2021_Karan_Balkar_Clean_code) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

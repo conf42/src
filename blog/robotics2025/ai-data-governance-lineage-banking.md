@@ -52,3 +52,5 @@ Data platform and ML engineers in financial services, risk and compliance techno
 ## Watch the talk
 
 [Unified AI Data Governance for Scalable, Compliant Robotics in Modern Banking](https://www.conf42.com/Robotics_2025_Vinaya_Nadig_governance_banking_robots) at Conf42 Robotics 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

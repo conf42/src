@@ -49,3 +49,5 @@ Developers and SREs running REST or microservice estates who want a checklist fo
 ## Watch the talk
 
 [Feature Flag–Driven API Resilience Through Autonomous Monitoring and Auto-Healing](https://www.conf42.com/Feature_Flags_2026_Anil_Kumar_api_resilience_monitoring) at Conf42 Feature Flags 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

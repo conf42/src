@@ -55,3 +55,5 @@ Engineers new to GitOps who want the vocabulary (desired state, drift, OutOfSync
 ## Watch the talk
 
 [GitOps, Kubernetes and ArgoCD](https://www.conf42.com/Kube_Native_2022_Utibeabasi_Umanah_gitops_argocd) at Conf42 Kube Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

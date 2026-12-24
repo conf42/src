@@ -51,3 +51,5 @@ Developers and platform teams building or buying AI tooling for migrations, depe
 ## Watch the talk
 
 [AI-Powered Code Transformations at Scale: Empowering Developers](https://www.conf42.com/Prompt_Engineering_2025_Janak_Bhalla_code_developers_scale) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

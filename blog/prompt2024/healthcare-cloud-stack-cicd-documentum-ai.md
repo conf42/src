@@ -49,3 +49,5 @@ Platform and DevOps engineers starting work in a regulated healthcare environmen
 ## Watch the talk
 
 [Harnessing Cloud Technologies for Intelligent Healthcare Solutions: A Data-Centric Perspective](https://www.conf42.com/Prompt_Engineering_2024_Praveen_Valaboju_healthcare_cloud_data) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

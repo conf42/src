@@ -51,3 +51,5 @@ Data and platform engineers moving into healthcare, or BI teams being asked to "
 ## Watch the talk
 
 [Engineering Intelligence: Transforming Healthcare with BI & AI from Data to Outcomes](https://www.conf42.com/Platform_Engineering_2025_Srimurali_Krishna_Chillara_outcomes_intelligence_transforming) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

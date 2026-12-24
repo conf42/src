@@ -53,3 +53,5 @@ Intermediate and senior iOS developers who want to know what the compiler really
 ## Watch the talk
 
 [Obscure Swift](https://www.conf42.com/Mobile_2022_Pawel_Lopusinski_obscure_swift) at Conf42 Mobile 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

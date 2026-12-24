@@ -51,3 +51,5 @@ Data and ML platform engineers running Prefect, Airflow or anything with slow, c
 ## Watch the talk
 
 [Stop Failures Before They Happen: Gradient Boosting for Perfect Flows](https://www.conf42.com/Machine_Learning_2026_Pavel_Solikov_security_adversarial_attacks) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

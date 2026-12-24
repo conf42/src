@@ -52,3 +52,5 @@ Product managers and engineering leads scoping their first agent inside an exist
 ## Watch the talk
 
 [LLM Agents as Co Pilots for Scalable Decision Systems in Production Environments](https://www.conf42.com/Large_Language_Models_LLMs_2026_Mazdul_Choudhury_copilots_decision_agents) at Conf42 Large Language Models (LLMs) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

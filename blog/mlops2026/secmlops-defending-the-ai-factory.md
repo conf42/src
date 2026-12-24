@@ -53,3 +53,5 @@ ML platform engineers and security engineers who have been handed the model pipe
 ## Watch the talk
 
 [Defending the AI Factory: Practical Security Strategies for MLOps](https://www.conf42.com/MLOps_2026_Jose_Manuel_Ortega_security_factory_mlops) at Conf42 MLOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

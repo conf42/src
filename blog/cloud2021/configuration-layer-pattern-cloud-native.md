@@ -49,3 +49,5 @@ JVM teams with config sprawl across environments, and anyone whose Helm values f
 ## Watch the talk
 
 [The Cloud: Application and Configuration](https://www.conf42.com/Cloud_Native_2021_Ismael_Hommani_Joachim_Rousseau_cloud_application_configuration) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

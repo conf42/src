@@ -51,3 +51,5 @@ Teams early in an Azure migration who want a vocabulary and a checklist, and man
 ## Watch the talk
 
 [Optimizing Incident Management in Azure Cloud Migrations: Best Practices and Pitfalls to Avoid](https://www.conf42.com/Incident_Management_2024_Mahesh_Thoutam_23_incident_azure_cloud) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

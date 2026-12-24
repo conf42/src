@@ -63,3 +63,5 @@ SREs and platform leads whose incident timelines include a handoff to a separate
 ## Watch the talk
 
 [Building Resilient Digital Infrastructures: Integrating Networking and Security for Agile, Secure Operations](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sharanya_Prasad_building_resilient_digital) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

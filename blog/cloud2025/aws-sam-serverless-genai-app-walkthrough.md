@@ -47,3 +47,5 @@ Teams already on AWS Lambda who have only used SAM as a template format, and pla
 ## Watch the talk
 
 [Streamline your Cloud Native Application Deployment using AWS SAM](https://www.conf42.com/Cloud_Native_2025_Urmila_Raju_deployment_automation_scalability) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

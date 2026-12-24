@@ -50,3 +50,5 @@ Engineers curious about applied computer vision in renewables, or anyone sketchi
 ## Watch the talk
 
 [Using AI to help Energy Industry to Accelerate the Smart Green Transition](https://www.conf42.com/Machine_Learning_2022_Harika_Chebrolu_ai_help_energy_Industry_accelerate_smart_green_transition) at Conf42 Machine Learning 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ React developers who reach for client state and an API layer for every button, a
 ## Watch the talk
 
 [Remix party, you’re invited!](https://www.conf42.com/JavaScript_2022_Dave_Bitter_remix_party) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

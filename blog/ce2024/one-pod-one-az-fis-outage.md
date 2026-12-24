@@ -49,3 +49,5 @@ Engineers running workloads on AWS who have done chaos at the application layer 
 ## Watch the talk
 
 [Chaos in the cloud](https://www.conf42.com/Chaos_Engineering_2024_Bent_Krause_Oliver_Steenbuck_chaos_cloud) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

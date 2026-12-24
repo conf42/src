@@ -53,3 +53,5 @@ Developers who have built a few CRUD apps and are about to meet their first real
 ## Watch the talk
 
 [A Gentle Introduction to Building Data-Intensive Applications in Go](https://www.conf42.com/Golang_2022_Joe_Karlsson_dataintensive_applications) at Conf42 Golang 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

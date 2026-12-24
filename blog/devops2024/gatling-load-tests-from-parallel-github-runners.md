@@ -57,3 +57,5 @@ Teams who want a believable multi-client load test without standing up a distrib
 ## Watch the talk
 
 [Load Testing from Multiple Clients with a Pipeline](https://www.conf42.com/DevOps_2024_Kaye_Alvarado_loadtesting_pipeline) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

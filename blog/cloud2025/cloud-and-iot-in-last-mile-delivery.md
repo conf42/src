@@ -45,3 +45,5 @@ Engineers joining a logistics or e-commerce team who want the business context i
 ## Watch the talk
 
 [Revolutionizing Last-Mile Delivery: The Power of Cloud Computing and IoT](https://www.conf42.com/Cloud_Native_2025_Maimoon_Saleem_logistics_optimization_efficiency) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

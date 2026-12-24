@@ -54,3 +54,5 @@ Platform and data engineers who have been asked to support a research or life-sc
 ## Watch the talk
 
 [Engineering the Future of Pharma: AI-Driven Platforms for Drug Discovery](https://www.conf42.com/Platform_Engineering_2024_Amit_Taneja_pharma_aidriven_discovery) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

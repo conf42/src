@@ -46,3 +46,5 @@ Wiki admins and knowledge-management folks curious about federation, and develop
 ## Watch the talk
 
 [Bringing ActivityPup to knowledge management with XWiki](https://www.conf42.com/Open_Source_Showcase_2020_Clment_Aubin_webiny_serverless_full_stack) at Conf42 Open Source Showcase 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

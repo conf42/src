@@ -52,3 +52,5 @@ Small teams, side projects, startups and anyone who has been told there is no bu
 ## Watch the talk
 
 [Building lightweight observability system for Lean Teams](https://www.conf42.com/Observability_2025_Vignesh_Iyer_lightweight_teams_system) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

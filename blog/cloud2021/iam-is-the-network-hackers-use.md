@@ -61,3 +61,5 @@ Fugue secures cloud infrastructure and checks it for compliance; the talk shows 
 ## Watch the talk
 
 [Locking Down the Security of IAM](https://www.conf42.com/Cloud_Native_2021_Josh_Stella_security_iam) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

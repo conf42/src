@@ -53,3 +53,5 @@ Python developers who keep writing glue code between a database and a model serv
 ## Watch the talk
 
 [SuperDuperDB: Bring AI to your favourite database! Integrate, train and manage any AI models and APIs directly with your database and your data](https://www.conf42.com/Python_2024_Duncan_Blythe_superduperdb_database) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

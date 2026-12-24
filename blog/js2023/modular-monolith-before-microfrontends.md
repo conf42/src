@@ -61,3 +61,5 @@ Frontend leads staring at a growing monolith and a microfrontends proposal, and 
 ## Watch the talk
 
 [Glorious Monolith: Scaling an application without microfrontends](https://www.conf42.com/JavaScript_2023_Maksim_Zemskov_glorious_monolith_scaling_application_microfrontends) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

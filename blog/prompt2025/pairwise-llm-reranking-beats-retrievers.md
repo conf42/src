@@ -45,3 +45,5 @@ Engineers building search or RAG over narrow, look-alike corpora (legal, technic
 ## Watch the talk
 
 [Beyond semantic retrievers: leveraging LLMs for question-based document ranking](https://www.conf42.com/Prompt_Engineering_2025_Maximilian_Schattauer_retrievers_documents_ranking) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -43,3 +43,5 @@ Teams running LLM agents in operations, or anyone who has opened an LLM bill and
 ## Watch the talk
 
 [You Can't Debug What You Can't See: Observability for AI Agents](https://www.conf42.com/Observability_2026_Sabith_K_Soopy_agents_debugging_tracing) at Conf42 Observability 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

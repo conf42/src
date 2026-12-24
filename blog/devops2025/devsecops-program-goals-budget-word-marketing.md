@@ -47,3 +47,5 @@ Security leaders and engineering managers about to launch a program, or rescuing
 ## Watch the talk
 
 [How to Start a Successful DevSecOps Program](https://www.conf42.com/DevOps_2025_Josh_Hankins_devsecops_program_start) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

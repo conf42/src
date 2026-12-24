@@ -45,3 +45,5 @@ Engineers who need a sane default Kubernetes stack on DigitalOcean, or anyone wh
 ## Watch the talk
 
 [Set Up a “Production-Ready” Kubernetes Cluster in 10 Minutes](https://www.conf42.com/DevOps_2023_Abhimanyu_Selvan_productionready__kubernetes_cluster_in_10) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

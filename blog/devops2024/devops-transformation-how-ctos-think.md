@@ -45,3 +45,5 @@ Senior engineers and tech leads who keep losing arguments with leadership and wa
 ## Watch the talk
 
 [CTO View on DevOps Transformation](https://www.conf42.com/DevOps_2024_Tomasz_Manugiewicz_cto_view_transformation) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

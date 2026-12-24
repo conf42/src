@@ -60,3 +60,5 @@ Backend engineers moving from a monolith to services, and SREs who want a vocabu
 ## Watch the talk
 
 [Mastering the Maze: Practical Strategies for Navigating Complexity in Distributed Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Aleksei_Popov_maze_complexity_distributed_systems) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

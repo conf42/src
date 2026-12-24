@@ -50,3 +50,5 @@ Platform and security engineers about to introduce network policies on a cluster
 ## Watch the talk
 
 [Innovative Approaches to Security: Micro-Segmentation's Impact on Cloud Environments](https://www.conf42.com/Cloud_Native_2025_Venkata_Nedunoori_security_segmentation_optimization) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

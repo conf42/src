@@ -49,3 +49,5 @@ Anyone about to choose Temporal, Restate, LangGraph or friends for agent workflo
 ## Watch the talk
 
 [Before You Pick an Agent Orchestrator: What I Learned Wiring a Self-Driving SDLC](https://www.conf42.com/Platform_Engineering_2026_Yedidya_Schwartz_orchestrator_sdlc_agent) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

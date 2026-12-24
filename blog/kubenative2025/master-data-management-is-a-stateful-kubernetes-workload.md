@@ -49,3 +49,5 @@ Data platform and data governance teams weighing a move of MDM onto Kubernetes, 
 ## Watch the talk
 
 [Cloud-Native MDM: Kubernetes Orchestration for Enterprise Data Quality at Scale](https://www.conf42.com/Kube_Native_2025_Rahul_Ameria_mdm_quality_orchestration) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

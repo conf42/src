@@ -47,3 +47,5 @@ Engineers and architects at insurers, or anyone building systems whose load foll
 ## Watch the talk
 
 [AI, Edge & Serverless: Reshaping Insurance Incident Response in the Cloud Era](https://www.conf42.com/Incident_Management_2025_Chandra_Prakash_Kathroju_edge_serverless_insurance) at Conf42 Incident Management 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

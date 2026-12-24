@@ -47,3 +47,5 @@ SAP basis and BW teams, and cloud architects asked to plan their company's first
 ## Watch the talk
 
 [Next-Gen SAP BW Migration: Seamless AWS Cloud Transformation with Enhanced Performance and Scalability](https://www.conf42.com/Python_2025_Gopikrishna_Yeturi_sap_migration_performance) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

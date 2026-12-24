@@ -59,3 +59,5 @@ Tech leads, engineering managers and platform teams about to launch something wi
 ## Watch the talk
 
 [Hack the Future: Mastering Pre-Mortem Analysis for Success](https://www.conf42.com/Platform_Engineering_2024_Laurent_Parenteau_hack_premortem_success) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

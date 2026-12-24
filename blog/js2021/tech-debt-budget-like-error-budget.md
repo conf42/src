@@ -53,3 +53,5 @@ Engineering managers and tech leads who need language to take tech debt to produ
 ## Watch the talk
 
 [How to deal with technical debt: lessons learned from 300+ engineering teams](https://www.conf42.com/JavaScript_2021_Alexandre_Omeyer_technical_deb_300_engineering_teams) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

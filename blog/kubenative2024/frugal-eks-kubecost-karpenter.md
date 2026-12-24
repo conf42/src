@@ -51,3 +51,5 @@ EKS operators who have Cluster Autoscaler running and a bill that keeps growing,
 ## Watch the talk
 
 [The Frugal k8s Engineer: Strategies for Amazon EKS](https://www.conf42.com/Kube_Native_2024_Piyush_Mattoo_Dariush_Azimi_karpenter_kubernetes_optimization) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

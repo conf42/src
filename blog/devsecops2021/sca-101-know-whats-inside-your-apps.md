@@ -62,3 +62,5 @@ The talk shows Trend Micro Cloud One with Open Source Security, Trend Micro's de
 ## Watch the talk
 
 [Software Composition Analysis 101: Knowing what’s inside your apps](https://www.conf42.com/DevSecOps_2021_Magno_Logan_software_composition_analysis_101) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

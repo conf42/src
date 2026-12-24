@@ -53,3 +53,5 @@ Java and Android developers who still reach for raw threads, or who avoid concur
 ## Watch the talk
 
 [Back to the CompletableFuture: Concurrency in Action](https://www.conf42.com/Enterprise_Software_2021_Dmitry_Vinnik_concurrency) at Conf42 Enterprise Software 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

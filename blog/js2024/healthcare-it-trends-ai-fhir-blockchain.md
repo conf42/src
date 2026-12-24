@@ -49,3 +49,5 @@ Engineers and architects joining a healthcare IT team who want a fast briefing o
 ## Watch the talk
 
 [Harnessing JavaScript for the Future of Healthcare IT: Emerging Technologies Transforming Patient Care](https://www.conf42.com/JavaScript_2024_VijayaAshwin_Jagadeesan_72_healthcareit_emergingtechnologies) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

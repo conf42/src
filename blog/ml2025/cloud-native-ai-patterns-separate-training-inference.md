@@ -45,3 +45,5 @@ Platform engineers inheriting an ML workload and ML engineers who want the ops v
 ## Watch the talk
 
 [Cloud-Native AI at Scale: Architectural Patterns for Enterprise Success](https://www.conf42.com/Machine_Learning_2025_Bhaskar_Goyal_enterprise_cloud_patterns) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

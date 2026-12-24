@@ -43,3 +43,5 @@ Product designers and front-end engineers building internal tools for high-stake
 ## Watch the talk
 
 [Emotional Intelligence in the Cloud: Adaptive Interfaces for Enterprise Decision-Making](https://www.conf42.com/Observability_2025_Karthik_Mohan_Muralidharan_intelligence_adaptive_interfaces) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

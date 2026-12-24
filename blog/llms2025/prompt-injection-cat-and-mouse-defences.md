@@ -49,3 +49,5 @@ Front-end and full-stack developers shipping LLM features, and product owners wh
 ## Watch the talk
 
 [Prompt Injection Attacks: Understanding and Mitigating Risks in LLM-Powered Web Apps](https://www.conf42.com/Large_Language_Models_LLMs_2025_Jorrik_Kiijnsma_attacks_risks_security) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

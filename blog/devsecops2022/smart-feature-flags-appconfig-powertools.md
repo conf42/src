@@ -51,3 +51,5 @@ Serverless teams on AWS who want flags without adding a third-party service, and
 ## Watch the talk
 
 [Level Up Your CI/CD With Smart AWS Feature Flags](https://www.conf42.com/DevSecOps_2022_Ran_Isenberg_level_up_cicd_smart_aws_feature_flags) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

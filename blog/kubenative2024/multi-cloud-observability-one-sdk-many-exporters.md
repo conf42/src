@@ -53,3 +53,5 @@ Engineers and leads whose services emit telemetry through a cloud vendor's SDK a
 ## Watch the talk
 
 [Simplifying Multi-Cloud Observability](https://www.conf42.com/Kube_Native_2024_Siri_Varma_Vegiraju_multicloud_observability_simplification) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

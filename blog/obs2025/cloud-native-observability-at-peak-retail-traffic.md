@@ -45,3 +45,5 @@ Platform and SRE engineers designing observability for high-traffic microservice
 ## Watch the talk
 
 [Cloud-Native Observability: Building Visible, Resilient, and Scalable Enterprise Systems](https://www.conf42.com/Observability_2025_Vamsi_Krishna_Munnangi_visible_resilient_scalable) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

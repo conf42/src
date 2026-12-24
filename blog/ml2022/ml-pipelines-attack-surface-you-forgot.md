@@ -59,3 +59,5 @@ ML engineers and data scientists who deploy their own models, and platform teams
 ## Watch the talk
 
 [Hacking and Securing Machine Learning Systems and Environments](https://www.conf42.com/Machine_Learning_2022_Joshua_Arvin_Lat_hacking_securing_systems_environments) at Conf42 Machine Learning 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

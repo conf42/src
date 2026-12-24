@@ -48,3 +48,5 @@ Network engineers who keep meaning to start with automation and don't know which
 ## Watch the talk
 
 [Introduction to Ansible for Network Engineers](https://www.conf42.com/Cloud_Native_2022_Jason_Belk_ansible_network_engineers) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

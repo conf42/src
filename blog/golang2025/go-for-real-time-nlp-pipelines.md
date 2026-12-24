@@ -43,3 +43,5 @@ Go developers who have been asked to put text classification or sentiment analys
 ## Watch the talk
 
 [Optimizing Data Transformation with Golang in AI Workflows](https://www.conf42.com/Golang_2025_Sunil_Kumar_Mudusu_ai_transformation_workflows) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

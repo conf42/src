@@ -55,3 +55,5 @@ Engineers and tech leads with an agent prototype that has impressed a room and n
 ## Watch the talk
 
 [From PoC to Production: Deploying Agentic AI at Enterprise Scale](https://www.conf42.com/MLOps_2026_Meher_Bhaskar_Madiraju_agentic_poc_deploying) at Conf42 MLOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

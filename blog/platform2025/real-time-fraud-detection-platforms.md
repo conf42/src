@@ -57,3 +57,5 @@ Platform engineers moving into fintech or joining a fraud analytics team, and da
 ## Watch the talk
 
 [Building Real-Time Analytics Platforms for Financial Crime Detection](https://www.conf42.com/Platform_Engineering_2025_Shivam_Tiwari_crime_analytics_detection) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

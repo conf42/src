@@ -51,3 +51,5 @@ Platform engineers designing preview or ephemeral environments, and engineering 
 ## Watch the talk
 
 [Declarative everything: a GitOps/automation-based approach to building efficient developer platforms](https://www.conf42.com/DevOps_2024_Debosmit_Ray_gitops_automation_efficient_platforms) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

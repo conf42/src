@@ -45,3 +45,5 @@ Tech leads facing a decomposition decision, and anyone who needs a structured wa
 ## Watch the talk
 
 [Platform Engineering Decision Framework: Microservices vs. Monolith for Scalable Cloud Infrastructure](https://www.conf42.com/Platform_Engineering_2025_Rajani_Jayantha_monolith_microservices_decision) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

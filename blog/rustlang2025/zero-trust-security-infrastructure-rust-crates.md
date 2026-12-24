@@ -47,3 +47,5 @@ Security and platform engineers planning a zero trust rollout who want to know w
 ## Watch the talk
 
 [Building Zero Trust Security Infrastructure in Rust: Memory Safety Meets Network Security](https://www.conf42.com/Rustlang_2025_Sachin_Kapoor_memory_security_safety) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Anyone running a production cluster who hasn't audited it against a list like th
 ## Watch the talk
 
 [Mastering Kubernetes Security: From Containers to Cluster Fortresses](https://www.conf42.com/DevSecOps_2024_Deepu_K_Sasidharan_kubernetes_security_containers) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

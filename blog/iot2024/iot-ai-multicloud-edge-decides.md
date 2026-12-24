@@ -45,3 +45,5 @@ Architects deciding where IoT workloads should run across clouds and the edge, w
 ## Watch the talk
 
 [IoT and AI-Powered Real-Time Optimization Across Multi-Cloud](https://www.conf42.com/Internet_of_Things_IoT_2024_Nandakumar_Ramachandran_Pezhery_ai_multicloud) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

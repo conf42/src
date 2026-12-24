@@ -55,3 +55,5 @@ AWS operators and security engineers who run RDS fleets, and anyone who has ever
 ## Watch the talk
 
 [Inside your cloud databases – the truth about your data security posture](https://www.conf42.com/Cloud_Native_2022_Mor_Manor_inside_cloud_databases_data_security_posture) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

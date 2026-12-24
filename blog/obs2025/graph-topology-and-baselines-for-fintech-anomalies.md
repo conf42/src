@@ -43,3 +43,5 @@ SREs and platform teams in banking, payments or insurance who are still alerting
 ## Watch the talk
 
 [Cloud-Native Observability for Financial Systems: Implementing Graph-Based Monitoring and Behavioral Analytics for 99% Anomaly Detection Accuracy](https://www.conf42.com/Observability_2025_Siva_Prakash_financial_anomaly_graph) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

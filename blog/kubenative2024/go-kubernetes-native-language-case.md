@@ -45,3 +45,5 @@ Developers and team leads deciding what to write their first operator or Kuberne
 ## Watch the talk
 
 [Golang and Native Kubernetes: A Symbiotic Relationship in Cloud-Native Application Development](https://www.conf42.com/Kube_Native_2024_Abhinav_Chunchu_golang_k8s_development) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

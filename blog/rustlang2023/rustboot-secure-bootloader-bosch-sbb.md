@@ -47,3 +47,5 @@ Embedded and firmware engineers weighing Rust for security-critical code, and an
 ## Watch the talk
 
 [SBB - Secure Building Blocks](https://www.conf42.com/Rustlang_2023_Yashwanth_Singh_M_sbb_secure_building_blocks) at Conf42 Rustlang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

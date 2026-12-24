@@ -55,3 +55,5 @@ Rookout is a live data collection and debugging platform: it collects data from 
 ## Watch the talk
 
 [Why you’re getting understandability wrong](https://www.conf42.com/Enterprise_Software_2021_Liran_Haimovitch_understandability_wrong) at Conf42 Enterprise Software 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

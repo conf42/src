@@ -47,3 +47,5 @@ Engineers building AI features for clinical, legal or other high-stakes workflow
 ## Watch the talk
 
 [Reliable AI for Clinical Handoffs: SRE Lessons for Safer Care Transitions](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Abhiram_Potharaju_reliable_clinical_handoffs) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

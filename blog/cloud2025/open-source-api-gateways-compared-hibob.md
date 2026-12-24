@@ -49,3 +49,5 @@ Platform and backend engineers shortlisting a gateway, especially on Kubernetes.
 ## Watch the talk
 
 [Navigating the World of API Gateways: A Comparative Analysis of Open Source Solutions](https://www.conf42.com/Cloud_Native_2025_Roman_Rastiehaiev_api_gateways_comparison) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -45,3 +45,5 @@ Engineers and technical leads in banks and fintechs planning an AI document-proc
 ## Watch the talk
 
 [AI as a Strategic Asset: Building Competitive Advantage in Financial Services and Enterprises](https://www.conf42.com/Large_Language_Models_LLMs_2025_Jitender_Jain_strategic_asset_advantage) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

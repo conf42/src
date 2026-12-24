@@ -54,3 +54,5 @@ ML platform engineers and data governance leads in regulated industries who are 
 ## Watch the talk
 
 [Automating AI Ethics: MLOps-Native Data Governance for Production-Ready Generative AI Pipelines](https://www.conf42.com/MLOps_2025_Bhanu_Maryala_automating_ai_ethics) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

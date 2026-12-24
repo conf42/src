@@ -53,3 +53,5 @@ Developers and SREs at the start of their chaos engineering journey, and team le
 ## Watch the talk
 
 [Chaos Engineering for Resilient Microservices](https://www.conf42.com/Chaos_Engineering_2025_Muhammad_Ahmad_Saeed_chaos_microservices_engineering) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

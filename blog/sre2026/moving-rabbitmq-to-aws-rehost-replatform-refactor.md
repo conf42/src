@@ -55,3 +55,5 @@ Teams running RabbitMQ or ActiveMQ on-prem with a cloud migration on the roadmap
 ## Watch the talk
 
 [Migration from On-Prem Messaging System to The Cloud: What, How and Why](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Ran_Tao_migration_prem_messaging) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

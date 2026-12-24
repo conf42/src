@@ -47,3 +47,5 @@ Early-career developers stuck between languages, mentors who want a reminder of 
 ## Watch the talk
 
 [How Golang Changed My Life](https://www.conf42.com/Golang_2025_Namkat_Cedrick_career_experience_journey) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ SREs, platform engineers and incident commanders who need the network vocabulary
 ## Watch the talk
 
 [Mastering Network Resilience and Scalability: Routing & Switching Foundations for Incident Management](https://www.conf42.com/Incident_Management_2024_Ravi_Theja_Kambhampati_38_network_resilience_scalability) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

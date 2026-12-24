@@ -49,3 +49,5 @@ Engineering leaders building a roadmap for AI in their platform, and SREs who wa
 ## Watch the talk
 
 [AI-Driven Platform Engineering: 47% Faster CI/CD & Developer Experience](https://www.conf42.com/Platform_Engineering_2025_Praveen_Kumar_Guguloth_faster_experience_developer) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

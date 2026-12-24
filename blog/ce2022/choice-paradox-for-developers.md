@@ -57,3 +57,5 @@ Developers and tech leads who lose afternoons to small decisions, and managers w
 ## Watch the talk
 
 [Learning to overcome the choice paradox](https://www.conf42.com/Chaos_Engineering_2022_Fabricio_Buzeto_learning_to_overcome_the_choice_paradox) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

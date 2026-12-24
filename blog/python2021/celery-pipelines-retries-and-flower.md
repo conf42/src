@@ -52,3 +52,5 @@ Python and Django developers who already run Celery and want a checklist of the 
 ## Watch the talk
 
 [To build a production-ready distributed task queue system with celery](https://www.conf42.com/Python_2021_Vishrut_Kohli_productionready_distributed_task_queue_system_celery_django_queing) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

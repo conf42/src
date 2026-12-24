@@ -47,3 +47,5 @@ Front-end engineers building analytics products, data engineers who hand them AP
 ## Watch the talk
 
 [Cross-Cloud Campaign Analytics Meets JavaScript: Building Scalable Frontends for Big Data Insights](https://www.conf42.com/JavaScript_2025_Sruthi_Erra_Hareram_cross_campaign_analytics) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -60,3 +60,5 @@ Teleport unifies access to SSH servers, Kubernetes clusters, web applications an
 ## Watch the talk
 
 [Four Golden Signals: Monitoring the health of your service](https://www.conf42.com/Site_Reliability_Engineering_2022_Michael_McAllister_four_golden_signals_monitoring_health_service) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

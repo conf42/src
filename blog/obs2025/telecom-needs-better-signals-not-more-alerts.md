@@ -45,3 +45,5 @@ Operations and SRE teams in telecom or any network-heavy business drowning in al
 ## Watch the talk
 
 [Observability-Driven Intelligence: AI-Powered Anomaly Detection for Telecom Service Reliability](https://www.conf42.com/Observability_2025_Ajay_Averineni_service_telecom_reliability) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

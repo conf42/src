@@ -61,3 +61,5 @@ DevOps, SRE and platform engineers who want to know what quantum would mean for 
 ## Watch the talk
 
 [Quantum CloudOps: Architecting Future-Ready Digital Ecosystems through Quantum-Enhanced DevOps and Hybrid Cloud Integration](https://www.conf42.com/Quantum_Computing_2025_Srinivas_Sriram_Mantrala_quantum_cloudops_devops) at Conf42 Quantum Computing 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

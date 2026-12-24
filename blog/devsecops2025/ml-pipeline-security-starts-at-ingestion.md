@@ -49,3 +49,5 @@ Platform and MLOps engineers who own the path from data lake to endpoint, securi
 ## Watch the talk
 
 [DevSecOps for AI: Embedding Security and Ethics into the Machine Learning Pipeline](https://www.conf42.com/DevSecOps_2025_Rajkumar_Sukumar_ai_ml_ethics) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

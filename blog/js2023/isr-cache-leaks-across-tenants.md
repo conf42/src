@@ -49,3 +49,5 @@ Anyone building SaaS on Next.js that serves customers on their own domains, and 
 ## Watch the talk
 
 [Building a Scalable Multi-Tenant Frontend Architecture for an E-Commerce Platform](https://www.conf42.com/JavaScript_2023_Guilherme_Dalla_Rosa_architecture_ecommerce_platform) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

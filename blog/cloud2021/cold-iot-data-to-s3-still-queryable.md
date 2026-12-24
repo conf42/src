@@ -50,3 +50,5 @@ MongoDB makes the MongoDB Atlas cloud database, whose Data Lake and Online Archi
 ## Watch the talk
 
 [Save The World And Money with MongoDB Data Lakes](https://www.conf42.com/Cloud_Native_2021_Joe_Karlsson_save_the_world_data_lakes) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

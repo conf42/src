@@ -51,3 +51,5 @@ Integration engineers in healthcare evaluating MuleSoft or the API-led pattern, 
 ## Watch the talk
 
 [API-Led Healthcare Transformation: Enhancing Interoperability, Diagnostics & Personalized Medicine with MuleSoft](https://www.conf42.com/Cloud_Native_2025_Venugopal_Reddy_Depa_api_healthcare_interoperability) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

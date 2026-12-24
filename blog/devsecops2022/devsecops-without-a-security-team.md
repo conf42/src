@@ -56,3 +56,5 @@ DevOps engineers and engineering leads at small and mid-sized companies who've b
 ## Watch the talk
 
 [How to fit Sec into DevOps without Security team](https://www.conf42.com/DevSecOps_2022_Roman_Zhukov_fit_sec_into_devops_security_team) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

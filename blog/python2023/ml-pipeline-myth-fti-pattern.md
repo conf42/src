@@ -55,3 +55,5 @@ Data scientists whose notebook model never made it to production, and ML enginee
 ## Watch the talk
 
 [The machine learning pipeline is a myth - build production ML systems with feature/training/inference pipelines](https://www.conf42.com/Python_2023_Jim_Dowling_pipeline_myth_production_ml_systems_feature_training_inference_pipelines) at Conf42 Python 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

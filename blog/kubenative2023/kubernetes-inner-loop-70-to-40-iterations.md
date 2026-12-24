@@ -53,3 +53,5 @@ Developers on teams where a one-line change still means waiting for an image bui
 ## Watch the talk
 
 [Closing the Developer Experience Gap of Kubernetes Development](https://www.conf42.com/Kube_Native_2023_Edidiong_Asikpo_closing_developer_experience_gap) at Conf42 Kube Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Anyone running read-heavy traffic with sharp peaks, and teams looking at a cloud
 ## Watch the talk
 
 [Scaling: from 0 to 25 million users](https://www.conf42.com/DevOps_2025_Josip_Stuhli_scaling_users_performance) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

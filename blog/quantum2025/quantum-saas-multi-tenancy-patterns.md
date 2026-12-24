@@ -50,3 +50,5 @@ SaaS architects and platform engineers who own tenancy, isolation and capacity p
 ## Watch the talk
 
 [Quantum-Enhanced SaaS Architecture: Convergence of Quantum Computing, Edge Processing, and Multi-Tenancy](https://www.conf42.com/Quantum_Computing_2025_Srikar_Kompella_quantum_saas_architecture) at Conf42 Quantum Computing 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

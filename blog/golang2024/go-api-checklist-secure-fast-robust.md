@@ -59,3 +59,5 @@ Developers building or reviewing their first production Go API, and leads who wa
 ## Watch the talk
 
 [Optimizing Performance and Security: Crafting Robust APIs with Go](https://www.conf42.com/Golang_2024_Prabesh_Thapa_optimizing_performance_security) at Conf42 Golang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

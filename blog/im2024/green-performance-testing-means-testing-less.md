@@ -52,3 +52,5 @@ Performance engineers and QA leads who own load-test budgets, and SREs who run g
 ## Watch the talk
 
 [Sustainability with Performance & Resilience Testing](https://www.conf42.com/Incident_Management_2024_Arun_Kumar_Dutta_8_sustainability_performance_resilience) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -54,3 +54,5 @@ Platform engineers drafting a roadmap, and engineering managers whose teams comp
 ## Watch the talk
 
 [Environment as a service: unlock innovation and speed up products development](https://www.conf42.com/DevOps_2025_Caio_Medeiros_Pinto_environment_products_innovation) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

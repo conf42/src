@@ -55,3 +55,5 @@ On-call engineers, SREs and the people who manage them. It is light on tooling a
 ## Watch the talk
 
 [Don't Forget the Humans](https://www.conf42.com/DevOps_2023_Julie_Gunderson_Ana_Margarita_Medina_dont_forget_humans) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Security people building or rescuing an AppSec program, and DevOps engineers who
 ## Watch the talk
 
 [DevSecOps: More Than Just Pipelines](https://www.conf42.com/DevSecOps_2023_Tanya_Janca_more_than_pipelines) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

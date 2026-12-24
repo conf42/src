@@ -49,3 +49,5 @@ ML platform and infrastructure engineers moving from single-node or modest multi
 ## Watch the talk
 
 [MLOps at Trillion-Parameter Scale: Operationalizing Large Language Model Training Pipelines](https://www.conf42.com/MLOps_2025_Anjan_Dash_mlops_trillion_parameter) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

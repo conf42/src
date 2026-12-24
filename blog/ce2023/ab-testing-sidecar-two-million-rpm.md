@@ -54,3 +54,5 @@ Engineers designing any high-read, CPU-heavy internal platform: feature flag ser
 ## Watch the talk
 
 [A/B testing platform at scale](https://www.conf42.com/Chaos_Engineering_2023_Riteek_Srivastava_ab_testing_platform_at_scale) at Conf42 Chaos Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

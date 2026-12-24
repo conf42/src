@@ -51,3 +51,5 @@ Platform and infrastructure engineers supporting data teams, and data engineerin
 ## Watch the talk
 
 [DataOps as a Service](https://www.conf42.com/DevOps_2023_Antoni_Ivanov_dataops_aas) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

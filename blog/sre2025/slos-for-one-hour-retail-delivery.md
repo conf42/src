@@ -49,3 +49,5 @@ SREs and architects in retail, e-commerce or logistics who need a template for S
 ## Watch the talk
 
 [Scaling Reliability: SRE Principles in AI-Driven Retail Logistics Platforms](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srinivas_Ankam_scaling_reliability_sre) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

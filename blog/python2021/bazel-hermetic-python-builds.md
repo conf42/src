@@ -48,3 +48,5 @@ Python teams in regulated or safety-critical work (he builds for autonomous driv
 ## Watch the talk
 
 [Reproducible Builds with Bazel](https://www.conf42.com/Python_2021_Gaspare_Vitta_Reproducible_Builds_Bazel) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

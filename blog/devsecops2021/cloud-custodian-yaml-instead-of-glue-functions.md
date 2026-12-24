@@ -63,3 +63,5 @@ WeScale, founded in 2015 with a community of about 50 cloud experts in Paris, Na
 ## Watch the talk
 
 [Compliance As Code with Cloud Custodian](https://www.conf42.com/DevSecOps_2021_Ismael_Hommani_Tanguy_Combe_compliance_as_code_cloud_custodian) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

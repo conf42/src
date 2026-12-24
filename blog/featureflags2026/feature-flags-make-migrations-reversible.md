@@ -63,3 +63,5 @@ Harness sponsored Conf42 Feature Flags 2026. The flag practices in this talk map
 ## Watch the talk
 
 [Making Cloud-Native Migrations Gradual, Measurable, and Reversible](https://www.conf42.com/Feature_Flags_2026_Ryan_Vila_feature_flags_migration) at Conf42 Feature Flags 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

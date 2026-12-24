@@ -51,3 +51,5 @@ Data engineers who have been handed an IoT project, and makers who want their Ra
 ## Watch the talk
 
 [Building IoT Applications With Open Source](https://www.conf42.com/Internet_of_Things_IoT_2024_Tim_Spann_opensource_build) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

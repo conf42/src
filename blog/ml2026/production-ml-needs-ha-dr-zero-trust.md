@@ -45,3 +45,5 @@ Platform and cloud operations leads planning where ML workloads will run, and an
 ## Watch the talk
 
 [From Reliable Models to Resilient ML Platforms: Designing Secure, Highly Available Infrastructure for Production Machine Learning](https://www.conf42.com/Machine_Learning_2026_Srinivas_Talasila_compliance_governance_ai) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

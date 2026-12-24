@@ -50,3 +50,5 @@ Anyone who has put an agent behind a flag and called it a kill switch. It's a ti
 ## Watch the talk
 
 [Your AI Kill Switch Is Probably Broken](https://www.conf42.com/Feature_Flags_2026_Parthiban_Rajasekaran_ai_kill_switch) at Conf42 Feature Flags 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

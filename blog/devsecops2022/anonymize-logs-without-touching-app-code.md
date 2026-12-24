@@ -49,3 +49,5 @@ Platform, SRE and DevOps engineers who have been handed a compliance requirement
 ## Watch the talk
 
 [Anonymize application logs in DevOps way](https://www.conf42.com/DevSecOps_2022_Leonid_Yankulin_structured_logging_google_cloud) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

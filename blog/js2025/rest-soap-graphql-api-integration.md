@@ -49,3 +49,5 @@ Developers and junior architects who need one map of API styles, middleware and 
 ## Watch the talk
 
 [API Integration with JavaScript: Scalable, Secure, and Future-Ready Systems](https://www.conf42.com/JavaScript_2025_Darshini_Jayaprakash_integration_tech_tools) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

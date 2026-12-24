@@ -55,3 +55,5 @@ Platform and ML engineers who want local or edge inference without Python images
 ## Watch the talk
 
 [Self-hosted LLMs across all your devices and GPUs](https://www.conf42.com/Large_Language_Models_LLMs_2024_Michael_Yuan_Selfhost_LLMs_on_Macacross_devices_Fast_and_Efficient) at Conf42 Large Language Models (LLMs) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

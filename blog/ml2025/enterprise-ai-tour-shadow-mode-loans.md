@@ -49,3 +49,5 @@ Engineers and managers new to enterprise AI who want the whole picture on one pa
 ## Watch the talk
 
 [AI-Driven Transformation: Revolutionizing Operations with Intelligent Automation & Decision Support](https://www.conf42.com/Machine_Learning_2025_Balakrishna_Sudabathula_automation_operations_decision) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

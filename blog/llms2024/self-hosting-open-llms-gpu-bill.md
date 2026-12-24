@@ -49,3 +49,5 @@ Teams writing a build-versus-buy memo for LLM serving, and anyone who assumes op
 ## Watch the talk
 
 [Running an open source LLM](https://www.conf42.com/Large_Language_Models_LLMs_2024_Bongani_Shongwe_opensource_llm_running) at Conf42 Large Language Models (LLMs) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

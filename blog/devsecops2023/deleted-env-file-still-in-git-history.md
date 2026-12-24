@@ -52,3 +52,5 @@ Related Conf42 talks:
 ## Watch the talk
 
 [Git those secrets out your repos!](https://www.conf42.com/DevSecOps_2023_Daniel_OatesLee_git_secrets_repos) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

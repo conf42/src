@@ -41,3 +41,5 @@ Engineers and testers moving into healthcare or life sciences who want a quick o
 ## Watch the talk
 
 [AI in Healthcare: Predictive Analytics Transforming Patient Care with 37.5% CAGR Growth by 2030](https://www.conf42.com/Python_2025_Veda_Swaroop_Meduri_ai_healthcare_analytics) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -45,3 +45,5 @@ Engineers and architects who own cloud platforms and need a structured overview 
 ## Watch the talk
 
 [Chaos-Driven Cloud Security: Building Resilient Defense Systems Through Controlled Failure](https://www.conf42.com/Chaos_Engineering_2025_Sandeep_Batchu_security_cloud_defense) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

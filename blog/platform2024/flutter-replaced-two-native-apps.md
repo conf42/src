@@ -56,3 +56,5 @@ Mobile leads deciding whether to merge two native codebases, and iOS developers 
 ## Watch the talk
 
 [Cross-Platform Development from the Perspective of the Native Mobile Developer](https://www.conf42.com/Platform_Engineering_2024_Dmitry_Taraev_crossplatform_development_mobile) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

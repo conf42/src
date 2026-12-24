@@ -55,3 +55,5 @@ Anyone who has added an MCP server to their IDE this year, and platform or secur
 ## Watch the talk
 
 [Supercharging DevOps with MCP (Without Opening a Security Hole)](https://www.conf42.com/DevSecOps_2025_Alex_Shershebnev_cloud_mcp_secure) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

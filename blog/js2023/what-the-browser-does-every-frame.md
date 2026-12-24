@@ -68,3 +68,5 @@ Frontend developers who know the event loop from interview prep but have never c
 ## Watch the talk
 
 [We are all good with browsers made by others](https://www.conf42.com/JavaScript_2023_Francesco_Sciuti_browsers_made_by_others) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

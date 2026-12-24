@@ -55,3 +55,5 @@ Formidable is a consultancy that partners with companies to build for the modern
 ## Watch the talk
 
 [Optimizing incident response thanks to Chaos Engineering](https://www.conf42.com/Chaos_Engineering_2022_Paul_Marsicovetere_optimizing_incident_response) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -46,3 +46,5 @@ Python developers and students building their first text classifier, and enginee
 ## Watch the talk
 
 [SMS Spam Detection Using Python](https://www.conf42.com/Python_2025_Ajay_Krishnan_Prabhakaran_sms_spam_python) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

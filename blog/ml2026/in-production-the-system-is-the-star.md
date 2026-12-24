@@ -45,3 +45,5 @@ ML platform engineers on GCP, and anyone whose models are live but whose monitor
 ## Watch the talk
 
 [From Experiment to Enterprise: Building Scalable, Observable MLOps Systems on Google Cloud](https://www.conf42.com/Machine_Learning_2026_Ancilia_Dmello_forecasting_inventory_retail) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -52,3 +52,5 @@ Engineers and data people starting on a recommendation or loyalty project who wa
 ## Watch the talk
 
 [Leveraging AI-Driven Insights for Incident Management: Enhancing Customer Retention through Strategic Personalization](https://www.conf42.com/Incident_Management_2024_Anandakumar_Kumaravelu_4_ai_retention_personalization) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

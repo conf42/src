@@ -49,3 +49,5 @@ SREs who have heard of chaos engineering but filed it under Netflix-only. Anyone
 ## Watch the talk
 
 [SREs love Chaos Engineering](https://www.conf42.com/Site_Reliability_Engineering_2020_Mikolaj_Pawlikowski_sre_chaos_engineering) at Conf42 Site Reliability Engineering 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

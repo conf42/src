@@ -56,3 +56,5 @@ Related Conf42 talks at the same event: [Go Containerless on Kubernetes with Web
 ## Watch the talk
 
 [Rust in Edge Computing: Enhancing Performance and Security](https://www.conf42.com/Rustlang_2024_Venukumar_Chirlawar_edge_computing_security) at Conf42 Rustlang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

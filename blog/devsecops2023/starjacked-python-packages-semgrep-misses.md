@@ -53,3 +53,5 @@ Python developers who `pip install` from a README, platform teams running build 
 ## Watch the talk
 
 [Your trusty Python package: TTPs of attacks on OSS in Python](https://www.conf42.com/DevSecOps_2023_Leonid_Akinin_trusty_package_ttps_oss_python) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

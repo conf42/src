@@ -55,3 +55,5 @@ Data engineers moving into healthcare, architects designing PHI-heavy pipelines,
 ## Watch the talk
 
 [Harnessing Advanced Analytics and AI to Transform Clinical Robotics and Healthcare](https://www.conf42.com/Robotics_2025_Srinivasa_SKN_Ambati_healthcare_analytics_ai) at Conf42 Robotics 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -52,3 +52,5 @@ Engineers and managers in financial services who are new to MLOps and want the v
 ## Watch the talk
 
 [MLOps at Scale: Operationalizing Machine Learning for Financial Risk and Fraud Detection in Cloud-Native Environments](https://www.conf42.com/MLOps_2025_Dileep_Kumar_Kanimetta_mlops_scale_operationalizing) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

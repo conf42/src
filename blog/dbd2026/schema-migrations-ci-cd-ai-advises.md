@@ -49,3 +49,5 @@ Backend and platform engineers who ship migrations through CI/CD and are being h
 ## Watch the talk
 
 [Schema Migrations in CI/CD: When AI Helps, When It Hurts, and How to Tell the Difference](https://www.conf42.com/Database_DevOps_2026_Ahmed_Tariq_postgres_mysql_scaling) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

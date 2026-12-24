@@ -40,3 +40,5 @@ Engineers who support billing, CRM or SAP revenue stacks and want the business v
 ## Watch the talk
 
 [Leveraging AI and Predictive Analytics for Revenue Optimization in Enterprise Architecture](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vikas_Vallakonda_leveraging_ai_predictive) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

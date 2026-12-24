@@ -63,3 +63,5 @@ Sakshyam describes Teleport as passwordless access to infrastructure: SSH server
 ## Watch the talk
 
 [Defining Steady States and Developing Hypotheses for Security Chaos Engineering](https://www.conf42.com/Chaos_Engineering_2022_Sakshyam_Shah_steady_states_developing_hypotheses) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

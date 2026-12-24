@@ -45,3 +45,5 @@ Engineering managers and PMs tired of estimates that drift, and platform teams t
 ## Watch the talk
 
 [AI-Driven Engineering Quality: How We Use Machine Learning to Predict Delivery Time and Improve Code Reliability](https://www.conf42.com/Machine_Learning_2026_Tim_Markin_feature_stores_management) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

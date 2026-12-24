@@ -57,3 +57,5 @@ Engineers and tech leads who want to see what a first quantum job looks like end
 ## Watch the talk
 
 [Quantum computing — is it real or just hype?](https://www.conf42.com/Quantum_Computing_2023_Michal_Jankowski_real_or_hype) at Conf42 Quantum Computing 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

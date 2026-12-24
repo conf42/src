@@ -45,3 +45,5 @@ Healthcare data engineers, ML platform owners and security or compliance leads i
 ## Watch the talk
 
 [Protecting PHI in Machine Learning Development Environments](https://www.conf42.com/Machine_Learning_2026_Reshma_Vemula_pipelines_orchestration_mlops) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

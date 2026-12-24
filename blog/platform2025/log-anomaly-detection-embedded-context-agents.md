@@ -49,3 +49,5 @@ Observability and platform engineers designing log pipelines, and teams whose al
 ## Watch the talk
 
 [Anomaly Detection for Platform Logs using Embedded Context Agents](https://www.conf42.com/Platform_Engineering_2025_Konstantin_Berezin_context_agents) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

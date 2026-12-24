@@ -57,3 +57,5 @@ Teams putting their first services on AKS or EKS, and managers who need a one-pa
 ## Watch the talk
 
 [Securing the Kubernetes Ecosystem: A Comprehensive Multi-Level Framework](https://www.conf42.com/DevSecOps_2024_Thiyagarajan_Aramudhan_kubernetes_framework_security) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

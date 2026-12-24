@@ -50,3 +50,5 @@ Data platform engineers who own on-call for pipelines and want a structure for a
 ## Watch the talk
 
 [Beyond Manual Firefighting: Building Self-Healing Data Pipelines with AI for Platform Engineering](https://www.conf42.com/Platform_Engineering_2025_Lakshmi_Srinivasarao_Kothamasu_firefighting_manual_pipelines) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

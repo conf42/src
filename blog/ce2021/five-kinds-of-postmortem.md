@@ -55,3 +55,5 @@ bxblue is the company where Buzeto is CTO and where his team runs postmortems th
 ## Watch the talk
 
 [Día de los Muertos - Postmortems that saves lives](https://www.conf42.com/Chaos_Engineering_2021_Fabricio_Buzeto_dia_de_los_muertos_postmortems) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

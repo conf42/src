@@ -47,3 +47,5 @@ SREs, DevOps and platform engineers whose runbooks live in a wiki nobody trusts,
 ## Watch the talk
 
 [Automate your CloudOps and Spend Less Time Doing Operations](https://www.conf42.com/Python_2023_Doug_Sillars_automate_cloudops_operations) at Conf42 Python 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

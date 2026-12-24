@@ -51,3 +51,5 @@ Mobile leads with more than one debug menu, and platform engineers who want a cl
 ## Watch the talk
 
 [Building an Internal Mobile Platform: A Plugin-Based Dev Mode Framework](https://www.conf42.com/Platform_Engineering_2026_Denis_Galkin_mobile_plugin_framework) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

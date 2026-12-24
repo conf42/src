@@ -58,3 +58,5 @@ SREs and SOC analysts who live in ELK and want a weekend project that makes raw 
 ## Watch the talk
 
 [GPT: Revolutionizing Monitoring and Logging Systems](https://www.conf42.com/Site_Reliability_Engineering_2023_Clay_Langston_gpt_monitoring_logging_systems) at Conf42 Site Reliability Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

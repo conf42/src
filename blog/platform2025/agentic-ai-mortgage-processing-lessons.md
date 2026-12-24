@@ -46,3 +46,5 @@ Architects designing multi-agent systems for any long-running, regulated workflo
 ## Watch the talk
 
 [Building Agentic AI Platforms: Lessons from Autonomous Mortgage Processing at Scale](https://www.conf42.com/Platform_Engineering_2025_Naganarendar_Chitturi_mortgage_autonomous_lessons) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

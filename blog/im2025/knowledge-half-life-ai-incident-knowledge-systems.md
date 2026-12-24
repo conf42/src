@@ -50,3 +50,5 @@ SRE leads and platform teams whose postmortems vanish into a wiki, and anyone sk
 ## Watch the talk
 
 [AI-Powered Knowledge Systems for Resilient Cloud Incident Response](https://www.conf42.com/Incident_Management_2025_Mahmood_Nawaz_knowledge_cloud_resilience) at Conf42 Incident Management 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

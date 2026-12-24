@@ -60,3 +60,5 @@ Developers and QA engineers new to accessibility, and platform teams wondering w
 ## Watch the talk
 
 [Accessibility Testing 101](https://www.conf42.com/Kube_Native_2023_Erissa_Duvall_accessibility_testing_101) at Conf42 Kube Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

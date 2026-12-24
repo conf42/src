@@ -58,3 +58,5 @@ Backend developers who own features end to end, SREs whose dashboards are all gr
 ## Watch the talk
 
 [How to monitor your business, and not just your pods](https://www.conf42.com/Kube_Native_2024_Or_Rozenzweig_business_monitoring_pods_monitoring) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

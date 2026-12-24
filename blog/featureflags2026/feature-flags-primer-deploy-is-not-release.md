@@ -47,3 +47,5 @@ Developers, testers and product people meeting feature flags for the first time,
 ## Watch the talk
 
 [Beyond On and Off: Using Feature Flags for Safer Cloud Deployments](https://www.conf42.com/Feature_Flags_2026_Emmanuela_Opurum_flags_cloud_deployments) at Conf42 Feature Flags 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

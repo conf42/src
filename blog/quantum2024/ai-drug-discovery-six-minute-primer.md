@@ -50,3 +50,5 @@ Engineers and data people curious about pharma who want the vocabulary (ChEMBL, 
 ## Watch the talk
 
 [Quantum Advances in Pharma: Bridging AI and Quantum Computing for Drug Discovery](https://www.conf42.com/Quantum_Computing_2024_Amit_Taneja_quantum_advances_pharma) at Conf42 Quantum Computing 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

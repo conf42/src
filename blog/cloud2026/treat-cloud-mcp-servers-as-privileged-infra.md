@@ -54,3 +54,5 @@ Security engineers, cloud architects and AI platform teams about to put MCP serv
 ## Watch the talk
 
 [Cloud MCP Servers Under Fire: Security Risks, Vulnerability Patterns, and Practical Defenses](https://www.conf42.com/Cloud_Native_2026_Aleksandr_Pinaev_security_vulnerabilities_compliance) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

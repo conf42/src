@@ -60,3 +60,5 @@ Anyone who writes tests because the pipeline makes them, and team leads looking 
 ## Watch the talk
 
 [Fall in LOVE with Unit Testing!](https://www.conf42.com/Rustlang_2023_Joe_Skeen_love_unit_testing) at Conf42 Rustlang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

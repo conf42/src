@@ -48,3 +48,5 @@ ML and backend engineers building search or recommendations in e-commerce, espec
 ## Watch the talk
 
 [Mastering Real-Time Personalization: Innovations in Neural Ranking Architectures](https://www.conf42.com/Python_2025_Vedant_Agarwal_personalization_neural_ranking) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

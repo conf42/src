@@ -54,3 +54,5 @@ Tech leads on Go codebases with more than one team committing, and anyone who ha
 ## Watch the talk
 
 [Using Arch-Go to continuously test the quality of our architecture](https://www.conf42.com/Golang_2021_Francisco_Daines_archgo_architecture_tooling_test_guidelines_automation) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

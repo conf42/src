@@ -59,3 +59,5 @@ Data scientists about to ship their first model, especially at a startup, and le
 ## Watch the talk
 
 [Deploying ML models and all the things that go wrong](https://www.conf42.com/Machine_Learning_2021_Marianna_Diachuk_Deploying_machine_learning_models) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

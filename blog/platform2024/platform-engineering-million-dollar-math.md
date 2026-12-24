@@ -56,3 +56,5 @@ Engineering managers and heads of platform who need to justify a platform team t
 ## Watch the talk
 
 [Platform Engineering - a 1 mln $ worth change](https://www.conf42.com/Platform_Engineering_2024_Krzysztof_Halasa_1mln_worth_change) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

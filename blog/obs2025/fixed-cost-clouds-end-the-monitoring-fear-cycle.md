@@ -43,3 +43,5 @@ Engineers and engineering managers who have ever dropped a log level, shortened 
 ## Watch the talk
 
 [Dashboards, Not Drama: How Fixed-Cost Clouds Made Observability Fun Again](https://www.conf42.com/Observability_2025_Denish_Tomar_dashboards_clouds_fun) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

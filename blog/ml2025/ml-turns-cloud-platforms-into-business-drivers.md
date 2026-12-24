@@ -49,3 +49,5 @@ Engineering managers and platform leads building the business case for ML in ope
 ## Watch the talk
 
 [Architecting Intelligent Platforms: How Machine Learning Transforms Cloud Infrastructure for Business Value](https://www.conf42.com/Machine_Learning_2025_Baba_Prasad_Pendyala_platforms_infrastructure_intelligent) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

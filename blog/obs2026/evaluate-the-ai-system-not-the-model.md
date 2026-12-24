@@ -45,3 +45,5 @@ Engineers and product owners moving a GenAI feature from pilot to production, es
 ## Watch the talk
 
 [From Benchmarks to Business Impact: Evaluating Generative AI in Production](https://www.conf42.com/Observability_2026_Srikanth_Devarakonda_llms_evals_benchmarks) at Conf42 Observability 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

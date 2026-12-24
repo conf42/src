@@ -51,3 +51,5 @@ Front-end developers tired of maintaining placeholder twins of every card, and a
 ## Watch the talk
 
 [Skeleton Mammoth - or how I've been solving the problem of reusable Skeleton Loaders](https://www.conf42.com/JavaScript_2023_Aleksandr_Tkachenko_skeleton_mammoth_reusable_loaders) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

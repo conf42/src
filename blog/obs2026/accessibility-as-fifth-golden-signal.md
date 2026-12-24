@@ -54,3 +54,5 @@ Frontend and platform engineers who already run Grafana and want a cheap, concre
 ## Watch the talk
 
 [The Fifth Golden Signal: Making Accessibility Observable](https://www.conf42.com/Observability_2026_Victoria_Nduka_accessibility_slos_goldensignals) at Conf42 Observability 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

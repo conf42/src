@@ -49,3 +49,5 @@ SREs and platform teams with a big, old, business-critical system and a mandate 
 ## Watch the talk
 
 [From Lift-and-Shift to Kubernetes: A Two-Phase DevOps Modernization](https://www.conf42.com/DevOps_2026_Harris_Baskaran_kubernetes_modernization_containers) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

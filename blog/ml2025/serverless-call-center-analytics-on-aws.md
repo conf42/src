@@ -55,3 +55,5 @@ Engineers at banks, insurers or any regulated business with a contact center, es
 ## Watch the talk
 
 [AI-Powered Customer Insights for Financial Services](https://www.conf42.com/Machine_Learning_2025_Neha_Thakur_insights_financial_customer) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

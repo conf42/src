@@ -53,3 +53,5 @@ Mid-level and senior engineers who feel unheard, and tech leads who want languag
 ## Watch the talk
 
 [Why People, Not Yet Another Tool, Hold the Key to Tech Success](https://www.conf42.com/Chaos_Engineering_2025_Pierluigi_Meloni_success_people_tech) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ SREs and platform teams being asked to "add AI" to on-call, and anyone evaluatin
 ## Watch the talk
 
 [LLM Agents for Site Reliability: Production-Safe Architectures for AI-Powered Incident Response](https://www.conf42.com/Machine_Learning_2026_Sumit_Kaul_architecture_design_patterns) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

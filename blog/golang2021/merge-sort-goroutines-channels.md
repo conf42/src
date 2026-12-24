@@ -50,3 +50,5 @@ Developers who know basic Go syntax and want to see goroutines, WaitGroups and c
 ## Watch the talk
 
 [Concurrency for beginners](https://www.conf42.com/Golang_2021_Jayaganesh_Kalyanasundaram_concurrency_for_beginners) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Data scientists working on retention, pricing or marketing offers, and anyone wh
 ## Watch the talk
 
 [Optimizing Subscription Services with Uplift Modeling](https://www.conf42.com/Large_Language_Models_LLMs_2025_Dmitriy_Zolotukhin_subscription_uplift_modeling) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

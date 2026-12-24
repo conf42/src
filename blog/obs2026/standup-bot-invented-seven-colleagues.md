@@ -45,3 +45,5 @@ Anyone shipping LLM features or letting agents write code they are on call for. 
 ## Watch the talk
 
 [Three Hours Debugging Code I Never Wrote](https://www.conf42.com/Observability_2026_Artemis_Leonardou_debugging_agents_codegeneration) at Conf42 Observability 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

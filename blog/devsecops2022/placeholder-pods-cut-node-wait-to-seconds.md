@@ -53,3 +53,5 @@ Anyone running bursty workloads on the cluster autoscaler, and teams arguing abo
 ## Watch the talk
 
 [Proactive cluster autoscaling in Kubernetes](https://www.conf42.com/DevSecOps_2022_Chris_NesbittSmith_proactive_cluster_autoscaling_kubernetes) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

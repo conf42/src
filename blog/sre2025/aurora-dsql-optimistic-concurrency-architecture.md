@@ -55,3 +55,5 @@ Anyone evaluating distributed SQL, and engineers who like to know what happens b
 ## Watch the talk
 
 [Amazon Aurora DSQL: The Future of Scalable, Distributed Relational Databases](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Samuel_Baruffi_amazon_aurora_dsql) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

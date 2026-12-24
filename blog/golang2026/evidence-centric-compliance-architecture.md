@@ -49,3 +49,5 @@ Architects and backend engineers in fintech, insurance or any regulated onboardi
 ## Watch the talk
 
 [Designing for Defensibility: Evidence-Centric Compliance Architecture in Customer-Facing Financial Platforms](https://www.conf42.com/Golang_2026_Manasa_Uppula_designing_defensibility_evidence) at Conf42 Golang 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

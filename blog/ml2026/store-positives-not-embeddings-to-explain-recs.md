@@ -52,3 +52,5 @@ Recommender engineers who are asked "why did it show me that?" and have no good 
 ## Watch the talk
 
 [Making recommendations explainable](https://www.conf42.com/Machine_Learning_2026_Lev_Fedorov_optimization_performance_efficiency) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

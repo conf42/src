@@ -49,3 +49,5 @@ Software people who have only ever seen quantum through an SDK and want a pictur
 ## Watch the talk
 
 [Principium : Diving into the Quantum Hardware Ecosystem](https://www.conf42.com/Quantum_Computing_2024_Archit_Srivastava_principium_hardware_ecosystem) at Conf42 Quantum Computing 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

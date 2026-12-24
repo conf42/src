@@ -55,3 +55,5 @@ Developers and architects of critical systems who have never asked where their s
 ## Watch the talk
 
 [Understanding Data Center Engineering Systems: A Concise Guide for Developers. Key Insights to Consider](https://www.conf42.com/Observability_2024_Egor_Karitskiy_data_developers_insights) at Conf42 Observability 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

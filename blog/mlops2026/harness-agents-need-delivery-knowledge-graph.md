@@ -69,3 +69,5 @@ Sunil says the knowledge graph is available to Harness customers through Harness
 ## Watch the talk
 
 [What Your Agents Need to Know About Software Delivery](https://www.conf42.com/MLOps_2026_Sunil_Gattupalle_agents_software_delivery) at Conf42 MLOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

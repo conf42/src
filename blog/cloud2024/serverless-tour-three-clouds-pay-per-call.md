@@ -57,3 +57,5 @@ Newcomers to cloud, people choosing between AWS, Azure and GCP for the first tim
 ## Watch the talk
 
 [Cloud Computing and Serverless Programming](https://www.conf42.com/Cloud_Native_2024_Artem_Lebedev_cloud_computing_serverless) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

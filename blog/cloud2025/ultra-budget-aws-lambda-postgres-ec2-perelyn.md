@@ -51,3 +51,5 @@ Builders of MVPs, side projects and internal tools on AWS, and anyone whose RDS 
 ## Watch the talk
 
 [Ultra-Budget AWS: Running Scalable Apps for Pennies](https://www.conf42.com/Cloud_Native_2025_Maksymilian_Kalek_aws_cost_efficiency) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

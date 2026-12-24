@@ -54,3 +54,5 @@ Platform engineers who own Kubernetes or ML infrastructure but treat the network
 ## Watch the talk
 
 [Building Resilient Network Infrastructure for Modern Platform Engineering: From Legacy Systems to AI-Scale Architecture](https://www.conf42.com/Platform_Engineering_2025_Bhaskararao_Vakamullu_legacy_network_modern) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

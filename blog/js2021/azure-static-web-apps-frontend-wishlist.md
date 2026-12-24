@@ -56,3 +56,5 @@ Related Conf42 talks:
 ## Watch the talk
 
 [Azure cloud for the web frontend developers](https://www.conf42.com/JavaScript_2021_Maxim_Salnikov_Azure_cloud_web_frontend) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -59,3 +59,5 @@ Developers and students who want the quantum threat to cryptography explained in
 ## Watch the talk
 
 [Quantum Cybersecurity: Securing the Future in the Age of Quantum Computing](https://www.conf42.com/Quantum_Computing_2023_Husayn_Gokal_securing_future) at Conf42 Quantum Computing 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -50,3 +50,5 @@ Go developers building their first set of microservices who would rather not rei
 ## Watch the talk
 
 [Interservice HTTP Communication in Golang : The GoFr Approach](https://www.conf42.com/Golang_2025_Divya_Darshana_http_communication_apis) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ Anyone who has to argue for CI, decoupling or a lighter change process with some
 ## Watch the talk
 
 [The State of DevOps - Capabilities for Building High-performing Technology Teams](https://www.conf42.com/DevOps_2023_Nathen_Harvey_Amanda_Lewis_building_highperforming_teams) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

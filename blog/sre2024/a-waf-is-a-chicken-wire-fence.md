@@ -59,3 +59,5 @@ SREs and platform engineers who get handed a WAF as a security strategy, and the
 ## Watch the talk
 
 [No WAFs: Don’t use a Web Application Firewall, and when you should, anyway](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Joshua_Fox_wafs_web_application) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

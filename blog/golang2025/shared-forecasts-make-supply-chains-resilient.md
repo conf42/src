@@ -50,3 +50,5 @@ Engineers and analysts building ERP integrations, demand planning or S&OP toolin
 ## Watch the talk
 
 [Strengthening Supply Chains: Harnessing Information Visibility and Standardized Collaborative Forecasting](https://www.conf42.com/Golang_2025_Madhusudan_S_Vadigicherla_supply_chain_forecasting) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

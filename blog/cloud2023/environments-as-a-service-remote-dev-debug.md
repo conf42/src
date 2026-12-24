@@ -57,3 +57,5 @@ Teams with one shared staging environment and a queue to use it, platform engine
 ## Watch the talk
 
 [Environments as a Service: Increase developer productivity and improve DX](https://www.conf42.com/Cloud_Native_2023_Sorin_Dumitrescu_environments_aas_improve_dx) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

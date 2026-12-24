@@ -43,3 +43,5 @@ Go developers starting a new microservice who'd rather not assemble an observabi
 ## Watch the talk
 
 [No More Flying Blind - Unlock Observability for Smooth Sailing with GoFr](https://www.conf42.com/Observability_2024_Srijan_Rastogi_smooth_unlock_sailing) at Conf42 Observability 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

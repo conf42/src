@@ -51,3 +51,5 @@ Go developers whose integration tests depend on a shared database or a teammate'
 ## Watch the talk
 
 [How to test your code with Testcontainers in Go, and create your first test container](https://www.conf42.com/Golang_2024_Julien_Breux_test_testcontainers_container) at Conf42 Golang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

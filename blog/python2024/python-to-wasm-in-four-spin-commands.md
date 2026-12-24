@@ -56,3 +56,5 @@ Python developers curious about Wasm on the server, and anyone tired of cold-sta
 ## Watch the talk
 
 [Build a Serverless WebAssembly App in Python using Spin](https://www.conf42.com/Python_2024_Sohan_Maheshwar_serverless_webassembly_app_spin) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

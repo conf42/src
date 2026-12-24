@@ -57,3 +57,5 @@ Amber's company works with teams around the world on effective leadership traini
 ## Watch the talk
 
 [Building and Leading Remote Teams](https://www.conf42.com/Site_Reliability_Engineering_2020_Amber_Vanderburg_remote_teams) at Conf42 Site Reliability Engineering 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

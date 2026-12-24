@@ -59,3 +59,5 @@ In the talk, Rollbar is the error tracking layer: it uses machine learning to gi
 ## Watch the talk
 
 [Self Healing Systems](https://www.conf42.com/Chaos_Engineering_2022_Nick_Hodges_self_healing_systems) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

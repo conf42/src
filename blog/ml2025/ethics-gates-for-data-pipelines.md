@@ -45,3 +45,5 @@ Data engineers who own pipelines feeding ML, and anyone facing GDPR, HIPAA or th
 ## Watch the talk
 
 [Ethical Data Engineering: Addressing Privacy, Bias, and Fairness in AI Systems](https://www.conf42.com/Machine_Learning_2025_Arun_Vivek_Supramanian_privacy_engineering_ethical) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

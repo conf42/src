@@ -52,3 +52,5 @@ Engineers whose RAG prototype works on the demo questions and falls apart on rea
 ## Watch the talk
 
 [Building Chatbots with Advanced Retrieval-Augmented Generation Techniques](https://www.conf42.com/Large_Language_Models_LLMs_2024_Zain_Hasan_chatbots_retrievalaugmented_building) at Conf42 Large Language Models (LLMs) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -54,3 +54,5 @@ Teams on AWS who still train in notebooks and deploy by hand get the most out of
 ## Watch the talk
 
 [From idea to production: Automate your machine learning workflows with pipelines](https://www.conf42.com/Machine_Learning_2021_Antje_Barth_Automate_workflows_pipelines) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

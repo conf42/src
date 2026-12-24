@@ -53,3 +53,5 @@ Anyone who wants a well-told history of AI as an idea, and teams that need a non
 ## Watch the talk
 
 [Artificial Intelligence through the ages](https://www.conf42.com/Machine_Learning_2022_Vasco_Veloso_ai_through_the_ages) at Conf42 Machine Learning 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

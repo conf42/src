@@ -49,3 +49,5 @@ Platform engineers rolling out a secrets manager, security teams writing rotatio
 ## Watch the talk
 
 [The Secret to Handling Dynamic Secrets](https://www.conf42.com/Cloud_Native_2025_Rosemary_Wang_secrets_handling_security) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

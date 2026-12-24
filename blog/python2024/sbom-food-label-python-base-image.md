@@ -54,3 +54,5 @@ Python developers who ship containers and have never looked at what their base i
 ## Watch the talk
 
 [How to prove the safety of your software](https://www.conf42.com/Python_2024_Marco_Verleun_prove_safety_software) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

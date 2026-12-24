@@ -67,3 +67,5 @@ iOS developers with tangled view controllers or coordinators they cannot test. T
 ## Watch the talk
 
 [Leveraging the power of State Machines in Swift](https://www.conf42.com/Mobile_2022_Frank_Courville_swift_power_of_state_machines) at Conf42 Mobile 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Frontend and full-stack engineers who have never run a chaos experiment, and bac
 ## Watch the talk
 
 [Building Resilient Systems with Serverless Web Development](https://www.conf42.com/Chaos_Engineering_2024_Olumide_Akinremi_resilient_systems_serverless_web_development) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

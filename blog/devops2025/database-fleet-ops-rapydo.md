@@ -56,3 +56,5 @@ Rapydo offers database observability and automation for fleets of MySQL and Post
 ## Watch the talk
 
 [Revolutionizing DB OPS with Rapydo](https://www.conf42.com/DevOps_2025_Matan_Nataf_db_ops_rapydo) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

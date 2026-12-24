@@ -55,3 +55,5 @@ Developers and performance testers tired of hardening sprints, and teams using K
 ## Watch the talk
 
 [Shift Left your Performance Testing](https://www.conf42.com/Site_Reliability_Engineering_2021_Hari_Krishnan_shift_left_performance_testing) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -62,3 +62,5 @@ Node.js and TypeScript developers whose API handlers have grown into everything-
 ## Watch the talk
 
 [APIs - Refactoring to Patterns](https://www.conf42.com/JavaScript_2023_Gil_Zilberfeld_apis_refactoring_patterns) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

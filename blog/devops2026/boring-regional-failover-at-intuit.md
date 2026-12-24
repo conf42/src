@@ -49,3 +49,5 @@ Platform teams running many microservices across regions, and SREs tired of DR p
 ## Watch the talk
 
 [The Multi‑Workload Challenge: Predictable Failover Across the Stack](https://www.conf42.com/DevOps_2026_Akshay_Pratinav_failover_resilience_workloads) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

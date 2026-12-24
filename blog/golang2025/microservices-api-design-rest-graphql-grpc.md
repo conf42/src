@@ -47,3 +47,5 @@ Backend engineers and tech leads moving from a monolith to services, or teams wr
 ## Watch the talk
 
 [Microservices and API Design: Best Practices for Scalable, Agile, and Resilient Systems](https://www.conf42.com/Golang_2025_Himaja_Sabbineni_microservices_api) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

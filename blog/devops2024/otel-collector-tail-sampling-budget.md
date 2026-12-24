@@ -55,3 +55,5 @@ Anyone running OpenTelemetry on a metered backend, especially Node.js shops on A
 ## Watch the talk
 
 [Optimizing Observability with OpenTelemetry Collector for Budget-Friendly Insights](https://www.conf42.com/DevOps_2024_Bruno_Ferreira_observability_opentelemetry_collector) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -52,3 +52,5 @@ Cloud security and platform engineers drowning in CSPM findings, and anyone who 
 ## Watch the talk
 
 [Staring into the data abyss: Achieving a higher level of cloud security so you can sleep better](https://www.conf42.com/DevSecOps_2022_Chris_Webber_data_abyss_cloud_security) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

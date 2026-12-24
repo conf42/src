@@ -54,3 +54,5 @@ Python developers curious about graph analysis, and finance people who live in c
 ## Watch the talk
 
 [Financial Network Analysis using Python](https://www.conf42.com/Python_2022_Kalyan_Prasad_financial_network_analysis) at Conf42 Python 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

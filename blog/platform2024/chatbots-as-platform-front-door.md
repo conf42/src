@@ -61,3 +61,5 @@ Platform teams weighing a ChatOps or AI assistant layer and wanting a checklist 
 ## Watch the talk
 
 [Exploring AI-Powered Chatbots and Their Transformative Role in Platform Engineering](https://www.conf42.com/Platform_Engineering_2024_Nagarajan_Madhavan_customer_service_chatbots) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

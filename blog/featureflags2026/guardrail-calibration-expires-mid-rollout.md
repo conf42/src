@@ -46,3 +46,5 @@ Experimentation and release-safety engineers who set guardrail thresholds, and a
 ## Watch the talk
 
 [Guardrails That Outlive the Rollout: Adaptive Statistical Risk Control for Feature Flags](https://www.conf42.com/Feature_Flags_2026_Rakshay_Pawar_guardrails_rollout_risk) at Conf42 Feature Flags 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

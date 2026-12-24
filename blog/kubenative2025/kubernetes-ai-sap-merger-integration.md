@@ -43,3 +43,5 @@ SAP integration architects, functional consultants and IT leads facing a merger,
 ## Watch the talk
 
 [Kube Native AI-Powered SAP Integration: Transforming M&A](https://www.conf42.com/Kube_Native_2025_Neelima_Aderu_sap_integration_mergers) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

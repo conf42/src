@@ -49,3 +49,5 @@ Data scientists and ML engineers moving from notebooks to anything with conseque
 ## Watch the talk
 
 [Research to Reliable ML: Lessons from a Deep Learning Pipeline for Skin Lesion Classification](https://www.conf42.com/MLOps_2026_Deborah_Adedigba_skin_lesion_classification) at Conf42 MLOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

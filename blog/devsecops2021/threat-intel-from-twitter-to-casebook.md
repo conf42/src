@@ -47,3 +47,5 @@ SOC engineers and threat hunters who want a concrete starting point for automate
 ## Watch the talk
 
 [Stay ahead of the game: automate your threat hunting workflows](https://www.conf42.com/DevSecOps_2021_Christopher_Van_Der_Made_automate_threat_hunting_workflows) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

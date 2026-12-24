@@ -49,3 +49,5 @@ Architects connecting IoT data to CRM and field-service systems, especially in m
 ## Watch the talk
 
 [Scaling Predictive Manufacturing Analytics: Kubernetes-Powered CRM for 3x Revenue Growth](https://www.conf42.com/Kube_Native_2025_Jasmeer_Singh_manufacturing_analytics_revenue) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

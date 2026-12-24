@@ -55,3 +55,5 @@ Platform engineering managers and leads who want a framework to explain their te
 ## Watch the talk
 
 [The challenges of Platform teams (and a few tips & tricks to overcome them)](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Marco_Pierobon_challenges_platform_tips) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

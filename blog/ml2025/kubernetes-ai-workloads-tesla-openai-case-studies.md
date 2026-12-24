@@ -53,3 +53,5 @@ DevOps and platform engineers about to put GPUs into a cluster for the first tim
 ## Watch the talk
 
 [Harnessing Kubernetes for Scalable AI/ML Workloads: Insights from Tesla and OpenAI](https://www.conf42.com/Machine_Learning_2025_Praneel_Madabushini_tesla_openai) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

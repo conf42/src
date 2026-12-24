@@ -52,3 +52,5 @@ Engineers curious about IoT and data platforms outside the usual web and fintech
 ## Watch the talk
 
 [Cloud-Native AI Infrastructure Transforming Modern Agriculture](https://www.conf42.com/Cloud_Native_2026_Mallikarjuna_Muchu_security_cloud_compliance) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

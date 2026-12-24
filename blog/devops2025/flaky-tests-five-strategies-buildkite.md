@@ -47,3 +47,5 @@ Developer experience and platform teams, CI owners, and any engineer who has con
 ## Watch the talk
 
 [Tackling Flaky Tests: Strategies for Reliability in Continuous Testing](https://www.conf42.com/DevOps_2025_Mike_Morgan_testing_flaky_strategies) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

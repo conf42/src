@@ -52,3 +52,5 @@ University and school teachers running a first or second programming course, and
 ## Watch the talk
 
 [Python as an OOP teaching tool in the Information Systems course at the State University of Minas Gerais (Brazil)](https://www.conf42.com/Python_2022_Tiago_Bacciotti_Moreira_oop_teaching_tool_in_the_Information_systems_course) at Conf42 Python 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

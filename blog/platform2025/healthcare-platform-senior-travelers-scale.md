@@ -49,3 +49,5 @@ Engineers building life-critical or heavily regulated systems, platform teams th
 ## Watch the talk
 
 [Building Resilient Healthcare Platforms at Scale: Engineering AI-Powered Solutions for 700M+ Global Senior Travelers](https://www.conf42.com/Platform_Engineering_2025_Raphael_Shobi_A_T_solutions_senior_travelers) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

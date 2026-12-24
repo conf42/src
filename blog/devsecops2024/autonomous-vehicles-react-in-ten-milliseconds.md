@@ -51,3 +51,5 @@ Engineers curious about AVs who want the whole picture in one sitting, and secur
 ## Watch the talk
 
 [Securing the Future of Mobility: Autonomous Vehicles, Safety, and the Path to Smarter Transportation](https://www.conf42.com/DevSecOps_2024_Spandana_Sagam_Govardhan_Reddy_Kothinti_mobility_vehicles_transportation) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

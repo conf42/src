@@ -51,3 +51,5 @@ Engineers designing event-driven systems in domains where a lost message is a lo
 ## Watch the talk
 
 [Zero Data Loss at Scale: Building Resilient Asynchronous Messaging Systems for Modern Distributed Architectures](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vignesh_Kuppa_Amarnath_zero_data_loss) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

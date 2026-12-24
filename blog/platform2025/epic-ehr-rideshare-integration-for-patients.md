@@ -51,3 +51,5 @@ Engineers working on healthcare integrations, and anyone building a platform whe
 ## Watch the talk
 
 [Building Resilient Healthcare-Mobility Platforms: Engineering Epic-Rideshare Integration at Scale](https://www.conf42.com/Platform_Engineering_2025_Sai_Sharan_Reddy_Mittapelly_mobility_rideshare_epic) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

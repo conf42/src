@@ -47,3 +47,5 @@ Architects and SREs working on public-sector, humanitarian, healthcare or paymen
 ## Watch the talk
 
 [Resilient AI Platforms for Crisis-Ready Health and Financial Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Rakesh_Kumar_Kavsari_Gopal_resilient_platforms_crisis) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

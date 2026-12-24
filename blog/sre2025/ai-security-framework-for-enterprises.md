@@ -47,3 +47,5 @@ Engineering managers, SREs and security leads building the case for AI in their 
 ## Watch the talk
 
 [Enhancing Enterprise Security with AI: A Strategic Framework for Automation and Threat Management](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Venkata_Krishna_Ramesh_Kumar_Koppireddy_enhancing_enterprise_s) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

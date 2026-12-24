@@ -57,3 +57,5 @@ Developers and architects starting with generative AI on AWS who want the servic
 ## Watch the talk
 
 [Mastering Generative AI: Harnessing AWS GenAI for Your Solutions](https://www.conf42.com/Cloud_Native_2024_Samuel_Baruffi_mastering_generative_aws) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

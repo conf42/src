@@ -55,3 +55,5 @@ Engineers and architects connecting devices to vendor platforms in regulated sec
 ## Watch the talk
 
 [A Framework for Securing IoT Integrations with Third-Party Services Across Critical Sectors](https://www.conf42.com/Prompt_Engineering_2024_Pavan_Vovveti_securing_iot_integrations) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

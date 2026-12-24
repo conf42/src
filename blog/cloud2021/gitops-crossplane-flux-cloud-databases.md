@@ -61,3 +61,5 @@ Qwinix supported Conf42 Cloud Native 2021; this talk came from its CTO.
 ## Watch the talk
 
 [Doing GitOps for multi-cloud resource management using Crossplane and Flux2](https://www.conf42.com/Cloud_Native_2021_Leonardo_Murillo_gitops_multicloud_crossplane_flux2) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

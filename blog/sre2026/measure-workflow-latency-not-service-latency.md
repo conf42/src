@@ -49,3 +49,5 @@ SREs and observability folks supporting any human-in-the-loop pipeline: security
 ## Watch the talk
 
 [The Failures You Don’t See on Dashboards - A reliability case study in workflow latency and response time](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Abhimanyu_Narwal_failures_dashboards_reliability) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

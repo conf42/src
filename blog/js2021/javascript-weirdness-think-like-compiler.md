@@ -53,3 +53,5 @@ Developers who know JavaScript by habit and want the mental model behind it, int
 ## Watch the talk
 
 [JavaScript the Grumpy Parts](https://www.conf42.com/JavaScript_2021_Rob_Richardson_Grumpy_Parts) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Teams drowning in noisy alerts, and anyone trying to get from SLO dashboards to 
 ## Watch the talk
 
 [AI-Driven Risk-Aware Decision-Making for Scalable Reliability Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Oreoluwa_Omoike_driven_risk_aware) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

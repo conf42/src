@@ -49,3 +49,5 @@ Platform and DevSecOps engineers running Jenkins who want a concrete map of wher
 ## Watch the talk
 
 [Enhancing Security and Compliance with Policy as Code (PaC) in Jenkins for DevOps Pipelines](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sarathe_Krisshnan_Jutoo_Vijayaraghavan_enhancing_security_comp) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

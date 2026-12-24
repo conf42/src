@@ -60,3 +60,5 @@ Platform and application engineers who own a slice of cloud security without bei
 ## Watch the talk
 
 [Enhancing Cloud Computing Security with Multi-Layered Protection and Advanced Threat Detection](https://www.conf42.com/Platform_Engineering_2024_Venukumar_Chirlawar_cloud_security_protection) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

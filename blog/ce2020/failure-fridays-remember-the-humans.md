@@ -56,3 +56,5 @@ Engineers who already believe in chaos engineering and now have to convince a ma
 ## Watch the talk
 
 [Psychology of Chaos Engineering](https://www.conf42.com/Chaos_Engineering_2020_Matty_Stratton_psychology) at Conf42 Chaos Engineering 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

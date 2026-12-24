@@ -61,3 +61,5 @@ Teams still on JUnit 4 in Spring Boot, especially anyone tempted to leave Vintag
 ## Watch the talk
 
 [Making the Jump to JUnit 5: A walkthrough of migrating code from JUnit 4 to JUnit 5](https://www.conf42.com/Enterprise_Software_2021_Jonathan_Meek_junit_4_junit_5) at Conf42 Enterprise Software 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

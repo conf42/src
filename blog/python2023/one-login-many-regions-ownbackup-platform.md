@@ -51,3 +51,5 @@ Engineers at multi-product or multi-region SaaS companies stuck with per-region 
 ## Watch the talk
 
 [One Platform Product for All: A Revolution for Customers, Developers, and Sales](https://www.conf42.com/Python_2023_Hila_Israeli_one_platform_product_revolution_customers_developers_sales) at Conf42 Python 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

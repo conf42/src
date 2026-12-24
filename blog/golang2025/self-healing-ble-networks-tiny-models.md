@@ -52,3 +52,5 @@ Embedded and IoT engineers designing BLE meshes, and SREs curious how self-heali
 ## Watch the talk
 
 [Go-Powered Self-Healing IoT: Building Resilient Microservices for Distributed Fault Recovery](https://www.conf42.com/Golang_2025_Bhushan_Gopala_Reddy_iot_microservices_resilience) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

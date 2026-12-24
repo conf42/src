@@ -56,3 +56,5 @@ Developers who feel stuck despite being good at the work, and new tech leads who
 ## Watch the talk
 
 [Humans are hard, code is easy](https://www.conf42.com/DevSecOps_2022_Tom_Henricksen_humans_hard_code_easy) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

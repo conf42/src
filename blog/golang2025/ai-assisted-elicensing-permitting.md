@@ -55,3 +55,5 @@ Engineers and product people working on government or regulated case-management 
 ## Watch the talk
 
 [Revolutionizing eLicensing and ePermitting with AI: Enhancing Compliance, Efficiency, and User Experience](https://www.conf42.com/Golang_2025_Sneha_Kalagarla_elicensing_ai_compliance) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

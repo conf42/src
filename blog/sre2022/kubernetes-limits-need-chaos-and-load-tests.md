@@ -51,3 +51,5 @@ Platform teams setting defaults for requests and limits, and SREs who suspect th
 ## Watch the talk
 
 [The Freedom of Kubernetes requires Chaos Engineering to shine in production](https://www.conf42.com/Site_Reliability_Engineering_2022_Henrik_Rexed_kubernetes_chaos_engineering_production) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -62,3 +62,5 @@ Gil Zilberfeld runs TestinGil, which trains developers and testers in unit testi
 ## Watch the talk
 
 [How to TDD in legacy code](https://www.conf42.com/Python_2022_Gil_Zilberfeld_TDD_legacy_code) at Conf42 Python 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

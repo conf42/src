@@ -49,3 +49,5 @@ Architects and platform teams in banks, insurers and fintechs scoping which comp
 ## Watch the talk
 
 [Hyperautomating Compliance and Risk Intelligence in Cloud-Native Finance](https://www.conf42.com/Kube_Native_2025_Mamatha_Swamy_compliance_automation_risk) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

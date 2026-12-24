@@ -47,3 +47,5 @@ SREs and product engineers who were handed an LLM feature without an ML team beh
 ## Watch the talk
 
 [Leveraging SRE and Observability Techniques for the Wild World of Building on LLMs](https://www.conf42.com/Incident_Management_2023_Christine_Yen_sre_observability_building_llms) at Conf42 Incident Management 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Mobile and backend engineers building regulated health apps, and anyone designin
 ## Watch the talk
 
 [Securing Healthcare at Scale: DevSecOps for Critical Patient Platforms](https://www.conf42.com/DevSecOps_2025_Mahendar_Ramidi_health_cloud_scale) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

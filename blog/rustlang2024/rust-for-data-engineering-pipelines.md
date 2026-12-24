@@ -43,3 +43,5 @@ For a different Rust-adjacent topic, see [Andrey Makarov (Islamic Coin) on Rust 
 ## Watch the talk
 
 [Empowering Fearless Programming and Data Engineering](https://www.conf42.com/Rustlang_2024_Vishnu_Chilukoori_Srikanth_Gangarapu_empowering_fearless_programming) at Conf42 Rustlang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

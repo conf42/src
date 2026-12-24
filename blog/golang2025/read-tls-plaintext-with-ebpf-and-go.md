@@ -47,3 +47,5 @@ Go developers curious about eBPF who want a concrete first project, and SREs won
 ## Watch the talk
 
 [The Power of Cilium For eBPF](https://www.conf42.com/Golang_2025_Pranshu_Srivastava_cilium_ebpf_networking) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

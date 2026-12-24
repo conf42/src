@@ -47,3 +47,5 @@ Product engineers and architects at lenders or other regulated businesses who ar
 ## Watch the talk
 
 [Transforming Loan Applications with a Mobile-First Borrower Portal](https://www.conf42.com/Python_2025_Ravi_Chandra_Chinta_loan_mobile_portal) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

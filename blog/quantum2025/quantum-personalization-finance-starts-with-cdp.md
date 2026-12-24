@@ -57,3 +57,5 @@ Data engineers and architects at financial institutions planning real-time perso
 ## Watch the talk
 
 [Quantum AI-Driven Personalization in Finance: Real-Time Data Engineering for Customers](https://www.conf42.com/Quantum_Computing_2025_Venkateswarlu_Boggavarapu_finance_optimization) at Conf42 Quantum Computing 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

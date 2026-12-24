@@ -47,3 +47,5 @@ Engineering managers, team leads and developers early in a DevOps or SRE transit
 ## Watch the talk
 
 [Application Resilience - Whose Job Is It Anyway?](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Veliswa_Boya_application_resilience_whose) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

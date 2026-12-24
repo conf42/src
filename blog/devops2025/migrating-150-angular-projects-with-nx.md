@@ -47,3 +47,5 @@ Anyone maintaining many similar Angular or front-end apps in one org, such as in
 ## Watch the talk
 
 [From Patchwork to Picasso: Refactoring 80+ Angular projects and what went wrong](https://www.conf42.com/DevOps_2025_Muhammad_Ahsan_Ayaz_angular_refactoring_projects) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -45,3 +45,5 @@ Solo DevOps and SRE engineers at small companies, and anyone asked to build obse
 ## Watch the talk
 
 [Mastering the Chaos: A DevOps Engineer's Journey to Cost-Effective Cloud Monitoring and Logging](https://www.conf42.com/DevOps_2025_Pradeep_Gaddamidi_cloud_cost_monitoring) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

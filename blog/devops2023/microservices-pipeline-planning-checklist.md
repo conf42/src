@@ -57,3 +57,5 @@ Team leads and platform engineers about to split a monolith, or already drowning
 ## Watch the talk
 
 [Microservices from a DevOps perspective](https://www.conf42.com/DevOps_2023_Gaston_Cacheffo_microservices) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

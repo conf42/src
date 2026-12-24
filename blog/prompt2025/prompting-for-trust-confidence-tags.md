@@ -53,3 +53,5 @@ Product engineers and architects shipping LLM features to business users who are
 ## Watch the talk
 
 [Prompting for Trust: Designing Transparent LLM Systems That Align With Human Judgment](https://www.conf42.com/Prompt_Engineering_2025_Raj_Kommera_trust_llm_judgment) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

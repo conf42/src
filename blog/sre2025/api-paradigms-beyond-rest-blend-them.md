@@ -49,3 +49,5 @@ Integration architects and tech leads deciding whether their next service should
 ## Watch the talk
 
 [Beyond REST: Exploring Modern API Paradigms for Enhanced Enterprise Integration](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Gokul_Babu_Kuttuva_Ganesan_beyond_rest_exploring) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

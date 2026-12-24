@@ -47,3 +47,5 @@ SREs and backend engineers running multi-tier services, especially anyone puttin
 ## Watch the talk
 
 [Fail Fast, Recover Faster: Harnessing Cascading Timeouts for Scalable System Resilience](https://www.conf42.com/MLOps_2025_Madhavi_Bhairavabhatla_fail_fast_recover) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

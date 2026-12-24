@@ -49,3 +49,5 @@ Abby points viewers to the Kratix docs and quick start, and to the Syntasso blog
 ## Watch the talk
 
 [Platforms aren't tools, they are experiences. And Kubernetes isn’t a platform, it’s a foundation](https://www.conf42.com/Cloud_Native_2023_Abby_Bangser_platforms_tools_experiences_kubernetes_foundation) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

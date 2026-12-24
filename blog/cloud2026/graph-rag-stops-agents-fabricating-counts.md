@@ -48,3 +48,5 @@ Anyone whose RAG agent gets asked "how many" or "which is the highest" questions
 ## Watch the talk
 
 [Reduce AI Agents Costs and Mistakes with Semantic tool Selection](https://www.conf42.com/Cloud_Native_2026_Elizabeth_Fuentes_Leone_ai_llm_applications) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

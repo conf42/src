@@ -53,3 +53,5 @@ Java developers who still picture cloud native as something done to other langua
 ## Watch the talk
 
 [Your Java code Cloud Native ready: a live experience](https://www.conf42.com/Cloud_Native_2021_Elder_Moraes_java_code_cloud_native_ready) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

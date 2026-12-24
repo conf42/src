@@ -65,3 +65,5 @@ alwaysdata is a cloud and hosting provider whose platform has run on cgroup-base
 ## Watch the talk
 
 [Cgroups for the best: Using container technologies as a PaaS provider](https://www.conf42.com/Cloud_Native_2021_M4dz_cgroups_container_technologies_paas_provider) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

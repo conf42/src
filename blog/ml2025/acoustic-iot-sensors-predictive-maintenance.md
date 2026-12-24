@@ -49,3 +49,5 @@ Engineers new to industrial IoT who want the end-to-end shape of a predictive ma
 ## Watch the talk
 
 [Revolutionizing Industrial Maintenance: Leveraging IoT and Acoustic Analysis for Predictive Solutions](https://www.conf42.com/Machine_Learning_2025_Karthikeyan_Rajamani_iot_accoustic_analysis) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

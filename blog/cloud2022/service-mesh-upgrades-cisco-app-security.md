@@ -51,3 +51,5 @@ Network engineers moving into Kubernetes, and platform teams weighing whether ru
 ## Watch the talk
 
 [Reimagining Application Networking and Security](https://www.conf42.com/Cloud_Native_2022_Tim_Szigeti_application_networking_security) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

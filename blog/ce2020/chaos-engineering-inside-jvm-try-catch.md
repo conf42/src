@@ -54,3 +54,5 @@ Java engineers who own critical services and suspect their error handling is mos
 ## Watch the talk
 
 [Application-Level Chaos Engineering in JVM](https://www.conf42.com/Chaos_Engineering_2020_Long_Zhang_jvm) at Conf42 Chaos Engineering 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -54,3 +54,5 @@ Python developers who write libraries or internal SDKs and want their objects to
 ## Watch the talk
 
 [The Hidden Potential of Python's Dunder Methods](https://www.conf42.com/Python_2025_Eti_Ijeoma_python_dunder_methods) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

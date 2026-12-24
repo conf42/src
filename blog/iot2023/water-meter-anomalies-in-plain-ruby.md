@@ -60,3 +60,5 @@ Ruby teams who've been told machine learning means a second stack, and anyone ru
 ## Watch the talk
 
 [Connecting the Dots: Unleash the Magic of Machine Learning in IoT with Ruby!](https://www.conf42.com/Internet_of_Things_IoT_2023_Vishwajeetsingh_Desurkar_dots_magic_ruby) at Conf42 Internet of Things (IoT) 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

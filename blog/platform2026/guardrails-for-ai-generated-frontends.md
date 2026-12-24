@@ -47,3 +47,5 @@ Frontend leads and design-system owners whose teams already use coding assistant
 ## Watch the talk
 
 [Building Guardrails for AI-Generated Frontends: A Platform Engineering Approach](https://www.conf42.com/Platform_Engineering_2026_Niharika_P_Pujari_guardrails_frontends_generated) at Conf42 Platform Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Rust developers who enjoy type-level tricks, and anyone building a framework on 
 ## Watch the talk
 
 [Pushing Rust to the limit in a Blockchain Environment](https://www.conf42.com/Rustlang_2022_Andrei_Marinica_blockchain_environment) at Conf42 Rustlang 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

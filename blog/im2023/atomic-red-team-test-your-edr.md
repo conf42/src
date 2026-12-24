@@ -55,3 +55,5 @@ Strong Crypto Innovations offers offensive security services, including the pene
 ## Watch the talk
 
 [Atomic Red Team - Closing the Gap with Threat Actors](https://www.conf42.com/Incident_Management_2023_Christopher_Haller_atomic_red_team_threat_actors) at Conf42 Incident Management 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

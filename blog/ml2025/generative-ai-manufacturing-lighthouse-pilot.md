@@ -45,3 +45,5 @@ Engineering managers and plant or operations leaders building a business case fo
 ## Watch the talk
 
 [Beyond Prediction: How Generative AI is Reshaping the Future of Smart Manufacturing](https://www.conf42.com/Machine_Learning_2025_Kumar_Nayan_generative_manufacturing_future) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

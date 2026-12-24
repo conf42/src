@@ -56,3 +56,5 @@ Engineering managers and architects starting an internal platform, or explaining
 ## Watch the talk
 
 [Platform-First Cloud Transformation: Engineering Scalable Infrastructure for Enterprise Success](https://www.conf42.com/Platform_Engineering_2025_Srikanth_Vissarapu_success_transformation_enterprise) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

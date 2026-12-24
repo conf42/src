@@ -51,3 +51,5 @@ Developers and SREs who haven't wired up tracing yet, especially on the JVM. If 
 ## Watch the talk
 
 [Practical introduction to OpenTelemetry tracing](https://www.conf42.com/DevOps_2023_Nicolas_Frankel_opentelemetry_tracing) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Teams running both Kafka and RabbitMQ and wondering whether they need two, and a
 ## Watch the talk
 
 [Choosing the Right Messaging Platform for Your Event-Driven Application: RabbitMQ, Kafka, or Pulsar?](https://www.conf42.com/DevOps_2024_Julien_Jakubowski_right_messaging_platform_rabbitmq) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

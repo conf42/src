@@ -61,3 +61,5 @@ Java developers who have stared at an OutOfMemoryError and not known which tool 
 ## Watch the talk
 
 [Debugging JVM performance issues](https://www.conf42.com/Enterprise_Software_2021_Ranjan_Mohan_Silvia_Siu_Luo_jvm_perfomance_issues) at Conf42 Enterprise Software 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

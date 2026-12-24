@@ -55,3 +55,5 @@ TypeScript developers who maintain types and validation separately and are tired
 ## Watch the talk
 
 [TypeScript's Magic: Achieving End-to-End Type Safety Across the Full Stack](https://www.conf42.com/JavaScript_2024_Joe_Zhou_76_typesafety_fullstack) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

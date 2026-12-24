@@ -53,3 +53,5 @@ QA and test engineers wondering whether chaos is their job (it can be), and engi
 ## Watch the talk
 
 [Who is responsible for Chaos?](https://www.conf42.com/Chaos_Engineering_2020_Joyce_Lin_who_is_responsible_for_chaos) at Conf42 Chaos Engineering 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

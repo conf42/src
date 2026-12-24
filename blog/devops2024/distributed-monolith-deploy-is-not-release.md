@@ -54,3 +54,5 @@ Teams that have split a monolith and are still deploying on a monthly train with
 ## Watch the talk
 
 [Efficiency in Motion: Mastering Continuous Delivery without Compromising Stability](https://www.conf42.com/DevOps_2024_Naresh_Waswani_continuous_delivery_stability) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

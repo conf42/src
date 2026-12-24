@@ -57,3 +57,5 @@ CircleCI is the CI/CD platform whose parallel builds and artifact storage featur
 ## Watch the talk
 
 [Low-Level Computing in a Cloud Native World](https://www.conf42.com/Cloud_Native_2021_Rob_Zuber_cs_fundamentals_fail_us) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

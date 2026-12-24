@@ -56,3 +56,5 @@ Security managers and CISSPs who want a structured map of where quantum lands in
 ## Watch the talk
 
 [Quantum Computing: Implications for Security](https://www.conf42.com/Quantum_Computing_2022_Robert_Slade_implications_for_security) at Conf42 Quantum Computing 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

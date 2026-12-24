@@ -51,3 +51,5 @@ Systems and safety engineers in robotics, AVs and other physical AI, plus anyone
 ## Watch the talk
 
 [Prompt Engineering for Agentic Safety Assurance in Physical AI](https://www.conf42.com/Prompt_Engineering_2026_Vraj_Patel_safety_physical_assurance) at Conf42 Prompt Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

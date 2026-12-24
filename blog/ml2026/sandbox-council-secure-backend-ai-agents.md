@@ -51,3 +51,5 @@ Backend and platform engineers letting coding agents near production repositorie
 ## Watch the talk
 
 [Building Secure Backend Services with AI Agents](https://www.conf42.com/Machine_Learning_2026_Marat_Kenzhebulatov_vision_computer_imaging) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

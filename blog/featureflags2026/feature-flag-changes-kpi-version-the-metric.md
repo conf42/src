@@ -48,3 +48,5 @@ Analytics engineers, data platform folks and anyone who owns a number that execu
 ## Watch the talk
 
 [When a Feature Flag Changes a KPI: Managing Analytics Logic Safely](https://www.conf42.com/Feature_Flags_2026_Pratham_Yadav_flag_kpi_analytics) at Conf42 Feature Flags 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

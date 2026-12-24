@@ -62,3 +62,5 @@ Data scientists who have a working model and no platform team, and backend engin
 ## Watch the talk
 
 [Serverless Deep Learning](https://www.conf42.com/Machine_Learning_2021_Nicola_Pietroluongo_Serverless_Deep_Learning) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

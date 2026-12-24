@@ -51,3 +51,5 @@ React developers who use Next.js App Router and want to know what it is doing un
 ## Watch the talk
 
 [React Server Components: A Deep Dive](https://www.conf42.com/JavaScript_2023_Tejas_Kumar_react_server_components) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

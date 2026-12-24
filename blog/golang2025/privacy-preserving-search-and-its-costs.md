@@ -48,3 +48,5 @@ Engineers building search or retrieval over sensitive data (health records, lega
 ## Watch the talk
 
 [Privacy-Preserving Search: Innovations, Applications, and Performance Benchmarks](https://www.conf42.com/Golang_2025_Siddharth_Pratap_Singh_search_privacy_performance) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

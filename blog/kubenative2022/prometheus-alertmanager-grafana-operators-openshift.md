@@ -51,3 +51,5 @@ Developers and new SREs who have heard of Prometheus and Grafana but have not co
 ## Watch the talk
 
 [Let's talk about Kubernetes Cluster Monitoring](https://www.conf42.com/Kube_Native_2022_Twinkll_Sisodia_kubernetes_cluster_monitoring) at Conf42 Kube Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

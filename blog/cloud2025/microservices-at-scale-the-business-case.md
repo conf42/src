@@ -45,3 +45,5 @@ Engineers and managers early in a monolith-to-microservices conversation, who wa
 ## Watch the talk
 
 [Microservices at Scale: Unlocking Agility, Resilience, and Continuous Innovation](https://www.conf42.com/Cloud_Native_2025_Abdul_Hameed_Mohammed_microservices_scalability_innovation) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

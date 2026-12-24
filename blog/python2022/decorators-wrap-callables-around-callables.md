@@ -62,3 +62,5 @@ Applitools builds visual AI testing tools for checking how applications look acr
 ## Watch the talk
 
 [How Decorators Function](https://www.conf42.com/Python_2022_Andrew_Knight_how_decorators_function) at Conf42 Python 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

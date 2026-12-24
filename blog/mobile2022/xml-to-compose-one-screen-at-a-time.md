@@ -55,3 +55,5 @@ Android developers with a large XML codebase who want to start on Compose withou
 ## Watch the talk
 
 [From XML to Compose, my journey of transforming an existing large app to Jetpack Compose](https://www.conf42.com/Mobile_2022_Ahmed_Tikiwa_xml_transforming_large_app_jetpack_compose) at Conf42 Mobile 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

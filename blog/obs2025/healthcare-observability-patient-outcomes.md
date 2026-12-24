@@ -55,3 +55,5 @@ Engineers and architects new to healthcare who need a vocabulary for talking to 
 ## Watch the talk
 
 [Observability as the Backbone: Building Resilient Distributed Healthcare Systems Through Advanced Monitoring](https://www.conf42.com/Observability_2025_Brahmanand_Reddy_Bhavanam_healthcare_monitoring_distributed) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -43,3 +43,5 @@ Platform and DevOps engineers in the public sector, healthcare or any regulated 
 ## Watch the talk
 
 [Low-Code Meets Public Code: Automating with Minimal Engineering](https://www.conf42.com/MLOps_2025_Anoosha_Cherukuri_low_code_meets) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

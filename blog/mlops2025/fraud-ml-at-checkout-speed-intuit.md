@@ -51,3 +51,5 @@ Payments and lending engineers, and product managers who own ML-backed decisions
 ## Watch the talk
 
 [Production MLOps in Finance: Scaling AI Systems for High-Volume Transaction Processing](https://www.conf42.com/MLOps_2025_Naresh_Karri_production_mlops_finance) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

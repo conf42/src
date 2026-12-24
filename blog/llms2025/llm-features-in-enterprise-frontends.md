@@ -50,3 +50,5 @@ Front-end and product engineers scoping their first LLM feature who want a check
 ## Watch the talk
 
 [Integrating LLMs into Front-End Applications for Enhanced User Experience](https://www.conf42.com/Large_Language_Models_LLMs_2025_Poornakumar_Rasiraju_frontend_applications_experience) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -43,3 +43,5 @@ Platform and infrastructure engineers who pick instance types, run GPU fleets or
 ## Watch the talk
 
 [Scaling DevOps Infrastructure: Lessons from HPC Architecture for Cloud-Native Performance and Efficiency](https://www.conf42.com/DevOps_2025_FNU_Parshant_devops_cloud_performance) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

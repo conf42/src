@@ -49,3 +49,5 @@ Solo founders and small engineering teams without a marketing hire, who want a q
 ## Watch the talk
 
 [How AI Changed Content Creation for Technical Founders](https://www.conf42.com/Large_Language_Models_LLMs_2025_Yelyzaveta_Didenko_content_creation_founders) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Engineers who own a shared UI library, platform teams who keep getting asked why
 ## Watch the talk
 
 [Scalable Design Systems for High-Performance Analytics Platforms](https://www.conf42.com/Golang_2026_Sonali_Priya_scalable_design_systems) at Conf42 Golang 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

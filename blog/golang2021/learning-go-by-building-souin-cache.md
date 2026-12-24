@@ -45,3 +45,5 @@ Developers who learn best by building something real, and Traefik users curious 
 ## Watch the talk
 
 [Go learning by project: Souin (rex)](https://www.conf42.com/Golang_2021_Sylvain_Combraque_Souin_feedback) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

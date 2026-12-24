@@ -47,3 +47,5 @@ Architects and data engineers asked to "add ML" to a supply-chain planning proce
 ## Watch the talk
 
 [Transforming Inventory Forecasting with Production ML](https://www.conf42.com/Machine_Learning_2026_Pallab_Haldar_orchestration_workflows_ai) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

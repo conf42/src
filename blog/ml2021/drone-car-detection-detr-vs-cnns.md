@@ -53,3 +53,5 @@ Computer vision engineers choosing a detector for aerial or small-object data, a
 ## Watch the talk
 
 [Object Detection using Transformers and CNNs - A Drone Case Study](https://www.conf42.com/Machine_Learning_2021_Eduardo_Dixo_Object_Detection_Transformers_CNNs_Drone_Case_Study) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

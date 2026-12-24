@@ -51,3 +51,5 @@ Logz.io runs a SaaS platform for cloud native observability: send logs, metrics 
 ## Watch the talk
 
 [Monitoring Microservices The Right Way](https://www.conf42.com/Cloud_Native_2021_Dotan_Horovits_monitoring_microservices) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

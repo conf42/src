@@ -45,3 +45,5 @@ Product and engineering managers building an internal ML platform, and teams stu
 ## Watch the talk
 
 [From Model to Production: Building Scalable MLOps Pipelines for Enterprise Systems](https://www.conf42.com/MLOps_2025_Jimmy_Katiyar_model_production_building) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

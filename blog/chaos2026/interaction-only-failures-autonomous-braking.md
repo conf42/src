@@ -47,3 +47,5 @@ Anyone who builds fault-injection matrices for systems with a shared budget: lat
 ## Watch the talk
 
 [Chaos at the Edge Case: Interaction-Only Failures in Safety-Critical Autonomous Systems](https://www.conf42.com/Chaos_Engineering_2026_Govardhan_Reddy_Kothinti_autonomous_safety_failures) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -54,3 +54,5 @@ SREs who know eBPF by reputation and want a quick primer with a networking examp
 ## Watch the talk
 
 [System State Clustering using eBPF data](https://www.conf42.com/Site_Reliability_Engineering_2021_Sujith_Samuel_System_State_Clustering_eBPF_data) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -59,3 +59,5 @@ Developers who have only ever used chart libraries and want to see the moving pa
 ## Watch the talk
 
 [Using Our Own Custom Graphics Library to Show Them Analytics!](https://www.conf42.com/JavaScript_2020_Renaldi_Gondosubroto_custom_graphics_library) at Conf42 JavaScript 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

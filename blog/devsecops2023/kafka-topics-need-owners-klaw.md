@@ -58,3 +58,5 @@ Platform teams running shared Kafka clusters for many product teams, and anyone 
 ## Watch the talk
 
 [Simplifying Kafka Governance for Developers](https://www.conf42.com/DevSecOps_2023_Muralidhar_Basani_simplifying_kafka_governance) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

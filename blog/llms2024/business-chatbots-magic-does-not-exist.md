@@ -52,3 +52,5 @@ Engineers about to build their first customer-facing RAG chatbot, and the produc
 ## Watch the talk
 
 [AI Chats: What Nobody Told You - The Conundrums of Business Integration](https://www.conf42.com/Large_Language_Models_LLMs_2024_Marcin_Szymaniuk_ai_chats_business) at Conf42 Large Language Models (LLMs) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

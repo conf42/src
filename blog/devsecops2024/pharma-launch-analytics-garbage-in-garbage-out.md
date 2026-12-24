@@ -47,3 +47,5 @@ Data engineers and analysts in regulated industries, and anyone building pipelin
 ## Watch the talk
 
 [Leveraging Data Analytics for Enhanced Security and Compliance in Pharmaceutical Launches](https://www.conf42.com/DevSecOps_2024_Harpreet_Singh_analytics_security_compliance) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

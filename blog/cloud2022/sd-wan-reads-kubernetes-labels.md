@@ -55,3 +55,5 @@ Network engineers whose WAN carries traffic to Kubernetes apps, and platform tea
 ## Watch the talk
 
 [Kubernetes drives SD-WAN](https://www.conf42.com/Cloud_Native_2022_Alberto_RodriguezNatal_kubernetes_sd_wan) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -54,3 +54,5 @@ Harness makes software delivery tooling, and in the talk Roshan describes it put
 ## Watch the talk
 
 [Rethinking Supply Chain Security in the Age of Agentic AI](https://www.conf42.com/DevSecOps_2026_Roshan_Piyush_supply_chain_security) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

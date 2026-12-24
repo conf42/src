@@ -65,3 +65,5 @@ Teams on AWS running ElastiCache clusters sized by guesswork, or about to add a 
 ## Watch the talk
 
 [Maximizing Speed, Costs and UX with AWS ElastiCache Serverless](https://www.conf42.com/DevOps_2024_Indika_Wimalasuriya_aws_elastic_cache_serverless) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

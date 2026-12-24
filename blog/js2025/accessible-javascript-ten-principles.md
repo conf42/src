@@ -50,3 +50,5 @@ Front-end developers who build forms, menus, modals or carousels, which is most 
 ## Watch the talk
 
 [Accessible JavaScript: it's easier than you think!](https://www.conf42.com/JavaScript_2025_Gian_Wild_accessible_easier_than) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

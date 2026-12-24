@@ -54,3 +54,5 @@ Network engineers and SREs who own infrastructure and want a structured way to t
 ## Watch the talk
 
 [Predictive Network Maintenance: How AI Forecasts System Failures](https://www.conf42.com/Prompt_Engineering_2024_Akshat_Kapoor_predictive_network_failures) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

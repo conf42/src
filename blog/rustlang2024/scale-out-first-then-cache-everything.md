@@ -57,3 +57,5 @@ Good for engineers new to scaling who want the vocabulary in one sitting, and fo
 ## Watch the talk
 
 [Software Performance Optimization and Scaling](https://www.conf42.com/Rustlang_2024_Reetha_Vadakkekkara_software_optimization_scaling_performance) at Conf42 Rustlang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

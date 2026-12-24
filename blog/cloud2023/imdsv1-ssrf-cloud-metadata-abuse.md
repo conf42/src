@@ -53,3 +53,5 @@ Anyone running EC2 who hasn't checked `HttpTokens` lately, and incident responde
 ## Watch the talk
 
 [Old Services, New Tricks: Cloud Metadata Abuse by Threat Actors](https://www.conf42.com/Cloud_Native_2023_Nader_Zaveri_Brandan_Schondorfer_cloud_metadata_abuse_threat_actors) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

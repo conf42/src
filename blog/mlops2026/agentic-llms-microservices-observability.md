@@ -51,3 +51,5 @@ SREs, platform engineers and security people who are being asked to let an agent
 ## Watch the talk
 
 [Scaling Microservices Observability with Agentic LLMs](https://www.conf42.com/MLOps_2026_Nishanth_Vepachedu_microservices_observability_llms) at Conf42 MLOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

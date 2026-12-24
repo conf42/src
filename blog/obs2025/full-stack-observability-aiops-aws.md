@@ -47,3 +47,5 @@ Engineering managers and architects on AWS who need a maturity model and a servi
 ## Watch the talk
 
 [Navigating the Digital Landscape with Intelligent Full Stack Observability](https://www.conf42.com/Observability_2025_Manik_Kashikar_landscape_full_intelligent) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

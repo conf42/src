@@ -49,3 +49,5 @@ Teams moving retail platforms from on-premises to AWS, and engineers who need a 
 ## Watch the talk
 
 [Cloud-Powered Retail Resilience: How AWS Drives Customer-Centric Incident Response](https://www.conf42.com/Incident_Management_2025_Mahesh_Yadlapati_retail_aws_resilience) at Conf42 Incident Management 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Risk, compliance and security engineers in regulated companies, and ML engineers
 ## Watch the talk
 
 [Machine Learning–Driven Third-Party Risk Management at Scale](https://www.conf42.com/Machine_Learning_2026_Sagar_Sudhir_Behere_streaming_realtime_analytics) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

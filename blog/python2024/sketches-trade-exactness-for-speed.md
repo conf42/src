@@ -63,3 +63,5 @@ Data engineers staring at expensive distinct counts and percentile dashboards, a
 ## Watch the talk
 
 [Sketching Algorithms: Making Sense of Big Data in a Single Stroke](https://www.conf42.com/Python_2024_Tun_Shwe_sketching_algorithms_big_data) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

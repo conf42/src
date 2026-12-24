@@ -56,3 +56,5 @@ Platform and security engineers responsible for self-hosted or GitHub-hosted run
 ## Watch the talk
 
 [Securing CI/CD runners through eBPF agent](https://www.conf42.com/Cloud_Native_2024_Mert_Coskuner_Cenk_Kalpakoglu_securing_ci_cd_runners) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

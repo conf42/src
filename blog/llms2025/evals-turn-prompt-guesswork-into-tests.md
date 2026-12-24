@@ -49,3 +49,5 @@ Engineers who own an LLM feature and still test it by eyeballing a few chats. It
 ## Watch the talk
 
 [How to evaluate your Evals?](https://www.conf42.com/Large_Language_Models_LLMs_2025_Hilik_Paz_evaluate_evals) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

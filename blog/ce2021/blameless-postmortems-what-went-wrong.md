@@ -45,3 +45,5 @@ Engineering managers starting a postmortem process, and SREs whose postmortems a
 ## Watch the talk
 
 [Blameless Postmortem Culture](https://www.conf42.com/Chaos_Engineering_2021_Pranjal_Deo_postmortem_culture_blameless) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

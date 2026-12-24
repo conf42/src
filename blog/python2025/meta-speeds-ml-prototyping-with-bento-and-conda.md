@@ -46,3 +46,5 @@ Platform and developer-experience engineers who support data scientists, especia
 ## Watch the talk
 
 [Accelerating AI Lifecycle: Meta's Fast ML Prototyping Insights](https://www.conf42.com/Python_2025_Parul_Gupta_ai_ml_prototyping) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

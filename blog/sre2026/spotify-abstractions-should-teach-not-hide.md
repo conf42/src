@@ -53,3 +53,5 @@ Platform teams building internal developer portals, SRE leads who keep discoveri
 ## Watch the talk
 
 [Scale or Fail as Spotify's Growth Exposed the Abstraction Paradox](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Stuart_Clark_scale_fail_spotify) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

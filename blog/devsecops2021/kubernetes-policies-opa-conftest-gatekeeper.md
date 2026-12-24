@@ -59,3 +59,5 @@ Datree helps prevent Kubernetes misconfigurations from reaching production, with
 ## Watch the talk
 
 [Centralized Policy Management at Scale](https://www.conf42.com/DevSecOps_2021_Noaa_Barki_Shimon_Tolts_centralized_policy_management_at_scale) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

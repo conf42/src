@@ -53,3 +53,5 @@ Developers new to healthcare who want a map of the dialysis domain and the vocab
 ## Watch the talk
 
 [Harnessing JavaScript and AI to Revolutionize Dialysis Healthcare: From Predictive Analytics to Personalized Treatment](https://www.conf42.com/JavaScript_2024_Ram_Meka_54_ai_healthcareinnovation) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

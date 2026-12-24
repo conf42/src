@@ -49,3 +49,5 @@ Legal, finance, the C-suite, physical security, marketing and PR. If a simulatio
 ## Watch the talk
 
 [The CISO is Dead, Now What ?](https://www.conf42.com/DevSecOps_2024_Ilan_Finkelstein_Pieter_VanIperen_ciso_dead_what) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

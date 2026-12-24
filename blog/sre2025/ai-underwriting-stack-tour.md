@@ -51,3 +51,5 @@ Engineers and architects new to insurance who want the vocabulary: which model f
 ## Watch the talk
 
 [Harnessing AI for Next-Gen Underwriting in Insurance: Boosting Efficiency, Precision, and Innovation](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Harsha_Vardhan_Reddy_Yeddula_harnessing_ai_next) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

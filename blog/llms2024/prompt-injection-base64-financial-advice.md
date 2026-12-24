@@ -51,3 +51,5 @@ Developers shipping their first LLM feature who have not yet thought like an att
 ## Watch the talk
 
 [Getting AI to Do the Unexpected](https://www.conf42.com/Large_Language_Models_LLMs_2024_Pranav_Shikarpur_ai_unexpected_getting) at Conf42 Large Language Models (LLMs) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

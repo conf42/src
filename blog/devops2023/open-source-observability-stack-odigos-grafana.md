@@ -71,3 +71,5 @@ Zenduty is an incident management and response orchestration platform for DevOps
 ## Watch the talk
 
 [Observability of Microservices using Open Source Solutions](https://www.conf42.com/DevOps_2023_Shubham_Srivastava_observability_microservices_open_source) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -56,3 +56,5 @@ Platform and SRE teams who already use Terraform or Crossplane across more than 
 ## Watch the talk
 
 [From Reactive Prompts to Autonomous Agents: LLMs for Multi-Cloud Infrastructure](https://www.conf42.com/Prompt_Engineering_2025_Praneeth_Patil_agents_infrastructure_multicloud) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

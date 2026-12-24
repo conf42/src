@@ -57,3 +57,5 @@ Teams running or replacing a contact centre on AWS, and ML engineers who want a 
 ## Watch the talk
 
 [Seamless Customer Service with Amazon Connect and Alexa, using AI / ML](https://www.conf42.com/Machine_Learning_2021_Asif_Mujawar_Seamless_Customer_Service_Amazon_Connect_Alexa) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

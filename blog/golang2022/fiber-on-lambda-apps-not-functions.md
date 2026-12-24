@@ -54,3 +54,5 @@ elipZis is the software company Savas founded and runs. The serverless template 
 ## Watch the talk
 
 [Go Serverless!](https://www.conf42.com/Golang_2022_Savas_Ziplies_serverless) at Conf42 Golang 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

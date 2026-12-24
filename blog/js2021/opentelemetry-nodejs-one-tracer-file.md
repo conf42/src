@@ -46,3 +46,5 @@ Node.js developers on a microservices team who still debug by grepping logs acro
 ## Watch the talk
 
 [Distributed tracing for Node.js using OpenTelemetry](https://www.conf42.com/JavaScript_2021_Michael_Haberman_distributed_tracing_OpenTelemetry) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

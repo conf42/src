@@ -55,3 +55,5 @@ Architects and SRE leads planning or inheriting a multi-cloud setup who want a c
 ## Watch the talk
 
 [Site Reliability at Scale: Architecting Resilient Multi-Cloud Infrastructure](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sai_Prasad_Mukala_site_reliability_scale) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

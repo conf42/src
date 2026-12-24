@@ -50,3 +50,5 @@ Platform and DevOps engineers wondering how to put coding agents into CI/CD with
 ## Watch the talk
 
 [Continuous Agentic Deployment: An Open-Source Framework for AI-Powered CI/CD Pipelines](https://www.conf42.com/Large_Language_Models_LLMs_2026_Denis_Ermakov_deployment_cicd_automation) at Conf42 Large Language Models (LLMs) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

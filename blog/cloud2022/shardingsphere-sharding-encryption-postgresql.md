@@ -65,3 +65,5 @@ PostgreSQL users who need scale-out or column-level encryption and don't want to
 ## Watch the talk
 
 [PostgreSQL Distributed & Secure Database Ecosystem Building](https://www.conf42.com/Cloud_Native_2022_Trista_Pan_postgresql_distributed_secure_database_ecosystem) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

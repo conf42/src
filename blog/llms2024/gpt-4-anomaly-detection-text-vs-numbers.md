@@ -61,3 +61,5 @@ Data engineers tempted to drop an LLM into a data-quality pipeline. The numbers 
 ## Watch the talk
 
 [How well do LLMs detect anomalies in your data?](https://www.conf42.com/Large_Language_Models_LLMs_2024_Chloe_Caron_llms_detect_anomalies) at Conf42 Large Language Models (LLMs) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

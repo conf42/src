@@ -49,3 +49,5 @@ Security architects and SOC leads making the case for automated response across 
 ## Watch the talk
 
 [Harnessing AI for Autonomous Threat Defense in Multi-Cloud Security](https://www.conf42.com/Machine_Learning_2025_Pradeep_Kurra_threat_defense_autonomous) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

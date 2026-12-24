@@ -48,3 +48,5 @@ Developers about to write their first financial, scientific or sensor-handling c
 ## Watch the talk
 
 [Handling floating point challenges with rust](https://www.conf42.com/Rustlang_2023_Prabhat_handling_floating_point_challenges) at Conf42 Rustlang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

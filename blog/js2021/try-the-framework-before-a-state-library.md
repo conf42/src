@@ -57,3 +57,5 @@ NuWorks Interactive Labs builds websites and applications on React, Angular and 
 ## Watch the talk
 
 [Pragmatic State Management in React, Angular, and Vue.js Applications](https://www.conf42.com/JavaScript_2021_Joshua_Arvin_Lat_State_Management_React__Angular_Vuejs) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

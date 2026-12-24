@@ -57,3 +57,5 @@ Integration developers tired of writing mapping code by hand, and language nerds
 ## Watch the talk
 
 [Ballerina - A Cloud Native Programming Language](https://www.conf42.com/Cloud_Native_2023_Anupama_Pathirage_ballerina_programming_language) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

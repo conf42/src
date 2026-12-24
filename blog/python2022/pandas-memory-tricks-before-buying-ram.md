@@ -54,3 +54,5 @@ Analysts and data engineers whose notebooks have started to swap, and anyone abo
 ## Watch the talk
 
 [Strategies for working with data as it grows](https://www.conf42.com/Python_2022_Marco_Carranza_strategies_data_growth) at Conf42 Python 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

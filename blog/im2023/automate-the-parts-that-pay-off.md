@@ -45,3 +45,5 @@ Teams early in incident automation who want a map of where AI and automation can
 ## Watch the talk
 
 [Pragmatic Automation Strategies for Incident Management](https://www.conf42.com/Incident_Management_2023_Joshua_Arvin_Lat_Sophie_Soliven_automation_strategies) at Conf42 Incident Management 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -57,3 +57,5 @@ ML platform engineers and architects in financial services, and anyone building 
 ## Watch the talk
 
 [Scaling AI-Driven Financial Services: Kubernetes Orchestration for Ethical ML at Scale](https://www.conf42.com/Kube_Native_2025_Jaydeep_Taralkar_finance_ml_orchestration) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -44,3 +44,5 @@ DBAs and SREs responsible for Oracle estates who are wondering whether ML-based 
 ## Watch the talk
 
 [Building Bulletproof Database Platforms: Engineering 99.98% Availability in Oracle Cloud](https://www.conf42.com/Platform_Engineering_2025_Sunil_Yadav_availability_oracle_database) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

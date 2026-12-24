@@ -60,3 +60,5 @@ Engineers who want observability data they fully control, and anyone curious why
 ## Watch the talk
 
 [Fast, Cheap, DIY Monitoring with Open Source Analytics and Visualization](https://www.conf42.com/DevSecOps_2023_Robert_Hodges_monitoring_open_source_analytics_visualization) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -60,3 +60,5 @@ GoCardless runs the bank payment API every example in the talk comes from: its w
 ## Watch the talk
 
 [How to avoid breaking other people's things](https://www.conf42.com/Chaos_Engineering_2021_Lisa_Karlin_Curtis_breaking_things) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

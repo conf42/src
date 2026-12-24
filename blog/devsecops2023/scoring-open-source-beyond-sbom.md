@@ -48,3 +48,5 @@ Security architects and platform teams who already produce SBOMs and wonder what
 ## Watch the talk
 
 [Securing the software supply chain: beyond SBOM - Vulnerability Risk Assessment in DevSecOps Environments](https://www.conf42.com/DevSecOps_2023_Marek_Najmajer_Aleksander_Baranowski_beyond_sbom_risk_assessment) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -58,3 +58,5 @@ He returned to the topic at Conf42 SRE 2022 with [alerting on SLOs and error bud
 ## Watch the talk
 
 [Relia...bility?](https://www.conf42.com/Incident_Management_2022_Ricardo_Castro_reliability) at Conf42 Incident Management 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

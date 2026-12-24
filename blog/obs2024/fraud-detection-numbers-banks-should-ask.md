@@ -55,3 +55,5 @@ Data engineers moving into fraud or risk teams who want the shape of the problem
 ## Watch the talk
 
 [Enhancing Banking Security: Leveraging AI and Data Engineering for Effective Fraud Detection and Prevention](https://www.conf42.com/Observability_2024_Giriprasad_Manoharan_ai_fraud_detection) at Conf42 Observability 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

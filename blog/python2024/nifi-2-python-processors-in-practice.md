@@ -57,3 +57,5 @@ Data engineers running NiFi who want AI steps in the flow without a sidecar serv
 ## Watch the talk
 
 [Building Apache NiFi 2.0 Python Processors](https://www.conf42.com/Python_2024_Tim_Spann_apache_nifi_2_processors) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

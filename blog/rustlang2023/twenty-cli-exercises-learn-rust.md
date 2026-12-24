@@ -59,3 +59,5 @@ People learning Rust who want a structured set of small wins, and anyone who men
 ## Watch the talk
 
 [Learn Rust By Building CLI Tools](https://www.conf42.com/Rustlang_2023_Jim_Lynch_building_cli_tools) at Conf42 Rustlang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

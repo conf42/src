@@ -55,3 +55,5 @@ iOS and mobile platform engineers with Crashlytics wired in and nothing else, an
 ## Watch the talk
 
 [Building Observability into Your iOS App Platform: Tools, Techniques, and Best Practices](https://www.conf42.com/Platform_Engineering_2024_Siarhei_Misko_observability_ios_best_practices) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

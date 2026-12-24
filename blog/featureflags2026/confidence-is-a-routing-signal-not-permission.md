@@ -48,3 +48,5 @@ Platform and operations engineers being asked to let agents act on real systems,
 ## Watch the talk
 
 [Feature-Flagged Autonomy: Confidence-Gated Human-AI Logistics Systems](https://www.conf42.com/Feature_Flags_2026_Pavan_Boppidi_autonomy_ai_logistics) at Conf42 Feature Flags 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

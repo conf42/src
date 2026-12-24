@@ -55,3 +55,5 @@ Architects and platform teams moving a RAG assistant from pilot to production, a
 ## Watch the talk
 
 [Beyond Basic RAG: Better Context for More Reliable Enterprise AI](https://www.conf42.com/Prompt_Engineering_2026_Ravi_Ray_rag_context_enterprise) at Conf42 Prompt Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

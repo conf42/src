@@ -47,3 +47,5 @@ Product managers, analysts and architects in insurance or healthcare payments wh
 ## Watch the talk
 
 [From Manual to Magical: How Rule-Based AI is Transforming Dental Insurance Claims](https://www.conf42.com/Cloud_Native_2025_Pravesh_Nikhare_insurance_rules_processing) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

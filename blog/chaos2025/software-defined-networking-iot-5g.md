@@ -47,3 +47,5 @@ Developers and SREs who work on IoT platforms, telecom-adjacent systems or edge 
 ## Watch the talk
 
 [Empowering IoT and 5G with Software-Defined Networking: A Blueprint for Agility, Scalability, and Intelligence](https://www.conf42.com/Chaos_Engineering_2025_Sai_Charan_Madugula_iot_networking_agility) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

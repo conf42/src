@@ -57,3 +57,5 @@ Python developers who build or consume HTTP APIs and haven't tried FastAPI yet, 
 ## Watch the talk
 
 [Intro to FastAPI](https://www.conf42.com/Open_Source_Showcase_2020_Sebastin_Ramrez_cryptpad_collaboration_suite) at Conf42 Open Source Showcase 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

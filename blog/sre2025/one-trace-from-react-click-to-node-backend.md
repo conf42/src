@@ -47,3 +47,5 @@ Full-stack teams running React and Node.js who still debug incidents by comparin
 ## Watch the talk
 
 [Unlocking Observability with React & Node.js](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Mohit_Menghnani_unlocking_observability_react) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

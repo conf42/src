@@ -53,3 +53,5 @@ Backend and platform engineers about to build their first non-trivial state mach
 ## Watch the talk
 
 [Serverless Workflow Orchestration on AWS](https://www.conf42.com/DevOps_2025_Bharat_Vishal_Tiwary_aws_serverless_workflow) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

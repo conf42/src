@@ -51,3 +51,5 @@ Platform and SRE leads in banks, insurers and trading firms, and anyone whose ch
 ## Watch the talk
 
 [Cloud Modernization Meets Compliance: Resilience and Speed in Financial Services](https://www.conf42.com/Incident_Management_2025_Nirup_Baer_finance_modernization_resilience) at Conf42 Incident Management 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

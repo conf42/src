@@ -50,3 +50,5 @@ SAP data owners, MDG teams and anyone who keeps getting incidents that turn out 
 ## Watch the talk
 
 [AI-Driven Master Data Governance for Agile Incident Management in SAP](https://www.conf42.com/Incident_Management_2025_Gobinath_Kasimayan_sap_governance_agility) at Conf42 Incident Management 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

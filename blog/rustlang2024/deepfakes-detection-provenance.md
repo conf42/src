@@ -53,3 +53,5 @@ For the engineering side of putting generative AI into production, [Karan Khanna
 ## Watch the talk
 
 [Navigating Generative AI and Its Risks: Leveraging Rust for Secure Content Creation](https://www.conf42.com/Rustlang_2024_Raj_Kollimarla_generative_secure_creation_ai) at Conf42 Rustlang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

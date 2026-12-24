@@ -56,3 +56,5 @@ Data engineers and architects planning a modernisation of legacy ETL, and manage
 ## Watch the talk
 
 [AI-Driven ETL Evolution: Harnessing Machine Learning for Scalable, Intelligent Data Pipelines](https://www.conf42.com/Golang_2025_Sudhakar_Kandhikonda_etl_ai_pipelines) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

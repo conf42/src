@@ -49,3 +49,5 @@ Anyone designing multi-agent pipelines will find the phase-and-review structure 
 ## Watch the talk
 
 [Harmonizing Code and Melody: Making Electronic Music Creatively](https://www.conf42.com/Python_2025_Jan_Van_Wassenhove_code_music_electronic) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -52,3 +52,5 @@ Engineers and architects new to healthcare who want the shape of the domain in o
 ## Watch the talk
 
 [Reimagining Healthcare Access with Data Integration and Microservices at Scale](https://www.conf42.com/Kube_Native_2025_Geetha_Sharanya_Bolla_healthcare_integration_scalable) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

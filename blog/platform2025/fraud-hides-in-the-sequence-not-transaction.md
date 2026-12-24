@@ -47,3 +47,5 @@ ML and platform engineers in payments or banking, and anyone building real-time 
 ## Watch the talk
 
 [Building Resilient AI Platforms: Engineering Financial Fraud Detection at Scale](https://www.conf42.com/Platform_Engineering_2025_Rahul_Ganti_fraud_detection_financial) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

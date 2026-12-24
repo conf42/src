@@ -50,3 +50,5 @@ Cloud and platform engineers handling regulated workloads, security architects c
 ## Watch the talk
 
 [Scaling Trust: VM Security with Confidential Computing and Zero Trust Architecture](https://www.conf42.com/JavaScript_2025_Priyadarshni_Shanmugavadivelu_scaling_trust_security) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

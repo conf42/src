@@ -44,3 +44,5 @@ Engineers building systems in heavily regulated domains, teams weighing low-code
 ## Watch the talk
 
 [Building Clinical Research Platforms: From Manual Chaos to Automated Excellence](https://www.conf42.com/Platform_Engineering_2025_Lalitha_Potharalanka_research_clinical_manual) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

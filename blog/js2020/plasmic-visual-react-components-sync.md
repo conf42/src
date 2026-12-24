@@ -55,3 +55,5 @@ The talk demoed the Plasmic editor, the plasmic CLI (init, sync and watch), a Co
 ## Watch the talk
 
 [Building React frontends visually](https://www.conf42.com/JavaScript_2020_Yang_Zhang_react_frontend) at Conf42 JavaScript 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -50,3 +50,5 @@ Anyone shipping an LLM feature that takes free text from users, especially struc
 ## Watch the talk
 
 [Model-Based Input Validation for Preventing Prompt Injection Attacks](https://www.conf42.com/Prompt_Engineering_2024_Hilik_Paz_modelbased_input_validation) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

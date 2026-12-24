@@ -53,3 +53,5 @@ Maintainers wondering whether their side project could pay for itself, and engin
 ## Watch the talk
 
 [Making Open Source Profitable](https://www.conf42.com/Observability_2025_Anastasiia_Zvenigorodskaia_opensource_profitable_making) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

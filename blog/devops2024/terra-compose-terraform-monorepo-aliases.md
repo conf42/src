@@ -49,3 +49,5 @@ Teams with a Terraform mono-repo that grew project by project and now has more c
 ## Watch the talk
 
 [Multiple Terraform Projects in a Mono-Repo. How to Survive a Mess?](https://www.conf42.com/DevOps_2024_Dmytro_Prekrasnyi_multiple_terraform_projects) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

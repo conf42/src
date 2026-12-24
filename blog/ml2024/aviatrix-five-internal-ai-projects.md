@@ -49,3 +49,5 @@ Ops, sales engineering and IT leads looking for a concrete list of where to star
 ## Watch the talk
 
 [Enterprise AI Implementation - Tech Stack, Use-cases and Success](https://www.conf42.com/Machine_Learning_2024_Tabraiz_Feham_enterprise_implementation_stack) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

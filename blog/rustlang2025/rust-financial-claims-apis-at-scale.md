@@ -49,3 +49,5 @@ Engineers in insurance, banking and payments who run JVM-heavy platforms and wan
 ## Watch the talk
 
 [Building High-Performance Financial APIs with Rust: Claims Management at Scale](https://www.conf42.com/Rustlang_2025_Nageswara_Rao_Nelloru_memory_ai_zero) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

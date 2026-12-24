@@ -49,3 +49,5 @@ Security engineers and architects who need a fast refresher before a crypto-agil
 ## Watch the talk
 
 [Quantum Computing Encryption: Trends in Cybersecurity & the Race for Quantum-Safe Solutions](https://www.conf42.com/Machine_Learning_2025_Vishnuvardhana_Reddy_Veeraballi_cloud_security_cspm) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

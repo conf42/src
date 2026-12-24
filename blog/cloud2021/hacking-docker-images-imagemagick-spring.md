@@ -53,3 +53,5 @@ Developers who write Dockerfiles and have never tried attacking their own images
 ## Watch the talk
 
 [Securing Containers by Breaking In](https://www.conf42.com/Cloud_Native_2021_Brian_Vermeer_containers_breaking_in) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

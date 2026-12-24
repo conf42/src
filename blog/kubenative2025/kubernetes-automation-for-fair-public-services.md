@@ -55,3 +55,5 @@ Platform and DevOps engineers in the public sector or at govtech vendors, and an
 ## Watch the talk
 
 [Kube-Native Automation for Equitable and Resilient Digital Public Services](https://www.conf42.com/Kube_Native_2025_Mahesh_Jalukuri_automation_publicservices_resilience) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

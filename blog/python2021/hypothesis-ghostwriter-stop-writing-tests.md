@@ -47,3 +47,5 @@ Any Python developer who writes pytest tests, especially for parsers, serialiser
 ## Watch the talk
 
 [Stop Writing Tests!](https://www.conf42.com/Python_2021_Zac_HatfieldDodds_stop_writing_tests_fuzzing_propertybased_testing) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

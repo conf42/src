@@ -47,3 +47,5 @@ Anyone running ML in production where the feedback loop is slow and the dataset 
 ## Watch the talk
 
 [Beyond Observability: Proactive SRE for AI-Driven Personalisation](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Yury_Lysak_beyond_observability_proactive) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

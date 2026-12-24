@@ -51,3 +51,5 @@ Data engineers and fraud analysts at financial institutions who are weighing a g
 ## Watch the talk
 
 [Advancing Financial Fraud Detection with Graph Databases: Innovations and Applications](https://www.conf42.com/Machine_Learning_2025_Venkateswarlu_Boggavarapu_fraud_detection_db_graph) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

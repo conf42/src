@@ -55,3 +55,5 @@ Anyone running Azure DevOps against locked-down customer or enterprise networks,
 ## Watch the talk
 
 [V-Net Vs. Public Network: How to Choose What's Right For You](https://www.conf42.com/DevOps_2023_Hong_Bu_vnet_public_network) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

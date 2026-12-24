@@ -53,3 +53,5 @@ Trivadis is an IT consultancy based in Switzerland, covering a wide range of tec
 ## Watch the talk
 
 [Wait...can my browser do that?](https://www.conf42.com/JavaScript_2021_Francesco_Leardini_browser_web_APIs) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

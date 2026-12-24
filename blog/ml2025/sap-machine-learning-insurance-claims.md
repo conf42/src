@@ -53,3 +53,5 @@ IT leaders and architects at insurers, and consultants scoping SAP programs, wil
 ## Watch the talk
 
 [Driving Digital Transformation in Insurance with SAP and Machine Learning: A Leadership Perspective](https://www.conf42.com/Machine_Learning_2025_Satish_Puram_insurance_leadership_transformation) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

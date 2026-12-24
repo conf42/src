@@ -48,3 +48,5 @@ Developers and team leads who are new to microservices and want the vocabulary i
 ## Watch the talk
 
 [The Evolution of Microservices Architecture in Cloud-Native Systems](https://www.conf42.com/Cloud_Native_2025_Muhammad_Rizwan_eventdriven_architecture_resilience) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

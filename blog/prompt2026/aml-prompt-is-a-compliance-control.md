@@ -55,3 +55,5 @@ Engineers and architects building LLM features in banking, insurance or any regu
 ## Watch the talk
 
 [Prompt Engineering for AML: Building Reliable Compliance Workflows at Scale](https://www.conf42.com/Prompt_Engineering_2026_Pratik_Patel_aml_compliance_workflows) at Conf42 Prompt Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

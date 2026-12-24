@@ -49,3 +49,5 @@ Junior engineers deciding what to learn while their assistant writes the boilerp
 ## Watch the talk
 
 [Reading is the New Writing: Why the AI Era Demands Absolute Mastery of the Basics](https://www.conf42.com/Large_Language_Models_LLMs_2026_Petras_Bazdaras_reading_new_writing) at Conf42 Large Language Models (LLMs) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -57,3 +57,5 @@ Anyone whose Terraform codebase grew faster than its structure, and platform tea
 ## Watch the talk
 
 [Terraform Practices - The Good, the Bad and the Ugly](https://www.conf42.com/Cloud_Native_2022_Hila_Fish_terraform_practices) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

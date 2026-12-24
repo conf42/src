@@ -53,3 +53,5 @@ Engineers designing a new backend or untangling an old one, and tech leads who n
 ## Watch the talk
 
 [Low-Maintenance Backend Architectures for Scalable Applications](https://www.conf42.com/Cloud_Native_2025_Rinku_Mohan_backend_architecture_scalability) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

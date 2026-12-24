@@ -61,3 +61,5 @@ Argo CD if you want manual gates before production, a rich UI for developers, an
 ## Watch the talk
 
 [Flux or ArgoCD, which one to choose ?](https://www.conf42.com/DevOps_2023_Ismael_Hommani_Clement_Loiselet_flux_argocd) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

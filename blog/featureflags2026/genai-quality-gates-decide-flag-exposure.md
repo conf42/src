@@ -53,3 +53,5 @@ Teams shipping LLM features behind flags who currently decide rollout steps by g
 ## Watch the talk
 
 [Beyond On/Off: Using Quality Gates to Safely Release GenAI Features](https://www.conf42.com/Feature_Flags_2026_Rajesh_Lingam_quality_gates_genai) at Conf42 Feature Flags 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

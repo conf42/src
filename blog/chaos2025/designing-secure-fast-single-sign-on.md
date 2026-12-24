@@ -51,3 +51,5 @@ Backend and platform engineers starting an SSO project, or inheriting one. It's 
 ## Watch the talk
 
 [Mastering Seamless Single Sign-On: Design, Challenges, and Implementation](https://www.conf42.com/Chaos_Engineering_2025_Rinku_Mohan_signon_design_implementation) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

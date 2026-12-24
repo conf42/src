@@ -45,3 +45,5 @@ Engineers building RAG over specialised corpora (legal, patents, clinical, biome
 ## Watch the talk
 
 [Deploying AI Literature Agents at Scale: MLOps Strategies for Biomedical Research Platforms](https://www.conf42.com/MLOps_2025_Nishanth_Joseph_Paulraj_deploying_ai_literature) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

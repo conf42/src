@@ -62,3 +62,5 @@ Data engineers running Spark and Airflow who are moving onto Kubernetes, or who 
 ## Watch the talk
 
 [Kube-Native ETL at Scale: Optimizing PySpark + Airflow Workflows in Cloud-Native Environments](https://www.conf42.com/Kube_Native_2025_Sruthi_Erra_Hareram_etl_airflow_optimization) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -54,3 +54,5 @@ Java developers who already have Kafka in the architecture diagram and want to k
 ## Watch the talk
 
 [Reacting to an Event-Driven World](https://www.conf42.com/Enterprise_Software_2021_Grace_Jansen_event_driven_world) at Conf42 Enterprise Software 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

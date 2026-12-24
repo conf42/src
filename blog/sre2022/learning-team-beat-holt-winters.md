@@ -58,3 +58,5 @@ Blameless builds an SRE platform covering incident response and the learning tha
 ## Watch the talk
 
 [Implementing a Learning Team: A real-world case-study](https://www.conf42.com/Site_Reliability_Engineering_2022_Kurt_Andersen_learning_team_casestudy) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

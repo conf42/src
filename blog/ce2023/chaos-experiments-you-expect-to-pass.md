@@ -50,3 +50,5 @@ Teams who want to start chaos engineering on AWS and need the process more than 
 ## Watch the talk
 
 [Building confidence through chaos engineering on AWS](https://www.conf42.com/Chaos_Engineering_2023_Narender_Gakka_building_confidence_aws) at Conf42 Chaos Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

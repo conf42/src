@@ -51,3 +51,5 @@ Cloud architects and engineering managers building the case for Rust in a multi-
 ## Watch the talk
 
 [Rust in the Wild: Powering Multi-Cloud Excellence in Enterprise Environments](https://www.conf42.com/Rustlang_2025_Uday_Kiran_Yedluri_cloud_security_rust) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

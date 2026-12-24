@@ -52,3 +52,5 @@ QA leads and mobile platform teams planning a move from a device drawer and a sh
 ## Watch the talk
 
 [Platform-First Mobile Automation: Engineering Resilient Testing Infrastructure Across Enterprise Ecosystems](https://www.conf42.com/Platform_Engineering_2025_Charanpreet_Singh_Hora_testing_ecosystems_mobile) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

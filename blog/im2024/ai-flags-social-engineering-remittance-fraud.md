@@ -53,3 +53,5 @@ Fintech engineers and fraud and compliance teams who want a framing for social e
 ## Watch the talk
 
 [Impact of AI in detecting and monitoring fraudulent payments from social engineering](https://www.conf42.com/Incident_Management_2024_Ndubuisi_Obirije_30_ai_fraudulent_payments) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

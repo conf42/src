@@ -51,3 +51,5 @@ Product and frontend teams who already meet WCAG basics and want to think about 
 ## Watch the talk
 
 [Beyond Barriers: AI-Powered Cognitive Support Systems Reshaping Digital Accessibility](https://www.conf42.com/Machine_Learning_2025_Vignesh_Kuppa_Amarnath_accessibility_support_cognitive) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

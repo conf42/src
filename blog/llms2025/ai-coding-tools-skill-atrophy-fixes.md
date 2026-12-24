@@ -51,3 +51,5 @@ Engineering managers worried about what their juniors are actually learning, and
 ## Watch the talk
 
 [Managing the Gap AI Brings: Keeping Developers Sharp and Engaged](https://www.conf42.com/Large_Language_Models_LLMs_2025_Huseyn_Gorbani_gap_sharp_engaged) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

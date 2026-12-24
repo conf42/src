@@ -53,3 +53,5 @@ Frontend developers who have heard of Shadow DOM but never opened a shadow root 
 ## Watch the talk
 
 [Unlocking the Power of Shadow DOM](https://www.conf42.com/JavaScript_2023_Ankit_Gupta_shadow_dom) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

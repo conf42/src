@@ -56,3 +56,5 @@ Engineers new to Kubernetes, and developers who use it every day through YAML an
 ## Watch the talk
 
 [2024: I Don't Know K8S and at This Point, I'm Too Afraid To Ask](https://www.conf42.com/Site_Reliability_Engineering_SRE_2024_Alex_Dejanu_k8s_strategies_ask) at Conf42 Site Reliability Engineering (SRE) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

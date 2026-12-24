@@ -48,3 +48,5 @@ SREs and platform teams moving into regulated domains, and ML engineers whose mo
 ## Watch the talk
 
 [Implementing AI-Driven Observability: SRE Practices for Reliable Healthcare Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Peeyush_Khandelwal_implementing_ai_driven) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

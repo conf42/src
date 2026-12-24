@@ -49,3 +49,5 @@ Engineers moving from a monolith or a central data platform towards services, an
 ## Watch the talk
 
 [Designing Robust and Scalable Distributed Applications – Architectural Patterns, Challenges, and Best Practices](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Ashis_Chowdhury_robust_distributed_apps) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

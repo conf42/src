@@ -59,3 +59,5 @@ Anyone with a monorepo whose pipeline deploys everything on every commit, and te
 ## Watch the talk
 
 [Multi-Cloud Deployments with GitHub Actions](https://www.conf42.com/Cloud_Native_2023_Rob_Earlam_multicloud_deployments_github_actions) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

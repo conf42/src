@@ -51,3 +51,5 @@ Teams already on Terraform deciding how to structure environments, and anyone wo
 ## Watch the talk
 
 [Terraform, GitOps and Kubernetes: How to manage your infrastructure and applications as code](https://www.conf42.com/Cloud_Native_2022_Jim_Sheldon_terraform_gitops_kubernetes_manage_infrastructure_aac) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -48,3 +48,5 @@ Infrastructure leads in enterprises running both data centres and public cloud w
 ## Watch the talk
 
 [Harnessing Generative AI to Optimize Hybrid Cloud Workloads and Infrastructure Management](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vijayakumar_Jayaseelan_harnessing_generative_ai) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

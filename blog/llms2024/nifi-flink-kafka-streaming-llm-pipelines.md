@@ -55,3 +55,5 @@ Data engineers who already run Kafka or NiFi and want to bolt LLMs onto existing
 ## Watch the talk
 
 [Adding Generative AI to Real-Time Streaming Pipelines](https://www.conf42.com/Large_Language_Models_LLMs_2024_Tim_Spann_generative_ai_streaming) at Conf42 Large Language Models (LLMs) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

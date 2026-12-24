@@ -47,3 +47,5 @@ FinOps practitioners, startup CTOs and platform teams who own the cloud bill, pl
 ## Watch the talk
 
 [Clouds Aren't Ready for Quantum (But QUMs Are)](https://www.conf42.com/Quantum_Computing_2025_Denish_Tomar_quantum_cloud_qum) at Conf42 Quantum Computing 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Engineers new to Kubernetes networking who want to see image hygiene, private re
 ## Watch the talk
 
 [Container and Kubernetes security policy design: 10 critical best practices](https://www.conf42.com/Cloud_Native_2023_Reza_Ramezanpour_kubernetes_security_policy_design_top10) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

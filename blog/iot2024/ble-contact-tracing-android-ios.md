@@ -57,3 +57,5 @@ Mobile engineers who have fought BLE background behaviour, IoT developers design
 ## Watch the talk
 
 [Building Solutions for Crisis Management: The Contact Tracing Journey at SAP Labs](https://www.conf42.com/Internet_of_Things_IoT_2024_Parth_Menon_crisis_management) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

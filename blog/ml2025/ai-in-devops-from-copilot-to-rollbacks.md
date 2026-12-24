@@ -47,3 +47,5 @@ Team leads and platform engineers who want a broad map of where AI already shows
 ## Watch the talk
 
 [The Synergistic Impact of Artificial Intelligence on DevOps: Revolutionizing Software Development and Operations](https://www.conf42.com/Machine_Learning_2025_Kowshik_Sakinala_synergistic_devops) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

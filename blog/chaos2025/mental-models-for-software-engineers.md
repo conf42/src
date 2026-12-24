@@ -50,3 +50,5 @@ Engineers moving from senior to lead, and anyone mentoring juniors who need voca
 ## Watch the talk
 
 [Mindset by Design: Transforming How You Build Software](https://www.conf42.com/Chaos_Engineering_2025_MihaelaRoxana_Ghidersa_mindset_software_build) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

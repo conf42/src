@@ -51,3 +51,5 @@ Engineers working in govtech, utilities or ESG reporting who need an overview of
 ## Watch the talk
 
 [Harnessing Digital Innovation for Environmental Protection: Enhancing Compliance and Sustainability with Advanced Platforms](https://www.conf42.com/Machine_Learning_2025_Sneha_Deepika_Kalagarla_compliance_sustainability_innovation) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

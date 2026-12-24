@@ -45,3 +45,5 @@ Security engineers and platform teams at banks, asset managers and fintechs who 
 ## Watch the talk
 
 [Securing AI-Driven Finance: Navigating Risks in Cloud-Native Modernization](https://www.conf42.com/Kube_Native_2025_Manisha_Sengupta_finance_risks_modernization) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

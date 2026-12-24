@@ -49,3 +49,5 @@ Storage and data platform architects who want a map of where quantum ideas touch
 ## Watch the talk
 
 [Quantum-Accelerated Storage Systems: Revolutionizing Enterprise Data Architectures Through Quantum Computing](https://www.conf42.com/Quantum_Computing_2025_Gopinath_Govindarajan_quantum_storage_systems) at Conf42 Quantum Computing 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

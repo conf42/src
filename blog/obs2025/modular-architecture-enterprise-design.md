@@ -50,3 +50,5 @@ Engineers about to propose breaking up a monolith who want a tidy vocabulary and
 ## Watch the talk
 
 [Modular Architecture: Enhancing Agility and Efficiency in Enterprise Application Design](https://www.conf42.com/Observability_2025_Anusha_Reddy_Guntakandla_modular_agility_application) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

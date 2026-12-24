@@ -53,3 +53,5 @@ If you design internal platforms, the talk is a useful checklist of the stages a
 ## Watch the talk
 
 [PIACERE - DevSecOps automated](https://www.conf42.com/DevSecOps_2021_Radoslaw_Piliszek_Piacere_DevSecOps_automated) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

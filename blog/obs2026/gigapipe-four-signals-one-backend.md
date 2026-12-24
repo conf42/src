@@ -52,3 +52,5 @@ SREs running the full Grafana LGTM-plus-profiling stack who are tired of operati
 ## Watch the talk
 
 [404: Observability Without Trade-offs Not Found - Until We Built Gigapipe](https://www.conf42.com/Observability_2026_Rita_Lopes_metrics_logging_tracing) at Conf42 Observability 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

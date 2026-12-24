@@ -49,3 +49,5 @@ Data and platform engineers at payers, providers or any organisation where a reg
 ## Watch the talk
 
 [Cloud-Driven Compliance and Analytics for Scalable Provider Network Governance](https://www.conf42.com/DevOps_2026_Sai_Hanumara_compliance_analytics_governance) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

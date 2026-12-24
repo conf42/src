@@ -52,3 +52,5 @@ Anyone whose Grafana dashboard takes a minute to load mid-incident, and anyone w
 ## Watch the talk
 
 [How to Measure PromQL / MetricsQL Expression Complexity](https://www.conf42.com/Observability_2024_Roman_Khavronenko_measure_promql_metricsql) at Conf42 Observability 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

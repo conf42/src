@@ -47,3 +47,5 @@ Engineers and architects in manufacturing or IIoT who are still running a monoli
 ## Watch the talk
 
 [10x Scalability & 99.99% Uptime: Kubernetes for Industrial Ecosystems](https://www.conf42.com/Cloud_Native_2025_Gayathri_Jeganmohan_kubernetes_uptime_reliability) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

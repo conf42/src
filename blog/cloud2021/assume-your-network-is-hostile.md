@@ -50,3 +50,5 @@ Architects and engineering leads planning a migration, or living with one that h
 ## Watch the talk
 
 [Journey towards Secure Architecture in the Cloud](https://www.conf42.com/Cloud_Native_2021_Vandana_Verma_secure_architecture) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

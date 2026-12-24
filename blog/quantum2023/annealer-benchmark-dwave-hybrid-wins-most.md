@@ -51,3 +51,5 @@ Anyone deciding whether to spend real budget on quantum optimisation, and OR fol
 ## Watch the talk
 
 [Quantum and Quantum-Inspired Annealing: the State of Play](https://www.conf42.com/Quantum_Computing_2023_Peter_den_Haan_annealing_state_of_play) at Conf42 Quantum Computing 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

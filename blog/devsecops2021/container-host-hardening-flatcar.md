@@ -54,3 +54,5 @@ Platform and SRE people who run Kubernetes nodes and have never opened an audit 
 ## Watch the talk
 
 [Securing and hardening containers hosts](https://www.conf42.com/DevSecOps_2021_Mathieu_Tortuyaux_Sayan_Chowdhury_securing_hardening_containers_hosts) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

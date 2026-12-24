@@ -58,3 +58,5 @@ Python developers who keep hearing Kafka, Iceberg and stream processing in the s
 ## Watch the talk
 
 [Using Apache NiFi, Apache Kafka, RisingWave, and Apache Iceberg with Stock Data and LLM](https://www.conf42.com/Python_2024_Karin_Wolok_Tim_Spann_nifi__kafka_risingwave_iceberg_llm) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

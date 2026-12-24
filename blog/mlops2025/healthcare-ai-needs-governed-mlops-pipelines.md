@@ -45,3 +45,5 @@ ML and data engineers in healthcare or life sciences, and anyone who has watched
 ## Watch the talk
 
 [MLOps at Scale: Designing Governed AI Pipelines for Healthcare Impact](https://www.conf42.com/MLOps_2025_Nikitha_Edulakanti_mlops_scale_designing) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

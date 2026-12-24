@@ -51,3 +51,5 @@ Go beginners, reviewers who want a checklist of things to look for, and people p
 ## Watch the talk
 
 [Go - Best practices](https://www.conf42.com/Golang_2022_Ranjan_Mohan_best_practices) at Conf42 Golang 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

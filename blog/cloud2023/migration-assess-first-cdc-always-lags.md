@@ -52,3 +52,5 @@ Engineers and leads facing their first big migration who want a structured check
 ## Watch the talk
 
 [Solving Migration Pipelines](https://www.conf42.com/Cloud_Native_2023_Sindhuja_Nagarajan_solving_migration_pipelines) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Engineers and architects planning or in the middle of a payments migration, and 
 ## Watch the talk
 
 [Securing Payment Gateway Evolution: DevSecOps in Microservices Migration](https://www.conf42.com/DevSecOps_2025_Silpa_Potluri_payment_api_secure) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

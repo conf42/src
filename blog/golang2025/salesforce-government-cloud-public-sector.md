@@ -49,3 +49,5 @@ Architects and engineers in government or GovTech evaluating SaaS CRMs, and Sale
 ## Watch the talk
 
 [Revolutionizing Public Sector Operations with Salesforce Government Cloud: Efficiency, Transparency, and Resilience](https://www.conf42.com/Golang_2025_Anirudh_Peri_salesforce_cloud_government) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

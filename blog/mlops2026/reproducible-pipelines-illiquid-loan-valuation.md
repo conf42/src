@@ -55,3 +55,5 @@ Engineers and quants running valuation, risk or pricing models in regulated fina
 ## Watch the talk
 
 [Building Resilient MLOps Pipelines for Illiquid Loan Portfolio Valuation](https://www.conf42.com/MLOps_2026_Ankur_Mehra_loan_valuation_pipelines) at Conf42 MLOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

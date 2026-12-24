@@ -53,3 +53,5 @@ Engineers standing up monitoring for a first production Kubernetes cluster, and 
 ## Watch the talk
 
 [Kubernetes Monitoring and Observability](https://www.conf42.com/Observability_2024_Michael_Levan_kubernetes_monitoring_observability) at Conf42 Observability 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

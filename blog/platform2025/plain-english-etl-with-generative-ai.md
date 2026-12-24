@@ -50,3 +50,5 @@ Data platform leads drowning in report requests, and engineers designing an LLM-
 ## Watch the talk
 
 [Scalable, Code-Free ETL: How Generative AI is Redefining Data Integration](https://www.conf42.com/Platform_Engineering_2025_Achyut_Kumar_Sharma_Tandra_redefining_generative_free) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

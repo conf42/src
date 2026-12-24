@@ -53,3 +53,5 @@ Developers and new platform or SRE hires who need the vocabulary and the open-so
 ## Watch the talk
 
 [Resilience: Harnessing Chaos Engineering to Build Robust Systems](https://www.conf42.com/Cloud_Native_2025_Sai_Prakash_Narasingu_chaos_engineering_system_resilience) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

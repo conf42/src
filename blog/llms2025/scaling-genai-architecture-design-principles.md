@@ -50,3 +50,5 @@ Architects and engineering managers who need a shared vocabulary with leadership
 ## Watch the talk
 
 [Digital & Data/AI Strategy and Transformation](https://www.conf42.com/Large_Language_Models_LLMs_2025_Meethun_Panda_strategy_data_transformation) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -50,3 +50,5 @@ One honest note on the data: the event listing shows Uttar Pradesh Technical Uni
 ## Watch the talk
 
 [Improving Large Language Model Performance: Scalable Evaluation & Advanced QA for Enterprise AI](https://www.conf42.com/Machine_Learning_2025_Gaurav_Bansal_evaluation_enterprise_language) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

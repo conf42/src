@@ -55,3 +55,5 @@ Data and ML leads in banks and insurers, compliance-minded architects, and anyon
 ## Watch the talk
 
 [Privacy-Aware AI: Advancing Predictive Analytics in Financial Services](https://www.conf42.com/Machine_Learning_2025_Raghavender_Puchhakayala_analytics_predictive_networks) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

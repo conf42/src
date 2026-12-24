@@ -56,3 +56,5 @@ Related Conf42 talks:
 ## Watch the talk
 
 [Instant Memory Training for Business Success](https://www.conf42.com/DevSecOps_2023_Chester_Santos_instant_memory_training) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

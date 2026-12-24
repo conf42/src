@@ -47,3 +47,5 @@ Engineers new to payments security who want the full menu (biometrics, federated
 ## Watch the talk
 
 [Harnessing AI & LLMs for Next-Gen Digital Payment Security: Fraud Detection, Predictive Analytics, and Quantum-Resistant Innovations](https://www.conf42.com/Large_Language_Models_LLMs_2025_Sandeep_Katuri_security_payment_fraud) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

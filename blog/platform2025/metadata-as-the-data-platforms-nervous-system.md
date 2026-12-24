@@ -47,3 +47,5 @@ Data platform engineers who are tired of being the human schema-change handler. 
 ## Watch the talk
 
 [From Pipeline Hell to Platform Paradise: Building Self-Healing Data Infrastructure with Metadata-Driven Architecture](https://www.conf42.com/Platform_Engineering_2025_Terance_Joseph_Paulraj_hell_metadata_paradise) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

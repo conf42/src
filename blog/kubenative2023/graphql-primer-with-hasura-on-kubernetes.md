@@ -48,3 +48,5 @@ Kubernetes and back-end engineers who keep hearing GraphQL in design reviews and
 ## Watch the talk
 
 [Empowering Kubernetes Workloads with GraphQL: Unleashing Efficiency and Flexibility](https://www.conf42.com/Kube_Native_2023_Akshay_Bhat_graphql_efficiency_flexibility) at Conf42 Kube Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

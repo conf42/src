@@ -40,3 +40,5 @@ ML engineers building agents that act in the world, and anyone designing evals f
 ## Watch the talk
 
 [The Experience Gap: Teaching AI to Act in a World It Has Never Seen](https://www.conf42.com/Chaos_Engineering_2026_Kaan_Ozdogru_agents_experience_imagination) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

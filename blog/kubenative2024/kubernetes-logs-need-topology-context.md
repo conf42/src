@@ -55,3 +55,5 @@ On-call engineers and SREs who live in kubectl logs during incidents, and teams 
 ## Watch the talk
 
 [Decoding Kubernetes incidents: How to make logs work for you in real-world troubleshooting](https://www.conf42.com/Kube_Native_2024_Amir_Krayden_decoding_incidents_troubleshooting) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

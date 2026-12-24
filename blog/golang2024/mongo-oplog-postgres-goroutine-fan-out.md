@@ -49,3 +49,5 @@ Anyone writing Go pipelines with goroutines and channels, and especially anyone 
 ## Watch the talk
 
 [Go Concurrency powering a Gigabyte scale real-world data pipeline](https://www.conf42.com/Golang_2024_Chinmay_Naik_concurrency_gigabyte_realworld) at Conf42 Golang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

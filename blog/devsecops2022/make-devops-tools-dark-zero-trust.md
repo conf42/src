@@ -57,3 +57,5 @@ DevOps and platform engineers who own CI/CD, monitoring and bastions and suspect
 ## Watch the talk
 
 [Taking Your DevOps Tooling To The Dark Side](https://www.conf42.com/DevSecOps_2022_Mike_Guthrie_devops_tooling_dark_side) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

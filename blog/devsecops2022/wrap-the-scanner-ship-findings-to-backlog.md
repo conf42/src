@@ -49,3 +49,5 @@ Security engineers supporting many development teams, and Azure DevOps shops tha
 ## Watch the talk
 
 [Keep Your Enemies Close and Your Secrets Closer](https://www.conf42.com/DevSecOps_2022_Audrey_Long_enemies_close_secrets_closer) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

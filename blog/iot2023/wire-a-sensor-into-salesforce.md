@@ -53,3 +53,5 @@ Salesforce, Slack or ADO developers who have been handed an IoT project and wond
 ## Watch the talk
 
 [Accelerate Enterprise Technology with IoT](https://www.conf42.com/Internet_of_Things_IoT_2023_Mayank_Aggarwal_accelerate_enterprise_technology) at Conf42 Internet of Things (IoT) 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

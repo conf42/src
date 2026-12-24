@@ -49,3 +49,5 @@ Platform teams running many environments out of a tangle of Terraform stacks and
 ## Watch the talk
 
 [History of Software Engineering & how it applies to Infrastructure](https://www.conf42.com/Cloud_Native_2022_Adarsh_Shah_history_application_development_infrastructure) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

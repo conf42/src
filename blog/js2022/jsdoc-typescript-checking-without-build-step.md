@@ -51,3 +51,5 @@ JavaScript developers and library authors who want type safety without a compile
 ## Watch the talk
 
 [JSDocs: It's like TypeScript but without all that TypeScript](https://www.conf42.com/JavaScript_2022_Austin_Gil_jsdocs_typescript) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

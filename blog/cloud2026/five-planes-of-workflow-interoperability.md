@@ -53,3 +53,5 @@ Platform and architecture teams facing a multi-engine, multi-cloud workflow esta
 ## Watch the talk
 
 [Interoperability by Design for Cloud-Native Workflows](https://www.conf42.com/Cloud_Native_2026_Devinder_Tokas_cloudarchitecture_backend_systems) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

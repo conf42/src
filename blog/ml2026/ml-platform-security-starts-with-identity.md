@@ -49,3 +49,5 @@ ML platform owners who have never been through an access review, security engine
 ## Watch the talk
 
 [IAM and Privileged Access Foundations for Secure Enterprise ML Platforms](https://www.conf42.com/Machine_Learning_2026_Neha_Asthana_simulation_synthetic_data) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

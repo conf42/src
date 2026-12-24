@@ -50,3 +50,5 @@ Tech leads kicking off a new service, and anyone who needs a short, quotable cas
 ## Watch the talk
 
 [Automation is where a project starts](https://www.conf42.com/Cloud_Native_2021_Ricardo_Miranda_automation_is_where_a_project_starts) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

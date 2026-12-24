@@ -51,3 +51,5 @@ Developers whose services sit behind sidecars, auth proxies or meshes and who de
 ## Watch the talk
 
 [Debugging a container with a sidecar in Kubernetes using Gefyra](https://www.conf42.com/Cloud_Native_2022_Michael_Schilonka_debugging_container_sidecar_kubernetes_gefyra) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

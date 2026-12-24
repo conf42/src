@@ -51,3 +51,5 @@ Product, operations and IT people in insurance looking for a structured overview
 ## Watch the talk
 
 [Revolutionizing Life and Annuities: The Impact of AI and ML on Claims Processing and Consumer Behavior Analysis](https://www.conf42.com/Incident_Management_2024_Praveen_Kumar_34_life_annuities_ai) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

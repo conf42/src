@@ -48,3 +48,5 @@ Engineers at payers, clearinghouses and health-tech vendors who own claims pipel
 ## Watch the talk
 
 [AI-Ready EDI 837 Validation: Automating Claims with Modular JS Frameworks](https://www.conf42.com/JavaScript_2025_Nachi_Gudipudi_edi_validation_automating) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

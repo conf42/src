@@ -43,3 +43,5 @@ Data engineers and analysts in healthcare or insurance planning an AI layer over
 ## Watch the talk
 
 [AI-Powered Business Intelligence in Healthcare: Leveraging Go for Scalable, Real-Time Analytics](https://www.conf42.com/Golang_2025_Satya_Manesh_Veerapaneni_healthcare_bi_analytics) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -54,3 +54,5 @@ Platform and DevOps engineers asked to bring the bill down, and managers who wan
 ## Watch the talk
 
 [Optimise your Platform Cost](https://www.conf42.com/Platform_Engineering_2023_Vaibhav_Chopra_optimise_your_platform_cost) at Conf42 Platform Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

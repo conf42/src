@@ -55,3 +55,5 @@ Anyone putting a mature stateful system, Cassandra, Kafka, ZooKeeper or HBase it
 ## Watch the talk
 
 [Containing an Elephant: How we took HBase and HDFS from private data centers into Kubernetes and Public Cloud](https://www.conf42.com/Cloud_Native_2021_Dhiraj_Hegde_hbase_hdfs_kubernetes_public_cloud) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

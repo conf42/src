@@ -51,3 +51,5 @@ Product managers and designers building internal assistants, in HR or any enterp
 ## Watch the talk
 
 [Unlocking the Future of HR Tech: How to Build Intelligent Conversational AI Experiences](https://www.conf42.com/Prompt_Engineering_2024_Marina_Goplacheva_hrtech_conversationalai_intelligent) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

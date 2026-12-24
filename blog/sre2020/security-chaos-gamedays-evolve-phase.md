@@ -61,3 +61,5 @@ Aval Digital Labs provides technology and innovation services for a banking grou
 ## Watch the talk
 
 [Security Chaos Engineering: Considerations for Gamedays when the Experiments are Cyberattacks](https://www.conf42.com/Site_Reliability_Engineering_2020_Yury_Nino_security_chaos_engineering_gamedays__experiments__cybera) at Conf42 Site Reliability Engineering 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

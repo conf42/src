@@ -56,3 +56,5 @@ JavaScript and React developers curious about Ethereum who want the whole loop o
 ## Watch the talk
 
 [Build on Ethereum Quickly and Easily with Scaffold-ETH](https://www.conf42.com/Web_30_2022_Kevin_Jones_build_ethereum_easily_scaffoldeth) at Conf42 Web 3.0 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

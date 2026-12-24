@@ -51,3 +51,5 @@ Software and platform engineers who have inherited models in production and need
 ## Watch the talk
 
 [The Next Frontier: Observability in Machine Learning Systems](https://www.conf42.com/Observability_2024_Omotayo_Alimi_machine_frontier_systems) at Conf42 Observability 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Engineers building or evaluating voice agents who already know the STT, LLM, TTS
 ## Watch the talk
 
 [Voice Agents That Think While They Talk: From STT–LLM–TTS Pipelines to Realtime Parallel Reasoning](https://www.conf42.com/Large_Language_Models_LLMs_2026_Bohdan_Snisar_httpsyoutube5XSR13KHev4) at Conf42 Large Language Models (LLMs) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

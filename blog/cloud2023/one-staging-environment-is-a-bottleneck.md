@@ -62,3 +62,5 @@ Ergomake builds on-demand pre-production environments, the kind of per-pull-requ
 ## Watch the talk
 
 [Designing Staging Environments: A Blueprint for Pre-production](https://www.conf42.com/Cloud_Native_2023_Lucas_da_Costa_staging_environments_blueprint_preproduction) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

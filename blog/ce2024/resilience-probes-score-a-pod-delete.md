@@ -55,3 +55,5 @@ Teams already running LitmusChaos or Harness Chaos Engineering who still check e
 ## Watch the talk
 
 [Chaos Validation Made Easy: Plug & Play with Resilience Probes](https://www.conf42.com/Chaos_Engineering_2024_Neelanjan_Manna_Sayan_Mondal_chaos_validation_resilience_probes) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -56,3 +56,5 @@ Data engineers moving into healthcare, and SAP or enterprise integration folks w
 ## Watch the talk
 
 [Cloud-Native Data Engineering in Healthcare: Powering Precision Medicine and AI-Driven Diagnosis](https://www.conf42.com/Cloud_Native_2025_Santhosh_Kumar_Rai_data_engineering_healthcare_precision) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

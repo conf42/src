@@ -49,3 +49,5 @@ ML engineers and platform teams in lending or other regulated decisioning, and m
 ## Watch the talk
 
 [Feature Flags for Safer Machine Learning Credit Decisions and Controlled Model Rollouts](https://www.conf42.com/Feature_Flags_2026_Pavan_Rupanguntla_credit_model_rollouts) at Conf42 Feature Flags 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

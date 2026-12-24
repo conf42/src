@@ -52,3 +52,5 @@ Data scientists who wonder why their models aren't adopted, and platform enginee
 ## Watch the talk
 
 [Platform-First Forecasting: Engineering Scalable ML Systems That Drive Business Value](https://www.conf42.com/Platform_Engineering_2025_Shivendra_Kumar_value_business_drive) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

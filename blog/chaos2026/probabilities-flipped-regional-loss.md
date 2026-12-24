@@ -55,3 +55,5 @@ SRE and platform teams that already survive a zone failure and wonder what is ne
 ## Watch the talk
 
 [The Probabilities Have Flipped: Chaos Engineering for Metro-Wide and Regional Data Center Loss](https://www.conf42.com/Chaos_Engineering_2026_Pavel_Konnikov_metro_center_regional) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

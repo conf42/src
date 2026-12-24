@@ -67,3 +67,5 @@ CircleCI is a CI/CD platform: pipelines defined in one config file in your repos
 ## Watch the talk
 
 [The Need for Speed (in your CI/CD setup)](https://www.conf42.com/Cloud_Native_2021_Zan_Markan_need_for_speed_cicd_setup) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

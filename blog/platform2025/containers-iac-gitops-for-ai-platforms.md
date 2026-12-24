@@ -55,3 +55,5 @@ Platform engineers who just inherited the ML team's deployments, and ML engineer
 ## Watch the talk
 
 [Building Bulletproof AI Platforms: From Container Chaos to Production Paradise](https://www.conf42.com/Platform_Engineering_2025_Bhaskar_Goyal_container_paradise_chaos) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

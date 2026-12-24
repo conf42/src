@@ -51,3 +51,5 @@ Salesforce admins and architects with a stubborn legacy system on the other end,
 ## Watch the talk
 
 [Bridging Legacy and Modern Systems: RPA-Driven Automation in Salesforce Ecosystems](https://www.conf42.com/Platform_Engineering_2025_Uday_Bheemarpu_salesforce_rpa_ecosystems) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

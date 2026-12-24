@@ -53,3 +53,5 @@ Incident commanders, new on-call engineers, and managers who need a ten-minute s
 ## Watch the talk
 
 [What Can We Learn from Formula 1 Incident Management](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Ricardo_Castro_what_can_we) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

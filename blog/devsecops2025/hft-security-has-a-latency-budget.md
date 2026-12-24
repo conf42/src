@@ -49,3 +49,5 @@ Engineers on trading, market data or other microsecond-sensitive systems, and an
 ## Watch the talk
 
 [Securing High-Frequency Trading at Scale: Event-Driven, Cloud-Native Order Management Systems](https://www.conf42.com/DevSecOps_2025_Janardhan_Chejarla_trading_cloud_scale) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

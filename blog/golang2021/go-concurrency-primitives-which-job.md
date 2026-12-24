@@ -77,3 +77,5 @@ Piyush describes Last9 as an observability company, where he is founder and CTO.
 ## Watch the talk
 
 [Concurrency primitives of Golang - how to use and how not to](https://www.conf42.com/Golang_2021_Piyush_Verma_concurrency_primitives) at Conf42 Golang 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

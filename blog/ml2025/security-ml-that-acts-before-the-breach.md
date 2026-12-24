@@ -43,3 +43,5 @@ Security leads and product managers who need a quick, balanced framing of where 
 ## Watch the talk
 
 [From Reactive to Predictive: AI-Powered Cybersecurity in the Age of Advanced Threats](https://www.conf42.com/Machine_Learning_2025_Dinesh_Rajasekharan_cybersecurity_threats_predictive) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

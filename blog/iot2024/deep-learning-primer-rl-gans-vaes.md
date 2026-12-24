@@ -58,3 +58,5 @@ Engineers and managers who need a fast refresher on how RL, GANs and VAEs differ
 ## Watch the talk
 
 [Pioneering AI Frontiers: Deep Learning's Transformative Impact on Reinforcement Learning, Generative Models, and Cybersecurity](https://www.conf42.com/Internet_of_Things_IoT_2024_Chirag_Gajiwala_ai_deep_cybersecurity) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

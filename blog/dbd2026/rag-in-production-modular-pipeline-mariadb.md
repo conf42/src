@@ -49,3 +49,5 @@ Engineers moving a RAG prototype towards production, especially those deciding w
 ## Watch the talk
 
 [RAG in production: challenges, techniques and solutions](https://www.conf42.com/Database_DevOps_2026_Alejandro_Duarte_llm_vectors_semantic) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Managers, analysts and engineers from outside machine learning who want a short,
 ## Watch the talk
 
 [Unlocking the Power of NLP: Transformative Techniques in Kubernetes-Native Applications](https://www.conf42.com/Kube_Native_2024_Vishal_Khadake_nlp_kubernetes_applications) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Security architects running ZTNA who suspect their policy refresh cadence is the
 ## Watch the talk
 
 [Machine Learning–Driven Compliance Engines for Zero Trust Security](https://www.conf42.com/Machine_Learning_2026_Sudheer_Kumar_Aluvala_optimization_hyperparameters_tuning) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Anyone iterating on prompts for agents with a real planning or routing step, and
 ## Watch the talk
 
 [You Cannot Fix a Prompt You Cannot See Fail: Debugging the Plan, Not Just the Answer](https://www.conf42.com/Prompt_Engineering_2026_Krishna_Chaitanya_Balusu_debugging_plan_fail) at Conf42 Prompt Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

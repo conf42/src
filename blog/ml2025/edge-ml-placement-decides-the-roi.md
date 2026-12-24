@@ -52,3 +52,5 @@ Architects deciding which models leave the data centre, IoT teams in manufacturi
 ## Watch the talk
 
 [Machine Learning at the Edge: Maximizing ROI Through Distributed Computing and Multi-Cloud Integration](https://www.conf42.com/Machine_Learning_2025_Ravi_Kumar_Amaresam_computing_edge_roi) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

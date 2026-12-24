@@ -48,3 +48,5 @@ Developers on AWS moving a GenAI prototype towards production, and SREs who've i
 ## Watch the talk
 
 [Measuring the Performance of Serverless Applications with Generative Models in Amazon Bedrock](https://www.conf42.com/Observability_2025_Hazel_Andrea_Saenz_Giron_serverless_bedrock_generative) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

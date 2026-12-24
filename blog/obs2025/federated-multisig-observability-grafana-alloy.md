@@ -49,3 +49,5 @@ Infrastructure engineers in Web3, and anyone running a system where several inde
 ## Watch the talk
 
 [Seeing Beyond the Signatures: Federated Multisig Observability](https://www.conf42.com/Observability_2025_Onyebuchi_Mark_Irozuru_signatures_observability_federated) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

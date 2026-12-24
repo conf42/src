@@ -65,3 +65,5 @@ Docker sponsored Conf42 Golang 2025 and maintains Testcontainers.
 ## Watch the talk
 
 [Delightful integration tests in Go applications](https://www.conf42.com/Golang_2025_Manuel_de_la_Pena_testing_go_integration) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

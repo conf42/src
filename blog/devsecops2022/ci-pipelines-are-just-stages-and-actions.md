@@ -55,3 +55,5 @@ Platform and DevOps engineers who maintain pipelines for several teams or severa
 ## Watch the talk
 
 [Building Universal CI/CD Pipelines](https://www.conf42.com/DevSecOps_2022_Lionel_Lonkap_Tsamba_building_universal_cicd_pipelines) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

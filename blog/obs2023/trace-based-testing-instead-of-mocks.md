@@ -57,3 +57,5 @@ Tracetest is an open source trace-based testing tool from Kubeshop, listed by th
 ## Watch the talk
 
 [What is observability-driven development?](https://www.conf42.com/Observability_2023_Adnan_Rahic_observabilitydriven_development) at Conf42 Observability 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

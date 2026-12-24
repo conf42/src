@@ -56,3 +56,5 @@ Security leads planning a zero trust programme for Kubernetes and wondering why 
 ## Watch the talk
 
 [From zero to hero: how platform engineers are Zero Trust rainmakers](https://www.conf42.com/Cloud_Native_2023_Steve_Judd_zero_to_hero_platform_engineers) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

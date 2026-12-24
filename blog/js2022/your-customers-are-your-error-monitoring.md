@@ -67,3 +67,5 @@ Finbar describes Rollbar as a platform to group, respond to and gain insights fr
 ## Watch the talk
 
 [Improving the process of debugging JavaScript errors in Production for better end user experience and happier developers](https://www.conf42.com/JavaScript_2022_Finbar_Fleming_debugging_errors_in_production) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

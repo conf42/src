@@ -56,3 +56,5 @@ API owners, backend leads and platform teams who want a single checklist to run 
 ## Watch the talk
 
 [API Security in DevSecOps: Built-In, Not Bolted On](https://www.conf42.com/DevSecOps_2024_Anirudha_Karandikar_api_security) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

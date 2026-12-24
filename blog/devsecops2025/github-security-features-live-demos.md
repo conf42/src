@@ -47,3 +47,5 @@ Teams already on GitHub who haven't switched these features on, and anyone setti
 ## Watch the talk
 
 [A lap around GitHub Dependabot, CodeQL and other built-in security features](https://www.conf42.com/DevSecOps_2025_Peter_De_Tender_github_dependabot_codeql) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

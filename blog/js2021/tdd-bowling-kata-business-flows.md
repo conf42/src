@@ -50,3 +50,5 @@ Developers who write tests last and resent it, and teams whose unit suites make 
 ## Watch the talk
 
 [I've finished, it's working... only tests left..!?](https://www.conf42.com/JavaScript_2021_Tal_Doron_only_tests_left) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

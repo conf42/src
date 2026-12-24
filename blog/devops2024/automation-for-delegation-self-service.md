@@ -56,3 +56,5 @@ SREs and ops engineers drowning in request tickets, and anyone starting a platfo
 ## Watch the talk
 
 [Reduce Toil by Improving Your Automation](https://www.conf42.com/DevOps_2024_Mandi_Walls_improve_automation_reduce_toil) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

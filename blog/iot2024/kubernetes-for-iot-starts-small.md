@@ -54,3 +54,5 @@ IoT engineers and engineering managers who haven't containerised yet and want th
 ## Watch the talk
 
 [Revolutionizing IoT Deployment and Management with Containerization and Kubernetes](https://www.conf42.com/Internet_of_Things_IoT_2024_MK_Sirajuddin_kubernetes_container) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

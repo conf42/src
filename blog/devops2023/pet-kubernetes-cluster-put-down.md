@@ -45,3 +45,5 @@ Platform and SRE leads deciding how much of the cluster add-on stack to own, and
 ## Watch the talk
 
 [Is It Time To Put Your Pet Kubernetes Down?](https://www.conf42.com/DevOps_2023_Chris_NesbittSmith_put_kubernetes_down) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

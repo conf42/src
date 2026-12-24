@@ -47,3 +47,5 @@ Teams on GitLab Self-Managed Ultimate with an AWS footprint, especially anyone s
 ## Watch the talk
 
 [GitLab & Amazon Q Developer for a next-level developer experience](https://www.conf42.com/Platform_Engineering_2025_Mohamed_Najaaf_developer_gitlab_level) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

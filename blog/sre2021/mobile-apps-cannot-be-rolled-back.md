@@ -49,3 +49,5 @@ Related Conf42 talks: [Lucas Cesar Nogueira Fonseca on updating apps without goi
 ## Watch the talk
 
 [Engineering Reliable Mobile Applications](https://www.conf42.com/Site_Reliability_Engineering_2021_Pranjal_Deo_reliable_mobile_applications) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

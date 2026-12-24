@@ -45,3 +45,5 @@ Platform teams fielding a steady stream of own-environment requests for a large 
 ## Watch the talk
 
 [Scaling Microservices Development: A Shared-Cluster Deployment Platform for Faster, Cost-Efficient SaaS Delivery](https://www.conf42.com/DevOps_2026_Ravi_Babu_Dasari_microservices_saas_platforms) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

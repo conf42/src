@@ -49,3 +49,5 @@ DBAs and platform engineers who inherited databases on more than one cloud, and 
 ## Watch the talk
 
 [Mastering Multi-Cloud Database Resilience: Oracle & SQL Server in a Cloud-Native World](https://www.conf42.com/Incident_Management_2025_Adithya_Sirimalla_multicloud_databases_resilience) at Conf42 Incident Management 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

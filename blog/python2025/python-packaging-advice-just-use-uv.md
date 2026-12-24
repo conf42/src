@@ -45,3 +45,5 @@ Anyone maintaining a Python project with more than one contributor or more than 
 ## Watch the talk
 
 [Python packaging for busy people](https://www.conf42.com/Python_2025_Dmitriy_Volkov_packaging_busy_people) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

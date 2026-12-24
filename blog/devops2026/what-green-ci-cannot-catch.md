@@ -58,3 +58,5 @@ Maintainers, tech leads and anyone who has approved a PR mostly because CI was g
 ## Watch the talk
 
 [Green Checkmarks, Red Flags: What CI/CD Can't Catch](https://www.conf42.com/DevOps_2026_Tilda_Udufo_cicd_quality_testing) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

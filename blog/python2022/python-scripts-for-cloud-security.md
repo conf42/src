@@ -55,3 +55,5 @@ NuWorks Interactive Labs is the technology company where Joshua Arvin Lat serves
 ## Watch the talk
 
 [Pragmatic Security Automation in the Cloud with Python](https://www.conf42.com/Python_2022_Joshua_Arvin_Lat_pragmatic_security_automation_cloud) at Conf42 Python 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

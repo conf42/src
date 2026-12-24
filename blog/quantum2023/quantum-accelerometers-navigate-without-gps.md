@@ -51,3 +51,5 @@ Anyone curious about quantum technology that is not a quantum computer, and engi
 ## Watch the talk
 
 [Gravity and Quantum Sensors: Revolutionizing GPS Technology](https://www.conf42.com/Quantum_Computing_2023_Amit_Modhwadia_gravity_quantum_sensors_gps_tech) at Conf42 Quantum Computing 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

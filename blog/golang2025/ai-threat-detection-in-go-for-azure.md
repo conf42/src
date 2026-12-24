@@ -56,3 +56,5 @@ Engineers and architects on Azure who are weighing ML-based detection and want a
 ## Watch the talk
 
 [AI-Powered Real-Time Security in Golang: Enhancing Microsoft Cloud Services Protection with Adaptive Learning and Quantum Integration](https://www.conf42.com/Golang_2025_Sudeep_Shanubhog_security_cloud_adaptive) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

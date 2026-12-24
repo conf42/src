@@ -52,3 +52,5 @@ Managers and architects who need a quick briefing on cloud DBMS before a migrati
 ## Watch the talk
 
 [Harnessing Chaos Engineering for Scalable, Cost-Efficient, and Secure Cloud Database Systems](https://www.conf42.com/Chaos_Engineering_2025_Prashanth_Reddy_Kora_chaos_cloud_systems) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

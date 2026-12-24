@@ -54,3 +54,5 @@ Frontend teams with a Storybook library and no visual regression coverage, and a
 ## Watch the talk
 
 [Visually Testing Your Components](https://www.conf42.com/JavaScript_2022_Andrew_Knight_visually_testing_components) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

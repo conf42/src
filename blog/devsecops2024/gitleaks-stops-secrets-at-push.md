@@ -47,3 +47,5 @@ Developers and platform engineers who want a five-minute setup for push-time sec
 ## Watch the talk
 
 [Securing Git Repositories: Preventing Accidental Secret Commits with Gitleaks](https://www.conf42.com/DevSecOps_2024_Dewan_Ahmed_securing_gitleaks_repos_secret) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

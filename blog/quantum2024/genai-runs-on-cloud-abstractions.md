@@ -47,3 +47,5 @@ Engineers and managers new to GenAI infrastructure who want the deployment optio
 ## Watch the talk
 
 [Leveraging Cloud Abstractions to Drive Generative AI: Scalability, Efficiency, and Diverse Applications](https://www.conf42.com/Quantum_Computing_2024_Karan_Khanna_cloud_ai_scalability) at Conf42 Quantum Computing 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

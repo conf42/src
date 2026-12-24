@@ -59,3 +59,5 @@ Terminal-first engineers, SREs and platform folks who want LLMs in their pipes r
 ## Watch the talk
 
 [From Prompts to Automation: GPTScript and Fabric](https://www.conf42.com/Prompt_Engineering_2024_Piotr_Zaniewski_gptscript_automation_fabric) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

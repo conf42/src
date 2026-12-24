@@ -45,3 +45,5 @@ Anyone building or buying agentic remediation, and anyone whose definition of do
 ## Watch the talk
 
 [Your Monitors Approved Every Bad Fix: What Happened When AI Agents Repaired 64 Broken Pipelines](https://www.conf42.com/Chaos_Engineering_2026_Akshay_Sharma_agents_pipelines_monitors) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

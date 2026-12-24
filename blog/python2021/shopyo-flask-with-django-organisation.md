@@ -51,3 +51,5 @@ Flask developers who keep copying the same blueprint, migration and auth setup i
 ## Watch the talk
 
 [Shopyo: Your Mega Flask Machine](https://www.conf42.com/Python_2021_AbdurRahmaan_Janhangeer_shopyo_flask) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

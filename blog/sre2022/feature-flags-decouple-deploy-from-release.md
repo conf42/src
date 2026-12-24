@@ -51,3 +51,5 @@ Teams with CI/CD that still batch releases, and anyone about to roll flags out b
 ## Watch the talk
 
 [Unleashing Deploy Velocity with Feature Flags](https://www.conf42.com/Site_Reliability_Engineering_2022_Travis_Gosselin_unleashing_deploy_velocity_feature_flags) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

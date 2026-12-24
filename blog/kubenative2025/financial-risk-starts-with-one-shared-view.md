@@ -49,3 +49,5 @@ Enterprise architects and engineering leads in banks or fintechs who need to exp
 ## Watch the talk
 
 [Cloud-Native Enterprise Architecture for Financial Risk Governance: Integrating Data, Compliance, and AI-Powered Fraud Detection](https://www.conf42.com/Kube_Native_2025_Sreenivasulu_Gajula_fraud_governance_finance) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

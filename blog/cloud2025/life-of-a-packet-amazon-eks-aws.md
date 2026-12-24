@@ -49,3 +49,5 @@ Anyone who operates EKS and has ever said "it's the network" without being sure.
 ## Watch the talk
 
 [Life of a packet in Amazon EKS](https://www.conf42.com/Cloud_Native_2025_Dumlu_Timuralp_networking_performance_optimization) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

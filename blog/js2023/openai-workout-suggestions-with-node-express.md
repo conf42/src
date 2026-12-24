@@ -53,3 +53,5 @@ JavaScript developers wiring an LLM into an ordinary CRUD backend for the first 
 ## Watch the talk
 
 [AI Meets Node js With Crafting a Custom Sports Activity Service](https://www.conf42.com/JavaScript_2023_Anton_Kalik_ai_nodejs_custom_sports_activity) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

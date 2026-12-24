@@ -58,3 +58,5 @@ Back-end engineers whose permission checks are spreading across services, and an
 ## Watch the talk
 
 [Modernizing Authorization: From Basic Roles to Decoupled ABAC](https://www.conf42.com/DevSecOps_2023_Alex_Olivier_modernizing_auth_decoupled_abac) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

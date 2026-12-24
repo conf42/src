@@ -56,3 +56,5 @@ Engineering leaders, platform teams and security people in banks, insurers or an
 ## Watch the talk
 
 [Securing Your Pipes with a TACO](https://www.conf42.com/DevSecOps_2021_Peter_Maddison_securing_your_pipes_TACO) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

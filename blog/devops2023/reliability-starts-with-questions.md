@@ -53,3 +53,5 @@ Engineers starting or inheriting an SRE or reliability function, and managers wh
 ## Watch the talk
 
 [Baking in Reliability](https://www.conf42.com/DevOps_2023_Ricardo_Castro_baking_in_reliability) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

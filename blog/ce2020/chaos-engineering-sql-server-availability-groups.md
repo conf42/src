@@ -51,3 +51,5 @@ DBAs and anyone who owns a stateful service and has only ever failed it over on 
 ## Watch the talk
 
 [Chaos Engineering for SQL Server](https://www.conf42.com/Chaos_Engineering_2020_Andrew_Pruski_sql_server) at Conf42 Chaos Engineering 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

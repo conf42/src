@@ -49,3 +49,5 @@ SREs and platform engineers facing an observability bill or a cardinality proble
 ## Watch the talk
 
 [The Hidden Cost of Instrumentation](https://www.conf42.com/DevOps_2023_Prathamesh_Sonpatki_cost_instrumentation) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

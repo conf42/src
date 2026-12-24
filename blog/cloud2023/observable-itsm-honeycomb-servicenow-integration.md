@@ -52,3 +52,5 @@ SREs whose company runs ServiceNow and who are tired of tickets with no context,
 ## Watch the talk
 
 [Next-generation Enterprise Workflows: Unlock Observability at Scale](https://www.conf42.com/Cloud_Native_2023_Matt_Morris_nextgen_enterprise_workflows_observability) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

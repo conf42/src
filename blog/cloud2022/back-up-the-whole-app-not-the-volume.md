@@ -49,3 +49,5 @@ Platform teams running databases on Kubernetes, or Kubernetes apps backed by man
 ## Watch the talk
 
 [It's all about the Data](https://www.conf42.com/Cloud_Native_2022_Michael_Cade_all_about_the_data) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

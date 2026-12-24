@@ -51,3 +51,5 @@ Engineers shipping models who have never threat-modelled one, and security peopl
 ## Watch the talk
 
 [A Beginner's Guide to Adversarial Machine Learning](https://www.conf42.com/Machine_Learning_2024_Anmol_Agarwal_beginners_guide_adversarial) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

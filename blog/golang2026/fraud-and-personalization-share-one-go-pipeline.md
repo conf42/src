@@ -52,3 +52,5 @@ Engineers and product leads new to ML in payments who want the map before the de
 ## Watch the talk
 
 [AI-Driven Fraud Detection & Personalization in Scalable Go Fintech Systems](https://www.conf42.com/Golang_2026_Sridhar_Muthineni_driven_fraud_detection) at Conf42 Golang 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

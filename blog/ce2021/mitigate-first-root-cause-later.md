@@ -68,3 +68,5 @@ Leonid is CTO and co-founder of StackPulse. The talk itself stays vendor-neutral
 ## Watch the talk
 
 [Chaos Engineering + Generic Mitigations: The Path to Self-Healing Systems](https://www.conf42.com/Chaos_Engineering_2021_Leonid_Belkind_generic_mitigations_self_healing_systems) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

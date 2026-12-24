@@ -49,3 +49,5 @@ AppSec and platform engineers building a case for ML-assisted scanning, and secu
 ## Watch the talk
 
 [Machine Learning in the DevSecOps Pipeline: Revolutionizing Predictive Security for Cloud-Native Applications](https://www.conf42.com/Machine_Learning_2025_Srikanth_Potla_pipeline_security_devsecops) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

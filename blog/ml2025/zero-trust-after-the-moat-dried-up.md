@@ -43,3 +43,5 @@ Engineers and architects who keep hearing zero trust in planning meetings and wa
 ## Watch the talk
 
 [Zero Trust Security: From Perimeter Defense to Continuous Verification in the Modern Enterprise](https://www.conf42.com/Machine_Learning_2025_Vaibhav_Anil_Vora_zero_trust_security) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

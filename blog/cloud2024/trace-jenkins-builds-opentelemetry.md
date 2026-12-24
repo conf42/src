@@ -49,3 +49,5 @@ Teams running Jenkins who already have an OpenTelemetry backend and have never p
 ## Watch the talk
 
 [Tracing Triumph: O11Y in CI/CD](https://www.conf42.com/Cloud_Native_2024_Siddhartha_Khare_tracing_triumph_o11y) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

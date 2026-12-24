@@ -51,3 +51,5 @@ Product managers, growth and CRM teams, and engineers building notification syst
 ## Watch the talk
 
 [New technologies in product communications](https://www.conf42.com/Internet_of_Things_IoT_2024_Aliaksandr_Zhastkou_technology_product_communication) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

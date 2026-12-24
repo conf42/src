@@ -60,3 +60,5 @@ Engineers whose microservices talk mostly over REST and who keep adding calls to
 ## Watch the talk
 
 [Demystifying Event-Driven Architectures with Apache Kafka](https://www.conf42.com/Enterprise_Software_2021_Bogdan_Sucaciu_event_driven_architectures_apache_kafka) at Conf42 Enterprise Software 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

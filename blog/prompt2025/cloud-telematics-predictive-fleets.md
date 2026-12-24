@@ -47,3 +47,5 @@ Engineers and product people new to fleet or mobility platforms who want the who
 ## Watch the talk
 
 [Cloud Telematics for Fleet Management: Efficiency, Sustainability, and Insights](https://www.conf42.com/Prompt_Engineering_2025_Preeti_Sali_fleet_management_telematics) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

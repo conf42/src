@@ -55,3 +55,5 @@ Anyone writing simulations or other compute-heavy scientific code, and Rust deve
 ## Watch the talk
 
 [EpiRust - Building ultra large-scale epidemic simulator using Rust](https://www.conf42.com/Rustlang_2022_Jayanta_Kshirsagar_Sapana_Kale_epirust_ultra_largescale_epidemic_simulator) at Conf42 Rustlang 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

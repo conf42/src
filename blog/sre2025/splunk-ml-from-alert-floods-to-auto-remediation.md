@@ -49,3 +49,5 @@ Teams already on Splunk who want to go past saved searches and static alerts, an
 ## Watch the talk
 
 [Beyond Reactive Monitoring: Implementing AI-Powered Observability with Splunk for Sub-Minute Incident Resolution](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Prabhu_Govindasamy_Varadaraj_beyond_reactive_monitoring) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

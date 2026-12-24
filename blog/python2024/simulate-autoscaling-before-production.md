@@ -49,3 +49,5 @@ SREs and DevOps engineers who own an autoscaling group and have never quite trus
 ## Watch the talk
 
 [Empowering AWS DevOps with Python and Machine Learning: Real-Life Applications for Cloud Infrastructure Optimization](https://www.conf42.com/Python_2024_Gustavo_Amigo_cloud_infrastructure_optimization) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

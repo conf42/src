@@ -61,3 +61,5 @@ Developers with SQL experience evaluating MongoDB, and juniors who've only heard
 ## Watch the talk
 
 [From SQL to NoSQL: A Gentle Introduction For Developers](https://www.conf42.com/JavaScript_2020_Joe_Karlsson_sql_nosql) at Conf42 JavaScript 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

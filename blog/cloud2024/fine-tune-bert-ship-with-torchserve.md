@@ -56,3 +56,5 @@ Data scientists who have fine-tuned a transformer and now need to track and serv
 ## Watch the talk
 
 [Develop and Productionize the AI and ML algorithm in Cloud Environment](https://www.conf42.com/Cloud_Native_2024_Deepak_Karunanidhi_development_productionize_cloud) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

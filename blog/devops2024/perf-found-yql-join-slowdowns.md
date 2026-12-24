@@ -60,3 +60,5 @@ YDB is an open source distributed SQL database; YQL, dqrun and the patches discu
 ## Watch the talk
 
 [Enhancing a Distributed SQL Database Engine: A Case Study on Performance Optimization](https://www.conf42.com/DevOps_2024_Alexey_Ozeritskiy_distributed_sql_database_optimization) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

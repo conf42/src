@@ -45,3 +45,5 @@ Anyone who runs incident reviews, writes the template, or has sat through a post
 ## Watch the talk
 
 [What Real Housewives Taught Me About Postmortem Meetings](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Paige_Cruz_what_real_housewives) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

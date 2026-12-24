@@ -47,3 +47,5 @@ Designers and product managers, and platform teams who treat their internal deve
 ## Watch the talk
 
 [Chakra UX: Conscious Design for Ethical, Sustainable, and Scalable Platforms](https://www.conf42.com/Platform_Engineering_2025_Pratyush_Tewari_chakra_conscious_design) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

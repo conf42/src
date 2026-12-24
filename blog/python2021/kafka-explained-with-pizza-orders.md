@@ -55,3 +55,5 @@ Python developers who keep hearing Kafka and want the mental model in under an h
 ## Watch the talk
 
 [Event-driven applications: Apache Kafka and Python](https://www.conf42.com/Python_2021_Francesco_Tisiot_Apache_Kafka_event_driven_applications_streaming_platform_data_streamin) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

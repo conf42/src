@@ -47,3 +47,5 @@ Engineers joining a payments team, SREs supporting checkout or wallet services, 
 ## Watch the talk
 
 [Technical deep dive of Mobile Payment Systems and its Rise](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Likhit_Mada_evolution_mobile_payment) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -57,3 +57,5 @@ Platform and DevOps engineers running Azure DevOps at any scale, and anyone desi
 ## Watch the talk
 
 [Maximize CI/CD Efficiency: Reusable Templates with Azure Pipelines](https://www.conf42.com/DevOps_2024_Travis_Gosselin_cicd_efficiency_templates_azure) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

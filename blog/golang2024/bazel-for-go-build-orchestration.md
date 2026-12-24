@@ -53,3 +53,5 @@ Go teams whose Makefile has grown its own folklore, polyglot monorepos, and anyo
 ## Watch the talk
 
 [When "go build" is not enough: Introduction to Bazel](https://www.conf42.com/Golang_2024_Eugene_Khabarov_build_enough_bazel) at Conf42 Golang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Architects and IT leads new to healthcare who want the big picture and its numbe
 ## Watch the talk
 
 [Transforming Incident Management in Healthcare IT: Leveraging AI, Data Analytics, and Cloud Solutions](https://www.conf42.com/Incident_Management_2024_VijayaAshwin_Jagadeesan_48_healthcare_ai_cloud) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

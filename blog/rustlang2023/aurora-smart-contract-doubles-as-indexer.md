@@ -53,3 +53,5 @@ Rust developers who target Wasm, blockchain engineers maintaining contracts and 
 ## Watch the talk
 
 [Turning smart contracts into indexers with cross-compilation in Rust](https://www.conf42.com/Rustlang_2023_Michael_Birch_smart_contracts_indexers_crosscompilation) at Conf42 Rustlang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

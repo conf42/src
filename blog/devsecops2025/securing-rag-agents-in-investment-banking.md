@@ -57,3 +57,5 @@ Architects and security engineers putting RAG or agents near regulated data, esp
 ## Watch the talk
 
 [Securing AI-Driven Financial Operations: RAG & Agentic Systems at Scale](https://www.conf42.com/DevSecOps_2025_Swamy_Biru_finance_rag_ai) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

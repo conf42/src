@@ -56,3 +56,5 @@ Teams paying for several monitoring tools that don't talk to each other, and any
 ## Watch the talk
 
 [Unified Observability-A Single Pane of Glass and Single Source of truth](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sivasubramanian_Bagavathiappan_unified_observability_single) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

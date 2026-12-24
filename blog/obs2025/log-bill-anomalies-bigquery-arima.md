@@ -48,3 +48,5 @@ Platform and SRE folks on Google Cloud who own the logging budget, or who have b
 ## Watch the talk
 
 [Proactive Cost Management: Detecting Anomalies in Logs with Time Series Analysis](https://www.conf42.com/Observability_2025_Yury_Nino_series_cost_anomalies) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

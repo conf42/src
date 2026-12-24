@@ -54,3 +54,5 @@ Engineering leads and consultants starting MLOps work in a hospital system, and 
 ## Watch the talk
 
 [MLOps in Healthcare: Scaling AI Model Deployment Through Strategic Automation and Monitoring Frameworks](https://www.conf42.com/MLOps_2025_Aishwarya_Pai_mlops_healthcare_scaling) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

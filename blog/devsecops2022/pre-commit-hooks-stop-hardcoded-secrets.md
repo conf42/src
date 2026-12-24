@@ -51,3 +51,5 @@ Developers who have ever pasted an API key just to test it, and platform teams d
 ## Watch the talk
 
 [Stop Committing Your Secrets - Git Hooks To The Rescue!](https://www.conf42.com/DevSecOps_2022_Dwayne_McDaniel_stop_committing_your_secrets_git_hooks) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

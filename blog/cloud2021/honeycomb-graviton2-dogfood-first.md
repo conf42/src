@@ -53,3 +53,5 @@ Teams weighing an ARM migration, and anyone planning a big infrastructure change
 ## Watch the talk
 
 [Graviton2: How Honeycomb Reduced Infra Spend by 40% on Its Highest-Volume Service](https://www.conf42.com/Cloud_Native_2021_Shelby_Spees_graviton2_honeycomb_infra_spend_highestvolume_service) at Conf42 Cloud Native 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

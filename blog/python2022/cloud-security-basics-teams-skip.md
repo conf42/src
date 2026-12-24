@@ -55,3 +55,5 @@ Endava is a technology services company working on digital transformation and cl
 ## Watch the talk
 
 [COVID-19 is a cloud security catalyst](https://www.conf42.com/Python_2022_Radu_Vunvulea_covid19_cloud_security_catalyst) at Conf42 Python 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

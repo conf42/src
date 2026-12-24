@@ -45,3 +45,5 @@ Architects and data leads running SaaS or shared platforms with regulated custom
 ## Watch the talk
 
 [Designing a Scalable Data Governance Framework for Multi-Tenant Cloud Contract Management](https://www.conf42.com/Machine_Learning_2025_Kushal_Shah_governance_framework_cloud) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

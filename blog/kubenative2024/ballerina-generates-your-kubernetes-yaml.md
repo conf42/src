@@ -47,3 +47,5 @@ Integration developers tired of maintaining manifests next to their code, platfo
 ## Watch the talk
 
 [From Code to Cloud: Mastering Kubernetes Deployments with Ballerina](https://www.conf42.com/Kube_Native_2024_Anupama_Pathirage_kubernetes_ballerina_deployments) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

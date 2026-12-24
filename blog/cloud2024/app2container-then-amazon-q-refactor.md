@@ -56,3 +56,5 @@ Teams sitting on Java or .NET apps on VMs who want a concrete first move, and an
 ## Watch the talk
 
 [Monolith to Microservices - Accelerate your Modernization with AWS App2Container and Amazon Q](https://www.conf42.com/Cloud_Native_2024_Richard_Lees_Jorge_Alvarez_monolith_microservice_modernization) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

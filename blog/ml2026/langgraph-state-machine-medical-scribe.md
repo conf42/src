@@ -49,3 +49,5 @@ Anyone building multi-step LLM workflows in a regulated domain, healthcare or no
 ## Watch the talk
 
 [Orchestrating Agentic State Machines with LangGraph: Learnings from Automating clinical documentation](https://www.conf42.com/Machine_Learning_2026_Rajeshwari_Sah_labeling_annotation_quality) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

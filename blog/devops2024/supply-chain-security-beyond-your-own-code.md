@@ -55,3 +55,5 @@ Developers who think security is the security team's job, and anyone writing Doc
 ## Watch the talk
 
 [Addressing Security Concerns in Every Stage of the Software Supply Chain](https://www.conf42.com/DevOps_2024_Melissa_McKay_addressing_security_concerns) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

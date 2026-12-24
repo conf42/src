@@ -44,3 +44,5 @@ Anyone modernising a batch-heavy system in a regulated industry, especially if A
 ## Watch the talk
 
 [Cloud-Native Platform Engineering: Modernizing Fixed-Income Index Systems](https://www.conf42.com/Platform_Engineering_2025_Tarun_Chataraju_modernizing_fixed_index) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

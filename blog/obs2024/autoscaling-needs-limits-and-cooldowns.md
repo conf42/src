@@ -51,3 +51,5 @@ Engineers and managers new to autoscaling who want the vocabulary and the guardr
 ## Watch the talk
 
 [Dynamic Resource Allocation and Cost Efficiency in Cloud Computing: Empirical Insights and Future Directions](https://www.conf42.com/Observability_2024_Preetham_Vemasani_dynamic_resource_allocation) at Conf42 Observability 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

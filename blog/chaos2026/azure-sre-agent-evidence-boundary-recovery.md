@@ -37,3 +37,5 @@ Related Conf42 talks: [You Build It, You Run It Is Dead](https://www.conf42.com/
 ## Watch the talk
 
 [How Azure SRE Agent supports your Chaos Engineering streams](https://www.conf42.com/Chaos_Engineering_2026_Peter_De_Tender_azure_sre_agent) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

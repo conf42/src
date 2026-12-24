@@ -51,3 +51,5 @@ Anyone who has to explain to leadership why platform work pays, since the cost-i
 ## Watch the talk
 
 [DevOps, 12-Factor, and Platform Engineering](https://www.conf42.com/Platform_Engineering_2024_Justin_Reock_devops_12factor_engineering) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

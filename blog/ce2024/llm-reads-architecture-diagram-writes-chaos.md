@@ -51,3 +51,5 @@ Chaos and SRE leads wondering which parts of experiment planning an LLM can draf
 ## Watch the talk
 
 [Smart Chaos : Leveraging Generative AI in Chaos Engineering](https://www.conf42.com/Chaos_Engineering_2024_Indika_Wimalasuriya_smart_chaos_generative_AI) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -50,3 +50,5 @@ Platform engineers who still have PSP-shaped holes in their mental model of Kube
 ## Watch the talk
 
 [Pod Security Policy is Dead, Long Live...?](https://www.conf42.com/Chaos_Engineering_2023_Chris_NesbittSmith_pod_security_policy) at Conf42 Chaos Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

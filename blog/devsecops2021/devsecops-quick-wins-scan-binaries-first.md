@@ -50,3 +50,5 @@ Teams that have no security tooling yet and need a defensible first step, and an
 ## Watch the talk
 
 [The Quick Wins of DevSecOps](https://www.conf42.com/DevSecOps_2021_Sven_Ruppert_Quick_Wins_DevSecOps) at Conf42 DevSecOps 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

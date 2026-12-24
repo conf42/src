@@ -51,3 +51,5 @@ ML engineers who have shipped a model and then had to own it, and platform teams
 ## Watch the talk
 
 [ML-Driven IP Detection at Scale: CI/CD Meets Cloud-Native Enforcement](https://www.conf42.com/DevOps_2026_Kanika_Gupta_intellectual_enforcement_pipelines) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -41,3 +41,5 @@ Python developers who have used an LLM API and want to see the step from a model
 ## Watch the talk
 
 [AI Agents: Customizing AI to Your Needs](https://www.conf42.com/Python_2025_Anna_Gutowska_ai_agents_customizing) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

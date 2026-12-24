@@ -59,3 +59,5 @@ Gcore runs a global edge network with CDN and DDoS protection services, the infr
 ## Watch the talk
 
 [The Role of IoT and 5G Devices in DDoS Attacks: A Growing Threat Landscape](https://www.conf42.com/DevSecOps_2023_Andrey_Slastenov_iot_5g_devices_ddos_threat_landscape) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

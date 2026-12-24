@@ -53,3 +53,5 @@ React developers who've been asked to make a product stickier and want a structu
 ## Watch the talk
 
 [React and the Art of Gamification](https://www.conf42.com/JavaScript_2024_Courtney_Yatteau_15_react_gamification_frontend) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

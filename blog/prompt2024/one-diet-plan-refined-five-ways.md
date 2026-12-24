@@ -53,3 +53,5 @@ People starting with ChatGPT or Copilot at work who want to see, in one example,
 ## Watch the talk
 
 [Optimizing AI Interactions: Techniques in Prompt Engineering for Enhanced Model Performance](https://www.conf42.com/Prompt_Engineering_2024_Reetha_Vadakkekkara_ai_interactions_performance) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

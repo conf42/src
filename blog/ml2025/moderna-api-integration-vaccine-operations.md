@@ -51,3 +51,5 @@ Integration engineers and enterprise architects in regulated industries, particu
 ## Watch the talk
 
 [Revolutionizing Pharmaceutical Operations: How API-Driven Architectures Deliver 60% Faster Time-to-Market](https://www.conf42.com/Machine_Learning_2025_Rishi_Nareshbhai_Lad_pharmaceutical_time_api) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

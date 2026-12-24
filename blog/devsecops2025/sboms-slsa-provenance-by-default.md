@@ -51,3 +51,5 @@ Platform and release engineers who own CI/CD and the Kubernetes admission path, 
 ## Watch the talk
 
 [Supply Chain Defense by Default — SBOMs, SLSA, and Provenance in CI/CD](https://www.conf42.com/DevSecOps_2025_Bhaskar_Bharat_Sawant_supply_chain_ci) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

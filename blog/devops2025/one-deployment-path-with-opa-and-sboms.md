@@ -49,3 +49,5 @@ Platform and DevSecOps engineers consolidating several deployment styles into on
 ## Watch the talk
 
 [Securely Unifying Deployments in an Organization for Increased Governance](https://www.conf42.com/DevOps_2025_Hariharan_Ragothaman_deployments_governance_securely) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

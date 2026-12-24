@@ -45,3 +45,5 @@ Early and mid-career data engineers deciding what to learn next, and managers de
 ## Watch the talk
 
 [Data Integration Mastery: How Tool Proficiency Drives Higher Career Outcomes in Modern Data Engineering](https://www.conf42.com/Machine_Learning_2025_Sudhakar_Guduri_data_integration_mastery) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

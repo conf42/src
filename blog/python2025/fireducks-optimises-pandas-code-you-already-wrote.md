@@ -43,3 +43,5 @@ Anyone with a slow pandas notebook and no appetite to port it to Polars. Even if
 ## Watch the talk
 
 [Introducing FireDucks: A Multithreaded DataFrame Library with JIT Compilation](https://www.conf42.com/Python_2025_Sourav_Saha_firedricks_dataframe_jit) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

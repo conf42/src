@@ -51,3 +51,5 @@ Teams and managers early in adopting AI across their delivery pipeline who want 
 ## Watch the talk
 
 [Integrating Generative AI into Cloud-Native DevOps](https://www.conf42.com/DevOps_2025_Sai_Sandeep_Ogety_ai_cloud_devops) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

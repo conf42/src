@@ -53,3 +53,5 @@ Engineers and managers who want a quick map of where AI tooling was heading in D
 ## Watch the talk
 
 [AI as a Catalyst: Redefining Resource Management in DevOps](https://www.conf42.com/DevOps_2024_Saurav_Panda_catalyst_resource_management) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Engineers and product managers in commerce, payments or subscription businesses,
 ## Watch the talk
 
 [Beyond the Dashboard: Building End-to-End Observability for Commerce and Payment Systems](https://www.conf42.com/Observability_2025_Ashwin_Das_Gururaja_Devang_Gaur_dashboard_payment_commerce) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

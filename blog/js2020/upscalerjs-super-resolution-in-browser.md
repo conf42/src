@@ -51,3 +51,5 @@ Front-end developers handling user-uploaded images, and anyone who assumed neura
 ## Watch the talk
 
 [Image Super-resolution in Javascript](https://www.conf42.com/JavaScript_2020_Kevin_Scott_image_super_resolution) at Conf42 JavaScript 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

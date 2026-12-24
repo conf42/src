@@ -49,3 +49,5 @@ Teams shipping LLM features that talk about policy, support or anything with fac
 ## Watch the talk
 
 [Prompt Drift Kills: How to Make Prompts Stable](https://www.conf42.com/Prompt_Engineering_2026_Sachin_Gupta_drift_prompts_stable) at Conf42 Prompt Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

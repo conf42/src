@@ -58,3 +58,5 @@ DevOps and platform engineers who own a CD pipeline and want a first, low-risk p
 ## Watch the talk
 
 [Embracing Resilience: Unleashing the Power of Chaos Engineering in CD Pipelines](https://www.conf42.com/Chaos_Engineering_2024_Saranya_Jena_Sarthak_Jain_embracing_resilience_power_cd_pipelines) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

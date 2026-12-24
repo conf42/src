@@ -51,3 +51,5 @@ Anyone building fan-out notification systems, Lambda-plus-Kafka pipelines, or Dy
 ## Watch the talk
 
 [Real-time earthquake alert system: Leveraging Serverless architecture with Confluent Kafka](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vlad_Onetiu_serverless_confluent_kafka) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

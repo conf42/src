@@ -65,3 +65,5 @@ If you are putting agents on top of data that has an access model, banking, heal
 ## Watch the talk
 
 [Chaos Engineering for AI Agents: Breaking Permissions, Tools, and Context on Purpose](https://www.conf42.com/Chaos_Engineering_2026_Ajay_Munjuluru_agents_permissions_context) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

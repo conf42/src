@@ -56,3 +56,5 @@ Incident commanders, SREs and platform teams who depend on SaaS (everyone), and 
 ## Watch the talk
 
 [Managing Vendor Incidents](https://www.conf42.com/Incident_Management_2024_Mandi_Walls_25_vendor_incidents_management) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

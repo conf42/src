@@ -55,3 +55,5 @@ Cloud and platform engineers who own backups, security architects designing acco
 ## Watch the talk
 
 [Ransomware Readiness: Backup and Recovery in the Cloud](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Srihari_Pakalapati_ransomware_readiness_backup) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

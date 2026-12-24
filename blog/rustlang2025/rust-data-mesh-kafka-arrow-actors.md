@@ -61,3 +61,5 @@ Data engineers designing domain-owned pipelines or evaluating Rust for the hot p
 ## Watch the talk
 
 [Building High-Performance Data Mesh with Rust: From Monolithic Bottlenecks to Distributed Excellence](https://www.conf42.com/Rustlang_2025_Narendra_Reddy_Mudiyala_memory_safety_systems) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

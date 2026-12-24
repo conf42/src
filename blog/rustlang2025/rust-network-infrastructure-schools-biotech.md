@@ -47,3 +47,5 @@ Network engineers curious about Rust who live in Cisco ISE, Meraki and VLAN plan
 ## Watch the talk
 
 [Rust-Powered Network Infrastructure: Performance & Safety in Critical Systems](https://www.conf42.com/Rustlang_2025_Prasanth_Kosaraju_memory_safety_systems) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

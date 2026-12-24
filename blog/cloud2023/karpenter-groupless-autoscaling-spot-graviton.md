@@ -53,3 +53,5 @@ EKS operators still running Cluster Autoscaler with a pile of node groups, and a
 ## Watch the talk
 
 [Scaling K8s Clusters Without Losing Your Mind or Your Money](https://www.conf42.com/Cloud_Native_2023_Yael_Grossman_scaling_k8s_clusters_losing_money) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

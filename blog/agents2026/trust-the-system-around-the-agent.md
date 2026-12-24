@@ -47,3 +47,5 @@ Teams moving a customer-facing agent from demo to production, on AWS or not. It'
 ## Watch the talk
 
 [I Don't Trust AI Agents (And Neither Should You): Building Production-Ready Architectures](https://www.conf42.com/AI_Agents_2026_Morgan_Willis_production_guardrails_trust) at Conf42 AI Agents 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -41,3 +41,5 @@ Engineers new to fintech who want the business context for why their bank keeps 
 ## Watch the talk
 
 [Cloud-Powered Open Banking: Revolutionizing Financial Services with 71% Higher Consumer Engagement and Enhanced Security](https://www.conf42.com/DevOps_2025_Narendra_Bhargav_Boggarapu_cloud_banking_security) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

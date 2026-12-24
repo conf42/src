@@ -61,3 +61,5 @@ People building an internal SRE academy or a chaos engineering programme in a la
 ## Watch the talk
 
 [Chaos Engineering for SRE Enablement](https://www.conf42.com/Site_Reliability_Engineering_2023_Chandra_Dixit_chaos_engineering_enablement) at Conf42 Site Reliability Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

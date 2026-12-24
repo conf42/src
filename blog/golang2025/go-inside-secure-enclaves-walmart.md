@@ -46,3 +46,5 @@ Go engineers building services that handle regulated data, and security architec
 ## Watch the talk
 
 [Scaling Secure Enclaves: Confidential Computing in Go-Powered Distributed Systems](https://www.conf42.com/Golang_2025_Srinivas_Vallabhaneni_enclaves_security_confidential) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

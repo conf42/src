@@ -53,3 +53,5 @@ Engineers joining a payments or risk team who want a one-sitting map of the frau
 ## Watch the talk
 
 [AI-Powered Fraud Detection: Revolutionizing Financial Security with Advanced Machine Learning Techniques](https://www.conf42.com/DevOps_2025_Vinod_Upputuri_ai_fraud_machine) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

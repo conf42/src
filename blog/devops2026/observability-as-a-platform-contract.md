@@ -55,3 +55,5 @@ Platform teams building golden paths, and SREs tired of being the instrumentatio
 ## Watch the talk
 
 [Observability as a Platform Contract: Zero-Code Instrumentation and CI/CD-Enforced SLOs](https://www.conf42.com/DevOps_2026_Sumit_Kaul_slos_instrumentation_observability) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

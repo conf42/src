@@ -53,3 +53,5 @@ Go developers who like knowing why the runtime works the way it does, and anyone
 ## Watch the talk
 
 [Coroutines and Go](https://www.conf42.com/Golang_2024_Raghav_Roy_coroutines) at Conf42 Golang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

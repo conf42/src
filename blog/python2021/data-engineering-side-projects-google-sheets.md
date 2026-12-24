@@ -50,3 +50,5 @@ Analysts and data scientists who want a portfolio project that proves they can f
 ## Watch the talk
 
 [Beginning your own data engineering projects](https://www.conf42.com/Python_2021_Hui_Xiang_Chua_data_engineering_projects) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

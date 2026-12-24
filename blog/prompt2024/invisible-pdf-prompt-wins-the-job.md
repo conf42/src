@@ -49,3 +49,5 @@ Developers shipping chatbots, summarisers or assistants who already have CI and 
 ## Watch the talk
 
 [Testing LLM-Powered Applications](https://www.conf42.com/Prompt_Engineering_2024_Tomas_Fernandez_llm_testing_applications) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

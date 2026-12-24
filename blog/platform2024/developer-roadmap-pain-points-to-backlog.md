@@ -55,3 +55,5 @@ Platform product managers and engineering leads who need a repeatable way to tur
 ## Watch the talk
 
 [Navigating the Developer's Journey: Crafting an Effective Roadmap for Success](https://www.conf42.com/Platform_Engineering_2024_Ruby_Kaur_developer_journey_success) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

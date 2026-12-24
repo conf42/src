@@ -59,3 +59,5 @@ Engineers joining a payments team, ML engineers about to build fraud or reconcil
 ## Watch the talk
 
 [Card Payments Lifecycle Explained](https://www.conf42.com/Machine_Learning_2024_Michael_A_Johnson_card_payments_lifecycle) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

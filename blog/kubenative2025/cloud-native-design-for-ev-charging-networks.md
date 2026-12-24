@@ -55,3 +55,5 @@ Engineers and product people working on EV, energy or IoT platforms who want a s
 ## Watch the talk
 
 [Cloud-Native EV Charging: Scalable, Smart Infrastructure for Electric Mobility](https://www.conf42.com/Kube_Native_2025_Preeti_Sali_ev_charging_infrastructure) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

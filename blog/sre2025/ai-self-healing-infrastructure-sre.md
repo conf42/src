@@ -41,3 +41,5 @@ SRE leads drafting an AIOps roadmap, and engineers who want a vocabulary for wha
 ## Watch the talk
 
 [AI-Driven Self-Healing Infrastructure: The Next Evolution of SRE](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Vijaybhasker_Pagidoju_selfhealing_infrastructure) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

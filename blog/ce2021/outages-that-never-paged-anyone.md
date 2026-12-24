@@ -49,3 +49,5 @@ SREs who write RCAs whose only action item is another alert, and anyone who has 
 ## Watch the talk
 
 [Software won't make a noise when it breaks](https://www.conf42.com/Chaos_Engineering_2021_Piyush_Verma_breaking_software) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

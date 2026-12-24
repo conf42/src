@@ -45,3 +45,5 @@ Infrastructure and platform engineers responsible for DR on Azure or on Hyper-V 
 ## Watch the talk
 
 [Enhancing Resilience with Azure Site Recovery: A Modern Approach to Cloud-Based Disaster Recovery](https://www.conf42.com/Chaos_Engineering_2025_Somaning_Turwale_resilience_recovery_disaster) at Conf42 Chaos Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

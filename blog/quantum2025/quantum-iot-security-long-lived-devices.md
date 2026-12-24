@@ -50,3 +50,5 @@ IoT architects, embedded security people and product owners with devices in the 
 ## Watch the talk
 
 [Quantum-Powered IoT: Unlocking the Next Era of Intelligence & Security](https://www.conf42.com/Quantum_Computing_2025_Gayathri_Jeganmohan_quantum_iot_security) at Conf42 Quantum Computing 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

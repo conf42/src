@@ -53,3 +53,5 @@ Ops and infrastructure teams on Azure, or with VMware and Hyper-V estates consid
 ## Watch the talk
 
 [Enhancing Business Resilience with Azure Site Recovery: A Data-Driven Approach to Cloud-Based Disaster Recovery](https://www.conf42.com/Cloud_Native_2025_Somaning_Turwale_resilience_disaster_mitigation) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

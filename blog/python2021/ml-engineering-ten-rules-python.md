@@ -65,3 +65,5 @@ NuWorks Interactive Labs is the technology company where Joshua Arvin Lat serves
 ## Watch the talk
 
 [Machine Learning Engineering Done Right: Designing and Building Complex Intelligent Systems and Workflows with Python](https://www.conf42.com/Python_2021_Joshua_Arvin_Lat_machine_learning_ai__engineering__metaprogramming__deep_learning_data_s) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Internal tools teams, IT leaders and program managers who own a sprawling intran
 ## Watch the talk
 
 [Transforming Knowledge Systems with Embedded Analytics in Cloud-Native Architectures](https://www.conf42.com/Kube_Native_2025_Harshita_Dubey_knowledge_analytics_architectures) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

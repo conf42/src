@@ -59,3 +59,5 @@ Related talks: [Ankit Jain on automating merges to keep builds healthy](https://
 ## Watch the talk
 
 [How to build low-cost CI/CD solution on top of AWS](https://www.conf42.com/Incident_Management_2022_Valera_Bronshtein_build_lowcost_cicd_solution_aws) at Conf42 Incident Management 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

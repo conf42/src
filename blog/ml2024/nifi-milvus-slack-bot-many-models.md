@@ -45,3 +45,5 @@ Data engineers who already run NiFi or Kafka and want to plug LLMs into existing
 ## Watch the talk
 
 [Enriching Generative AI as Events in Real-Time Streaming Pipelines](https://www.conf42.com/Machine_Learning_2024_Tim_Spann_enriching_generative_events) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

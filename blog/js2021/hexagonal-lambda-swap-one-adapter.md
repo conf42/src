@@ -61,3 +61,5 @@ Node.js developers writing their tenth Lambda and dreading the first refactor, a
 ## Watch the talk
 
 [Embracing Hexagonal Architecture with Serverless](https://www.conf42.com/JavaScript_2021_Luca_Mezzalira_hexagonal_architecture_serverless) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

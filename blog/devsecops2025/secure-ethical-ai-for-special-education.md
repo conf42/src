@@ -49,3 +49,5 @@ Engineers building edtech, health or any product where users are vulnerable and 
 ## Watch the talk
 
 [AI for Inclusive Education: Secure and Ethical Personalization of Learning Pathways](https://www.conf42.com/DevSecOps_2025_Raghav_Sai_Cheedalla_ai_ethics_edu) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

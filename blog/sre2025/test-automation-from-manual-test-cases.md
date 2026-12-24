@@ -53,3 +53,5 @@ QA leads drowning in brittle UI scripts, and SRE or platform teams who own the r
 ## Watch the talk
 
 [Building Resilient Test Automation: A Universal Framework for SRE Success](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sujeeth_Manchikanti_building_resilient_test) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

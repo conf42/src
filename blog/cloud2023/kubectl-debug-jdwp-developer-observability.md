@@ -56,3 +56,5 @@ Java and Kubernetes developers who still SSH in to debug, and SREs who want deve
 ## Watch the talk
 
 [Debugging at Scale in Production - Deep into your Containers with kubectl debug and observability](https://www.conf42.com/Cloud_Native_2023_Shai_Almog_debugging_containers_kubectl_debug_observabilit) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

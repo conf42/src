@@ -53,3 +53,5 @@ Program and product leaders in financial services building the business case for
 ## Watch the talk
 
 [Quantifying ROI: How AI Implementation Transformed Financial Services in 2025](https://www.conf42.com/Machine_Learning_2025_Sampath_Varanasi_services_financial_roi) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

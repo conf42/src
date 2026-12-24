@@ -56,3 +56,5 @@ Trading technologists and quants who want a business-side map of where quantum a
 ## Watch the talk
 
 [Quantum-Accelerated Trading Systems: Revolutionizing Financial Markets Through Computational Advantage](https://www.conf42.com/Quantum_Computing_2025_Ganesh_Marimuthu_quantum_trading_systems) at Conf42 Quantum Computing 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

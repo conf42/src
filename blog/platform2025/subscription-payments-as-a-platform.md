@@ -52,3 +52,5 @@ Engineers and architects running subscription billing, especially anyone stitchi
 ## Watch the talk
 
 [Platform Engineering for Subscription Payment Systems: Building Self-Service Infrastructure at Scale](https://www.conf42.com/Platform_Engineering_2025_George_Thomas_subscription_payment_service) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -62,3 +62,5 @@ Front-end and full-stack developers who have used real-time features but never b
 ## Watch the talk
 
 [The Code Behind Every Real-Time Collaboration Tool](https://www.conf42.com/Platform_Engineering_2024_Vitor_Norton_code_collaboration_realtime) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

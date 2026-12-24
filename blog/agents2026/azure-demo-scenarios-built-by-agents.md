@@ -45,3 +45,5 @@ Trainers, consultants, solution engineers and cloud admins who show Azure to oth
 ## Watch the talk
 
 [What if you could deploy Azure end-to-end scenarios while sleeping?](https://www.conf42.com/AI_Agents_2026_Peter_De_Tender_azure_deployment_automation) at Conf42 AI Agents 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

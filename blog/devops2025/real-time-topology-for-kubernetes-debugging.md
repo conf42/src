@@ -49,3 +49,5 @@ SREs and platform engineers who spend incidents correlating dashboards by hand, 
 ## Watch the talk
 
 [Kubernetes Minus the Blind Spots](https://www.conf42.com/DevOps_2025_Amir_Krayden_kubernetes_blind_spots) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

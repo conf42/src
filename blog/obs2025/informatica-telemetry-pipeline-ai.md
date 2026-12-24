@@ -47,3 +47,5 @@ Platform and observability teams paying for telemetry at multi-cloud scale, espe
 ## Watch the talk
 
 [Next-Gen Observability: Leveraging AI and Data Pipelines to reduce Cost and MTTR](https://www.conf42.com/Observability_2025_Kirti_Ranjan_Parida_Sarav_Jagadeesan_mttr_pipelines_reduce) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

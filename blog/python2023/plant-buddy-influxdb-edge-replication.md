@@ -61,3 +61,5 @@ InfluxData makes InfluxDB, Telegraf and the client libraries used throughout the
 ## Watch the talk
 
 [Building an IoT Monitoring App with InfluxDB, Python, and Flask with Edge to cloud replication](https://www.conf42.com/Python_2023_Anais_DotisGeorgiou_iot_monitoring_app_influxdb_flask_edge_cloud_replication) at Conf42 Python 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

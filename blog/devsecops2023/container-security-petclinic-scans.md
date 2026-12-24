@@ -44,3 +44,5 @@ Developers and DevOps engineers taking their first steps with container security
 ## Watch the talk
 
 [DevSecOps: Adding security to development for reliable continuous delivery](https://www.conf42.com/DevSecOps_2023_Jhonnatan_Gil_Chaves_security_development_continuous_delivery) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

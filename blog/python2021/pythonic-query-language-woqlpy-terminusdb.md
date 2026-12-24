@@ -65,3 +65,5 @@ TerminusDB is an open-source graph database. The talk points to the TerminusDB A
 ## Watch the talk
 
 [How to be Pythonic? Design a Query Language in Python](https://www.conf42.com/Python_2021_Cheuk_Ting_Ho_how_to_be_pythonic_query_language) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

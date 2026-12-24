@@ -53,3 +53,5 @@ Architects and integration engineers inheriting a hybrid estate, and SREs who ke
 ## Watch the talk
 
 [Bridging Legacy and Cloud-Native Systems: Middleware Strategies for Scalable, Secure, and Resilient Enterprise Integration](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Suman_Neela_bridging_legacy_cloud) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

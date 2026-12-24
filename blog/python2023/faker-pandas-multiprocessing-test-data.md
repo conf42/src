@@ -49,3 +49,5 @@ Developers who need a populated database for testing, schema validation or a dem
 ## Watch the talk
 
 [How To Generate Test Data for Your Database Project](https://www.conf42.com/Python_2023_Mario_Garcia_generate_test_data_database_project) at Conf42 Python 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

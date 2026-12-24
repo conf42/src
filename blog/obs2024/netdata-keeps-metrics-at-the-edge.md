@@ -55,3 +55,5 @@ Anyone paying for a central metrics store who suspects they are sampling too lit
 ## Watch the talk
 
 [Netdata: Open Source, Distributed Observability Pipeline - Journey and Challenges](https://www.conf42.com/Observability_2024_Costa_Tsaousis_distributed_pipeline_challenges) at Conf42 Observability 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

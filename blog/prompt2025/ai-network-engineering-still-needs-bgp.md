@@ -47,3 +47,5 @@ Network engineers wondering which skills to invest in next, and engineering mana
 ## Watch the talk
 
 [The AI-Driven Future of Network Engineering: Scaling Protocols, Reliability, and Intelligence](https://www.conf42.com/Prompt_Engineering_2025_Vamsi_Gadireddy_network_protocols_reliability) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

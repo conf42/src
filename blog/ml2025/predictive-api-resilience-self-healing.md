@@ -47,3 +47,5 @@ Platform and SRE teams responsible for API gateways who are being asked what AI 
 ## Watch the talk
 
 [From Reactive to Predictive: AI-Driven API Resilience in Cloud Ecosystems](https://www.conf42.com/Machine_Learning_2025_Vamsi_Krishna_Munnangi_resilience_ecosystems_api) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

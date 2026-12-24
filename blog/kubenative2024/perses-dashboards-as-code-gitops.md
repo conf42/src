@@ -56,3 +56,5 @@ Platform and observability engineers who keep Grafana dashboards in Git with a l
 ## Watch the talk
 
 [A deep dive into Perses, the GitOps Native dashboard visualization tool](https://www.conf42.com/Kube_Native_2024_Erwin_de_Keijzer_gitops_perses_dashboard_visualization) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -50,3 +50,5 @@ iOS developers asked to build a kiosk or point-of-service app, and product teams
 ## Watch the talk
 
 [Enhancing IoT-Enabled Self-Service Kiosks with iOS Devices: A Data-Driven Approach to Contactless Interactions](https://www.conf42.com/Internet_of_Things_IoT_2024_Sai_Krishna_Paladugu_kiosk_ios) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

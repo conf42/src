@@ -45,3 +45,5 @@ Teams shipping voice or vision features on devices, cars or wearables, and DevOp
 ## Watch the talk
 
 [From Demo to Deployment: Building, Evaluating, and Observing Multimodal Conversational Agents](https://www.conf42.com/DevOps_2026_Gobu_Natarajan_multimodal_agents_conversation) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

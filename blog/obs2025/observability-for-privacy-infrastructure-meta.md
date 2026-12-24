@@ -58,3 +58,5 @@ Engineers building data platforms that touch personal data, and anyone who has h
 ## Watch the talk
 
 [Observability in Privacy Infrastructure: Building Trustworthy and Compliant Software Systems at Scale](https://www.conf42.com/Observability_2025_Krishna_Ganeriwal_privacy_infrastructure) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

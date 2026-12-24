@@ -51,3 +51,5 @@ Platform teams whose IDP is drifting from reality, and SREs tired of being the o
 ## Watch the talk
 
 [Bridging the Gap: Real-Time Topology as the Connective Tissue Between Platform Engineering and SRE](https://www.conf42.com/Platform_Engineering_2024_Amir_Krayden_topology_engineering_sre) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

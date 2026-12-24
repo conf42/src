@@ -57,3 +57,5 @@ Gremlin is a chaos engineering company; the hard-failure tests of hosts, zones a
 ## Watch the talk
 
 [Reliability 101](https://www.conf42.com/Site_Reliability_Engineering_2022_Kolton_Andrus_reliability_101) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

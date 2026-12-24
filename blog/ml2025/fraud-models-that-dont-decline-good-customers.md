@@ -55,3 +55,5 @@ Engineers building or inheriting a payments risk system, and product people who 
 ## Watch the talk
 
 [Harnessing Machine Learning to Combat E-commerce Fraud: Real-time Detection, Advanced Feature Engineering, and Scalable Systems](https://www.conf42.com/Machine_Learning_2025_Surendra_Lakkaraju_ecommerce_fraud) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

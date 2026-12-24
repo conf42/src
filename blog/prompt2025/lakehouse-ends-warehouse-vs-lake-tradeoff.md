@@ -53,3 +53,5 @@ Data engineers and architects planning a move off a separate lake and warehouse,
 ## Watch the talk
 
 [Transforming Enterprise Data with Lakehouse Architecture at Scale](https://www.conf42.com/Prompt_Engineering_2025_Richa_Solanki_data_lakehouse_enterprise) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

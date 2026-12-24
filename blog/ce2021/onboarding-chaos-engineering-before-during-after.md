@@ -57,3 +57,5 @@ Nuaware distributes cloud native software and partners with vendors entering the
 ## Watch the talk
 
 [Onboarding Chaos Engineering](https://www.conf42.com/Chaos_Engineering_2021_Karolina_Rachwa_onboarding_chaos_engineering) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

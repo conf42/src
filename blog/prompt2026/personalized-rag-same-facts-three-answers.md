@@ -53,3 +53,5 @@ Data platform teams building natural-language analytics, and anyone whose RAG as
 ## Watch the talk
 
 [Personalizing RAG for Prompt-Driven Enterprise Analytics](https://www.conf42.com/Prompt_Engineering_2026_Santosh_Muthyala_rag_personalizing_analytics) at Conf42 Prompt Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -52,3 +52,5 @@ Engineers new to infrastructure as code, and security or compliance teams wonder
 ## Watch the talk
 
 [Automating Cloud Security Infrastructure Deployment: Leveraging Terraform and Chef for Efficient Incident Management](https://www.conf42.com/Incident_Management_2024_Karthik_Jataprole_19_cloud_terraform_chef) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

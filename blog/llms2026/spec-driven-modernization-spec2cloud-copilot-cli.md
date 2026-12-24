@@ -47,3 +47,5 @@ Teams sitting on .NET Framework or old Java estates, architects writing a modern
 ## Watch the talk
 
 [Spec Driven Modernization: Modernize your Repository using Spec2Cloud and the GHCP Modernization CLI](https://www.conf42.com/Large_Language_Models_LLMs_2026_Marco_Antonio_Silva_modernization_specs_cloud) at Conf42 Large Language Models (LLMs) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

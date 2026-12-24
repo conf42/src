@@ -51,3 +51,5 @@ Architects and integration leads, especially in SAP-heavy enterprises, planning 
 ## Watch the talk
 
 [Cloud-Native Data Integration: Architecting Scalable, Secure, and AI-Driven Solutions](https://www.conf42.com/Cloud_Native_2025_Srujan_Reddy_Anugu_data_security_architecture) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

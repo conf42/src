@@ -54,3 +54,5 @@ JavaScript and Node.js developers asked to "add AI search" to an internal data p
 ## Watch the talk
 
 [Agentic Search with JavaScript: Multi-Agent Intelligence for Next-Gen Insights](https://www.conf42.com/JavaScript_2025_Ajitha_Buvanachandran_agentic_search_multi) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

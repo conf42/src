@@ -50,3 +50,5 @@ Integration and EDI engineers wondering where agents could fit in their stack, a
 ## Watch the talk
 
 [From Reactive to Resilient: How Agentic AI is Transforming Enterprise Integration Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Balaprabunath_Coimbatore_Ramalingam_reactive_resilient_how) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Fraud, risk and payments engineers on marketplace platforms, and ML engineers cu
 ## Watch the talk
 
 [Building Real-Time AI Fraud Prevention Systems for Gig Platforms in Rust](https://www.conf42.com/Rustlang_2025_Prabhakar_Singh_memory_safety_systems) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

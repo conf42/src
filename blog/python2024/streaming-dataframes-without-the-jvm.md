@@ -56,3 +56,5 @@ Python developers who have been told their streaming job must be written in Java
 ## Watch the talk
 
 [Streaming DataFrames: A New Way to Process Streaming Data in Python](https://www.conf42.com/Python_2024_Tomas_Neubauer_dataframes_process_streaming_data) at Conf42 Python 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

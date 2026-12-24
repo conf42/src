@@ -49,3 +49,5 @@ Anyone building event-driven pipelines on AWS who wants a real, small, end-to-en
 ## Watch the talk
 
 [Reinventing Event Photography: How AWS AI and Serverless Transform Community Moments](https://www.conf42.com/Machine_Learning_2025_Dmytro_Hlotenko_photography_community_serverless) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

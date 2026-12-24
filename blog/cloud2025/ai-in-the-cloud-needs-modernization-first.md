@@ -45,3 +45,5 @@ Cloud architects and platform leads asked to add AI to an existing estate, espec
 ## Watch the talk
 
 [Reference Architecture of AI in the Cloud](https://www.conf42.com/Cloud_Native_2025_Radu_Vunvulea_data_infrastructure_algorithms) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

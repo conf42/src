@@ -56,3 +56,5 @@ Teams whose pager is mostly noise, and anyone about to introduce SLOs and wonder
 ## Watch the talk
 
 [Don't get out of bed for anything less than an SLO](https://www.conf42.com/DevOps_2023_Joe_Blubaugh_bed_less_slo) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

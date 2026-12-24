@@ -55,3 +55,5 @@ Jit builds a continuous security platform for developers that automates security
 ## Watch the talk
 
 [Minimum Viable Security for Python Applications](https://www.conf42.com/Python_2022_David_Melamed_minimum_viable_security_applications) at Conf42 Python 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ Backend leads whose frontend and mobile teams keep discovering API changes in pr
 ## Watch the talk
 
 [API-First Development: Building Scalable, Secure, and Future-Ready Systems](https://www.conf42.com/DevSecOps_2024_Nikhil_Bharadwaj_Ramashasthri_api_development_scalable) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

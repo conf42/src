@@ -62,3 +62,5 @@ Dimensigon was a Silver sponsor of Conf42 Cloud Native 2025. The tool in the tal
 ## Watch the talk
 
 [Orchestrating the Future: Decentralized Automation & RESTful Integration with Dimensigon DM](https://www.conf42.com/Cloud_Native_2025_Daniel_Moya_automation_decentralization_orchestration) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

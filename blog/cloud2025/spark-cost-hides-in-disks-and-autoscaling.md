@@ -45,3 +45,5 @@ Data engineers and platform owners responsible for Spark spend, and FinOps folks
 ## Watch the talk
 
 [Cloud Compute Cost Showdown: How We Saved Millions Optimizing AWS EMR, Databricks workloads](https://www.conf42.com/Cloud_Native_2025_Seshendranath_Balla_Venkata_cost_cloud_efficiency) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

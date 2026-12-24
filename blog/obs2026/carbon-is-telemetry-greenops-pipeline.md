@@ -52,3 +52,5 @@ FinOps and platform folks curious whether carbon data can sit next to their cost
 ## Watch the talk
 
 [How to build your own green observability pipeline](https://www.conf42.com/Observability_2026_Diana_Todea_opensource_observability_sustainability) at Conf42 Observability 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

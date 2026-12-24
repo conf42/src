@@ -52,3 +52,5 @@ Backend and platform engineers with authorization logic scattered across service
 ## Watch the talk
 
 [A Policy-as-Code Approach to RBAC Authorization](https://www.conf42.com/DevSecOps_2024_Graziano_Casto_policy_rbac_authorization) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -61,3 +61,5 @@ Network engineers and architects who want the teleportation and repeater story e
 ## Watch the talk
 
 [Quantum communication challenges in scaling quantum computers](https://www.conf42.com/Quantum_Computing_2022_Sam_Samuel_communication_challenges_scaling_quantum) at Conf42 Quantum Computing 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

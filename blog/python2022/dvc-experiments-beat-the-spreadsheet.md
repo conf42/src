@@ -52,3 +52,5 @@ Data scientists and ML engineers who run more than a few experiments a week and 
 ## Watch the talk
 
 [Using Reproducible Experiments To Create Better Machine Learning Models](https://www.conf42.com/Python_2022_Milecia_McGregor_reproducible_experiments_better_ml_models) at Conf42 Python 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

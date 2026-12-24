@@ -48,3 +48,5 @@ This is a governance and program-management talk, not an engineering walkthrough
 ## Watch the talk
 
 [A Unified Readiness Framework for Mission-Critical AI Agents and Autonomous Platforms](https://www.conf42.com/AI_Agents_2026_Shubham_Sharma_readiness_platform_enterprise) at Conf42 AI Agents 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

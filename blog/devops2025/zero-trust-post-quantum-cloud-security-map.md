@@ -45,3 +45,5 @@ Engineers and architects building a cloud security roadmap who want one session 
 ## Watch the talk
 
 [Beyond the Perimeter: Next-Generation Cloud Security Strategies in an Era of Evolving Threats](https://www.conf42.com/DevOps_2025_Sandeep_Batchu_cloud_security_threats) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

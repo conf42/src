@@ -59,3 +59,5 @@ Engineers moving from batch to streaming who want the vocabulary straight, and B
 ## Watch the talk
 
 [Designing streaming data pipelines: Best Practices and Considerations](https://www.conf42.com/Cloud_Native_2024_Ankit_Virmani_streaming_data_pipelines) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

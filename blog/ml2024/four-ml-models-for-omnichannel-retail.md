@@ -49,3 +49,5 @@ Retail and supply chain engineers who know their order management system inside 
 ## Watch the talk
 
 [Ecommerce OMNI Channel optimization using AI](https://www.conf42.com/Machine_Learning_2024_Jubin_Thomas_ecommerce_omni_channel_optimization) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

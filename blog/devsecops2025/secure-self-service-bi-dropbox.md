@@ -46,3 +46,5 @@ Data platform and analytics engineers rolling out self-service tooling or natura
 ## Watch the talk
 
 [Secure Self-Service BI: Democratizing Data Access in the DevSecOps Era](https://www.conf42.com/DevSecOps_2025_Mallikarjun_Bussa_data_access_secure) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

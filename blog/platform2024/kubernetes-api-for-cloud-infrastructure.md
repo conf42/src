@@ -51,3 +51,5 @@ Platform teams building an internal developer platform on EKS, or anyone stuck b
 ## Watch the talk
 
 [Kubernetes Deployment from Platform to API](https://www.conf42.com/Platform_Engineering_2024_Yuriy_Bezsonov_kubernetes_deployment_api) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

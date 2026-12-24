@@ -45,3 +45,5 @@ Engineering managers and tech leads building a case for AI tooling, or planning 
 ## Watch the talk
 
 [AI-Powered Development: Revolutionizing Developer Productivity](https://www.conf42.com/Python_2025_Kartheek_Medhavi_Penagamuri_Shriram_devops_efficiency_tools) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -56,3 +56,5 @@ Anyone running a CloudFront-fronted app on AWS who wants safer releases without 
 ## Watch the talk
 
 [From Blue to Green Without Seeing Red: Mastering Deployments on AWS](https://www.conf42.com/DevSecOps_2025_Rayenn_Hamrouni_deployments_aws) at Conf42 DevSecOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

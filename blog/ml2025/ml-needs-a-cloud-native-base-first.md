@@ -52,3 +52,5 @@ Engineering leaders sequencing a modernisation programme, and architects who nee
 ## Watch the talk
 
 [Machine Learning as a Catalyst for Cloud-Native Digital Transformation](https://www.conf42.com/Machine_Learning_2025_Tejaswi_Katta_transformation_digital_cloudnative) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

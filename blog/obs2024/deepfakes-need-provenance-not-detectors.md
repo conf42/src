@@ -53,3 +53,5 @@ Engineers and product people new to deepfake defence who want a map of the optio
 ## Watch the talk
 
 [Navigating Observability Challenges: Maximizing Generative AI Potential and Mitigating Deep Fake Risks](https://www.conf42.com/Observability_2024_Raj_Kollimarla_navigating_challenges_maximizing) at Conf42 Observability 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

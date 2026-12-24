@@ -55,3 +55,5 @@ Engineers outside the automotive world who want a quick map of the autonomous ve
 ## Watch the talk
 
 [AI-Driven Safety Innovations: Advancing Autonomous Vehicle Technology Through Real-Time Intelligence](https://www.conf42.com/Internet_of_Things_IoT_2024_Rajesh_Kamisetty_ai_safety_autonomous) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ JVM engineers building their first serious Rust crate, and anyone maintaining a 
 ## Watch the talk
 
 [Cross-Language Library Design: Lessons from Building JVM Data Connectors That Translate to Rust Crate Development](https://www.conf42.com/Rustlang_2025_Venkata_Appalapuram_systems_architecture_ai) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

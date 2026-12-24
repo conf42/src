@@ -49,3 +49,5 @@ Teams on Kubernetes who still deploy with pipelines that push to clusters, and l
 ## Watch the talk
 
 [Revolutionizing Infrastructure Management: The Future of GitOps in Modern DevOps](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Kowshik_Sakinala_revolutionizing_infrastructure_management) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

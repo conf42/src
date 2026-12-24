@@ -54,3 +54,5 @@ Architects building ML into transactional enterprise systems (CPQ, ERP, order ma
 ## Watch the talk
 
 [Building Scalable AI-Powered Platforms: Microservices Architecture for Enterprise CPQ Systems](https://www.conf42.com/Platform_Engineering_2025_Kishore_Epuri_cpq_microservices_powered) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

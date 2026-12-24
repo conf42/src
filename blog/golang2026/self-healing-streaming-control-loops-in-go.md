@@ -56,3 +56,5 @@ Data and platform engineers running Kafka, Pulsar or Flink with Go services in b
 ## Watch the talk
 
 [Building Self-Healing Real-Time Streaming Pipelines with Go and AI](https://www.conf42.com/Golang_2026_Yogesh_Pugazhendhi_Duraisamy_Rajamani_building_self_healing) at Conf42 Golang 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

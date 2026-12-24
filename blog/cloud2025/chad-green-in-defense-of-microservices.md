@@ -41,3 +41,5 @@ Architects and tech leads deciding between a monolith, a modular monolith and se
 ## Watch the talk
 
 [In Defense of Microservices](https://www.conf42.com/Cloud_Native_2025_Chad_Green_microservices_architecture_defense) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

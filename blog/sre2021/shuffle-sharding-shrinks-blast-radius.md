@@ -49,3 +49,5 @@ Anyone running a multi-tenant service where one noisy or malicious tenant can ta
 ## Watch the talk
 
 [Fault isolation using shuffle sharding](https://www.conf42.com/Site_Reliability_Engineering_2021_Andrew_Robinson_fault_isolation_shuffle_sharding) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

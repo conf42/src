@@ -47,3 +47,5 @@ Platform engineers and ML infrastructure leads in banking, insurance or any audi
 ## Watch the talk
 
 [Scaling MLOps with Self-Service Platforms: Architectures for Automation, Governance, and Velocity](https://www.conf42.com/MLOps_2025_Rajeev_Chevuri_scaling_mlops_self) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

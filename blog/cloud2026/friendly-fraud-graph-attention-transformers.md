@@ -49,3 +49,5 @@ Engineers and data scientists in payments or dispute operations who are past rul
 ## Watch the talk
 
 [Cloud-Native Friendly Fraud Detection with Temporal Graph Attention and Transformers](https://www.conf42.com/Cloud_Native_2026_Gautham_Paspala_data_warehousing_analytics) at Conf42 Cloud Native 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

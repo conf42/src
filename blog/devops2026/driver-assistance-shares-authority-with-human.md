@@ -55,3 +55,5 @@ Automotive and embedded engineers, and anyone designing systems where a human an
 ## Watch the talk
 
 [Human–AI Collaboration for Reliable Embedded Automotive Control Systems](https://www.conf42.com/DevOps_2026_Alagar_Raja_Govindasa_human_automotive_control) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Data platform engineers and architects building the case for automation, and man
 ## Watch the talk
 
 [AI-Driven Data Platforms: The Transition from Manual Management to Self-Optimizing Systems](https://www.conf42.com/Machine_Learning_2025_Madhuri_Koripalli_self_optimizing_systems) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

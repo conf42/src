@@ -57,3 +57,5 @@ Engineers and data scientists who are new to SageMaker, or who have used it only
 ## Watch the talk
 
 [Pragmatic Machine Learning and ML Engineering in the Cloud with Amazon SageMaker](https://www.conf42.com/Machine_Learning_2021_Joshua_Arvin_Lat_Pragmatic_Machine_Learning_and_ML_Engineering_Amazon_SageMake) at Conf42 Machine Learning 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

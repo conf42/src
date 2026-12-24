@@ -49,3 +49,5 @@ Kubernetes users who have never deployed Vault and want to see the minimum path 
 ## Watch the talk
 
 [Kubernetes Secret Management The Right Way With Vault](https://www.conf42.com/Cloud_Native_2023_Michael_Levan_kubernetes_secret_management_vault) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

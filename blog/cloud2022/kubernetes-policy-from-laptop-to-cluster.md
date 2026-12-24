@@ -53,3 +53,5 @@ Platform and DevOps engineers about to roll out policy as code for Kubernetes, a
 ## Watch the talk
 
 [Deep-dive into Open Policy Agent + Conftest + GateKeeper: Kubernetes Policy in Action](https://www.conf42.com/Cloud_Native_2022_Noaa_Barki_open_policy_agent_conftest_gatekeeper_kubernetes_policy_in_action) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

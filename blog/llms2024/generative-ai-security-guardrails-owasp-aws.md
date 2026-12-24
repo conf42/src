@@ -55,3 +55,5 @@ Engineers about to put an LLM app in front of real users, and security teams wri
 ## Watch the talk
 
 [Generative AI Security: A Practical Guide to Securing Your AI Application](https://www.conf42.com/Large_Language_Models_LLMs_2024_Manuel_Heinkel_Puria_Izady_generative_ai_security) at Conf42 Large Language Models (LLMs) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

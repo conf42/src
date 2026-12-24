@@ -47,3 +47,5 @@ Engineers and architects starting an IoT or edge ML project who want the whole p
 ## Watch the talk
 
 [Bringing AI to the Edge: How ML is Powering the Future of IoT](https://www.conf42.com/Machine_Learning_2025_Gayathri_Jegan_Mohan_iot_edge_future) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -42,3 +42,5 @@ Incident commanders, SRE leads and engineering managers, more than people huntin
 ## Watch the talk
 
 [Your System Is Resilient. Is Your Organization?](https://www.conf42.com/Chaos_Engineering_2026_Ruby_Agarwal_resilient_organization_system) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

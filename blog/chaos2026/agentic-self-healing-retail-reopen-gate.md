@@ -53,3 +53,5 @@ Platform and SRE people being asked to put an agent near production remediation,
 ## Watch the talk
 
 [Engineering Self-Healing Retail Systems with Agentic AI and Failure Recovery](https://www.conf42.com/Chaos_Engineering_2026_Kishore_Chandra_Rajapudi_retail_agentic_recovery) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

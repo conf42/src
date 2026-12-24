@@ -52,3 +52,5 @@ Platform and DevOps engineers who inherited cluster security without asking for 
 ## Watch the talk
 
 [What We've Learned from Scanning 10K+ Kubernetes Clusters](https://www.conf42.com/Cloud_Native_2023_Rotem_Refael_scanning_10k_kubernetes_clusters) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

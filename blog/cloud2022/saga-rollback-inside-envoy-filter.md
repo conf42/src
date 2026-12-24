@@ -60,3 +60,5 @@ Avci works on the platform team at Zapata Computing, building the cloud-native b
 ## Watch the talk
 
 [Distributed Transactions in Service Mesh](https://www.conf42.com/Cloud_Native_2022_Alparslan_Avci_distributed_transactions_service_mesh) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

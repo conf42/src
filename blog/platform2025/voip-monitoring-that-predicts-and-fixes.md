@@ -55,3 +55,5 @@ SREs and platform teams running telephony, contact-centre or other real-time med
 ## Watch the talk
 
 [Building Resilient Platform Infrastructure: Automated VoIP Monitoring with Stream-Processing and Machine Learning Integration](https://www.conf42.com/Platform_Engineering_2025_Krishna_Munnaluru_learning_voip_stream) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

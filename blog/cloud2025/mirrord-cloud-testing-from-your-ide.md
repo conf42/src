@@ -41,3 +41,5 @@ Developers on teams with many microservices whose "works on my machine" keeps fa
 ## Watch the talk
 
 [Cloud Testing Without the Wait: Transforming the Kubernetes development experience](https://www.conf42.com/Cloud_Native_2025_Anita_Ihuman_kubernetes_development_testing) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

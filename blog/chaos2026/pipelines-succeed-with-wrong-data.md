@@ -45,3 +45,5 @@ Related Conf42 talks: [Your Backup Is Not Your Recovery](https://www.conf42.com/
 ## Watch the talk
 
 [Engineering Resilient Data Pipelines for Commissions and Trade Intelligence](https://www.conf42.com/Chaos_Engineering_2026_Sridhar_V_Potunuru_pipelines_commissions_data) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

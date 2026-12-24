@@ -47,3 +47,5 @@ SREs and platform engineers who own the logging pipeline but have never been ask
 ## Watch the talk
 
 [Access is the New Breach: Why Observability Must Start with Identity](https://www.conf42.com/Observability_2025_Cynthia_Akiotu_identity_access_breach) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -44,3 +44,5 @@ Platform and security engineers building ML infrastructure across organisational
 ## Watch the talk
 
 [Building Privacy-First Healthcare AI Platforms: A Blockchain-Enabled Architecture](https://www.conf42.com/Platform_Engineering_2025_Kedar_Mohile_enabled_privacy_blockchain) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

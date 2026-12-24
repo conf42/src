@@ -49,3 +49,5 @@ Anyone running LLM-as-judge in production, or about to. The talk is dense with c
 ## Watch the talk
 
 [The Judge Problem: Why Your Agentic Verifier is Silently Rotting in Production](https://www.conf42.com/Large_Language_Models_LLMs_2026_Vsevolod_Voropaev_verification_agents_production) at Conf42 Large Language Models (LLMs) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

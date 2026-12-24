@@ -50,3 +50,5 @@ Architects and engineering leaders in banks or insurers sitting on a mainframe c
 ## Watch the talk
 
 [Decoupling Legacy Banking: Modular Core Strategies for Speed, Scale, and Innovation](https://www.conf42.com/Internet_of_Things_IoT_2025_Swetha_Lakkaraju_banking_modular_modernization) at Conf42 Internet of Things (IoT) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

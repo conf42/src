@@ -49,3 +49,5 @@ Engineering managers and leads about to stand up a platform team, or running one
 ## Watch the talk
 
 [3 Practices to Ensure a Smooth Platform Engineering Adoption](https://www.conf42.com/DevOps_2024_Caio_Medeiros_Pinto_smooth_platform_engineering_adoption) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

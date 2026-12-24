@@ -55,3 +55,5 @@ Developers in their first year or two of Python, team leads writing a style guid
 ## Watch the talk
 
 [Idiomatic Python: Tools and Tips](https://www.conf42.com/Python_2021_Ammara_Laeeq_tools_tips) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

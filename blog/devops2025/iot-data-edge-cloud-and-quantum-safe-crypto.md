@@ -45,3 +45,5 @@ Engineers new to IoT who want the whole data path in one sitting, architects dec
 ## Watch the talk
 
 [Transforming IoT Data Management: Scalable Architectures and Security Innovations](https://www.conf42.com/DevOps_2025_Gokul_Balaguruswamy_Naidu_iot_data_security) at Conf42 DevOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

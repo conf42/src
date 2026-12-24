@@ -56,3 +56,5 @@ Chaos Native was founded to support the Litmus project and its enterprise users;
 ## Watch the talk
 
 [Increasing Kubernetes Resilience for an SRE](https://www.conf42.com/Chaos_Engineering_2021_Uma_Mukkara_cloud_native_at_scale) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

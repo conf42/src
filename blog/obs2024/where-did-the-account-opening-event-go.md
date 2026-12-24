@@ -57,3 +57,5 @@ Teams building serverless or event-driven systems on AWS, especially anyone who 
 ## Watch the talk
 
 [Observability for Modern Event Driven Applications](https://www.conf42.com/Observability_2024_Urmila_Raju_modern_event_applications) at Conf42 Observability 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

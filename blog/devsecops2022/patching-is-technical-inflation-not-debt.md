@@ -58,3 +58,5 @@ Engineering managers who have to justify patching work to the business, and plat
 ## Watch the talk
 
 [Is Technical Debt the right metaphor for Continuous Update?](https://www.conf42.com/DevSecOps_2022_Giulio_Vian_technical_debt_right_metaphor_continuous_update) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

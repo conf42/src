@@ -51,3 +51,5 @@ Developers and students new to Kubernetes security who want the vocabulary and t
 ## Watch the talk
 
 [Encrypting Your Way to Safety: Data Security in Kubernetes](https://www.conf42.com/Kube_Native_2024_Victor_Onyenagubom_data_security_encryption_kubernetes) at Conf42 Kube Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

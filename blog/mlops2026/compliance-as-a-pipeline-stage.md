@@ -55,3 +55,5 @@ ML platform leads, governance engineers and anyone whose model retrains more oft
 ## Watch the talk
 
 [Compliance as a Pipeline Stage: Automating AI Governance in MLOps](https://www.conf42.com/MLOps_2026_Arpita_Sheth_compliance_governance_pipeline) at Conf42 MLOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

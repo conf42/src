@@ -49,3 +49,5 @@ People learning iOS development or just past their first course, and anyone ment
 ## Watch the talk
 
 [How to kickstart as iOS developer](https://www.conf42.com/Mobile_2022_Ivan_Besarab_iOS_background_modes_timeframes_availability) at Conf42 Mobile 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

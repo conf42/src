@@ -55,3 +55,5 @@ Platform teams curious about WebAssembly workloads alongside containers, anyone 
 ## Watch the talk
 
 [Introduction to SpinKube](https://www.conf42.com/Cloud_Native_2025_Mikkel_Mork_Hegnhoj_kubernetes_architecture_extensions) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

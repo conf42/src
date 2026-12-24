@@ -54,3 +54,5 @@ Analysts and engineers starting out in retail forecasting who want a concrete mo
 ## Watch the talk
 
 [Demand Forecasting in Supply Chain Using Artificial Intelligence Basis Machine Learning](https://www.conf42.com/Machine_Learning_2025_Jubin_Thomas_forecasting_supply_chain) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

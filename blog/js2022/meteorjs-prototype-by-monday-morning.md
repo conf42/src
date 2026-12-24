@@ -48,3 +48,5 @@ Founders and solo developers choosing a stack for an MVP, and anyone curious how
 ## Watch the talk
 
 [MeteorJS as a framework for hyper prompt development](https://www.conf42.com/JavaScript_2022_Arman_Murzabulatov_meteorjs_framework_hyper_prompt_development) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

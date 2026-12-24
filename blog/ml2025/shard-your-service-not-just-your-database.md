@@ -49,3 +49,5 @@ Backend and platform engineers whose replicated service still fails as one unit,
 ## Watch the talk
 
 [Enhancing Cloud Scalability and Fault Tolerance: Sharding Strategies for High Availability](https://www.conf42.com/Machine_Learning_2025_Rahul_Singh_Thakur_sharding_availability_scalability) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

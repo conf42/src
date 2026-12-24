@@ -61,3 +61,5 @@ Teams running Lambda-heavy, event-driven systems who have read the chaos enginee
 ## Watch the talk
 
 [Chaos engineering for serverless with AWS Fault Injection Simulator](https://www.conf42.com/Chaos_Engineering_2022_Gunnar_Grosch_serverless_aws_fault_injection_simulator) at Conf42 Chaos Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

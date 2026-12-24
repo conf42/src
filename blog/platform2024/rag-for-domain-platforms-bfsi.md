@@ -56,3 +56,5 @@ Platform leads in regulated industries who are being asked what GenAI means for 
 ## Watch the talk
 
 [AI-Augmented Platform Engineering](https://www.conf42.com/Platform_Engineering_2024_Ajay_Chankramath_aiaugmented_platform_engineering) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

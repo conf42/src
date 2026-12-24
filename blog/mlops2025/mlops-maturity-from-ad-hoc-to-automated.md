@@ -45,3 +45,5 @@ Teams trying to place themselves on a maturity curve, and leads writing an MLOps
 ## Watch the talk
 
 [From Lab to Production: Building Scalable MLOps Pipelines That Actually Work - A Data-Driven Blueprint for ML Success](https://www.conf42.com/MLOps_2025_Srikanth_Vissarapu_lab_production_building) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

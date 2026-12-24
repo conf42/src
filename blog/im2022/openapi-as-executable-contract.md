@@ -51,3 +51,5 @@ Related talks: [Navendu Pottekkat on SRE best practices for API design](https://
 ## Watch the talk
 
 [Contract Driven Development - Deploying your MicroServices independently without integration testing](https://www.conf42.com/Incident_Management_2022_Hari_Krishnan_contract_driven_development_microservices) at Conf42 Incident Management 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

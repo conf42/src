@@ -61,3 +61,5 @@ In the talk, Roni shows Digma as an IDE plugin that reads OpenTelemetry data and
 ## Watch the talk
 
 [The Observant Developer - OpenTelemetry from code to prod](https://www.conf42.com/DevSecOps_2022_Roni_Dover_observant_developer_opentelemetry_from_code_to_prod) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

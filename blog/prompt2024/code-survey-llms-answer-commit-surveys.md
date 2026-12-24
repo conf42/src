@@ -59,3 +59,5 @@ Kernel and eBPF people curious about their subsystem's history, researchers doin
 ## Watch the talk
 
 [Can LLMs Understand the Linux Kernel? An LLM-Powered Approach to Understanding Large Codebases](https://www.conf42.com/Prompt_Engineering_2024_Yusheng_Zheng_linux_llm_codebases) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

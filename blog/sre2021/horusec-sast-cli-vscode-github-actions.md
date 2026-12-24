@@ -45,3 +45,5 @@ Developers and SREs who want a first, free security gate in their pipeline, and 
 ## Watch the talk
 
 [Keep your code safe during the development path using Opensource tools](https://www.conf42.com/Site_Reliability_Engineering_2021_Filipi_Pires_safe_code_development_path_Opensource_tools) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

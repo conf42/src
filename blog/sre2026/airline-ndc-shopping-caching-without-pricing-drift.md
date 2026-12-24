@@ -53,3 +53,5 @@ Engineers on travel, e-commerce or any dynamic pricing system where reads vastly
 ## Watch the talk
 
 [SRE-Ready NDC Shopping: Caching at Scale Without Pricing Drift](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Mukul_Kumar_Gaur_ready_shopping_caching) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

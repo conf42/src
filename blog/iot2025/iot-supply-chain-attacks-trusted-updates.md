@@ -49,3 +49,5 @@ Security, risk and procurement folks who need a shared vocabulary for IoT supply
 ## Watch the talk
 
 [IoT Supply Chain Security: Defending Connected Device Ecosystems from Cyberattacks](https://www.conf42.com/Internet_of_Things_IoT_2025_Gresshma_Atluri_security_supplychain_defense) at Conf42 Internet of Things (IoT) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Agile teams with no dedicated security engineer, and AppSec people looking for a
 ## Watch the talk
 
 [Iterative Threat Modelling: Enhancing Security in Agile Development](https://www.conf42.com/DevSecOps_2023_Jagdsh_Chand_iterative_threat_modelling_agile_development) at Conf42 DevSecOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

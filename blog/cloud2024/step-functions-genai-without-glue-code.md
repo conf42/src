@@ -53,3 +53,5 @@ Serverless developers adding GenAI features to existing apps, and anyone whose L
 ## Watch the talk
 
 [Build and orchestrate serverless generative AI applications](https://www.conf42.com/Cloud_Native_2024_Mohammed_Fazalullah_build_orchestrate_serverless) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Analysts and engineers new to financial ML who want the vocabulary and the main 
 ## Watch the talk
 
 [AI Meets ML: Transforming Financial Decision Intelligence Through Advanced Neural Networks](https://www.conf42.com/Machine_Learning_2025_Swapna_Anugu_networks_intelligence_financial) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

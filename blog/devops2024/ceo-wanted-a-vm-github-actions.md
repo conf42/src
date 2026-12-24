@@ -53,3 +53,5 @@ Small platform teams, or DevOps engineers who keep getting the same infrastructu
 ## Watch the talk
 
 [GitHub as a Platform Engineering Platform](https://www.conf42.com/DevOps_2024_Leo_Diaz_Longhi_github_platform_engineering) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

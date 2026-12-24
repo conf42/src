@@ -57,3 +57,5 @@ Platform and cloud security engineers running Terraform or OpenTofu across more 
 ## Watch the talk
 
 [Terraform for Secure Multi-Cloud DevSecOps: Automating Scalable Infrastructure as Code](https://www.conf42.com/DevSecOps_2026_Perumalsamy_Ravindran_terraform_multicloud_iac) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

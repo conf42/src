@@ -45,3 +45,5 @@ Cloud and database admins who keep answering inventory, cost and access question
 ## Watch the talk
 
 [Doing more with Cloud API's](https://www.conf42.com/Database_DevOps_2026_Jason_Lester_productivity_teams_efficiency) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

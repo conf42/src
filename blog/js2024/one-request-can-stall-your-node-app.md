@@ -56,3 +56,5 @@ Node.js backend developers who think about SQL injection and XSS but have never 
 ## Watch the talk
 
 [This DoS goes loop-di-loop - preventing DoS attacks in your Node.js application](https://www.conf42.com/JavaScript_2024_Allon_Mureinik_4_dosattacks_nodejs_prevention) at Conf42 JavaScript 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

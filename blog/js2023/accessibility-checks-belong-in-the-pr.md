@@ -47,3 +47,5 @@ Front-end developers who know they should test accessibility and haven't started
 ## Watch the talk
 
 [Automated Web Accessibility testing with playwright.js and axe-core](https://www.conf42.com/JavaScript_2023_Taslan_A_Graham_web_accessibility_testing_playwrightjs_axecore) at Conf42 JavaScript 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Data engineers and platform teams who own pipelines and are tired of learning ab
 ## Watch the talk
 
 [AI-Powered Anomaly Detection in Cloud Data Pipelines: Revolutionizing Data Quality Management](https://www.conf42.com/Machine_Learning_2025_Santosh_Kumar_Sana_pipelines_quality_anomaly) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

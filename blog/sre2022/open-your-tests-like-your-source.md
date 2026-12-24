@@ -47,3 +47,5 @@ Test leads and SDETs, and SREs who rely on test signals they can't see. Readers 
 ## Watch the talk
 
 [Open Testing: What if we open our tests like we open our source?](https://www.conf42.com/Site_Reliability_Engineering_2022_Andrew_Knight_open_testing) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

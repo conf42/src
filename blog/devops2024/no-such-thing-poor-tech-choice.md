@@ -52,3 +52,5 @@ Anyone mid-career wondering whether the last five years on a now-dead stack were
 ## Watch the talk
 
 [Looking Back at a Lifetime of Poor Tech Choices](https://www.conf42.com/DevOps_2024_Leon_Adato_poor_tech_choices) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -58,3 +58,5 @@ Engineers maintaining CloudFormation who want a short, opinionated nudge and a l
 ## Watch the talk
 
 [Go CDK! What this Means for the World of IaC](https://www.conf42.com/Cloud_Native_2022_Roy_Tal_cdk_iac) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

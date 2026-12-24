@@ -49,3 +49,5 @@ Teams that have Prometheus and dashboards but no SLOs yet, and engineers who nee
 ## Watch the talk
 
 [Starting the SLOs Implementation](https://www.conf42.com/Site_Reliability_Engineering_2023_Muhammad_Jihad_starting_slos_implementation) at Conf42 Site Reliability Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

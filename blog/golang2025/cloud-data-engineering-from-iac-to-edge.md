@@ -49,3 +49,5 @@ Engineers and managers new to cloud data platforms who want the whole map in one
 ## Watch the talk
 
 [Optimizing Cloud Data Engineering with Golang: Scaling, Cost Efficiency, and Real-Time Insights](https://www.conf42.com/Golang_2025_Sai_Sravan_Gudipati_data_engineering_insights) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

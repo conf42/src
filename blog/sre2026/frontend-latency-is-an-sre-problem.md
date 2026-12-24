@@ -49,3 +49,5 @@ SREs whose SLOs end at the API gateway, and frontend leads trying to get infrast
 ## Watch the talk
 
 [SRE Driven Frontend Architecture for High Performance and Reliable Web Systems](https://www.conf42.com/Site_Reliability_Engineering_SRE_2026_Murali_Varma_driven_frontend_architecture) at Conf42 Site Reliability Engineering (SRE) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

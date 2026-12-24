@@ -53,3 +53,5 @@ Architects and product leads at subscription companies who need to argue that co
 ## Watch the talk
 
 [Navigating Security in the Subscription Economy: Strategies, Metrics, and Compliance for Sustainable Growth](https://www.conf42.com/DevSecOps_2024_Kiran_Nagubandi_subscription_economy_security) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ SREs who have inherited an SAP estate, and ERP or finance-systems leads who want
 ## Watch the talk
 
 [Ensuring Financial System Reliability: SRE Principles in SAP S/4HANA Implementation](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Pavan_Kumar_Bollineni_ensuring_financial_system) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

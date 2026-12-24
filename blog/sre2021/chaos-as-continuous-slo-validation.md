@@ -54,3 +54,5 @@ Chaos Native provides chaos engineering for cloud native and hybrid services, bu
 ## Watch the talk
 
 [Improving resilience through continuous SLO validation using chaos engineering](https://www.conf42.com/Site_Reliability_Engineering_2021_Uma_Mukkara_continuous_SLO_validation_using_chaos_engineering) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

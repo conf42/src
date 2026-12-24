@@ -53,3 +53,5 @@ Platform and SRE engineers who own autoscaling policies and want the vocabulary 
 ## Watch the talk
 
 [Applying Machine Learning to Performance Optimization in High-Volume Transaction Systems](https://www.conf42.com/Machine_Learning_2026_Vivek_Kumar_responsible_ethics_ai) at Conf42 Machine Learning 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

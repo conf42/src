@@ -45,3 +45,5 @@ Teams weighing serverless for a full-stack JavaScript app who would rather start
 ## Watch the talk
 
 [Webiny - your open-source foundation for building serverless full-stack applications](https://www.conf42.com/Open_Source_Showcase_2020_Sven_Al_Hamad_fastapi_webframework) at Conf42 Open Source Showcase 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

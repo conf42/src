@@ -53,3 +53,5 @@ Platform and MLOps engineers who run or are about to run GPU training on Kuberne
 ## Watch the talk
 
 [Scaling Reinforcement Learning: From Human Feedback to Distributed Intelligence](https://www.conf42.com/JavaScript_2025_Jyotirmoy_Sundi_scaling_reinforcement_learning) at Conf42 JavaScript 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

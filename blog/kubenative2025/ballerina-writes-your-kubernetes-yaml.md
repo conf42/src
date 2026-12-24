@@ -43,3 +43,5 @@ Integration developers who live between APIs and SaaS connectors, and platform t
 ## Watch the talk
 
 [Ballerina Unleashed: Open Source Mastery in Cloud-Native Integration](https://www.conf42.com/Kube_Native_2025_Anupama_Pathirage_ballerina_integration_opensource) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

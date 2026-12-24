@@ -45,3 +45,5 @@ Security leads making the case for shifting checks into the pull request, and te
 ## Watch the talk
 
 [Securing the Software Factory](https://www.conf42.com/DevSecOps_2022_Jon_Peck_securing_software_factory) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

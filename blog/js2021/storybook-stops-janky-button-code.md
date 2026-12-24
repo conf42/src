@@ -51,3 +51,5 @@ Related Conf42 talks:
 ## Watch the talk
 
 [Using Storybook to Maintain Components in Redwood](https://www.conf42.com/JavaScript_2021_Milecia_McGregor_Storybook_Redwood) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

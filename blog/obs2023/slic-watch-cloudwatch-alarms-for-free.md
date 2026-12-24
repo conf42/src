@@ -41,3 +41,5 @@ Teams on Serverless Framework or SAM who have been meaning to set up CloudWatch 
 ## Watch the talk
 
 [Observability and SLIC Watch](https://www.conf42.com/Observability_2023_Diren_Akkoc_slic_watch) at Conf42 Observability 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -47,3 +47,5 @@ Java developers who've never reached for parallel streams or wondered what Loom 
 ## Watch the talk
 
 [The technology behind "The Best Country for observing the Northern Lights”](https://www.conf42.com/Enterprise_Software_2021_Denys_Makogon_technology_the_best_country_for_observing_the_northern_lights) at Conf42 Enterprise Software 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

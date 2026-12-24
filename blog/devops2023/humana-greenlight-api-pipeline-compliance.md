@@ -51,3 +51,5 @@ Platform and DevOps leads in regulated industries who are stuck between auditors
 ## Watch the talk
 
 [Humana DevOps Journey - The Road Less Traveled](https://www.conf42.com/DevOps_2023_Rupesh_Kumar_Andrew_Foster_humana_devops_journey) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

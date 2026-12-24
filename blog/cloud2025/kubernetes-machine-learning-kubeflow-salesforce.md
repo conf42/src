@@ -46,3 +46,5 @@ Data scientists and ML engineers moving onto shared Kubernetes clusters, and pla
 ## Watch the talk
 
 [Machine Learning Meets Kubernetes: Orchestrating AI at Scale: Orchestrating AI at Scale](https://www.conf42.com/Cloud_Native_2025_Prashanth_Lakshmi_Narayana_Chaitanya_Josyula_machine_orchestration_operations) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

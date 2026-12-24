@@ -47,3 +47,5 @@ Product people and creators curious where generative tools might take content fo
 ## Watch the talk
 
 [Generative AI will enable crowdsourced interactivity](https://www.conf42.com/Machine_Learning_2023_Gaurab_Patra_generative_ai_crowdsourced_interactivity) at Conf42 Machine Learning 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

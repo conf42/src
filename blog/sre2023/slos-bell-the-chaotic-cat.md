@@ -53,3 +53,5 @@ Team leads and engineering managers who feel their team is busy but not moving, 
 ## Watch the talk
 
 [Bell the “Chaotic Cat” with SRE](https://www.conf42.com/Site_Reliability_Engineering_2023_Mandeep_Ubhi_bell_chaotic_cat) at Conf42 Site Reliability Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

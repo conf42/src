@@ -45,3 +45,5 @@ Teams designing or cleaning up an AWS observability stack, and architects who ne
 ## Watch the talk
 
 [Function vs. Friction: Designing the Right Observability Stack in AWS Cloud](https://www.conf42.com/Observability_2025_Prudhvi_Raj_Atluri_stack_observability_aws) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Engineers joining a finance data team, or anyone who needs to explain why the wa
 ## Watch the talk
 
 [Python-Powered Data Warehousing: Building High-Performance Financial Analytics at Scale](https://www.conf42.com/Python_2025_Bharath_Gaddam_data_warehousing_scale) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

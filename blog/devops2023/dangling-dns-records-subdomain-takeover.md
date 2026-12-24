@@ -49,3 +49,5 @@ Anyone who owns a DNS zone with more than a handful of records, and platform tea
 ## Watch the talk
 
 [Subdomain hijacking - why DevOps is making us more vulnerable](https://www.conf42.com/DevOps_2023_Simon_Gurney_subdomain_hijacking_vulnerable) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -55,3 +55,5 @@ Teams shipping a conversational interface in a domain where users need to trust 
 ## Watch the talk
 
 [Leveraging Explainable AI for Trustworthy Conversational Interfaces in IoT Ecosystems](https://www.conf42.com/Internet_of_Things_IoT_2024_Shradha_Kohli_ai_interface) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

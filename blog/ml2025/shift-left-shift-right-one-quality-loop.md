@@ -47,3 +47,5 @@ QA leads and engineering managers trying to justify merging test and operations 
 ## Watch the talk
 
 [Convergent Quality Engineering: Integrating Shift-Left and Shift-Right Testing for Enhanced Software Resilience](https://www.conf42.com/Machine_Learning_2025_Jyotheeswara_Reddy_Gottam_shiftright_shiftleft) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

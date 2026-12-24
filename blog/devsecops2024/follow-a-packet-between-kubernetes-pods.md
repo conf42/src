@@ -58,3 +58,5 @@ Developers and DevOps engineers who use Kubernetes daily but treat its network a
 ## Watch the talk
 
 [Kubernetes Networking 101](https://www.conf42.com/DevSecOps_2024_Abdul_Karim_Memon_kubernetes_networking) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Platform and security engineers who already have flow logs and no plan for them,
 ## Watch the talk
 
 [Building a Network Telemetry Platform to Minimize Security Threats](https://www.conf42.com/Platform_Engineering_2024_Siri_Varma_Vegiraju_network_telemetry_security) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -51,3 +51,5 @@ Anyone building trust-and-safety tooling, video or audio ML pipelines, or any cl
 ## Watch the talk
 
 [Fighting Harmful Content with AI: Scalable Moderation for Real-World Safety](https://www.conf42.com/Machine_Learning_2025_Georgina_Tryfou_moderation_scalable_safety) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

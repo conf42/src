@@ -64,3 +64,5 @@ Architects and engineering managers planning an observability platform for a lar
 ## Watch the talk
 
 [Beyond Monitoring: The Rise of Observability Platform](https://www.conf42.com/Observability_2023_Sameer_Paradkar_beyond_monitoring) at Conf42 Observability 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

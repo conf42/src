@@ -49,3 +49,5 @@ DevSecOps and platform security engineers who maintain scanning and policy tooli
 ## Watch the talk
 
 [Rust-Powered Security Pipelines: Building Memory-Safe DevSecOps at Enterprise Scale](https://www.conf42.com/Rustlang_2025_Naresh_Yelkoti_memory_security_cloud) at Conf42 Rustlang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

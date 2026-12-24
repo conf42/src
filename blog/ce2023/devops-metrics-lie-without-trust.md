@@ -47,3 +47,5 @@ Engineering managers starting a DevOps transformation, team leads whose metrics 
 ## Watch the talk
 
 [Trust Driven Development - DevOps transformation in practice](https://www.conf42.com/Chaos_Engineering_2023_Tomasz_Manugiewicz_trust_driven_development_devops_transformation_practice) at Conf42 Chaos Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

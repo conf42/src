@@ -51,3 +51,5 @@ SREs and compliance-minded engineers in payments and other regulated industries,
 ## Watch the talk
 
 [Blockchain-Cloud Integration: Revolutionizing Incident Response in Payment Networks](https://www.conf42.com/Incident_Management_2025_Sai_Krishna_Gurram_blockchain_payments_cloud) at Conf42 Incident Management 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

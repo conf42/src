@@ -47,3 +47,5 @@ Platform and DevOps engineers who want pipelines, legacy systems or business pro
 ## Watch the talk
 
 [Tracing For Everything - RESTifying OpenTelemetry Traces](https://www.conf42.com/Observability_2024_Justin_Scherer_Justin_Snyder_restifying_traces_tracing) at Conf42 Observability 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

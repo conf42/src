@@ -66,3 +66,5 @@ In the talk, Bergam describes Teleport as an open source access plane that provi
 ## Watch the talk
 
 [Trust by verify - how to provide secure access to your team](https://www.conf42.com/Cloud_Native_2022_Nick_Bergam_trust_by_verify_provide_secure_access) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

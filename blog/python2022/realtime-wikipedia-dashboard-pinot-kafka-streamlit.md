@@ -48,3 +48,5 @@ Application developers and data engineers who have a stream and want to see some
 ## Watch the talk
 
 [Building a real-time analytics dashboard with Streamlit, Apache Pinot, and Apache Kafka](https://www.conf42.com/Python_2022_Mark_Needham_realtime_analytics_dashboard_streamlit_apache_pinot_apache_kafka) at Conf42 Python 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

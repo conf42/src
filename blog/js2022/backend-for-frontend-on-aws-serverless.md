@@ -57,3 +57,5 @@ Frontend and full-stack developers who own (or are about to own) the layer betwe
 ## Watch the talk
 
 [Serverless Backend for Frontend on AWS](https://www.conf42.com/JavaScript_2022_Roman_Boiko_serverless_backend_frontend_aws) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

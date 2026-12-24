@@ -57,3 +57,5 @@ Go developers who have just joined a healthcare or other regulated team and need
 ## Watch the talk
 
 [Go Secure: Building Resilient Telemedicine Platforms with Military-Grade Protection](https://www.conf42.com/Golang_2025_Smita_Verma_telemedicine_security_resilience) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

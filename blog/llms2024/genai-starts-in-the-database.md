@@ -55,3 +55,5 @@ Architects and data leads who need to explain to a steering committee why the Ge
 ## Watch the talk
 
 [Unleash the Power of GenAI: Generate Growth and Innovation with Data](https://www.conf42.com/Large_Language_Models_LLMs_2024_Akanksha_Sheoran_growth_Innovation_data) at Conf42 Large Language Models (LLMs) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

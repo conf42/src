@@ -61,3 +61,5 @@ Android developers who have never turned TalkBack on in their own app, and teams
 ## Watch the talk
 
 [Accessibility in Android](https://www.conf42.com/Mobile_2022_Nav_Singh_accessibility__android) at Conf42 Mobile 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

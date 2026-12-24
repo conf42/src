@@ -55,3 +55,5 @@ Product managers, architects and students who want a quick overview of AIoT and 
 ## Watch the talk
 
 [Delving Deep into the Intersection of AI and IoT](https://www.conf42.com/Internet_of_Things_IoT_2023_Susie_Su_ai_revolution_security_workforce) at Conf42 Internet of Things (IoT) 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

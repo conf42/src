@@ -43,3 +43,5 @@ Platform teams running a multi-tenant PaaS, and SRE leads evaluating AI-assisted
 ## Watch the talk
 
 [AI-Powered Observability with LLMs: Accelerating Resilience in Cloud-Native PaaS Architectures](https://www.conf42.com/Kube_Native_2025_Srinivas_Pagadala_Sekar_observability_llms_paas) at Conf42 Kube Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

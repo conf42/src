@@ -43,3 +43,5 @@ React developers who have seen visual builders before and want to know how this 
 ## Watch the talk
 
 [MightyMeld Architecture 101: Crafting the Future of Frontend Development](https://www.conf42.com/Chaos_Engineering_2024_Opemipo_Disu_mightymeld_architecture_frontend) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

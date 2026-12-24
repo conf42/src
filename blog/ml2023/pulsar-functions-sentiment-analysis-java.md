@@ -47,3 +47,5 @@ Java developers who want ML inference in a streaming pipeline without running a 
 ## Watch the talk
 
 [Build ML Enhanced Event Streaming Apps with Java Microservices](https://www.conf42.com/Machine_Learning_2023_David_Kjerrumgaard_event_streaming_apps_java_microservices) at Conf42 Machine Learning 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

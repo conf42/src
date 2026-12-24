@@ -47,3 +47,5 @@ Trust and safety engineers, anyone running abuse detection on a marketplace or s
 ## Watch the talk
 
 [Production MLOps for Spam Detection: Real-Time Multi-Modal AI at Billion-User Scale](https://www.conf42.com/MLOps_2025_Prabhakar_Singh_production_mlops_spam) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

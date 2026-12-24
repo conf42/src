@@ -45,3 +45,5 @@ Engineers new to healthcare who want a map of how DevOps tools line up against h
 ## Watch the talk
 
 [A DevSecOps Approach to Advanced Cloud Integration](https://www.conf42.com/DevSecOps_2024_Praveen_Valaboju_advanced_cloud_integration) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

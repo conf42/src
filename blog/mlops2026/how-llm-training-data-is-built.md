@@ -53,3 +53,5 @@ Engineers and researchers who use pretrained models or Hugging Face datasets and
 ## Watch the talk
 
 [From 173 Billion Documents to Training Data: A Beginner's Tour of LLM Data Processing](https://www.conf42.com/MLOps_2026_Nicolo_Brandizzi_llm_training_documents) at Conf42 MLOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

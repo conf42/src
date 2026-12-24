@@ -47,3 +47,5 @@ Tech leaders and architects in financial services weighing an AI-assisted COBOL 
 ## Watch the talk
 
 [LLM-Powered Banking Modernization: A Human-Centric Approach to Legacy Code Transformation](https://www.conf42.com/Machine_Learning_2025_Sandeep_Gourneni_banking_optimization) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

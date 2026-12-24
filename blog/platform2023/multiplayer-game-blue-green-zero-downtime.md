@@ -53,3 +53,5 @@ Game backend engineers, and anyone shipping to clients they don't control, such 
 ## Watch the talk
 
 [Building a scalable ecosystem for high-loaded multiplayer game](https://www.conf42.com/Platform_Engineering_2023_Dmitrii_Ivashchenko_building_a_scalable_ecosystem_for_highloaded_multiplay) at Conf42 Platform Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

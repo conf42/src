@@ -49,3 +49,5 @@ Python developers who have used ChatGPT but find agent frameworks opaque will ge
 ## Watch the talk
 
 [Implementing Agentic AI Solutions in Python from scratch](https://www.conf42.com/Python_2025_Craig_West_agentic_ai_django) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

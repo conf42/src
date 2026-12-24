@@ -49,3 +49,5 @@ Data engineers who have shipped a schema change and found out from finance. The 
 ## Watch the talk
 
 [Anomaly Detection with Apache Pinot & ThirdEye](https://www.conf42.com/Cloud_Native_2023_Yoav_Nordmann_anomaly_detection_apache_pinot_thirdeye) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

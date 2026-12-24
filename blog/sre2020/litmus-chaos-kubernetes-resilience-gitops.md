@@ -53,3 +53,5 @@ SREs running Kubernetes who want chaos experiments that live in the same Git rep
 ## Watch the talk
 
 [Increasing Kubernetes Resilience for an SRE](https://www.conf42.com/Site_Reliability_Engineering_2020_Uma_Mukkara_kubernetes_resilience_sre) at Conf42 Site Reliability Engineering 2020.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

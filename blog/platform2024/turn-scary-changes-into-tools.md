@@ -58,3 +58,5 @@ Platform teams deciding what to build next. Clark's habit of mining incidents fo
 ## Watch the talk
 
 [Building Developer-Driven Platforms: Automation and UI Excellence](https://www.conf42.com/Platform_Engineering_2024_Elliott_Clark_automation_ui_excellence) at Conf42 Platform Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

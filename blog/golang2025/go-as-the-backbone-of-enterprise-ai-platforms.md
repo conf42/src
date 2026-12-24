@@ -48,3 +48,5 @@ Engineering managers and architects choosing a language for AI platform services
 ## Watch the talk
 
 [Architecting AI-Powered Cloud Platforms in Go: Delivering Enterprise Value](https://www.conf42.com/Golang_2025_Baba_Prasad_Pendyala_cloud_ai_platforms) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

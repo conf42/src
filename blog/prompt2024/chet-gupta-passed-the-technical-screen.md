@@ -53,3 +53,5 @@ Every engineering manager who interviews, and the recruiters they work with. Bri
 ## Watch the talk
 
 [How you can trick your company into hiring ChatGPT](https://www.conf42.com/Prompt_Engineering_2024_Daniel_Pries_chatgpt_hiring_trick) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

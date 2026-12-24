@@ -51,3 +51,5 @@ Front-end developers who use Svelte, Solid or any compiled framework and want to
 ## Watch the talk
 
 [Build your own Svelte](https://www.conf42.com/JavaScript_2022_Li_Hau_Tan_svelte) at Conf42 JavaScript 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -56,3 +56,5 @@ Security engineers who've been asked to "approve Claude Code" for a team, and de
 ## Watch the talk
 
 [Hardening AI Coding Agents with Hooks: Enforcing Least Privilege on Autonomous Developers](https://www.conf42.com/DevSecOps_2026_Karan_Bansal_agents_leastprivilege_hooks) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

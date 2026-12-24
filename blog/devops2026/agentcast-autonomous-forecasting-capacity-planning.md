@@ -45,3 +45,5 @@ Platform and SRE folks who own capacity planning and keep losing arguments with 
 ## Watch the talk
 
 [AgentCast: Autonomous AI-Driven Time Series Forecasting for DevOps at Scale](https://www.conf42.com/DevOps_2026_Premanand_Tiwari_forecasting_time_autonomy) at Conf42 DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

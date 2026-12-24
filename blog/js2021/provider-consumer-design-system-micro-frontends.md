@@ -48,3 +48,5 @@ Frontend architects running, or about to run, micro frontends with a shared comp
 ## Watch the talk
 
 [Design System For Micro-Frontends](https://www.conf42.com/JavaScript_2021_Azizi_Yazit_System_MicroFrontends) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

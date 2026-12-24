@@ -53,3 +53,5 @@ Engineers at telecoms or any transaction-heavy business planning a strangler-sty
 ## Watch the talk
 
 [Go-Powered Telecom BSS: Scaling Enterprise Solutions with Microservices, AI, and Cloud-Native Architecture](https://www.conf42.com/Golang_2025_Bhaskara_Beeraka_telecom_microservices_scaling) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

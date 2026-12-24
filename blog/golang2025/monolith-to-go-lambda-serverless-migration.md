@@ -49,3 +49,5 @@ Teams planning to move a monolith to AWS serverless, especially if Go is on the 
 ## Watch the talk
 
 [Leveraging Golang for Serverless SaaS Migration: Scalability, Cost Efficiency, and Agility on AWS](https://www.conf42.com/Golang_2025_Srikar_Kompella_serverless_migration_aws) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

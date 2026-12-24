@@ -47,3 +47,5 @@ Platform engineers working on IoT, industrial or other safety-critical telemetry
 ## Watch the talk
 
 [Engineering Predictive Platforms: How Digital Twins Are Transforming Aviation Maintenance at Scale](https://www.conf42.com/Platform_Engineering_2025_Divakar_Duraiyan_aviation_twins_predictive) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

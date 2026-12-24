@@ -51,3 +51,5 @@ SAP teams planning a move off SAP GUI-era HR transactions, and IT leads who need
 ## Watch the talk
 
 [Digitalizing SAP HR: Migrating Legacy Systems to a Secure, Fiori-Based, User-Centric Experience](https://www.conf42.com/Incident_Management_2024_Lakshmi_Gogula_22_sap_migrating_legacy) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

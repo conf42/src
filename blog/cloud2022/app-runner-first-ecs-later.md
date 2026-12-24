@@ -53,3 +53,5 @@ Small teams choosing their first AWS container service, and anyone who wants a q
 ## Watch the talk
 
 [Grow Your Company with AWS Container Services](https://www.conf42.com/Cloud_Native_2022_Maish_SaidelKeesing_grow_aws_container_services) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

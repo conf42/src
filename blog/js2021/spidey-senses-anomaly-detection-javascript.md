@@ -53,3 +53,5 @@ Related Conf42 talks:
 ## Watch the talk
 
 [Developing Spidey Senses: Anomaly detection for Javascript apps](https://www.conf42.com/JavaScript_2021_Ron_Lyle_Dagdag_Spidey_Senses_Anomaly_detection) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

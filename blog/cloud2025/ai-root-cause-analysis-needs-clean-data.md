@@ -42,3 +42,5 @@ SREs and platform teams curious about AIOps who want a realistic view of what it
 ## Watch the talk
 
 [AI-Powered Root Cause Analysis: Transforming Problem-Solving with Data-Driven Insights](https://www.conf42.com/Cloud_Native_2025_Nikhil_Ramashasthri_intelligence_diagnostics_troubleshooting) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

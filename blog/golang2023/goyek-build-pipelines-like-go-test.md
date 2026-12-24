@@ -49,3 +49,5 @@ Anyone maintaining a Makefile that has grown into a Bash program, and platform t
 ## Watch the talk
 
 [goyek - using Go for automation](https://www.conf42.com/Golang_2023_Robert_Pajak_goyek_automation) at Conf42 Golang 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

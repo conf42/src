@@ -45,3 +45,5 @@ Engineers and architects new to streaming analytics who want a checklist of the 
 ## Watch the talk
 
 [Empowering Large Language Models with Scalable Cloud Analytics: Driving Enterprise Intelligence](https://www.conf42.com/Large_Language_Models_LLMs_2025_Prithvi_Raju_Rudraraju_cloud_analytics_intelligence) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

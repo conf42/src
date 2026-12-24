@@ -51,3 +51,5 @@ DBAs and security engineers facing a TDE or HSM rollout across a fleet of databa
 ## Watch the talk
 
 [Enhancing Data Protection with HSM Encryption: A Case Study of Securing 50 Oracle Databases](https://www.conf42.com/Golang_2025_Krishna_Anumula_encryption_data_security) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Platform and DevOps teams still rotating CI access keys by hand, and ML engineer
 ## Watch the talk
 
 [Secretless Multi-Cloud Authentication with Workload Identity for DevSecOps Pipelines](https://www.conf42.com/DevSecOps_2026_Venkata_Velavarthipati_workloadidentity_oidc_secretless) at Conf42 DevSecOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

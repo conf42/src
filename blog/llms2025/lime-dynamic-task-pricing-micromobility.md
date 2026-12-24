@@ -43,3 +43,5 @@ Operations and product people running gig-style task marketplaces, whether that'
 ## Watch the talk
 
 [AI-Driven Task Pricing: Reducing Costs in Micromobility Operations](https://www.conf42.com/Large_Language_Models_LLMs_2025_Kaan_Tas_task_pricing_costs) at Conf42 Large Language Models (LLMs) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

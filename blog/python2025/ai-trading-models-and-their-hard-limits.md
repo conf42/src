@@ -52,3 +52,5 @@ Python and data engineers wondering what ML work in trading looks like at the co
 ## Watch the talk
 
 [Algorithmic Trading with Python: AI-Driven Techniques in Financial Markets](https://www.conf42.com/Python_2025_Sunny_Guntuka_trading_algorithmic_python) at Conf42 Python 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

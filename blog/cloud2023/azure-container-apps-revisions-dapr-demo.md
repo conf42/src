@@ -47,3 +47,5 @@ Developers and platform teams on Azure who want containers in production without
 ## Watch the talk
 
 [Azure Container Apps – serverless container apps in action](https://www.conf42.com/Cloud_Native_2023_Bojan_Vrhovnik_azure_serverless_container_apps) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

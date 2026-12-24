@@ -50,3 +50,5 @@ Developers curious about a move into edtech, and anyone mentoring engineers who 
 ## Watch the talk
 
 [The Intersection of Pedagogy and Technology: A Comprehensive Guide to Careers in Educational AI and Digitalization from a DevSecOps Perspective](https://www.conf42.com/DevSecOps_2024_SantoshKumar_Pulijala_pedagogy_technology_ai) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

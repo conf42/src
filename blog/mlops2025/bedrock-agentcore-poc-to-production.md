@@ -51,3 +51,5 @@ Teams on AWS with an agent stuck at PoC, and anyone designing agent infrastructu
 ## Watch the talk
 
 [From PoC to Production: Shipping Enterprise AI Agents with Amazon Bedrock AgentCore](https://www.conf42.com/MLOps_2025_Samuel_Baruffi_poc_bedrock_agentcore) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

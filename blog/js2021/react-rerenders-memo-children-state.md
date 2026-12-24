@@ -50,3 +50,5 @@ React developers who reach for a library or a memo for every problem, and anyone
 ## Watch the talk
 
 [React is Killing your Performance and it's Your Fault](https://www.conf42.com/JavaScript_2021_Assaf_Krintza_React_Performance) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

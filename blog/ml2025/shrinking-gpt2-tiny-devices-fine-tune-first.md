@@ -50,3 +50,5 @@ Engineers deploying language models on edge, offline or embedded hardware, and a
 ## Watch the talk
 
 [Aggressive LLMs Optimization: Making Them Work on Tiny Devices](https://www.conf42.com/Machine_Learning_2025_Max_Navrotsky_Oleksandr_Gordieiev_llms_optimization_devices) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

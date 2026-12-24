@@ -49,3 +49,5 @@ Go developers who have not added staticcheck to CI yet (there is a GitHub Action
 ## Watch the talk
 
 [How Static Code Analysis Prevents You From Waking Up at 3AM With Production on Fire](https://www.conf42.com/Site_Reliability_Engineering_2022_Xe_Iaso_static_code_analysis) at Conf42 Site Reliability Engineering 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

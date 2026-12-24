@@ -49,3 +49,5 @@ Payment and fintech engineers who want a structured map of where quantum might m
 ## Watch the talk
 
 [From Milliseconds to Microseconds: How Quantum Computing Could Transform Real-Time Payments](https://www.conf42.com/Quantum_Computing_2025_Nikhil_Kassetty_quantum_payments_latency) at Conf42 Quantum Computing 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

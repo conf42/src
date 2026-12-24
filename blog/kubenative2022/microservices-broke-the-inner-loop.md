@@ -63,3 +63,5 @@ Okteto builds cloud development environments for Kubernetes applications, the ap
 ## Watch the talk
 
 [Did We Actually Make Developers Happy by Shifting to Microservices?](https://www.conf42.com/Kube_Native_2022_Arsh_Sharma_shifting_microservices) at Conf42 Kube Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

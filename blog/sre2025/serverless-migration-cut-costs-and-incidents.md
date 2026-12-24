@@ -49,3 +49,5 @@ Teams planning a move from VMs or containers to AWS serverless who want the orde
 ## Watch the talk
 
 [From Complexity to Clarity: Our Serverless Journey That Slashed Costs While Boosting Developer Velocity](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Tarun_Kumar_Chatterjee_complexity_clarity_our) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

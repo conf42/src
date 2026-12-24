@@ -49,3 +49,5 @@ Platform teams running Cluster API or a fleet of managed clusters who are tired 
 ## Watch the talk
 
 [Manage Kubernetes addons for multiple cluster using runtime state](https://www.conf42.com/DevOps_2023_Gianluca_Mardente_kubernetes_addons_multiple_cluster_runtime_state) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

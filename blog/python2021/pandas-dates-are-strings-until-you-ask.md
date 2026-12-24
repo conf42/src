@@ -55,3 +55,5 @@ Analysts and engineers who already use pandas for numbers and text but convert d
 ## Watch the talk
 
 [Working with dates and times in Pandas](https://www.conf42.com/Python_2021_Reuven_M_Lerner_dates_times_pandas) at Conf42 Python 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

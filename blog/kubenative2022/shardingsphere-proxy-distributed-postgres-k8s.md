@@ -51,3 +51,5 @@ Engineers with a monolithic MySQL or PostgreSQL that is outgrowing one primary, 
 ## Watch the talk
 
 [Online OLTP computing and traffic governance as a service for true digital transformation](https://www.conf42.com/Kube_Native_2022_Trista_Pan_oltp_computing_traffic_governance_aas) at Conf42 Kube Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

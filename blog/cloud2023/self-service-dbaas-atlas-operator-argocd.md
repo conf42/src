@@ -49,3 +49,5 @@ Platform engineers designing the data layer of an IDP, and anyone weighing how m
 ## Watch the talk
 
 [Building a self service DBaaS for your Internal Developer Platform](https://www.conf42.com/Cloud_Native_2023_George_Hantzaras_Dan_Mckean_self_service_dbaas_internal_developer_platform) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

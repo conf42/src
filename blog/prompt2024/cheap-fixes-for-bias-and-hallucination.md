@@ -51,3 +51,5 @@ Engineers and product people who need a grounded explanation of where bias and h
 ## Watch the talk
 
 [Ethical AI Through Prompt Engineering: Mitigating Bias and Reducing Hallucinations in Conversational Systems](https://www.conf42.com/Prompt_Engineering_2024_Parvin_Gasimzade_ethical_ai_bias) at Conf42 Prompt Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

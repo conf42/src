@@ -54,3 +54,5 @@ Engineers who suspect their incident problems are mostly people problems, introv
 ## Watch the talk
 
 [A River Runs Through It: What I Learned About DevOps Ecologies from Standing in Cold Water](https://www.conf42.com/DevOps_2024_Brian_Walter_river_runs_through_it) at Conf42 DevOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -53,3 +53,5 @@ Frontend leads who own production apps and want a cheap, concrete way to make th
 ## Watch the talk
 
 [Observability Passport: Navigating the What, Where, and When of Your Frontend App](https://www.conf42.com/Observability_2025_Vadim_Tsaregorodtsev_passport_frontend_navigating) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

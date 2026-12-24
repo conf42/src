@@ -51,3 +51,5 @@ Computational chemists curious about quantum hardware, and quantum developers wh
 ## Watch the talk
 
 [Introducing QC2: A Modular Open-Source Software for Quantum Chemistry with Quantum Computers](https://www.conf42.com/Quantum_Computing_2024_Carlos_Murilo_Romero_Rocha_quantum_chemistry_software) at Conf42 Quantum Computing 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

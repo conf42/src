@@ -46,3 +46,5 @@ Engineers moving from serving models to training them, platform teams buying GPU
 ## Watch the talk
 
 [Evolving Architectures in Distributed Deep Learning: From Parameter Servers to ZeRO Systems](https://www.conf42.com/Golang_2025_Aditya_Singh_deep_learning_systems) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

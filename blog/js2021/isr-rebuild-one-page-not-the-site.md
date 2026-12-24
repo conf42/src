@@ -57,3 +57,5 @@ Storyblok is the headless CMS used in the demo, with a real-time visual editor t
 ## Watch the talk
 
 [Incremental Static Regeneration: Static sites on steroids](https://www.conf42.com/JavaScript_2021_Facundo_Giuliani_Incremental_Static_Regeneration) at Conf42 JavaScript 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

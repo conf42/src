@@ -59,3 +59,5 @@ Mobile developers building companion apps, firmware engineers tired of irreprodu
 ## Watch the talk
 
 [Unveiling the Vital Link between IoT and Mobile: The Power of Telemetry](https://www.conf42.com/Internet_of_Things_IoT_2024_Matteo_Crippa_mobile_telemetry) at Conf42 Internet of Things (IoT) 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

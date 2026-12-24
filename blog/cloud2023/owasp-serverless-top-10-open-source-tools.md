@@ -56,3 +56,5 @@ Teams running Lambda-style workloads who want a starter security checklist with 
 ## Watch the talk
 
 [Defending Your Cloud Native Apps Against the Serverless Top 10](https://www.conf42.com/Cloud_Native_2023_Shlomi_Kushchi_defending_apps_serverless_top_10) at Conf42 Cloud Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

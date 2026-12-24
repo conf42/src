@@ -52,3 +52,5 @@ Teams on Azure DevOps or GitHub who want a tour of what is already in the box be
 ## Watch the talk
 
 [DevSecOps as an approach to building and deploying secure applications by “shifting left”](https://www.conf42.com/DevSecOps_2024_Peter_De_Tender_devsecops_applications_shifting) at Conf42 DevSecOps 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

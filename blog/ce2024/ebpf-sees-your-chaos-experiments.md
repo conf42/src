@@ -48,3 +48,5 @@ Platform engineers and SREs running chaos on Kubernetes who want better proof of
 ## Watch the talk
 
 [Chaos Engineering in the Fast Lane: Accelerating Resilience with AI and eBPF](https://www.conf42.com/Chaos_Engineering_2024_Francesco_Sbaraglia_Michele_Dodic_accelerating_resilience_ebpf) at Conf42 Chaos Engineering 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

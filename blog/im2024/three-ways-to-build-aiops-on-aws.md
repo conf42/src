@@ -51,3 +51,5 @@ SREs and platform teams running on AWS who need to choose between built-in, mana
 ## Watch the talk
 
 [AIOps in AWS: Choosing the Best Approach for Predictive Maintenance](https://www.conf42.com/Incident_Management_2024_Indika_Wimalasuriya_17_aiops_aws_maintenance) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

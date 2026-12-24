@@ -49,3 +49,5 @@ Analysts and domain experts who code a bit and want a disciplined way to use Cha
 ## Watch the talk
 
 [Using AI & Python to Prototype Financial Analysis Solutions](https://www.conf42.com/Incident_Management_2024_Arsalan_Sheikh_7_ai_python_financial) at Conf42 Incident Management 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

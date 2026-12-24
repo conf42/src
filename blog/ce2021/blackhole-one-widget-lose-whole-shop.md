@@ -58,3 +58,5 @@ All three attacks run from Gremlin's chaos engineering platform, targeting Kuber
 ## Watch the talk
 
 [Chaos Engineering: When The Network Breaks](https://www.conf42.com/Chaos_Engineering_2021_Tammy_Bryant_Butow_breaking_network) at Conf42 Chaos Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

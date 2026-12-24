@@ -49,3 +49,5 @@ Engineers building or inheriting an internal ML serving platform on Kubernetes, 
 ## Watch the talk
 
 [Building Developer-Centric ML Inference Platforms: From Kubernetes Orchestration to Production Excellence](https://www.conf42.com/Platform_Engineering_2025_Gangadharan_Venkataraman_inference_orchestration_kubernetes) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

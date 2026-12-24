@@ -45,3 +45,5 @@ Engineers building data platforms for pharma or biotech, and data scientists mov
 ## Watch the talk
 
 [AI-Powered Clinical Trials: Transforming Statistical Programming for Speed, Compliance, and Precision](https://www.conf42.com/Cloud_Native_2025_Vamsi_Upputuri_biotech_analysis_compliance) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

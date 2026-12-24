@@ -47,3 +47,5 @@ Software and platform engineers who want a quick orientation on AI cluster netwo
 ## Watch the talk
 
 [Scaling Prompt Engineering: How Ultra Ethernet and UALink Accelerate Token-to-Token Performance](https://www.conf42.com/Prompt_Engineering_2025_Rajesh_Arsid_ethernet_performance_scaling) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

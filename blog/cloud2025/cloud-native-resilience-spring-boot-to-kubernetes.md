@@ -42,3 +42,5 @@ Developers moving from writing services to owning them in production, and teams 
 ## Watch the talk
 
 [Cloud Native Resilience: Building Scalable and Fault-Tolerant Systems](https://www.conf42.com/Cloud_Native_2025_Praful_Konduru_resilience_scalability_faulttolerance) at Conf42 Cloud Native 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

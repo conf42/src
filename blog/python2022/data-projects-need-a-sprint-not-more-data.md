@@ -64,3 +64,5 @@ Twimbit, where Aman Sharma is co-founder and CTO, is a platform for creating and
 ## Watch the talk
 
 [Data data everywhere, No time to think 🤔](https://www.conf42.com/Python_2022_Aman_Sharma_data_everywhere) at Conf42 Python 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -52,3 +52,5 @@ Engineers new to OpenTelemetry, and leads who need a structured overview to onbo
 ## Watch the talk
 
 [Observability: Seeing Through the Chaos of Modern Systems](https://www.conf42.com/Observability_2025_Naga_Murali_Krishna_Koneru_chaos_modern_systems) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

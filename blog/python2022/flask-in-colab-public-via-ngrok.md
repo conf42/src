@@ -43,3 +43,5 @@ Students, data people who live in notebooks and want to show a quick HTML front 
 ## Watch the talk
 
 [Building Python Flask API in google colab](https://www.conf42.com/Python_2022_Shweta_Mishra_python_flask_api_google_colab) at Conf42 Python 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

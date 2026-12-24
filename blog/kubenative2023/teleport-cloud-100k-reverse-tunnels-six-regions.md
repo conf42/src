@@ -57,3 +57,5 @@ The open source pieces Stephen pointed to: Sync Controller at [github.com/gravit
 ## Watch the talk
 
 [Scaling Multi-cluster Kubernetes at Teleport Cloud](https://www.conf42.com/Kube_Native_2023_Stephen_Levine_scaling_multi_cluster) at Conf42 Kube Native 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

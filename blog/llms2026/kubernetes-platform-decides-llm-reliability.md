@@ -55,3 +55,5 @@ Platform and infrastructure engineers running or about to run model serving on t
 ## Watch the talk
 
 [Building Reliable Infrastructure for LLM Workloads on Kubernetes](https://www.conf42.com/Large_Language_Models_LLMs_2026_Sergey_Speranskiy_kubernetes_infrastructure_llms) at Conf42 Large Language Models (LLMs) 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

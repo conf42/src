@@ -54,3 +54,5 @@ Platform and observability engineers running a metrics store that serves both in
 ## Watch the talk
 
 [Streaming Aggregation on Cloud Scale Telemetry](https://www.conf42.com/Chaos_Engineering_2023_Shay_Lin_streaming_aggregation_cloud_scale_telemetry) at Conf42 Chaos Engineering 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

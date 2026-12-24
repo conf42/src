@@ -49,3 +49,5 @@ Related Conf42 talks: [Leonid Yankulin on structured logging in Google Cloud](ht
 ## Watch the talk
 
 [It’s a log eat log world. Crucial Log Management Skills for DevSecOps](https://www.conf42.com/DevSecOps_2022_Arfan_Sharif_log_eat_log_world_crucial_log_management_skills) at Conf42 DevSecOps 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

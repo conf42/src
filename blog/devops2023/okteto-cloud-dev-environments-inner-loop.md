@@ -49,3 +49,5 @@ Platform and DevOps engineers tired of helping developers fight their local clus
 ## Watch the talk
 
 [Making DevOps Friendlier for Developers](https://www.conf42.com/DevOps_2023_Arsh_Sharma_devops_friendlier_for_developers) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

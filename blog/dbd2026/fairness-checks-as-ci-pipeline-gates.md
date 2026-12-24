@@ -60,3 +60,5 @@ MLOps and data platform engineers in regulated domains who need a vocabulary for
 ## Watch the talk
 
 [Ethical DevOps for AI Data Pipelines: 286% Deployment Efficiency Gains](https://www.conf42.com/Database_DevOps_2026_Dharmendra_Ahuja_monitoring_analytics_platform) at Conf42 Database DevOps 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

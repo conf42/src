@@ -47,3 +47,5 @@ Engineers and product people building public-sector or compliance platforms, and
 ## Watch the talk
 
 [Leveraging Digital Innovation for Environmental Compliance: A Path to Sustainability & Excellence](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Sneha_Kalagarla_leveraging_digital_innovation) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

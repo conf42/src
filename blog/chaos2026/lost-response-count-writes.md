@@ -42,3 +42,5 @@ Pick one critical write path, fill in the matrix, drop one reply somewhere safe,
 ## Watch the talk
 
 [Inject a Lost Response, Then Count the Writes](https://www.conf42.com/Chaos_Engineering_2026_Hanif_Karimi_response_writes_inject) at Conf42 Chaos Engineering 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

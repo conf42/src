@@ -46,3 +46,5 @@ Go developers who write backends and dread the frontend, teams building internal
 ## Watch the talk
 
 [Turbocharged Golang: Revolutionizing Full Stack Development with Hotwire](https://www.conf42.com/Golang_2025_Chidambaram_Ganapathy_Sundaram_Utsav_Gupta_fullstack_development_hotwire) at Conf42 Golang 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

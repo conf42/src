@@ -51,3 +51,5 @@ Java developers weighing Kotlin, Groovy users wondering what Kotlin does differe
 ## Watch the talk
 
 [Effective Java with Groovy & Kotlin - How Languages Influence Adoption of Good Practices](https://www.conf42.com/Enterprise_Software_2021_Naresha_K_groovy_kotlin_good_practices) at Conf42 Enterprise Software 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

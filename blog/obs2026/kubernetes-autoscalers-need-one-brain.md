@@ -51,3 +51,5 @@ Platform and SRE engineers who own cluster spend and have seen HPA and VPA thras
 ## Watch the talk
 
 [Kubernetes Scaling for Savings and Stability:  Beyond HPA and VPA](https://www.conf42.com/Observability_2026_Joshua_Fox_kubernetes_autoscaling_reliability) at Conf42 Observability 2026.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -46,3 +46,5 @@ Platform leads deciding where to start with AI and wanting a sensible order of o
 ## Watch the talk
 
 [AI-Driven Platform Engineering: Transforming Developer Experience Through Intelligent Infrastructure Automation](https://www.conf42.com/Platform_Engineering_2025_Manoj_Kumar_Vunnava_transforming_intelligent_experience) at Conf42 Platform Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Enterprise architects and ERP owners being asked about agents, and IT leaders wh
 ## Watch the talk
 
 [Orchestrating Enterprise Intelligence: Designing Multi-Agent AI for ERP and Hybrid IT Systems](https://www.conf42.com/Prompt_Engineering_2025_Kasee_Palaniappan_enterprise_erp_intelligence) at Conf42 Prompt Engineering 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

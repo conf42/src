@@ -47,3 +47,5 @@ Developers thinking about moonlighting or going independent, and anyone who has 
 ## Watch the talk
 
 [Consulting for Introverted Developers](https://www.conf42.com/Python_2023_Matt_Harrison_consulting_introverted_developers) at Conf42 Python 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

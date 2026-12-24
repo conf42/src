@@ -46,3 +46,5 @@ Teams living with a staging queue who want the argument for moving off it, and p
 ## Watch the talk
 
 [Ephemeral Environments 101](https://www.conf42.com/Cloud_Native_2024_Natalie_Lunbeck_ephemeral_environments) at Conf42 Cloud Native 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

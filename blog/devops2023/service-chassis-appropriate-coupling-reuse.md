@@ -70,3 +70,5 @@ SPS Commerce runs a retail network that connects retailers, suppliers and logist
 ## Watch the talk
 
 [Compelling Code Reuse in the Enterprise](https://www.conf42.com/DevOps_2023_Travis_Gosselin_compelling_codecreuse_enterprise) at Conf42 DevOps 2023.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

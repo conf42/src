@@ -53,3 +53,5 @@ Platform engineers comparing ingress controllers, and teams with multiple cluste
 ## Watch the talk
 
 [Simpler and more flexible Kubernetes Ingress: Apache APISIX Ingress](https://www.conf42.com/Cloud_Native_2022_Wei_Jin_apache_apisix_ingress) at Conf42 Cloud Native 2022.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

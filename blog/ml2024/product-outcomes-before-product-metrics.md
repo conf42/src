@@ -55,3 +55,5 @@ Product managers who feel buried in dashboards, and engineers who want to unders
 ## Watch the talk
 
 [A data-driven approach to Product Discovery](https://www.conf42.com/Machine_Learning_2024_Quoc_Cuong_Nguyen_datadriven_product_discovery) at Conf42 Machine Learning 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

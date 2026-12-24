@@ -66,3 +66,5 @@ Logz.io runs an observability platform for logs, metrics and traces, built on op
 ## Watch the talk
 
 [Investigating Performance Issues In Microservices Arch. With Distributed Tracing](https://www.conf42.com/Site_Reliability_Engineering_2021_Dotan_Horovits_performance_issues_Microservices_Arch_Distributed_T) at Conf42 Site Reliability Engineering 2021.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

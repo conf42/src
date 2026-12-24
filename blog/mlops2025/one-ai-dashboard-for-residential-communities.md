@@ -43,3 +43,5 @@ Product engineers and ML practitioners looking at consumer or proptech applicati
 ## Watch the talk
 
 [Transforming Residential Communities Through AI-Driven Unified Engagement](https://www.conf42.com/MLOps_2025_Sheela_Kakanur_Shivayogi_mlops_mission_critical) at Conf42 MLOps 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

@@ -49,3 +49,5 @@ Go teams choosing a security scanner, or living with one whose findings nobody r
 ## Watch the talk
 
 [Bridging the Security Tool Gap for Go](https://www.conf42.com/Golang_2024_Munawar_Hafiz_bridging_security_tool) at Conf42 Golang 2024.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

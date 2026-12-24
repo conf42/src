@@ -56,3 +56,5 @@ Platform engineers starting to host GPU workloads, and anyone who needs a vocabu
 ## Watch the talk
 
 [Resource Management Innovation for AI Workloads in Cloud Computing: Challenges & Future](https://www.conf42.com/Machine_Learning_2025_Shreya_Gupta_innovation_challenges_workloads) at Conf42 Machine Learning 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

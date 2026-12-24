@@ -52,3 +52,5 @@ Anyone running Kafka in production who has a Grafana dashboard full of panels an
 ## Watch the talk
 
 [Observability-First Kafka: Engineering Visibility at Scale](https://www.conf42.com/Observability_2025_Abhishek_Walia_kafka_visibility_scale) at Conf42 Observability 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com

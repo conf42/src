@@ -54,3 +54,5 @@ Teams early in their cloud-native reliability journey and managers who need a fi
 ## Watch the talk
 
 [Cloud-Native Reliability Strategies: Best Practices for Ensuring Uptime and Performance in Cloud-Based Environments](https://www.conf42.com/Site_Reliability_Engineering_SRE_2025_Viralkumar_Ahire_cloud_native_reliability) at Conf42 Site Reliability Engineering (SRE) 2025.
+
+Written with AI from the talk. Something wrong? Tell us: mark@conf42.com
