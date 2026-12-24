@@ -59,6 +59,9 @@ def is_visible_status(status):
 # at /<key>.txt to prove the site owns the pings. The morning cron run pings the posts that went live / changed today.
 INDEXNOW_KEY = "fcd04983393834bd2826cd6a2f8503d1"
 INDEXNOW_LIST = "./_indexnow.json"
+# under every post written from a talk (talk and sponsored posts; Marek 2026-12-24): the page, its .md twin, the feed
+AI_NOTE = "Written with AI from the talk."
+AI_NOTE_CONTACT = "mark@conf42.com"   # the address the site already gives (about, privacy policy)
 
 
 # the one Conf42 entity every page's JSON-LD points at (@id), so engines tie talks, posts and events to the same brand
@@ -610,6 +613,7 @@ def load_posts(context, base_folder, today=None, path=BLOG_CSV):
         except (ValueError, OverflowError):
             updated = published
         post["linked"] = linked
+        post["ai_note"] = AI_NOTE if linked.get("talk") else ""
         post["conf_pill"], post["card_title"] = _card_title(post, linked)
         post["Date"] = datetime.datetime.combine(date, datetime.time())
         post["published"] = published
@@ -684,6 +688,8 @@ def write_feed(posts, base_folder, now):
            '<author><name>Conf42</name><uri>%s</uri></author>' % SITE]
     for p in items:
         html = markdown.markdown(p["Body"], extensions=["extra"])
+        if p.get("ai_note"):
+            html += '\n<p>%s Something wrong? <a href="mailto:%s">Tell us</a>.</p>' % (p["ai_note"], AI_NOTE_CONTACT)
         out += ['<entry>',
                 '<title>%s</title>' % escape(p["Title"]),
                 '<link href="%s"/>' % escape(p["canonical"]),
@@ -946,6 +952,8 @@ def write_markdown(context, posts, base_folder):
         if talk and event and talk.get("short_url"):
             out += ["", "## Watch the talk", "", "[%s](%s%s) at Conf42 %s %s." % (talk.get("Title"), SITE, talk["short_url"].replace(".html", ""),
                                                                          event.get("name"), event.get("year"))]
+        if p.get("ai_note"):
+            out += ["", "%s Something wrong? Tell us: %s" % (p["ai_note"], AI_NOTE_CONTACT)]
         os.makedirs(os.path.dirname(os.path.join(base_folder, p["path"])), exist_ok=True)
         with open(os.path.join(base_folder, p["path"] + ".md"), "w", encoding="utf-8") as f:
             f.write("\n".join(out) + "\n")
