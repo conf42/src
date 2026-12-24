@@ -217,6 +217,10 @@ for subpage in context["sponsor_subpages"]:
         template = env.get_template("sponsor_subpage.html")
         f.write(template.render(sponsor=subpage, secret_mode=True, meta={"title": "%s at Conf42: %s" % (subpage.get("Sponsor"), subpage.get("Title") or ""),
                                                                            "description": subpage.get("Title") or ""}, **context))
+for _gone, _event in (context.get("gone_subpages") or {}).items():  # a row that comes back to the sheet wins
+    if _gone not in context.get("sponsor_subpages_by_id", {}):
+        with open(BASE_FOLDER + "/" + _gone + ".html", "w") as f:
+            f.write(redirect_page(get_canonical_url(_event)))
 
 
 print(DIVIDER)
