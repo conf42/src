@@ -140,6 +140,18 @@ def canon_ref(ref, aliases):
     return "%s:%s%s%s" % (kind, aliases.get(short_url, short_url), slash, tail)
 
 
+def written_refs(rows, aliases):
+    """The Refs that already have a post. A sponsored post also counts as its talk's post: a company that left the sponsors
+    sheet (Marek 2026-12-24: the closed ones are deleted) or was renamed there no longer matches its talk, which then comes
+    back as a plain "talk:" Ref - without this the same talk would get a second post."""
+    have = {canon_ref(r.get("Ref"), aliases) for r in rows if (r.get("Ref") or "").strip()}
+    for ref in [h for h in have if h.startswith("sponsor:")]:
+        parts = ref.partition(":")[2].split("/", 2)   # sponsor:<event>/<sponsor id>/<Name1>
+        if len(parts) == 3:
+            have.add("talk:%s/%s" % (parts[0], parts[2]))
+    return have
+
+
 # ---------------------------------------------------------------- sister events
 
 def sister_events():
@@ -458,7 +470,7 @@ def plan(args):
     ctx = load_context()
     rows = read_blog_rows()
     aliases = ref_aliases(ctx["events"])
-    have = {canon_ref(r.get("Ref"), aliases) for r in rows if (r.get("Ref") or "").strip()}
+    have = written_refs(rows, aliases)
     want = wanted_posts(ctx, sisters, since, today)
 
     missing, waiting = [], collections.Counter()

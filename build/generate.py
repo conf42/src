@@ -173,11 +173,32 @@ except Exception as e:
 
 # Retired sponsors (Marek 2026-12-13): a "status" of "retired" in the sheet's sponsors tab (closed, rebranded or no
 # longer relevant) keeps the company off the home page, /sponsor and /sponsorship; past event pages keep its logo and
-# link (sponsors_by_id stays complete).
+# link (sponsors_by_id stays complete). A company that is really gone gets its row deleted instead, see below.
 RETIRED_SPONSORS = {s.get("id") for s in context.get("sponsors") or [] if (s.get("status") or "").strip().lower() == "retired"}
 context["sponsors_active"] = [s for s in context.get("sponsors") or [] if s.get("id") not in RETIRED_SPONSORS]
 context["featured_sponsors"] = [sid for sid in context.get("featured_sponsors") or [] if sid not in RETIRED_SPONSORS]
 print("Retired sponsors (hidden on home, /sponsor, /sponsorship): %d" % len(RETIRED_SPONSORS))
+
+# Deleted sponsors (Marek 2026-12-24: "we don't want to be the graveyard of logos"): a row deleted from the sheet's
+# sponsors tab (site gone, sold, renamed into another company) takes the logo off the past event pages too, so one
+# deleted row clears the whole site. metadata.yml keeps who sponsored what, and event["sponsors"] stays whole: blog posts
+# about a sponsor's talk are tied to it (Resolver in build/blog.py). The event page reads event["sponsors_shown"].
+_known = set(context.get("sponsors_by_id") or {})
+_left_off = {}
+for event in context.get("events"):
+    shown = {}
+    for level, ids in (event.get("sponsors") or {}).items():
+        kept = [sid for sid in ids or [] if sid in _known or not _known]  # sheet not read: show everything
+        if kept:
+            shown[level] = kept
+        for sid in set(ids or []) - set(kept):
+            _left_off.setdefault(sid, []).append(event)
+    event["sponsors_shown"] = shown
+print("Sponsors with no row in the sheet, left off the event pages: %d %s" % (len(_left_off), sorted(_left_off)))
+for sid, evs in sorted(_left_off.items()):
+    for event in evs:
+        if not event.get("cfp_closed"):  # an upcoming event: a typo, or a row deleted by mistake
+            print("CHECK: upcoming event %s names the sponsor '%s', which has no row in the sponsors tab" % (event.get("name"), sid))
 
 try:
     sponsor_subpages = sorted(read_csv("./_db/subpages.csv"), key=lambda x: x.get("Sponsor"))
