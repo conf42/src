@@ -1,7 +1,6 @@
 {# Home page "Sponsor" section (Marek 2026-12-13): works exactly like the #sponsor section of the SREday / LLMday /
-   PLATFORMday home pages - sponsor logos rolling in a white pill, an "Email us" button that opens the lead form (it
-   opens by itself when the visitor arrives through the menu's "Sponsor" or #sponsor), "or schedule a call below", the
-   Calendly calendar (button instead on phones). There is no /sponsor page (it redirects here). The form never asks
+   PLATFORMday home pages - sponsor logos rolling in a white pill, then the lead form, which also books the call
+   (_meeting.html); Calendly's calendar shows only when that is not answering. There is no /sponsor page (it redirects here). The form never asks
    which conference: it always sends Conf42, and the section names no sister brand. Same backend as the in-person
    brands (lead_form_url in metadata.yml, llmday/_build/lead-form.gs, brand "conf42"). Styles: "Sponsor section" block
    in assets/css/various.css. Included by index.html; the old "Meet our sponsors" logo section is gone (Marek 2026-12-13).
@@ -25,17 +24,11 @@
           </div>
         </div>
 
-        {# "Email us": the lead form of the in-person brands behind a pill button, conference fixed to Conf42 #}
-        <div class="text-center mt-6">
-          <button class="c42-lead-toggle" id="lead-toggle" type="button" aria-expanded="false" aria-controls="lead-panel">
-            Email us
-            <svg class="c42-lead-chevron" aria-hidden="true" width="17" height="10" viewBox="0 0 14 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1,1 7,7 13,1"/></svg>
-          </button>
-        </div>
-        <div class="c42-lead-panel" id="lead-panel">
+        {# the lead form of the in-person brands, conference fixed to Conf42; always there, no button (Marek 2026-12-26) #}
+        <div class="c42-lead-wrap mt-6" id="lead-panel">
           <div class="row justify-content-center">
             <div class="col-12 col-md-10 col-lg-8">
-              <div class="card c42-lead mt-5">
+              <div class="card c42-lead">
                 <div class="card-body">
                 <form id="lead-form" novalidate>
                   <h3 class="h3 mb-1">Let's talk!</h3>
@@ -66,6 +59,7 @@
                   </div>
                   {# honeypot: real people never see or fill this #}
                   <div class="c42-hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+                  {% include '_meeting.html' %}
                   <div class="d-flex flex-wrap align-items-center mt-2">
                     <button type="submit" class="btn btn-primary lift me-4" id="lead-submit">Send</button>
                     <span class="c42-agree text-muted small">By sending, you agree to share the information above with the organizer.</span>
@@ -79,6 +73,9 @@
           </div>
         </div>
 
+        {# Calendly is the stand-in since 2026-12-26: the form books the call itself (_meeting.html, on the sreday.com
+           calendar, through Snoop); this appears only when that is not answering #}
+        <div id="call-standin" hidden>
         <p class="lead text-white text-center mt-6 mb-5" id="book">or schedule a call below</p>
         <div class="row justify-content-center">
           <div class="col-12 col-lg-10 text-center">
@@ -95,16 +92,21 @@
             </p>
             <script>
               // sales first: the booking iframe goes in while the page is still parsing, never lazy (tablet and up)
-              if (window.matchMedia('(min-width: 768px)').matches) {
+              function callStandin() {
+                document.getElementById('call-standin').hidden = false;
+                if (!window.matchMedia('(min-width: 768px)').matches) return;
                 var calF = document.createElement('iframe');
                 calF.src = '{{ calendly_url }}?embed_domain=' + encodeURIComponent(location.host) + '&embed_type=Inline';
                 calF.title = 'Select a Date & Time - Calendly'; calF.loading = 'eager';
                 calF.style.cssText = 'width:100%;height:100%;border:0;';
                 document.getElementById('calendly-inline').appendChild(calF);
               }
+              if (window.meetOff) callStandin(); else document.addEventListener('meet:off', callStandin, { once: true });
             </script>
           </div>
         </div>
+        </div>
+        <noscript><p class="text-center mt-5"><a class="text-white-75" href="{{ calendly_url }}">Schedule a call</a></p></noscript>
       </div>
     </section>
 
@@ -127,23 +129,6 @@
       // lead form: same payload as the in-person brands' form (llmday/_build/lead-form.gs), conference fixed to Conf42
       var URL_ = "{{ lead_form_url | default('') }}", MAILTO = "mailto:mark@conf42.com";
       var form = document.getElementById('lead-form');
-      // "Email us" opens and closes the form panel; arriving through the menu's "Sponsor" or #sponsor opens it
-      var toggle = document.getElementById('lead-toggle'), panel = document.getElementById('lead-panel');
-      function fit() { if (toggle.classList.contains('open')) panel.style.maxHeight = panel.scrollHeight + 'px'; }
-      function flip() {
-        var open = toggle.classList.toggle('open');
-        panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0';
-        toggle.setAttribute('aria-expanded', String(open));
-        if (open) setTimeout(function () { form.elements.name.focus({ preventScroll: true }); }, 600);
-      }
-      function openPanel() { if (!toggle.classList.contains('open')) flip(); }
-      toggle.addEventListener('click', flip);
-      window.addEventListener('resize', fit);
-      if (location.hash === '#sponsor') document.addEventListener('DOMContentLoaded', openPanel);
-      window.addEventListener('hashchange', function () { if (location.hash === '#sponsor') openPanel(); });
-      document.querySelectorAll('a[href$="#sponsor"]').forEach(function (a) {
-        a.addEventListener('click', function () { setTimeout(openPanel, 0); });
-      });
       function collect() {
         var fd = new FormData(form);
         return { name: (fd.get('name') || '').trim(), email: (fd.get('email') || '').trim(), company: (fd.get('company') || '').trim(),
@@ -171,7 +156,6 @@
           if (bad && !firstBad) firstBad = group.querySelector('input');
         });
         if (firstBad) firstBad.focus({ preventScroll: true });
-        fit();
         return !firstBad;
       }
       // "No budget" = no sponsorship: untick + switch off the Sponsor chip, back on for any real budget
@@ -188,7 +172,6 @@
         if (group) group.classList.remove('is-invalid');
         ev.target.classList.remove('is-invalid');
         if (ev.target.name === 'budget') budgetGate();
-        fit();
       });
       form.addEventListener('submit', function (ev) {
         ev.preventDefault();
@@ -197,22 +180,28 @@
         if (!validate(d)) return;
         if (!URL_) { location.href = mailto(d); return; }
         btn.disabled = true; btn.textContent = 'Sending...';
-        var ctrl = ('AbortController' in window) ? new AbortController() : null;
-        var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 12000) : null;
-        fetch(URL_, { method: 'POST', body: JSON.stringify(d), signal: ctrl ? ctrl.signal : undefined })
+        var timer = null;
+        meetBook(d).then(function (m) {   // the meeting first (_meeting.html), then the email that mentions it
+            d.meeting = m;
+            var ctrl = ('AbortController' in window) ? new AbortController() : null;
+            timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 12000) : null;
+            return fetch(URL_, { method: 'POST', body: JSON.stringify(d), signal: ctrl ? ctrl.signal : undefined });
+          })
           .then(function (r) { return r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)); })
           .then(function (res) {
             if (!res || !res.ok) throw new Error((res && res.error) || 'rejected');
             var first = d.name.split(/\s+/)[0].replace(/[<>&"]/g, '');
             var done = document.getElementById('lead-done');
-            done.innerHTML = '<strong>Thanks ' + first + '!</strong> Check your inbox and spam, we\'ll be in touch soon. To talk sooner, pick a slot below.';
-            form.hidden = true; done.hidden = false; fit();
-            if (typeof gtag === 'function') gtag('event', 'lead_form_submit', { brand: 'conf42' });
+            done.innerHTML = '<strong>Thanks ' + first + '!</strong> ' + (meetDone(d.meeting) || 'Check your inbox and spam, we\'ll be in touch soon.' + (window.meetOff ? ' To talk sooner, pick a slot below.' : ''));
+            form.hidden = true; done.hidden = false;
+            if (typeof gtag === 'function') gtag('event', 'lead_form_submit', { brand: 'conf42', meeting: d.meeting ? (d.meeting.booked ? 'booked' : 'asked') : 'none' });
           })
-          .catch(function () {
+          .catch(function (e) {
             btn.disabled = false; btn.textContent = 'Send';
-            err.innerHTML = 'Hmm, that didn\'t go through. <a href="' + mailto(d) + '">Email us directly</a> instead.';
-            err.hidden = false; fit();
+            if (e && e.message === 'taken') return;   // the calendar is open again and says so
+            err.innerHTML = (d.meeting && d.meeting.booked ? 'Your meeting is booked, but the message didn\'t go through. Press Send again, or <a href="' + mailto(d) + '">email us directly</a>.' :
+              'Hmm, that didn\'t go through. <a href="' + mailto(d) + '">Email us directly</a> instead.');
+            err.hidden = false;
           })
           .then(function () { if (timer) clearTimeout(timer); });
       });
