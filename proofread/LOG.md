@@ -29,3 +29,4 @@
 2026-12-23 | sreday/2027-katowice-q2, sreday/2027-warsaw-q1 | fixed 0, sheet-only 0, clean 3, refused 0
 2026-12-24 | sreday/2027-london-q1, sreday/2027-nyc-q1, sreday/2027-warsaw-q1 | fixed 1, sheet-only 0, clean 3, refused 0
 2026-12-25 | sreday/2027-nyc-q1 | fixed 1, sheet-only 0, clean 1, refused 0
+2026-12-26 | sreday/2027-nyc-q1 | fixed 0, sheet-only 0, clean 1, refused 0
