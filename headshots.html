@@ -311,7 +311,84 @@
     for (var i = 0; i < d.length; i += 4) { var g = t[d[i]]; d[i] = d[i + 1] = d[i + 2] = g; }
     return o;
   }
-  function regray(L) { if (L.grayFlt !== L.flt) { L.gray = toGray(L.colour, L.flt); L.grayFlt = L.flt; } }
+  function regray(L) { if (L.grayFlt !== L.flt) { L.gray = toGray(L.colour, L.flt); L.grayFlt = L.flt; if (L.face) studioLight(L); } }
+
+  // ── the studio light (Marek 2026-12-26: "full of light, not pure white, just strong, and stronger for dark-skinned
+  // individuals"). Set by Auto. A lamp, not a grey slider: the photo's light is multiplied until the face's own
+  // highlights shine; hair and dark clothes stay out of it; nothing reaches pure white. The lamp hangs high on the side
+  // the photo is already lit from. Snort's snort/light42.go (sreday/badger) does the same: change both together.
+  function smooth(a, b, x) { var t = Math.max(0, Math.min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); }
+  function lampTone(lin, gain) {
+    var x = lin * gain; if (x > .6) x = .6 + .32 * (1 - Math.exp(-(x - .6) / .32));
+    var l = Math.pow(x, 1 / 2.2); return l * (1 - .25 * (1 - smooth(0, .35, l)));
+  }
+  function softened(v, al, w, h, sigma) {                                 // a blur of the person only
+    var r = Math.ceil(3 * sigma), k = [], i; for (i = 0; i <= r; i++) k.push(Math.exp(-i * i / (2 * sigma * sigma)));
+    function pass(src, n, step, lines, jump) {
+      var out = new Float32Array(src.length);
+      for (var l = 0; l < lines; l++) for (var i = 0; i < n; i++) {
+        var s = 0; for (var d = Math.max(-r, -i); d <= r && i + d < n; d++) s += src[l * jump + (i + d) * step] * k[d < 0 ? -d : d];
+        out[l * jump + i * step] = s;
+      }
+      return out;
+    }
+    var num = new Float32Array(v.length); for (i = 0; i < v.length; i++) num[i] = v[i] * al[i];
+    num = pass(pass(num, w, 1, h, w), h, w, w, 1); var den = pass(pass(al, w, 1, h, w), h, w, w, 1);
+    for (i = 0; i < num.length; i++) num[i] /= Math.max(den[i], 1e-6);
+    return num;
+  }
+  var skyOf = null, sky = null;
+  function litSky() {                                                     // the event's sky, lifted, its own colour glowing behind the head
+    if (skyOf === bg.src && sky) return sky;
+    var c = document.createElement('canvas'); c.width = W * PV; c.height = H * PV; var x = c.getContext('2d'); x.imageSmoothingQuality = 'high'; x.drawImage(bg, 0, 0, c.width, c.height);
+    var im = x.getImageData(0, 0, c.width, c.height), d = im.data, sums = [], i, j;
+    for (i = 0; i < d.length; i += 64) sums.push(d[i] + d[i + 1] + d[i + 2]);
+    sums.sort(function (a, b) { return a - b; }); var cut = sums[Math.floor(sums.length * .97)], t = [0, 0, 0];
+    for (i = 0; i < d.length; i += 4) if (d[i] + d[i + 1] + d[i + 2] >= cut) for (j = 0; j < 3; j++) t[j] += d[i + j];
+    var most = Math.max(t[0], t[1], t[2], 1);
+    for (i = 0; i < d.length; i += 4) {
+      var u = (i / 4 % c.width / c.width - .5) / .5, v = (Math.floor(i / 4 / c.width) / c.height - .425) / .475, glow = .14 * Math.exp(-(u * u + v * v));
+      for (j = 0; j < 3; j++) d[i + j] = 255 * (1 - (1 - Math.min(1, d[i + j] / 255 * 1.25)) * (1 - glow * t[j] / most));
+    }
+    x.putImageData(im, 0, 0); skyOf = bg.src; sky = c; return c;
+  }
+  function studioLight(L) {                                               // works at the size of the frame's head, then goes back up
+    var f = L.face, G = L.gray, top0 = L.headTop > 0.002 ? L.headTop : Math.max(0, f.brow - .4 * (f.chin - f.brow));
+    var s = Math.min(1, 500 / ((f.chin - top0) * G.height)), w = Math.max(1, Math.round(G.width * s)), h = Math.max(1, Math.round(G.height * s));
+    var full = document.createElement('canvas'); full.width = G.width; full.height = G.height; full.getContext('2d').putImageData(G, 0, 0);
+    var small = document.createElement('canvas'); small.width = w; small.height = h;
+    var c = small.getContext('2d'); c.imageSmoothingQuality = 'high'; c.drawImage(full, 0, 0, w, h);
+    var d = c.getImageData(0, 0, w, h).data, n = w * h, g = new Float32Array(n), al = new Float32Array(n), i;
+    for (i = 0; i < n; i++) { g[i] = d[i * 4] / 255; al[i] = d[i * 4 + 3] / 255; }
+    var cx = f.fx * w, top = top0 * h, span = (f.chin - top0) * h, idx = [], a = [0, 0], m = [0, 0];
+    function oval(i) { var dx = (i % w - cx) / (.237 * span), dy = (Math.floor(i / w) - top - .627 * span) / (.292 * span); return Math.sqrt(dx * dx + dy * dy); }
+    for (i = 0; i < n; i++) if (al[i] > .98 && oval(i) < 1) {
+      idx.push(i); var off = (i % w - cx) / span; if (Math.abs(off) > .042) { var q = off < 0 ? 0 : 1; a[q] += g[i]; m[q]++; }
+    }
+    if (idx.length < 50 || !m[0] || !m[1]) return;
+    function sorted(v) { return Float32Array.from(idx, function (i) { return v[i]; }).sort(); }
+    function share(v, p) { return v[Math.floor(p * (v.length - 1))]; }
+    var left = a[0] / m[0], right = a[1] / m[1], side = left >= right * .97 ? -1 : 1, face = sorted(g);
+    var fall = .52 - .97 * smooth(.10, .42, Math.abs(left - right) / Math.max(left, right, .01));
+    var med = share(face, .5), dim = 1 - smooth(.30, .62, med), flat = 1 - smooth(.08, .30, share(face, .92) - share(face, .25));
+    var hi = .895 + .02 * dim, mid = .72 - .10 * dim, depth = 2.2 * (1 + .27 * dim + .45 * flat * (1 - dim)), lin = new Float32Array(n);
+    med = Math.max(med, .05);
+    for (i = 0; i < n; i++) {
+      var u = side * (i % w - cx) / (.306 * span) - .45, v = (Math.floor(i / w) - top - .38 * span) / (.473 * span);
+      lin[i] = Math.pow(g[i], depth) * (1 - fall * (1 - Math.exp(-(u * u + v * v)))) * (1 - .65 * smooth(1, 1.4, oval(i)) * (1 - smooth(.55, .95, g[i] / med)));
+    }
+    face = sorted(lin); var H = share(face, .92), M = share(face, .5), lo = .45, up = 40;
+    for (i = 0; i < 18; i++) { var t = Math.sqrt(lo * up); if (lampTone(H, t) > hi || lampTone(M, t) > mid) up = t; else lo = t; }
+    for (i = 0; i < n; i++) lin[i] = lampTone(lin[i], lo);
+    [[.039 * span, .28], [.00446 * span, .3]].forEach(function (z) {
+      var b = softened(lin, al, w, h, z[0]);
+      for (var i = 0; i < n; i++) lin[i] = Math.max(0, Math.min(.97, lin[i] + z[1] * (lin[i] - b[i])));
+    });
+    var o = new ImageData(w, h); for (i = 0; i < n; i++) { o.data[i * 4] = o.data[i * 4 + 1] = o.data[i * 4 + 2] = Math.round(lin[i] * 255); o.data[i * 4 + 3] = d[i * 4 + 3]; }
+    c.putImageData(o, 0, 0);
+    var F = full.getContext('2d'); F.clearRect(0, 0, G.width, G.height); F.imageSmoothingQuality = 'high'; F.drawImage(small, 0, 0, G.width, G.height);
+    L.gray = F.getImageData(0, 0, G.width, G.height);
+  }
   var pending = false;
   function retone() {                                                     // only the selected layer is re-toned
     if (pending) return; pending = true;
@@ -345,7 +422,7 @@
   function compose(g, k, imgs, list) {                                    // k = scale of the 500x400 frame (preview 2, file 1)
     list = list || layers;
     g.clearRect(0, 0, W * k, H * k);
-    if (bg.complete && bg.naturalWidth) g.drawImage(bg, 0, 0, W * k, H * k); else { g.fillStyle = ev ? ev.color : '#1b2a4e'; g.fillRect(0, 0, W * k, H * k); }
+    if (bg.complete && bg.naturalWidth) g.drawImage(litSky(), 0, 0, W * k, H * k); else { g.fillStyle = ev ? ev.color : '#1b2a4e'; g.fillRect(0, 0, W * k, H * k); }
     g.imageSmoothingQuality = 'high';
     list.forEach(function (L, i) { var im = imgs[i], p = placement(L, im); g.drawImage(shrink(im, p.w * k, p.h * k), p.x * k, p.y * k, p.w * k, p.h * k); });
   }
@@ -368,6 +445,7 @@
   // ── download: every layer drawn again from its full-size source so it stays sharp ──
   function fullTone(L) {
     var full = document.createElement('canvas'); full.width = L.src.width; full.height = L.src.height;
+    if (L.face) return L.tone;                                            // lit by Auto: that picture (up to 2000 px) is the one
     var f = full.getContext('2d'); f.drawImage(L.src, 0, 0);
     f.putImageData(applyTone(toGray(f.getImageData(0, 0, full.width, full.height), L.flt), lut(L)), 0, 0);
     return full;
@@ -402,12 +480,12 @@
   //   1,343 published, keyed), 28 px below the chin (both). The head fills the frame between the two.
   // - beards: no automatic test held up (dark rows under the chin = 68% flagged; chin covered = misses or flags shadows),
   //   and a typical beard (22 px below the chin) already fits the 28 px. "Long beard" adds room by hand.
-  // - tones: ONE fixed look, the same for every photo. Matching each face to a brightness (the first Auto) was worse than
+  // - tones until 2026-12-26 (now the studio light below, Marek: "full of light"): ONE fixed look, the same for every photo. Matching each face to a brightness (the first Auto) was worse than
   //   doing nothing: median error 19.3 grey levels against the published faces vs 10.6. The published process lifted
   //   every face by about the same (raw skin 98 -> 122, 164 -> 192); this look reproduces them to 7.4 (the best any
   //   single curve can do is 7.1). Auto levels on top made it worse (7.8).
   var FRAME = { fx: 0.501, browChin: 0.635, hair: 0.40, beard: 0.12 };
-  var AUTO = { look: { exp: 0.7, con: 3, hil: 5, sha: 13, wht: -2, blk: 0, flt: 0 } };
+  var AUTO = { noFace: { exp: 0.7, con: 3, hil: 5, sha: 13, wht: -2, blk: 0, flt: 0 }, look: { exp: 0, con: 0, hil: 0, sha: 0, wht: 0, blk: 0, flt: 0 } };   // the light does it; the sliders add to it
   var MP = 'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@1.0.1';
   var MODEL = 'https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task';
   var landmarker = null;
@@ -478,7 +556,7 @@
     L.face = f;
     L.slot = n > 1 && GROUP[Math.min(n, 5)] ? GROUP[Math.min(n, 5)][Math.min(i, Math.min(n, 5) - 1)] : null;
     autoFrame(L);
-    TONE_KEYS.forEach(function (k2) { L[k2] = AUTO.look[k2]; }); regray(L);   // the one look, the same for every photo
+    TONE_KEYS.forEach(function (k2) { L[k2] = AUTO.look[k2]; }); L.grayFlt = null; regray(L);   // the studio light, always from the photo as it came
     L.tone.getContext('2d').putImageData(applyTone(L.gray, lut(L)), 0, 0); thumb(L);
   }
   $('beard').addEventListener('change', function () {                    // re-frame the layer with / without room for a beard
@@ -556,7 +634,7 @@
       try {
         var img = await loadImg(b.file), L = makeLayer(img, b.file.name), f = fl ? findFace(fl, L) : null;
         if (f) autoLayer(L, f, 0, 1);
-        else { TONE_KEYS.forEach(function (k) { L[k] = AUTO.look[k]; }); }               // no face: default framing, house tones
+        else { TONE_KEYS.forEach(function (k) { L[k] = AUTO.noFace[k]; }); }             // no face: default framing, house tones
         var base = baseName(b.file.name), sfx = ev ? '_' + ev.suffix : '', name = base + sfx + '.png', n = 2;
         while (used[name.toLowerCase()]) name = base + ' (' + (n++) + ')' + sfx + '.png';
         used[name.toLowerCase()] = true;
@@ -795,6 +873,7 @@
   });
   $('reset').addEventListener('click', function () {
     var L = cur(); if (!L) return;
+    L.face = null; L.grayFlt = null;                                      // the studio light goes too
     sliders.forEach(function (r) { r.value = r.dataset.default; }); fromSliders(); L.pan = { x: 0, y: 0 }; knobAt(L.pan); readouts(); retone(); commit();
   });
 
@@ -833,7 +912,7 @@
   // released or reset, a joystick or photo drag, Auto, Reset layer, photos added, a layer removed or moved, the file name.
   // A step remembers which layers are in which order and every layer's settings (not the pictures themselves).
   var hist = [], hpos = -1, HMAX = 100, restoring = false;
-  function settingsOf(L) { var o = { zoom: L.zoom, pan: { x: L.pan.x, y: L.pan.y }, beard: !!L.beard }; TONE_KEYS.forEach(function (k) { o[k] = L[k]; }); return o; }
+  function settingsOf(L) { var o = { zoom: L.zoom, pan: { x: L.pan.x, y: L.pan.y }, beard: !!L.beard, face: L.face || null }; TONE_KEYS.forEach(function (k) { o[k] = L[k]; }); return o; }
   function snap() { return { list: layers.map(function (L) { return { L: L, s: settingsOf(L) }; }), active: active, name: $('name').value, nameTouched: nameTouched, ev: $('ev').value }; }
   function sameSnap(a, b) {
     if (!a || !b || a.list.length !== b.list.length || a.name !== b.name || a.ev !== b.ev) return false;
@@ -850,7 +929,7 @@
     layers.length = 0;
     st.list.forEach(function (e) {
       var L = e.L, before = JSON.stringify(TONE_KEYS.map(function (k) { return L[k]; }));
-      L.zoom = e.s.zoom; L.pan = { x: e.s.pan.x, y: e.s.pan.y }; L.beard = e.s.beard; TONE_KEYS.forEach(function (k) { L[k] = e.s[k]; });
+      L.zoom = e.s.zoom; L.pan = { x: e.s.pan.x, y: e.s.pan.y }; L.beard = e.s.beard; var lit = L.face || null; L.face = e.s.face; if (lit !== L.face) { L.grayFlt = null; before = ''; } TONE_KEYS.forEach(function (k) { L[k] = e.s[k]; });
       if (JSON.stringify(TONE_KEYS.map(function (k) { return L[k]; })) !== before) { regray(L); L.tone.getContext('2d').putImageData(applyTone(L.gray, lut(L)), 0, 0); }
       layers.push(L);
     });
