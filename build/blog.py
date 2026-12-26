@@ -715,9 +715,16 @@ AI_TRAINING_BOTS = ("GPTBot", "ClaudeBot", "Google-Extended", "Applebot-Extended
                     "Amazonbot", "cohere-ai")
 
 
+def cfp_closing_day(e):
+    """The call for papers closes one calendar month before the event, 23:59 UTC (= cfp.ninja pkg/tasks/eventsync.go).
+    A day the month before does not have becomes its last day (March 31 -> February 28)."""
+    d = e["date"]
+    last = d.replace(day=1) - datetime.timedelta(days=1)    # the last day of the month before
+    return last.replace(day=min(d.day, last.day))
+
+
 def cfp_closes(e):
-    """The call for papers closes 28 days before the event, 23:59 UTC (= cfp.ninja pkg/tasks/eventsync.go)."""
-    d = e["date"] - datetime.timedelta(days=28)
+    d = cfp_closing_day(e)
     return "%d %s" % (d.day, d.strftime("%B %Y"))
 
 
@@ -845,7 +852,7 @@ def write_llms(context, posts, base_folder):
                  "date": e["date"].strftime("%B %-d, %Y"), "start": e["date"].isoformat(), "place": "Online", "city": "",
                  "region": "Online", "format": "online, free",
                  "call_for_papers": e["cfp_url"] if e.get("cfp_open") and e.get("cfp_url") else "",
-                 "call_for_papers_closes": ((e["date"] - datetime.timedelta(days=28)).isoformat() + "T23:59:00Z")
+                 "call_for_papers_closes": (cfp_closing_day(e).isoformat() + "T23:59:00Z")
                  if e.get("cfp_open") and e.get("cfp_url") else ""} for e in upcoming]},
                       f, ensure_ascii=False, indent=1)
     except Exception as exc:                               # noqa: BLE001
