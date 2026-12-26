@@ -153,6 +153,13 @@ def get_enriched_metadata(base_folder):
         nav_year = context["years_sorted"][0]
     context["nav_years"] = [nav_year]
     context["nav_year"] = nav_year
+    # The current event is the last one that started. Once the year ends, the new year's first event (January's) takes
+    # over at once, and the old year's last one moves to "Past events" (Marek 2026-12-26). It is still to come, so it
+    # stays in future_events (sponsorship line-up, 404 index); horizon_events is the home page's list without it
+    horizon_events = list(future_events)
+    if past_events and future_events and past_events[-1]["date"].year < today.year == future_events[0]["date"].year:
+        past_events.append(horizon_events.pop(0))
+    context["horizon_events"] = horizon_events
     context["future_events"] = future_events
     context["current_event"] = past_events[-1]
     context["past_events"] = past_events[:-1]
