@@ -323,7 +323,7 @@
   function regray(L) { if (L.grayFlt !== L.flt) { L.gray = toGray(L.colour, L.flt); L.grayFlt = L.flt; if (L.face) studioLight(L); } }
 
   // ── the studio light (Marek 2026-12-26: "full of light, not pure white, just strong, and stronger for dark-skinned
-  // individuals"). Set by Auto. A lamp, not a grey slider: the photo's light is multiplied until the face's own
+  // individuals", and every face with the same contrast). Set by Auto. A lamp, not a grey slider: the photo's light is multiplied until the face's own
   // highlights shine; hair and dark clothes stay out of it; nothing reaches pure white. The lamp hangs high on the side
   // the photo is already lit from. Snort's snort/light42.go (sreday/badger) does the same: change both together.
   function smooth(a, b, x) { var t = Math.max(0, Math.min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); }
@@ -379,21 +379,32 @@
     function share(v, p) { return v[Math.floor(p * (v.length - 1))]; }
     var left = a[0] / m[0], right = a[1] / m[1], side = left >= right * .97 ? -1 : 1, face = sorted(g);
     var fall = .52 - .97 * smooth(.10, .42, Math.abs(left - right) / Math.max(left, right, .01));
-    var med = share(face, .5), dim = 1 - smooth(.30, .62, med), flat = 1 - smooth(.08, .30, share(face, .92) - share(face, .25));
-    var hi = .895 + .02 * dim, mid = .72 - .10 * dim, depth = 2.2 * (1 + .27 * dim + .45 * flat * (1 - dim)), lin = new Float32Array(n);
+    var med = share(face, .5), dim = 1 - smooth(.30, .62, med), hi = .895 + .02 * dim, mid = .72 - .10 * dim, lin = new Float32Array(n);
     med = Math.max(med, .05);
-    for (i = 0; i < n; i++) {
-      var u = side * (i % w - cx) / (.306 * span) - .45, v = (Math.floor(i / w) - top - .38 * span) / (.473 * span);
-      lin[i] = Math.pow(g[i], depth) * (1 - fall * (1 - Math.exp(-(u * u + v * v)))) * (1 - .65 * smooth(1, 1.4, oval(i)) * (1 - smooth(.55, .95, g[i] / med)));
+    function lamp(i) { var u = side * (i % w - cx) / (.306 * span) - .45, v = (Math.floor(i / w) - top - .38 * span) / (.473 * span); return 1 - fall * (1 - Math.exp(-(u * u + v * v))); }
+    // the skin from the brows to the upper lip; glasses, brows and a fringe over it do not count as its contrast
+    var skin = []; idx.forEach(function (i, k) { var x = (i % w - cx) / (.217 * span), y = (Math.floor(i / w) - top - .563 * span) / (.237 * span); if (x * x + y * y < 1) skin.push(k); });
+    if (skin.length < 50) return;
+    var on = .55 * share(Float32Array.from(skin, function (k) { return g[idx[k]]; }).sort(), .5);
+    skin = skin.filter(function (k) { return g[idx[k]] > on; });
+    var lamps = Float32Array.from(idx, lamp), at = new Float32Array(idx.length);
+    function attempt(depth) {                                             // at one depth: the gain that brings the highlights up, and the skin's contrast
+      for (var k = 0; k < idx.length; k++) at[k] = Math.pow(g[idx[k]], depth) * lamps[k];
+      var F = Float32Array.from(at).sort(), H = share(F, .92), M = share(F, .5), lo = .2, up = 60;
+      for (k = 0; k < 18; k++) { var t = Math.sqrt(lo * up); if (lampTone(H, t) > hi || lampTone(M, t) > mid) up = t; else lo = t; }
+      var S = Float32Array.from(skin, function (k) { return at[k]; }).sort();
+      return [lo, lampTone(share(S, .92), lo) - lampTone(share(S, .2), lo)];
     }
-    face = sorted(lin); var H = share(face, .92), M = share(face, .5), lo = .45, up = 40;
-    for (i = 0; i < 18; i++) { var t = Math.sqrt(lo * up); if (lampTone(H, t) > hi || lampTone(M, t) > mid) up = t; else lo = t; }
-    for (i = 0; i < n; i++) lin[i] = lampTone(lin[i], lo);
+    var d0 = 1.8, d1 = 2.55; for (i = 0; i < 8; i++) { var dm = (d0 + d1) / 2; if (attempt(dm)[1] > .33) d1 = dm; else d0 = dm; }
+    var depth = (d0 + d1) / 2, gain = attempt(depth)[0], clear = Math.max(.2, Math.min(1, depth - 1.4));   // a hard photo gets less added
+    for (i = 0; i < n; i++) lin[i] = lampTone(Math.pow(g[i], depth) * lamp(i) * (1 - .65 * smooth(1, 1.4, oval(i)) * (1 - smooth(.55, .95, g[i] / med))), gain);
     [[.039 * span, .28], [.00446 * span, .3]].forEach(function (z) {
       var b = softened(lin, al, w, h, z[0]);
-      for (var i = 0; i < n; i++) lin[i] = Math.max(0, Math.min(.97, lin[i] + z[1] * (lin[i] - b[i])));
+      for (var i = 0; i < n; i++) lin[i] = Math.max(0, Math.min(.97, lin[i] + z[1] * clear * (lin[i] - b[i])));
     });
-    for (i = 0; i < n; i++) lin[i] += .09 * (1 - lin[i]) * (1 - lin[i]);      // the blacks lifted, the contrast as it is (Marek's pick)
+    var body = []; for (i = 0; i < n; i++) if (al[i] > .98 && Math.abs(i % w - cx) < .696 * span && Math.floor(i / w) < top + 1.078 * span) body.push(lin[i]);   // what the frame shows
+    var p = share(Float32Array.from(body).sort(), .12), lift = Math.max(.05, Math.min(.22, (.15 - p) / ((1 - p) * (1 - p))));
+    for (i = 0; i < n; i++) lin[i] += lift * (1 - lin[i]) * (1 - lin[i]);      // the blacks lifted to one level
     var o = new ImageData(w, h); for (i = 0; i < n; i++) { o.data[i * 4] = o.data[i * 4 + 1] = o.data[i * 4 + 2] = Math.round(lin[i] * 255); o.data[i * 4 + 3] = d[i * 4 + 3]; }
     c.putImageData(o, 0, 0);
     var F = full.getContext('2d'); F.clearRect(0, 0, G.width, G.height); F.imageSmoothingQuality = 'high'; F.drawImage(small, 0, 0, G.width, G.height);
