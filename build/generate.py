@@ -751,6 +751,11 @@ print("Generating the talk teasers")
 from .teasers import generate as generate_teasers
 generate_teasers(env, context, BASE_FOLDER)
 
+# FAST TRACK (conf42.com/<event>/fasttrack/ - unlisted: noindex, never passed to register_url): the invite-only speaker form
+# of the day sites, one per event (Marek 2026-12-26), from build/fasttrack.py
+from .fasttrack import generate as generate_fasttrack
+generate_fasttrack(env, context, BASE_FOLDER)
+
 # HEADSHOTS (conf42.com/headshots - unlisted organizer tool: noindex, never passed to register_url): the headshot
 # maker, every current and future event's background in a dropdown (Marek 2026-10-13)
 from .headshots import generate as generate_headshots
