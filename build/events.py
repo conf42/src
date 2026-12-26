@@ -98,6 +98,8 @@ def get_metadata():
         context = yaml.load(f, Loader=yaml.FullLoader)
     return context
 
+LINEUP_MIN_TALKS = 8   # fewer talks than this are early fast-track ones, not the published line-up
+
 def get_enriched_metadata(base_folder):
     context = get_metadata()
 
@@ -225,8 +227,9 @@ def get_enriched_metadata(base_folder):
         # CFP buttons (home card badge + "CFP is open!" in the event hero) - ONE rule for both, Marek 2026-09-20:
         # shown only while the CFP is really open. Hidden when the event has no cfp_url, is (nearly) over, when
         # cfp.ninja says the CFP is closed / its close date has passed, AND as soon as the line-up is published,
-        # i.e. the event's CSV (db_path) has been uploaded and holds talks.
-        event["lineup_published"] = bool(talks)
+        # i.e. the event's CSV (db_path) has been uploaded and holds talks. Fast-track talks go out before the line-up does
+        # (Snort, 2026-12-26), one by one: a handful of talks is not the line-up yet, and the CFP stays open.
+        event["lineup_published"] = len(talks) >= LINEUP_MIN_TALKS
         event["cfp_open"] = bool(event.get("cfp_url")) and not event.get("cfp_closed") and not event["lineup_published"]             and cfp_ninja_is_open(event.get("cfp_url"))
 
         #counts
