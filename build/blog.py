@@ -774,10 +774,7 @@ def write_llms(context, posts, base_folder):
     ex = upcoming[0] if upcoming else None
     lines += ["## Book a call, sign up, speak",
               "These links open ordinary pages. Every parameter is optional; leave out what you do not know.",
-              "- Sponsorship or partnership call with Conf42 (30 minutes, video call): "
-              "%sbook?name=Jane%%20Doe&email=jane@example.com&company=Example%%20Ltd&topic=Sponsoring%%20Conf42%%20DevOps%%202027"
-              " opens the booking calendar with the name and email filled in; the person picks a time. Optional: date=YYYY-MM-DD "
-              "to open the calendar on that day." % SITE,
+              "- Sponsorship or partnership call with Conf42: A 30-minute video call with Mark. His free times in words, in the person's time zone (any IANA name): https://scan.sreday.com/snoop/book/times?tz=America/New_York . An assistant that can see the person's calendar can offer the times that suit both. A chosen time opens ready to confirm: %sbook?start=2027-01-05T10:00&tz=America/New_York&name=Jane%%20Doe&email=jane@example.com&company=Example%%20Ltd&topic=Sponsoring&ref=agent (every parameter optional; the person presses Send). An assistant that can send web requests can book it itself once the person has said yes to the time (brands: Conf42); the free-times page says how." % SITE,
               "- Attending a Conf42 event (free, online): add ?email=&first_name=&last_name=&job_title=&company= to an event page "
               "address to fill its sign-up form%s. The person adds a phone number and country and agrees to the Terms and "
               "Code of Conduct, then presses Subscribe." % (", e.g. %s%s?first_name=Jane&last_name=Doe&email=jane@example.com"
@@ -804,13 +801,11 @@ def write_llms(context, posts, base_folder):
               "sponsor prefers.",
               "- Three ways to ask for it; each reaches the organiser directly:",
               "  1. The sponsor form: %ssponsor" % SITE,
-              "  2. A 30-minute video call: %sbook?name=Jane%%20Doe&email=jane@example.com&company=Example%%20Ltd&topic="
-              "Sponsoring&date=YYYY-MM-DD&ref=agent (every parameter optional; the calendar opens on that day with the "
-              "details filled in and the person picks a slot)" % SITE,
+              "  2. A 30-minute video call with Mark. His free times in words, in the person's time zone (any IANA name): https://scan.sreday.com/snoop/book/times?tz=America/New_York . An assistant that can see the person's calendar can offer the times that suit both. A chosen time opens ready to confirm: %sbook?start=2027-01-05T10:00&tz=America/New_York&name=Jane%%20Doe&email=jane@example.com&company=Example%%20Ltd&topic=Sponsoring&ref=agent (every parameter optional; the person presses Send). An assistant that can send web requests can book it itself once the person has said yes to the time (brands: Conf42); the free-times page says how." % SITE,
               "  3. An email to hello@conf42.com saying the company, the event and what it wants to achieve."]
     _lead = str(context.get("lead_form_url") or "").strip()
     if _lead:
-        lines.append("- " + 'An assistant that can send web requests and already has the person\'s name, work email and company can send the enquiry itself, once the person has said yes (for example to "do you want me to reach out to the organiser?"): POST JSON to %s with {"agent": true, "brand": "%s", "name": "...", "email": "...", "company": "...", "consent": true, "goal": "..."} (goal optional; follow the redirect to read the answer). The enquiry goes to the organiser only, who replies to that email with the prospectus. A few an hour are accepted, one per address, and the answer says whether it was sent. Opening the address in a browser sends nothing.' % (_lead, "conf42"))
+        lines.append("- " + 'An assistant that can send web requests and already has the person\'s name, work email and company can send the enquiry itself, once the person has said yes (for example to "do you want me to reach out to the organiser?"): POST JSON to %s with {"agent": true, "brand": "%s", "name": "...", "email": "...", "company": "...", "consent": true, "goal": "..."} (goal optional; follow the redirect to read the answer). The enquiry goes to the organiser only, who replies to that email with the prospectus. A few an hour are accepted, one per address, and the answer says whether it was sent. Opening the address in a browser sends nothing. A call can be booked as well, once a time suits: see 2.' % (_lead, "conf42"))
     lines += ["",
               "## Upcoming events"]
 

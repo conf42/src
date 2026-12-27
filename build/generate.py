@@ -675,21 +675,21 @@ context["speaker_letters"] = [{"key": l, "label": l if l != "other" else "#", "s
 # /sponsor is gone (Marek 2026-12-13): the form and the calendar live on the home page; the old address redirects there
 with open(BASE_FOLDER + "/sponsor.html", "w") as f:
     f.write(redirect_page(context["base_path"] + "#sponsor"))
-# /book (Marek 2026-12-14): one stable address for a sponsorship call. A person lands on the Calendly page; an AI assistant
-# booking for its user adds what it knows (?name=&email=&company=&topic=&date=YYYY-MM-DD) and Calendly opens filled in
-# (name, email; company + topic go to the first question, a1). Documented for assistants in llms.txt.
-BOOKING_URL = "https://calendly.com/mark-conf42/30-sponsor-partner"
+# /book (Marek 2026-12-14, on our own calendar since 2026-12-27): one stable address for a call with Mark. It opens the
+# sponsor form on the home page with the calendar; an assistant adds what it knows (?start=&tz= a free time, or date=, name,
+# email, company, topic) and the person presses Send. Free times in words: scan.sreday.com/snoop/book/times.
 with open(BASE_FOLDER + "/book.html", "w") as f:
-    f.write("""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Book a call with Conf42</title><meta name="robots" content="noindex"><link rel="canonical" href="%(site)sbook">
-<script>(function(){var q=new URLSearchParams(location.search),o=new URLSearchParams(),g=function(k){return (q.get(k)||"").trim()};
-var n=g("name")||[g("first_name"),g("last_name")].filter(Boolean).join(" ");if(n)o.set("name",n);if(g("email"))o.set("email",g("email"));
-var a=[g("company")&&"Company: "+g("company"),g("topic")&&"Topic: "+g("topic")].filter(Boolean).join(". ");if(a)o.set("a1",a);
-if(g("ref"))o.set("utm_source",g("ref").slice(0,40));if(/^\\d{4}-\\d{2}-\\d{2}$/.test(g("date"))){o.set("date",g("date"));o.set("month",g("date").slice(0,7))}else if(/^\\d{4}-\\d{2}$/.test(g("month")))o.set("month",g("month"));
-var s=o.toString();location.replace("%(cal)s"+(s?"?"+s:""))})();</script>
-<noscript><meta http-equiv="refresh" content="0; url=%(cal)s"></noscript>
-<p style="font-family:sans-serif;padding:2rem">Opening the Conf42 booking calendar&hellip; <a href="%(cal)s">Open it here</a></p></html>
-""" % {"site": context["base_path"], "cal": BOOKING_URL})
+    f.write("""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book a call with Conf42</title><meta name="robots" content="noindex"><link rel="canonical" href="SITEbook">
+<script>(function(){var q=new URLSearchParams(location.search),n=[q.get("first_name"),q.get("last_name")].filter(Boolean).join(" ");
+if(n&&!q.get("name"))q.set("name",n);if(!q.get("start")&&!q.get("date"))q.set("call","1");location.replace("/?"+q.toString()+"#sponsor")})();</script></head>
+<body style="font-family:sans-serif;padding:2rem"><p>Opening the calendar&hellip; <a href="/#sponsor">Open it here</a></p>
+<div style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)">
+<p>A video call with Mark, the organiser of Conf42, about sponsoring or partnering.</p>
+<p>His free times in words, in any time zone: <a href="https://scan.sreday.com/snoop/book/times?tz=America/New_York">https://scan.sreday.com/snoop/book/times?tz=America/New_York</a></p>
+<p>This address with a chosen time and the person's details opens the form ready to confirm: SITEbook?start=2027-01-05T10:00&amp;tz=America/New_York&amp;name=Jane%20Doe&amp;email=jane@example.com&amp;company=Example%20Ltd&amp;topic=Sponsoring&amp;ref=agent . Every parameter is optional; the person presses Send.</p>
+</div></body></html>
+""".replace("SITE", context["base_path"]))
 context["booking_url"] = context["base_path"] + "book"
 context["hof_titles"] = {p: static_meta(p, context, context["facts"])["title"] for p in ["hall-of-fame.html", "speakers.html"]}
 for page in ["index.html", "podcast.html", "sponsorship.html", "code-of-conduct.html", "blog.html", "seradio.html", "hall-of-fame.html", "speakers.html", "stats.html", "testimonials.html", "support.html", "about.html", "panels.html", "brands.html", "404.html"]:
