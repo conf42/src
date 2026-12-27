@@ -691,6 +691,9 @@ if(n&&!q.get("name"))q.set("name",n);if(!q.get("start")&&!q.get("date"))q.set("c
 </div></body></html>
 """.replace("SITE", context["base_path"]))
 context["booking_url"] = context["base_path"] + "book"
+# /meet (Marek 2026-12-27): the sponsor form alone, calendar open. Unlisted: noindex, never registered for the sitemap
+with open(BASE_FOLDER + "/meet.html", "w") as f:
+    f.write(env.get_template("meet.html").render(page="meet.html", canonical="", meta={"title": "Let's talk | Conf42"}, **context))
 context["hof_titles"] = {p: static_meta(p, context, context["facts"])["title"] for p in ["hall-of-fame.html", "speakers.html"]}
 for page in ["index.html", "podcast.html", "sponsorship.html", "code-of-conduct.html", "blog.html", "seradio.html", "hall-of-fame.html", "speakers.html", "stats.html", "testimonials.html", "support.html", "about.html", "panels.html", "brands.html", "404.html"]:
     with open(BASE_FOLDER + "/" + page, "w") as f:
