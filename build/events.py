@@ -1,5 +1,6 @@
 import yaml
 import datetime
+import os
 import re
 from english_dictionary.scripts.read_pickle import get_dict
 from datetime import timedelta
@@ -210,6 +211,10 @@ def get_enriched_metadata(base_folder):
 
         # check and pick the picture
         event["thumbnail_path"] = pick_picture_file(base_folder + "/", event["thumbnail_path"])
+        # optional silent loop next to the splash: <splash name>_loop.mp4 (Marek 2026-12-26: the 2027 space animals); it plays
+        # on the home page cards over the splash, which stays as the still and the link preview
+        loop = os.path.splitext(event["thumbnail_path"])[0] + "_loop.mp4"
+        event["loop_path"] = loop if os.path.isfile(base_folder + "/" + loop) else ""
 
         # split into featured and not
         event["talks_featured"] = [talk for talk in talks if talk.get("Featured","").lower() == "yes"]
