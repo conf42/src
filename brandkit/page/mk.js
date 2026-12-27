@@ -183,6 +183,7 @@
 
   fetch(KIT + 'brandkit.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
     data = d;
+    if (HOME !== 'pec') { d.brands = d.brands.filter(function (b) { return b.key !== 'pec'; }); d.items = d.items.filter(function (f) { return f.brand !== 'pec'; }); }   // PEC is retired on our pages (Marek 2026-12-27); its files stay for its own site
     d.brands.forEach(function (b) { BY[b.key] = b; b.tagsN = (b.name + ' ' + (b.short || '') + ' ' + b.key).toLowerCase().split(/[^a-z0-9]+/).filter(Boolean); });
     d.cards.forEach(function (c) { c.tagsN = c.tags.concat(c.title.toLowerCase().split(/[^a-z0-9]+/)).filter(Boolean); });
     if (brand !== 'all' && !BY[brand]) brand = 'all';

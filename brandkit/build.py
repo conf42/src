@@ -336,6 +336,6 @@ for bo in brands_out:
         if not rows: continue
         md += ['### %s' % g, ''] + ['- [%s (%s%s)](%s)' % (i['label'], i['fmt'].upper(), ', ' + i['px'] if i.get('px') else '', i['url']) for i in rows] + ['']
 open(os.path.join(OUT, 'brandkit.md'), 'w').write('\n'.join(md))
-open(os.path.join(OUT, 'llms.txt'), 'w').write('# Conf42 family media kit\n\n> Logos (SVG/PNG/PDF/EPS in colour, black and white), colours (HEX/RGB/CMYK, design tokens), social banners, avatars and mascots for Conf42, SREday, LLMday, PLATFORMday, Prompt Engineering Conference, DevOps Not Dead, Reliaburger, CFP Ninja, Certified FYI and Badger.\n\n- [Index (JSON)](%sbrandkit.json): every file with url, size, px, sha256, mime\n- [Index (Markdown)](%sbrandkit.md)\n' % (URL, URL))
+open(os.path.join(OUT, 'llms.txt'), 'w').write('# Conf42 family media kit\n\n> Logos (SVG/PNG/PDF/EPS in colour, black and white), colours (HEX/RGB/CMYK, design tokens), social banners, avatars and mascots for Conf42, SREday, LLMday, PLATFORMday, DevOps Not Dead, Reliaburger, CFP Ninja, Certified FYI and Badger.\n\n- [Index (JSON)](%sbrandkit.json): every file with url, size, px, sha256, mime\n- [Index (Markdown)](%sbrandkit.md)\n' % (URL, URL))
 tot = sum(i['size'] for i in items)
 print('items', len(items), 'size %.1f MB' % (tot / 1e6))

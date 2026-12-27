@@ -65,7 +65,6 @@ SISTER_REPOS = {   # repo folder -> brand
     "website": "SREday",
     "llmday": "LLMday",
     "platformday": "PLATFORMday",
-    "2026.promptengineering.rocks": "PEC",
 }
 # sreday/sreday is "website" in Refs (sister:website/...); the Windows PC and the cloud sandbox clone it as "sreday".
 # Without this fallback every SREday plug looked orphaned there and no new one was planned.

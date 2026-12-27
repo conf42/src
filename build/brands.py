@@ -95,7 +95,7 @@ def brands_context(path, events, facts=None):
         cities = got.get("cities") or fb.get("cities")
         since = got.get("since") or fb.get("since")
         second = (b["home"], "home") if b.get("home") else (str(cities), "city" if cities == 1 else "cities")
-        b["stats"] = [(str(events_n), "events" if b["key"] != "pec" else "editions"), second, (str(since), "since")]
+        b["stats"] = [(str(events_n), "events"), second, (str(since), "since")]
         b["next"] = got.get("next")
         if b["next"] and b.get("short"):
             b["next"]["name"] = b["next"]["name"].replace(b["name"], b["short"])

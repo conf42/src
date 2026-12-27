@@ -45,7 +45,7 @@ TILT = """(function () {
   }, { passive: true });
 })();"""
 
-HEAD = """<meta name="description" content="Logos, colours, banners, profile pictures, mascots, animations and event artwork for Conf42, SREday, LLMday, PLATFORMday, Prompt Engineering Conference and friends.">
+HEAD = """<meta name="description" content="Logos, colours, banners, profile pictures, mascots, animations and event artwork for Conf42, SREday, LLMday, PLATFORMday and friends.">
 <link rel="alternate" type="application/json" href="%(kit)sbrandkit.json" title="Media kit index (JSON)">
 <link rel="alternate" type="text/markdown" href="%(kit)sbrandkit.md" title="Media kit index (Markdown)">"""
 SEARCH = """<label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
