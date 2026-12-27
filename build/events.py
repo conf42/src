@@ -101,6 +101,8 @@ def get_metadata():
 
 LINEUP_MIN_TALKS = 8   # fewer talks than this are early fast-track ones, not the published line-up
 
+EVENT_LOOPS = False   # the animals stay still (Marek 2026-12-27: the loops "look quite uncanny currently"); True brings them back
+
 def get_enriched_metadata(base_folder):
     context = get_metadata()
 
@@ -214,7 +216,7 @@ def get_enriched_metadata(base_folder):
         # optional silent loop next to the splash: <splash name>_loop.mp4 (Marek 2026-12-26: the 2027 space animals); it plays
         # on the home page cards over the splash, which stays as the still and the link preview
         loop = os.path.splitext(event["thumbnail_path"])[0] + "_loop.mp4"
-        event["loop_path"] = loop if os.path.isfile(base_folder + "/" + loop) else ""
+        event["loop_path"] = loop if EVENT_LOOPS and os.path.isfile(base_folder + "/" + loop) else ""
 
         # split into featured and not
         event["talks_featured"] = [talk for talk in talks if talk.get("Featured","").lower() == "yes"]
