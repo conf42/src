@@ -52,6 +52,6 @@ The least fashionable result of the event came from [Vladimir Beskorovainyi](htt
 
 ## Thanks to the sponsors
 
-[Harness](https://www.harness.io/) and [LLMday](https://llmday.com/) were the diamond sponsors, with the [Prompt Engineering Conference](https://promptengineering.rocks/) as gold sponsor and [HockeyStick](https://www.hockeystick.show/) as podcast partner, alongside media partners including [Manning Publications](https://www.manning.com) and [Packt](https://www.packtpub.com/).
+[Harness](https://www.harness.io/) and [LLMday](https://llmday.com/) were the diamond sponsors, with [HockeyStick](https://www.hockeystick.show/) as podcast partner, alongside media partners including [Manning Publications](https://www.manning.com) and [Packt](https://www.packtpub.com/).
 
 Every talk is on the [Conf42 MLOps 2026 page](https://www.conf42.com/mlops2026) and in the [YouTube playlist](https://www.youtube.com/playlist?list=PLIuxSyKxlQrCqfY7wceGZMeGnQ647UUYw). Next in the series is [Conf42 Chaos Engineering 2026](https://www.conf42.com/chaos2026) on December 3, a fitting follow-up for anyone who now wants to break their own checks on purpose, and [Conf42 DevOps 2027](https://www.conf42.com/devops2027) opens the new year on January 21.

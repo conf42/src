@@ -42,6 +42,6 @@ Further afield, [Sowmiya Narayanan Govindaraj](https://www.conf42.com/Machine_Le
 
 ## Sponsors and what's next
 
-Thanks to gold sponsors [LLMday](https://llmday.com/) and the [Prompt Engineering Conference](https://promptengineering.rocks/), the [HockeyStick](https://www.hockeystick.show/) podcast, and the media partners on the event page.
+Thanks to gold sponsor [LLMday](https://llmday.com/), the [HockeyStick](https://www.hockeystick.show/) podcast, and the media partners on the event page.
 
 The next edition, [Conf42 Machine Learning 2027](https://www.conf42.com/ml2027), is set for February 18, 2027. Until then, check your drift dashboards.

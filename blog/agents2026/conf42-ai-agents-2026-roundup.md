@@ -45,6 +45,6 @@ Agents are only as good as the data they act on. [Rohit Deshpande and Scott Youn
 
 ## Sponsors and what's next
 
-Thanks to diamond sponsors [Harness](https://www.harness.io/) and [LLMday](https://llmday.com/), gold sponsor the [Prompt Engineering Conference](https://promptengineering.rocks/), the [HockeyStick](https://www.hockeystick.show/) podcast, and all the media partners on the event page.
+Thanks to diamond sponsors [Harness](https://www.harness.io/) and [LLMday](https://llmday.com/), the [HockeyStick](https://www.hockeystick.show/) podcast, and all the media partners on the event page.
 
 The series returns with [Conf42 AI Agents 2027](https://www.conf42.com/agents2027) on September 23, 2027. Until then, the playlist holds enough harness engineering to keep your agents honest.

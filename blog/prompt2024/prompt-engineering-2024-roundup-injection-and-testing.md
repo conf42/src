@@ -40,6 +40,6 @@ On the operations side, [Akshat Kapoor](https://www.conf42.com/Prompt_Engineerin
 
 ## Thanks to the sponsors
 
-[Arato AI](https://arato.ai/) and the [Prompt Engineering Conference](https://promptengineering.rocks/) were gold sponsors, with [StarterAI](https://www.starterai.dev/) as newsletter partner and [HockeyStick](https://www.hockeystick.show/) as podcast partner, alongside media partners including [Manning](https://www.manning.com) and [Packt](https://www.packtpub.com/).
+[Arato AI](https://arato.ai/) was the gold sponsor, with [StarterAI](https://www.starterai.dev/) as newsletter partner and [HockeyStick](https://www.hockeystick.show/) as podcast partner, alongside media partners including [Manning](https://www.manning.com) and [Packt](https://www.packtpub.com/).
 
 Every talk is on the [Conf42 Prompt Engineering 2024 page](https://www.conf42.com/prompt2024) and in the [YouTube playlist](https://www.youtube.com/playlist?list=PLIuxSyKxlQrAVCqb1r_qSxiIxgr09QRvk). The series returned a year later as [Conf42 Prompt Engineering 2025](https://www.conf42.com/prompt2025).

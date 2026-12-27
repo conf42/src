@@ -36,6 +36,6 @@ A large share of the programme dealt with finance, tax, healthcare and audit. [A
 
 ## Sponsors and where to watch
 
-Thanks to [Harness](https://www.harness.io/) and [LLMday](https://llmday.com/), the diamond sponsors, to the [Prompt Engineering Conference](https://promptengineering.rocks/) as gold sponsor, to [HockeyStick](https://www.hockeystick.show/) as podcast partner, and to the media partners. The full [Conf42 LLMs 2026 playlist](https://www.youtube.com/playlist?list=PLIuxSyKxlQrAbZ-MTonX2gERed7dTODjm) has every talk, and the [event page](https://www.conf42.com/llms2026) lists them by track.
+Thanks to [Harness](https://www.harness.io/) and [LLMday](https://llmday.com/), the diamond sponsors, to [HockeyStick](https://www.hockeystick.show/) as podcast partner, and to the media partners. The full [Conf42 LLMs 2026 playlist](https://www.youtube.com/playlist?list=PLIuxSyKxlQrAbZ-MTonX2gERed7dTODjm) has every talk, and the [event page](https://www.conf42.com/llms2026) lists them by track.
 
 Next up in the series is [Conf42 Large Language Models 2027](https://www.conf42.com/llms2027).

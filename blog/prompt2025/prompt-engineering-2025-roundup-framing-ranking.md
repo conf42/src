@@ -34,6 +34,6 @@ The remaining talks applied prompt engineering domain by domain: seller tools at
 
 ## Sponsors and where to watch
 
-Thanks to [LLMday](https://llmday.com/) and the [Prompt Engineering Conference](https://promptengineering.rocks/), the gold sponsors, to [StarterAI](https://www.starterai.dev/) as newsletter partner, [HockeyStick](https://www.hockeystick.show/) as podcast partner, and the media partners. Every talk is on the [Conf42 Prompt Engineering 2025 playlist](https://www.youtube.com/playlist?list=PLIuxSyKxlQrC9ZgozU8V1FhRF147_HDjp) and the [event page](https://www.conf42.com/prompt2025).
+Thanks to [LLMday](https://llmday.com/), the gold sponsor, to [StarterAI](https://www.starterai.dev/) as newsletter partner, [HockeyStick](https://www.hockeystick.show/) as podcast partner, and the media partners. Every talk is on the [Conf42 Prompt Engineering 2025 playlist](https://www.youtube.com/playlist?list=PLIuxSyKxlQrC9ZgozU8V1FhRF147_HDjp) and the [event page](https://www.conf42.com/prompt2025).
 
 The series continued with [Conf42 Prompt Engineering 2026](https://www.conf42.com/prompt2026).

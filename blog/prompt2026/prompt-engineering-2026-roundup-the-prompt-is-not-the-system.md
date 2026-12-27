@@ -40,6 +40,6 @@ On retrieval, [Santosh Muthyala](https://www.conf42.com/Prompt_Engineering_2026_
 
 ## Sponsors and where to watch
 
-Thanks to [Harness](https://www.harness.io/) and [LLMday](https://llmday.com/), the Diamond sponsors, and to the [Prompt Engineering Conference](https://promptengineering.rocks/) at Gold. Every talk is on the [event page](https://www.conf42.com/prompt2026) and in the [YouTube playlist](https://www.youtube.com/playlist?list=PLIuxSyKxlQrDzNtWZ0n1t5hBRAnvvhOpl).
+Thanks to [Harness](https://www.harness.io/) and [LLMday](https://llmday.com/), the Diamond sponsors. Every talk is on the [event page](https://www.conf42.com/prompt2026) and in the [YouTube playlist](https://www.youtube.com/playlist?list=PLIuxSyKxlQrDzNtWZ0n1t5hBRAnvvhOpl).
 
 The series is back with [Conf42 Prompt Engineering 2027](https://www.conf42.com/prompt2027). If this year is a guide, the talks will be even less about prompts.

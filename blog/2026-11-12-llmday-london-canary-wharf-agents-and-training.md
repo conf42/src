@@ -6,8 +6,6 @@ In short: LLMday London, November 26 at Everyman Canary Wharf - post-training, $
 
 LLMday London takes over three screens at Everyman Canary Wharf on November 26, 2026, with more than thirty talks on training models, running agents and the bills that come with both. Speakers come from Cursive, MongoDB, UCL, Birkbeck, Whitney AI, NOFire AI, inDrive, The Trade Desk and GitLab, and the code **CONF42** gets you **42% off**.
 
-The day runs alongside the Prompt Engineering Conference on the same Luma event, so prompt nerds and model trainers share the lobby. This post is about the LLMday half.
-
 ## From $1.50 to 3 trillion parameters
 
 The training talks span the full budget range. **Gabriele Monti (Birkbeck, University of London)** asks *How far can $1.50 go?*: three projects with small open models, LoRA and cheap cloud GPUs, starting with résumé-to-JSON on Gemma 2B for about $1.50 of T4 time, and finding where that recipe stops working. At the other end, **Paulius Rauba (Cursive)** shares *Lessons learned from post-training 3 trillion parameter models*.
