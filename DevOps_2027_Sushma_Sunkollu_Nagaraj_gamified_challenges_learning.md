@@ -10,8 +10,6 @@ This talk is a practical look at how to design and run gamified DevOps learning 
 
 You'll leave with a blueprint for designing your own hands-on DevOps challenges and a clear sense of why learning-by-doing sticks when passive training doesn't.
 
-
-
 What the audience will take away:
 
 * A blueprint for designing gamified DevOps challenges that actually teach (scenario, scoring, difficulty curve, hinting)

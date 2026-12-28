@@ -8,10 +8,10 @@ Every on-call engineer knows the pattern: the models are seasonality-aware, the 
 
 This talk shows how to add an AI triage stage to an alerting pipeline without handing control to the model:
 
-Deterministic detection first: Prophet and a median-based z-score, followed by volume-aware gates (for example, a minimum mean of 50 and a minimum change of 20 per workflow series).
-Auto-resolution from history: Scheduled jobs close anomalies that match patterns operators already labeled as regular traffic or a known release.
-LLM at the alert channel: A low-cost model follows per-workflow instructions through retrieval or a LangGraph agent graph, returns structured output, and routes to a human when uncertain.
-One-click labels: Every operator decision feeds back into the resolver.
+- Deterministic detection first: Prophet and a median-based z-score, followed by volume-aware gates (for example, a minimum mean of 50 and a minimum change of 20 per workflow series).
+- Auto-resolution from history: Scheduled jobs close anomalies that match patterns operators already labeled as regular traffic or a known release.
+- LLM at the alert channel: A low-cost model follows per-workflow instructions through retrieval or a LangGraph agent graph, returns structured output, and routes to a human when uncertain.
+- One-click labels: Every operator decision feeds back into the resolver.
 
 In production, about 24,000 anomalies were closed in five days without paging anyone. In one run, 99 candidates were reduced to 3 surfaced alerts, while a drop of about 107,000 in a renewal metric still went out as critical. Attendees leave with a blueprint for quieter on-call and a path toward automated remediation using known workflow definitions.
 

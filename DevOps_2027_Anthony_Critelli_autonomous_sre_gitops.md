@@ -6,7 +6,7 @@ A talk at [Conf42 DevOps 2027](https://www.conf42.com/devops2027) by [Anthony Cr
 
 Incident volume has climbed for a decade, but on-call headcount hasn't. AI models are good at a large part of troubleshooting and diagnosis. This hands-on workshop finds out how far that goes using your own laptop and open-source tooling.
 
-You stand up a Kubernetes cluster running a realistic demo application with kind, wire an open-source AI agent into it, break it on purpose, and watch the diagnosis land in Slack. Then you find what the agent can't see on its own, and close that gap. 
+You stand up a Kubernetes cluster running a realistic demo application with kind, wire an open-source AI agent into it, break it on purpose, and watch the diagnosis land in Slack. Then you find what the agent can't see on its own, and close that gap.
 
 What you do:
 
