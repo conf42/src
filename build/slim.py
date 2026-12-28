@@ -24,7 +24,7 @@ def _squeeze(text):
 # few minutes and the CDN kept the empty copies for hours; "?r=N" gives them a new address. Raise N if it happens again,
 # and when existing logo files are replaced (2026-12-24), or visitors keep seeing the old ones for hours.
 _UNVERSIONED = re.compile(r"""(assets/(?:splash|sponsors|favicon)/[^"'?\s)>]+\.(?:png|jpe?g|webp|svg|ico|webmanifest))(?=["'\s)])""")
-ASSET_REFRESH = "?r=2"
+ASSET_REFRESH = "?r=3"
 
 
 def slim_html(html):
