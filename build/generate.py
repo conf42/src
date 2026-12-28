@@ -759,6 +759,10 @@ generate_teasers(env, context, BASE_FOLDER)
 from .fasttrack import generate as generate_fasttrack
 generate_fasttrack(env, context, BASE_FOLDER)
 
+# SPEAKER ONBOARDING (conf42.com/<event>/onboarding/ - unlisted: noindex, never passed to register_url): the organisers' tool
+from .onboarding import generate as generate_onboarding
+generate_onboarding(env, context, BASE_FOLDER)
+
 # HEADSHOTS (conf42.com/headshots - unlisted organizer tool: noindex, never passed to register_url): the headshot
 # maker, every current and future event's background in a dropdown (Marek 2026-10-13)
 from .headshots import generate as generate_headshots
