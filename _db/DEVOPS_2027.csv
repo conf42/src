@@ -26,6 +26,20 @@ DevOps teams will recognize the shape of the problem. A pipeline already separat
 The second half covers the record. When an agent acts inside a pipeline, the run should leave evidence an operator can check later: what was attempted, what was stopped, what went through. The talk sets out what that record needs to hold so a postmortem does not start by asking the agent what it did.
 
 One limit, stated up front: the catalog and its pass rules are public, and anyone can run them against their own pipeline. HOL has published no scored run, and no outside party has validated one. What you take home is a test method, not a number to trust.",https://www.linkedin.com/in/kantorcodes,,,,,Michael Kantor_devops.png,,"pipeline,agent,credentials",
+No,culture,Tanisha Sharma,Developer Relations Engineer,Bolna (YC F25),,,,SIGTERM mid-sentence: draining pods that are on a phone call,"A rolling update replaces a pod. For a stateless HTTP service that's routine: the kubelet sends SIGTERM, a few in-flight requests fail, the client retries. Now put a voice agent in that pod. It's holding a live phone call over a WebSocket with three minutes to go, and the caller hears the agent stop halfway through a sentence. You can't retry a human.
+
+This gets real on 20 January 2027, the day before this event, when OpenAI shuts down its first gpt-realtime snapshots. Every team running voice on them ships a rollout to pods that are mid-call.
+
+I debug voice agents at Bolna, a voice AI platform, by reading what each stage of a call cost, turn by turn. Before that I was DRI for high-severity incidents on Microsoft's Azure Core Compute team. This talk breaks a small open source voice service on Kubernetes with an ordinary rollout, then fixes the shutdown path: readiness that fails the moment SIGTERM arrives, a preStop hook, a grace period sized to a real call instead of 30 seconds, and a draining state. A PodDisruptionBudget covers node drains. KEDA scales on concurrent calls, and pod-deletion-cost stops scale-in from picking the busiest pod. OpenTelemetry shows what the caller actually heard.
+
+You leave with a shutdown checklist for any workload with long-lived connections: WebSockets, streaming LLM responses, game servers, voice.",https://www.linkedin.com/in/tanisha-sharma07,,,,,Tanisha Sharma_devops.png,,"sigterm,draining,pods",
+No,culture,Nati Shalom,Co-founder & CTO,DataAgent,,,,How Autonomous Remediation Earns Execution Rights,"Most teams will let an AI agent diagnose an incident. Very few will let it change production. That is the right default, but it can't stay all or nothing. Otherwise every fix waits for a human, even the fifth time the same fault hits.
+
+This talk shows a trust ladder for automated fixes, built on GitOps. Every fix lands as a commit in the GitOps repo, not a kubectl patch, so it's reviewed, versioned and reversible like any other change. Trust is earned per fault class, through verified successes. A fault class the system has never seen goes to a human as a pull request, with the evidence and a rollback plan. A class with a few verified fixes is still approved by a human, but shown as a repeat of a known-good fix, so the approval takes under a minute instead of fifteen. A class with five or more verified fixes merges on its own, and an engineer is notified.
+
+Then we make the loop self-correcting. After each fix, the system checks three things: the change applied, the symptom stayed gone through the next load peak, and nothing else broke. If a check fails, it rolls the commit back, records what failed, and plans the next fix from that evidence. A failed attempt counts against the fault class, so trust can be lost as well as earned.
+
+We walk through a Kubernetes memory fix that was stabilized about eleven seconds after detection, then verified through the next peak (947Mi against a 1.25Gi limit, no OOMKill). We close with the audit trail that gets these changes through change management.",https://www.linkedin.com/in/natishalom/,,,,,Nati Shalom_devops.png,,"autonomous,remediation,rights",
 No,kubernetes,Mohiadeen Ameerkhan,Software Principal Engineer,Dell Technologies,,,,Zero-Waste Cold Starts on Kubernetes: When In-Place Pod Resize Actually Pays,"Java, .NET, and Python AI services spike to several times their steady-state CPU for the first 15–60 seconds at startup, then sit near-idle — so teams over-provision CPU and waste most of it after boot. This talk shows the fix and, more importantly, what a real benchmark revealed about it.
 
 I benchmarked three ways to handle the spike on a real Spring Boot service and a Python spaCy AI service: peak-sized pods, a plain Burstable pod (higher limit, no webhook), and in-place pod vertical scaling — a webhook that inflates CPU at pod creation and reverts it on Ready via the pods/resize subresource, with zero restarts. The honest result: the limit gets most of the speedup (3.1×: 20.3 s vs 62.3 s), and the webhook's distinct value is the inflated request (correct scheduler/HPA/autoscaler accounting) plus CPU-bound contention — a concurrent-startup test showed it does not speed memory-bound seeding (1.04×).
@@ -48,6 +62,34 @@ What you do:
 6. Ship the fix the safe way: the fix lands as a pull request to a GitOps repo, reviewed and reversible, not a kubectl patch.
 
 The workshop uses open-source tooling end-to-end. The tutorial repository and automation is also Apache 2.0 licensed.",https://www.linkedin.com/in/anthonycritelli,,,,,Anthony Critelli_devops.png,,"autonomous,sre,gitops",
+No,kubernetes,Jay Suresh Nirmal,Senior Software Engineer,Meazure Learning,,,,Your Pods Are Not Draining: What Actually Happens to TCP and UDP When Kubernetes Terminates,"Every guide to graceful shutdown on Kubernetes was written for HTTP. Send
+SIGTERM, stop accepting new requests, finish the ones in flight, exit before the
+grace period expires. It works — for TCP, for request-response traffic, for
+services whose connections are short.
+
+Then you run something that holds long-lived UDP flows, and none of it applies.
+There is no connection to close. There is no in-flight request to finish. The
+load balancer has no idea anything changed, and keeps steering packets at a
+pod that is already gone.
+
+I built a tool to measure what actually happens, and ran it across two
+environments: a local kind cluster and EKS behind a Network Load Balancer. The
+short version is that graceful shutdown is not transport agnostic. TCP and UDP
+flows meet entirely different fates during the same termination, under the same
+configuration, and the difference is not small.
+
+The talk covers what the kubelet actually does and in what order, why your
+container may never receive SIGTERM at all if it is PID 1 without a signal
+handler, why a grace period shorter than your drain time guarantees dropped
+connections, and what the load balancer is doing while all of this happens.
+
+The tool is open source and the trial records are public, so every number is
+reproducible rather than asserted.",https://linkedin.com/in/jaynirmal15,,,,,Jay Suresh Nirmal_devops.png,,"pods,draining,kubernetes",
+No,kubernetes,Darshil Mahraur,DevOps Engineer,Vellabs,,,,Your Voice Agent Is a Game Server: One Pod per Call With Agones on Kubernetes.,"A real-time voice agent looks like a web service and behaves like a game server. Every call is a long-lived session: a WebRTC peer, a VAD model scoring audio 30 times a second, two streaming speech connections and an LLM stream, in one Python process, with a human waiting on every 20 ms frame.
+
+We packed several calls per pod and three things broke. CPU spikes from neighbouring calls collided and VAD started hearing silence that wasn't there. Native SDK threads outlived their Python objects and memory climbed in a staircase no profiler could see. CPU-based autoscaling saw a flat average and did nothing.
+
+This is how we rebuilt Jarvis, our voice agent on pipecat, so one pod serves one call and dies when it ends, using Agones, a CNCF sandbox project built for game servers, with Karpenter supplying nodes. You'll leave with the failure signatures to watch for, the settings that stop a scale-down hanging up on a user, and the two ways a pod leaks from the pool. It runs in production today.",https://linkedin.com/in/darshil89,,,,,Darshil Mahraur_devops.png,,"voice,agones,kubernetes",
 No,cloud,Nishant Thakur,Senior Computer Scientist,Adobe,,,,"The Flag Says Off, Users Say On: What Feature Flag Kill Switches Really Turn Off","The same click gives different results in two feature flag tools. I turned off one flag in Flagsmith and in Unleash, both open source, with 1,000 simulated users. Staff and pinned accounts had their own targeting rules, and 50 opted-out users were kept off. After each action I asked the tool what every user was served.
 
 Main switch off: Flagsmith still serves 170 users, Unleash serves 0. Default strategy off, nothing else: Unleash also serves 170. Every rule off, then a check of what users get: 0 in both. Restore by enabling everything: the 50 opted-out users get the feature in both.
