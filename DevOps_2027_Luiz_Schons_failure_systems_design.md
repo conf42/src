@@ -4,7 +4,11 @@ A talk at [Conf42 DevOps 2027](https://www.conf42.com/devops2027) by [Luiz Schon
 
 ## Abstract
 
-Modern systems fail in ways that are often difficult to predict: dependencies slow down, networks become unreliable, services degrade under pressure, and assumptions that hold in normal conditions break at scale. In this talk, I will explore the principles of design for failure and show how to build systems that remain resilient when things go wrong. Rather than focusing only on prevention, this session emphasizes preparation, containment, and graceful degradation. We will discuss redundancy, isolation, timeouts, retries with backoff, circuit breakers, fallback strategies, bulkheads, and observability as a design requirement. Attendees will leave with a clearer understanding of how resilience is built into system design, not added after incidents happen.
+Modern systems fail in ways that are often difficult to predict: dependencies slow down, networks become unreliable, services degrade under pressure, and assumptions that hold in normal conditions break at scale.
+
+In this talk, I will explore the principles of design for failure and show how to build systems that remain resilient when things go wrong. Rather than focusing only on prevention, this session emphasizes preparation, containment, and graceful degradation. We will discuss redundancy, isolation, timeouts, retries with backoff, circuit breakers, fallback strategies, bulkheads, and observability as a design requirement.
+
+Attendees will leave with a clearer understanding of how resilience is built into system design, not added after incidents happen.
 
 ## How to cite this talk
 

@@ -8,11 +8,11 @@ AI coding agents no longer just suggest code in an editor. They open pull reques
 
 This talk is a practical guide to running coding agents in pipelines safely, using controls DevOps teams already know:
 
-Identity: give each agent run its own short-lived, narrowly scoped credentials through OIDC federation, never a shared deploy token
-Isolation: run agent jobs in ephemeral, sandboxed runners with default-deny network egress, so injected instructions cannot send code or secrets out
-Guardrails on what matters most: block agents from changing workflow files, pipeline configuration, branch protection, and infrastructure code without human review
-Secrets hygiene: keep secrets out of the agent's environment and context entirely
-Detection: what a compromised or prompt-injected agent run looks like in pipeline logs and audit trails, and how to alert on it
+- Identity: give each agent run its own short-lived, narrowly scoped credentials through OIDC federation, never a shared deploy token
+- Isolation: run agent jobs in ephemeral, sandboxed runners with default-deny network egress, so injected instructions cannot send code or secrets out
+- Guardrails on what matters most: block agents from changing workflow files, pipeline configuration, branch protection, and infrastructure code without human review
+- Secrets hygiene: keep secrets out of the agent's environment and context entirely
+- Detection: what a compromised or prompt-injected agent run looks like in pipeline logs and audit trails, and how to alert on it
 
 You will leave with a reference pipeline design and a checklist you can apply to your own CI/CD before you give an agent the keys.
 

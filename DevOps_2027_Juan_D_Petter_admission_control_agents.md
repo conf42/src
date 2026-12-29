@@ -4,7 +4,13 @@ A talk at [Conf42 DevOps 2027](https://www.conf42.com/devops2027) by [Juan D. Pe
 
 ## Abstract
 
-DevOps teams are handing agents real authority: merging code, changing infrastructure, touching production data. This talk is about governing that authority before an incident teaches the lesson. It covers a permission review method for agent systems: inventory every tool the agent can reach, classify actions by consequence, enforce policy deterministically in front of execution, and record every approval and refusal in a signed audit log. A case study from an enterprise storage validation in a simulated ONTAP environment shows the boundary under attack, including an unmodeled delete action that was refused and logged. The closing section gives DevOps teams patterns they can adopt this quarter: allowlists over denylists, human approval as a first class tool result, and refusals recorded with reasons.
+DevOps teams are handing agents real authority: merging code, changing infrastructure, touching production data. This talk is about governing that authority before an incident teaches the lesson.
+
+It covers a permission review method for agent systems: inventory every tool the agent can reach, classify actions by consequence, enforce policy deterministically in front of execution, and record every approval and refusal in a signed audit log.
+
+A case study from an enterprise storage validation in a simulated ONTAP environment shows the boundary under attack, including an unmodeled delete action that was refused and logged.
+
+The closing section gives DevOps teams patterns they can adopt this quarter: allowlists over denylists, human approval as a first class tool result, and refusals recorded with reasons.
 
 ## How to cite this talk
 

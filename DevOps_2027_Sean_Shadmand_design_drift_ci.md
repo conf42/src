@@ -4,7 +4,11 @@ A talk at [Conf42 DevOps 2027](https://www.conf42.com/devops2027) by [Sean Shadm
 
 ## Abstract
 
-Coding agents build a feature fast, then the UI quietly drifts from the design system. A token changes, a component goes off spec, and review turns into please re-review prompts. This talk shows how to catch that drift in CI, with plain deterministic checks. Write the design rules down once, turn them into checks that run on every agent-written change, and give the agent specific fix instructions when a check fails, much like a unit test. I will show one real change going through that loop, where it works, where it breaks, and what still needs a human checking the work.
+Coding agents build a feature fast, then the UI quietly drifts from the design system. A token changes, a component goes off spec, and review turns into please re-review prompts.
+
+This talk shows how to catch that drift in CI, with plain deterministic checks. Write the design rules down once, turn them into checks that run on every agent-written change, and give the agent specific fix instructions when a check fails, much like a unit test.
+
+I will show one real change going through that loop, where it works, where it breaks, and what still needs a human checking the work.
 
 ## How to cite this talk
 

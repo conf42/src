@@ -8,11 +8,11 @@ When one screen depends on a dozen or more back-end systems, a single breaking A
 
 Drawing on work in Fidelity's servicing ecosystem of 200+ APIs and 60+ integrated applications, this talk covers the delivery practices that keep many teams shipping without breaking each other:
 
-API contract versioning and contract tests as pipeline gates
-Gateway aggregation that replaces five, ten, or more direct calls per screen
-Circuit breakers, bulkheads, exponential backoff, and fallbacks for failure isolation
-OpenTelemetry for end-to-end tracing across team boundaries
-Retiring APIs deliberately instead of letting them linger
+- API contract versioning and contract tests as pipeline gates
+- Gateway aggregation that replaces five, ten, or more direct calls per screen
+- Circuit breakers, bulkheads, exponential backoff, and fallbacks for failure isolation
+- OpenTelemetry for end-to-end tracing across team boundaries
+- Retiring APIs deliberately instead of letting them linger
 
 You leave with an adoption sequence that starts with a central API catalog and named owners, and three DevOps metrics: share of traffic through the aggregation layer, mean time to diagnose cross-service incidents, and incidents caused by breaking API changes.
 
