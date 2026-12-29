@@ -1,6 +1,6 @@
 # Contract Gates and Tracing: Keeping Deployments Safe in a 200+ API Ecosystem
 
-A talk at [Conf42 DevOps 2027](https://www.conf42.com/devops2027) by [Venkateshwarreddyvurumalla-collab](https://www.conf42.com/speaker_Venkateshwarreddyvurumallacollab) (Software Engineer @ Fidelity Investments), January 21 2027. Page: https://www.conf42.com/DevOps_2027_Venkateshwarreddyvurumallacollab_contract_tracing_deployments
+A talk at [Conf42 DevOps 2027](https://www.conf42.com/devops2027) by [Venkatesh Vurumalla](https://www.conf42.com/speaker_Venkatesh_Vurumalla) (Software Engineer @ Fidelity Investments), January 21 2027. Page: https://www.conf42.com/DevOps_2027_Venkatesh_Vurumalla_contract_tracing_deployments
 
 ## Abstract
 
@@ -18,4 +18,4 @@ You leave with an adoption sequence that starts with a central API catalog and n
 
 ## How to cite this talk
 
-Venkateshwarreddyvurumalla-collab, "Contract Gates and Tracing: Keeping Deployments Safe in a 200+ API Ecosystem", Conf42 DevOps 2027, January 21 2027. https://www.conf42.com/DevOps_2027_Venkateshwarreddyvurumallacollab_contract_tracing_deployments
+Venkatesh Vurumalla, "Contract Gates and Tracing: Keeping Deployments Safe in a 200+ API Ecosystem", Conf42 DevOps 2027, January 21 2027. https://www.conf42.com/DevOps_2027_Venkatesh_Vurumalla_contract_tracing_deployments

@@ -1,6 +1,6 @@
 # From 99 Alerts to 3: An LLM Triage Layer for On-Call Without the Hallucination Risk
 
-A talk at [Conf42 DevOps 2027](https://www.conf42.com/devops2027) by [Karthiksthesis-ops](https://www.conf42.com/speaker_Karthiksthesisops) (Sr Computer Scientist 5.5 @ Adobe), January 21 2027. Page: https://www.conf42.com/DevOps_2027_Karthiksthesisops_alerts_llm_triage
+A talk at [Conf42 DevOps 2027](https://www.conf42.com/devops2027) by [Karthik Sanjeeva](https://www.conf42.com/speaker_Karthik_Sanjeeva) (Sr Computer Scientist 5.5 @ Adobe), January 21 2027. Page: https://www.conf42.com/DevOps_2027_Karthik_Sanjeeva_alerts_llm_triage
 
 ## Abstract
 
@@ -17,4 +17,4 @@ In production, about 24,000 anomalies were closed in five days without paging an
 
 ## How to cite this talk
 
-Karthiksthesis-ops, "From 99 Alerts to 3: An LLM Triage Layer for On-Call Without the Hallucination Risk", Conf42 DevOps 2027, January 21 2027. https://www.conf42.com/DevOps_2027_Karthiksthesisops_alerts_llm_triage
+Karthik Sanjeeva, "From 99 Alerts to 3: An LLM Triage Layer for On-Call Without the Hallucination Risk", Conf42 DevOps 2027, January 21 2027. https://www.conf42.com/DevOps_2027_Karthik_Sanjeeva_alerts_llm_triage

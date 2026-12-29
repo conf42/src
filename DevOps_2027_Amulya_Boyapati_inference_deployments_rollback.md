@@ -1,6 +1,6 @@
 # Treat Inference Optimizations Like Deployments: Evidence, SLO Guardrails, and Rollback
 
-A talk at [Conf42 DevOps 2027](https://www.conf42.com/devops2027) by [Amulya-Boyapati](https://www.conf42.com/speaker_AmulyaBoyapati) (Software Engineer @ Stealth), January 21 2027. Page: https://www.conf42.com/DevOps_2027_AmulyaBoyapati_inference_deployments_rollback
+A talk at [Conf42 DevOps 2027](https://www.conf42.com/devops2027) by [Amulya Boyapati](https://www.conf42.com/speaker_Amulya_Boyapati) (Software Engineer @ Stealth), January 21 2027. Page: https://www.conf42.com/DevOps_2027_Amulya_Boyapati_inference_deployments_rollback
 
 ## Abstract
 
@@ -14,4 +14,4 @@ Drawing on experience building inference and AI platform infrastructure at Googl
 
 ## How to cite this talk
 
-Amulya-Boyapati, "Treat Inference Optimizations Like Deployments: Evidence, SLO Guardrails, and Rollback", Conf42 DevOps 2027, January 21 2027. https://www.conf42.com/DevOps_2027_AmulyaBoyapati_inference_deployments_rollback
+Amulya Boyapati, "Treat Inference Optimizations Like Deployments: Evidence, SLO Guardrails, and Rollback", Conf42 DevOps 2027, January 21 2027. https://www.conf42.com/DevOps_2027_Amulya_Boyapati_inference_deployments_rollback

@@ -1,6 +1,6 @@
 # One Catalog, Every Channel: Ending Configuration Drift in Connected-Vehicle Commerce
 
-A talk at [Conf42 DevOps 2027](https://www.conf42.com/devops2027) by [Naveen-Yerramsetti](https://www.conf42.com/speaker_NaveenYerramsetti) (Senior Product Manager @ General Motors), January 21 2027. Page: https://www.conf42.com/DevOps_2027_NaveenYerramsetti_catalog_configuration_drift
+A talk at [Conf42 DevOps 2027](https://www.conf42.com/devops2027) by [Naveen Yerramsetti](https://www.conf42.com/speaker_Naveen_Yerramsetti) (Senior Product Manager @ General Motors), January 21 2027. Page: https://www.conf42.com/DevOps_2027_Naveen_Yerramsetti_catalog_configuration_drift
 
 ## Abstract
 
@@ -12,4 +12,4 @@ Attendees will see how common browse, validation, and configuration services let
 
 ## How to cite this talk
 
-Naveen-Yerramsetti, "One Catalog, Every Channel: Ending Configuration Drift in Connected-Vehicle Commerce", Conf42 DevOps 2027, January 21 2027. https://www.conf42.com/DevOps_2027_NaveenYerramsetti_catalog_configuration_drift
+Naveen Yerramsetti, "One Catalog, Every Channel: Ending Configuration Drift in Connected-Vehicle Commerce", Conf42 DevOps 2027, January 21 2027. https://www.conf42.com/DevOps_2027_Naveen_Yerramsetti_catalog_configuration_drift

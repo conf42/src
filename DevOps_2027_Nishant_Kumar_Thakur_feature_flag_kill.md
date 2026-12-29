@@ -1,6 +1,6 @@
 # The Flag Says Off, Users Say On: What Feature Flag Kill Switches Really Turn Off
 
-A talk at [Conf42 DevOps 2027](https://www.conf42.com/devops2027) by [Nishant Thakur](https://www.conf42.com/speaker_Nishant_Thakur) (Senior Computer Scientist @ Adobe), January 21 2027. Page: https://www.conf42.com/DevOps_2027_Nishant_Thakur_feature_flag_kill
+A talk at [Conf42 DevOps 2027](https://www.conf42.com/devops2027) by [Nishant Kumar Thakur](https://www.conf42.com/speaker_Nishant_Kumar_Thakur) (Senior Computer Scientist @ Adobe), January 21 2027. Page: https://www.conf42.com/DevOps_2027_Nishant_Kumar_Thakur_feature_flag_kill
 
 ## Abstract
 
@@ -18,4 +18,4 @@ Limits: two tools, one model, ten runs per cell, no A/B traffic.
 
 ## How to cite this talk
 
-Nishant Thakur, "The Flag Says Off, Users Say On: What Feature Flag Kill Switches Really Turn Off", Conf42 DevOps 2027, January 21 2027. https://www.conf42.com/DevOps_2027_Nishant_Thakur_feature_flag_kill
+Nishant Kumar Thakur, "The Flag Says Off, Users Say On: What Feature Flag Kill Switches Really Turn Off", Conf42 DevOps 2027, January 21 2027. https://www.conf42.com/DevOps_2027_Nishant_Kumar_Thakur_feature_flag_kill
