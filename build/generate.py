@@ -470,6 +470,15 @@ for event in context.get("events"):
                     % {"to": get_canonical_url(event.get("short_url"))})
         with open(BASE_FOLDER + "/" + _old + ".ics", "w") as f:
             f.write(str(c))
+    # speakers renamed after the lineup went live (renamed_speakers: old name -> new name, 2026-12-29): the talk's old
+    # address forwards to the new one
+    for _was, _is in (event.get("renamed_speakers") or {}).items():
+        for talk in talks_raw:
+            if (talk.get("Name1") or "").strip() == _is:
+                _old = generate_short_url(event, {**talk, "Name1": _was})
+                if _old != talk.get("short_url").replace(".html", ""):
+                    with open(BASE_FOLDER + "/" + _old + ".html", "w") as f:
+                        f.write(redirect_page(get_canonical_url(talk.get("short_url"))))
     # template the secret event page
     if event.get("secret_url") and event.get("released"):
         with open(BASE_FOLDER + "/" + event.get("secret_url") + ".html", "w") as f:
@@ -498,6 +507,12 @@ for speaker, items in speakers.items():
                                 expert_in=_extras[speaker]["expert"], peers=_extras[speaker]["peers"],
                                 photo=_extras[speaker]["picture"], meta=speaker_meta(speaker, items, _cards.get(speaker)), **context))
         register_url(url, lastmod=max((d for d in (released_on(i["event"]) for i in items) if d), default=None))
+# renamed speakers (renamed_speakers in metadata.yml): the old profile forwards, unless somebody still has that name
+for event in context.get("events"):
+    for _was, _is in (event.get("renamed_speakers") or {}).items():
+        if _was not in speakers and _is in speakers:
+            with open(BASE_FOLDER + "/" + generate_speaker_url(_was) + ".html", "w") as f:
+                f.write(redirect_page(get_canonical_url(generate_speaker_url(_is))))
 
 
 # PODCAST
