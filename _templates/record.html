@@ -2195,7 +2195,7 @@
     // a Google Slides link (Marek 2026-10-31): one link + one click. Google won't hand the deck to another site, so a small
     // Apps Script of ours (apps-script/record-slides-link.gs) fetches the PDF and the .pptx (the notes) - decks shared
     // "Anyone with the link" only. A private deck: the old way, the speaker's own browser downloads the PDF, they pick it
-    var SLIDES_LINK = 'https://script.google.com/macros/s/AKfycbzj1mO86bvRcE7VX3F7pX4umDuGVS7wGyMGCP2ygH5NO_E5pVOqoBo_o-3cbzZkDp84IA/exec';   // mark@sreday.com, "conf42 record - Slides link"; empty = the link box stays hidden
+    var SLIDES_LINK = 'https://script.google.com/macros/s/AKfycbzj1mO86bvRcE7VX3F7pX4umDuGVS7wGyMGCP2ygH5NO_E5pVOqoBo_o-3cbzZkDp84IA/exec';   // the SREday workspace account, "conf42 record - Slides link"; empty = the link box stays hidden
     $('gs').hidden = !SLIDES_LINK;
     function gsId() { var m = /docs\.google\.com\/presentation\/(?:u\/\d+\/)?d\/([\w-]{20,})/.exec($('gs-url').value); return m && m[1]; }
     // a deck file shared by link (Marek 2026-10-31: PowerPoint and the rest, not only Google Slides) - the helper knows
@@ -2896,24 +2896,6 @@
     // Talk Highlights stills: one stored (uncompressed) zip of the PNGs, named by order and second, sent to the talk's
     // upload folder between the video and the final check. Whatever goes wrong here is only logged - an upload script
     // that does not know stills yet answers "invalid", a slow line gives up after 3 minutes - and the upload carries on.
-    var CRC = (function () { var t = new Uint32Array(256); for (var n = 0; n < 256; n++) { var c = n; for (var k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
-    function crc32(u8) { var c = 0xFFFFFFFF; for (var i = 0; i < u8.length; i++) c = CRC[(c ^ u8[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }
-    async function zipStore(files) {   // [{ name (ASCII), blob }] -> a zip Blob, method 0 (PNG is compressed already)
-      var parts = [], central = [], at = 0, enc = new TextEncoder();
-      for (var i = 0; i < files.length; i++) {
-        var data = new Uint8Array(await files[i].blob.arrayBuffer()), name = enc.encode(files[i].name), crc = crc32(data);
-        var lh = new DataView(new ArrayBuffer(30)), ch = new DataView(new ArrayBuffer(46));
-        lh.setUint32(0, 0x04034b50, true); lh.setUint16(4, 20, true); lh.setUint32(14, crc, true); lh.setUint32(18, data.length, true); lh.setUint32(22, data.length, true); lh.setUint16(26, name.length, true);
-        ch.setUint32(0, 0x02014b50, true); ch.setUint16(4, 20, true); ch.setUint16(6, 20, true); ch.setUint32(16, crc, true); ch.setUint32(20, data.length, true); ch.setUint32(24, data.length, true);
-        ch.setUint16(28, name.length, true); ch.setUint32(42, at, true);
-        parts.push(lh.buffer, name, data); central.push(ch.buffer, name);
-        at += 30 + name.length + data.length;
-        if (i % 8 === 7) await wait(0);   // the page stays alive between files
-      }
-      var size = central.reduce(function (a, b) { return a + (b.byteLength || b.length); }, 0), end = new DataView(new ArrayBuffer(22));
-      end.setUint32(0, 0x06054b50, true); end.setUint16(8, files.length, true); end.setUint16(10, files.length, true); end.setUint32(12, size, true); end.setUint32(16, at, true);
-      return new Blob(parts.concat(central, [end.buffer]), { type: 'application/zip' });
-    }
     async function upStills(j) {
       try {
         var st = UP.stills || [];

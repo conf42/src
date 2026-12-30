@@ -46,7 +46,7 @@
  * Abuse guards (speakers have no login): honeypot, per-day caps on sessions AND bytes, per-talk cap, strict patterns,
  * sizes. Unmatched uploads are still stored (the factory holds them, it never processes a stranger's file).
  *
- * Deploy (one-time, as mark@sreday.com - the owner of the Speaker Workspace):
+ * Deploy (one-time, as the SREday workspace account - the owner of the Speaker Workspace):
  *   1. https://script.google.com -> New project "Conf42 upload" -> paste this file; Project settings -> Show
  *      "appsscript.json" -> paste apps-script/conf42-upload.appsscript.json.
  *   2. Project settings -> Script properties: UPLOAD_TOKEN = a long random string (the factory's key),
@@ -58,7 +58,7 @@
  */
 
 var VERSION = 12;   // v12: action "restore" (a speaker cut from the lineup whose video came late gets the row back);v11: action "titles" (a talk's Title cell in Excels_for_WWW follows the title on the deck's first slide - only when the cell still holds the title the factory read);v10: action "feedback" (the recorder's Feedback form: a note, screenshots and its log, mailed to the script's owner - NOTIFY_TO if set);v9: ?list also answers `tabs` {tab title: gid} of Excels_for_WWW (the factory's sheet -> CSV; its token's project has no Sheets API); v8: a talk's "screen stills.zip" for its Talk Highlights (start with only `stills` + folder_id; never part of "complete"); v7: action "sheet" (YouTube links into Excels_for_WWW); v2: finish returns Drive's own size + MD5 per file; v3: recorded pings + ?status (no mails)
-var WORKSPACE_ID = '1BBrIvD-vIxdPoDj9jUG5cjPnlD3YWNib';   // "Conf42 Speaker Workspace/Auto upload" (owner mark@sreday.com)
+var WORKSPACE_ID = '1BBrIvD-vIxdPoDj9jUG5cjPnlD3YWNib';   // "Conf42 Speaker Workspace/Auto upload" (owner the SREday workspace account)
 var MANUAL_ID = '1vM_-_JZ8lgWUUyTmWxgOPxExw-FESPRG';    // "Conf42 Speaker Workspace/Manual upload": speakers drop files by hand
 var ORIGINS = ['https://www.conf42.com', 'https://conf42.com'];
 var TZ = 'Europe/London';

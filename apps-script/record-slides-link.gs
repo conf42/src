@@ -9,7 +9,7 @@
 // the file is put in this account's Drive for a few seconds and deleted. The drive.file scope (appsscript.json) means
 // this script only ever sees the files it created itself - never anything else in the account.
 //
-// Lives in mark@sreday.com (project "conf42 record - Slides link"), never the personal gmail.
+// Lives in the SREday workspace account (project "conf42 record - Slides link"), never the personal gmail.
 // Deploy once: script.google.com -> New project -> paste this file (and appsscript.json: Project Settings -> Show
 // "appsscript.json" manifest file in editor) -> Deploy -> New deployment -> Web app, Execute as: Me, Who has access:
 // Anyone -> Deploy -> copy the ".../exec" URL into SLIDES_LINK in _templates/record.html. A changed script needs
