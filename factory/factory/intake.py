@@ -215,6 +215,9 @@ def assess(video, info, row, problem, cfg=None):
         rep["flags"].append("ends early: %s of %s recorded" % (hm(length), hm(want)))
     if (meta.get("stop_reason") or "") in ("crash", "recovered"):
         rep["flags"].append("the recording was recovered after a crash")
+    if meta.get("solo"):                                 # record/solo asked, and the speaker said yes (Marek 2026-12-30)
+        rep["flags"].append("recorded solo by %s, the lineup says %s - check the names on the site" % (
+            info.get("typed") or "one speaker", " & ".join((info.get("talk") or {}).get("names") or [])))
     if meta.get("stop_reason") == "limit":
         rep["flags"].append("stopped at the 2-hour limit - the end may be missing")
     min_s = float(cfg.get("intake_min_seconds", 180))

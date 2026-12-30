@@ -196,3 +196,12 @@ Moving an event mid-way is safe for credits: talks already in Descript are reuse
 **Credits and minutes:** imports use media minutes and each AI edit about 8-12 AI credits per talk; Descript answers
 402 when the plan runs out. The dashboard shows this month's API usage (set `plan_ai_credits_month` /
 `plan_media_minutes_month` to see what is left - Descript has no balance endpoint).
+
+## Talks recorded together (conf42.com/record/team)
+
+2 to 4 speakers, each at home, talk in a call; every page records its own speaker and uploads that part to
+`Auto upload/_parts/<event>/<room>/take-<n>/seat-<n> (<time>)/`. `together.py` runs before the intake: once everybody's part
+is in it lines them up by their clock notes (never by the call), lays them into the team layout, mixes the voices and puts
+one ordinary upload into the event's folder. A missing part, a part without clock notes or a silent microphone is never
+joined: it shows in the event's problems pill. For these talks framing, reslide, highlights, the health cut and the filler
+words are left alone. Tests: `python factory/tests/test_together.py`. By hand: `python -m factory together <folder> <event> <out.mp4>`.

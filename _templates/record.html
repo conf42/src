@@ -574,6 +574,11 @@
     @media (max-width: 880px), (max-aspect-ratio: 9 / 10) {
       body:not(.narrow-ok) .narrow { display: flex; position: fixed; inset: 0; z-index: 30; align-items: center; justify-content: center; padding: 20px; background: rgba(5,8,20,.82); }
     }
+    /* conf42.com/record asks first: solo or a team (Marek 2026-12-30) */
+    .ways { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 18px; }
+    .way { display: block; padding: 22px 18px; border-radius: 18px; text-decoration: none; color: var(--text); background: color-mix(in srgb, var(--c) 14%, transparent); border: 2px solid color-mix(in srgb, var(--c) 55%, transparent); transition: transform .15s ease, background-color .2s ease; }
+    .way:hover, .way:focus-visible { transform: translateY(-2px); background: color-mix(in srgb, var(--c) 26%, transparent); }
+    .way svg { width: 38px; height: 38px; fill: none; stroke: var(--c); stroke-width: 1.7; stroke-linecap: round; } .way b { display: block; margin: 10px 0 4px; font-size: 1.25rem; font-weight: 800; } .way small { color: var(--muted); font-size: .85rem; line-height: 1.4; }
     /* recording as a team (record_team.js.html) */
     .t-count { font-size: 1.05rem; } .t-count b { font-size: 1.7rem; font-weight: 800; color: var(--green); } .t-count .bad { color: var(--amber); font-size: .8rem; }
     .t-pin { display: flex; align-items: center; gap: 12px; margin: 10px 0; padding: 10px 14px; border-radius: 14px; background: rgba(8,12,30,.55); border: 1px solid var(--edge); }
@@ -695,7 +700,7 @@
           {% if team %}<h2>Your team</h2><div id="team-slot"></div>{% endif %}
           <h2>Your setup</h2>
           <div class="row" style="--c:var(--violet)">
-            <button data-tip="Change the camera, add a co-presenter, or turn the camera off."><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg><span><b>Camera</b><em id="sum-cam">-</em></span><i>Change</i></button>
+            <button data-tip="Change the camera{% if not team and not solo %}, add a co-presenter,{% endif %} or turn {% if team or solo %}it{% else %}the camera{% endif %} off."><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg><span><b>Camera</b><em id="sum-cam">-</em></span><i>Change</i></button>
             <div class="body slot" data-ctl="cam" hidden></div>
           </div>
           <div class="row" style="--c:var(--blue)">
@@ -775,7 +780,7 @@
       <div id="cam-on" hidden>
         <label class="l" for="cam">Camera - 1st speaker</label>
         <select id="cam" data-tip="The camera that goes in the circle."></select>
-        <div class="duo" id="duo"{% if team %} hidden{% endif %} data-tip="Two of you in the same room, each with a camera? Choose co-presenter for a second circle."><button data-duo="0">I'm presenting alone</button><button data-duo="1">I have a co-presenter here with me</button></div>
+        <div class="duo" id="duo"{% if team or solo %} hidden{% endif %} data-tip="Two of you in the same room, each with a camera? Choose co-presenter for a second circle."><button data-duo="0">I'm presenting alone</button><button data-duo="1">I have a co-presenter here with me</button></div>
         <div id="cam2-wrap" hidden>
           <label class="l" for="cam2">Camera - 2nd speaker</label>
           <select id="cam2" data-tip="The second speaker’s camera - a different one from yours."></select>
@@ -874,8 +879,18 @@
     <div class="hello-l">
       <img src="{{ root }}assets/conf42/CONF42_WHITE.png" alt="Conf42" style="height:30px">
       {% if team %}<h1>Record your talk together</h1>
-      <p>2 to 4 speakers, each at your own computer. First: which conference, and who are you?</p>{% else %}<h1>Welcome to the speaker studio</h1>
-      <p>Let's record your talk. First: which conference, and who are you?</p>{% endif %}
+      <p>2 to 4 speakers, each at your own computer. First: which conference, and who are you?</p>{% else %}<div id="hello-t"><h1>Welcome to the speaker studio</h1>
+      <p>{% if ask %}Are you recording solo, or as a team?{% else %}Let's record your talk. First: which conference, and who are you?{% endif %}</p></div>{% endif %}
+      {% if ask %}<div class="ways">
+        <a class="way" href="{{ root }}record/solo" style="--c:var(--violet)"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c.8-5 4-7 8-7s7.2 2 8 7"/></svg><b>Solo</b><small>It’s just me</small></a>
+        <a class="way" href="{{ root }}record/team" style="--c:var(--blue)"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="3.2"/><circle cx="16.5" cy="9" r="3.2"/><path d="M2 20c.6-4 3-5.6 6-5.6s5 1.4 5.8 4.6M13.5 15c.9-.4 1.900-.6 3-.6 3 0 5 1.600 5.500 5.600"/></svg><b>Team</b><small>2 to 4 people, each at their own computer</small></a>
+      </div>{% endif %}{% if solo %}<div id="solo-q" hidden>
+        <h1>Are you sure you want to proceed with solo recording?</h1>
+        <p id="solo-w"></p>
+        <button class="btn go wide" id="solo-yes" style="--c:var(--hi)">Yes, solo</button>
+        <a class="btn wide" id="solo-no" href="{{ root }}record/team" style="margin-top:10px">No, record as a team</a>
+      </div>{% endif %}
+      <div id="hello-f"{% if ask %} hidden{% endif %}>
       <label class="l" for="ev">Conference</label>
       <div id="slot-ev"><select id="ev" aria-label="Conference" data-tip="The conference you’re recording for - it sets the overlay’s colours and title."></select></div>
       <label class="l" for="name">Your name</label>
@@ -884,6 +899,7 @@
       <div class="msg" id="match" hidden></div>
       <p style="margin:12px 0 18px;font-size:.85rem">Your video will be saved as <b id="fname" style="color:var(--text)">Your Name.mp4</b></p>
       <button class="btn go wide" id="hello-go" style="--c:var(--hi)">Let's go</button>
+      </div>
     </div>
     <!-- what the studio is, in 3 points (Marek 2026-10-31) -->
     <div class="hello-r">
@@ -1256,11 +1272,16 @@
     function helloGo() {
       if (!speaker()) { $('name').classList.add('need'); $('name').focus(); return; }
       fullName();
-      $('who-bar').appendChild($('ev')); $('who-bar').appendChild($('name')); $('hello').hidden = true; dimmed(false);
+      {% if solo %}if (S.talk && S.talk.names.length > 1 && store.get('solo') !== S.talk.k) {   // was a team talk: asked once per talk
+        $('solo-w').innerHTML = '<b>' + esc(S.talk.title) + '</b> is listed with ' + esc(S.talk.names.filter(function (x) { return x !== S.who; }).join(' and ')) + '.';
+        $('hello-t').hidden = $('hello-f').hidden = true; $('solo-q').hidden = false; $('solo-yes').focus(); return;
+      }
+      {% endif %}$('who-bar').appendChild($('ev')); $('who-bar').appendChild($('name')); $('hello').hidden = true; dimmed(false);
       if (S.step === 0) setTimeout(sysTalk, 600);
     }
     $('hello-go').addEventListener('click', helloGo);
-    $('ev').addEventListener('change', function () {
+    {% if solo %}$('solo-yes').addEventListener('click', function () { store.set('solo', S.talk.k); $('hello-t').hidden = $('hello-f').hidden = false; $('solo-q').hidden = true; helloGo(); });
+    {% endif %}    $('ev').addEventListener('change', function () {
       S.ev = EVENTS[+$('ev').value]; store.set('ev', S.ev.slug);
       backdrop(); fillNames(); nameShown(true); relayout(true);
     });
@@ -2541,7 +2562,7 @@
         hudStart();
         // the corgi stays awake while recording (Marek 2026-10-25: dog trivia distracts the speaker): woken quietly, no hop
         var cg = $('corgi'); if (cg.classList.contains('sleep')) { cg.classList.remove('sleep'); clearInterval(dream.t); if ($('bubble').classList.contains('thought')) $('bubble').hidden = true; }
-        S.recCtx = { ev: S.ev, talk: S.talk, typed: typed(), name: name, mode: S.mode, src: S.src, cams: S.cam.filter(Boolean).length, entry: S.recE || null };
+        S.recCtx = { {% if solo %}solo: true, {% endif %}ev: S.ev, talk: S.talk, typed: typed(), name: name, mode: S.mode, src: S.src, cams: S.cam.filter(Boolean).length, entry: S.recE || null };
         S.recording = true; S.file = base + '.mp4'; S.warn10 = S.warn1 = 0; S.paused = false; S.pauses = []; S.pauseCount = 0; $('pause').hidden = false; pauseShown();
         document.body.classList.add('locked'); $('zoom0').disabled = $('zoom1').disabled = true;
         all('#studio .row .body').forEach(function (x) { x.hidden = true; });
@@ -3178,7 +3199,7 @@
                         deck_marks: (S.deckMarks || []).filter(function (x) { return x[2]; }).map(function (x) { return x[0] + ':' + x[1]; }).join(' ').slice(0, 6000),
                         deck_marks_x: (S.deckMarks || []).filter(function (x) { return !x[2]; }).map(function (x) { return x[0] + x[1]; }).join(' ').slice(0, 6000),
                         stills: S.pdf ? 0 : (S.stills || []).length, stills_off: S.stillsOff || '', stills_ms: Math.max.apply(null, [0].concat((S.stills || []).map(function (x) { return x.ms || 0; }))),
-                        slide_pages: S.pdf ? S.pages : 0, recorder: UP_V, browser: (navigator.userAgent.match(/(Edg|OPR|Chrome|Firefox|Safari)\/[\d.]+/) || [''])[0] } };
+                        slide_pages: S.pdf ? S.pages : 0, solo: !!(c.solo && c.talk && c.talk.names.length > 1), recorder: UP_V, browser: (navigator.userAgent.match(/(Edg|OPR|Chrome|Firefox|Safari)\/[\d.]+/) || [''])[0] } };
       // the file on the disk was cut short: the browser's whole copy is the one to send (2026-12-30: the stump went up, as "Saved")
       if (!m.onDisk) { UP.pendingBrowserCopy = true; UP.warned = false; }
       UP.unsent = true; upSave(j);   // a reload before they choose: offered again
@@ -3194,7 +3215,7 @@
       var who = (j.ctx.talk && j.ctx.talk.names ? j.ctx.talk.names.join(' & ') : j.ctx.name) || j.ctx.name;
       // a talk with two (or more) speakers (Marek 2026-11-13): never uploaded automatically - every speaker's recording
       // has to come together first, so they gather them and upload them by hand
-      if (j.ctx.talk && (j.ctx.talk.names || []).length > 1) {
+      if (j.ctx.talk && (j.ctx.talk.names || []).length > 1 && !j.ctx.solo) {
         upShow('<h2>Your recording is ready</h2>' +
           '<p class="upm-what"><b>' + esc(j.file) + '</b> · ' + esc(j.len) + '<br>' + esc(who) + ' · ' + esc(j.ctx.ev.label) + '</p>' +
           '<p class="upm-warn">It looks like you’re presenting with another person. Please gather all recordings and upload them manually to the drive.</p>' +

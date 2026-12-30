@@ -40,10 +40,13 @@ def generate(env, context, base_folder):
     tpl = env.get_template("record.html")
     # record/team (Marek 2026-12-30): the same studio for 2 to 4 speakers at home, each recording their own part
     os.makedirs(os.path.join(base_folder, "record"), exist_ok=True)
-    for path, team, root in (("record.html", False, "./"), ("record/team.html", True, "../")):
+    # /record itself stays the old recorder (co-presenter in the room included) until metadata.yml says
+    # record_team_live: true; from then on it asks "solo, or as a team?" and nothing else
+    live = bool(context.get("record_team_live"))
+    for path, mode, root in (("record.html", "ask" if live else "", "./"), ("record/solo.html", "solo", "../"), ("record/team.html", "team", "../")):
         with open(os.path.join(base_folder, path), "w", encoding="utf-8") as f:
-            f.write(tpl.render(rec_events=evs, rec_v=v, team=team, root=root, **context))
-    print("Writing out record.html and record/team.html (%d events)" % len(evs))
+            f.write(tpl.render(rec_events=evs, rec_v=v, team=mode == "team", solo=mode == "solo", ask=mode == "ask", root=root, **context))
+    print("Writing out record.html, record/solo.html and record/team.html (%d events)" % len(evs))
 
 
 def generate_factory(env, context, base_folder, gate):
