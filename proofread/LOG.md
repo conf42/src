@@ -32,3 +32,4 @@
 2026-12-26 | sreday/2027-nyc-q1 | fixed 0, sheet-only 0, clean 1, refused 0
 2026-12-28 | conf42/DEVOPS_2027, sreday/2027-nyc-q1, sreday/2027-warsaw-q1 | fixed 8, sheet-only 0, clean 32, refused 0
 2026-12-29 | sreday/2027-london-q1, conf42/DEVOPS_2027 | fixed 10, sheet-only 0, clean 23, refused 0
+2026-12-30 | sreday/2027-katowice-q2, sreday/2027-nyc-q1, sreday/2027-warsaw-q1, platformday/2027-nyc-q1, conf42/FINOPS_2027 | fixed 8, sheet-only 0, clean 32, refused 0
