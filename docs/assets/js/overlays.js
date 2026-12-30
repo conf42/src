@@ -58,13 +58,13 @@ function ovDraw(cv, kind, d, logo) {
 }
 // a team of 2 to 4, each recording at home (conf42.com/record/team, 2026-12-30): 'showN' = somebody shows something,
 // 'bigN' = the big picture, faces only. rect = the slides' window, faces = circles, panels = faces in the big picture,
-// both in seat order, so nobody changes place. The factory lays the parts out by the same numbers (together.py)
+// both in seat order, so nobody changes place. Marek's picks, 2026-12-30: 1B 2A 3A 4B 5B, no names under the faces. The factory lays the parts out by the same numbers (together.py)
 var OV_TEAM = {
   show2: { rect: [336.66, 360.95, 1246.68, 701.25], faces: [[214.5, 214.5, 164.3], [1705.5, 214.5, 164.3]], as: 'co-talk' },
   show3: { rect: [373.1, 203.75, 1532.9, 862.25], faces: [[187, 166, 126], [187, 466, 126], [187, 766, 126]], band: [373, 20, 1533, 156], sticker: [84, 916, 196] },
-  show4: { rect: [373.1, 203.75, 1532.9, 862.25], faces: [[187, 122, 92], [187, 350, 92], [187, 578, 92], [187, 806, 92]], band: [373, 20, 1533, 156], sticker: [112, 950, 150] },
-  big2: { panels: [[40, 40, 902, 960], [978, 40, 902, 960]] },
-  big3: { panels: [[154, 144, 788, 443], [978, 144, 788, 443], [566, 621, 788, 443]], band: [154, 20, 1612, 90], slim: 1, sticker: [30, 846, 240] },
+  show4: { rect: [336.66, 360.95, 1246.68, 701.25], faces: [[168, 200, 140], [1752, 200, 140], [168, 536, 140], [1752, 536, 140]], band: [352, 40, 1216, 197], sticker: [26, 806, 290] },
+  big2: { panels: [[52, 250, 890, 750], [978, 250, 890, 750]], band: [260, 24, 1608, 156], sticker: [40, 18, 204] },
+  big3: { panels: [[40, 40, 589, 960], [665, 40, 590, 960], [1291, 40, 589, 960]] },
   big4: { panels: [[80, 34, 862, 470], [978, 34, 862, 470], [80, 540, 862, 470], [978, 540, 862, 470]] }
 };
 // the New design (Marek 2026-10-13, round-2 option "a-frost"): the same holes, band and text, the flat parts turned

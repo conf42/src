@@ -73,10 +73,32 @@ def screens():
         if not line or line[-1][1:] != (x["layout"], x["who"] and x["who"].seat):
             line.append((round(at / 60, 1), x["layout"], x["who"] and x["who"].seat))
         at += x["n"]
-    want = [(0.0, "big3", None), (10.2, "show3", 1), (20.4, "show3", 2), (30.0, "show2", 2), (33.1, "show3", 2), (38.0, "big3", None)]
+    want = [(0.0, "big3", None), (10.2, "show3", 1), (20.4, "show3", 2), (30.0, "show2", 2), (33.1, "show3", 2), (38.7, "big3", None)]   # B hears "Big picture" 0.7 s late
     check("plan: big, A, B, C away, C back, big", [x[1:] for x in line] == [x[1:] for x in want] and all(abs(x[0] - y[0]) < .15 for x, y in zip(line, want)), line)
-    check("plan: whole frames, nothing lost", abs(at - 48400 * .06) <= 2, at)
+    check("plan: whole frames, nothing lost (but the very first ones)", -12 <= at - 48400 * .06 <= 2, at)
     check("plan: never two shows, no piece over a minute", all(x["n"] <= T.CHUNK * 1.2 for x in pl))
+
+
+def late_presenter():
+    """Big picture pressed by somebody else: the presenter's file turns 0.8 s later, and the talk with it."""
+    class P:
+        def __init__(self, seat, shown):
+            self.seat, self.shown, self.t0, self.t1 = seat, shown, 0, 60000
+
+        def at(self, us):
+            return us / 1000.0
+
+        def scene(self, T):
+            return [s for us, s, _ in self.shown if us / 1000.0 <= T][-1]
+    a = P(1, [[0, "show", "slides"], [1050000, "big", "none"], [9980000, "show", "slides"], [20800000, "big", "none"]])
+    b = P(2, [[0, "big", "none"]])
+    log = [{"t": 10000, "type": "view", "val": 1}, {"t": 20000, "type": "view"}]
+    pl = T.plan([a, b], [(1000, 40000)], log)
+    check("plan: the big picture waits for the presenter's page", not [c for c in pl if not c["who"] and any(s == "show" for _, s in c["faces"])]
+          and [c["layout"] for c in pl] == ["big2", "show2", "big2"], [(c["layout"], c["n"], [s for _, s in c["faces"]]) for c in pl])
+    a.shown = a.shown[:3]                                # its connection is gone: it never hears
+    pl = T.plan([a, b], [(1000, 40000)], log)
+    check("plan: but not for ever", [c["layout"] for c in pl] == ["big2", "show2", "big2"] and abs(pl[1]["n"] - 13 * 60) < 5, [(c["layout"], c["n"]) for c in pl])
 
 
 def layouts():
@@ -201,6 +223,6 @@ def whole():
 
 
 if __name__ == "__main__":
-    clocks(), screens(), layouts(), whole()
+    clocks(), screens(), late_presenter(), layouts(), whole()
     print("\n%s" % ("FAILED: " + "; ".join(FAILS) if FAILS else "all good"))
     sys.exit(1 if FAILS else 0)

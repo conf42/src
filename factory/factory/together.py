@@ -25,6 +25,7 @@ problems pill says who and what. Somebody who dropped out for a while: the layou
 import concurrent.futures
 import datetime
 import json
+import math
 import os
 import re
 import shutil
@@ -36,6 +37,7 @@ from . import media, overlay
 FPS, RATE, HOP = 60, 48000, 480                          # HOP: the voices are weighed every 10 ms
 CHUNK = 60 * FPS                                         # the picture is made in pieces of a minute at most: each piece
                                                          # finds its place in the files again, so drift never adds up
+HOLD = 3000                                              # ms: how long a presenter's page may take to hear "Big picture"
 FADE = .25                                               # one short, quiet transition between two layouts
 WINDOW = (373.1, 203.75, 1532.9, 862.25)                 # where a part's file has its slides (overlays.js 'default') ...
 CIRCLE = (188, 188, 159)                                 # ... its face ...
@@ -45,10 +47,10 @@ LAYOUTS = {
     "show1": {"kind": "default", "rect": WINDOW, "spots": [CIRCLE]},
     "show2": {"rect": (336.66, 360.95, 1246.68, 701.25), "spots": [(214.5, 214.5, 164.3), (1705.5, 214.5, 164.3)]},
     "show3": {"rect": WINDOW, "spots": [(187, 166, 126), (187, 466, 126), (187, 766, 126)]},
-    "show4": {"rect": WINDOW, "spots": [(187, 122, 92), (187, 350, 92), (187, 578, 92), (187, 806, 92)]},
+    "show4": {"rect": (336.66, 360.95, 1246.68, 701.25), "spots": [(168, 200, 140), (1752, 200, 140), (168, 536, 140), (1752, 536, 140)]},
     "big1": {"kind": "no-facecam", "spots": [FRAME]},
-    "big2": {"spots": [(40, 40, 902, 960), (978, 40, 902, 960)]},
-    "big3": {"spots": [(154, 144, 788, 443), (978, 144, 788, 443), (566, 621, 788, 443)]},
+    "big2": {"spots": [(52, 250, 890, 750), (978, 250, 890, 750)]},
+    "big3": {"spots": [(40, 40, 589, 960), (665, 40, 590, 960), (1291, 40, 589, 960)]},
     "big4": {"spots": [(80, 34, 862, 470), (978, 34, 862, 470), (80, 540, 862, 470), (978, 540, 862, 470)]},
 }
 
@@ -173,6 +175,12 @@ def plan(parts, spans, log):
         who = next((p for p in showing if p.seat == want), None)
         if not who and want and showing:                 # the next one's page is not there yet: the last one stays on
             who = showing[0]
+        if not who and not want and showing:             # big picture pressed by somebody else: the presenter's page hears
+            since = max([t for t, _ in views if t <= T], default=None)      # it up to a second later, and its file is still
+            if since is not None and T - since < HOLD:                      # on the slides until then: so is the talk
+                who = showing[0]
+            else:                                        # its own press reaches the log a frame or two after its picture
+                who = next((p for p in showing if any(v == p.seat and 0 < t - T < 500 for t, v in views)), None)
         return {"who": who, "faces": here, "layout": ("show" if who else "big") + str(len(here))}
 
     out, ms = [], 1000.0 / FPS
@@ -181,7 +189,7 @@ def plan(parts, spans, log):
         edges = {0, total}
         for p in parts:                                  # every moment something may change
             edges |= {round((t - a) / ms) for t in [p.at(s[0]) for s in p.shown] + [p.t0 + 60, p.t1 - 60]}
-        edges |= {round((t - a) / ms) for t, _ in views}
+        edges |= {round((t + d - a) / ms) for t, v in views for d in ((0, -500) if v else (0, HOLD))}
         edges = sorted(e for e in edges if 0 <= e <= total)
         for e, f in zip(edges, edges[1:]):
             st = state(a + (e + .5) * ms) or {"who": None, "faces": [], "layout": None}
@@ -192,6 +200,8 @@ def plan(parts, spans, log):
                 out.append(dict(st, key=key, span=a, T=a + e * ms, n=f - e))
     if any(not c["faces"] for c in out):                 # nobody there at all: that stretch is no talk
         out = [c for c in out if c["faces"]]
+    if len(out) > 1 and out[0]["n"] <= 12 and not out[0]["who"] and any(s == "show" for _, s in out[0]["faces"]):
+        out = out[1:]                                    # the very first frames, a page still turning to the big picture
     done = []
     for c in out:
         while c["n"] > CHUNK * 1.2:                      # minutes on one layout: in pieces
@@ -226,7 +236,8 @@ def picture(c, ov, dest, last=None):
         x, y, w, h = (s[0] - s[2], s[1] - s[2], 2 * s[2], 2 * s[2]) if len(s) == 3 else s
         x, y, w, h = int(x) - int(x) % 2, int(y) - int(y) % 2, even(w + 3), even(h + 3)
         r = CIRCLE[2] - 1.5
-        src = FRAME if scene == "big" else (CIRCLE[0] - r, CIRCLE[1] - r, 2 * r, 2 * r)
+        kx, ky = (1, 1) if len(s) == 3 else (w / math.hypot(w, h), h / math.hypot(w, h))   # a panel: what fits inside the
+        src = FRAME if scene == "big" else (CIRCLE[0] - r * kx, CIRCLE[1] - r * ky, 2 * r * kx, 2 * r * ky)   # circle, no ring
         both = p is c["who"]
         g.append("[%d:v]%s%s" % (i, steady, ",split=2[w][f%d]" % i if both else "[f%d]" % i))
         g.append("[f%d]crop=%d:%d:%d:%d,scale=%d:%d:flags=bicubic:out_range=tv,format=yuv420p[a%d]" % ((i,) + fit(src, w, h) + (w, h, i)))
