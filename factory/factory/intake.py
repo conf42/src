@@ -786,7 +786,11 @@ class Intake:
                     slide_flags = ["no slides came with the recording"]
                 # the wrong NAME picked in the recorder (a slip of the mouse)? The deck says whose talk it is - a
                 # drifted title is normal, a deck from another planet is not (not asked once Marek picked the talk)
-                if spath and not orow:
+                team = info.get("team") or {}           # joined from its speakers' own parts (together.py): its deck is
+                if team:                                 # several decks, its overlay a team's, and what was off is said
+                    rec["team"] = len(team.get("names") or []) or 2
+                    pre_flags += [str(f)[:200] for f in team.get("flags") or []]
+                if spath and not orow and not team:
                     from .cloud import deck_pages
                     first, more = deck_pages(spath)
                     other, note = really(row, first, more, talk_list)
@@ -820,7 +824,7 @@ class Intake:
                                                                      "was": mine.get("title") or "", "title": new_title})
                 # the wrong conference picked in the recorder? (not asked again once Marek accepted it, or once
                 # it was re-filed here: what was decided stays)
-                if override != "accept" and not info.get("refiled"):
+                if override != "accept" and not info.get("refiled") and not team:
                     verdict, other, why = self.conference_check(slug, row, vpath, spath, sf)
                     if verdict == "refile":
                         if self.refile(slug, st, up, files, info, rec, other, why) is not False:
@@ -839,7 +843,7 @@ class Intake:
                     decided_for[key] = {"seconds": float((info.get("meta") or {}).get("seconds") or 0), "md5": video_meta.get("md5Checksum")}
                     if rec.get("refiled_from"):
                         rep["flags"].append("recorded under %s - re-filed here, the overlay is swapped" % rec["refiled_from"])
-                    if not self.dry_run and spath:       # a deck the picture did not follow, put back (reslide.py)
+                    if not self.dry_run and spath and not team:       # a deck the picture did not follow, put back (reslide.py)
                         from . import reslide
                         rs = reslide.by_marks(vpath, spath, slug, info.get("meta") or {}, self.cfg, self.log)
                         if rs.get("done"):
@@ -984,6 +988,20 @@ class Intake:
         except Exception as e:                           # noqa: BLE001 - a move that fails is retried next pass
             rec["done"] = False
             self.log("intake: could not move %s (%s)" % (up["name"], e))
+
+
+def team_talks(slug):
+    """The talks of an event that were recorded as a team (together.py): the steps that read ONE speaker's picture or
+    cut words out of it leave them alone (pipeline.py)."""
+    p = os.path.join(REPO_RUNS, slug, "intake.json")
+    if not os.path.exists(p):
+        return set()
+    with open(p, encoding="utf-8") as f:
+        items = json.load(f).get("items", {}).values()
+    newest = {}
+    for r in sorted((r for r in items if r.get("outcome") == "accept" and r.get("talk")), key=lambda r: r.get("decided") or ""):
+        newest[r["talk"]] = bool(r.get("team"))
+    return {k for k, team in newest.items() if team}
 
 
 def release(slug, folder_id, outcome, talk=None):

@@ -653,6 +653,11 @@ class Run:
         f = self.framed(key)
         return f if os.path.exists(f) else os.path.join(self.inp, self.talk(key)["source"])
 
+    def team(self, key):
+        """Recorded by 2 to 4 people at home and joined (together.py): the picture is right as it is."""
+        from . import intake
+        return key in intake.team_talks(self.ev["short_url"])
+
     def frame_step(self, key):
         """Once per talk, before the render and the upload. Never fails the talk; what was done or why not is in
         t["framing"]. On a new runner (the file is gone, the talk not uploaded yet) it is simply done again."""
@@ -660,7 +665,7 @@ class Run:
         t = self.talk(key)
         with self.frame_locks.setdefault(key, threading.Lock()):
             was = t.get("framing") or {}
-            if key == events.TEST_TALK or str(self.cfg.get("framing", True)).lower() in ("false", "0", "no") \
+            if key == events.TEST_TALK or self.team(key) or str(self.cfg.get("framing", True)).lower() in ("false", "0", "no") \
                     or not highlights.since(self.cfg, self.ev):
                 return
             if was and not was.get("retry") and (not was.get("done") or os.path.exists(self.framed(key))):
@@ -685,7 +690,7 @@ class Run:
         the talk's state (t["reslide"]) and, when slides were put back, in its QA flags."""
         from . import reslide
         t = self.talk(key)
-        if t.get("reslide") or key == events.TEST_TALK or str(self.cfg.get("reslide", True)).lower() in ("false", "0", "no"):
+        if t.get("reslide") or key == events.TEST_TALK or self.team(key) or str(self.cfg.get("reslide", True)).lower() in ("false", "0", "no"):
             return
         pdf = os.path.join(self.slides_dir, "%s - %s.pdf" % (key, self.ev["title"]))
         if not os.path.exists(pdf):
@@ -704,7 +709,7 @@ class Run:
         Made once, from the talk's original video while it is on this machine; a redone talk gets new ones."""
         from . import highlights
         t = self.talk(key)
-        if not highlights.since(self.cfg, self.ev) or (t.get("highlights") and not (t["highlights"] or {}).get("retry")):
+        if not highlights.since(self.cfg, self.ev) or (t.get("highlights") and not (t["highlights"] or {}).get("retry")) or self.team(key):
             return
         with self.lock:
             t["current"] = "highlights"
@@ -869,7 +874,10 @@ class Run:
                     raise RuntimeError("edits paused: " + self.state["edits_paused"])
                 self.set(key, "edit", "running")
                 before = self.edited_lengths(d, pid, key)
-                j = d.edit(pid, cid, cfg["edit_prompt"].format(composition=key, **cfg), on_progress=progress("edit"))
+                prompt = cfg["edit_prompt"]
+                if self.team(key):                       # a word cut out of one voice would cut the others' picture
+                    prompt = prompt.replace("Remove all filler words.", "Keep the filler words.")
+                j = d.edit(pid, cid, prompt.format(composition=key, **cfg), on_progress=progress("edit"))
                 credits = float(j["result"].get("ai_credits_used") or 0)
                 self.record_edit(cid, key, credits)
                 self.set(key, "edit", "done", report=j["result"].get("agent_response", ""), credits=credits, job_id=j.get("job_id"))
@@ -980,6 +988,9 @@ class Run:
         t = self.talk(key)
         if not self.cfg.get("health_check", True):
             self.set(key, "health", "done", note="switched off in settings")
+            return
+        if self.team(key):                               # starts at the agreed moment, its sound was looked at when it was joined
+            self.set(key, "health", "done", note="recorded as a team: checked when the parts were joined")
             return
         self.set(key, "health", "running", label="checking the sound and the start / end of the video")
         rep = media.health(up, self.cfg)

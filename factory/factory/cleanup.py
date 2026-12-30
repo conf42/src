@@ -124,11 +124,30 @@ class Cleanup:
             if slug == "_factory":
                 self.factory_bins(evf["id"])
                 continue
+            if slug == "_parts":
+                self.team_parts(evf["id"])
+                continue
             if slug.startswith("_") or not due(slug, self.cfg, self.today):
                 continue
             state, tube = intake.Intake(self.d).load(slug), on_youtube(slug)
             for up in self.d.children(evf["id"], folders_only=True):
                 self.upload_folder(slug, up, "Auto upload/%s/%s" % (slug, up["name"]), state, tube)
+
+    def team_parts(self, fid):
+        """The speakers' own parts of talks recorded together: they go once the joined talk is on YouTube."""
+        for evf in self.d.children(fid, folders_only=True):
+            slug = evf["name"]
+            if not due(slug, self.cfg, self.today):
+                continue
+            teams, tube = intake.Intake(self.d).load(slug).get("teams") or {}, on_youtube(slug)
+            for room in self.d.children(evf["id"], folders_only=True):
+                for take in self.d.children(room["id"], folders_only=True):
+                    rec = teams.get(room["name"] + "/" + take["name"]) or {}
+                    state = {"accept": rec.get("status") == "joined", "superseded": rec.get("status") == "replaced"}
+                    outcome = next((k for k, v in state.items() if v), None)
+                    for seat in self.d.children(take["id"], folders_only=True):
+                        self.upload_folder(slug, seat, "Auto upload/_parts/%s/%s/%s" % (slug, room["name"], take["name"]),
+                                           {"items": {seat["id"]: {"outcome": outcome, "talk": rec.get("talk")}}}, tube)
 
     def factory_bins(self, fid, path="Auto upload/_factory", depth=3):
         """Rejected / Superseded uploads: the event comes from each upload's talk.json."""

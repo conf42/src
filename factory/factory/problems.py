@@ -115,6 +115,15 @@ def items(slug, state, intake_state, youtube, lines=(), skipped=()):
             for flag in rec["flags"]:
                 if "re-filed" not in flag:
                     out.append(item("look", "%s: %s" % (rec.get("talk") or who, flag)))
+    two_days = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=2)).isoformat()
+    for r in ((intake_state or {}).get("teams") or {}).values():     # recorded together (together.py)
+        who = " & ".join(r.get("names") or []) or "a team"
+        if r.get("status") == "held":
+            out.append(item("look", "the team recording of %s is held: %s" % (who, r.get("reason") or "no reason given")))
+        elif r.get("status") == "waiting" and r.get("reason"):
+            out.append(item("fail", "the team recording of %s could not be joined (%s) - tried again every pass" % (who, str(r["reason"])[:160])))
+        elif r.get("status") == "waiting" and (r.get("since") or "9") < two_days:
+            out.append(item("look", "the team recording of %s still waits for %s" % (who, ", ".join(r.get("missing") or ["a part"]))))
     for name in skipped:
         out.append(item("look", "Drive would not hand out %s" % name))
     for l in lines:

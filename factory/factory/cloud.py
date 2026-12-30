@@ -45,7 +45,7 @@ import tempfile
 import threading
 import traceback
 
-from . import app, drive as linkdrive, events, gdrive, intake, pipeline, sheetcsv
+from . import app, drive as linkdrive, events, gdrive, intake, pipeline, sheetcsv, together
 
 
 def summary_md(lines):
@@ -303,7 +303,10 @@ def auto_owned(slug):
     out = {}
     if os.path.exists(p):
         with open(p, encoding="utf-8") as f:
-            for r in json.load(f).get("items", {}).values():
+            st = json.load(f)
+            for k in together.waiting_talks(st.get("teams")):
+                out[k] = {"source": "conf42.com/record/team", "deck": False}
+            for r in st.get("items", {}).values():
                 if r.get("outcome") in ("accept", "hold") and r.get("talk"):
                     o = out.setdefault(r["talk"], {"source": "conf42.com/record", "deck": False})
                     o["deck"] = o["deck"] or bool(r.get("slides_id"))
@@ -586,19 +589,27 @@ def main(argv):
         print("cloud: lineups not read (%s)" % e)
         lineups = {}
     sorter = intake.Intake(drive, cfg, use_claude=use_claude, dry_run=dry, active=lineups)
+    teams = together.Together(drive, sorter, dry_run=dry)   # 2 to 4 speakers' own parts -> one ordinary upload
+    try:
+        teams.run(slugs)
+    except Exception as e:                               # noqa: BLE001 - everybody else's talks go on
+        teams.failed.append("team recordings not read: %s" % e)
     accepted = sorter.run(slugs)
     if sorter.refiled and not dry:                       # uploads moved to the conference they belong to: taken now
         moved = sorted(set(sorter.refiled))
         sorter.refiled = []
         for slug, keys in sorter.run(moved).items():
             accepted[slug] = (accepted.get(slug) or []) + keys
-    failed = list(sorter.failed)                         # the pass carries on, and ends red so it is seen
+    failed = teams.failed + list(sorter.failed)                         # the pass carries on, and ends red so it is seen
     if failed:
         lines += ["\n### FAILED - tried again next pass"] + ["- **%s**" % f for f in failed]
     for slug in sorted(set(intake_events(slugs)) | set(accepted)):
         st = sorter.states.get(slug) or intake.Intake(drive).load(slug)
         items = sorted(st.get("items", {}).values(), key=lambda r: r.get("decided") or "", reverse=True)
         lines.append("\n### %s - intake" % slug)
+        for k, r in sorted((st.get("teams") or {}).items()):
+            lines.append("- team %s: **%s** %s%s" % (k, r.get("status"), " & ".join(r.get("names") or []),
+                                                    " - waits for " + ", ".join(r["missing"]) if r.get("missing") else " - " + r["reason"] if r.get("reason") else ""))
         for r in items[:40]:
             lines.append("- **%s** %s%s%s" % ((r.get("outcome") or "waiting").upper(), r.get("folder"),
                                               (" - " + r["reason"]) if r.get("reason") else "",

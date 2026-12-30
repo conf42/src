@@ -1,0 +1,206 @@
+"""Talks recorded together (together.py): the clocks, what is on screen when, and a made-up team end to end on a fake
+Drive. No Drive, no Descript; ffmpeg makes the parts.   python factory/tests/test_together.py   (from the src repo root)
+"""
+import json
+import os
+import random
+import re
+import shutil
+import sys
+import tempfile
+
+import numpy as np
+
+sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
+from factory import events, media, problems, together as T  # noqa: E402
+
+FAILS, T0 = [], 1_800_000_000_000.0                      # T0: the room's clock when the recording starts, ms
+
+
+def check(what, ok, more=""):
+    print("%s  %s %s" % ("ok  " if ok else "FAIL", what, more if not ok else ""))
+    if not ok:
+        FAILS.append(what)
+
+
+def notes(seat, name, begin, seconds, wrong=0.0, page_ppm=0.0, sound_ppm=0.0, shown=None, log=None, trip=40, seed=1):
+    """A page's timeline: its file starts at the room's moment `begin`; its own clock is `wrong` ms off and runs
+    page_ppm fast; the sound card runs sound_ppm fast. Notes come late by a random bit, answers from the room too."""
+    rnd = random.Random(seed)
+    page = lambda t: (t - T0) * (1 + page_ppm / 1e6) + T0 + wrong
+    clock, reads = [], []
+    for k in range(1, int(seconds // 5) + 1):
+        real = begin + k * 5000
+        clock.append([int(k * 5e6 * (1 + sound_ppm / 1e6)), page(real + rnd.expovariate(1 / 6.0))])
+    clock.append([int(seconds * 1e6 * (1 + sound_ppm / 1e6)), page(begin + seconds * 1000 + 2)])
+    for k in range(int(seconds) + 10):
+        real, up, down = begin + k * 1000 - 9000, trip / 2 + rnd.expovariate(1 / 10.0), trip / 2 + rnd.expovariate(1 / 10.0)
+        reads.append([page(real), real + (up - down) / 2 - page(real), up + down])
+    return {"v": 1, "seat": seat, "name": name, "start_at": T0 + 10000, "clock": clock, "offsets": reads, "gaps": [], "seconds": seconds,
+            "shown": shown or [[0, "big", "none"]], "log": log or [], "team": []}
+
+
+def clocks():
+    for name, kw in {"40 minutes, a clock 3 hours off": dict(wrong=1.08e7), "a page clock 60 ppm fast": dict(page_ppm=60, wrong=-5000),
+                     "a sound card 90 ppm slow": dict(sound_ppm=-90), "both, on a slow line": dict(page_ppm=-40, sound_ppm=70, trip=160)}.items():
+        p = T.Part("x", notes(1, "A", T0, 2400, **kw))
+        worst = max(abs(p.pos(T0 + s * 1000) - s * (1 + kw.get("sound_ppm", 0) / 1e6)) * 1000 for s in range(0, 2401, 60))
+        check("clocks: %s: within 10 ms all the way (%.1f)" % (name, worst), worst < 10)
+    p = T.Part("x", notes(1, "A", T0, 40, wrong=777))
+    check("clocks: a short one", abs(p.pos(T0 + 20000) - 20) < .01, p.pos(T0 + 20000))
+    for bad in ({"clock": []}, {"offsets": []}):
+        try:
+            T.Part("x", dict(notes(1, "A", T0, 40), **bad))
+            check("clocks: no notes is held", False)
+        except T.Held:
+            check("clocks: no notes is held", True)
+
+
+def screens():
+    log = [{"t": T0 + 10000, "type": "start"}, {"t": T0 + 20000, "type": "view", "val": 1, "seat": 1}, {"t": T0 + 30000, "type": "view", "val": 2, "seat": 2},
+           {"t": T0 + 40000, "type": "pause"}, {"t": T0 + 52000, "type": "resume"}, {"t": T0 + 60000, "type": "view", "val": 0, "seat": 3}, {"t": T0 + 70000, "type": "stop"}]
+    # one switches a little after the room's mark, the one before leaves a little later still
+    a = T.Part("a", notes(1, "A", T0, 80, shown=[[0, "show", "slides"], [10.05e6, "big", "none"], [20.2e6, "show", "slides"], [30.9e6, "big", "none"]], log=log))
+    b = T.Part("b", notes(2, "B", T0, 80, shown=[[0, "big", "none"], [30.4e6, "show", "screen"], [60.8e6, "big", "none"]]))
+    c = T.Part("c", notes(3, "C", T0, 45))               # drops out after 45 s ...
+    d = T.Part("c2", notes(3, "C", T0 + 55000, 25))      # ... and is back with a second file
+    room = T.marks([a, b, c, d])
+    spans = T.kept([a, b, c, d], room)
+    check("kept: from the start to the stop, without the pause", [(round(x - T0), round(y - T0)) for x, y in spans] == [(10000, 40000), (52000, 70400)], spans)
+    pl = T.plan([a, b, c, d], spans, room)
+    line, at = [], 0
+    for x in pl:
+        if not line or line[-1][1:] != (x["layout"], x["who"] and x["who"].seat):
+            line.append((round(at / 60, 1), x["layout"], x["who"] and x["who"].seat))
+        at += x["n"]
+    want = [(0.0, "big3", None), (10.2, "show3", 1), (20.4, "show3", 2), (30.0, "show2", 2), (33.1, "show3", 2), (38.0, "big3", None)]
+    check("plan: big, A, B, C away, C back, big", [x[1:] for x in line] == [x[1:] for x in want] and all(abs(x[0] - y[0]) < .15 for x, y in zip(line, want)), line)
+    check("plan: whole frames, nothing lost", abs(at - 48400 * .06) <= 2, at)
+    check("plan: never two shows, no piece over a minute", all(x["n"] <= T.CHUNK * 1.2 for x in pl))
+
+
+def layouts():
+    js = open(os.path.join(os.path.dirname(__file__), "..", "..", "docs", "assets", "js", "overlays.js"), encoding="utf-8").read()
+    js = js[js.index("var OV_TEAM"):]
+    for name, l in T.LAYOUTS.items():
+        if name.endswith("1"):
+            continue
+        row = re.search(name + r": \{(.*)", js).group(1)
+        spots = json.loads(re.search(r"(?:faces|panels): (\[\[.*?\]\])", row).group(1))
+        rect = re.search(r"rect: (\[.*?\])", row)
+        check("layout %s is the recorder's" % name, [list(s) for s in l["spots"]] == spots and (not rect or list(l["rect"]) == json.loads(rect.group(1))))
+
+
+class Drive:
+    """Folders of a real directory, as gdrive.Drive shows them."""
+
+    def __init__(self, top):
+        self.root = top
+
+    def children(self, fid, folders_only=False):
+        out = []
+        for n in sorted(os.listdir(fid)):
+            p = os.path.join(fid, n)
+            if os.path.isdir(p) or not folders_only:
+                out.append({"id": p, "name": n, "size": os.path.getsize(p), "md5Checksum": None if os.path.isdir(p) else str(os.path.getsize(p)) + n})
+        return out
+
+    def text(self, fid):
+        return open(fid, encoding="utf-8").read()
+
+    def folder(self, parent, name):
+        os.makedirs(os.path.join(parent, name), exist_ok=True)
+        return os.path.join(parent, name)
+
+    def download(self, fid, dest, size=0, note=None):
+        return shutil.copy(fid, dest)
+
+    def upload(self, path, parent, name=None, log=None):
+        return shutil.copy(path, os.path.join(parent, name or os.path.basename(path)))
+
+
+class Sorter:
+    def __init__(self):
+        self.st = {"items": {}}
+
+    def load(self, slug):
+        return self.st
+
+    def save(self, slug, st):
+        self.st = json.loads(json.dumps(st))
+
+
+def part(top, seat, name, freq, colour, log, silent=False):
+    """A 12 s part whose file starts seat * 0.7 s after T0: a beep and a white flash on every whole second of the room."""
+    d = os.path.join(top, "seat-%d (x)" % seat)
+    os.makedirs(d)
+    late = seat * .7
+    r = media.run([media.tool("ffmpeg"), "-v", "error", "-y", "-f", "lavfi", "-i", "color=c=%s:s=1920x1080:r=60:d=12" % colour, "-f", "lavfi", "-i",
+                   "aevalsrc='%s*sin(2*PI*%d*t)*lt(mod(t+%.3f,1),.12)':s=48000:d=12" % (0 if silent else .4, freq, late), "-vf",
+                   "drawbox=c=white:t=fill:enable='lt(mod(t+%.3f,1),.12)'" % late, "-c:v", "libx264", "-preset", "ultrafast", "-pix_fmt", "yuv420p", "-c:a", "aac",
+                   os.path.join(d, name + ".mp4")])
+    assert r.returncode == 0, r.stderr
+    tl = dict(notes(seat, name, T0 + late * 1000, 12, wrong=seat * 12345.0, log=log), start_at=T0 + 3000, team=[{"seat": 1, "name": "Ann"}, {"seat": 2, "name": "Bob"}])
+    json.dump(tl, open(os.path.join(d, "timeline.json"), "w"))
+    json.dump({"event": {"slug": "x2027", "label": "Conf42 X 2027"}, "talk": {"k": "ann_bob", "names": ["Ann", "Bob"], "title": "T"}, "status": "complete",
+               "part": {"seat": seat}, "files": {"video": {"name": name + ".mp4"}}}, open(os.path.join(d, "talk.json"), "w"))
+
+
+def whole():
+    from PIL import Image
+    top = tempfile.mkdtemp(prefix="together-test-")
+    T.overlay.render = lambda slug, kind, dest, d=None: Image.new("RGBA", (1920, 1080), (0, 0, 0, 0)).save(dest) or dest
+    log = [{"t": T0 + 3000, "type": "start"}, {"t": T0 + 11000, "type": "stop"}]
+    take = os.path.join(top, "_parts", "x2027", "abcdef0123", "take-1")
+    os.makedirs(take)
+    part(take, 1, "Ann", 500, "0x2040a0", log)
+    s = Sorter()
+    t = T.Together(Drive(top), s, log=lambda *a: None)
+    t.run()
+    rec = s.st["teams"]["abcdef0123/take-1"]
+    check("one part: waits for Bob, and says so", rec["status"] == "waiting" and rec["missing"] == ["Bob"], rec)
+    check("a waiting team owns its talk", T.waiting_talks(s.st["teams"]) == {"Ann & Bob"})
+    rec["since"] = "2020-01-01"
+    check("after two days it is a problem", any("still waits for Bob" in i["t"] for i in problems.items("x2027", {}, s.st, {})))
+    part(take, 2, "Bob", 900, "0xa04020", log)
+    t.run()
+    rec = s.st["teams"]["abcdef0123/take-1"]
+    check("both parts: joined", rec["status"] == "joined" and not t.failed, (rec, t.failed))
+    ups = os.listdir(os.path.join(top, "x2027")) if os.path.isdir(os.path.join(top, "x2027")) else []
+    check("one ordinary upload", len(ups) == 1, ups)
+    if ups:
+        up = os.path.join(top, "x2027", ups[0])
+        info = json.load(open(os.path.join(up, "talk.json"), encoding="utf-8"))
+        check("... that says whose it is", info["talk"]["k"] == "ann_bob" and info["team"]["names"] == ["Ann", "Bob"] and info["status"] == "complete")
+        f = os.path.join(up, info["files"]["video"]["name"])
+        import subprocess
+        a = np.frombuffer(subprocess.run([media.tool("ffmpeg"), "-v", "error", "-i", f, "-ac", "1", "-f", "f32le", "-"], capture_output=True).stdout, np.float32)
+        v = np.frombuffer(subprocess.run([media.tool("ffmpeg"), "-v", "error", "-i", f, "-vf", "scale=192:108", "-pix_fmt", "gray", "-f", "rawvideo", "-"],
+                                         capture_output=True).stdout, np.uint8).reshape(-1, 108, 192)
+        on, seen = {}, {}
+        for q, x in ((500, 49), (900, 143)):
+            i = np.arange(4 * 48000 - 9600, 4 * 48000 + 9600)
+            e = np.abs(np.convolve(a[i] * np.exp(-2j * np.pi * q * i / 48000), np.ones(480) / 480, "same"))
+            on[q] = (np.argmax(e > e.max() / 2) - 9600) / 48
+            b = v[228:253, 50:58, x - 4:x + 4].mean(axis=(1, 2))
+            seen[q] = (np.argmax(b > (b.min() + b.max()) / 2) - 12) * 1000 / 60
+        check("the beeps meet: %s ms" % {k: round(x) for k, x in on.items()}, max(abs(x) for x in on.values()) < 40)
+        check("the flashes meet: %s ms" % {k: round(x) for k, x in seen.items()}, max(abs(x) for x in seen.values()) < 40)
+    before = len(ups)
+    t.run()
+    check("the next pass does nothing", len(os.listdir(os.path.join(top, "x2027"))) == before)
+    two = os.path.join(top, "_parts", "x2027", "abcdef0123", "take-2")
+    os.makedirs(two)
+    part(two, 1, "Ann", 500, "0x2040a0", log)
+    part(two, 2, "Bob", 900, "0xa04020", log, silent=True)
+    t.run()
+    rec = s.st["teams"]["abcdef0123/take-2"]
+    check("a silent microphone is held, not shipped", rec["status"] == "held" and "Bob" in rec["reason"], rec)
+    check("... and it is in the problems pill", any("held" in i["t"] for i in problems.items("x2027", {}, s.st, {})))
+    print("(left for the system to clear: %s)" % top)
+
+
+if __name__ == "__main__":
+    clocks(), screens(), layouts(), whole()
+    print("\n%s" % ("FAILED: " + "; ".join(FAILS) if FAILS else "all good"))
+    sys.exit(1 if FAILS else 0)

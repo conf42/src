@@ -14,6 +14,9 @@
  *        checks the request, makes the folder (or reuses folder_id for "add slides later"), writes talk.json
  *        (status "uploading") and opens one Drive resumable session per file. The browser PUTs the bytes straight to
  *        Google in 8 MB chunks, so size is not limited by Apps Script.
+ *        + `part` {room, take, seat, of} and `timeline` (v13, Marek 2026-12-30: conf42.com/record/team, 2 to 4 speakers
+ *        each recording themselves at home): goes to Auto upload/_parts/<event slug>/<room>/take-<n>/seat-<n> (<time>)/
+ *        with a timeline.json next to talk.json; the factory (together.py) joins the parts into one ordinary upload.
  *   POST {action:"finish", folder_id, md5:{video, slides}}
  *        compares sizes + MD5 with what Drive got, sets talk.json status "complete" (or "damaged").
  *   POST {action:"recorded", event, talk, typed, seconds}   the recorder at Stop (before Share / Abort): "recorded,
@@ -57,7 +60,7 @@
  *   Re-deploy after editing: Deploy -> Manage deployments -> edit -> New version (the URL stays the same).
  */
 
-var VERSION = 12;   // v12: action "restore" (a speaker cut from the lineup whose video came late gets the row back);v11: action "titles" (a talk's Title cell in Excels_for_WWW follows the title on the deck's first slide - only when the cell still holds the title the factory read);v10: action "feedback" (the recorder's Feedback form: a note, screenshots and its log, mailed to the script's owner - NOTIFY_TO if set);v9: ?list also answers `tabs` {tab title: gid} of Excels_for_WWW (the factory's sheet -> CSV; its token's project has no Sheets API); v8: a talk's "screen stills.zip" for its Talk Highlights (start with only `stills` + folder_id; never part of "complete"); v7: action "sheet" (YouTube links into Excels_for_WWW); v2: finish returns Drive's own size + MD5 per file; v3: recorded pings + ?status (no mails)
+var VERSION = 13;   // v13: a part of a talk recorded together (conf42.com/record/team);v12: action "restore" (a speaker cut from the lineup whose video came late gets the row back);v11: action "titles" (a talk's Title cell in Excels_for_WWW follows the title on the deck's first slide - only when the cell still holds the title the factory read);v10: action "feedback" (the recorder's Feedback form: a note, screenshots and its log, mailed to the script's owner - NOTIFY_TO if set);v9: ?list also answers `tabs` {tab title: gid} of Excels_for_WWW (the factory's sheet -> CSV; its token's project has no Sheets API); v8: a talk's "screen stills.zip" for its Talk Highlights (start with only `stills` + folder_id; never part of "complete"); v7: action "sheet" (YouTube links into Excels_for_WWW); v2: finish returns Drive's own size + MD5 per file; v3: recorded pings + ?status (no mails)
 var WORKSPACE_ID = '1BBrIvD-vIxdPoDj9jUG5cjPnlD3YWNib';   // "Conf42 Speaker Workspace/Auto upload" (owner the SREday workspace account)
 var MANUAL_ID = '1vM_-_JZ8lgWUUyTmWxgOPxExw-FESPRG';    // "Conf42 Speaker Workspace/Manual upload": speakers drop files by hand
 var ORIGINS = ['https://www.conf42.com', 'https://conf42.com'];
@@ -154,13 +157,14 @@ function start(data) {
   if (data.video) files.push(fileSpec('video', data.video, /\.mp4$/i, MAX_VIDEO, 'video/mp4', errors));
   if (data.slides) files.push(fileSpec('slides', data.slides, /\.pdf$/i, MAX_SLIDES, 'application/pdf', errors));
   if (!files.length) errors.push('files');
+  var part = data.part ? partSpec(data.part, data.timeline, errors) : null;
   if (errors.length) return { ok: false, error: 'invalid', fields: errors };
 
   var total = files.reduce(function (a, f) { return a + f.size; }, 0);
-  var budget = spend(total, slug + '|' + (key || speaker.toLowerCase()));
+  var budget = spend(total, slug + '|' + (part ? part.room + '-' + part.seat : key || speaker.toLowerCase()));
   if (budget) return { ok: false, error: budget };
 
-  var base = speaker.replace(/[\\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 120) + ' - ' + label;
+  var base = (part ? typed || speaker : speaker).replace(/[\\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 120) + ' - ' + label;
   var folder, info;
   if (data.folder_id) {                        // "add slides later": the same upload folder, if it really is one of ours
     folder = ownFolder(String(data.folder_id), slug);
@@ -168,7 +172,8 @@ function start(data) {
     info = readInfo(folder) || {};
   } else {
     var stamp = Utilities.formatDate(new Date(), TZ, 'yyyy-MM-dd HH-mm');
-    folder = child(child(workspace(), slug), speaker.replace(/[\\\/:*?"<>|]+/g, ' ').slice(0, 120) + ' (' + stamp + ')');
+    folder = part ? child(child(child(child(child(workspace(), '_parts'), slug), part.room), 'take-' + part.take), 'seat-' + part.seat + ' (' + Utilities.formatDate(new Date(), TZ, 'yyyy-MM-dd HH-mm-ss') + ')')
+      : child(child(workspace(), slug), speaker.replace(/[\\\/:*?"<>|]+/g, ' ').slice(0, 120) + ' (' + stamp + ')');
     info = { conf42_upload: VERSION, created_at: new Date().toISOString(), files: {} };
   }
   info.event = { slug: slug, label: label };
@@ -176,6 +181,11 @@ function start(data) {
   info.typed = typed;
   info.matched = !!key;
   info.meta = sanitize(data.meta || {});
+  if (part) {
+    info.part = part;
+    var tl = folder.getFilesByName('timeline.json');
+    if (tl.hasNext()) tl.next().setContent(data.timeline); else folder.createFile('timeline.json', data.timeline, 'application/json');
+  }
   info.status = 'uploading';
   info.updated_at = new Date().toISOString();
   var origin = ORIGINS.indexOf(String(data.origin || '')) >= 0 ? String(data.origin) : ORIGINS[0];
@@ -187,6 +197,14 @@ function start(data) {
     out.uploads[f.role] = { upload_url: url, name: name };
   });
   writeInfo(folder, info);
+  return out;
+}
+
+// one speaker's part of a talk recorded together, and the page's notes for lining it up
+function partSpec(p, timeline, errors) {
+  var out = { room: String(p.room || ''), take: Math.floor(Number(p.take)), seat: Math.floor(Number(p.seat)), of: Math.floor(Number(p.of)) || 0 };
+  if (!/^[a-f0-9]{8,40}$/.test(out.room) || !(out.take >= 1 && out.take <= 99) || !(out.seat >= 1 && out.seat <= 40)) errors.push('part');
+  try { if (typeof timeline !== 'string' || timeline.length > 3e6 || JSON.parse(timeline).room !== out.room) errors.push('timeline'); } catch (err) { errors.push('timeline'); }
   return out;
 }
 
@@ -353,8 +371,34 @@ function status(slug) {
     var it = ev.getFilesByName('_recorded.json');
     if (it.hasNext()) { try { out.recorded = JSON.parse(it.next().getBlob().getDataAsString()); } catch (err) {} }
   }
+  out.teams = teamParts(slug);
   out.manual = manualVideos();
   try { cache.put('status:' + slug, JSON.stringify(out), 60); } catch (err) {}
+  return out;
+}
+
+// talks recorded together (v13): the newest take of every room, one line per part
+function teamParts(slug) {
+  var out = [];
+  try {
+    var ps = workspace().getFoldersByName('_parts'), ev = ps.hasNext() ? ps.next().getFoldersByName(slug) : null;
+    var rooms = ev && ev.hasNext() ? ev.next().getFolders() : null;
+    while (rooms && rooms.hasNext() && out.length < 40) {
+      var room = rooms.next(), takes = room.getFolders(), best = null, n = 0;
+      while (takes.hasNext()) { var t = takes.next(), k = Number(t.getName().replace(/\D/g, '')); if (k > n) { n = k; best = t; } }
+      if (!best) continue;
+      var row = { k: '', names: [], take: n, of: 0, created: '', parts: [] }, seats = best.getFolders();
+      while (seats.hasNext()) {
+        var i = readInfo(seats.next());
+        if (!i || !i.part) continue;
+        row.k = row.k || (i.talk || {}).k || ''; row.of = Math.max(row.of, i.part.of || 0);
+        if (i.talk && i.talk.names.length > row.names.length) row.names = i.talk.names;
+        if (i.created_at > row.created) row.created = i.created_at;
+        row.parts.push({ seat: i.part.seat, name: i.typed || '', status: i.status || '' });
+      }
+      if (row.parts.length) out.push(row);
+    }
+  } catch (err) { Logger.log('teams: ' + err); }
   return out;
 }
 
@@ -620,15 +664,22 @@ function child(parent, name) {
   return it.hasNext() ? it.next() : parent.createFolder(name);
 }
 
-// an upload folder this script made: it has talk.json and sits in Workspace/<slug>/
+// an upload folder this script made: it has talk.json and sits in Workspace/<slug>/, or it is one speaker's part in
+// Workspace/_parts/<slug>/<room>/<take>/ (v13)
 function ownFolder(id, slug) {
   if (!/^[\w-]{10,}$/.test(id)) return null;
   try {
     var f = DriveApp.getFolderById(id), ps = f.getParents();
     if (!ps.hasNext()) return null;
-    var ev = ps.next(), top = ev.getParents();
-    if (!top.hasNext() || top.next().getId() !== workspace().getId()) return null;
-    if (slug && ev.getName() !== slug) return null;
+    var up = [ps.next()], root = workspace().getId();
+    while (up.length < 6 && up[up.length - 1].getId() !== root) {
+      var next = up[up.length - 1].getParents();
+      if (!next.hasNext()) return null;
+      up.push(next.next());
+    }
+    if (up[up.length - 1].getId() !== root) return null;
+    var ev = up.length === 2 ? up[0] : up.length === 5 && up[3].getName() === '_parts' ? up[2] : null;
+    if (!ev || (slug && ev.getName() !== slug)) return null;
     return f.getFilesByName('talk.json').hasNext() ? f : null;
   } catch (err) { return null; }
 }

@@ -128,6 +128,9 @@ def main(argv):
         print("%d fixes in %d of %d transcripts, %d partial" % (sum(len(r["fixes"]) for r in reps),
               sum(1 for r in reps if r["fixes"]), len(reps), sum(1 for r in reps if r["partial"])))
         return
+    if cmd == "together":                                # a talk recorded together, joined by hand from local parts
+        from . import together
+        sys.exit(together.main(argv[1:]))
     if cmd == "intake":                                  # the cloud factory's first step (Marek 2026-11-13)
         from . import gdrive, intake
         dry, claude = "--dry-run" in argv, "--no-claude" not in argv
