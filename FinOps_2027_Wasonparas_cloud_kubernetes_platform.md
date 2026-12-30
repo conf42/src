@@ -45,7 +45,7 @@ I am interested in contributing to international technical webinars, virtual con
 
 I welcome opportunities to share practical engineering experiences, deliver technical demonstrations and engage with engineers, DevOps professionals, SREs, cloud architects and technology leaders.
 
-- Preferred presentation duration: 20/30/45/60 minutes.
+- Preferred presentation duration: 20/30/45/60 minutes.
 - Speaking availability: Virtual and in-person.
 - Based in: New Zealand.
 

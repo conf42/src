@@ -1,6 +1,6 @@
 # The Price of Surviving a Region: Cost vs. Resilience in Databases That Span Regions
 
-A talk at [Conf42 FinOps 2027](https://www.conf42.com/finops2027) by [Sharath Chandra Kampili](https://www.conf42.com/speaker_Sharath_Chandra_Kampili) (Staff Enterprise Architect @ Cockroach Labs), February 4 2027. Page: https://www.conf42.com/FinOps_2027_Sharath_Chandra_Kampili_region_databases_cost
+A talk at [Conf42 FinOps 2027](https://www.conf42.com/finops2027) by [Sharath Chandra Kampili](https://www.conf42.com/speaker_Sharath_Chandra_Kampili) (Staff Enterprise Architect @ Amazon Web Services), February 4 2027. Page: https://www.conf42.com/FinOps_2027_Sharath_Chandra_Kampili_region_databases_cost
 
 ## Abstract
 
