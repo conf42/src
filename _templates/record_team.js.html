@@ -1,0 +1,376 @@
+    // ── recording as a team (conf42.com/record/team, Marek 2026-12-30): 2 to 4 speakers, each at home. They talk in a
+    // call (Google Meet); every page records its own speaker, and the room (Badger's together/, through record-room.js)
+    // keeps the pages in step: who is here, ready, whose slides show, start, pause, stop. The factory joins the parts.
+    // Included into record.html's own script, so it uses the studio's functions. TM = what the studio asks of the team
+    var TM = (function () {
+      var MAX = 4, SHOWN = { recording: 'recording', saved: 'saved', uploading: 'uploading', uploaded: 'uploaded', problem: 'needs help' };
+      var COL = ['#5aa8ff', '#ff7aa2', '#4fd1a1', '#ffb547'];
+      var T = { st: null, seat: 0, in: false, off: 0, src: '', armed: null, rolling: 0, tl: null, decks: {}, link: true, sig: '', scenesFor: '', free: false, said: {} };
+      var W = new Worker('{{ root }}assets/js/record-room.js?v={{ rec_v["record-room"] }}'), box = $('ctl-team');
+      var API = {{ (record_room_url or '') | tojson }}, local = /^(localhost|127\.)/.test(location.hostname) && new URLSearchParams(location.search).get('room');
+      W.postMessage({ type: 'api', url: local || API });
+      function clock() { return performance.timeOrigin + performance.now(); }
+      function server() { return clock() + T.off; }   // the room's time, now
+      function send(what, val, text) { W.postMessage({ type: 'ev', what: what, val: val, text: text, rev: T.st ? T.st.rev : 0 }); }
+      function people() { return (T.st ? T.st.seats : []).filter(function (s) { return s.in; }).sort(function (a, b) { return a.n - b.n; }); }
+      function person(n) { return (T.st ? T.st.seats : []).filter(function (s) { return s.n === n; })[0]; }
+      function first(s) { return String(s && s.name || '').split(' ')[0]; }
+      function on() { return !!T.st && T.in; }
+      function live() { return on() && T.st.phase === 'recording' && server() >= T.st.start_at; }
+      function canShow() { return !!S.pdf || !!S.screenTrack; }
+      function list(a) { return a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]; }
+
+      // ── getting in ──
+      function name() { var n = speaker(); if (!n) hello(); return n; }
+      function begin() {
+        var n = name(); if (!n || T.joining) return;
+        T.joining = true; draw();
+        W.postMessage({ type: 'start', event: S.ev.label, talk: S.talk ? S.talk.title : '', name: n, want: S.talk && S.talk.names.length > 1 ? Math.min(MAX, S.talk.names.length) : 0 });
+      }
+      function join(pin) {
+        var n = name(); pin = String(pin || '').replace(/\D/g, '');
+        if (!n || T.joining) return;
+        if (pin.length !== 6) { T.err = 'The PIN has 6 digits.'; draw(); return; }
+        T.joining = true; T.err = ''; draw();
+        W.postMessage({ type: 'join', pin: pin, name: n });
+      }
+      var WHY = { pin: 'That PIN isn’t right, or it’s used up. Ask for a new one.', wait: 'Too many tries. Wait 10 minutes and try again.', full: 'This team already has 4 people.', network: 'I can’t reach the team right now. Check your internet and try again.' };
+      function forget() { store.set('team', ''); T.st = null; T.in = false; T.seat = 0; T.sig = ''; T.decks = {}; T.scenesFor = ''; worker.postMessage({ type: 'team', views: null }); }
+      W.onmessage = function (e) {
+        var m = e.data;
+        if (m.type === 'joined') {
+          T.joining = false; T.err = ''; T.room = m.room; T.key = m.key; T.seat = m.seat;
+          store.set('team', JSON.stringify({ room: m.room, key: m.key, at: Date.now(), ev: S.ev.slug }));
+          T.sentDeck = null; bring(); draw();
+        } else if (m.type === 'refused') { T.joining = false; T.err = WHY[m.why] || 'It didn’t work (' + m.why + '). Try again.'; draw(); }
+        else if (m.type === 'gone') {
+          var rolling = T.rolling; forget(); draw(); buttons();
+          if (rolling && S.recording) say('You’re no longer connected to your team. Your recording goes on - press <b>Stop</b> when the talk is over.', 864e5, 'bad');
+          else say('You’re not in that team any more. Start a new one, or ask for the PIN.', 12000, 'warn');
+        } else if (m.type === 'link') { T.link = m.ok; draw(); if (!m.ok && S.recording) say('The connection to your team dropped. Your recording goes on, nothing is lost - it reconnects by itself.', 12000, 'warn'); }
+        else if (m.type === 'offset') { T.reads = (T.reads || []).concat([[m.at, m.off, m.rtt]]).slice(-900); }
+        else if (m.type === 'state') state(m);
+      };
+
+      // ── the room as it is now ──
+      function state(m) {
+        var was = T.st, now = m.room;
+        T.seat = m.seat; T.in = m.in; T.off = m.off;
+        if (!m.in) { T.st = null; T.waiting = true; draw(); return; }
+        if (T.waiting) { T.waiting = false; say('You’re in! Now press <b>Join the call</b>.', 9000); }
+        T.st = now;
+        if (now.phase === 'recording' && (!was || was.phase !== 'recording')) {
+          if (T.armed && !S.recording) roll(); else if (!S.recording) say('Your team is recording. Press <b>Join the recording</b> to come in.', 864e5, 'bad');
+        }
+        if (now.phase === 'stopped' && S.recording && T.rolling === now.take && !T.stopping) { T.stopping = true; setTimeout(function () { T.log = now.log; stopEngine(); }, 1200); }   // a moment longer than anybody's last word
+        if (now.phase === 'lobby' && was && was.phase === 'stopped') { T.armed = null; status('Take ' + now.take + '. Press <b>I’m ready</b> when you are.'); }
+        if (T.armed && now.phase === 'lobby') { var me = person(T.seat); if (me && !me.ready && was && (person2(was, T.seat) || {}).ready) T.armed = null; }
+        if (S.recording && now.paused !== !!S.paused && now.phase === 'recording') held(now.paused);
+        if (now.back_at && S.paused && T.backAt !== now.back_at) { T.backAt = now.back_at; countTo(now.back_at, false); }
+        deckUp(); decks(); views(); follow(was); draw(); buttons();
+        W.postMessage({ type: 'slow', on: now.phase === 'stopped' });
+      }
+      function person2(st, n) { return st.seats.filter(function (s) { return s.n === n; })[0]; }
+      function held(p) { S.paused = p; pauseShown(); }
+      // whose turn it is, on this page: my slides or screen in the window when it's mine, else my camera, full frame
+      function shownBy() { return live() ? T.st.view : S.src !== 'none' && canShow() ? T.seat : 0; }
+      function want(s) {   // setSrc asks: what may this file show now?
+        if (s !== 'none') T.src = s;
+        if (!live()) return s;
+        if (T.st.view !== T.seat) return 'none';
+        if (s === 'none') { send('view', 0); return 'none'; }   // the one showing has nothing left to show
+        return T.src || (S.pdf ? 'slides' : 'screen');
+      }
+      function follow(was) {
+        var v = live() ? T.st.view : -1;
+        if (v !== T.view) {
+          var before = T.view; T.view = v;
+          if (v === T.seat) { setSrc(T.src || (S.pdf ? 'slides' : 'screen')); page(true); if (S.src === 'screen') say('Your screen is in the video. Show the same window in the call too, so the others can see it.', 9000); }
+          else if (v >= 0 && S.src !== 'none') setSrc('none');
+          if (v > 0 && v !== T.seat && before === T.seat) say(esc(first(person(v))) + ' is showing now.', 4000);
+        }
+        teamview();
+      }
+      // which slide I'm on, for the others' pages (0 = a screen)
+      function page(force) {
+        var p = S.src === 'screen' ? 0 : S.page; if (!on() || (!force && p === T.page)) return;
+        T.page = p; send('page', p);
+      }
+      function bring() { var b = S.pdf && S.screenTrack ? 'both' : S.pdf ? 'slides' : S.screenTrack ? 'screen' : 'none'; if (T.room && b !== T.bring) { T.bring = b; send('bring', 0, b); } }
+
+      // ── the decks: mine goes up once, the others' come down, so only page numbers travel while recording ──
+      function deckUp() {
+        if (!T.in || !T.room || !S.pdfFile || T.sentDeck === S.pdfFile) return;
+        var f = S.pdfFile; T.sentDeck = f;
+        if (f.size > 60e6) { say('Your slides are over 60 MB, so your team won’t see them on their pages. The recording is fine - show them in the call.', 12000, 'warn'); return; }
+        fetch((local || API) + '/deck?room=' + T.room + '&key=' + T.key, { method: 'PUT', body: f }).then(function (r) { if (!r.ok) throw r.status; }).catch(function (e) { flog('deck not sent: ' + e); if (T.sentDeck === f) { T.sentDeck = null; if (e !== 413) setTimeout(deckUp, 15000); } });
+      }
+      function decks() {
+        people().forEach(function (s) {
+          if (s.n === T.seat || !s.deck || (T.decks[s.n] && T.decks[s.n].id === s.deck)) return;
+          var d = T.decks[s.n] = { id: s.deck, doc: null };
+          Promise.all([pdfjs(), fetch((local || API) + '/deck?room=' + T.room + '&key=' + T.key + '&seat=' + s.n).then(function (r) { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })])
+            .then(function (r) { return r[0].getDocument({ data: r[1] }).promise; }).then(function (doc) { d.doc = doc; T.drawn = ''; teamview(); })
+            .catch(function (e) { flog('a deck did not open: ' + e.message); });
+        });
+      }
+
+      // ── the preview: the finished layout, my real picture in my place, the others by name ──
+      function geo(kind) { var g = OV_TEAM[kind + people().length]; return { rect: g.rect || null, spots: g.faces || g.panels }; }
+      function bitmap(kind, team) {   // the overlay, with the others' places filled in
+        return assets().then(function (a) {
+          var c = document.createElement('canvas'); ovDrawNew(c, kind, S.ev.ov, a);
+          if (team) {
+            var x = c.getContext('2d'); x.save(); x.globalCompositeOperation = 'destination-over'; x.textAlign = 'center'; x.textBaseline = 'middle';
+            team.forEach(function (s, i) {
+              if (s.n === T.seat) return;
+              var g = OV_TEAM[kind], p = (g.faces || g.panels)[i], round = p.length === 3, cx = round ? p[0] : p[0] + p[2] / 2, cy = round ? p[1] : p[1] + p[3] / 2, z = round ? p[2] * .7 : Math.min(150, p[3] / 3);
+              x.fillStyle = '#fff'; x.font = '800 ' + z + 'px "Plus Jakarta Sans"';
+              x.fillText(s.name.split(' ').map(function (w) { return w.charAt(0); }).slice(0, 2).join('').toUpperCase(), cx, round ? cy : cy - z * .25);
+              if (!round) { x.font = '600 34px "Plus Jakarta Sans"'; x.fillText(s.name, cx, cy + z * .75, p[2] - 60); }
+              x.fillStyle = COL[(s.n - 1) % 4]; x.beginPath(); if (round) x.arc(cx, cy, p[2] + 1, 0, 7); else x.rect(p[0] - 1, p[1] - 1, p[2] + 2, p[3] + 2); x.fill();
+            });
+            x.restore();
+          }
+          return createImageBitmap(c);
+        });
+      }
+      function scenes() {   // both overlays of this file, ready in the engine
+        if (!S.ev || T.scenesFor === S.ev.slug) return; var ev = S.ev; T.scenesFor = ev.slug;
+        Promise.all([bitmap('default'), bitmap('no-facecam')]).then(function (b) {
+          if (ev !== S.ev) return;
+          worker.postMessage({ type: 'scenes', bg: ev.ov.pools[1], list: { show: { geo: GEOM['default'], overlay: b[0] }, big: { geo: GEOM['no-facecam'], overlay: b[1] } } }, b);
+        });
+      }
+      function views() {
+        var ps = people(), sig = S.ev.slug + '|' + ps.map(function (s) { return s.n + s.name; }).join('|');
+        if (sig === T.sig) return; T.sig = sig;
+        if (ps.length < 2) { worker.postMessage({ type: 'team', views: null }); dials(); return; }
+        Promise.all([bitmap('show' + ps.length, ps), bitmap('big' + ps.length, ps)]).then(function (b) {
+          if (sig !== T.sig) return;
+          var i = ps.map(function (s) { return s.n; }).indexOf(T.seat), g = geo('show'), h = geo('big');
+          worker.postMessage({ type: 'team', views: { show: { rect: g.rect, mine: g.spots[i], overlay: b[0] }, big: { rect: null, mine: h.spots[i], overlay: b[1] } } }, b);
+          T.drawn = ''; T.shown = ''; teamview(); dials();
+        });
+      }
+      function teamview() {
+        if (people().length < 2) return;
+        var v = shownBy(), s = v && person(v), d = T.decks[v], own = v === T.seat, p = s && s.page, key = [v, own ? '' : p, d && !!d.doc].join();
+        if (key === T.shown) return; T.shown = key;
+        var msg = { type: 'teamview', view: v ? 'show' : 'big', own: own, note: v && !own ? (p ? 'Opening ' + first(s) + '’s slides…' : first(s) + ' is showing a screen - watch it in the call') : '' };
+        dials();
+        if (!v || own || !p || !d || !d.doc) { msg.slide = null; worker.postMessage(msg); return; }
+        worker.postMessage(msg);   // the last slide stays until the new one is drawn
+        d.doc.getPage(Math.min(p, d.doc.numPages)).then(function (pg) {
+          var vp = pg.getViewport({ scale: 1 }), z = Math.min(1532 / vp.width, 862 / vp.height), c = document.createElement('canvas'), w = pg.getViewport({ scale: z });
+          c.width = Math.floor(w.width); c.height = Math.floor(w.height);
+          return pg.render({ canvasContext: c.getContext('2d'), viewport: w }).promise.then(function () { return createImageBitmap(c); });
+        }).then(function (b) { if (T.shown !== key) { b.close(); return; } msg.slide = b; worker.postMessage(msg, [b]); }).catch(function () {});
+      }
+      function mine() {   // my place in the preview, [x, y, w, h]
+        var ps = people(); if (ps.length < 2) return null;
+        var p = geo(shownBy() ? 'show' : 'big').spots[ps.map(function (s) { return s.n; }).indexOf(T.seat)];
+        return !p ? null : p.length === 3 ? [p[0] - p[2], p[1] - p[2], 2 * p[2], 2 * p[2]] : p;
+      }
+      function dials() {   // the zoom dial and the timer, for the layout on screen
+        var z = $('zoom-box0'), m = mine(), b = $('badge'), g = GEOM[S.kind], k = function (v, n) { return v / n + '%'; };
+        $('zoom-box1').hidden = $('cam2-x').hidden = true;
+        if (!m) { if (!g) return; m = g.cams[0] ? [g.cams[0][0] - 159, g.cams[0][1] - 159, 318, 318] : g.rect; }
+        var small = m[2] < 400, ps = people().length, show = ps > 1 && shownBy(), tiny = small && ps > 2;   // 3 or 4 circles: no room between them, the dial goes into the window's corner
+        z.hidden = !S.cam[0] || S.recording;
+        z.style.left = k(tiny ? 397 : small ? 24 : m[0] + 24, 19.2); z.style.width = k(small ? 326 : 320, 19.2); z.style.top = k(tiny ? 228 : small ? m[1] + m[3] + 26 : m[1] + 24, 10.8);
+        b.style.width = k(260, 19.2); b.style.left = k(ps === 2 && show ? 830 : 1920 - 260 - 60, 19.2); b.style.top = k(show ? (ps === 2 ? 262 : 48) : 1008, 10.8);   // never over a face b.style.bottom = '';
+      }
+
+      // ── recording ──
+      function late() { return on() && T.st.phase === 'recording' && !S.recording && !S.finishing; }
+      function blue() { return /airpods|bluetooth|hands-?free|\bbuds|\(bt\)|wh-1000|wf-1000|jabra elite|beats/i.test(label($('mic'))); }
+      // can the microphone hear the loudspeakers? A short tone: if it comes back in, the others' voices would too
+      function speakers() {
+        if (!AC || !analyser || T.heard === false) return Promise.resolve(false);
+        var f = new Float32Array(analyser.frequencyBinCount), bin = Math.round(1400 / AC.sampleRate * analyser.fftSize), hits = 0, was = 0, n = 0;
+        // the tone itself: a thin peak over the sound right beside it (talking or a bang is wide), and there all the time
+        function peak() {
+          analyser.getFloatFrequencyData(f); var side = [];
+          for (var i = 8; i < 20; i++) side.push(f[bin - i], f[bin + i]);
+          side.sort(function (x, y) { return x - y; });
+          return Math.max(f[bin - 1], f[bin], f[bin + 1]) - side[side.length >> 1] > 18;
+        }
+        var o = AC.createOscillator(), g = AC.createGain();
+        o.frequency.value = 1400; g.gain.value = 0; o.connect(g); g.connect(AC.destination);
+        return new Promise(function (ok) {
+          var t = setInterval(function () {
+            n++;
+            if (n <= 6) was += peak();
+            if (n === 6) { o.start(); g.gain.setTargetAtTime(.12, AC.currentTime, .02); }
+            if (n > 10) hits += peak();
+            if (n === 20) { clearInterval(t); g.gain.setTargetAtTime(0, AC.currentTime, .02); setTimeout(function () { o.stop(); }, 150); ok(hits >= 9 && was < 4); }
+          }, 50);
+        });
+      }
+      function press() {   // the big button; true = handled here
+        if (T.free) return false;
+        if (!on()) { guide(); goStep(4); say('First connect with your team: start one, or type the PIN you got.', 7000, 'warn'); return true; }
+        var st = T.st, me = person(T.seat);
+        if (S.recording) {
+          if (Date.now() - (T.stopAt || 0) > 5000) { T.stopAt = Date.now(); say('This stops the recording <b>for everybody</b>. Press <b>Stop</b> again if the talk is over.', 5000, 'warn'); return true; }
+          if (T.link && T.st && T.st.phase === 'recording' && T.rolling === T.st.take) send('stop'); else stopEngine();
+          return true;
+        }
+        if (S.finishing) return true;
+        if (st.phase === 'stopped') {
+          if (UP.busy) { say('Your part is still uploading. Wait for it to finish, then record again.', 8000, 'warn'); return true; }
+          send('again'); return true;
+        }
+        if (st.phase === 'lobby' && me && me.ready) { T.armed = null; send('ready', 0); return true; }
+        if (UP.busy) { say('Your last recording is still uploading. Wait for it to finish, then press this again.', 9000, 'warn'); return true; }
+        if (UP.pendingBrowserCopy && !UP.warned) { UP.warned = true; say('Your last recording hasn’t been sent yet, and a new one replaces the copy this browser keeps. Send or download it first - or press again to go ahead.', 15000, 'warn'); return true; }
+        if (micDead()) { say(MIC_DEAD, 864e5, 'bad'); micRowOpen(); return true; }
+        var miss = !ready(1) ? 1 : !ready(2) ? 2 : !ready(3) ? 3 : 0;
+        if (miss) { guide(); goStep(miss); return true; }
+        (st.phase === 'recording' || T.earsOk ? Promise.resolve(false) : speakers()).then(function (heard) {
+          if (heard && !T.earsSaid) { T.earsSaid = true; say('Your microphone hears your speakers, so your team’s voices would end up in your recording. Put <b>headphones</b> on, then press <b>I’m ready</b> again.', 15000, 'warn'); return; }
+          T.earsOk = !heard;
+          return pickFile().then(function (h) {
+            if (h === undefined) return;
+            T.armed = { file: h };
+            if (T.st && T.st.phase === 'recording') roll(); else { send('ready', 1); status('You’re ready. It starts by itself when everybody is.'); }
+            buttons();
+          });
+        });
+        return true;
+      }
+      function pickFile() {   // null = into the browser; undefined = they closed the dialog
+        if (!window.showSaveFilePicker) return Promise.resolve(null);
+        return window.showSaveFilePicker({ suggestedName: fileBase(speaker()) + '.mp4', startIn: 'desktop', id: 'c42-record', types: [{ description: 'MP4 video', accept: { 'video/mp4': ['.mp4'] } }] })
+          .catch(function (e) { return e.name === 'AbortError' ? undefined : null; });
+      }
+      function roll() {   // the file runs from here, before the 3-2-1: the factory cuts to the agreed start
+        var a = T.armed; T.armed = null; T.rolling = T.st.take; T.stopping = false; T.stopAt = 0; T.log = null; T.view = undefined;
+        T.tl = { v: 1, room: T.room, take: T.st.take, seat: T.seat, name: speaker(), start_at: T.st.start_at, clock: [], shown: [], gaps: [] };
+        if (!$('wizard').hidden) studio();
+        beginRec(null, a.file, speaker());
+        countTo(T.st.start_at, true); send('state', 0, 'recording');
+      }
+      function stopEngine() { if (!S.recording) return; worker.postMessage({ type: 'stop' }); S.recording = false; S.finishing = true; $('rec').disabled = true; $('pause').hidden = true; }
+      function countTo(at, clap) {   // the same 3-2-1 on every page, by the room's clock
+        clearInterval(T.count); var el = $('count'), last = '';
+        T.count = setInterval(function () {
+          var left = Math.ceil((at - server()) / 1000);
+          if (left <= 0 || !T.st || T.st.phase !== 'recording') { clearInterval(T.count); el.hidden = true; if (left <= 0 && clap) follow(); return; }
+          var t = left <= 3 ? String(left) : clap ? 'Clap once!' : '';
+          el.classList.toggle('clap', left > 3); el.hidden = !t;
+          if (t !== last) { last = t; $('count-n').textContent = t; replay($('count-n')); }
+        }, 80);
+      }
+      function pause() {   // for everybody; the files keep running, the factory takes the pause out
+        if (T.free || !on() || !live()) return false;
+        if (!T.st.paused) send('pause'); else { if (micDead()) { say(MIC_DEAD, 864e5, 'bad'); micRowOpen(); return true; } send('resume'); }
+        return true;
+      }
+      function engine(m) {   // the engine's notes for the factory
+        if (!T.tl || T.free) return;
+        if (m.type === 'clock') T.tl.clock.push([m.us, Math.round(m.at * 10) / 10]);
+        else if (m.type === 'shown') T.tl.shown.push([m.us, m.scene, m.source]);
+        else if (m.type === 'gap') T.tl.gaps.push([m.us, m.len]);
+      }
+
+      // ── after Stop: this part goes up by itself ──
+      function offer(j, m) {
+        if (T.free || !T.tl) return false;
+        var tl = T.tl; T.tl = null; tl.offsets = T.reads || []; tl.log = T.log || []; tl.seconds = m.seconds;
+        tl.team = people().map(function (s) { return { seat: s.n, name: s.name }; });
+        j.part = { room: tl.room, take: tl.take, seat: tl.seat, of: tl.team.length }; j.timeline = tl;
+        upSave(j).then(function () { upStart(j); });
+        return true;
+      }
+      setInterval(function () {   // how my part is doing, for the others
+        if (!on() || T.st.phase !== 'stopped') return;
+        var j = UP.job, s = S.finishing ? 'recording' : j && j.part && j.part.room === T.room && j.part.take === T.st.take ? (j.status === 'done' ? 'uploaded' : UP.busy ? 'uploading' : 'problem') : 'saved';
+        var pct = s === 'uploading' ? Math.floor(UPB.target * 10) * 10 : 0, k = T.st.take + s + pct;
+        if (k !== T.told) { T.told = k; send('state', pct, s); }
+      }, 1500);
+
+      // ── the panel ──
+      function row(s) {
+        var st = T.st, me = s.n === T.seat, tag = '', act = '';
+        if (!s.in) return '<li class="knock"><i style="background:' + COL[s.n - 1] + '"></i><b>' + esc(s.name) + '</b><button class="btn go mini" data-let="' + s.n + '">Let in</button><button class="btn mini" data-no="' + s.n + '" aria-label="Don’t let ' + esc(s.name) + ' in">✕</button></li>';
+        if (st.phase === 'lobby') tag = s.away ? 'away' : s.ready ? 'ready' : s.synced ? 'in sync' : 'connecting…';
+        else if (st.phase === 'recording') tag = s.away ? 'dropped out' : live() && st.view === s.n ? 'showing' : 'recording';
+        else tag = (SHOWN[s.state] || 'finishing') + (s.state === 'uploading' ? ' ' + (s.pct || 0) + '%' : '');
+        if (s.away && !me) act = '<button class="btn mini" data-back="' + s.n + '" title="Back in on another computer">New PIN</button>';
+        else if (st.phase === 'lobby' && !me && st.starter === T.seat) act = '<button class="btn mini" data-no="' + s.n + '" aria-label="Remove ' + esc(s.name) + '">✕</button>';
+        var good = /^(ready|in sync|recording|showing|uploaded)$/.test(tag);
+        return '<li><i style="background:' + COL[s.n - 1] + '"></i><b>' + esc(s.name) + (me ? ' (you)' : '') + '</b><em class="' + (s.away || s.state === 'problem' ? 'bad' : good ? 'ok' : '') + '">' + esc(tag) + '</em>' + act + '</li>';
+      }
+      function draw() {
+        var h, st = T.st;
+        if (T.free) h = '<div class="msg">You’re recording without the team connection. Agree a start in your own call and press Record at the same moment.</div><button class="upm-link" data-do="unfree">Connect after all</button>';
+        else if (T.waiting && T.room) h = '<div class="t-big">Knock, knock…</div><p class="t-sub">Your teammate lets you in on their screen.</p><button class="upm-link" data-do="leave">Cancel</button>';
+        else if (!st) h = '<button class="juicy" data-do="start" style="--j1:#5aa8ff;--j2:#3a6df0"' + (T.joining ? ' disabled' : '') + '>' + (T.joining ? 'Connecting…' : 'Start a team') + '</button><p class="t-or">or</p>' +
+          '<div class="gs-row"><input type="text" id="t-pin" inputmode="numeric" maxlength="8" autocomplete="off" placeholder="I have a PIN" aria-label="The 6-digit PIN" value="' + esc(T.pin || '') + '"><button class="btn go" data-do="join">Join</button></div>' +
+          (T.err ? '<div class="msg bad">' + esc(T.err) + '</div><button class="upm-link" data-do="free">Record without connecting</button>' : '');
+        else {
+          var ps = people(), n = ps.length;
+          h = '<div class="t-count"><b>' + n + '</b>' + (st.want > n ? ' of ' + st.want : '') + ' connected' + (T.link ? '' : ' <span class="bad">offline, reconnecting…</span>') + '</div>';
+          if (st.pin) h += '<div class="t-pin"><span>' + (st.back ? 'PIN for ' + esc(first(person(st.back))) : 'PIN') + '</span><b>' + st.pin.slice(0, 3) + ' ' + st.pin.slice(3) + '</b><button class="btn mini" data-do="copy">Copy invite</button></div>';
+          h += '<ul class="t-list">' + st.seats.map(row).join('') + '</ul>';
+          if (n > 1 && st.phase !== 'stopped') h += /^https/.test(st.meet) ? '<a class="btn go wide" style="--btn:var(--green)" target="_blank" rel="noopener" href="' + esc(st.meet) + '">Join the call ↗</a>' + (st.phase === 'lobby' ? '<p class="t-sub">Headphones on, please. The call opens in a new tab - keep this one open too.</p>' : '')
+            : st.meet === 'none' ? '<div class="msg">Open a call of your own (Meet, Zoom, Teams) so you can hear each other. Put headphones on.</div>' : '<p class="t-sub">Making your call…</p>';
+          if (blue()) h += '<div class="msg warn">Your microphone looks like a Bluetooth one. In a call those switch to phone quality - use a cable or your laptop’s microphone if you can.</div>';
+          if (st.phase === 'lobby') h += '<button class="upm-link" data-do="leave">Leave the team</button>';
+        }
+        if (h === T.html) return;
+        var pin = $('t-pin'), had = pin && document.activeElement === pin; if (pin) T.pin = pin.value;
+        T.html = h; box.innerHTML = h; if (had && $('t-pin')) { $('t-pin').value = T.pin; $('t-pin').focus(); }
+        gate();
+      }
+      box.addEventListener('input', function (e) { if (e.target.id === 't-pin') { T.pin = e.target.value; if (T.pin.replace(/\D/g, '').length === 6) join(T.pin); } });
+      box.addEventListener('keydown', function (e) { if (e.target.id === 't-pin' && e.key === 'Enter') join(T.pin); });
+      box.addEventListener('click', function (e) {
+        var b = e.target.closest('button'); if (!b) return; var d = b.dataset;
+        if (d.let) send('admit', +d.let); else if (d.no) send('remove', +d.no); else if (d.back) send('back', +d.back);
+        else if (d.do === 'start') begin(); else if (d.do === 'join') join(T.pin);
+        else if (d.do === 'leave') { W.postMessage({ type: 'leave' }); T.waiting = false; T.room = ''; forget(); draw(); buttons(); }
+        else if (d.do === 'free') { T.free = true; draw(); buttons(); } else if (d.do === 'unfree') { T.free = false; draw(); buttons(); }
+        else if (d.do === 'copy') {
+          var pin = T.st.pin, u = location.origin + location.pathname + '?pin=' + pin;
+          navigator.clipboard.writeText('Let’s record our ' + S.ev.label + ' talk: ' + u + '\nPIN ' + pin.slice(0, 3) + ' ' + pin.slice(3)).then(function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy invite'; }, 2000); });
+        }
+      });
+      function buttons() {
+        dials(); var r = $('rec'), st = T.st, me = on() && person(T.seat), l = live(), mineNow = l && st.view === T.seat, t = $('turn'), b = $('bigpic');
+        t.hidden = b.hidden = T.free || !on(); $('live-src').hidden = !T.free && on() && !(S.pdf && S.screenTrack);
+        document.querySelector('#live-src [data-src=none]').hidden = !T.free && on();
+        t.disabled = b.disabled = !l; t.classList.toggle('on', mineNow); b.classList.toggle('on', !!l && !st.view);
+        t.textContent = canShow() ? (mineNow ? 'You’re showing' : 'My turn') : 'Show something';
+        if (T.free || S.recording || S.finishing) { if (S.recording) r.textContent = 'Stop'; return; }
+        r.textContent = !on() ? 'Connect first' : late() ? 'Join the recording' : st.phase === 'stopped' ? 'Another take' : me && me.ready ? 'Not ready yet' : 'I’m ready';
+        if (on() && st.phase === 'lobby') {
+          var w = people().filter(function (s) { return !s.ready; }).map(function (s) { return s.n === T.seat ? 'you' : first(s); });
+          status(people().length < 2 ? 'Waiting for your team. Send them the PIN.' : st.seats.some(function (s) { return !s.in; }) ? 'Somebody is at the door: let them in, or send them away.' : w.length ? 'Waiting for <b>' + esc(list(w)) + '</b>.' : 'Everybody is ready…');
+        }
+      }
+      $('turn').addEventListener('click', function () {
+        this.blur(); if (!live() || T.st.view === T.seat) return;
+        if (!canShow()) { share().then(function () { bring(); if (S.screenTrack) send('view', T.seat); }); return; }
+        send('view', T.seat);
+      });
+      $('bigpic').addEventListener('click', function () { this.blur(); if (live()) send('view', 0); });
+
+      // back after a reload: the browser remembers the seat; a link with ?pin= fills the PIN in
+      var kept = null; try { kept = JSON.parse(store.get('team') || 'null'); } catch (e) {}
+      T.pin = (new URLSearchParams(location.search).get('pin') || '').replace(/\D/g, '').slice(0, 6);
+      if (kept && Date.now() - kept.at < 864e5 && !T.pin) { T.room = kept.room; T.key = kept.key; W.postMessage({ type: 'back', room: kept.room, key: kept.key }); send('ready', 0); }
+      setTimeout(function () { draw(); buttons(); }, 0);
+      return {
+        layout: function (kind) { S.kind = kind; scenes(); worker.postMessage({ type: 'scene', name: kind === 'default' ? 'show' : 'big', source: S.src }); dials(); if (on()) { bring(); page(); teamview(); } buttons(); },
+        want: function (s) { return on() && !T.free ? want(s) : s; }, page: function () { page(); }, deck: function () { deckUp(); bring(); },
+        press: press, pause: pause, engine: engine, offer: offer, ready: function () { return T.free || people().length > 1; },
+        studio: function () { $('team-slot').appendChild(box); buttons(); }, buttons: buttons, conf: function () { T.sig = ''; T.shown = ''; if (on()) views(); },
+        tip: function () {
+          if (S.recording) return 'Stop: ends the recording for everybody.';
+          var p = T.st.phase; return p === 'recording' ? 'Your team is recording: come in with your own part.' : p === 'stopped' ? 'Record the talk again with the same team.' : 'Say you’re ready and choose where to save your part. When everybody is ready it starts by itself.';
+        }, team: function () { return on() && !T.free; }
+      };
+    })();

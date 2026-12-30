@@ -16,10 +16,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>Conf42 speaker studio</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png">
-  <link rel="stylesheet" href="./assets/css/jakarta.css">
-  <link rel="stylesheet" href="./assets/css/lato.css">
+  <title>Conf42 speaker studio{% if team %}: record together{% endif %}</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ root }}assets/favicon/favicon-32x32.png">
+  <link rel="stylesheet" href="{{ root }}assets/css/jakarta.css">
+  <link rel="stylesheet" href="{{ root }}assets/css/lato.css">
   <style>
     /* conf42.com's dark hero (navy, #92B5F2 highlight, Plus Jakarta Sans 800) with the teasers' vivid colours: one
        colour per step - microphone blue, camera violet, window green - and a pink-red record button */
@@ -574,6 +574,18 @@
     @media (max-width: 880px), (max-aspect-ratio: 9 / 10) {
       body:not(.narrow-ok) .narrow { display: flex; position: fixed; inset: 0; z-index: 30; align-items: center; justify-content: center; padding: 20px; background: rgba(5,8,20,.82); }
     }
+    /* recording as a team (record_team.js.html) */
+    .t-count { font-size: 1.05rem; } .t-count b { font-size: 1.7rem; font-weight: 800; color: var(--green); } .t-count .bad { color: var(--amber); font-size: .8rem; }
+    .t-pin { display: flex; align-items: center; gap: 12px; margin: 10px 0; padding: 10px 14px; border-radius: 14px; background: rgba(8,12,30,.55); border: 1px solid var(--edge); }
+    .t-pin span { color: var(--muted); font-size: .8rem; } .t-pin b { flex: 1; font-size: 1.75rem; font-weight: 800; letter-spacing: .06em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .t-list { list-style: none; margin: 8px 0 12px; padding: 0; } .t-list li { display: flex; align-items: center; gap: 9px; min-height: 40px; padding: 4px 0; border-top: 1px solid var(--edge); }
+    .t-list li:first-child { border-top: 0; } .t-list i { flex: none; width: 11px; height: 11px; border-radius: 50%; } .t-list b { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: .92rem; }
+    .t-list em { font-style: normal; font-size: .8rem; color: var(--muted); white-space: nowrap; } .t-list em.ok { color: var(--green); } .t-list em.bad { color: var(--pink); }
+    .btn.mini { flex: none; padding: 6px 11px; font-size: .8rem; border-radius: 9px; box-shadow: none; } a.btn { display: block; text-align: center; text-decoration: none; }
+    .t-sub { margin: 8px 0; font-size: .82rem; line-height: 1.45; color: var(--muted); } .t-or { margin: 10px 0; text-align: center; color: var(--muted); font-size: .85rem; } .t-big { font-size: 1.3rem; font-weight: 800; }
+    {% if team %}#ctl-win { display: flex; flex-direction: column; gap: 12px; } #ctl-win .cards.trio { order: -1; margin: 0; }{% endif %}
+    #ctl-team .juicy { width: 100%; } #team-slot { margin-bottom: 14px; } .turn.on { background: var(--green-btn); border-color: transparent; color: #fff; } .turn:disabled { opacity: .45; }
+    .count.clap b { font-size: 3.4rem; }
     .narrow > div { max-width: 420px; text-align: center; padding: 28px 26px; border-radius: 22px; background: rgba(17,25,55,.97); border: 1px solid var(--edge); box-shadow: 0 30px 80px rgba(0,0,0,.6); }
     .narrow h2 { margin: 0 0 10px; font-size: 1.35rem; font-weight: 800; } .narrow p { color: var(--muted); line-height: 1.5; margin: 0 0 16px; }
   </style>
@@ -581,7 +593,7 @@
 <body>
   <div class="app" id="app">
     <header>
-      <img class="logo" src="./assets/conf42/CONF42_WHITE.png" alt="Conf42">
+      <img class="logo" src="{{ root }}assets/conf42/CONF42_WHITE.png" alt="Conf42">
       <h1>Speaker <span>studio</span></h1>
       <div class="talkpick" id="who-bar"></div>
       <div class="batt" id="batt" hidden><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><i><b id="batt-f"></b></i><span id="batt-v"></span></div>
@@ -620,6 +632,8 @@
           <button class="pause dim" id="notes-btn" data-tip="@notesb">Notes</button>
           <span class="spacer"></span>
           <button class="pause" id="jump-btn" data-tip="@jump" hidden>Go to shared ↗</button><div class="seg" id="live-src"><i class="knob" id="knob"></i><button data-src="slides">Slides</button><button data-src="screen">Screen</button><button data-src="none">Me</button></div>
+          {% if team %}<button class="pause turn" id="turn" hidden data-tip="Your slides or screen take the window at once; whoever was showing steps back. Only one thing is on screen at a time.">My turn</button>
+          <button class="pause turn" id="bigpic" hidden data-tip="Just your faces. Everybody’s slides and screens are hidden.">Big picture</button>{% endif %}
           <button class="pause" id="pause" data-tip="@pause" hidden>Pause</button>
           <button class="rec" id="rec" data-tip="@rec">Record</button>
         </div>
@@ -629,11 +643,11 @@
       <aside class="rail">
         <!-- the guide: three steps, one at a time -->
         <div class="wizard" id="wizard">
-          <div class="steps"><span data-s="0" style="--c:var(--hi)"></span><span data-s="1" style="--c:var(--violet)"></span><span data-s="2" style="--c:var(--blue)"></span><span data-s="3" style="--c:var(--green)"></span></div>
+          <div class="steps"><span data-s="0" style="--c:var(--hi)"></span><span data-s="1" style="--c:var(--violet)"></span><span data-s="2" style="--c:var(--blue)"></span><span data-s="3" style="--c:var(--green)"></span>{% if team %}<span data-s="4" style="--c:var(--hi)"></span>{% endif %}</div>
           <div class="wiz">
             <!-- before anything: what this is and what it asks of the computer, in plain words, and a check of this one (Marek 2026-10-23) -->
             <div data-step="0" style="--c:var(--hi)">
-              <div class="kicker">Step 1 of 4 · Before you start</div>
+              <div class="kicker">Step 1 of {{ 5 if team else 4 }} · Before you start</div>
               <h2>How this works</h2>
               <div class="intro">
                 {% if record_upload_url %}<p>This page records your talk right in your browser and saves it on your computer. When you press Stop, one click uploads the video and your slides to the Conf42 drive - or you upload them yourself.</p>{% else %}<p>This page records your talk right in your browser, then saves it locally - you need to upload your finished talk file to the drive manually.</p>{% endif %}
@@ -645,23 +659,30 @@
               <div class="sys" id="sys"></div>
             </div>
             <div data-step="1" style="--c:var(--violet)">
-              <div class="kicker">Step 2 of 4 · Camera</div>
+              <div class="kicker">Step 2 of {{ 5 if team else 4 }} · Camera</div>
               <h2>Do you want to appear on screen?</h2>
               <p class="lead">Your camera goes into the circle at the top left of the recording.</p>
               <div class="slot" data-ctl="cam"></div>
             </div>
             <div data-step="2" style="--c:var(--blue)" hidden>
-              <div class="kicker">Step 3 of 4 · Microphone</div>
+              <div class="kicker">Step 3 of {{ 5 if team else 4 }} · Microphone</div>
               <h2>Choose and test your microphone</h2>
               <p class="lead" id="mic-lead">Good sound matters more than good video. Pick your microphone, then run the 5-second sound test to carry on. A microphone that picks up no sound can’t be used - a video without your voice is no use.</p>
               <div class="slot" data-ctl="mic"></div>
             </div>
             <div data-step="3" style="--c:var(--green)" hidden>
-              <div class="kicker">Step 4 of 4 · Sharing stuff</div>
-              <h2>What do you want to show?</h2>
-              <p class="lead">Add your slides, share a screen, or both - you can switch between them while you record.</p>
+              <div class="kicker">Step 4 of {{ 5 if team else 4 }} · Sharing stuff</div>
+              {% if team %}<h2>Will you be sharing something?</h2>
+              <p class="lead">Slides, a screen, both - or nothing, that’s fine too. Everybody in your team decides for themselves.</p>{% else %}<h2>What do you want to show?</h2>
+              <p class="lead">Add your slides, share a screen, or both - you can switch between them while you record.</p>{% endif %}
               <div class="slot" data-ctl="win"></div>
             </div>
+            {% if team %}<div data-step="4" style="--c:var(--hi)" hidden>
+              <div class="kicker">Step 5 of 5 · Your team</div>
+              <h2>Connect with your team</h2>
+              <p class="lead">One of you starts the team and sends the PIN to the others.</p>
+              <div class="slot" data-ctl="team"></div>
+            </div>{% endif %}
           </div>
           <div class="foot" id="foot">
             <button class="btn" id="back" data-tip="Back to the previous step - nothing you chose is lost.">Back</button>
@@ -671,6 +692,7 @@
 
         <!-- the studio: the same three, one click away -->
         <div class="studio" id="studio" hidden>
+          {% if team %}<h2>Your team</h2><div id="team-slot"></div>{% endif %}
           <h2>Your setup</h2>
           <div class="row" style="--c:var(--violet)">
             <button data-tip="Change the camera, add a co-presenter, or turn the camera off."><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg><span><b>Camera</b><em id="sum-cam">-</em></span><i>Change</i></button>
@@ -695,7 +717,7 @@
           <div class="bubble" id="bubble" role="status" aria-live="polite" hidden><span id="bubble-t"></span></div>
           <span>Point at anything to ask space corgi what it does!<br>Tips pop up here. Please pet the corgi.</span>
           <div class="corgi" id="corgi" data-tip="Click and hold to pet space corgi, then rub!"><div>
-            <img src="./assets/conf42/404_corgi.png" alt="" draggable="false">
+            <img src="{{ root }}assets/conf42/404_corgi.png" alt="" draggable="false">
             <svg class="face" viewBox="0 0 467 720" aria-hidden="true">
               <defs><clipPath id="eyeL"><ellipse cx="111" cy="251" rx="40" ry="47"/></clipPath><clipPath id="eyeR"><ellipse cx="295" cy="255" rx="45" ry="47"/></clipPath></defs>
               <g clip-path="url(#eyeL)">
@@ -748,12 +770,12 @@
     <div id="ctl-cam" style="--c:var(--violet)">
       <div class="cards">
         <button class="card" data-cam="yes" data-tip="Your camera in the circle - recommended, because people like to put a face to a name."><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg><span class="pill">Recommended</span><b>Yes, show me</b><small>People like to put a face to a name, videos with active speaker camera get more views.</small></button>
-        <button class="card" data-cam="no" data-tip="No camera: just your slides or shared screen, with your voice. Acceptable, but not recommended."><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><b>Only my voice</b><small>Your slides and/or shared screen take all the space. Less engaging for the audience.</small></button>
+        <button class="card" data-cam="no"{% if team %} hidden{% endif %} data-tip="No camera: just your slides or shared screen, with your voice. Acceptable, but not recommended."><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><b>Only my voice</b><small>Your slides and/or shared screen take all the space. Less engaging for the audience.</small></button>
       </div>
       <div id="cam-on" hidden>
         <label class="l" for="cam">Camera - 1st speaker</label>
         <select id="cam" data-tip="The camera that goes in the circle."></select>
-        <div class="duo" id="duo" data-tip="Two of you in the same room, each with a camera? Choose co-presenter for a second circle."><button data-duo="0">I'm presenting alone</button><button data-duo="1">I have a co-presenter here with me</button></div>
+        <div class="duo" id="duo"{% if team %} hidden{% endif %} data-tip="Two of you in the same room, each with a camera? Choose co-presenter for a second circle."><button data-duo="0">I'm presenting alone</button><button data-duo="1">I have a co-presenter here with me</button></div>
         <div id="cam2-wrap" hidden>
           <label class="l" for="cam2">Camera - 2nd speaker</label>
           <select id="cam2" data-tip="The second speaker’s camera - a different one from yours."></select>
@@ -762,6 +784,7 @@
       <div class="msg" id="voice-note" hidden>Leaving the camera out is a good option for an old or low-spec laptop - rendering just your deck or shared screen is much less demanding. If you have a strong setup, there's no reason to be shy!</div>
       <div class="msg bad" id="cam-err" hidden></div>
     </div>
+    {% if team %}<div id="ctl-team"></div>{% endif %}
     <div id="ctl-win" style="--c:var(--green)">
       <!-- easy setup (Marek 2026-10-23): the deck and the screen first, two bright buttons; then the layout -->
       <div class="easy">
@@ -780,12 +803,12 @@
           <button class="juicy" id="share" style="--j1:#ff7aa2;--j2:#ff3b7e" data-tip="For a demo: share a screen, window or browser tab, and switch between it and your slides while you record.">Choose a screen/window to share</button>
           <button class="juicy" id="share-stop" style="--j1:#ff5a5f;--j2:#d91f3a" data-tip="Stop sharing your screen." hidden>Stop</button>
         </div>
-        <div class="hint" id="demo-hint">Showing a demo or a video? Share its window here <b>before you press Record</b>, then switch with <b>Slides / Screen</b> while you talk. Only your microphone is recorded: the sound of a shared window or video is not.</div>
+        <div class="hint" id="demo-hint">Showing a demo or a video? Share its window here{% if team %}, and in the call too so your team can see it. Only{% else %} <b>before you press Record</b>, then switch with <b>Slides / Screen</b> while you talk. Only{% endif %} your microphone is recorded: the sound of a shared window or video is not.</div>
       </div>
       <div class="cards trio">
-        <button class="card" data-mode="both" id="mode-both" data-tip="The usual choice: you in the circle, your slides or screen in the window - switch with Slides / Screen / Me."><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3.2"/><rect x="9" y="8" width="13" height="9" rx="1.6"/><path d="M15.5 17v3M12.5 20h6"/></svg><b>Camera +<br>slides</b><small>You in the circle, slides or screen beside you</small></button>
-        <button class="card" data-mode="window" data-tip="No circle: your slides or screen fill the video. Fine for a pure demo, but people like to see a face."><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4M6 8h7M6 11h10"/></svg><b>Just<br>slides</b><small>Slides or screen fill the video</small></button>
-        <button class="card" data-mode="none" id="mode-none" data-tip="Just your camera, filling the video - for a talk without slides, like a story or an interview."><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg><b>Just<br>me</b><small>Your camera fills the video</small></button>
+        <button class="card" data-mode="both" id="mode-both" data-tip="The usual choice: you in the circle, your slides or screen in the window - switch with Slides / Screen / Me."><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3.2"/><rect x="9" y="8" width="13" height="9" rx="1.6"/><path d="M15.5 17v3M12.5 20h6"/></svg>{% if team %}<b>Yes, I’m<br>sharing</b><small>Slides, a screen, or both</small>{% else %}<b>Camera +<br>slides</b><small>You in the circle, slides or screen beside you</small>{% endif %}</button>
+        <button class="card" data-mode="window"{% if team %} hidden{% endif %} data-tip="No circle: your slides or screen fill the video. Fine for a pure demo, but people like to see a face."><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4M6 8h7M6 11h10"/></svg><b>Just<br>slides</b><small>Slides or screen fill the video</small></button>
+        <button class="card" data-mode="none" id="mode-none" data-tip="Just your camera, filling the video - for a talk without slides, like a story or an interview."><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>{% if team %}<b>No,<br>just me</b><small>You can still change your mind later</small>{% else %}<b>Just<br>me</b><small>Your camera fills the video</small>{% endif %}</button>
       </div>
       <label class="tick" id="jump-wrap" hidden><input type="checkbox" id="jump"> Jump to that window or tab once it's shared</label>
     </div>
@@ -849,9 +872,10 @@
   <div class="blocker" id="hello" hidden>
     <div class="hello2">
     <div class="hello-l">
-      <img src="./assets/conf42/CONF42_WHITE.png" alt="Conf42" style="height:30px">
-      <h1>Welcome to the speaker studio</h1>
-      <p>Let's record your talk. First: which conference, and who are you?</p>
+      <img src="{{ root }}assets/conf42/CONF42_WHITE.png" alt="Conf42" style="height:30px">
+      {% if team %}<h1>Record your talk together</h1>
+      <p>2 to 4 speakers, each at your own computer. First: which conference, and who are you?</p>{% else %}<h1>Welcome to the speaker studio</h1>
+      <p>Let's record your talk. First: which conference, and who are you?</p>{% endif %}
       <label class="l" for="ev">Conference</label>
       <div id="slot-ev"><select id="ev" aria-label="Conference" data-tip="The conference you’re recording for - it sets the overlay’s colours and title."></select></div>
       <label class="l" for="name">Your name</label>
@@ -869,13 +893,13 @@
       <div class="pt"><svg viewBox="0 0 24 24"><circle cx="6.5" cy="7" r="3"/><rect x="11" y="4" width="10" height="8" rx="1.5"/><path d="M3 20c.6-3 2-4.5 3.5-4.5S9.4 17 10 20M13 15h6M13 18h4"/></svg>
         <div><b>Slides, notes and you</b><p>Show your slides or share a screen, read your speaker notes (only you see them) and appear on camera - with your laptop’s camera and mic, or USB / Bluetooth ones.</p></div></div>
       <div class="pt"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 19h16"/></svg>
-        {% if record_upload_url %}<div><b>Uploaded with one click</b><p>When you stop, choose the automatic upload and the MP4 and your slides go to the Conf42 drive, double-checked. Without slides, still pictures of the screen you share go along. A copy stays on your computer. Works in Chrome or Edge.</p></div></div>{% else %}<div><b>Your file, nothing uploaded</b><p>You end up with an MP4 on your computer, ready to send to us. Works in Chrome or Edge.</p></div></div>{% endif %}
+        {% if team %}<div><b>Everybody records their own part</b><p>You talk in a call, but nothing from the call ends up in your video. When you stop, every part uploads by itself and we put them together. Works in Chrome or Edge.</p></div></div>{% elif record_upload_url %}<div><b>Uploaded with one click</b><p>When you stop, choose the automatic upload and the MP4 and your slides go to the Conf42 drive, double-checked. Without slides, still pictures of the screen you share go along. A copy stays on your computer. Works in Chrome or Edge.</p></div></div>{% else %}<div><b>Your file, nothing uploaded</b><p>You end up with an MP4 on your computer, ready to send to us. Works in Chrome or Edge.</p></div></div>{% endif %}
     </div>
     </div>
   </div>
   <div class="blocker" id="blocker" hidden>
     <div>
-      <img src="./assets/conf42/CONF42_WHITE.png" alt="Conf42" style="height:34px">
+      <img src="{{ root }}assets/conf42/CONF42_WHITE.png" alt="Conf42" style="height:34px">
       <!-- short, separate lines instead of one block (Marek 2026-10-24) -->
       <h1>Switch your browser</h1>
       <div class="bl-list">
@@ -893,8 +917,8 @@
     </div>
   </div>
   <script type="application/json" id="rec-data">{{ rec_events|tojson }}</script>
-  <script src="./assets/js/overlays.js?v={{ rec_v['overlays'] }}"></script>
-  <script src="./assets/js/vendor/spark-md5-3.0.2.min.js"></script>
+  <script src="{{ root }}assets/js/overlays.js?v={{ rec_v['overlays'] }}"></script>
+  <script src="{{ root }}assets/js/vendor/spark-md5-3.0.2.min.js"></script>
   <script>
   (function () {
     'use strict';
@@ -933,7 +957,7 @@
     };
     var store = { get: function (k) { try { return localStorage.getItem('c42rec.' + k); } catch (e) { return null; } },
                   set: function (k, v) { try { localStorage.setItem('c42rec.' + k, v); } catch (e) {} } };
-    var worker = new Worker('./assets/js/record-worker.js?v={{ rec_v["record-worker"] }}');
+    var worker = new Worker('{{ root }}assets/js/record-worker.js?v={{ rec_v["record-worker"] }}');
     // the engine never loaded, or broke outright: said at once, instead of a Record button that does nothing (2026-12-30)
     worker.onerror = function (e) { console.error('[recorder] engine', e.message || e); toast('The recorder’s engine didn’t start. Please reload the page - if it happens again, try Chrome without extensions.', 864e5, 'bad'); };
     var display = $('pv').transferControlToOffscreen();   // the engine draws the preview itself
@@ -955,6 +979,7 @@
     ['.left', '.bar', '.stagebox'].forEach(function (q) { alignRo.observe(document.querySelector(q)); });
     // a hidden page (the speaker is in their demo) has no preview to draw
     document.addEventListener('visibilitychange', function () { worker.postMessage({ type: 'visible', on: document.visibilityState === 'visible' }); });
+    var TM = null;   // the team, on conf42.com/record/team only (record_team.js.html)
     var S = { ev: null, talk: null, kind: null, camWanted: null, mode: null, src: 'none', cam: [null, null], micTrack: null, screenTrack: null,
               pdf: null, pdfName: '', page: 1, pages: 0, cache: new Map(), notesRaw: null, notesName: '', notes: null, notesOn: store.get('notes-on') !== '0', notesZ: Math.min(6, +(store.get('notes-z') || 2)), notesRows: Math.min(6, Math.max(3, +(store.get('notes-rows') || 3))), noteOff: (store.get('notes-off') || '0,0').split(',').map(Number), recording: false, finishing: false, assets: null, step: 1, verdict: '', openSeq: [], camFps: [], dim30: [], dimL: [] };
     // a video chip Chrome can encode with: the cameras then run at 60 fps (openCam)
@@ -1008,13 +1033,14 @@
       },
       rec: function () {
         if (S.finishing) return 'Saving your video - this takes a few seconds.';
+        if (TM && TM.team()) return TM.tip();
         if (S.recording) return 'Stop: ends the recording and finishes the file.';
         if (S.micTrack && !S.micLive) return 'Recording is off: no sound from your microphone. Pick one that works in Setup → Microphone.';
         var miss = !ready(1) ? 'the camera step' : !ready(2) ? 'the microphone step' : !ready(3) ? 'what you’re sharing' : '';
         return miss ? 'Finish the setup first: ' + miss + ' isn’t done yet.' : window.showSaveFilePicker ? 'Record: choose where to save the video, then a 3-2-1. Press again to stop.' : 'Record: a 3-2-1, then you’re on. Press again to stop, and the video downloads.';
       },
       jump: function () { return jumpHow(); },
-      pause: function () { return S.paused && !S.micLive ? 'Resume is off: no sound from your microphone. Pick one that works first.' : S.paused ? 'Resume: a 3-2-1, then the recording picks up where it stopped.' : 'Take a break: nothing is recorded while you’re paused. Resuming counts 3-2-1 first.'; },
+      pause: function () { if (TM && TM.team()) return S.paused ? 'Resume, for everybody: a 3-2-1, then you carry on.' : 'A break, for everybody. It’s cut out of the video.'; return S.paused && !S.micLive ? 'Resume is off: no sound from your microphone. Pick one that works first.' : S.paused ? 'Resume: a 3-2-1, then the recording picks up where it stopped.' : 'Take a break: nothing is recorded while you’re paused. Resuming counts 3-2-1 first.'; },
       next: function () {   // the guide's Next / Finish setup, greyed out until the step is done
         if (S.step === 0) {   // the first step: why the button is green / orange / red - and that it never stops them
           if (!S.sysVerdict) return 'Still checking this computer - feel free to carry on.';
@@ -1027,7 +1053,7 @@
         if (!$('nextstep').disabled) return S.step === 3 ? 'All set: this opens the studio, and your choices are remembered for next time.' : 'On to the next step.';
         if (S.step === 1) return S.camWanted ? 'Waiting for your camera - if Chrome asks, click Allow.' : 'Choose “Yes, show me” or “Only my voice” first.';
         if (S.step === 2) return !S.micTrack ? 'Allow the microphone first.' : !S.micLive ? 'No sound from this microphone - pick one that works first.' : 'Run the 5-second sound test first - it’s a must the first time.';
-        return !S.mode ? 'Choose a layout first.' : 'Add your slides in .pdf or share a screen first, or choose “Just me”.';
+        return !S.mode ? 'Choose a layout first.' : 'Add your slides in .pdf or share a screen first, or choose “{% if team %}No, just me{% else %}Just me{% endif %}”.';
       },
       notesb: function () { return !(S.notes && S.pdf) ? 'Your speaker notes, above your slides. Add the .pptx with your PDF, or use your deck’s link, and they show up here.'
         : (S.notesOn ? 'Hide' : 'Show') + ' your speaker notes' + (S.src !== 'slides' ? ' (they show while you’re on Slides)' : '') + '. Only you see them - they’re never in the video.'; },
@@ -1248,12 +1274,13 @@
     function assets() {
       if (S.assets) return S.assets;
       function pic(src) { var im = new Image(); im.src = src; return new Promise(function (ok) { im.onload = im.onerror = function () { ok(im.naturalWidth ? im : null); }; }); }
-      return S.assets = Promise.all([document.fonts.load('700 32px Lato').catch(function () {}), pic('./assets/conf42/conf42_planet_white.png'), pic('./assets/conf42/conf42_sticker_2026.png')])
+      return S.assets = Promise.all([document.fonts.load('700 32px Lato').catch(function () {}), pic('{{ root }}assets/conf42/conf42_planet_white.png'), pic('{{ root }}assets/conf42/conf42_sticker_2026.png')])
         .then(function (r) { return { planet: r[1], sticker: r[2] && blend(r[2]) }; });
     }
     function relayout(force) {
       if (!S.ev) return;
       var kind = kindNow(), ev = S.ev, changed = kind !== S.kind;
+      if (TM) { TM.layout(kind); if (force) TM.conf(); summaries(); return; }
       worker.postMessage({ type: 'layout', geo: GEOM[kind], bg: ev.ov.pools[1] });
       worker.postMessage({ type: 'source', source: S.src });
       if (changed) { S.kind = kind; S.cache.clear(); showSlide(); }
@@ -1297,7 +1324,7 @@
     }
 
     // ── the guide and the studio: the same three controls, moved between them ──
-    var CTL = { mic: $('ctl-mic'), cam: $('ctl-cam'), win: $('ctl-win') };
+    var CTL = { mic: $('ctl-mic'), cam: $('ctl-cam'), win: $('ctl-win'){% if team %}, team: $('ctl-team'){% endif %} }, LAST = {{ 4 if team else 3 }};
     function goStep(n) {
       S.step = n;
       all('[data-step]').forEach(function (el) { el.hidden = +el.dataset.step !== n; });
@@ -1306,7 +1333,7 @@
       if (slot) slot.appendChild(CTL[slot.dataset.ctl]);
       $('foot').style.setProperty('--c', st.style.getPropertyValue('--c'));
       $('back').hidden = n === 0;
-      $('nextstep').textContent = n === 0 ? 'OK, that works!' : n === 3 ? 'Finish setup' : 'Next';
+      $('nextstep').textContent = n === 0 ? 'OK, that works!' : n === LAST ? 'Finish setup' : 'Next';
       verdict(); fitIntro();
       gate(); micTip();
     }
@@ -1315,6 +1342,7 @@
       // the sound test is a must the first time; a returning speaker may skip it (Marek 2026-10-23)
       if (n === 1) return S.camWanted === false || (S.camWanted === true && !!S.cam[0]);
       if (n === 2) return !!S.micTrack && S.micLive && (!!S.verdict || store.get('tested') === '1');
+      if (n === 4) return !!TM && TM.ready();
       return S.mode === 'none' || ((S.mode === 'both' || S.mode === 'window') && (!!S.pdf || !!S.screenTrack));
     }
     // the computer, checked (what a page can see): cores, memory, power, disk, a hardware video encoder, the CPU's strain
@@ -1415,12 +1443,12 @@
     }
     function gate() { $('nextstep').disabled = !ready(S.step); }
     $('back').addEventListener('click', function () { goStep(S.step - 1); });
-    $('nextstep').addEventListener('click', function () { if (S.step < 3) goStep(S.step + 1); else studio(); });
+    $('nextstep').addEventListener('click', function () { if (S.step < LAST) goStep(S.step + 1); else studio(); });
     function studio() {
       $('wizard').hidden = true; $('studio').hidden = false;
       all('#studio .slot').forEach(function (s) { s.hidden = true; s.appendChild(CTL[s.dataset.ctl]); });
       all('#studio .row > button i').forEach(function (i) { i.textContent = 'Change'; });
-      $('tag').hidden = true; summaries();
+      $('tag').hidden = true; summaries(); if (TM) TM.studio();
       if (!speaker()) hello();
     }
     function guide() { $('studio').hidden = true; $('wizard').hidden = false; $('tag').hidden = false; goStep(1); }
@@ -1606,9 +1634,9 @@
       if (!S.recording || S.paused) { silentFor = 0; S.quiet10 = false; if (S.quietSaid) { S.quietSaid = false; hush(); } return; }
       silentFor = d < -55 ? silentFor + dt : 0;
       if (!silentFor) S.quiet10 = false;
-      if (silentFor > 10 && !S.quiet10) { S.quiet10 = true; toast('I can’t hear you - is your microphone muted or unplugged?', 6000, 'bad'); }
+      if (silentFor > (TM ? 180 : 10) && !S.quiet10) { S.quiet10 = true; toast('I can’t hear you - is your microphone muted or unplugged?', 6000, 'bad'); }
       // still nothing after half a minute: the corgi says it and keeps saying it until there is sound (the recording goes on)
-      if (silentFor > 30 && !S.quietSaid) { S.quietSaid = true; say('Still no sound from your microphone. The recording is running - check that it isn’t muted.', 864e5, 'bad'); }
+      if (silentFor > (TM ? 240 : 30) && !S.quietSaid) { S.quietSaid = true; say('Still no sound from your microphone. The recording is running - check that it isn’t muted.', 864e5, 'bad'); }
       if (S.quietSaid && silentFor === 0) { S.quietSaid = false; hush(); }
       if (l.peak > .99 && Date.now() - lastLoud > 15000) { lastLoud = Date.now(); toast('That’s too loud - move back a little from the microphone.', 0, 'warn'); }
     }
@@ -1762,7 +1790,7 @@
       if (S.cam[slot] !== t) return;
       closeCam(slot);
       var held = false;
-      if (S.recording && !slot && S.src === 'none') {   // nothing left to look at: the slides or the screen, else a pause
+      if (S.recording && !slot && S.src === 'none' && !TM) {   // nothing left to look at: the slides or the screen, else a pause
         if (S.pdf && S.mode === 'both') setSrc('slides'); else if (S.screenTrack && S.mode === 'both') setSrc('screen');
         else if (!S.paused && !S.finishing) { $('pause').click(); held = true; }
       }
@@ -1933,6 +1961,7 @@
 
     worker.onmessage = function (e) {
       var m = e.data;
+      if (TM && /^(clock|shown|gap)$/.test(m.type)) { TM.engine(m); return; }
       if (/^(warn|error|started|finishing|done|aborted|stills-off)$/.test(m.type)) flog('engine ' + m.type + (m.what ? ' ' + m.what : '') + (m.message ? ': ' + m.message : '') + (m.type === 'started' ? ' ' + m.video + (m.hw ? ' hardware' : ' software') + ', ' + m.audio : ''));
       if (m.type === 'alike') { S.same = m.r > .8 ? Math.min((S.same || 0) + 1, 5) : 0; sameShown(); }
       else if (m.type === 'light') {
@@ -2017,6 +2046,7 @@
     window.addEventListener('resize', knob);
     if (document.fonts) document.fonts.ready.then(knob);
     function setSrc(s) {
+      if (TM) s = TM.want(s);
       S.src = s;
       // a shared screen that isn't showing is captured at 5 frames a second instead of 30 (Marek 2026-10-24: run on a
       // potato) - back to 30 the moment Screen is picked; the worker shows the newest frame it has meanwhile
@@ -2083,7 +2113,7 @@
           if (S.pdf) S.pdf.destroy();
           S.pdf = doc; S.pdfFile = file; S.pdfName = file.name; S.pages = doc.numPages; S.page = keep ? Math.min(S.page, doc.numPages) || 1 : 1; S.cache.clear();
           mapNotes(); dropText();
-          setSrc('slides'); showSlide(); summaries();
+          setSrc('slides'); showSlide(); summaries(); if (TM) TM.deck();
           if (S.converted) { S.converted = false; say('Your PowerPoint is in! Google converted it, so check the slides look right - fonts can differ. For the exact look: <b>File → Export → PDF</b> in PowerPoint, and add it with the .pptx.', 15000); }
           // tall pages: "Notes Pages" or a handout, not the slides (Marek 2026-10-31)
           doc.getPage(1).then(function (pg) { var v = pg.getViewport({ scale: 1 }); if (v.width < v.height) say('That PDF has tall pages - notes pages or a handout? Export the <b>slides</b> as PDF (PowerPoint: File → Export → PDF, Options → Publish what: Slides).', 20000, 'warn'); });
@@ -2302,9 +2332,9 @@
 
     function render(n) {
       // page n at exactly the window's size (fitted, never stretched), cached: the current page and its neighbours
-      var key = S.kind + ':' + n;
+      var gk = TM ? 'default' : S.kind, key = gk + ':' + n;   // a team's slides are always drawn for the window, also while hidden
       if (S.cache.has(key)) return S.cache.get(key);
-      var r = GEOM[S.kind].rect, doc = S.pdf;
+      var r = GEOM[gk].rect, doc = S.pdf;
       var p = doc.getPage(n).then(function (page) {
         var vp = page.getViewport({ scale: 1 }), s = Math.min(Math.floor(r[2]) / vp.width, Math.floor(r[3]) / vp.height), v = page.getViewport({ scale: s });
         var c = document.createElement('canvas'); c.width = Math.floor(v.width); c.height = Math.floor(v.height);
@@ -2315,7 +2345,7 @@
       return p;
     }
     function showSlide() {
-      navState();
+      navState(); if (TM) TM.page();
       if (!S.pdf || !S.kind) return;
       var n = S.page;
       render(n).then(function (c) {
@@ -2462,6 +2492,7 @@
 
     $('rec').addEventListener('click', function () {
       this.blur();   // Space is the next slide, not this button
+      if (TM && TM.press()) return;
       if (S.recording) { worker.postMessage({ type: 'stop' }); S.recording = false; S.finishing = true; $('rec').disabled = true; $('pause').hidden = true; return; }
       var name = speaker();
       if (!name) { hello(); return; }
@@ -2491,6 +2522,10 @@
         clearInterval(t); el.hidden = true;
         // the microphone went away during the 3-2-1: no silent recording (2026-12-30)
         if (micDead() || micGone()) { $('rec').disabled = false; say(MIC_DEAD, 864e5, 'bad'); micRowOpen(); return; }
+        beginRec(folder, file, name);
+      }, 1000);
+    }
+    function beginRec(folder, file, name) {
         srcUsable();
         S.recMic = S.micTrack.clone();
         var r = new MediaStreamTrackProcessor({ track: S.recMic }).readable;
@@ -2502,7 +2537,7 @@
         // Talk Highlights stills (record-worker.js): only for a talk without slides - slides in, then no highlights
         S.stills = []; S.stillsOff = ''; S.recUs = 0; S.deckMarks = S.pdf && S.src === 'slides' ? [[0, S.page, true]] : [];
         worker.postMessage({ type: 'stills', on: !S.pdf && !/[?&]stills=0/.test(location.search) });
-        worker.postMessage({ type: 'start', name: base, folder: folder, handle: file, audio: r, vbitrate: S.mode === 'none' ? 4000000 : 0 }, [r]);
+        worker.postMessage({ type: 'start', name: base, folder: folder, handle: file, audio: r, team: !!TM && TM.team(), vbitrate: S.mode === 'none' ? 4000000 : 0 }, [r]);
         hudStart();
         // the corgi stays awake while recording (Marek 2026-10-25: dog trivia distracts the speaker): woken quietly, no hop
         var cg = $('corgi'); if (cg.classList.contains('sleep')) { cg.classList.remove('sleep'); clearInterval(dream.t); if ($('bubble').classList.contains('thought')) $('bubble').hidden = true; }
@@ -2514,8 +2549,7 @@
         $('badge').hidden = false; $('tc').textContent = '0:00:00'; $('glow').classList.add('live');
         status(folder ? '● Recording into your <b>' + esc(folder.name) + '</b> folder. Press <b>Stop</b> when you’re done.'
           : file ? '● Recording to <b>' + esc(file.name) + '</b>. Press <b>Stop</b> when you’re done.' : '● Recording in the browser. Press <b>Stop</b> when you’re done.');
-        lockWake();
-      }, 1000);
+        lockWake(); if (TM) TM.buttons();
     }
     // pause / resume: nothing is recorded while paused; slides and screen can still be changed
     var TITLE = document.title;
@@ -2531,6 +2565,7 @@
     $('pause').addEventListener('click', function () {
       if (!S.recording || S.finishing) return;
       this.blur();
+      if (TM && TM.pause()) return;
       if (!S.paused) {
         // a 3rd pause within a minute (Marek 2026-10-23): the corgi asks them to go easy on it
         S.pauseCount = (S.pauseCount || 0) + 1;
@@ -2555,7 +2590,7 @@
       hudStop();
       S.recording = false; S.finishing = false; S.paused = false; $('pause').hidden = true; $('held').hidden = true; document.body.classList.remove('held-on'); $('zoom0').disabled = $('zoom1').disabled = false; $('badge').classList.remove('paused'); $('rec').classList.remove('rec-held');
       document.body.classList.remove('locked');
-      $('rec').disabled = false; $('rec').classList.remove('live'); $('rec').textContent = 'Record';
+      $('rec').disabled = false; $('rec').classList.remove('live'); $('rec').textContent = 'Record'; if (TM) TM.buttons();
       $('badge').hidden = true; $('glow').classList.remove('live');
       if (S.recMic) { S.recMic.stop(); S.recMic = null; }
       if (wake) { wake.release().catch(function () {}); wake = null; }
@@ -2957,6 +2992,7 @@
       if (video) b.video = { name: j.files.video.name, size: j.files.video.size };
       if (slides) b.slides = { name: j.files.slides.name, size: j.files.slides.size };
       if (j.folder_id) b.folder_id = j.folder_id;
+      if (j.part) { b.part = j.part; b.timeline = JSON.stringify(j.timeline); }   // one speaker's part of a team recording
       return b;
     }
     function upSource(j) {   // the recording itself: the speaker's file, their folder, or the browser's own copy
@@ -3150,6 +3186,7 @@
       upPing('recorded', j, m.seconds);
       status(m.onDisk ? '✅ ' + lim + 'Saved <b>' + esc(S.file) + '</b> (' + len + ', ' + mb + ').'
         : lim + 'Recorded ' + len + ' (' + mb + '). It’s kept in this browser, not on your computer: send it or download it before you record again.', m.onDisk ? 'ok saved' : 'ok');
+      if (TM && TM.offer(j, m)) return;
       upShow('<h2>Your recording is ready</h2><p>Checking the connection to the Conf42 drive…</p>', null);
       upProbe().then(function (v) { j.probe = v; upChoice(j, m.seconds); });
     }
@@ -3275,7 +3312,7 @@
         upShow('<div class="upm-done">✓</div><h2>All done' + (first ? ', thank you ' + esc(first) : '') + '!</h2>' +
           '<ul class="upm-checks">' + rows.join('') + '</ul>' +
           '<p class="upm-close"><b>You can close this window now.</b></p>' +
-          '<p class="upm-small">The Conf42 team has your talk' + (j.files.slides ? ' and your slides' : '') + '. Please keep your own copy on your computer as a backup - you can download it again below.</p>' +
+          '<p class="upm-small">The Conf42 team has your ' + (j.part ? 'part, and puts it together with your team’s' : 'talk' + (j.files.slides ? ' and your slides' : '')) + '. Please keep your own copy on your computer as a backup - you can download it again below.</p>' +
           '<div class="upm-row"><button class="btn" id="upm-ok">Close</button></div>', j);
         $('upm-ok').onclick = upHide;
         status('✅ Sent to Conf42 and double-checked. You can close this window.', 'ok saved');
@@ -3335,6 +3372,8 @@
       }).catch(function () {});
     }
     setMode('both');
+    {% if team %}{% include 'record_team.js.html' %}
+    relayout(true);{% endif %}
     }
   })();
   </script>
