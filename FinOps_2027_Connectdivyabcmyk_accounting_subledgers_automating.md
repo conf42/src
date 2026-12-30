@@ -8,10 +8,10 @@ FinOps usually focuses on what the cloud costs. This talk focuses on what manual
 
 This session presents an event-based subledger architecture that moves accounting logic out of operational systems and into a central rules engine:
 
-Capture events from policy, claims, and billing platforms
-Validate and enrich ACORD, JSON, and SFTP payloads before posting
-Derive balanced journals for multiple standards from one event, using attributes such as treaty identifiers, risk classes, and ceded shares
-Post to the ERP ledger with complete lineage back to the source event
+- Capture events from policy, claims, and billing platforms
+- Validate and enrich ACORD, JSON, and SFTP payloads before posting
+- Derive balanced journals for multiple standards from one event, using attributes such as treaty identifiers, risk classes, and ceded shares
+- Post to the ERP ledger with complete lineage back to the source event
 
 FinOps practitioners will recognize the core idea: good attribute design drives accurate allocation and reporting, whether the attributes are cloud resource tags or accounting dimensions.
 

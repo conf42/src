@@ -12,9 +12,9 @@ Attendees will leave with a practical method for turning transaction correctness
 
 Key takeaways:
 
-How to define SLIs around completed, correct transactions instead of HTTP success
-How to handle pending states, retries and third-party failures in error budgets
-How to set burn-rate alerts and targets that product and finance will trust
+- How to define SLIs around completed, correct transactions instead of HTTP success
+- How to handle pending states, retries and third-party failures in error budgets
+- How to set burn-rate alerts and targets that product and finance will trust
 
 ## How to cite this talk
 

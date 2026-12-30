@@ -9,6 +9,7 @@ Most billing losses don't come from one big mistake. They come from small duplic
 I've spent a lot of my career on high-load billing in telecom and fintech, and I wrote two open-source reference projects around exactly this. cdr_billing rates wholesale VoIP call records and treats deduplication as part of billing correctness, not cleanup. high-volume-billing-example is a Go hot path where the end-of-call request is idempotent and the PostgreSQL writes are duplicate-safe.
 
 The talk covers:
+
 - where duplicates enter a billing pipeline, and what each one costs
 - exact dedup vs Bloom filters, and why that choice should come from measurement
 - duplicates that cross shard boundaries

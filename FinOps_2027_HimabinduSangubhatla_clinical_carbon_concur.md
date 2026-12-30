@@ -10,10 +10,10 @@ We begin with the integration layer, where much of the hidden spend lives. Atten
 
 Next, we explore architecture choices that improve cost efficiency without compromising care. Decoupled microservices keep financial failures from affecting clinical systems. A unified RBAC mapping layer reduces duplicated identity infrastructure. On the AI side, we cover:
 
-INT8 model quantization, which reduces memory and power use by up to 75%
-edge computing for sub-10ms inference latency
-Redis caching and asynchronous message queues
-tiered storage for compliance records that must be retained but are rarely accessed
+- INT8 model quantization, which reduces memory and power use by up to 75%
+- edge computing for sub-10ms inference latency
+- Redis caching and asynchronous message queues
+- tiered storage for compliance records that must be retained but are rarely accessed
 
 We then address GreenOps practices, including carbon-aware scheduling of model retraining and regulatory reporting jobs during lower-carbon, off-peak windows.
 
