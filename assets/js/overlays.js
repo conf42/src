@@ -56,10 +56,22 @@ function ovDraw(cv, kind, d, logo) {
     ovText(x, 960, 1066, 24, [d.title, null, d.date, null, 'ONLINE'], .19, 1700);
   }
 }
+// a team of 2 to 4, each recording at home (conf42.com/record/team, 2026-12-30): 'showN' = somebody shows something,
+// 'bigN' = the big picture, faces only. rect = the slides' window, faces = circles, panels = faces in the big picture,
+// both in seat order, so nobody changes place. The factory lays the parts out by the same numbers (together.py)
+var OV_TEAM = {
+  show2: { rect: [336.66, 360.95, 1246.68, 701.25], faces: [[214.5, 214.5, 164.3], [1705.5, 214.5, 164.3]], as: 'co-talk' },
+  show3: { rect: [373.1, 203.75, 1532.9, 862.25], faces: [[187, 166, 126], [187, 466, 126], [187, 766, 126]], band: [373, 20, 1533, 156], sticker: [84, 916, 196] },
+  show4: { rect: [373.1, 203.75, 1532.9, 862.25], faces: [[187, 122, 92], [187, 350, 92], [187, 578, 92], [187, 806, 92]], band: [373, 20, 1533, 156], sticker: [112, 950, 150] },
+  big2: { panels: [[40, 40, 902, 960], [978, 40, 902, 960]] },
+  big3: { panels: [[154, 144, 788, 443], [978, 144, 788, 443], [566, 621, 788, 443]], band: [154, 20, 1612, 90], slim: 1, sticker: [30, 846, 240] },
+  big4: { panels: [[80, 34, 862, 470], [978, 34, 862, 470], [80, 540, 862, 470], [978, 540, 862, 470]] }
+};
 // the New design (Marek 2026-10-13, round-2 option "a-frost"): the same holes, band and text, the flat parts turned
 // into white frosted glass on soft pools of the event colour, the sticker (or the planet) bottom-left. Drawn as the
 // headless-Chrome mock-up was (glass = the teaser cards' shard style); the pools are pre-blurred radial gradients
 function ovDrawNew(cv, kind, d, a) {
+  if (OV_TEAM[kind] && OV_TEAM[kind].as) kind = OV_TEAM[kind].as;
   cv.width = 1920; cv.height = 1080;
   var x = cv.getContext('2d');
   x.clearRect(0, 0, 1920, 1080);
@@ -119,6 +131,21 @@ function ovDrawNew(cv, kind, d, a) {
     x.save(); x.fillStyle = '#fff'; words();
     ovText(x, 960, 118, 32, [d.title], .16, 1100); ovText(x, 960, 180, 32, [d.date, null, 'ONLINE'], .16, 1100); x.restore();
     if (a.sticker) x.drawImage(a.sticker, 26, 806, 290, 290 * a.sticker.naturalHeight / a.sticker.naturalWidth);
+  } else if (OV_TEAM[kind]) {
+    var T = OV_TEAM[kind];
+    if (T.band) shard(T.band[0], T.band[1], T.band[2], T.band[3], 34);
+    (T.faces || []).forEach(function (f) { camRing(f[0], f[1], f[2]); });
+    (T.panels || []).forEach(function (p) { shard(p[0] - 12, p[1] - 12, p[2] + 24, p[3] + 24, 36); });
+    holes = (T.rect ? [['r'].concat(T.rect, 26)] : []).concat((T.faces || []).map(function (f) { return ['c'].concat(f); }), (T.panels || []).map(function (p) { return ['r'].concat(p, 26); }));
+    x.save(); x.fillStyle = '#fff'; words();
+    if (T.band) {
+      var bx = T.band[0] + T.band[2] / 2, by = T.band[1] + T.band[3] / 2, bw = T.band[2] - 140;
+      if (T.slim) ovText(x, bx, by + 11, 30, [d.title, null, d.date, null, 'ONLINE'], .16, bw);
+      else { ovText(x, bx, by - 19, 32, [d.title], .16, bw); ovText(x, bx, by + 43, 32, [d.date, null, 'ONLINE'], .16, bw); }
+    } else ovText(x, 960, 1064, 24, [d.title, null, d.date, null, 'ONLINE'], .19, 1700);
+    x.restore();
+    if (T.sticker) { if (a.sticker) x.drawImage(a.sticker, T.sticker[0], T.sticker[1], T.sticker[2], T.sticker[2] * a.sticker.naturalHeight / a.sticker.naturalWidth); }
+    else if (a.planet) x.drawImage(a.planet, 22, 1016, 50 * a.planet.naturalWidth / a.planet.naturalHeight, 50);
   } else {
     glass(sub(function () { x.beginPath(); x.moveTo(0, 932); x.lineTo(0, 1080); x.lineTo(125.5, 1080); x.closePath(); }), 0, 932, 125.5, 148, false);
     holes = [['r', 84.87, 47.74, 1750.26, 984.52, 24]];

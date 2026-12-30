@@ -111,7 +111,7 @@
     err.hidden = !!(st && st.ok) || !FE.status_url;
     if (!err.hidden) err.textContent = 'The upload script did not answer - Drive states may be missing. YouTube states still show.';
     if (!FE.status_url) { err.hidden = false; err.textContent = 'The upload script is not set up yet (metadata.yml record_upload_url) - only YouTube states show.'; }
-    last = {st: st || {uploads: [], recorded: {}, manual: []}, yt: yt || {}, intake: (intake || {}).items || {}, state: (state || {}).talks || {}};
+    last = {st: st || {uploads: [], recorded: {}, manual: []}, yt: yt || {}, intake: (intake || {}).items || {}, teams: (intake || {}).teams || {}, state: (state || {}).talks || {}};
     render();
   }
 
@@ -162,6 +162,14 @@
       if (autos.length) notes.unshift(['bad', 'Upload started ' + ago(autos[0].created) + ', not finished']);
       else if (rec.aborted) { s = 6; notes.unshift(['', 'Aborted ' + ago(rec.aborted_at || rec.at) + ' · ' + mins(rec.seconds) + (rec.count > 1 ? ' · ' + rec.count + ' takes' : '') + ' · the speaker chose to start over']); }
       else notes.unshift(['', 'Stopped ' + ago(rec.at) + ' · ' + mins(rec.seconds) + (rec.count > 1 ? ' · ' + rec.count + ' takes' : '') + ' · not shared yet']);
+    }
+    // recorded together (conf42.com/record/team): whose part is in, until the joined talk is there
+    const team = (d.st.teams || []).filter(t => (key && t.k === key) || (!t.k && t.parts.some(p => talk.names.some(n => norm(n) === norm(p.name))))).sort((a, b) => b.created.localeCompare(a.created))[0];
+    if (team && s < 2) {
+      s = 1; const names = f => [...new Set(team.parts.filter(p => (p.status === 'complete') === f).map(p => p.name))], here = names(true), half = names(false).filter(n => !here.includes(n));
+      notes.length = 0; notes.push(['', 'Recorded together ' + ago(team.created) + ' · ' + here.length + ' of ' + Math.max(team.of, here.length) + ' parts in' + (here.length ? ': ' + esc(here.join(', ')) : '')]);
+      if (half.length) notes.push(['bad', 'Upload not finished: ' + esc(half.join(', '))]);
+      const f = Object.values(d.teams).filter(t => t.k === key && t.status === 'held')[0]; if (f) notes.push(['bad', 'Held: ' + esc(f.reason)]);
     }
     return {s, notes};
   }

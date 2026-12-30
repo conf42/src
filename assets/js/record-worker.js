@@ -116,6 +116,33 @@ function paint(b) {
   x.save(); x.beginPath(); x.rect(b[0], b[1], b[2], b[3]); x.clip(); draw(); x.restore();
 }
 function box(l, t, w, h) { var a = Math.floor(l) - 2, b = Math.floor(t) - 2; return [a, b, Math.ceil(l + w) + 2 - a, Math.ceil(t + h) + 2 - b]; }
+// ── a team recording (conf42.com/record/team, 2026-12-30): each speaker's page records its own file, in one of two
+// scenes, 'show' (their slides or screen in the window, them in the circle) or 'big' (their camera, full frame). Both
+// overlays wait here, so a switch is one message and one frame, noted at the frame it lands on: the factory cuts by it.
+// The preview is not the file but the finished talk: the team's layout, with this file's own picture cut in the same
+// way the factory cuts it (tm.views, record_team.html)
+var scenes = null, scene = '', tm = null, SHOW = [373.1, 203.75, 1532.9, 862.25], FACE = [188, 188, 157], BIG = [84.87, 47.74, 1750.26, 984.52];
+function crop(s, w, h) {   // the middle of box s, in the shape of w x h
+  var k = Math.min(s[2] / w, s[3] / h); return [s[0] + (s[2] - w * k) / 2, s[1] + (s[3] - h * k) / 2, w * k, h * k];
+}
+function drawTeam() {
+  var V = tm.views[tm.view], g = dx, k = g.canvas.width / W, m = V.mine, r = V.rect, s;
+  g.save(); g.setTransform(k, 0, 0, k, 0, 0); g.imageSmoothingQuality = k < 1 ? 'high' : 'low';
+  g.fillStyle = '#10162c'; g.fillRect(0, 0, W, H);
+  if (r && tm.own) g.drawImage(cv, SHOW[0], SHOW[1], SHOW[2], SHOW[3], r[0], r[1], r[2], r[3]);
+  else if (r && tm.slide) { var z = Math.min(r[2] / tm.slide.width, r[3] / tm.slide.height), w = tm.slide.width * z, h = tm.slide.height * z; g.fillStyle = bg; g.fillRect(r[0], r[1], r[2], r[3]); g.drawImage(tm.slide, r[0] + (r[2] - w) / 2, r[1] + (r[3] - h) / 2, w, h); }
+  else if (r) { g.fillStyle = '#dfe5fb'; g.font = '700 44px system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(tm.note || '', r[0] + r[2] / 2, r[1] + r[3] / 2, r[2] - 80); }
+  if (m) {
+    g.save(); g.beginPath(); if (m.length === 3) g.arc(m[0], m[1], m[2] + 2, 0, 2 * Math.PI); else g.rect(m[0], m[1], m[2], m[3]); g.clip();
+    var to = m.length === 3 ? [m[0] - m[2] - 2, m[1] - m[2] - 2, 2 * m[2] + 4, 2 * m[2] + 4] : m;
+    s = scene === 'show' ? [FACE[0] - FACE[2], FACE[1] - FACE[2], 2 * FACE[2], 2 * FACE[2]] : BIG;
+    s = crop(s, to[2], to[3]); g.drawImage(cv, s[0], s[1], s[2], s[3], to[0], to[1], to[2], to[3]); g.restore();
+  }
+  g.drawImage(V.overlay, 0, 0); g.restore();
+}
+// the file's clock against the computer's, every 5 s: with the room's offset (record-room.js) the factory knows which
+// moment of this file is which moment of everybody else's
+function clockNote() { if (rec && rec.w0 && rec.team) post({ type: 'clock', us: Math.round(now()), at: performance.timeOrigin + performance.now() }); }
 function render() {
   if (dirty || !geo) { draw(); dirty = false; pvStale = cvChanged = pvFull = true; }
   else {
@@ -204,7 +231,9 @@ function tick() {
   var at = encoding ? now() * FPS / 1e6 : 0, n = encoding ? rec.lastN + 1 : 0;
   if (encoding && at > n + 3) n = Math.round(at);
   var due = encoding && at >= n - .5, fresh = due && (!rec.half || n % 2 === 0 || !rec.lastVf);
-  if (fresh || showing) render();   // not recording: drawn only for the preview, at its 30 fps
+  if (fresh || showing) render();
+  if (fresh && rec.team && rec.shown !== scene + '|' + source) { rec.shown = scene + '|' + source; post({ type: 'shown', us: Math.round(n * 1e6 / FPS), scene: scene, source: source }); }
+  if (rec && rec.team && frameNo % (5 * FPS) === 0) clockNote();   // not recording: drawn only for the preview, at its 30 fps
   if (encoding) {
     if (due) {
       var key = n - rec.lastKey >= KEY_EVERY || rec.lastKey < 0, changed = fresh && (cvChanged || !rec.lastVf);
@@ -232,6 +261,7 @@ function tick() {
   if (showing && pvStale) {
     pvStale = false;
     var pw = dx.canvas.width, ph = dx.canvas.height, o = soft ? 24 : 0;   // blurred: drawn a little larger, or its edges fade
+    if (tm && !soft) { drawTeam(); pvFull = true; } else {
     dx.filter = soft ? 'blur(10px)' : 'none';
     dx.imageSmoothingQuality = pw < W ? 'high' : 'low';   // shrunk (a small or non-Retina screen): the slides' text stays clean
     if (soft || pvFull || !pvBoxes.length) dx.drawImage(cv, -o, -o * ph / pw, pw + 2 * o, ph + 2 * o * ph / pw);
@@ -239,6 +269,7 @@ function tick() {
       var k = pw / W, x0 = Math.max(0, b[0] - 8), y0 = Math.max(0, b[1] - 8), x1 = Math.min(W, b[0] + b[2] + 8), y1 = Math.min(H, b[1] + b[3] + 8);
       dx.drawImage(cv, x0, y0, x1 - x0, y1 - y0, x0 * k, y0 * k, (x1 - x0) * k, (y1 - y0) * k);
     });
+    }
     pvFull = false; pvBoxes = [];
     if (soft) { dx.filter = 'none'; dx.fillStyle = 'rgba(0,0,0,' + (dim ? .5 : .3) + ')'; dx.fillRect(0, 0, pw, ph); }   // and 30 % darker
   }
@@ -434,6 +465,21 @@ function meta(extra) {
   try { var b = new TextEncoder().encode(m); rec.metaH.truncate(0); rec.metaH.write(b, { at: 0 }); rec.metaH.flush(); } catch (e) {}
 }
 
+// sound the browser skipped (a busy moment, Bluetooth): silence in its place, or everything after it would sit too
+// early next to the others' voices
+function fillGap(d) {
+  var ts = d.timestamp, gap = rec.nextTs ? ts - rec.nextTs : 0, rate = d.sampleRate;
+  rec.nextTs = ts + d.numberOfFrames * 1e6 / rate;
+  if (gap < 40000 || gap > 120e6) return;
+  var n = Math.round(gap * rate / 1e6);
+  post({ type: 'gap', us: Math.round(rec.samples * 1e6 / rate), len: Math.round(gap) });
+  while (n > 0) {
+    var k = Math.min(n, 4800), a = new AudioData({ format: 'f32-planar', sampleRate: rate, numberOfFrames: k, numberOfChannels: 1, timestamp: Math.round(rec.samples * 1e6 / rate), data: new Float32Array(k) });
+    rec.samples += k; n -= k;
+    if (rec.aenc.state === 'configured') rec.aenc.encode(a);
+    a.close();
+  }
+}
 function mono(d) {
   // the AudioData again, mono, on our own timeline (samples counted from the start)
   var n = d.numberOfFrames, ch = d.numberOfChannels, out = new Float32Array(n), tmp = new Float32Array(n);
@@ -450,7 +496,7 @@ function mono(d) {
 function start(m) {
   if (rec) return;
   rec = { name: m.name, started: new Date().toISOString(), frames: 0, dropped: 0, bytes: 0, lastN: -1, lastKey: -1, lastEnc: -1, samples: 0,
-          w0: 0, off: 0, deskChain: Promise.resolve(), desk: null, sync: null, metaH: null, muxer: null };
+          team: !!m.team, w0: 0, off: 0, deskChain: Promise.resolve(), desk: null, sync: null, metaH: null, muxer: null };
   var r = rec;
   var opfs = navigator.storage.getDirectory().then(function (dir) {
     r.dir = dir;
@@ -520,6 +566,7 @@ function start(m) {
         d.close(); return;
       }
       if (!r.muxer || r.paused) { d.close(); return; }   // paused: the sound isn't counted, so the timeline just continues
+      if (r.team) fillGap(d);
       var a = mono(d), rate2 = d.sampleRate;
       d.close();
       heard(r.samples * 1e6 / rate2);
@@ -566,6 +613,7 @@ function abort(r) {
 function stop(why) {
   var r = rec;
   if (!r || r.stopping) return;
+  clockNote();
   r.stopping = true;
   // the last picture once more, in the last slot: a recording that ends on a still slide (nothing new for a while)
   // would otherwise end at its last change
@@ -613,7 +661,17 @@ self.onmessage = function (e) {
   // saver mode for the rest of the recording (new pictures 30 times a second, lean: unchanged slots not encoded), from a keyframe
   else if (m.type === 'saver' && rec) { rec.half = rec.lean = true; rec.lastKey = -KEY_EVERY; }
   else if (m.type === 'visible') { visible = m.on; pvStale = pvFull = true; }
+  else if (m.type === 'scenes') {   // both overlays for a conference, at once
+    if (scenes) [scenes.show, scenes.big].forEach(function (s) { s.overlay.close(); });
+    scenes = m.list; bg = m.bg || bg; if (scene) { geo = scenes[scene].geo; overlay = scenes[scene].overlay; } dirty = true;
+  } else if (m.type === 'scene') {
+    source = m.source; scene = m.name; if (scenes) { geo = scenes[scene].geo; overlay = scenes[scene].overlay; } dirty = true;
+  } else if (m.type === 'team') {   // the finished layout for the preview; null = this file's own picture
+    if (tm) [tm.views.show, tm.views.big].forEach(function (v) { v.overlay.close(); });
+    tm = m.views ? { views: m.views, view: 'big', own: false, slide: tm && tm.slide, note: '' } : null; pvStale = pvFull = true;
+  } else if (m.type === 'teamview') { if (tm) { tm.view = m.view; tm.own = m.own; tm.note = m.note || ''; if (m.slide !== undefined) { if (tm.slide) tm.slide.close(); tm.slide = m.slide; } pvStale = true; } }
   else if (m.type === 'layout') { geo = m.geo; bg = m.bg || bg; dirty = true; }
+  else if (m.type === 'overlay' && scenes) m.bitmap.close();   // drawn before the team's two scenes came: not needed
   else if (m.type === 'overlay') { if (overlay) overlay.close(); overlay = m.bitmap; dirty = true; }
   else if (m.type === 'slide') { if (slide) slide.close(); slide = m.bitmap; dirty = true; }
   else if (m.type === 'source') { if (source !== m.source) dirty = true; source = m.source; }
