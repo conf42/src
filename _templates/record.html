@@ -593,6 +593,14 @@
     .count.clap b { font-size: 3.4rem; }
     .narrow > div { max-width: 420px; text-align: center; padding: 28px 26px; border-radius: 22px; background: rgba(17,25,55,.97); border: 1px solid var(--edge); box-shadow: 0 30px 80px rgba(0,0,0,.6); }
     .narrow h2 { margin: 0 0 10px; font-size: 1.35rem; font-weight: 800; } .narrow p { color: var(--muted); line-height: 1.5; margin: 0 0 16px; }
+    {% if ask %}.banner { z-index: 21; top: 16px; } #upres:not([hidden]) ~ #recover { top: 84px; }   /* an unsent recording comes before the question */{% endif %}
+    {% if team %}/* the team's page is purple (Marek 2026-12-30); green stays for "all is well" only, the video keeps its event's colour */
+    :root { --navy: #1a0d36; --hi: #c9a7ff; --blue: #9d7bff; --violet: #c084fc; --green-btn: #7c3aed; --muted: #bdaedb; --edge: rgba(214,190,255,.18); }
+    header { background: rgba(28,14,58,.86); } .rail { background: rgba(42,22,84,.88); }
+    .blocker > div, .narrow > div { background: rgba(33,17,68,.97); } .recs, .upm-card { background: #26134d; }
+    .t-pin, .msg, .recs .it, .hello-r .pt, .bl-list div { background: rgba(18,7,42,.5); } select, input[type=text] { background: rgba(18,7,42,.6); }
+    .hello-r .pt svg { stroke: var(--hi); } .drop b { color: var(--hi); } .drop:hover, .drop.over { border-color: var(--hi); }
+    [style*="var(--green)"]:not(em):not(b) { --c: #a855f7 !important; } .notes-pill { --j1: #7c3aed !important; --j2: #5b21b6 !important; }{% endif %}
   </style>
 </head>
 <body>
@@ -882,8 +890,8 @@
       <p>2 to 4 speakers, each at your own computer. First: which conference, and who are you?</p>{% else %}<div id="hello-t"><h1>Welcome to the speaker studio</h1>
       <p>{% if ask %}Are you recording solo, or as a team?{% else %}Let's record your talk. First: which conference, and who are you?{% endif %}</p></div>{% endif %}
       {% if ask %}<div class="ways">
-        <a class="way" href="{{ root }}record/solo" style="--c:var(--violet)"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c.8-5 4-7 8-7s7.2 2 8 7"/></svg><b>Solo</b><small>It’s just me</small></a>
-        <a class="way" href="{{ root }}record/team" style="--c:var(--blue)"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="3.2"/><circle cx="16.5" cy="9" r="3.2"/><path d="M2 20c.6-4 3-5.6 6-5.6s5 1.4 5.8 4.6M13.5 15c.9-.4 1.900-.6 3-.6 3 0 5 1.600 5.500 5.600"/></svg><b>Team</b><small>2 to 4 people, each at their own computer</small></a>
+        <a class="way" href="{{ root }}record/solo" style="--c:var(--blue)"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c.8-5 4-7 8-7s7.2 2 8 7"/></svg><b>Solo</b><small>It’s just me</small></a>
+        <a class="way" href="{{ root }}record/team" style="--c:var(--violet)"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="3.2"/><circle cx="16.5" cy="9" r="3.2"/><path d="M2 20c.6-4 3-5.6 6-5.6s5 1.4 5.8 4.6M13.5 15c.9-.4 1.900-.6 3-.6 3 0 5 1.600 5.500 5.600"/></svg><b>Team</b><small>2 to 4 people, each at their own computer</small></a>
       </div>{% endif %}{% if solo %}<div id="solo-q" hidden>
         <h1>Are you sure you want to proceed with solo recording?</h1>
         <p id="solo-w"></p>
@@ -1174,7 +1182,7 @@
 
     // the backdrop: soft pools of the event's colour and the teasers' vivid ones on conf42.com's navy
     function backdrop() {
-      var c = [S.ev ? S.ev.ov.pools[0] : '#335eea', '#ff5e7e', '#5aa8ff', '#a57bff', S.ev ? S.ev.ov.color : '#4fd1a1'];
+      var c = {% if team %}['#7c3aed', '#d946ef', '#8b5cf6', '#a855f7', '#6d28d9']{% else %}[S.ev ? S.ev.ov.pools[0] : '#335eea', '#ff5e7e', '#5aa8ff', '#a57bff', S.ev ? S.ev.ov.color : '#4fd1a1']{% endif %};
       document.body.style.backgroundImage = [['10% 0%', '45vw'], ['95% 5%', '35vw'], ['85% 100%', '42vw'], ['0% 95%', '38vw'], ['50% 45%', '30vw']]
         .map(function (p, i) { var a = i === 4 ? '30' : '70'; return 'radial-gradient(' + p[1] + ' circle at ' + p[0] + ',' + c[i] + a + ',transparent)'; }).join(',');
     }
@@ -3382,7 +3390,7 @@
     if (EVENTS.length) { $('ev').value = at; $('ev').dispatchEvent(new Event('change')); }
     goStep(0); syscheck();
     $('name').value = store.get('name') || ''; hello();
-    if (navigator.permissions) {
+    if ({% if ask %}false{% else %}navigator.permissions{% endif %}) {   // the question page opens no camera and no microphone
       navigator.permissions.query({ name: 'microphone' }).then(function (p) {
         S.micOk = p.state === 'granted'; p.onchange = function () { S.micOk = p.state === 'granted'; };
         if (S.micOk) allowMic();

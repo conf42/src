@@ -40,8 +40,8 @@ def generate(env, context, base_folder):
     tpl = env.get_template("record.html")
     # record/team (Marek 2026-12-30): the same studio for 2 to 4 speakers at home, each recording their own part
     os.makedirs(os.path.join(base_folder, "record"), exist_ok=True)
-    # /record itself stays the old recorder (co-presenter in the room included) until metadata.yml says
-    # record_team_live: true; from then on it asks "solo, or as a team?" and nothing else
+    # record_team_live: true (since 2026-12-30): /record asks "solo, or as a team?" and leads to one of the two; false
+    # brings the old single recorder back, co-presenter in the room included
     live = bool(context.get("record_team_live"))
     for path, mode, root in (("record.html", "ask" if live else "", "./"), ("record/solo.html", "solo", "../"), ("record/team.html", "team", "../")):
         with open(os.path.join(base_folder, path), "w", encoding="utf-8") as f:
