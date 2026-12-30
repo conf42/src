@@ -19,7 +19,7 @@
   <title>Conf42 speaker studio</title>
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png">
   <link rel="stylesheet" href="./assets/css/jakarta.css">
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/lato.css">
   <style>
     /* conf42.com's dark hero (navy, #92B5F2 highlight, Plus Jakarta Sans 800) with the teasers' vivid colours: one
        colour per step - microphone blue, camera violet, window green - and a pink-red record button */
@@ -934,6 +934,8 @@
     var store = { get: function (k) { try { return localStorage.getItem('c42rec.' + k); } catch (e) { return null; } },
                   set: function (k, v) { try { localStorage.setItem('c42rec.' + k, v); } catch (e) {} } };
     var worker = new Worker('./assets/js/record-worker.js?v={{ rec_v["record-worker"] }}');
+    // the engine never loaded, or broke outright: said at once, instead of a Record button that does nothing (2026-12-30)
+    worker.onerror = function (e) { console.error('[recorder] engine', e.message || e); toast('The recorder’s engine didn’t start. Please reload the page - if it happens again, try Chrome without extensions.', 864e5, 'bad'); };
     var display = $('pv').transferControlToOffscreen();   // the engine draws the preview itself
     worker.postMessage({ type: 'display', canvas: display }, [display]);
     // the preview's pixels follow its size on screen (it was a fixed 1280x720, stretched - soft slides on a Retina screen)
@@ -1182,7 +1184,7 @@
       return out.filter(function (c) { return c.score === top; });
     }
     function pick(c) {   // this is me: the lineup's spelling in the field, and its conference
-      $('name').value = c.who; store.set('name', c.who);
+      $('name').value = c.who; store.set('name', c.who); S.picked = c;   // remembered until the name is typed again: two talks under one name, or two conferences
       if (c.ev !== S.ev) { $('ev').value = EVENTS.indexOf(c.ev); $('ev').dispatchEvent(new Event('change')); } else nameShown();
     }
     // stay: the conference was picked by hand (or last time) - match within it and never switch it back; a name only
@@ -1190,6 +1192,7 @@
     function nameShown(stay) {
       var n = typed(), el = $('match'), cs = n ? candidates(n) : [];
       if (stay) { var here = cs.filter(function (c) { return c.ev === S.ev; }); if (here.length) cs = here; }
+      var mine = S.picked && cs.filter(function (c) { return c.talk === S.picked.talk && c.who === S.picked.who; }); if (mine && mine.length) cs = mine;
       S.who = ''; S.talk = null;
       if (n) $('name').classList.remove('need');
       el.hidden = !n || n.length < 3;
@@ -1199,6 +1202,10 @@
         S.who = c.who; S.talk = k;
         el.className = 'msg ok';
         el.innerHTML = '✓ ' + esc(c.who) + ' · your talk: <b>' + esc(k.title) + '</b>' + (k.names.length > 1 ? '<br><span style="color:var(--muted)">with ' + esc(k.names.filter(function (x) { return x !== c.who; }).join(' & ')) + '</span>' : '');
+        // the same speaker at another conference too: said, never decided silently from the last visit (2026-12-30)
+        var also = candidates(n).filter(function (x) { return x.ev !== S.ev && x.who === c.who; }).slice(0, 3);
+        el.innerHTML += also.map(function (x, i) { return '<a class="more who" data-i="' + i + '" style="display:block;margin-top:6px">Recording for ' + esc(x.ev.label) + ' instead?</a>'; }).join('');
+        all('#match .who').forEach(function (a) { a.addEventListener('click', function () { pick(also[+a.dataset.i]); }); });
       } else if (cs.length) {
         el.className = 'msg';
         el.innerHTML = '<b>' + (cs.length > 1 ? 'Which one is you?' : 'Is this you?') + '</b>' + cs.slice(0, 5).map(function (c, i) {
@@ -1211,7 +1218,7 @@
       }
       $('fname').textContent = fileBase(speaker() || 'Your Name') + '.mp4';
     }
-    $('name').addEventListener('input', function () { store.set('name', this.value); nameShown(); });
+    $('name').addEventListener('input', function () { S.picked = null; store.set('name', this.value); nameShown(); });
     // matched: the lineup's whole name in the field once they're done typing ("Mark" -> "Mark Pawlikowski", Marek 2026-10-24)
     function fullName() { if (S.who && typed() !== S.who) { $('name').value = S.who; store.set('name', S.who); nameShown(); } }
     $('name').addEventListener('change', fullName);
@@ -1472,7 +1479,15 @@
     $('allow-mic').addEventListener('click', allowMic);
     navigator.mediaDevices.addEventListener('devicechange', function () {
       navigator.mediaDevices.enumerateDevices().then(function (list) {
-        if (!$('mic-on').hidden) fill($('mic'), 'audioinput', list);
+        if (!$('mic-on').hidden) {
+          fill($('mic'), 'audioinput', list);
+          // the microphone in use was unplugged: the list already shows another one, so open that one, or picking it does
+          // nothing and Resume stays blocked (2026-12-30). A recording is paused by then, and stays paused
+          if (S.micStream && micGone()) micCheck();   // pauses the recording first
+          if (S.micStream && micGone() && $('mic').value) openMic().then(function () {
+            if (!micGone()) say('Your microphone was disconnected. I’m now using <b>' + esc(label($('mic'))) + '</b>.' + (S.recording && S.paused ? ' Press <b>Resume</b> to carry on.' : ''), 15000, 'warn');
+          });
+        }
         if (!$('cam-on').hidden) { fill($('cam'), 'videoinput', list); fill($('cam2'), 'videoinput', list); }
       });
     });
@@ -1485,7 +1500,7 @@
       if (S.micBuiltin && shown && S.micSaid !== S.micBuiltin) { S.micSaid = S.micBuiltin; say('That’s your computer’s built-in microphone. It works - just sit close to your laptop while you present.', 10000, 'warn'); }
     }
     function openMic() {
-      var id = $('mic').value;
+      var id = $('mic').value, seq = S.micSeq = (S.micSeq || 0) + 1;
       if (S.micStream) S.micStream.getTracks().forEach(function (t) { t.stop(); });
       S.micBuiltin = /built-?in|macbook|internal|default.*array|realtek|integrated|laptop/i.test(label($('mic'))) ? id : ''; micTip();
       S.verdict = ''; $('check-out').hidden = true; $('check').textContent = 'Test my sound (5 seconds)'; checkLook();
@@ -1494,6 +1509,7 @@
       // rumble. Descript's Studio Sound and the factory's loudness pass do the rest, from untouched audio
       return navigator.mediaDevices.getUserMedia({ audio: { deviceId: id ? { exact: id } : undefined, echoCancellation: false, noiseSuppression: false, autoGainControl: false, channelCount: 1, sampleRate: 48000, sampleSize: 24 } })
         .then(function (s) {
+          if (seq !== S.micSeq) { s.getTracks().forEach(function (t) { t.stop(); }); return; }   // another one was picked meanwhile
           S.micStream = s;
           if (!AC) {
             AC = new AudioContext({ sampleRate: 48000 });
@@ -1564,7 +1580,11 @@
         micRowOpen();
       } else if (say.cur && say.cur.html === MIC_DEAD) hush();
     }
-    setInterval(function () {
+    // both checks count real time, not turns (2026-12-30): Chrome slows a hidden page's timers to once a second or less, and
+    // "I can't hear you" came minutes late behind another window. While recording the engine's tick runs them too
+    function since(k) { var t = performance.now(), d = t - (since[k] || t); since[k] = t; return Math.min(1.5, d / 1000); }   // a sleep is not silence
+    function micCheck() {
+      var dt = since('mic');
       if (AC && AC.state !== 'running') return;   // not started yet (no click on the page so far): no reading, no verdict
       var ok = !!S.micTrack && !!analyser;
       // (2026-11-29) silence alone is not a dead microphone once it has been heard: a microphone with a noise gate or
@@ -1575,21 +1595,24 @@
       if (ok) {
         var sound = level().peak > 1e-4;
         if (sound) S.micHeard = true;
-        deadFor = sound ? 0 : deadFor + .1;
+        deadFor = sound ? 0 : deadFor + dt;
         ok = micGone() ? false : S.recording ? true : deadFor < (S.micHeard ? 30 : 1.5);
       }
       if (ok !== S.micLive) { S.micLive = ok; micLiveShown(); }
-    }, 100);
-    setInterval(function () {   // the checks while recording: silence, too loud
-      var l = level(), d = db(l.rms);
-      if (!S.recording || S.paused) { silentFor = 0; if (S.quietSaid) { S.quietSaid = false; hush(); } return; }
-      silentFor = d < -55 ? silentFor + .1 : 0;
-      if (silentFor > 10 && silentFor < 10.15) toast('I can’t hear you - is your microphone muted or unplugged?', 6000, 'bad');
+    }
+    setInterval(micCheck, 100);
+    function talkCheck() {   // the checks while recording: silence, too loud
+      var dt = since('talk'), l = level(), d = db(l.rms);
+      if (!S.recording || S.paused) { silentFor = 0; S.quiet10 = false; if (S.quietSaid) { S.quietSaid = false; hush(); } return; }
+      silentFor = d < -55 ? silentFor + dt : 0;
+      if (!silentFor) S.quiet10 = false;
+      if (silentFor > 10 && !S.quiet10) { S.quiet10 = true; toast('I can’t hear you - is your microphone muted or unplugged?', 6000, 'bad'); }
       // still nothing after half a minute: the corgi says it and keeps saying it until there is sound (the recording goes on)
-      if (silentFor > 30 && silentFor < 30.15) { S.quietSaid = true; say('Still no sound from your microphone. The recording is running - check that it isn’t muted.', 864e5, 'bad'); }
+      if (silentFor > 30 && !S.quietSaid) { S.quietSaid = true; say('Still no sound from your microphone. The recording is running - check that it isn’t muted.', 864e5, 'bad'); }
       if (S.quietSaid && silentFor === 0) { S.quietSaid = false; hush(); }
       if (l.peak > .99 && Date.now() - lastLoud > 15000) { lastLoud = Date.now(); toast('That’s too loud - move back a little from the microphone.', 0, 'warn'); }
-    }, 100);
+    }
+    setInterval(talkCheck, 100);
 
     // the sound test (Marek 2026-10-23): a must before the next step, 5 seconds of talking with a countdown, no quiet
     // wait - the room's noise is read from the pauses between words (the quietest 10 % of the 50 ms slices)
@@ -1728,11 +1751,25 @@
           if (seq !== S.openSeq[slot] || !S.camWanted || (slot && !S.duo)) { t.stop(); return; }
           if (S.cam[slot]) S.cam[slot].stop();
           S.cam[slot] = t;
+          t.addEventListener('ended', function () { camGone(slot, t); });   // unplugged or taken away; our own stop() fires nothing
           var r = new MediaStreamTrackProcessor({ track: t }).readable;
           worker.postMessage({ type: 'cam', slot: slot, readable: r }, [r]);
           relayout();
         }).catch(camError);
     }
+    // the camera went away by itself (2026-12-30: it froze on its last picture and nobody was told)
+    function camGone(slot, t) {
+      if (S.cam[slot] !== t) return;
+      closeCam(slot);
+      var held = false;
+      if (S.recording && !slot && S.src === 'none') {   // nothing left to look at: the slides or the screen, else a pause
+        if (S.pdf && S.mode === 'both') setSrc('slides'); else if (S.screenTrack && S.mode === 'both') setSrc('screen');
+        else if (!S.paused && !S.finishing) { $('pause').click(); held = true; }
+      }
+      relayout();
+      say('Your camera was disconnected.' + (held ? ' I paused the recording.' : S.recording && !S.paused ? ' The recording goes on with your voice.' : '') + ' <a id="cam-again" data-slot="' + slot + '">Turn it on again</a>', 864e5, 'bad');
+    }
+    $('bubble').addEventListener('click', function (e) { if (e.target.id === 'cam-again') { hush(); openCam(+e.target.dataset.slot); } });
     $('cam').addEventListener('change', function () { store.set('cam.picked', this.value); openCam(0); });
     $('cam2').addEventListener('change', function () { openCam(1); });
     function zoom(i) {   // a camera, zoomed in on the face (Marek 2026-10-23: up to 50 %, none by default), each on its own
@@ -1912,7 +1949,7 @@
       else if (m.type === 'shaky') { if (m.on && S.cam[0] && Date.now() - (S.shakyAt || 0) > 60000) { S.shakyAt = Date.now(); say('Your camera is shaky - try putting your laptop on a more stable surface.', 9000, 'warn'); } }
       else if (m.type === 'started') { if (H) { H.codec = m.video; H.hw = m.hw; } if (S.recE && m.file) { S.recE.file = m.file; S.recE.parts = m.parts; recPut(S.recE); } }
       else if (m.type === 'tick') {
-        $('tc').textContent = hms(m.us); hudTick(m); S.recUs = m.us;
+        $('tc').textContent = hms(m.us); hudTick(m); S.recUs = m.us; micCheck(); talkCheck();
         // the recording state in the tab's title (Marek 2026-10-24): seen in the tab bar and the window switcher, never in the video
         document.title = (S.paused ? '\u275a\u275a Paused ' : '\ud83d\udd34 ') + hms(m.us) + ' Recording \u2013 Conf42';
         // the engine stops by itself at 2 hours (record-worker.js MAX_US); warned 10 minutes and 1 minute ahead
@@ -2003,7 +2040,9 @@
     function shareEnded(t) {   // the share ended: back to the slides, or the camera alone
       if (S.screenTrack !== t) return;
       S.screenTrack = null; worker.postMessage({ type: 'screen', readable: null });
-      setSrc(S.mode === 'none' ? 'none' : 'slides'); summaries();
+      // no slides behind it while recording: the camera, not an empty window (2026-12-30)
+      setSrc(S.mode === 'none' || (S.recording && !S.pdf && S.cam[0]) ? 'none' : 'slides'); summaries();
+      if (S.recording && !S.pdf) say('Your screen share ended' + (S.cam[0] ? ', so the video shows you now' : ' and the window is empty') + '. Press <b>Screen</b> to share again.', 15000, 'warn');
     }
     $('share-stop').addEventListener('click', function () { var t = S.screenTrack; if (t) { t.stop(); shareEnded(t); } this.blur(); });   // stop() alone fires no "ended"
     function share() {
@@ -2419,7 +2458,7 @@
     }).catch(function () {});
     function lockWake() { if (navigator.wakeLock) navigator.wakeLock.request('screen').then(function (w) { wake = w; }).catch(function () {}); }
     document.addEventListener('visibilitychange', function () { if (S.recording && document.visibilityState === 'visible') lockWake(); });
-    window.addEventListener('beforeunload', function (e) { if (S.recording || S.finishing || UP.busy) { e.preventDefault(); e.returnValue = ''; } });
+    window.addEventListener('beforeunload', function (e) { if (S.recording || S.finishing || UP.busy || UP.unsent) { e.preventDefault(); e.returnValue = ''; } });
 
     $('rec').addEventListener('click', function () {
       this.blur();   // Space is the next slide, not this button
@@ -2450,6 +2489,8 @@
       var t = setInterval(function () {
         if (--n > 0) { $('count-n').textContent = n; replay($('count-n')); return; }
         clearInterval(t); el.hidden = true;
+        // the microphone went away during the 3-2-1: no silent recording (2026-12-30)
+        if (micDead() || micGone()) { $('rec').disabled = false; say(MIC_DEAD, 864e5, 'bad'); micRowOpen(); return; }
         srcUsable();
         S.recMic = S.micTrack.clone();
         var r = new MediaStreamTrackProcessor({ track: S.recMic }).readable;
@@ -2505,7 +2546,7 @@
         if (--n > 0) { $('count-n').textContent = n; replay($('count-n')); return; }
         clearInterval(t); el.hidden = true; btns.forEach(function (b) { b.disabled = false; });
         if (!S.recording) return;
-        if (micDead()) { pauseShown(); return; }   // went dead during the 3-2-1: still paused
+        if (micDead() || micGone()) { pauseShown(); return; }   // went dead during the 3-2-1: still paused
         S.paused = false; worker.postMessage({ type: 'resume' }); pauseShown();
       }, 1000);
     });
@@ -2530,7 +2571,7 @@
       if (m.onDisk) status('✅ ' + lim + 'Saved <b>' + esc(S.file) + '</b> (' + len + ', ' + mb + ').<br><br>Now please upload it and your slides in PDF to the Speaker Workspace.<br><br>Then let us know. Thank you!', 'ok saved');
       else if (m.inBrowser && !window.showSaveFilePicker) { status('✅ ' + lim + 'Recorded ' + len + ' (' + mb + ') - downloading <b>' + esc(S.file) + '</b> now.<br><br>Now please upload it and your slides in PDF to the Speaker Workspace.<br><br>Then let us know. Thank you! <button class="btn go" id="dl" style="margin-top:8px">Download again</button>', 'ok saved'); $('dl').onclick = function () { downloadSaved(S.file); }; downloadSaved(S.file); }
       else if (m.inBrowser) { status('✅ ' + lim + 'Recorded ' + len + ' (' + mb + '). <button class="btn go" id="dl" style="margin-top:8px">Download ' + esc(S.file) + '</button>', 'ok'); $('dl').addEventListener('click', function () { downloadSaved(S.file); }); }
-      else status('Something went wrong saving the recording: ' + esc(m.diskError || 'unknown error'), 'bad');
+      else status('Something went wrong saving the recording: ' + esc(m.diskError || 'unknown error') + (S.recCtx && S.recCtx.entry ? '. What was recorded up to about a minute before should be in <b>' + esc(S.file) + '</b> on your computer.' : ''), 'bad');
       if (!m.onDisk && m.partsKept) status($('status').innerHTML + '<br><br>Your folder also has <b>' + esc(m.partsKept) + '</b>: the recording in 1-minute parts.', $('status').className.replace('msg', '').trim());
     }
 
@@ -2664,7 +2705,7 @@
         if (!b.classList.contains('sure')) { b.classList.add('sure'); b.textContent = 'Sure? Click again to delete'; return; }
         (a === 'del' ? r.e.folder.removeEntry(r.e.parts, { recursive: true })
           : navigator.storage.getDirectory().then(function (d) { return Promise.all([d.removeEntry('c42-recording.mp4'), d.removeEntry('c42-recording.json')]); }))
-          .catch(function () {}).then(function () { if (a === 'brm') $('recover').hidden = true; recsRender(); });
+          .catch(function () {}).then(function () { if (a === 'brm') { $('recover').hidden = true; UP.pendingBrowserCopy = false; } recsRender(); });
       }
       else if (a === 'bdl') downloadSaved((S.file || 'recording.mp4'));
     });
@@ -2677,11 +2718,11 @@
       var m = r[0], f = r[1];
       if (!f.size || m.onDisk) return;
       $('recover-text').innerHTML = 'A recording of <b>' + esc(m.name || 'your talk') + '</b> (' + hms((m.seconds || 0) * 1e6) + ', ' + new Date(m.started).toLocaleString() + ') wasn’t saved to your computer.';
-      $('recover').hidden = false;
+      $('recover').hidden = false; UP.pendingBrowserCopy = true;   // Record warns before it replaces this copy
       $('recover-dl').onclick = function () { downloadSaved((m.name || 'recording') + '.mp4'); };
       $('recover-rm').onclick = function () {
         navigator.storage.getDirectory().then(function (d) { return Promise.all([d.removeEntry('c42-recording.mp4'), d.removeEntry('c42-recording.json')]); })
-          .catch(function () {}).then(function () { $('recover').hidden = true; });
+          .catch(function () {}).then(function () { $('recover').hidden = true; UP.pendingBrowserCopy = false; });
       };
     }).catch(function () {});
 
@@ -3094,7 +3135,7 @@
       var c = S.recCtx || {};
       UP.stills = S.pdf ? [] : (S.stills || []).slice();   // this recording's stills, for its highlights (kept in memory only)
       if (!c.ev) { status('✅ ' + lim + 'Saved <b>' + esc(S.file) + '</b> (' + len + ', ' + mb + ').', 'ok saved'); return; }
-      var j = { id: Date.now(), at: Date.now(), status: 'new', file: S.file, entry: c.entry, ctx: { ev: { slug: c.ev.slug, label: c.ev.label }, talk: c.talk, typed: c.typed, name: c.name },
+      var j = { id: Date.now(), at: Date.now(), status: 'new', file: S.file, entry: m.onDisk ? c.entry : null, ctx: { ev: { slug: c.ev.slug, label: c.ev.label }, talk: c.talk, typed: c.typed, name: c.name },
                 slidesBlob: S.pdfFile || null, files: {}, len: len,
                 meta: { seconds: Math.round(m.seconds), bytes: m.bytes, stop_reason: m.why || 'stop', saved_to: m.onDisk ? 'disk' : 'browser', frames: m.frames || 0, dropped: m.dropped || 0,
                         vcodec: m.video || '', acodec: m.audio || '', layout: c.mode || '', source: c.src || '', cameras: c.cams || 0, pauses: S.pauseCount || 0,
@@ -3102,10 +3143,13 @@
                         deck_marks_x: (S.deckMarks || []).filter(function (x) { return !x[2]; }).map(function (x) { return x[0] + x[1]; }).join(' ').slice(0, 6000),
                         stills: S.pdf ? 0 : (S.stills || []).length, stills_off: S.stillsOff || '', stills_ms: Math.max.apply(null, [0].concat((S.stills || []).map(function (x) { return x.ms || 0; }))),
                         slide_pages: S.pdf ? S.pages : 0, recorder: UP_V, browser: (navigator.userAgent.match(/(Edg|OPR|Chrome|Firefox|Safari)\/[\d.]+/) || [''])[0] } };
-      if (!j.entry && !m.onDisk) UP.pendingBrowserCopy = true;
+      // the file on the disk was cut short: the browser's whole copy is the one to send (2026-12-30: the stump went up, as "Saved")
+      if (!m.onDisk) { UP.pendingBrowserCopy = true; UP.warned = false; }
+      UP.unsent = true; upSave(j);   // a reload before they choose: offered again
       // "recorded, not uploaded" on conf42.com/<event>/factory, before the speaker even chooses (fire and forget)
       upPing('recorded', j, m.seconds);
-      status('✅ ' + lim + 'Saved <b>' + esc(S.file) + '</b> (' + len + ', ' + mb + ').', 'ok saved');
+      status(m.onDisk ? '✅ ' + lim + 'Saved <b>' + esc(S.file) + '</b> (' + len + ', ' + mb + ').'
+        : lim + 'Recorded ' + len + ' (' + mb + '). It’s kept in this browser, not on your computer: send it or download it before you record again.', m.onDisk ? 'ok saved' : 'ok');
       upShow('<h2>Your recording is ready</h2><p>Checking the connection to the Conf42 drive…</p>', null);
       upProbe().then(function (v) { j.probe = v; upChoice(j, m.seconds); });
     }
@@ -3149,11 +3193,12 @@
       $('upm-yes').onclick = function () {
         // "attempted, not finished" on conf42.com/<event>/factory (Marek 2026-11-13); a later recording clears it
         upPing('aborted', j, seconds);
-        UP.pendingBrowserCopy = false; upHide();
+        UP.pendingBrowserCopy = false; upLeft(j); upHide();
         status('Your video was not sent. We only note that you tried. Press <b>Record</b> when you’re ready.', 'ok');
       };
     }
     // "I'll do it myself": the two steps, each one big button
+    function upLeft(j) { UP.unsent = false; j.status = 'left'; upSave(j); }   // their choice: not offered again
     function upSelf(j, seconds) {
       UP.pendingBrowserCopy = false;
       upShow('<h2>Upload it yourself</h2>' +
@@ -3165,14 +3210,14 @@
         '<div class="upm-row"><button class="btn" id="upm-back">Back</button><button class="btn" id="upm-close">Done</button></div>', null);
       $('upm-self-dl').onclick = function () { upDownload(j); };
       $('upm-back').onclick = function () { upChoice(j, seconds); };
-      $('upm-close').onclick = function () { upHide(); status('Not uploaded automatically. Upload it yourself to the Manual upload folder - or press <b>Record</b> to record again.', 'ok'); };
+      $('upm-close').onclick = function () { upLeft(j); upHide(); status('Not uploaded automatically. Upload it yourself to the Manual upload folder - or press <b>Record</b> to record again.', 'ok'); };
     }
     async function upStart(j, again) {
       if (UP.busy) return;
-      UP.busy = true; UP.job = j;
+      UP.busy = true; UP.unsent = false; UP.job = j;
       try {
         var video = await upSource(j), stamp = video.size + ':' + video.lastModified;
-        if (!j.files.video) {
+        if (!j.files.video || !j.files.video.url) {   // no address from Drive yet (the first call failed): ask again
           j.files.video = { name: j.file, size: video.size, sent: 0, stamp: stamp };
           if (j.slidesBlob) j.files.slides = { name: (j.slidesBlob.name || 'slides.pdf').replace(/\.[^.]+$/, '') + '.pdf', size: j.slidesBlob.size, sent: 0 };
           upBar(j, 0.02, 'Getting ready…', navigator.onLine === false ? 'offline' : '', 1500);
@@ -3250,12 +3295,17 @@
       $('upm-again').onclick = function () { j.files = {}; j.folder_id = null; j.status = 'new'; upStart(j, true); };
     }
     // an upload that stopped last time (tab closed, laptop asleep): offered back, carried on from Drive's last chunk
-    if (UP_URL) upAll().then(function (jobs) {
-      var j = jobs.filter(function (x) { return x.status === 'uploading' || x.status === 'stopped'; }).sort(function (a, b) { return b.at - a.at; })[0];
+    if (UP_URL) upAll().then(async function (jobs) {
+      var j = jobs.filter(function (x) { return x.status === 'uploading' || x.status === 'stopped' || (x.status === 'new' && !jobs.some(function (y) { return y.at > x.at && y.file === x.file; })); }).sort(function (a, b) { return b.at - a.at; })[0];
       if (!j || Date.now() - j.at > 6 * 864e5) return;   // Drive's sessions last about a week
-      if (!j.entry) UP.pendingBrowserCopy = true;
+      if (!j.entry) {   // the browser keeps one recording only: still this one?
+        var kept = await opfsFile().catch(function () { return null; });
+        if (!kept || kept.size !== j.meta.bytes) return;
+        UP.pendingBrowserCopy = true;
+      }
       var pct = j.files.video && j.files.video.size ? Math.round(100 * (j.files.video.sent || 0) / j.files.video.size) : 0;
       $('upres-text').innerHTML = 'Sending <b>' + esc(j.file) + '</b> to Conf42 stopped at ' + pct + '%.';
+      if (j.status === 'new') $('upres-text').innerHTML = '<b>' + esc(j.file) + '</b> hasn’t been sent to Conf42 yet.';
       $('upres').hidden = false;
       $('upres-go').onclick = function () {
         upAllowed(j).then(function (ok) {

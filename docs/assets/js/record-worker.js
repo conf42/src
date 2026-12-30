@@ -340,15 +340,21 @@ function pickAudio(rate) {
   }, Promise.resolve(null));
 }
 
+// neither the disk nor the browser takes the recording any more: ended and said, never an hour into nothing (2026-12-30)
+function nowhere(r) {
+  if (rec !== r || r.stopping || (r.desk && !r.deskErr) || (r.sync && !r.syncErr)) return;
+  post({ type: 'error', message: 'there is no room left to save the recording', finishing: true });
+  setTimeout(function () { if (rec === r) stop('nowhere'); }, 0);
+}
 function write(data, pos) {
   rec.bytes = Math.max(rec.bytes, pos + data.byteLength);
-  if (rec.sync) { try { rec.sync.write(data, { at: pos }); } catch (e) { rec.syncErr = e.message; } }
+  if (rec.sync) { try { rec.sync.write(data, { at: pos }); } catch (e) { if (!rec.syncErr) { rec.syncErr = e.message; nowhere(rec); } } }
   if (rec.desk && !rec.deskErr) {
     var copy = data.slice(), r = rec;
     r.backlog = (r.backlog || 0) + copy.byteLength;   // bytes handed to the file, not written yet
     r.deskChain = r.deskChain.then(function () { return r.desk.write({ type: 'write', position: pos, data: copy }); })
       .then(function () { r.backlog -= copy.byteLength; }, function (e) { r.backlog -= copy.byteLength; throw e; })
-      .catch(function (e) { if (!rec.deskErr) { rec.deskErr = e.message || String(e); post({ type: 'warn', what: 'disk', message: rec.deskErr }); } });
+      .catch(function (e) { if (!rec.deskErr) { rec.deskErr = e.message || String(e); post({ type: 'warn', what: 'disk', message: rec.deskErr }); nowhere(r); } });
   }
   if (rec.split) split(rec.split, data);
   if (rec.handle && !rec.deskErr && Date.now() - rec.commitAt > Math.max(60000, rec.bytes / 15e6 * 1000, (rec.commitMs || 0) * 20)) commit(rec);
@@ -363,7 +369,7 @@ function commit(r) {
   r.deskChain = r.deskChain.then(function () { t0 = performance.now(); return r.desk.close(); })
     .then(function () { return r.handle.createWritable({ keepExistingData: true }); })
     .then(function (w) { r.desk = w; r.commits = (r.commits || 0) + 1; r.commitMs = performance.now() - t0; })   // a slow disk: saves spaced out (20x their time)
-    .catch(function (e) { if (!r.deskErr) { r.deskErr = e.message || String(e); post({ type: 'warn', what: 'disk', message: r.deskErr }); } });
+    .catch(function (e) { if (!r.deskErr) { r.deskErr = e.message || String(e); post({ type: 'warn', what: 'disk', message: r.deskErr }); nowhere(r); } });
 }
 
 // ── the safety copy in the speaker's folder (Marek 2026-10-24, like OBS's fragmented MP4): Chrome only puts the main file
@@ -466,6 +472,7 @@ function start(m) {
   Promise.all([opfs, desk, pickVideo(m.vbitrate)]).then(function (res) {
     var vcfg = res[2];
     if (!vcfg) throw new Error('This browser cannot encode H.264 video.');
+    if (!r.sync && (!r.desk || r.deskErr)) throw new Error('there is nowhere to save the recording. Free some disk space, or pick another place for the file.');
     r.lean = vcfg.hardwareAcceleration !== 'prefer-hardware';   // no video chip: unchanged slots aren't encoded
     r.vRebuild = function () {
       r.venc = new VideoEncoder({ output: function (chunk, md) { r.muxer.addVideoChunk(chunk, md); }, error: function (e) { trouble(r, 'video', e, r.vRebuild); } });
@@ -551,6 +558,8 @@ function abort(r) {
   if (r.audio) try { r.audio.stop(); } catch (e) {}
   [r.venc, r.aenc].forEach(function (x) { if (x && x.state !== 'closed') try { x.close(); } catch (e) {} });
   clearInterval(r.metaTimer);
+  [r.sync, r.metaH].forEach(function (h) { if (h) try { h.close(); } catch (e) {} });   // left open, the next Record can't have them
+  if (r.desk) Promise.resolve(r.desk.abort()).catch(function () {});
   post({ type: 'aborted' });
 }
 
