@@ -43,7 +43,10 @@ def generate(env, context, base_folder):
     # record_team_live: true (since 2026-12-30): /record asks "solo, or as a team?" and leads to one of the two; false
     # brings the old single recorder back, co-presenter in the room included
     live = bool(context.get("record_team_live"))
-    for path, mode, root in (("record.html", "ask" if live else "", "./"), ("record/solo.html", "solo", "../"), ("record/team.html", "team", "../")):
+    # each also as <page>/index.html: GitHub Pages answers 404 to conf42.com/record/ (slash at the end) without it
+    for page, mode, depth in (("record", "ask" if live else "", 0), ("record/solo", "solo", 1), ("record/team", "team", 1)):
+      for path, root in ((page + ".html", "../" * depth or "./"), (page + "/index.html", "../" * (depth + 1))):
+        os.makedirs(os.path.dirname(os.path.join(base_folder, path)), exist_ok=True)
         with open(os.path.join(base_folder, path), "w", encoding="utf-8") as f:
             f.write(tpl.render(rec_events=evs, rec_v=v, team=mode == "team", solo=mode == "solo", ask=mode == "ask", root=root, **context))
     print("Writing out record.html, record/solo.html and record/team.html (%d events)" % len(evs))
