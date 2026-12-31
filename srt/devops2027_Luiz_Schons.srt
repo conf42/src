@@ -1,0 +1,1839 @@
+1
+00:00:00,300 --> 00:00:04,977
+Hello, everyone, and welcome
+to the Conf42 DevOps 2027.
+
+2
+00:00:05,682 --> 00:00:10,385
+And today, I will talk about
+designs for fail, build system
+
+3
+00:00:10,431 --> 00:00:12,514
+that expected, that unexpected.
+
+4
+00:00:13,394 --> 00:00:18,281
+This talk about resilience patterns,
+which are simple ideas and help out system
+
+5
+00:00:18,281 --> 00:00:20,389
+keep it work when something goes wrong.
+
+6
+00:00:21,173 --> 00:00:21,664
+Okay?
+
+7
+00:00:22,240 --> 00:00:23,359
+first a little about me.
+
+8
+00:00:23,400 --> 00:00:24,539
+My name is Luiz Schons.
+
+9
+00:00:24,937 --> 00:00:28,119
+I am a software-- senior
+software engineer at PicPay.
+
+10
+00:00:28,800 --> 00:00:34,888
+There, I work on P2P backend system with
+a high volume and high availability,
+
+11
+00:00:35,229 --> 00:00:37,821
+so I think about failures a lot.
+
+12
+00:00:38,485 --> 00:00:44,225
+Outside working, I am part of Dev Paraná,
+the tech community in the south of Brazil,
+
+13
+00:00:44,688 --> 00:00:48,158
+and also write in my blog, luizschons.com.
+
+14
+00:00:49,552 --> 00:00:54,838
+And before we start, a quick disclaimer,
+I am not expert in everything.
+
+15
+00:00:55,551 --> 00:00:58,100
+Everything in this talk
+depends on your context.
+
+16
+00:00:58,527 --> 00:01:01,205
+So always look at the
+situation you are in.
+
+17
+00:01:01,704 --> 00:01:05,767
+There is, there is no situation
+that works for every case.
+
+18
+00:01:06,214 --> 00:01:10,992
+And the best advice I can give
+is this: study and study more.
+
+19
+00:01:11,900 --> 00:01:16,665
+So what does designs for failures mean?
+
+20
+00:01:17,213 --> 00:01:22,281
+It means you design your system,
+know your-- the failures will happen.
+
+21
+00:01:23,079 --> 00:01:27,115
+we do not spend our energy
+trying to avoid every fail.
+
+22
+00:01:27,653 --> 00:01:30,675
+Instead, we prepare for the
+moment when the failures comes.
+
+23
+00:01:32,137 --> 00:01:34,134
+By the way, do system really fail?
+
+24
+00:01:34,346 --> 00:01:37,814
+Yes, they do, and for many reasons.
+
+25
+00:01:38,257 --> 00:01:39,779
+And I…
+
+26
+00:01:40,495 --> 00:01:45,434
+It can be the software, the hardware,
+the network, or something outside your
+
+27
+00:01:45,448 --> 00:01:53,049
+control, like the party-- third-party
+services on a power outage That is why
+
+28
+00:01:53,067 --> 00:01:55,425
+we need to build a resilient system.
+
+29
+00:01:55,794 --> 00:02:00,260
+A resilient system keeps working
+even when, failures happen.
+
+30
+00:02:00,989 --> 00:02:05,176
+it may not work perfect, but
+it keeping serving the user.
+
+31
+00:02:05,739 --> 00:02:06,147
+Okay?
+
+32
+00:02:06,734 --> 00:02:08,146
+okay, enough theory.
+
+33
+00:02:08,150 --> 00:02:11,531
+Let's put into practice
+with, a little store.
+
+34
+00:02:12,642 --> 00:02:15,709
+Imagine you're having a
+brilliant, brilliant idea.
+
+35
+00:02:16,421 --> 00:02:21,786
+You want to build an e-commerce
+site, and that will change the world.
+
+36
+00:02:22,161 --> 00:02:22,767
+Great.
+
+37
+00:02:23,147 --> 00:02:24,746
+So where do you start?
+
+38
+00:02:25,964 --> 00:02:28,286
+Like many of us, you start small.
+
+39
+00:02:28,730 --> 00:02:33,333
+You take an older computer,
+and you re- use it as a server.
+
+40
+00:02:34,056 --> 00:02:38,950
+Then you, then you insta- install
+a web server and a database,
+
+41
+00:02:39,455 --> 00:02:41,878
+and you start building the site.
+
+42
+00:02:42,842 --> 00:02:44,739
+hope wasn't start like this.
+
+43
+00:02:45,526 --> 00:02:51,234
+Your super server, four gigabytes
+and dual-core processor and five
+
+44
+00:02:51,236 --> 00:02:53,469
+hundred gigabits and hard drive.
+
+45
+00:02:54,338 --> 00:03:00,431
+on this one machine, you run the operation
+system, the web server, and the database.
+
+46
+00:03:01,134 --> 00:03:05,599
+And so it's practically
+the data center, right?
+
+47
+00:03:06,731 --> 00:03:09,873
+So in the beginning, we're
+still having a few users.
+
+48
+00:03:09,932 --> 00:03:15,179
+The server is using only about
+twenty percent of the resource,
+
+49
+00:03:15,197 --> 00:03:17,456
+so everything works fine.
+
+50
+00:03:18,294 --> 00:03:20,029
+here is, the few picture.
+
+51
+00:03:20,033 --> 00:03:24,692
+The users of the site and the browser,
+the browser talks to application
+
+52
+00:03:24,695 --> 00:03:29,496
+services, and application services
+send requests to relational databases.
+
+53
+00:03:29,837 --> 00:03:30,931
+It's simple.
+
+54
+00:03:31,156 --> 00:03:32,630
+It's-- For now, it's enough.
+
+55
+00:03:34,088 --> 00:03:38,861
+But this is brand-new challenge.
+
+56
+00:03:39,414 --> 00:03:44,062
+Your sites grow, and
+more, more users arrive.
+
+57
+00:03:44,817 --> 00:03:49,032
+Now, your local server start
+to show signs of overload.
+
+58
+00:03:49,051 --> 00:03:50,306
+Look in the bar.
+
+59
+00:03:51,061 --> 00:03:53,377
+It is at thin eighteen percent.
+
+60
+00:03:54,217 --> 00:03:55,371
+Oh my God, what now?
+
+61
+00:03:55,568 --> 00:03:58,486
+It's the time to rethink
+the infrastructure.
+
+62
+00:03:59,087 --> 00:04:04,919
+You need to scale so you can support
+more user, and you also need to keep the
+
+63
+00:04:04,921 --> 00:04:07,058
+service running when the failures happen.
+
+64
+00:04:07,821 --> 00:04:12,355
+The first solution that's come to
+mind in a more powerful har- hardware.
+
+65
+00:04:12,939 --> 00:04:18,560
+So we are investing in a dedicated server
+within more resources and sixteen gigabytes
+
+66
+00:04:18,575 --> 00:04:23,184
+RAM and eight cores and two terabytes.
+
+67
+00:04:23,776 --> 00:04:26,268
+Now, the user is down to ten percent.
+
+68
+00:04:27,268 --> 00:04:27,666
+Done.
+
+69
+00:04:28,368 --> 00:04:33,579
+Now you're having a powerful
+server and the bigger bill to pay.
+
+70
+00:04:34,771 --> 00:04:39,977
+S- The solutions works for now, but
+you're forgetting a small detail.
+
+71
+00:04:40,579 --> 00:04:45,416
+Servers need constant maintenance, and
+you don't have an, infrastructure team.
+
+72
+00:04:46,877 --> 00:04:49,762
+So you become, an infra superhero.
+
+73
+00:04:49,993 --> 00:04:55,025
+You install security updates, you
+monitor resources, you solve technical
+
+74
+00:04:55,028 --> 00:04:58,348
+problems, you maintain the database.
+
+75
+00:04:58,908 --> 00:04:59,827
+Oh, and your…
+
+76
+00:05:00,252 --> 00:05:02,852
+In your spare time, you
+build your commerce.
+
+77
+00:05:04,528 --> 00:05:07,255
+And then ten nightmare starts.
+
+78
+00:05:07,736 --> 00:05:09,555
+What if the server stop work?
+
+79
+00:05:10,298 --> 00:05:12,564
+What if there's a power outage?
+
+80
+00:05:13,028 --> 00:05:14,984
+What if the hard drive fails?
+
+81
+00:05:16,144 --> 00:05:18,554
+Can your business survive that risk?
+
+82
+00:05:19,900 --> 00:05:20,587
+No way.
+
+83
+00:05:20,825 --> 00:05:27,576
+one single server is not enough,
+so we need a better strategy.
+
+84
+00:05:29,379 --> 00:05:32,579
+So it's the time to scale
+within the high availability.
+
+85
+00:05:32,970 --> 00:05:36,290
+The next steps into
+using more than server.
+
+86
+00:05:36,499 --> 00:05:37,651
+One, one…
+
+87
+00:05:38,252 --> 00:05:39,297
+more than one server.
+
+88
+00:05:39,815 --> 00:05:44,733
+it's removing the single points of failure
+and helps your e-commerce stay available.
+
+89
+00:05:46,032 --> 00:05:49,182
+Where you can see it, now you…
+
+90
+00:05:49,184 --> 00:05:56,856
+there are two application servers,
+and if one of them fails, then
+
+91
+00:05:56,856 --> 00:06:02,232
+another ones can keep serving the
+user Here's the same setup again.
+
+92
+00:06:02,269 --> 00:06:06,871
+We have in two application server and
+separate the databases, so if and when
+
+93
+00:06:07,203 --> 00:06:10,283
+servers fail, another keeps working.
+
+94
+00:06:12,087 --> 00:06:16,021
+But, you have in a home data
+center still has a problem.
+
+95
+00:06:16,688 --> 00:06:21,261
+Nobody monitor it, twenty-four
+a day, seven days a week.
+
+96
+00:06:22,084 --> 00:06:27,731
+It's open to physical disaster,
+like on fire or flood, and there are
+
+97
+00:06:27,775 --> 00:06:31,221
+also security risk, like a theft.
+
+98
+00:06:31,969 --> 00:06:37,640
+Your home was not designed to be a
+professional data center There is also
+
+99
+00:06:37,640 --> 00:06:39,672
+a hidden cost from the save money.
+
+100
+00:06:40,249 --> 00:06:45,791
+You keep buying more har- more hardware,
+you're spending endless hours on
+
+101
+00:06:46,078 --> 00:06:51,118
+maintenance, and you're take precise
+time away from your core business.
+
+102
+00:06:52,003 --> 00:06:57,395
+On the top of, of that, you live with a
+constant stress about the infrastructure.
+
+103
+00:06:58,022 --> 00:07:02,583
+in the end, cheap turns out to
+be expensive, very expensive.
+
+104
+00:07:03,996 --> 00:07:06,018
+So you need something better.
+
+105
+00:07:06,223 --> 00:07:10,590
+You need a solution that scales
+automatic- automatically within demand,
+
+106
+00:07:11,219 --> 00:07:18,435
+that gives us high availability without
+extra work, and that lets us focus
+
+107
+00:07:18,435 --> 00:07:20,894
+on build the business, the business.
+
+108
+00:07:21,417 --> 00:07:24,998
+So what should solution be?
+
+109
+00:07:25,391 --> 00:07:26,488
+Any idea, guys?
+
+110
+00:07:27,336 --> 00:07:35,659
+What so- options do you have today to
+scale easily, reduce maintenance, increase
+
+111
+00:07:35,686 --> 00:07:38,164
+availability, and focus on the business?
+
+112
+00:07:39,033 --> 00:07:41,127
+The answer is the cloud computer.
+
+113
+00:07:41,575 --> 00:07:48,023
+We move the infrastructure to specialized
+cloud providers and that offer
+
+114
+00:07:48,794 --> 00:07:53,539
+infrastructure as a service, scales on
+demand, and high availab- availability
+
+115
+00:07:53,565 --> 00:07:56,309
+within guarantees in the contract.
+
+116
+00:07:56,733 --> 00:08:00,716
+And we will have fewer
+operational responsibilities.
+
+117
+00:08:02,408 --> 00:08:05,283
+Docker helps a lot in here.
+
+118
+00:08:05,693 --> 00:08:09,131
+It puts the application, everything
+it needs, inside the container.
+
+119
+00:08:09,796 --> 00:08:14,478
+That gives a full portability, simple
+deployments, in infra as a code.
+
+120
+00:08:16,210 --> 00:08:18,569
+Now, look at the new picture.
+
+121
+00:08:19,088 --> 00:08:23,283
+The application runs in the cloud
+on the small server that uses
+
+122
+00:08:23,287 --> 00:08:27,010
+only about ten percent its fits
+resource-- and its resource.
+
+123
+00:08:28,180 --> 00:08:30,405
+And the cost is lower.
+
+124
+00:08:31,847 --> 00:08:37,575
+These are the practical benefits in the
+cloud: less maintenance, automatic scale,
+
+125
+00:08:37,850 --> 00:08:40,425
+managed services, and automatic backups.
+
+126
+00:08:40,964 --> 00:08:45,570
+So the main idea is simple:
+focus on the business, not in the
+
+127
+00:08:45,658 --> 00:08:51,979
+infrastructure Oh, in the left,
+one server in the cloud, it's, 80%.
+
+128
+00:08:52,228 --> 00:08:59,836
+In the right, the cloud and the
+second server, and each one is, 40%.
+
+129
+00:09:00,896 --> 00:09:07,492
+The load is shared, so if one
+server fail, then other can continue
+
+130
+00:09:08,492 --> 00:09:10,823
+And then you have, Kubernetes.
+
+131
+00:09:10,913 --> 00:09:16,025
+It's orchestration containers,
+manages replicas automatically, and
+
+132
+00:09:16,042 --> 00:09:17,669
+helps keep the service available.
+
+133
+00:09:18,374 --> 00:09:22,251
+But the road to resilience
+is just beginning.
+
+134
+00:09:23,979 --> 00:09:27,381
+Because we're not here
+talking about infrastructure.
+
+135
+00:09:27,638 --> 00:09:33,362
+We are here to talk about how
+to design system that server
+
+136
+00:09:33,964 --> 00:09:39,400
+surviving when things go wrong,
+because believe me, they always do.
+
+137
+00:09:41,156 --> 00:09:44,458
+So let's go back to your e-commerce.
+
+138
+00:09:46,208 --> 00:09:48,804
+This is the flow of your e-commerce.
+
+139
+00:09:49,090 --> 00:09:53,539
+The user opens the site, the request
+goes to the application servers,
+
+140
+00:09:54,243 --> 00:09:58,407
+server, and then the application
+talks to the database, to the payment
+
+141
+00:09:58,431 --> 00:10:01,194
+gateway, and to the shipping service.
+
+142
+00:10:02,162 --> 00:10:07,037
+So now it will depend
+on other service too.
+
+143
+00:10:08,581 --> 00:10:10,788
+So what problems can happen in this flow?
+
+144
+00:10:11,705 --> 00:10:18,574
+Think about every possible point
+of failure Here are some of them.
+
+145
+00:10:18,586 --> 00:10:22,353
+The payment service can go down
+and the shipping calculating
+
+146
+00:10:22,624 --> 00:10:24,795
+services can go down too.
+
+147
+00:10:25,666 --> 00:10:31,224
+Someone can attack, one of your
+endpoints and every time you
+
+148
+00:10:31,227 --> 00:10:36,511
+add one more service and then s-
+the system gets more complexed.
+
+149
+00:10:37,585 --> 00:10:42,581
+So let's understand these problems
+better and see how we can design
+
+150
+00:10:42,581 --> 00:10:45,255
+our, our application to handle them.
+
+151
+00:10:46,958 --> 00:10:53,186
+The first problem is this, the payment
+services is down This is the hap path.
+
+152
+00:10:53,511 --> 00:10:57,230
+The user makes a request, and
+the application services call
+
+153
+00:10:57,230 --> 00:11:02,511
+to stock service, then shipping
+services, then to shipper services,
+
+154
+00:11:02,519 --> 00:11:03,847
+and then the payment gateway.
+
+155
+00:11:04,300 --> 00:11:09,055
+Everything works, and you
+get a, a two hundred OK.
+
+156
+00:11:10,531 --> 00:11:13,054
+But now the payment gateways fail.
+
+157
+00:11:13,114 --> 00:11:17,267
+It call to the shipper service
+to get payment gateway breaks,
+
+158
+00:11:17,897 --> 00:11:22,749
+and you get a bad request, so the
+customer can finish the purchase.
+
+159
+00:11:23,681 --> 00:11:26,413
+So how can handle this?
+
+160
+00:11:28,025 --> 00:11:30,240
+And first pattern is retry.
+
+161
+00:11:30,810 --> 00:11:32,628
+The idea is simple.
+
+162
+00:11:33,442 --> 00:11:38,590
+When the call fails, retry again,
+and we will slowly increase
+
+163
+00:11:38,597 --> 00:11:40,506
+it to await between attempts.
+
+164
+00:11:41,579 --> 00:11:47,503
+And this growing awaitings the--
+call it backoff, backoff, sorry.
+
+165
+00:11:48,010 --> 00:11:54,179
+The, the growings awaitings the backoff,
+and giving the service time to recover.
+
+166
+00:11:54,550 --> 00:12:02,098
+In the picture, the first call fail,
+and the second call fails after
+
+167
+00:12:02,131 --> 00:12:09,811
+short await, and the third call
+works and after awaken this time.
+
+168
+00:12:10,368 --> 00:12:16,521
+Many failures are temporary, so
+trying again often solves the problem.
+
+169
+00:12:17,810 --> 00:12:21,802
+But how do we those in the code?
+
+170
+00:12:23,801 --> 00:12:27,987
+Resiliency patterns are a
+universal concept, so they work
+
+171
+00:12:28,092 --> 00:12:32,791
+in any program, program languages
+and, okay, and frameworks.
+
+172
+00:12:33,498 --> 00:12:37,897
+Let's see examples on two different
+platforms, two different frameworks, okay?
+
+173
+00:12:37,939 --> 00:12:38,913
+Two different frameworks.
+
+174
+00:12:40,335 --> 00:12:45,803
+well, I use it within PHP with
+HyperF and TypeScript with NestJS.
+
+175
+00:12:45,966 --> 00:12:51,584
+It's the same old problem, use the same
+concepts with different implementations.
+
+176
+00:12:51,584 --> 00:12:51,983
+Okay?
+
+177
+00:12:53,546 --> 00:12:55,759
+Where is the PHP example with HyperF?
+
+178
+00:12:56,390 --> 00:13:00,445
+We put a retry ca- attribute
+on the processPayment method.
+
+179
+00:13:01,087 --> 00:13:05,409
+It say, "I'll wait one thousand
+milliseconds between attempts
+
+180
+00:13:05,770 --> 00:13:08,057
+and try at most three times."
+
+181
+00:13:08,382 --> 00:13:12,766
+So if the remote calls fails,
+HyperF tries again for us.
+
+182
+00:13:13,626 --> 00:13:14,976
+Okay, this is the sample.
+
+183
+00:13:15,823 --> 00:13:19,001
+And here is the same idea in
+TypeScript too with NestJS.
+
+184
+00:13:19,019 --> 00:13:27,199
+Again, you have the retry decorator
+in the processPayment method and with
+
+185
+00:13:27,323 --> 00:13:31,815
+a delay on one thousand milliseconds
+and the maximum of the three attempts.
+
+186
+00:13:32,537 --> 00:13:37,902
+The co- code likes are different,
+but the concept is the same, okay?
+
+187
+00:13:39,210 --> 00:13:40,918
+But retry has a problem.
+
+188
+00:13:41,046 --> 00:13:44,889
+What, what if the server
+is completely down?
+
+189
+00:13:45,494 --> 00:13:48,990
+Do you just keep trying again
+and again and again forever?
+
+190
+00:13:49,908 --> 00:13:56,296
+If many users do that at the same time,
+you can make the things even worse.
+
+191
+00:13:58,024 --> 00:13:59,985
+That's where the circuit break comes in.
+
+192
+00:14:00,112 --> 00:14:04,742
+The circuit break just stop calls
+to the server that's a fail and this
+
+193
+00:14:04,748 --> 00:14:06,959
+protect your system from overload.
+
+194
+00:14:07,319 --> 00:14:12,450
+In the picture, after several failures
+attempting, your application stop
+
+195
+00:14:12,533 --> 00:14:14,682
+call the payment gate for a while.
+
+196
+00:14:16,548 --> 00:14:18,028
+How does this work?
+
+197
+00:14:18,028 --> 00:14:24,179
+It is inspired by the circuit breakers
+in the homes and has the three states.
+
+198
+00:14:25,261 --> 00:14:26,616
+The first state is closed.
+
+199
+00:14:27,054 --> 00:14:33,312
+It's a normal state and i- within the
+closed, calls goes to the service.
+
+200
+00:14:34,211 --> 00:14:36,206
+Open is the failure state.
+
+201
+00:14:36,289 --> 00:14:41,985
+After too many errors, the circuit
+is open and blocks new calls.
+
+202
+00:14:42,402 --> 00:14:46,225
+And half open is the test state.
+
+203
+00:14:46,741 --> 00:14:51,637
+It lets a few calls through to
+see if the service has recovered.
+
+204
+00:14:52,624 --> 00:14:55,274
+If two calls works, the
+circuit close again.
+
+205
+00:14:55,696 --> 00:15:01,027
+If then fail, it's open again,
+okay So let's compare them.
+
+206
+00:15:01,085 --> 00:15:03,372
+Retry tries again after the fail.
+
+207
+00:15:03,723 --> 00:15:08,141
+It's good for temporary fails,
+but it can overload system.
+
+208
+00:15:08,624 --> 00:15:12,150
+The circuit breaks avoid
+causing fail system.
+
+209
+00:15:12,743 --> 00:15:18,576
+It's good for failures that last
+longer, and it allow a gradual recovery.
+
+210
+00:15:19,046 --> 00:15:21,789
+They work better when using them together.
+
+211
+00:15:22,101 --> 00:15:27,042
+So we are retry three times
+through attempt after that,
+
+212
+00:15:27,654 --> 00:15:28,926
+open the circuit break.
+
+213
+00:15:30,617 --> 00:15:34,314
+here is a circuit breaker
+in PHP with Hyperf.
+
+214
+00:15:34,656 --> 00:15:39,441
+We add a circuit break and
+attribute to processPayment.
+
+215
+00:15:41,389 --> 00:15:46,474
+And the timeout is two thousand--
+five to thousand milliseconds.
+
+216
+00:15:47,322 --> 00:15:48,794
+The failCounter to three.
+
+217
+00:15:49,394 --> 00:15:51,758
+After the three fails,
+the circuit is open.
+
+218
+00:15:52,429 --> 00:15:54,550
+And the successCounter is one.
+
+219
+00:15:54,977 --> 00:15:59,746
+So one success call
+close the circuits again.
+
+220
+00:16:00,026 --> 00:16:00,504
+Okay?
+
+221
+00:16:01,497 --> 00:16:07,126
+And you define it fallback processPay--
+processPaymentFallback, which returns
+
+222
+00:16:07,131 --> 00:16:11,171
+a service unavailable or another thing.
+
+223
+00:16:13,153 --> 00:16:15,146
+And here is the, the NestJS
+
+224
+00:16:15,156 --> 00:16:15,683
+version.
+
+225
+00:16:15,701 --> 00:16:18,809
+You use a CircuitBreaker decorator
+with a timeout and the five
+
+226
+00:16:18,972 --> 00:16:22,861
+thousand milliseconds and fallback
+that returns service unavailable.
+
+227
+00:16:22,920 --> 00:16:26,772
+Again, use the same concept
+did you notice in the pattern?
+
+228
+00:16:27,262 --> 00:16:30,779
+There is something common
+to the both implementations.
+
+229
+00:16:31,154 --> 00:16:32,088
+It's a fallback.
+
+230
+00:16:33,898 --> 00:16:36,733
+So what is our fallbacks?
+
+231
+00:16:37,394 --> 00:16:40,672
+There is a plan B for
+when something fails.
+
+232
+00:16:41,142 --> 00:16:46,267
+A fallback can be the simple message or
+can be more complex alternative logic.
+
+233
+00:16:46,860 --> 00:16:51,352
+It's like carry an umbrella
+even when the sky is clear.
+
+234
+00:16:52,948 --> 00:16:56,220
+And here is the fallback in PHP.
+
+235
+00:16:56,371 --> 00:16:59,108
+In the circuit break attribute,
+we set in the fallback to
+
+236
+00:16:59,108 --> 00:17:00,979
+process payment fallback.
+
+237
+00:17:01,399 --> 00:17:05,858
+When the circuit breaks open, Hyperf
+calls the method standard and returns
+
+238
+00:17:05,859 --> 00:17:08,626
+service unavailable, un-available.
+
+239
+00:17:09,091 --> 00:17:13,274
+And here it is in the TypeScript,
+fallback is the inline function
+
+240
+00:17:13,291 --> 00:17:16,360
+that returns service un-unavailable.
+
+241
+00:17:16,643 --> 00:17:19,085
+The syntax is different,
+but they do the same.
+
+242
+00:17:20,528 --> 00:17:25,219
+But what happen when we having the
+several services working together?
+
+243
+00:17:25,985 --> 00:17:32,772
+For what you're having the saga pattern
+and manage distributed transaction with
+
+244
+00:17:32,792 --> 00:17:37,211
+the complex system where an operation
+goes through the several services.
+
+245
+00:17:37,693 --> 00:17:39,231
+Okay, and I can explain.
+
+246
+00:17:40,558 --> 00:17:42,415
+Look f-- at this flow.
+
+247
+00:17:43,013 --> 00:17:47,986
+The order goes through to s-stock
+servicing and the shipping servicing,
+
+248
+00:17:48,395 --> 00:17:52,397
+and then it's reaching the payment
+gateway, but the payments fail.
+
+249
+00:17:53,357 --> 00:17:59,426
+So the fails travels back step by
+step, and the dashed arrows, arrows
+
+250
+00:17:59,583 --> 00:18:04,276
+show, each step that, already
+happened needs to be undone.
+
+251
+00:18:06,164 --> 00:18:09,652
+When you're combining saga
+patterns with fallback, you do
+
+252
+00:18:09,654 --> 00:18:13,708
+get any strong transactions if
+in a way to recover every step.
+
+253
+00:18:15,006 --> 00:18:15,930
+Let's compare them.
+
+254
+00:18:16,023 --> 00:18:21,502
+And a fallback is a plan B and
+gives a immediate response, and saga
+
+255
+00:18:21,510 --> 00:18:26,880
+handles distributed transaction and
+fixes errors by undoing to previous
+
+256
+00:18:26,892 --> 00:18:34,438
+steps So how do implementation, how
+do we implement in compensations?
+
+257
+00:18:35,225 --> 00:18:40,921
+When something fails, we need to undo
+the operations that happened before.
+
+258
+00:18:42,348 --> 00:18:45,949
+And here is a compensation,
+in PHP with Hyperf.
+
+259
+00:18:46,439 --> 00:18:50,821
+This listener is reacting when then
+the order is canceled and takes the
+
+260
+00:18:50,821 --> 00:18:55,200
+order ID from the event and then does
+compensation for the previous steps.
+
+261
+00:18:55,688 --> 00:19:00,923
+It, it return-- refunds the
+payment, returns the items for the
+
+262
+00:19:01,062 --> 00:19:04,630
+inventory, notify the consumers,
+and log the cancellation.
+
+263
+00:19:05,609 --> 00:19:08,045
+And the same logic is the NestJS
+
+264
+00:19:08,055 --> 00:19:09,351
+using RabbitMQ.
+
+265
+00:19:09,832 --> 00:19:12,651
+The listeners subscribe to
+the order canceled queue.
+
+266
+00:19:13,241 --> 00:19:16,984
+When messages arrive, it refund the
+payment, restore the stock, notify the
+
+267
+00:19:16,984 --> 00:19:18,682
+customers, and log the cancellation.
+
+268
+00:19:19,883 --> 00:19:22,144
+See how the sagas patterns work.
+
+269
+00:19:23,275 --> 00:19:26,049
+each action has a matching compensation.
+
+270
+00:19:26,089 --> 00:19:32,411
+So if a later step fails, we
+undo the earlier steps, and
+
+271
+00:19:32,411 --> 00:19:34,033
+the system stays consistent.
+
+272
+00:19:35,946 --> 00:19:40,525
+Now, another common problem, the
+shipper calculations API is unavailable.
+
+273
+00:19:41,525 --> 00:19:43,133
+Imagine this scenario.
+
+274
+00:19:43,269 --> 00:19:45,697
+A customer is not checking out.
+
+275
+00:19:46,165 --> 00:19:49,631
+It's checking out, but the
+shippings API of Correios, the
+
+276
+00:19:49,631 --> 00:19:51,544
+Brazilian postal service, okay?
+
+277
+00:19:51,548 --> 00:19:55,463
+Correios is the Brazilian
+postal service and it's down.
+
+278
+00:19:56,475 --> 00:20:01,362
+And if you can calculate the
+ship is we lose the sale.
+
+279
+00:20:01,993 --> 00:20:04,877
+So how do we deal with this?
+
+280
+00:20:06,582 --> 00:20:08,851
+Here's the problem in the diagram.
+
+281
+00:20:08,963 --> 00:20:12,799
+The stock services tries to call the
+shipping service, but the call fails.
+
+282
+00:20:12,856 --> 00:20:15,030
+The result is, it's a bad request.
+
+283
+00:20:16,054 --> 00:20:17,789
+So we can solve this.
+
+284
+00:20:19,146 --> 00:20:24,462
+One good, strategy, it's cache
+plus default values and helps, deal
+
+285
+00:20:24,463 --> 00:20:29,323
+with an external service that's
+unavailable, unavailable Where
+
+286
+00:20:29,323 --> 00:20:31,351
+is the implementation within PHP?
+
+287
+00:20:31,448 --> 00:20:35,409
+When the shipping calculation
+works, we save the result in
+
+288
+00:20:35,418 --> 00:20:37,284
+the caching for future use.
+
+289
+00:20:38,068 --> 00:20:41,786
+if the circuit is open, we
+will call to the fallback.
+
+290
+00:20:42,236 --> 00:20:49,138
+The fallback first look for the cached
+value, and if it finds one, returns it.
+
+291
+00:20:49,887 --> 00:20:53,014
+If there is not cached, you
+return as default value.
+
+292
+00:20:53,407 --> 00:20:58,750
+I fixed, I fixed a shipping
+price for forty reais, Brazilian
+
+293
+00:20:58,750 --> 00:21:02,890
+reais, and a delivery time in,
+five to seven business day.
+
+294
+00:21:03,553 --> 00:21:06,840
+So the customer can still
+finish the purchase.
+
+295
+00:21:07,641 --> 00:21:12,415
+And let's sum up what we learned so far.
+
+296
+00:21:12,880 --> 00:21:17,386
+In the diagram, the arrows and the
+clock between stock service and the ship
+
+297
+00:21:17,387 --> 00:21:20,282
+service show retries with an await, okay?
+
+298
+00:21:20,766 --> 00:21:25,945
+So we can retry, await, and use
+cached result as resilient system
+
+299
+00:21:25,971 --> 00:21:28,356
+combining, several strategies.
+
+300
+00:21:28,714 --> 00:21:29,417
+Okay.
+
+301
+00:21:29,502 --> 00:21:35,431
+So that is becoming a resilient system.
+
+302
+00:21:36,219 --> 00:21:41,369
+Now, another common problem,
+attacks or too much traffic.
+
+303
+00:21:41,890 --> 00:21:45,375
+for example, your product
+list endpoint gets overloaded.
+
+304
+00:21:46,918 --> 00:21:52,261
+In normal scenario, you have a few
+users, so the get products endpoint
+
+305
+00:21:52,276 --> 00:21:59,394
+respond quickly for each user Where,
+w- here you fill the user called
+
+306
+00:21:59,394 --> 00:22:03,673
+getProducts and the application service
+has enough resource to serve everyone.
+
+307
+00:22:04,639 --> 00:22:09,012
+But in the problem scenario, you
+have the many users and attack.
+
+308
+00:22:09,899 --> 00:22:14,574
+It can be bot scraping your
+store or the DOS attack or
+
+309
+00:22:14,607 --> 00:22:17,142
+traffic spike during the big sale.
+
+310
+00:22:18,860 --> 00:22:22,530
+Now, many groups of user hits
+the same endpoint, and the
+
+311
+00:22:22,530 --> 00:22:25,578
+load goes up to eight percent.
+
+312
+00:22:25,829 --> 00:22:29,280
+The service gets overload and
+nobody can use the system.
+
+313
+00:22:30,558 --> 00:22:32,772
+The solution is a rate limit.
+
+314
+00:22:32,933 --> 00:22:37,661
+Rate limit is, limited the number
+of requests that a client can
+
+315
+00:22:37,661 --> 00:22:39,260
+make it in that period of time.
+
+316
+00:22:40,783 --> 00:22:42,321
+How does this working?
+
+317
+00:22:42,376 --> 00:22:49,328
+We set limits per IP, per user,
+per token, and we count the
+
+318
+00:22:49,328 --> 00:22:50,787
+requests in the time window.
+
+319
+00:22:51,646 --> 00:22:56,921
+When a client re-reaches the
+limit, we reject the requests
+
+320
+00:22:56,935 --> 00:23:01,110
+in returning, four twenty-nine,
+which means too many requests.
+
+321
+00:23:01,851 --> 00:23:06,250
+And for repeated requests, we
+can return the cached content.
+
+322
+00:23:07,250 --> 00:23:09,489
+Here is on the implementation in NestJS
+
+323
+00:23:09,501 --> 00:23:10,370
+using Redis.
+
+324
+00:23:10,403 --> 00:23:16,520
+We configured the rate limit for
+six point per six second, so six
+
+325
+00:23:16,522 --> 00:23:18,390
+requests per minute or around.
+
+326
+00:23:19,184 --> 00:23:24,650
+For each request, you use an IP at
+the key and the consumer one point.
+
+327
+00:23:25,955 --> 00:23:30,513
+And the limit is exceeded, we will
+set it to retry after the handle and
+
+328
+00:23:30,514 --> 00:23:35,375
+returning four twenty-nine with the
+message asking to client to return later.
+
+329
+00:23:36,375 --> 00:23:41,290
+Rate limiting has, many benefits in
+protecting against, brute force attacks
+
+330
+00:23:41,290 --> 00:23:46,528
+and stopping one client from using all
+the resources in, in your ser-server.
+
+331
+00:23:47,439 --> 00:23:51,483
+it's keeping the services available
+for all users and, and it also
+
+332
+00:23:52,214 --> 00:23:54,155
+res-reduces infrastructure costs.
+
+333
+00:23:54,902 --> 00:24:00,363
+It's the balance for the load, so
+the services is fair for everyone.
+
+334
+00:24:02,185 --> 00:24:06,256
+But what about adding the new service in?
+
+335
+00:24:06,310 --> 00:24:11,890
+How do you expand your system
+without breaking what already works?
+
+336
+00:24:13,353 --> 00:24:18,064
+Here is design principle help us is
+the open-closed principle from SOLID.
+
+337
+00:24:18,460 --> 00:24:22,987
+It says, "Software entities
+should be open for extension,
+
+338
+00:24:23,003 --> 00:24:24,582
+but closed for modification."
+
+339
+00:24:24,810 --> 00:24:30,779
+In other words, you add a new behavior
+without touching the existing code For
+
+340
+00:24:30,780 --> 00:24:39,140
+example, what is-- what if you want to add
+a new shipping provider beside Correios,
+
+341
+00:24:39,190 --> 00:24:41,075
+Brazilian postal code service, okay?
+
+342
+00:24:42,386 --> 00:24:46,523
+First, we create in the common interface,
+shipping provider interface with a
+
+343
+00:24:46,526 --> 00:24:48,361
+method to calculator the shipping.
+
+344
+00:24:49,235 --> 00:24:53,596
+Then each provider implements this
+interface, takes the existing Correios
+
+345
+00:24:53,620 --> 00:24:56,668
+provider, and add a new shipping provider.
+
+346
+00:24:57,097 --> 00:25:02,354
+Finally, add the factory-registered
+providers and return the one we ask for.
+
+347
+00:25:03,104 --> 00:25:05,846
+To add a new provider, we just
+create a new class, and we
+
+348
+00:25:05,849 --> 00:25:07,372
+do not change the old code.
+
+349
+00:25:09,138 --> 00:25:11,290
+And here is now using the factory.
+
+350
+00:25:11,338 --> 00:25:14,851
+Okay, it's a example code, but it's, okay.
+
+351
+00:25:15,428 --> 00:25:19,753
+we register all the available
+providers, including the ones without
+
+352
+00:25:19,794 --> 00:25:22,620
+chang-changing the existing code.
+
+353
+00:25:23,157 --> 00:25:26,967
+The customer chose provider,
+the factory returns it, and
+
+354
+00:25:26,969 --> 00:25:28,223
+we calculated the shipping.
+
+355
+00:25:28,703 --> 00:25:34,500
+If the provider does not, doesn't
+exist, we return an error within the
+
+356
+00:25:34,510 --> 00:25:36,494
+listings with available providers.
+
+357
+00:25:36,926 --> 00:25:37,564
+Example.
+
+358
+00:25:38,398 --> 00:25:40,677
+It's a educational example.
+
+359
+00:25:41,599 --> 00:25:43,111
+The benefits were clear.
+
+360
+00:25:43,137 --> 00:25:48,832
+The code is more stable and has
+a few bug, bugs, and we can add
+
+361
+00:25:48,834 --> 00:25:53,035
+in new providers without risking
+and the existing tests stay valid.
+
+362
+00:25:53,583 --> 00:25:58,830
+The system is also easier
+to ma-maintain and extend.
+
+363
+00:25:59,209 --> 00:26:03,678
+So when you apply SOLID, we
+gain resilience and flexibility.
+
+364
+00:26:04,803 --> 00:26:06,201
+Now let's recap.
+
+365
+00:26:06,625 --> 00:26:09,544
+What resilience pattern did you see today?
+
+366
+00:26:10,387 --> 00:26:11,001
+Retry.
+
+367
+00:26:11,443 --> 00:26:17,170
+We will try again after fail, and we
+slowly increase the delay between steps.
+
+368
+00:26:18,019 --> 00:26:18,972
+Circuit break.
+
+369
+00:26:19,099 --> 00:26:24,504
+We stop calling services that
+keep failing, and this prevents
+
+370
+00:26:24,547 --> 00:26:27,544
+overload and allow gradual recover.
+
+371
+00:26:28,386 --> 00:26:33,806
+Fallbacks, plan B, for when something's
+failed, you give an alternative, so
+
+372
+00:26:33,828 --> 00:26:36,140
+the operation doesn't fail completely.
+
+373
+00:26:37,420 --> 00:26:43,122
+Saga pattern is manage distributed
+transaction in complex system and use
+
+374
+00:26:43,122 --> 00:26:47,182
+compensations to undo op-operations
+when there's-- something's failed.
+
+375
+00:26:48,386 --> 00:26:49,769
+Cache plus default values.
+
+376
+00:26:50,115 --> 00:26:55,597
+We store the results of operations and use
+when external services are unavailable.
+
+377
+00:26:56,046 --> 00:26:57,768
+This improve available.
+
+378
+00:26:58,647 --> 00:27:02,541
+Rate limiting, when you limit
+the number of requests a client
+
+379
+00:27:03,098 --> 00:27:04,720
+can make in a period of time.
+
+380
+00:27:05,496 --> 00:27:09,066
+This protects against abuse
+and ensures resource available.
+
+381
+00:27:10,265 --> 00:27:13,916
+And the open-closed principle,
+we add a new behavior without
+
+382
+00:27:14,010 --> 00:27:15,500
+changing existing code.
+
+383
+00:27:16,005 --> 00:27:19,874
+This gives more flexibility
+and r-- less risk.
+
+384
+00:27:21,736 --> 00:27:24,300
+So what is the next steps?
+
+385
+00:27:24,957 --> 00:27:27,363
+Study resilience patterns more deeply.
+
+386
+00:27:27,798 --> 00:27:32,298
+Apply these concepts in your
+product-- our products, and join
+
+387
+00:27:32,303 --> 00:27:34,598
+communities, and share your experience.
+
+388
+00:27:35,563 --> 00:27:39,134
+And to conclude, failures are inevitable.
+
+389
+00:27:39,685 --> 00:27:42,967
+Resilient system expected the
+failures in adapting to them.
+
+390
+00:27:43,626 --> 00:27:48,941
+We combine different patterns to make
+it, your system stronger, and resilience
+
+391
+00:27:48,942 --> 00:27:52,710
+needs to be part of design right from
+beginning, so design for failure.
+
+392
+00:27:53,878 --> 00:27:56,148
+And thank you very much for watching.
+
+393
+00:27:56,235 --> 00:28:00,415
+And if you want to be continued
+conversation, you can find me in
+
+394
+00:28:00,427 --> 00:28:06,605
+LinkedIn in the QR code and the QR
+code left picture there, and can read
+
+395
+00:28:06,605 --> 00:28:09,550
+more in my blogging, luizschons.com.
+
+396
+00:28:10,017 --> 00:28:14,355
+If you have a minute, scan the QR
+code in the right and rate my talk.
+
+397
+00:28:14,611 --> 00:28:16,305
+Your feedback helps a lot.
+
+398
+00:28:16,680 --> 00:28:18,985
+That's my first international talk.
+
+399
+00:28:19,405 --> 00:28:23,033
+so I nervous a little bit.
+
+400
+00:28:23,390 --> 00:28:24,463
+Well, thanks again.
+
+401
+00:28:24,520 --> 00:28:27,089
+Enjoy for the rest of conference, guys.
+
+402
+00:28:28,161 --> 00:28:29,029
+See you later
