@@ -589,7 +589,7 @@ def main(argv):
         print("cloud: lineups not read (%s)" % e)
         lineups = {}
     sorter = intake.Intake(drive, cfg, use_claude=use_claude, dry_run=dry, active=lineups)
-    teams = together.Together(drive, sorter, dry_run=dry)   # 2 to 4 speakers' own parts -> one ordinary upload
+    teams = together.Together(drive, sorter, dry_run=dry, check={"claude": cfg.get("crosstalk_model") or "opus"} if use_claude else None)   # 2 to 4 speakers' own parts -> one ordinary upload
     try:
         teams.run(slugs)
     except Exception as e:                               # noqa: BLE001 - everybody else's talks go on

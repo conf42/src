@@ -25,6 +25,8 @@
   python -m factory intake [<short_url>|all] [--dry-run] [--no-claude]   tidy conf42.com/record uploads in Drive
                                                           "Auto upload" (needs UPLOAD_FEED): accept / hold / reject /
                                                           superseded, accepted talks go into the event's in/ + slides/
+  python -m factory team <short_url> <room/take-n> anyway | keep <m:ss> ...   a talk recorded together: join it although
+                                                          they talk over each other a lot, or put cuts back
   python -m factory cloud [<short_url>|all] [--dry-run] [--no-claude] [--no-youtube]   one cloud pass: intake +
                                                           factory + YouTube for the Auto upload events (GitHub Actions)
   python -m factory youtube-login <client_secret.json>   one-time: sign in as the Conf42 channel (settings youtube.channel_id
@@ -206,6 +208,11 @@ def main(argv):
             ytanalytics.pull()
         else:
             ytanalytics.check()
+        return
+    if cmd == "team":                                    # a word on a talk recorded together (crosstalk.py's cuts)
+        from . import together
+        together.answer(argv[1], argv[2], argv[3], [int(m) * 60 + int(s) for m, s in (t.split(":") for t in argv[4:])])
+        print("noted - the next pass joins it again")
         return
     if cmd == "release":
         from . import intake

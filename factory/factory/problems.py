@@ -120,6 +120,8 @@ def items(slug, state, intake_state, youtube, lines=(), skipped=()):
         who = " & ".join(r.get("names") or []) or "a team"
         if r.get("status") == "held":
             out.append(item("look", "the team recording of %s is held: %s" % (who, r.get("reason") or "no reason given")))
+        elif r.get("status") == "joined" and (r.get("lag") or {}).get("failed") and (r.get("since") or "") >= cutoff:
+            out.append(item("look", "the team recording of %s was joined without the check for people talking over each other" % who))
         elif r.get("status") == "waiting" and r.get("reason"):
             out.append(item("fail", "the team recording of %s could not be joined (%s) - tried again every pass" % (who, str(r["reason"])[:160])))
         elif r.get("status") == "waiting" and (r.get("since") or "9") < two_days:

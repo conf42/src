@@ -101,6 +101,59 @@ def late_presenter():
     check("plan: but not for ever", [c["layout"] for c in pl] == ["big2", "show2", "big2"] and abs(pl[1]["n"] - 13 * 60) < 5, [(c["layout"], c["n"]) for c in pl])
 
 
+def lag():
+    """crosstalk.py on made-up voices: false start out, real words in, a long wait shorter, never while a screen is shown."""
+    from factory import crosstalk as X
+    rate, n = 48000, 200
+    rng = np.random.default_rng(1)
+
+    def voice(spells):
+        v = rng.normal(0, 20, n * rate)
+        for a, b in spells:
+            i = np.arange(int(a * rate), int(b * rate))
+            v[i] = 8000 * np.sin(2 * np.pi * 180 * i / rate) * (1 + .3 * np.sin(2 * np.pi * 4 * i / rate))
+        return v.astype(np.int16)
+    # 0-30 A | 30.5 both start | 32-33 "sorry" | 34-70 B | wait 4 s | 74-100 A | wait 5 s (screen) | 105-150 B | 151-199 A
+    lines = [(1, 30, 1, "a"), (30.5, 31.5, 1, "so"), (30.6, 31.6, 2, "I"), (32, 33, 2, "sorry, go ahead"), (34, 70, 2, "b"), (74, 100, 1, "c"), (105, 150, 2, "d"), (151, 199, 1, "e")]
+    v = {s: voice([(a, b) for a, b, w, _ in lines if w == s]) for s in (1, 2)}
+    said = lambda *a: lines                              # noqa: E731
+    mark = lambda **k: [dict({"from": 2, "to": 4, "kind": "false start", "sure": True}, **k)]  # noqa: E731
+    screen = lambda t: 100 < t < 105                     # noqa: E731
+
+    def go(marks, hear=said, voices=v):
+        return X.look(voices, rate, screen, hear=hear, ask=lambda *a: marks, log=lambda *a: None)
+    r = go(mark())
+    check("lag: the false start and one wait go", [c[2] for c in r["cuts"]] == ["false start", "wait"], r)
+    a, b, _ = r["cuts"][0]
+    check("lag: ... between the words, not through them", 30 < a < 30.5 and 33 < b < 34, r["cuts"])
+    a, b, _ = r["cuts"][-1]
+    check("lag: ... and .7 s of the wait stays", abs((74 - 70) - (b - a) - .7) < .1, r["cuts"])
+    check("lag: overlap is small here", r["overlap"] < .02, r["overlap"])
+    r = go(mark(sure=False))
+    check("lag: a doubtful one is listed, not cut", [c[2] for c in r["cuts"]] == ["wait"] and [c[2] for c in r["doubts"]] == ["false start"], r)
+    r = go(mark(**{"to": 5}))
+    check("lag: nothing over 15 s", [c[2] for c in r["cuts"]] == ["wait"] and len(r["doubts"]) == 1, r)
+    r = go(mark(**{"from": 3}))
+    check("lag: nobody's unmarked words go with it", [c[2] for c in r["cuts"]] == ["wait"] and len(r["doubts"]) == 1, r)
+    r = go([{"from": 0, "to": 99, "kind": "x", "sure": True}, {"from": "2"}, {"from": 4, "to": 2, "kind": "technical", "sure": True}])
+    check("lag: nonsense from Claude is ignored", [c[2] for c in r["cuts"]] == ["wait"] and not r["doubts"], r)
+
+    def broken(*a):
+        raise RuntimeError("no words")
+    r = go(mark(), hear=broken)
+    check("lag: no words, no cuts, and it says so", not r["cuts"] and "no words" in r["failed"], r)
+    many = [{"from": 2, "to": 4, "kind": "false start", "sure": True}]
+    X_SHARE, X.SHARE = X.SHARE, .01
+    r = go(many)
+    X.SHARE = X_SHARE
+    check("lag: never more than its share of the talk", sum(b - a for a, b, _ in r["cuts"]) <= 2 and r["doubts"], r)
+    both = {1: v[1], 2: np.roll(v[1], rate // 5)}
+    check("lag: two at once all the time is seen", go([], voices=both)["overlap"] > .5)
+    quiet = {1: v[1], 2: (v[1] * .05 + rng.normal(0, 20, n * rate)).astype(np.int16)}
+    check("lag: a voice leaking into another microphone is not overlap", go([], voices=quiet)["overlap"] < .05, go([], voices=quiet)["overlap"])
+    check("lag: the cuts come out of the spans", T.without([(0, 1000), (2000, 5000)], [(300, 400), (2500, 3000)]) == [(0, 300), (400, 1000), (2000, 2500), (3000, 5000)])
+
+
 def layouts():
     js = open(os.path.join(os.path.dirname(__file__), "..", "..", "docs", "assets", "js", "overlays.js"), encoding="utf-8").read()
     js = js[js.index("var OV_TEAM"):]
@@ -158,7 +211,7 @@ def part(top, seat, name, freq, colour, log, silent=False):
     os.makedirs(d)
     late = seat * .7
     r = media.run([media.tool("ffmpeg"), "-v", "error", "-y", "-f", "lavfi", "-i", "color=c=%s:s=1920x1080:r=60:d=12" % colour, "-f", "lavfi", "-i",
-                   "aevalsrc='%s*sin(2*PI*%d*t)*lt(mod(t+%.3f,1),.12)':s=48000:d=12" % (0 if silent else .4, freq, late), "-vf",
+                   "aevalsrc='%s*sin(2*PI*%d*t)*lt(mod(t+%.3f,1),.2)':s=48000:d=12" % (0 if silent else .4, freq, late), "-vf",
                    "drawbox=c=white:t=fill:enable='lt(mod(t+%.3f,1),.12)'" % late, "-c:v", "libx264", "-preset", "ultrafast", "-pix_fmt", "yuv420p", "-c:a", "aac",
                    os.path.join(d, name + ".mp4")])
     assert r.returncode == 0, r.stderr
@@ -211,6 +264,35 @@ def whole():
     before = len(ups)
     t.run()
     check("the next pass does nothing", len(os.listdir(os.path.join(top, "x2027"))) == before)
+    # the same talk with a stretch taken out: shorter by just that, sound and picture still together
+    rec = s.st["teams"]["abcdef0123/take-1"]
+    rec.update(status="waiting", parts=[], again=1)
+    look = T.crosstalk.look
+    T.crosstalk.look = lambda *a, **k: {"overlap": .01, "cuts": [(1.5, 3.5, "false start")], "doubts": [], "failed": None}
+    t.check = {}
+    t.run()
+    rec = s.st["teams"]["abcdef0123/take-1"]
+    check("a cut talk is joined, and the list has no words", rec["status"] == "joined" and set(rec["lag"]["cuts"][0]) == {"at", "len", "kind", "T"}, rec)
+    new = [u for u in os.listdir(os.path.join(top, "x2027")) if u not in ups]
+    check("... as an upload of its own, so the intake takes it", len(new) == 1, new)
+    if new:
+        up = os.path.join(top, "x2027", new[0])
+        f = os.path.join(up, json.load(open(os.path.join(up, "talk.json"), encoding="utf-8"))["files"]["video"]["name"])
+        import subprocess
+        a = np.frombuffer(subprocess.run([media.tool("ffmpeg"), "-v", "error", "-i", f, "-ac", "1", "-f", "f32le", "-"], capture_output=True).stdout, np.float32)
+        v = np.frombuffer(subprocess.run([media.tool("ffmpeg"), "-v", "error", "-i", f, "-vf", "scale=192:108", "-pix_fmt", "gray", "-f", "rawvideo", "-"],
+                                         capture_output=True).stdout, np.uint8).reshape(-1, 108, 192)
+        check("... 2 s shorter (8.4 before): %.2f s" % (len(a) / 48000), abs(len(a) / 48000 - 6.4) < .1 and abs(len(v) / 60 - 6.4) < .1, len(v))
+        i = np.arange(4 * 48000 - 9600, 4 * 48000 + 9600)
+        on = [np.argmax((e := np.abs(np.convolve(a[i] * np.exp(-2j * np.pi * q * i / 48000), np.ones(480) / 480, "same"))) > e.max() / 2) / 48 - 200 for q in (500, 900)]
+        seen = [(np.argmax((b := v[228:253, 50:58, x - 4:x + 4].mean(axis=(1, 2))) > (b.min() + b.max()) / 2) - 12) * 1000 / 60 for x in (49, 143)]
+        check("... and still together after the cut: %s ms" % [round(x) for x in on + seen], max(abs(x) for x in on + seen) < 40)
+    T.crosstalk.look = lambda *a, **k: {"overlap": .3, "cuts": [], "doubts": [], "failed": None}
+    rec.update(status="waiting", parts=[])
+    t.run()
+    rec = s.st["teams"]["abcdef0123/take-1"]
+    check("too much at once: held", rec["status"] == "held" and "30%" in rec["reason"], rec)
+    T.crosstalk.look, t.check = look, None
     two = os.path.join(top, "_parts", "x2027", "abcdef0123", "take-2")
     os.makedirs(two)
     part(two, 1, "Ann", 500, "0x2040a0", log)
@@ -223,6 +305,6 @@ def whole():
 
 
 if __name__ == "__main__":
-    clocks(), screens(), late_presenter(), layouts(), whole()
+    clocks(), screens(), late_presenter(), lag(), layouts(), whole()
     print("\n%s" % ("FAILED: " + "; ".join(FAILS) if FAILS else "all good"))
     sys.exit(1 if FAILS else 0)

@@ -32,7 +32,7 @@ import shutil
 import subprocess
 import tempfile
 
-from . import media, overlay
+from . import crosstalk, media, overlay
 
 FPS, RATE, HOP = 60, 48000, 480                          # HOP: the voices are weighed every 10 ms
 CHUNK = 60 * FPS                                         # the picture is made in pieces of a minute at most: each piece
@@ -154,6 +154,48 @@ def kept(parts, log):
             at, paused = m["t"], None
     out.append((at, min(paused, end) if paused else end))
     return [(a, b) for a, b in out if b - a > 100]
+
+
+def without(spans, cuts):
+    """The spans less the cuts [(from, to)], all in the room's ms."""
+    for x, y in cuts:
+        spans = [s for a, b in spans for s in ([(a, b)] if y <= a or x >= b else [(a, x), (y, b)]) if s[1] - s[0] > 100]
+    return spans
+
+
+def lag(parts, spans, pieces, room, voices, opts, log):
+    """crosstalk.look() on this talk, in the room's time: (spans without the cuts, its report)."""
+    starts, at = [], 0.0
+    for c in pieces:
+        starts.append(at)
+        at += c["n"] / FPS
+
+    def when(sec):                                       # a second of the talk -> the room's ms
+        i = max(k for k, s in enumerate(starts) if s <= sec + 1e-6)
+        return pieces[i]["T"] + (sec - starts[i]) * 1000.0
+
+    def screen(sec):
+        T = when(sec)
+        c = pieces[max(k for k, s in enumerate(starts) if s <= sec + 1e-6)]
+        src = [s[2] for s in c["who"].shown if s[0] <= c["who"].pos(T) + .001] if c["who"] else []
+        return bool(src) and src[-1] == "screen"
+    rep = crosstalk.look(voices, RATE, screen, model=opts.get("model") or "base", claude=opts.get("claude"), log=log,
+                         **{k: opts[k] for k in ("hear", "ask") if k in opts})
+    if rep["overlap"] > crosstalk.TOO_MUCH and not opts.get("anyway"):
+        raise Held("two people talk at once for %d%% of the talk - the call's lag needs a look" % round(100 * rep["overlap"]))
+    cuts, gone, out = [], 0.0, {"overlap": rep["overlap"], "cuts": [], "doubts": [], "failed": rep["failed"]}
+    for a, b, kind in rep["cuts"]:
+        A, B = when(a), when(b)
+        # not across a pause (there the two ends are far apart in the room), and not what Marek wants back
+        if abs((B - A) - (b - a) * 1000) > 50 or any(A - 1500 < t < B + 1500 for t in opts.get("keep") or []):
+            continue
+        cuts.append((A, B))
+        out["cuts"].append({"at": round(a - gone, 1), "len": round(b - a, 1), "kind": kind, "T": round((A + B) / 2)})
+        gone += b - a
+    for a, b, kind in rep["doubts"]:
+        before = sum(c[1] - c[0] for c in rep["cuts"] if c[1] <= a)
+        out["doubts"].append({"at": round(a - before, 1), "len": round(b - a, 1), "kind": kind})
+    return without(spans, cuts), out
 
 
 def plan(parts, spans, log):
@@ -359,15 +401,23 @@ def mix(voices, total, names, dest):
 
 # ---- one talk ---------------------------------------------------------------------------------------------------------
 
-def join(parts, slug, dest, tmp, overlays=None, log=print, workers=2):
+def join(parts, slug, dest, tmp, overlays=None, log=print, workers=2, check=None):
     """The parts of one take -> dest (1080p60 mp4). Returns {"seconds", "flags", "order": seats in the order they first
-    showed something, "layouts"}. Raises Held when a person has to look first."""
+    showed something, "layouts", "lag"}. check: options for the lag check (crosstalk.py), None = leave it out. Raises Held
+    when a person has to look first."""
     room = marks(parts)
     spans = kept(parts, room)
     pieces = plan(parts, spans, room)
     if not pieces:
         raise Held("the parts do not overlap")
-    names, flags = {p.seat: p.name for p in parts}, []
+    names, flags, checked = {p.seat: p.name for p in parts}, [], None
+    if check is not None and len({p.seat for p in parts}) > 1:
+        first = os.path.join(tmp, "first")               # the voices once as they are, then again without the cuts
+        os.makedirs(first, exist_ok=True)
+        spans, checked = lag(parts, spans, pieces, room, tracks(parts, pieces, first)[0], check, log)
+        pieces = plan(parts, spans, room)
+        if checked["failed"]:
+            flags.append("not checked for people talking over each other (%s)" % checked["failed"])
     if not any(m["type"] == "stop" for m in room):
         flags.append("the room's notes end before the stop - check the end of the talk")
     for s in sorted(names):
@@ -388,7 +438,7 @@ def join(parts, slug, dest, tmp, overlays=None, log=print, workers=2):
 
     def one(i):
         last = None
-        if i and pieces[i]["layout"] != pieces[i - 1]["layout"] and pieces[i]["n"] > FADE * FPS:
+        if i and (pieces[i]["layout"], pieces[i]["span"]) != (pieces[i - 1]["layout"], pieces[i - 1]["span"]) and pieces[i]["n"] > FADE * FPS:
             futures[i - 1].result()                      # always started earlier, so this can never wait for itself
             last = last_frame(files[i - 1], pieces[i - 1]["n"], os.path.join(tmp, "last%05d.png" % i))
         return picture(pieces[i], ovs[pieces[i]["layout"]], files[i], last)
@@ -417,7 +467,7 @@ def join(parts, slug, dest, tmp, overlays=None, log=print, workers=2):
     for c in pieces:
         if c["who"] and c["who"].seat not in order:
             order.append(c["who"].seat)
-    return {"seconds": round(want, 1), "flags": flags, "order": order, "layouts": layouts,
+    return {"seconds": round(want, 1), "flags": flags, "order": order, "layouts": layouts, "lag": checked,
             "lined_up": {p.name: {"trip_ms": round(p.best_trip), "rough_ms": round(p.rough, 1), "drift_ppm": round((p.b - 1) * 1e6)} for p in parts}}
 
 
@@ -443,8 +493,8 @@ class Together:
     """Together(drive, sorter).run(slugs), before the intake. The state is in intake.json under "teams":
     {"<room>/take-<n>": {"talk", "names", "status": waiting | joined | held | replaced, "reason", "missing", "since"}}."""
 
-    def __init__(self, drive, sorter, log=print, dry_run=False, workers=2):
-        self.d, self.sorter, self.log, self.dry_run, self.workers = drive, sorter, log, dry_run, workers
+    def __init__(self, drive, sorter, log=print, dry_run=False, workers=2, check=None):
+        self.d, self.sorter, self.log, self.dry_run, self.workers, self.check = drive, sorter, log, dry_run, workers, check
         self.failed = []
 
     def run(self, slugs=None):
@@ -528,14 +578,16 @@ class Together:
                 decks[parts[-1].seat] = self.d.download(s["id"], os.path.join(tmp, "deck%d.pdf" % parts[-1].seat), int(s.get("size") or 0))
         parts.sort(key=lambda p: (p.seat, p.t0))
         out = os.path.join(tmp, "talk.mp4")
-        rep = join(parts, slug, out, tmp, log=self.log, workers=self.workers)
+        check = None if self.check is None else dict(self.check, anyway=rec.get("anyway"), keep=rec.get("keep"))
+        rep = join(parts, slug, out, tmp, log=self.log, workers=self.workers, check=check)
         info = lines[0][2]
         label = (info.get("event") or {}).get("label") or slug
         names = talk.get("names") or rec["names"]
         base = re.sub(r'[\\/:*?"<>|]+', " ", " & ".join(names))[:120] + " - " + label
         files = {"video": {"name": base + ".mp4", "size": os.path.getsize(out), "status": "complete"}}
         shown = [decks[s] for s in rep["order"] if s in decks]
-        folder = self.d.folder(self.d.folder(self.d.root, slug), "%s (team %s)" % (" & ".join(names)[:120], key.replace("/", " ")))
+        folder = self.d.folder(self.d.folder(self.d.root, slug), "%s (team %s%s)" % (
+            " & ".join(names)[:120], key.replace("/", " "), " again-%d" % rec["again"] if rec.get("again") else ""))   # joined again: a new folder, or the intake calls it done
         self.d.upload(out, folder, base + ".mp4", log=self.log)
         if shown:
             try:
@@ -552,13 +604,37 @@ class Together:
         with open(tj, "w", encoding="utf-8") as f:
             json.dump(new, f, indent=1, ensure_ascii=False)
         self.d.upload(tj, folder, "talk.json", log=self.log)
-        rec.update(status="joined", at=now().isoformat(), seconds=rep["seconds"], flags=rep["flags"], lined_up=rep["lined_up"])
+        rec.update(status="joined", at=now().isoformat(), seconds=rep["seconds"], flags=rep["flags"], lined_up=rep["lined_up"], lag=rep["lag"])
         self.log("together: %s / %s joined: %s, %d min" % (slug, key, " & ".join(rec["names"]), rep["seconds"] // 60))
 
 
 def waiting_talks(teams):
     """The talks a team is recording or that wait for a look: a copy from elsewhere must not slip past them."""
     return {r["talk"] for r in (teams or {}).values() if r.get("status") in ("waiting", "held") and r.get("talk")}
+
+
+def answer(slug, key, what, times=()):
+    """Marek's word on a team recording: "anyway" = join it although they talk over each other a lot; "keep" = put the
+    cuts at these times (seconds of the finished video) back. The next pass joins the parts again."""
+    from . import intake
+    p = os.path.join(intake.REPO_RUNS, slug, "intake.json")
+    with open(p, encoding="utf-8") as f:
+        st = json.load(f)
+    rec = st["teams"][key]
+    if what == "anyway":
+        rec["anyway"] = True
+    elif what == "keep":
+        for t in times:
+            c = min((rec.get("lag") or {}).get("cuts") or [], key=lambda c: abs(c["at"] - t), default=None)
+            if not c or abs(c["at"] - t) > 2:
+                raise SystemExit("no cut at %d:%02d" % (t // 60, t % 60))
+            rec["keep"] = sorted(set(rec.get("keep") or []) | {c["T"]})
+    else:
+        raise SystemExit("anyway, or keep <m:ss> ...")
+    rec.update(status="waiting", parts=[], again=int(rec.get("again") or 0) + 1)
+    with open(p, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(st, f, indent=1, ensure_ascii=False, sort_keys=True)
+        f.write("\n")
 
 
 def main(argv):

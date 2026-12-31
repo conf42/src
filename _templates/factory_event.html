@@ -215,6 +215,15 @@
       if (half.length) notes.push(['bad', 'Upload not finished: ' + esc(half.join(', '))]);
       const f = Object.values(d.teams).filter(t => t.k === key && t.status === 'held')[0]; if (f) notes.push(['bad', 'Held: ' + esc(f.reason)]);
     }
+    const jt = Object.values(d.teams).filter(t => key && t.k === key && t.status === 'joined' && t.lag).sort((a, b) => String(b.since).localeCompare(String(a.since)))[0];
+    if (jt) {                                            // what the lag check took out: time and kind, never the words
+      const mmss = x => Math.floor(x / 60) + ':' + String(Math.floor(x % 60)).padStart(2, '0'), g = jt.lag, w = g.cuts.filter(c => c.kind === 'wait'), f = g.cuts.filter(c => c.kind !== 'wait');
+      const list = a => a.map(c => mmss(c.at) + ' ' + esc(c.kind) + ', ' + c.len + ' s').join(' · ');
+      if (g.failed) notes.push(['bad', 'Not checked for people talking over each other']);
+      if (f.length) notes.push(['', 'Cut: ' + list(f)]);
+      if (w.length) notes.push(['', 'Shorter waits: ' + w.length + ' (' + Math.round(w.reduce((n, c) => n + c.len, 0)) + ' s)']);
+      if (g.doubts.length) notes.push(['', 'Left in, worth a look: ' + list(g.doubts)]);
+    }
     return {s, notes};
   }
 
