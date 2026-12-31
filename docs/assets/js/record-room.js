@@ -4,8 +4,16 @@
 // the room can't be reached the page carries on, and what was pressed is sent again until it arrives.
 // Each answer also sets the clock: the server says when the question came and when the answer left, so the quickest
 // answers tell how far this computer's clock is from the room's, to a few thousandths of a second.
-var API = '', room = '', key = '', n = 0, queue = [], reads = [], timer = 0, busy = false, again = false, synced = false, lastOk = 0, down = false, best = null, slow = false, offAt = 0;
+var API = '', room = '', key = '', n = 0, queue = [], reads = [], timer = 0, busy = false, again = false, synced = false, lastOk = 0, down = false, best = null, slow = false, offAt = 0, watching = 0;
 function clock() { return performance.timeOrigin + performance.now(); }
+// the four rooms' cards (A to D), every 3 seconds while somebody is choosing one
+function look() {
+  clearTimeout(watching); watching = 0;
+  if (room) return;
+  var ctl = new AbortController(), t = setTimeout(function () { ctl.abort(); }, 8000);
+  fetch(API + '/rooms', { signal: ctl.signal }).then(function (r) { return r.json(); }).then(function (j) { if (!room && j.rooms) postMessage({ type: 'rooms', rooms: j.rooms }); }, function () { if (!room) postMessage({ type: 'rooms', rooms: null }); })
+    .then(function () { clearTimeout(t); if (!room) watching = setTimeout(look, 3000); });
+}
 function call(path, body) {
   var c0 = clock(), ctl = new AbortController(), t = setTimeout(function () { ctl.abort(); }, 8000);
   return fetch(API + path, { method: 'POST', body: JSON.stringify(body), signal: ctl.signal }).then(function (r) {
@@ -31,7 +39,7 @@ function sync() {
   var sent = queue.slice(0, 50), mine = key;
   call('/sync', { room: room, key: key, events: sent }).then(function (r) {
     if (mine !== key) return;
-    if (r.status === 410) { room = ''; postMessage({ type: 'gone' }); return; }
+    if (r.status === 410) { room = ''; postMessage({ type: 'gone' }); look(); return; }
     if (!r.j.ok) throw new Error(r.j.error || r.status);
     if (r.j.in) queue.splice(0, sent.length);   // not in yet: kept for later
     lastOk = Date.now(); if (down) { down = false; postMessage({ type: 'link', ok: true }); }
@@ -52,10 +60,10 @@ function enter(path, body) {
 onmessage = function (e) {
   var m = e.data;
   if (m.type === 'api') API = m.url;
-  else if (m.type === 'start') enter('/start', { event: m.event, talk: m.talk, name: m.name, want: m.want });
-  else if (m.type === 'join') enter('/join', { pin: m.pin, name: m.name });
+  else if (m.type === 'look') look();
+  else if (m.type === 'enter') enter('/enter', { door: m.door, event: m.event, talk: m.talk, name: m.name, want: m.want });
   else if (m.type === 'back') { room = m.room; key = m.key; queue = []; reads = []; synced = false; best = null; lastOk = Date.now(); sync(); }
   else if (m.type === 'ev') { add(m.what, m.val, m.text, m.rev); if (room) { if (busy) again = true; else { clearTimeout(timer); sync(); } } }
   else if (m.type === 'slow') slow = m.on;
-  else if (m.type === 'leave') { add('leave'); var r = room, k = key; call('/sync', { room: r, key: k, events: queue }).catch(function () {}); room = ''; clearTimeout(timer); }
+  else if (m.type === 'leave') { add('leave'); var r = room, k = key; call('/sync', { room: r, key: k, events: queue }).catch(function () {}); room = ''; clearTimeout(timer); look(); }
 };

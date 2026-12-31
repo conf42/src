@@ -22,32 +22,27 @@
 
       // ── getting in ──
       function name() { var n = speaker(); if (!n) hello(); return n; }
-      function begin() {
+      function enter(door) {
         var n = name(); if (!n || T.joining) return;
-        T.joining = true; draw();
-        W.postMessage({ type: 'start', event: S.ev.label, talk: S.talk ? S.talk.title : '', name: n, want: S.talk && S.talk.names.length > 1 ? Math.min(MAX, S.talk.names.length) : 0 });
+        T.joining = door; T.err = ''; draw();
+        W.postMessage({ type: 'enter', door: door, event: S.ev.label, talk: S.talk ? S.talk.title : '', name: n, want: S.talk && S.talk.names.length > 1 ? Math.min(MAX, S.talk.names.length) : 0 });
       }
-      function join(pin) {
-        var n = name(); pin = String(pin || '').replace(/\D/g, '');
-        if (!n || T.joining) return;
-        if (pin.length !== 6) { T.err = 'The PIN has 6 digits.'; draw(); return; }
-        T.joining = true; T.err = ''; draw();
-        W.postMessage({ type: 'join', pin: pin, name: n });
-      }
-      var WHY = { pin: 'That PIN isn’t right, or it’s used up. Ask for a new one.', wait: 'Too many tries. Wait 10 minutes and try again.', full: 'This team already has 4 people.', network: 'I can’t reach the team right now. Check your internet and try again.' };
+      var WHY = { closed: 'They’re already recording in that room, so its door is closed.', full: 'That room already has 4 people.', other: 'That room is taken by a team from another conference.',
+        here: 'You’re already in that room, in another window or on another computer. Close it there, wait half a minute and enter again.', wait: 'Too many tries today from this address. Record without connecting, or try again tomorrow.',
+        network: 'I can’t reach the rooms right now. Check your internet and try again.' };
       function forget() { store.set('team', ''); T.st = null; T.in = false; T.seat = 0; T.sig = ''; T.decks = {}; T.scenesFor = ''; worker.postMessage({ type: 'team', views: null }); }
       W.onmessage = function (e) {
         var m = e.data;
         if (m.type === 'joined') {
-          T.joining = false; T.err = ''; T.room = m.room; T.key = m.key; T.seat = m.seat;
+          T.joining = ''; T.err = ''; T.room = m.room; T.at = undefined; T.key = m.key; T.seat = m.seat;
           store.set('team', JSON.stringify({ room: m.room, key: m.key, at: Date.now(), ev: S.ev.slug }));
-          var u = new URL(location.href); if (u.searchParams.has('pin')) { u.searchParams.delete('pin'); history.replaceState(null, '', u); }   // the PIN is used up: a reload comes back to the seat, not to the door
           T.sentDeck = null; bring(); draw();
-        } else if (m.type === 'refused') { T.joining = false; T.err = WHY[m.why] || 'It didn’t work (' + m.why + '). Try again.'; draw(); }
+        } else if (m.type === 'rooms') { T.down = !m.rooms; if (m.rooms) T.rooms = m.rooms; if (!T.st) draw(); }
+        else if (m.type === 'refused') { T.joining = ''; T.err = WHY[m.why] || 'It didn’t work (' + m.why + '). Try again.'; draw(); }
         else if (m.type === 'gone') {
           var rolling = T.rolling; if (S.recording && S.paused) held(false); clearInterval(T.count); $('count').hidden = true; forget(); draw(); buttons();
           if (rolling && S.recording) say('You’re no longer connected to your team. Your recording goes on - press <b>Stop</b> when the talk is over.', 864e5, 'bad');
-          else say('You’re not in that team any more. Start a new one, or ask for the PIN.', 12000, 'warn');
+          else { say('You’re not in that room any more. Pick a room to go back in.', 12000, 'warn'); if (!$('wizard').hidden && S.step) goStep(4); }
         } else if (m.type === 'link') { T.link = m.ok; draw(); if (!m.ok && S.recording) say('The connection to your team dropped. Your recording goes on, nothing is lost - it reconnects by itself.', 12000, 'warn'); }
         else if (m.type === 'offset') { T.reads = (T.reads || []).concat([[m.at, m.off, m.rtt]]).slice(-900); }
         else if (m.type === 'state') state(m);
@@ -57,8 +52,6 @@
       function state(m) {
         var was = T.st, now = m.room;
         T.seat = m.seat; T.in = m.in; T.off = m.off;
-        if (!m.in) { T.st = null; T.waiting = true; draw(); return; }
-        if (T.waiting) { T.waiting = false; say('You’re in! Now press <b>Join the call</b>.', 9000); }
         T.st = now;
         if (now.phase === 'recording' && (!was || was.phase !== 'recording')) {
           if (T.armed && !S.recording) roll(); else if (!S.recording) say('Your team is recording. Press <b>Join the recording</b> to come in.', 864e5, 'bad');
@@ -69,11 +62,16 @@
         if (T.armed && now.phase === 'lobby') { var me = person(T.seat); if (me && !me.ready && was && (person2(was, T.seat) || {}).ready) T.armed = null; }
         if (S.recording && now.paused !== !!S.paused && now.phase === 'recording') held(now.paused);
         if (now.back_at && S.paused && T.backAt !== now.back_at) { T.backAt = now.back_at; countTo(now.back_at, false); }
-        deckUp(); decks(); views(); follow(was); draw(); buttons();
+        deckUp(); decks(); views(); follow(was); progress(); draw(); buttons();
         W.postMessage({ type: 'slow', on: now.phase === 'stopped' });
       }
+      function progress() {   // how far I am with my setup, for the others: 1 camera, 2 microphone, 3 sharing, 4 all set
+        var at = !ready(1) ? 1 : !ready(2) ? 2 : !ready(3) ? 3 : 4;
+        if (at !== T.at) { T.at = at; send('at', at); }
+      }
       function person2(st, n) { return st.seats.filter(function (s) { return s.n === n; })[0]; }
-      function held(p) { S.paused = p; pauseShown(); }
+      function held(p) { S.paused = p; pauseShown(); $('held').firstChild.textContent = 'Paused for everyone' + by(); }
+      function by() { var s = T.st && T.st.by && person(T.st.by); return s ? ' (' + first(s) + ')' : ''; }
       // whose turn it is, on this page: my slides or screen in the window when it's mine, else my camera, full frame
       function shownBy() { return live() ? T.st.view : S.src !== 'none' && canShow() ? T.seat : 0; }
       function want(s) {   // setSrc asks: what may this file show now?
@@ -216,7 +214,7 @@
           if (Date.now() - (T.stopAt || 0) > 5000) { T.stopAt = Date.now(); say('This stops <b>your</b> recording. Press <b>Stop</b> again if the talk is over.', 5000, 'warn'); } else stopEngine();
           return true;
         }
-        if (!on()) { guide(); goStep(4); say('First connect with your team: start one, or type the PIN you got.', 7000, 'warn'); return true; }
+        if (!on()) { guide(); goStep(4); say('First pick a room, so you and your team are together.', 7000, 'warn'); return true; }
         var st = T.st, me = person(T.seat);
         if (S.recording) {
           if (Date.now() - (T.stopAt || 0) > 5000) { T.stopAt = Date.now(); say('This stops the recording <b>for everybody</b>. Press <b>Stop</b> again if the talk is over.', 5000, 'warn'); return true; }
@@ -259,7 +257,7 @@
         beginRec(null, a.file, speaker());
         countTo(T.st.start_at, true); send('state', 0, 'recording');
       }
-      function stopEngine() { if (!S.recording) return; worker.postMessage({ type: 'stop' }); S.recording = false; S.finishing = true; $('rec').disabled = true; $('pause').hidden = true; }
+      function stopEngine() { if (!S.recording) return; if (UP_URL) upBar(null, 0.012, 'Wrapping up the recording…', '', 1500); worker.postMessage({ type: 'stop' }); S.recording = false; S.finishing = true; $('rec').disabled = true; $('pause').hidden = true; }
       function countTo(at, clap) {   // the same 3-2-1 on every page, by the room's clock
         clearInterval(T.count); var el = $('count'), last = '';
         T.count = setInterval(function () {
@@ -300,51 +298,79 @@
       }, 1500);
 
       // ── the panel ──
+      var STEP = { 1: 'camera…', 2: 'microphone…', 3: 'sharing…', 4: 'all set' };
       function row(s) {
         var st = T.st, me = s.n === T.seat, tag = '', act = '';
-        if (!s.in) return '<li class="knock"><i style="background:' + COL[s.n - 1] + '"></i><b>' + esc(s.name) + '</b><button class="btn go mini" data-let="' + s.n + '">Let in</button><button class="btn mini" data-no="' + s.n + '" aria-label="Don’t let ' + esc(s.name) + ' in">✕</button></li>';
-        if (st.phase === 'lobby') tag = s.away ? 'away' : s.ready ? 'ready' : s.synced ? 'in sync' : 'connecting…';
+        if (st.phase === 'lobby') tag = s.away ? 'away' : s.ready ? 'ready' : STEP[s.at] || 'here';
         else if (st.phase === 'recording') tag = s.away ? 'dropped out' : live() && st.view === s.n ? 'showing' : 'recording';
         else tag = (SHOWN[s.state] || 'finishing') + (s.state === 'uploading' ? ' ' + (s.pct || 0) + '%' : '');
-        if (s.away && !me) act = '<button class="btn mini" data-back="' + s.n + '" title="Back in on another computer">New PIN</button>';
-        else if (st.phase === 'lobby' && !me && st.starter === T.seat) act = '<button class="btn mini" data-no="' + s.n + '" aria-label="Remove ' + esc(s.name) + '">✕</button>';
-        var good = /^(ready|in sync|recording|showing|uploaded)$/.test(tag);
+        if (st.phase === 'lobby' && !me) act = '<button class="btn mini" data-no="' + s.n + '" data-tip="In the wrong room? This sends them back to the four rooms." aria-label="Send ' + esc(s.name) + ' out">✕</button>';
+        var good = /^(ready|all set|recording|showing|uploaded)$/.test(tag);
         return '<li><i style="background:' + COL[s.n - 1] + '"></i><b>' + esc(s.name) + (me ? ' (you)' : '') + '</b><em class="' + (s.away || s.state === 'problem' ? 'bad' : good ? 'ok' : '') + '">' + esc(tag) + '</em>' + act + '</li>';
+      }
+      // who did what, newest first: everybody has the same buttons, so everybody sees who pressed them
+      function told(m) {
+        var n = first(m) || 'Somebody', v = m.val || 0, by = v && T.st.seats.filter(function (s) { return s.n === v; })[0];
+        return { 'in': n + ' came in', back: n + ' is back', out: v ? n + ' was sent out' + (by ? ' by ' + first(by) : '') : n + ' left', start: 'Recording started', pause: n + ' paused', resume: m.seat ? n + ' resumed' : 'Recording again',
+          stop: n + ' stopped the recording', view: v ? n + ' is showing' : (m.seat ? n + ' chose the big picture' : 'Back to the big picture') }[m.type];
+      }
+      function logged() {
+        var l = (T.st.recent || []).map(function (m) { var x = told(m), d = new Date(m.t); return x && '<li><time>' + ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2) + '</time>' + esc(x) + '</li>'; }).filter(Boolean).reverse().slice(0, 6);
+        return l.length ? '<ul class="t-log" aria-live="polite">' + l.join('') + '</ul>' : '';
+      }
+      function call() {   // the room's Meet: only once the recorder has the camera and microphone (whoever opens them first sets their quality)
+        var st = T.st; if (st.phase === 'stopped') return '';
+        if (!/^https/.test(st.meet)) return '<div class="msg">Open a call of your own (Meet, Zoom, Teams) so you can hear each other. Put headphones on.</div>';
+        return ready(1) && ready(2) ? '<a class="btn go wide" style="--btn:var(--green-btn);--btn-text:#fff" target="_blank" rel="noopener" href="' + esc(st.meet) + '">Join the call ↗</a>' + (st.phase === 'lobby' ? '<p class="t-sub">Headphones on, please. The call opens in a new tab - keep this one open too.</p>' : '')
+          : '<p class="t-sub">The call opens after your camera and microphone steps.</p>';
+      }
+      function cards() {
+        if (!T.rooms) return '<p class="t-sub">' + (T.down ? WHY.network : 'Looking who’s here…') + '</p>' + (T.down ? FREE : '');
+        var mine = S.talk && S.talk.title, me = first({ name: speaker() }).toLowerCase(), open = 0, list0 = T.rooms.map(function (c) {
+          var who = c.names.concat(c.away), ours = who.length && c.event === S.ev.label, same = ours && mine && c.talk === mine, back = ours && c.away.some(function (n) { return n.toLowerCase() === me; });
+          var can = !who.length || c.state === 'empty' || back || (ours && c.state === 'waiting' && !c.full); if (can) open++;
+          return { c: c, who: who, best: can && (back || (same && c.state === 'waiting')), can: can, back: back };
+        }).sort(function (a, b) { return b.best - a.best || (a.c.door < b.c.door ? -1 : 1); });
+        return '<div class="t-rooms">' + list0.map(function (x) {
+          var c = x.c, d = c.door, names = esc(list(x.who)), on = x.who.length;
+          var big = x.best ? (x.back ? 'Your seat is in room ' + d : names + (x.who.length > 1 ? ' are' : ' is') + ' in room ' + d) : 'Room ' + d;
+          var sub = x.best ? esc(c.talk) : !on ? 'Empty' : c.state === 'recording' ? names + ': recording' : c.state === 'finishing' ? names + ': finishing up' : c.event !== S.ev.label ? 'Taken' : c.full ? names + ': full' : names + (x.who.length > 1 ? ' are' : ' is') + ' here';
+          return '<button class="t-room' + (x.best ? ' best' : '') + (on ? ' on' : '') + '" data-door="' + d + '"' + (x.can && !T.joining ? '' : ' disabled') + '><b>' + big + '</b><small>' + sub + '</small><span>' + (T.joining === d ? 'Entering…' : x.can ? 'Enter room ' + d : 'Closed') + '</span></button>';
+        }).join('') + '</div>' + (T.err ? '<div class="msg bad">' + esc(T.err) + '</div>' : !open ? '<div class="msg">All four rooms are taken right now. One frees up as soon as its team leaves.</div>' : '') + (T.err || !open ? FREE : '');
+      }
+      var FREE = '<button class="upm-link" data-do="free">Record without connecting</button>';
+      function strip() {   // during the setup steps: who is in the room and how far they are, in one line
+        var el = $('t-strip'), st = T.st; if (!el) return;
+        el.hidden = !st || S.step === 4 || !S.step;
+        var h = el.hidden ? '' : '<b>Room ' + esc(st.door) + '</b>' + people().map(function (s) { return '<span><i style="background:' + COL[s.n - 1] + '"></i>' + esc(s.n === T.seat ? 'You' : first(s)) + (s.n === T.seat ? '' : ' · ' + (s.away ? 'away' : s.ready ? 'ready' : STEP[s.at] || 'here')) + '</span>'; }).join('');
+        if (h !== T.strip) { T.strip = h; el.innerHTML = h; }
       }
       function draw() {
         var h, st = T.st;
         if (T.free) h = '<div class="msg">You’re recording without the team connection. Agree a start in your own call and press Record at the same moment.</div><button class="upm-link" data-do="unfree">Connect after all</button>';
-        else if (T.waiting && T.room) h = '<div class="t-big">Knock, knock…</div><p class="t-sub">Your teammate lets you in on their screen.</p><button class="upm-link" data-do="leave">Cancel</button>';
-        else if (!st) h = '<button class="juicy" data-do="start" style="--j1:#a855f7;--j2:#6d28d9"' + (T.joining ? ' disabled' : '') + '>' + (T.joining ? 'Connecting…' : 'Start a team') + '</button><p class="t-or">or</p>' +
-          '<div class="gs-row"><input type="text" id="t-pin" inputmode="numeric" maxlength="8" autocomplete="off" placeholder="I have a PIN" aria-label="The 6-digit PIN" value="' + esc(T.pin || '') + '"><button class="btn go" data-do="join">Join</button></div>' +
-          (T.err ? '<div class="msg bad">' + esc(T.err) + '</div><button class="upm-link" data-do="free">Record without connecting</button>' : '');
+        else if (!st) h = cards();
         else {
-          var ps = people(), n = ps.length;
-          h = '<div class="t-count"><b>' + n + '</b>' + (st.want > n ? ' of ' + st.want : '') + ' connected' + (T.link ? '' : ' <span class="bad">offline, reconnecting…</span>') + '</div>';
-          if (st.pin) h += '<div class="t-pin"><span>' + (st.back ? 'PIN for ' + esc(first(person(st.back))) : 'PIN') + '</span><b>' + st.pin.slice(0, 3) + ' ' + st.pin.slice(3) + '</b><button class="btn mini" data-do="copy">Copy invite</button></div>';
-          h += '<ul class="t-list">' + st.seats.map(row).join('') + '</ul>';
-          if (n > 1 && st.phase !== 'stopped') h += /^https/.test(st.meet) ? '<a class="btn go wide" style="--btn:var(--green-btn);--btn-text:#fff" target="_blank" rel="noopener" href="' + esc(st.meet) + '">Join the call ↗</a>' + (st.phase === 'lobby' ? '<p class="t-sub">Headphones on, please. The call opens in a new tab - keep this one open too.</p>' : '')
-            : st.meet === 'none' ? '<div class="msg">Open a call of your own (Meet, Zoom, Teams) so you can hear each other. Put headphones on.</div>' : '<p class="t-sub">Making your call…</p>';
+          var n = people().length;
+          h = '<div class="t-count"><b>Room ' + esc(st.door) + '</b> ' + n + (st.want > n ? ' of ' + st.want : '') + (n > 1 || st.want > n ? ' people' : ' person') + (T.link ? '' : ' <span class="bad">offline, reconnecting…</span>') + '</div>' +
+            '<ul class="t-list">' + st.seats.map(row).join('') + '</ul>';
+          if (n < 2 && st.phase === 'lobby') h += '<p class="t-sub">Tell your team: conf42.com/record/team, <b>room ' + esc(st.door) + '</b>.</p>';
+          if (st.phase === 'recording' && st.seats.some(function (s) { return s.away; })) h += '<p class="t-sub">Dropped out? They can come back by entering room ' + esc(st.door) + ' with the same name, on any computer.</p>';
+          h += call() + logged();
           if (blue()) h += '<div class="msg warn">Your microphone looks like a Bluetooth one. In a call those switch to phone quality - use a cable or your laptop’s microphone if you can.</div>';
-          if (st.phase === 'lobby') h += '<button class="upm-link" data-do="leave">Leave the team</button>';
+          if (st.phase === 'lobby' || (st.phase === 'stopped' && !UP.busy && !S.finishing && !S.recording)) h += '<button class="upm-link" data-do="leave">Leave the room</button>';
         }
+        $('t-h').textContent = st ? 'You’re in room ' + st.door : 'Pick a room'; $('t-lead').hidden = !!st;
+        strip();
         if (h === T.html) return;
-        var pin = $('t-pin'), had = pin && document.activeElement === pin; if (pin) T.pin = pin.value;
-        T.html = h; box.innerHTML = h; if (had && $('t-pin')) { $('t-pin').value = T.pin; $('t-pin').focus(); }
+        var had = document.activeElement && box.contains(document.activeElement) && document.activeElement.dataset.door;
+        T.html = h; box.innerHTML = h; if (had) { var b = box.querySelector('[data-door="' + had + '"]'); if (b) b.focus(); }
         gate();
       }
-      box.addEventListener('input', function (e) { if (e.target.id === 't-pin') { T.pin = e.target.value; if (T.pin.replace(/\D/g, '').length === 6) join(T.pin); } });
-      box.addEventListener('keydown', function (e) { if (e.target.id === 't-pin' && e.key === 'Enter') join(T.pin); });
       box.addEventListener('click', function (e) {
         var b = e.target.closest('button'); if (!b) return; var d = b.dataset;
-        if (d.let) send('admit', +d.let); else if (d.no) send('remove', +d.no); else if (d.back) send('back', +d.back);
-        else if (d.do === 'start') begin(); else if (d.do === 'join') join(T.pin);
-        else if (d.do === 'leave') { W.postMessage({ type: 'leave' }); T.waiting = false; T.room = ''; forget(); draw(); buttons(); }
+        if (d.door) enter(d.door); else if (d.no) send('remove', +d.no);
+        else if (d.do === 'leave') { W.postMessage({ type: 'leave' }); T.room = ''; forget(); draw(); buttons(); if (!$('wizard').hidden) goStep(4); }
         else if (d.do === 'free') { T.free = true; draw(); buttons(); } else if (d.do === 'unfree') { T.free = false; draw(); buttons(); }
-        else if (d.do === 'copy') {
-          var pin = T.st.pin, u = location.origin + location.pathname + '?pin=' + pin;
-          navigator.clipboard.writeText('Let’s record our ' + S.ev.label + ' talk: ' + u + '\nPIN ' + pin.slice(0, 3) + ' ' + pin.slice(3)).then(function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy invite'; }, 2000); });
-        }
       });
       function buttons() {
         dials(); if (people().length > 1) $('tag').hidden = true; var r = $('rec'), st = T.st, me = on() && person(T.seat), l = live(), mineNow = l && st.view === T.seat, t = $('turn'), b = $('bigpic');
@@ -353,10 +379,10 @@
         t.disabled = b.disabled = !l; t.classList.toggle('on', mineNow); b.classList.toggle('on', !!l && !st.view);
         t.textContent = canShow() ? (mineNow ? 'You’re showing' : 'My turn') : 'Show something';
         if (T.free || S.recording || S.finishing) { if (S.recording) r.textContent = 'Stop'; return; }
-        r.textContent = !on() ? 'Connect first' : late() ? 'Join the recording' : st.phase === 'stopped' ? 'Another take' : me && me.ready ? 'Not ready yet' : 'I’m ready';
+        r.textContent = !on() ? 'Pick a room first' : late() ? 'Join the recording' : st.phase === 'stopped' ? 'Another take' : me && me.ready ? 'Not ready yet' : 'I’m ready';
         if (on() && st.phase === 'lobby') {
           var w = people().filter(function (s) { return !s.ready; }).map(function (s) { return s.n === T.seat ? 'you' : first(s); });
-          status(people().length < 2 ? 'Waiting for your team. Send them the PIN.' : st.seats.some(function (s) { return !s.in && !s.away; }) ? 'Somebody is at the door: let them in, or send them away.' : w.length ? 'Waiting for <b>' + esc(list(w)) + '</b>.' : 'Everybody is ready…');
+          status(people().length < 2 ? 'Waiting for your team to enter room ' + esc(st.door) + '.' : w.length ? 'Waiting for <b>' + esc(list(w)) + '</b>.' : 'Everybody is ready…');
         }
       }
       $('turn').addEventListener('click', function () {
@@ -366,15 +392,14 @@
       });
       $('bigpic').addEventListener('click', function () { this.blur(); if (live()) send('view', 0); });
 
-      // back after a reload: the browser remembers the seat; a link with ?pin= fills the PIN in
+      // back after a reload: the browser remembers the seat
       var kept = null; try { kept = JSON.parse(store.get('team') || 'null'); } catch (e) {}
-      T.pin = (new URLSearchParams(location.search).get('pin') || '').replace(/\D/g, '').slice(0, 6);
-      if (kept && Date.now() - kept.at < 864e5 && !T.pin) { T.room = kept.room; T.key = kept.key; W.postMessage({ type: 'back', room: kept.room, key: kept.key }); send('ready', 0); }
+      if (kept && Date.now() - kept.at < 864e5) { T.room = kept.room; T.key = kept.key; W.postMessage({ type: 'back', room: kept.room, key: kept.key }); send('ready', 0); } else W.postMessage({ type: 'look' });
       setTimeout(function () { draw(); buttons(); }, 0);
       return {
         layout: function (kind) { S.kind = kind; scenes(); worker.postMessage({ type: 'scene', name: kind === 'default' ? 'show' : 'big', source: S.src }); dials(); if (on()) { bring(); page(); teamview(); } buttons(); },
         want: function (s) { return on() && !T.free ? want(s) : s; }, page: function () { page(); }, deck: function () { deckUp(); bring(); },
-        press: press, pause: pause, engine: engine, offer: offer, ready: function () { return T.free || people().length > 1; },
+        press: press, pause: pause, engine: engine, offer: offer, ready: function () { return T.free || on(); }, step: function () { if (on()) progress(); draw(); }, status: function () { return on() && S.paused ? '❚❚ Paused for everyone' + esc(by()) + '. Anybody can press <b>Resume</b>.' : ''; },
         studio: function () { $('team-slot').appendChild(box); buttons(); }, buttons: buttons, conf: function () { T.sig = ''; T.shown = ''; if (on()) views(); },
         tip: function () {
           if (S.recording) return 'Stop: ends the recording for everybody.';
