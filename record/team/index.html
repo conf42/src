@@ -3730,14 +3730,15 @@
       function cards() {
         if (!T.rooms) return '<p class="t-sub">' + (T.down ? WHY.network : 'Looking who’s here…') + '</p>' + (T.down ? FREE : '');
         var mine = S.talk && S.talk.title, me = first({ name: speaker() }).toLowerCase(), open = 0, list0 = T.rooms.map(function (c) {
-          var who = c.names.concat(c.away), ours = who.length && c.event === S.ev.label, same = ours && mine && c.talk === mine, back = ours && c.away.some(function (n) { return n.toLowerCase() === me; });
+          var who = c.names.concat(c.away), ours = who.length && c.event === S.ev.label, same = ours && c.talk === (mine || ''),   // two people who are not on the lineup find each other too
+              back = ours && c.away.some(function (n) { return n.toLowerCase() === me; });
           var can = !who.length || c.state === 'empty' || back || (ours && c.state === 'waiting' && !c.full); if (can) open++;
           return { c: c, who: who, best: can && (back || (same && c.state === 'waiting')), can: can, back: back };
         }).sort(function (a, b) { return b.best - a.best || (a.c.door < b.c.door ? -1 : 1); });
         return '<div class="t-rooms">' + list0.map(function (x) {
           var c = x.c, d = c.door, names = esc(list(x.who)), on = x.who.length;
           var big = x.best ? (x.back ? 'Your seat is in room ' + d : names + (x.who.length > 1 ? ' are' : ' is') + ' in room ' + d) : 'Room ' + d;
-          var sub = x.best ? esc(c.talk) : !on ? 'Empty' : c.state === 'recording' ? names + ': recording' : c.state === 'finishing' ? names + ': finishing up' : c.event !== S.ev.label ? 'Taken' : c.full ? names + ': full' : names + (x.who.length > 1 ? ' are' : ' is') + ' here';
+          var sub = x.best ? esc(c.talk || 'Same conference as you') : !on ? 'Empty' : c.state === 'recording' ? names + ': recording' : c.state === 'finishing' ? names + ': finishing up' : c.event !== S.ev.label ? 'Taken' : c.full ? names + ': full' : names + (x.who.length > 1 ? ' are' : ' is') + ' here';
           return '<button class="t-room' + (x.best ? ' best' : '') + (on ? ' on' : '') + '" data-door="' + d + '"' + (x.can && !T.joining ? '' : ' disabled') + '><b>' + big + '</b><small>' + sub + '</small><span>' + (T.joining === d ? 'Entering…' : x.can ? 'Enter room ' + d : 'Closed') + '</span></button>';
         }).join('') + '</div>' + (T.err ? '<div class="msg bad">' + esc(T.err) + '</div>' : !open ? '<div class="msg">All four rooms are taken right now. One frees up as soon as its team leaves.</div>' : '') + (T.err || !open ? FREE : '');
       }
