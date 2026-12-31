@@ -3429,10 +3429,11 @@
         if (m.type === 'joined') {
           T.joining = false; T.err = ''; T.room = m.room; T.key = m.key; T.seat = m.seat;
           store.set('team', JSON.stringify({ room: m.room, key: m.key, at: Date.now(), ev: S.ev.slug }));
+          var u = new URL(location.href); if (u.searchParams.has('pin')) { u.searchParams.delete('pin'); history.replaceState(null, '', u); }   // the PIN is used up: a reload comes back to the seat, not to the door
           T.sentDeck = null; bring(); draw();
         } else if (m.type === 'refused') { T.joining = false; T.err = WHY[m.why] || 'It didn’t work (' + m.why + '). Try again.'; draw(); }
         else if (m.type === 'gone') {
-          var rolling = T.rolling; forget(); draw(); buttons();
+          var rolling = T.rolling; if (S.recording && S.paused) held(false); clearInterval(T.count); $('count').hidden = true; forget(); draw(); buttons();
           if (rolling && S.recording) say('You’re no longer connected to your team. Your recording goes on - press <b>Stop</b> when the talk is over.', 864e5, 'bad');
           else say('You’re not in that team any more. Start a new one, or ask for the PIN.', 12000, 'warn');
         } else if (m.type === 'link') { T.link = m.ok; draw(); if (!m.ok && S.recording) say('The connection to your team dropped. Your recording goes on, nothing is lost - it reconnects by itself.', 12000, 'warn'); }
@@ -3450,7 +3451,8 @@
         if (now.phase === 'recording' && (!was || was.phase !== 'recording')) {
           if (T.armed && !S.recording) roll(); else if (!S.recording) say('Your team is recording. Press <b>Join the recording</b> to come in.', 864e5, 'bad');
         }
-        if (now.phase === 'stopped' && S.recording && T.rolling === now.take && !T.stopping) { T.stopping = true; setTimeout(function () { T.log = now.log; stopEngine(); }, 1200); }   // a moment longer than anybody's last word
+        if (S.recording && T.rolling && !T.stopping && (now.take > T.rolling || now.phase === 'stopped' && T.rolling === now.take)) {   // stopped, also when this page was offline for it and the team is at the next take
+           T.stopping = true; setTimeout(function () { T.log = now.log; stopEngine(); }, 1200); }   // a moment longer than anybody's last word
         if (now.phase === 'lobby' && was && was.phase === 'stopped') { T.armed = null; status('Take ' + now.take + '. Press <b>I’m ready</b> when you are.'); }
         if (T.armed && now.phase === 'lobby') { var me = person(T.seat); if (me && !me.ready && was && (person2(was, T.seat) || {}).ready) T.armed = null; }
         if (S.recording && now.paused !== !!S.paused && now.phase === 'recording') held(now.paused);
@@ -3598,6 +3600,10 @@
       }
       function press() {   // the big button; true = handled here
         if (T.free) return false;
+        if (S.recording && T.tl && !on()) {   // no longer in the team (their seat went to another computer): Stop still stops this file
+          if (Date.now() - (T.stopAt || 0) > 5000) { T.stopAt = Date.now(); say('This stops <b>your</b> recording. Press <b>Stop</b> again if the talk is over.', 5000, 'warn'); } else stopEngine();
+          return true;
+        }
         if (!on()) { guide(); goStep(4); say('First connect with your team: start one, or type the PIN you got.', 7000, 'warn'); return true; }
         var st = T.st, me = person(T.seat);
         if (S.recording) {
@@ -3635,7 +3641,8 @@
       }
       function roll() {   // the file runs from here, before the 3-2-1: the factory cuts to the agreed start
         var a = T.armed; T.armed = null; T.rolling = T.st.take; T.stopping = false; T.stopAt = 0; T.log = null; T.view = undefined;
-        T.tl = { v: 1, room: T.room, take: T.st.take, seat: T.seat, name: speaker(), start_at: T.st.start_at, clock: [], shown: [], gaps: [] };
+        T.tl = { v: 1, room: T.room, take: T.st.take, seat: T.seat, name: speaker(), start_at: T.st.start_at, clock: [], shown: [], gaps: [],
+          team: people().map(function (s) { return { seat: s.n, name: s.name }; }) };   // now: whoever is in at the start is the team, also if this page loses the room later
         if (!$('wizard').hidden) studio();
         beginRec(null, a.file, speaker());
         countTo(T.st.start_at, true); send('state', 0, 'recording');
@@ -3652,7 +3659,9 @@
         }, 80);
       }
       function pause() {   // for everybody; the files keep running, the factory takes the pause out
-        if (T.free || !on() || !live()) return false;
+        if (T.free || !T.tl) return false;
+        if (!on()) { say('You’re no longer connected to your team, so this page can’t pause. Just carry on, or press <b>Stop</b> when the talk is over.', 9000, 'warn'); return true; }
+        if (!live()) return true;   // in the countdown: a file that pauses alone could not be lined up
         if (!T.st.paused) send('pause'); else { if (micDead()) { say(MIC_DEAD, 864e5, 'bad'); micRowOpen(); return true; } send('resume'); }
         return true;
       }
@@ -3667,7 +3676,6 @@
       function offer(j, m) {
         if (T.free || !T.tl) return false;
         var tl = T.tl; T.tl = null; tl.offsets = T.reads || []; tl.log = T.log || []; tl.seconds = m.seconds;
-        tl.team = people().map(function (s) { return { seat: s.n, name: s.name }; });
         j.part = { room: tl.room, take: tl.take, seat: tl.seat, of: tl.team.length }; j.timeline = tl;
         upSave(j).then(function () { upStart(j); });
         return true;
@@ -3736,7 +3744,7 @@
         r.textContent = !on() ? 'Connect first' : late() ? 'Join the recording' : st.phase === 'stopped' ? 'Another take' : me && me.ready ? 'Not ready yet' : 'I’m ready';
         if (on() && st.phase === 'lobby') {
           var w = people().filter(function (s) { return !s.ready; }).map(function (s) { return s.n === T.seat ? 'you' : first(s); });
-          status(people().length < 2 ? 'Waiting for your team. Send them the PIN.' : st.seats.some(function (s) { return !s.in; }) ? 'Somebody is at the door: let them in, or send them away.' : w.length ? 'Waiting for <b>' + esc(list(w)) + '</b>.' : 'Everybody is ready…');
+          status(people().length < 2 ? 'Waiting for your team. Send them the PIN.' : st.seats.some(function (s) { return !s.in && !s.away; }) ? 'Somebody is at the door: let them in, or send them away.' : w.length ? 'Waiting for <b>' + esc(list(w)) + '</b>.' : 'Everybody is ready…');
         }
       }
       $('turn').addEventListener('click', function () {
