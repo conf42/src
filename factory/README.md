@@ -205,3 +205,11 @@ is in it lines them up by their clock notes (never by the call), lays them into 
 one ordinary upload into the event's folder. A missing part, a part without clock notes or a silent microphone is never
 joined: it shows in the event's problems pill. For these talks framing, reslide, highlights, the health cut and the filler
 words are left alone. Tests: `python factory/tests/test_together.py`. By hand: `python -m factory together <folder> <event> <out.mp4>`.
+
+Before the join, `crosstalk.py` looks for what the call's lag did: each voice is written down on its own, Claude marks false
+starts ("oh sorry, go ahead") and "can you hear me?", and the clear ones are cut from everybody's part at the same moment; a
+wait over 1.5 s between two speakers becomes 0.7 s, except while a screen is shown. At most 15 s a cut and 5% of the talk.
+Doubtful ones are listed, not cut. Over 10% of the speaking with two at once: the talk is held (yellow pill). Without words
+or Claude nothing is cut, and the talk says so. The event's factory page lists every cut by time and kind.
+Put a cut back: `python -m factory team <event> <room>/take-<n> keep 12:31`. Join a held one anyway: `... anyway`. The parts
+stay on Drive, and the next pass joins them again.
