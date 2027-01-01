@@ -336,6 +336,50 @@ Online, you watch those alone at 1.5x. In Warsaw, the person next to you at lunc
 
 SREday Warsaw is free. Register on [Luma](https://luma.com/event/evt-c1jEl5XJuQwGJMV); with 80 places in the room, sooner beats later. Speakers and the schedule appear on the [event page](https://sreday.com/2027-warsaw-q1) first.
 ",plug,,sister:website/2027-warsaw-q1,,Conf42,,,"sre, devops, observability, incident-response, warsaw"
+,Design for Failure: seven resilience patterns on one e-commerce site,"Luiz Schons (PicPay) at Conf42 DevOps 2027 on designing for failure - retry, circuit breaker, fallback, saga, cache, rate limit and open-closed.",2027-01-05,devops2027/design-for-failure-resilience-patterns,,"Most resilience talks start with the failure. Luiz Schons, Senior Software Engineer at PicPay, starts with a dusty old computer running a web server and a database, and lets the outage find it. At Conf42 DevOps 2027 he grows one small e-commerce site from that machine to the cloud, and at each step bolts on a resilience pattern that the next failure forces on you.
+
+His framing is blunt. Luiz said at Conf42 DevOps 2027: ""we do not spend our energy trying to avoid every fail. Instead, we prepare for the moment when the failures comes."" He works on P2P backend systems with high volume and high availability at PicPay, so he admits he thinks about failure a lot.
+
+## How does the story start?
+
+With a 4 GB, dual-core server that runs the OS, the web server and the database, at about 20% load. It works. Then the users come, the box gets overloaded, and a bigger dedicated server (16 GB of RAM, eight cores) drops the load to around 10%. It also brings a bigger bill and a new job title: you are now the infrastructure team, patching, monitoring and praying about the power supply.
+
+Two application servers and a separate database remove the single points of failure, but the data center is still your home, with no one watching it around the clock and a fire or flood away from the end. His verdict, said at Conf42 DevOps 2027: ""cheap turns out to be expensive, very expensive."" The way out is cloud infrastructure, Docker containers for portability, and Kubernetes to manage replicas. Two servers at 40% each instead of one at 80%, so a single failure doesn't take the shop down.
+
+Infrastructure is only half of it, though. Once the shop calls a payment gateway and a shipping service, every new dependency is a new way to fail. That is where the patterns come in.
+
+## What do you do when the payment service is down?
+
+**Retry with backoff.** Many failures are temporary, so try again and wait a little longer each time. His example config: wait 1,000 ms between attempts, at most three tries.
+
+**Circuit breaker.** Retries alone can make things worse if the service is truly down and every user hammers it. The breaker has three states: closed (calls go through), open (after too many errors, new calls are blocked) and half-open (a few calls are let through to test recovery). His sample setting opens the circuit after three failures and closes it again after one successful call. Retry is good for brief blips; the breaker is for longer outages and allows a gradual recovery. They work best together.
+
+**Fallback.** The plan B when the circuit is open, from a plain service-unavailable message to more involved alternative logic. His line, said at Conf42 DevOps 2027: ""It's like carry an umbrella even when the sky is clear.""
+
+**Saga with compensations.** When an order passes through stock, shipping and payment, and the last step fails, the earlier steps have to be undone. In his example, a listener reacts to an order-cancelled event, refunds the payment, returns the items to inventory, notifies the customer and logs the cancellation. Every action has a matching compensation.
+
+## What if the shipping API is down?
+
+His example is the Brazilian postal service Correios, whose shipping calculation goes down mid-checkout. If you can't calculate shipping, you lose the sale. The fix is cache plus default values: store each successful result, and when the circuit is open let the fallback return the cached value, or, failing that, a fixed default of 40 reais and five to seven business days. The customer still checks out.
+
+## What about attacks and traffic spikes?
+
+A bot scraping your product list, a DoS attack or a big sale can push an endpoint to the edge. Rate limiting counts requests per IP, user or token in a time window and answers HTTP 429 (too many requests) once a client hits the limit. His NestJS and Redis example keys the counter on the IP address. It protects against brute force, stops one client from eating all the resources, and keeps infrastructure costs down.
+
+## How do you add services without breaking what works?
+
+Through the open-closed principle from SOLID: open for extension, closed for modification. He adds a second shipping provider next to Correios by defining a shipping provider interface, implementing it per provider and registering them in a factory. The existing code and its tests stay untouched. It's an educational example, as he says himself, but it shows why resilience is also about how safely you can change a system.
+
+## Who should watch this?
+
+Anyone who has heard of circuit breakers and sagas but never seen them side by side. It is a first talk on the topic rather than an advanced session, and he says so: ""I am not expert in everything"", and advice depends on your context. The code comes in two flavours, PHP with Hyperf and TypeScript with NestJS, using annotations and decorators, so the patterns are clearly language-agnostic. Experienced distributed-systems engineers will know most of it. Teams that are growing out of a monolith, or juniors about to own their first payment integration, will get a tidy checklist.
+
+His closing advice is to study the patterns, apply them in your own products and share what you learn with your community, and to build resilience into the design from day one. This was his first international talk.
+
+Find more from the lineup on the [Conf42 DevOps 2027 page](https://www.conf42.com/devops2027), and [watch Luiz Schons's talk](https://www.conf42.com/DevOps_2027_Luiz_Schons_failure_systems_design).
+
+[Watch the talk on YouTube](https://youtu.be/vlKkH7toTOc).
+",talk,devops2027,talk:devops2027/Luiz Schons,,Conf42,,queued,"resilience, circuit-breaker, retry, saga-pattern, rate-limiting, architecture"
 ,"SREday Pune on January 16 is free, one track and all about agents in production","SREday Pune, January 16 2027 at MCCIA Towers - a free one-day, one-track SRE conference on the agentic shift in operations. Register on Luma.",2027-01-02,2027-01-02-sreday-pune-agentic-shift-free,,"SREday is coming to Pune for the first time on Saturday, January 16, 2027, at MCCIA Towers on SB Road, from 9:30 AM to 4:30 PM. It is a one-day, single-track conference for SREs, platform and DevOps engineers, and it is free: register on Luma and the organisers approve places based on your application.
 
 ## What is it about?

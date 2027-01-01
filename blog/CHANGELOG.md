@@ -3,6 +3,11 @@
 Newest first. One entry per maintenance run (skill conf42-blog): published / scheduled / orphaned / enriched, and
 what's next.
 
+## 2027-01-01 - Nightly writer
+- 1 post written and queued (Status `queued`): 1 talk post from the transcript, Luiz Schons (PicPay), Conf42 DevOps 2027, resilience patterns for an e-commerce site (due 2027-01-05).
+- Skipped: roundups `event:devops2027` and `event:finops2027` (events not finished yet); webinar recap `webinar:webinar-reliaburger-16-dec-2026` (webinars are not part of the nightly run). 68 DevOps 2027 and 41 FinOps 2027 talks still wait for a transcript.
+- Not done on purpose: `enrich` (37), orphan sweep (1 orphaned), `_db/blog_golive.json` / `sister_events.json` not committed.
+
 ## 2026-12-19 - Nightly writer
 - 2 posts written and queued (Status `queued`): 1 talk post from the transcript, Mathieu Tortuyaux and Sayan Chowdhury (Microsoft), Conf42 DevSecOps 2021, hardening container hosts with auditd/SELinux/capabilities/seccomp (backfill, devsecops2021, the last leftover event); 1 plug, SREday Pune (2027-01-16, free, due 2027-01-02). The Pune lineup is still empty (CFP open), so no speakers are named.
 - Skipped: webinar recap `webinar:webinar-reliaburger-16-dec-2026` (webinars are not part of the nightly run). No sponsored posts or roundups were proposed.
